@@ -1,0 +1,2 @@
+<script setup lang="ts">defineProps<{ error: { statusCode?: number; message?: string } }>();</script>
+<template><main class="error-page"><strong>{{ error.statusCode || 503 }}</strong><h1>{{ error.statusCode === 404 ? 'Página não encontrada' : 'Conteúdo temporariamente indisponível' }}</h1><p>{{ error.statusCode === 404 ? 'O site ou artigo não está disponível.' : 'Tente novamente em alguns instantes.' }}</p><a href="/">Voltar ao início</a></main></template>
