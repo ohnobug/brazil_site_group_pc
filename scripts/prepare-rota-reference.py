@@ -27,7 +27,7 @@ def register(url):
     url = urljoin(ORIGIN, url)
     if url.startswith('data:'): return url
     ext = Path(urlparse(url).path).suffix.lower()
-    if ext not in ['.woff2','.png','.jpg','.jpeg','.webp','.svg','.gif']: ext = '.img'
+    if ext not in ['.woff2','.png','.jpg','.jpeg','.webp','.svg','.gif','.avif']: ext = '.img'
     local = '/rota/assets/' + hashlib.sha256(url.encode()).hexdigest()[:18] + ext
     assets[url] = local
     return local
