@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title><%= title %></title><meta name="description" content="<%= description %>">
+  <meta name="theme-color" content="#141414"><link rel="canonical" href="<%= canonical %>">
+  <meta property="og:site_name" content="Rota dos Jogos"><meta property="og:title" content="<%= title %>"><meta property="og:description" content="<%= description %>"><meta property="og:url" content="<%= canonical %>"><meta property="og:type" content="<%= article || editorial ? 'article' : 'website' %>"><meta property="og:locale" content="pt_BR">
+  <% if (noindex) { %><meta name="robots" content="noindex,follow"><% } %>
+  <link rel="icon" href="/rota/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/rota/reference.css?v=1"><link rel="stylesheet" href="/rota/site.css?v=1">
+  <script src="/rota/site.js?v=1" defer></script><script src="/js/site.js?v=1" defer></script>
+  <script type="application/ld+json"><%- json({'@context':'https://schema.org','@type':'WebSite',name:'Rota dos Jogos',url:'https://rotadosjogos.com.br/',inLanguage:'pt-BR',potentialAction:{'@type':'SearchAction',target:'https://rotadosjogos.com.br/buscar?q={search_term_string}','query-input':'required name=search_term_string'}}) %></script>
+</head>
+<body class="font-im-sans antialiased color-im-base-darker rota-site" style="--ancora-content-width:1328px">
+<a class="rota-skip" href="#main">Pular para o conteúdo</a>
+<%- include('header') %>
+<% if (isHome) { %>
+  <h1 class="sr-only">Rota dos Jogos — Informação, economia e mercados</h1>
+  <%- include('../partials/ads',{ads:data.ads,placement:'home_top'}) %>
+  <%- include('home') %>
+  <% if (data.articles.length) { %><section class="rota-content rota-published" aria-labelledby="published-title"><h2 id="published-title">Últimas do portal</h2><div class="rota-grid"><% data.articles.forEach(item=> { %><article><a href="/articles/<%= encodeURIComponent(item.slug) %>"><span class="rota-kicker">Rota dos Jogos</span><h3><%= item.title %></h3><p><%= item.summary %></p></a></article><% }) %></div></section><% } %>
+  <%- include('../partials/ads',{ads:data.ads,placement:'home_bottom'}) %>
+<% } else { %>
+<main id="main" class="rota-content">
+  <nav class="rota-breadcrumb" aria-label="Caminho da página"><a href="/">Início</a><span aria-hidden="true"> / </span><span><%= heading %></span></nav>
+  <h1 class="rota-title"><%= heading %></h1>
+  <% if (['search','category','resource'].includes(page)) { %><%- include('listing') %>
+  <% } else if (article || editorial) { %><%- include('detail') %>
+  <% } else if (page==='error') { %><p>A página que você procura não está disponível.</p><a class="rota-button" href="/">Voltar ao início</a>
+  <% } else { %><div class="rota-prose"><% paragraphs.forEach(p=> { %><p><%= p %></p><% }) %></div><% } %>
+</main>
+<% } %>
+<%- include('footer') %>
+<% if (data.site.umami) { %><span id="site-tracker" hidden data-config="<%= JSON.stringify(data.site.umami) %>"></span><% } %>
+<% if (isHome && data.site.analyticsCode) { %><div class="trusted-snippet" data-code="<%= data.site.analyticsCode %>" data-once="analytics:<%= data.site.id %>"></div><% } %>
+</body></html>

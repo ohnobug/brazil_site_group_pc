@@ -1,0 +1,18 @@
+<article class="rota-prose">
+<%- include('../partials/ads',{ads:data.ads,placement:'article_top'}) %>
+<% if (article) { %>
+<p class="rota-byline">Por Rota dos Jogos · <time datetime="<%= article.publishedAt %>"><%= new Date(article.publishedAt).toLocaleDateString('pt-BR',{timeZone:'America/Sao_Paulo'}) %></time></p>
+<p class="rota-summary"><%= article.summary %></p><div class="rota-article-body"><%- article.body %></div>
+<script type="application/ld+json"><%- json({'@context':'https://schema.org','@type':'NewsArticle',headline:article.title,datePublished:article.publishedAt,description:article.summary,mainEntityOfPage:canonical,publisher:{'@type':'Organization',name:'Rota dos Jogos'}}) %></script>
+<% } else { %>
+<p class="rota-byline">Seleção editorial · Edição de referência de 30 de novembro de 2026</p>
+<% if (editorial.image) { %><img class="rota-detail-image" src="<%= editorial.image %>" alt="<%= editorial.title %>" fetchpriority="high"><% } %>
+<p class="rota-summary"><%= editorial.title %></p>
+<p>Esta chamada faz parte da seleção de leitura sobre <%= editorial.category.replaceAll('-',' ') %>. O título e a imagem remetem à publicação identificada abaixo e representam a edição capturada em 30 de novembro de 2026.</p>
+<p>Para consultar a reportagem completa, seus autores, os dados e as atualizações posteriores, acesse a fonte original.</p>
+<p><a class="rota-button" href="<%= editorial.source %>" target="_blank" rel="noopener noreferrer">Ler reportagem no InfoMoney <span aria-hidden="true">↗</span></a></p>
+<aside class="rota-source">Fonte: InfoMoney. O Rota dos Jogos é um portal independente.</aside>
+<% } %>
+<%- include('../partials/ads',{ads:data.ads,placement:'article_bottom'}) %>
+<p><a href="/">← Voltar às notícias</a></p>
+</article>
