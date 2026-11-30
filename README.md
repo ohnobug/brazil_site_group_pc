@@ -2,7 +2,7 @@
 
 NestJS 11 + Express + EJS 服务端渲染的站群前台。页面直接返回完整 HTML，没有 Vue/React/SPA 或客户端 hydration。所有站点共用一个容器，通过网关保留的 `Host` 读取对应站点；未知或停用站点返回 404。
 
-域名模板：`brasilgiro.com` 使用汽车门户首页；`centraldogiro.com` 使用独立动漫门户；`jogosradar.com` 使用图书门户；`faroldoslots.com.br` 使用独立对比门户；`rotadosjogos.com.br` 使用 InfoMoney 参考布局的经济新闻门户。其余域名保留通用文章页面。文章、分类、广告、统计继续从管理 API 的公开快照读取。独立模板的静态目录/编辑内容与管理后台新发布文章共同展示。
+域名模板：`brasilgiro.com` 使用汽车门户首页；`centraldogiro.com` 使用独立动漫门户；`jogosradar.com` 使用图书门户；`faroldoslots.com.br` 使用独立对比门户；`rotadosjogos.com.br` 使用 InfoMoney 参考布局的经济新闻门户。`universogiro.com.br` 使用 NBA China 参考布局的巴西葡语篮球门户。其余域名保留通用文章页面。文章、分类、广告、统计继续从管理 API 的公开快照读取。独立模板的静态目录/编辑内容与管理后台新发布文章共同展示。
 
 数据缓存在 Node 服务中按**域名**独立保存，TTL 60 秒，并发请求合并；过期后 API 失败不会返回无限期旧内容。浏览器和网关不叠加缓存 TTL。发布或下架后，前台最多约 60 秒更新。
 
@@ -31,3 +31,6 @@ Umami SDK 根据后端公开配置自动加载，按当前站点域名过滤、�
 汽车首页参考 PCauto 2026-11-30 快照，资源来源见 `public/images/sources.json`，设计报告见 `reports/design-plan-2026-11-30-221500.md`。`scripts/prepare-reference-assets.py` 为离线维护工具，依赖 BeautifulSoup/Pillow；生产运行只依赖 npm 包。图像已压缩为 WebP。
 
 `npm test` 先编译，再运行缓存与 HTTP 集成测试，包括无 JS HTML、全部首页内链、图片、搜索筛选、详情、跨域隔离、失效缓存、广告统计和站点专属模板。发布由 Jenkins 构建不可变 SHA 镜像并部署 UAT，生产只推广验证过的 PC 镜像，保留当前 API/admin 镜像。
+
+
+Universo Giro 专属模板位于 `views/universo`，资源位于 `public/universo`，域名中间件为 `src/universo-giro.ts`。`/partidas` 避开现有图书站静态目录 `/jogos`；新闻、视频、球队与球员详情、搜索、robots/sitemap 均为 SSR。编辑参考内容与 2026-11-29 赛果是注明日期的静态快照，后台新发布文章继续从 API 读取；完整视频与报道链接到对应官方来源。资源来源见 `public/universo/sources.json`，离线更新脚本为 `scripts/prepare-universo-reference.py`。本轮没有完成浏览器逐像素截图验收，详见 `reports/universo-design-plan.md` 与验证报告。
