@@ -180,6 +180,22 @@ for empty in root.select('.gifts-ul'):
 for empty in root.select('.h3-a'):
     if not empty.get_text(strip=True): empty.decompose()
 for empty in root.select('.deadline'): empty.string='Seleção editorial'
+for banner in root.select('.s3-to-buy1'):
+    banner.clear()
+    banner.append(BeautifulSoup('<a class="mapa-game-cta" href="/category/jogos"><span>Encontre seu próximo jogo</span><strong>Explorar catálogo →</strong></a>', 'html.parser'))
+promo=root.select_one('.s4-con-r-img > a:first-child')
+if promo:
+    promo.clear();promo['href']='/category/mobile';promo['title']='Descubra os destaques mobile'
+    promo.append(BeautifulSoup('<div class="mapa-mobile-promo"><strong>Seu próximo favorito</strong><small>Descubra os destaques mobile</small><b>Explorar jogos →</b></div>', 'html.parser'))
+for heading in root.select('.s6-r .gifts-head'): heading.decompose()
+for caption in root.select('.ranking-r p'): caption['title']=caption.get_text(strip=True)
+
+# Compact, idiomatic labels fit the source's narrow mobile-app directory header.
+mobile_tabs = root.select('.s4-con-l > .toggle-style2-ul > .toggle-li')
+for tab, label in zip(mobile_tabs, ['Da semana','Novos']):
+    tab.string=label;tab['aria-label']=label
+for link in root.select('.s4-con-l > .toggle-style2-ul > a'):
+    if link.get_text(strip=True)=='Aplicativos':link.string='Apps'
 
 # Replace regional ad-server labels in the compact directory with useful local links.
 directory_rows=root.select('.channel-con > .toggle-con-li:first-child > ul > li')
