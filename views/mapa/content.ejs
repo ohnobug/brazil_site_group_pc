@@ -1,0 +1,16 @@
+<% if(page==='listing'){ %>
+<form class="mapa-search" action="/buscar" method="get" role="search"><label for="mapa-query">Buscar jogos e notícias</label><div><input id="mapa-query" name="q" value="<%= q %>" maxlength="120" type="search" placeholder="Jogos, guias e notícias"><button type="submit">Buscar</button></div></form>
+<p class="mapa-count"><%= items.length %> resultados<% if(q){ %>: “<%= q %>”<% } %></p>
+<% if(items.length){ %><div class="mapa-cards"><% items.forEach(a=>{ %><article><a href="<%= a.path %>"><% if(a.image){ %><img src="<%= a.image %>" alt="" loading="lazy"><% } %><div><span><%= categories.find(c=>c.slug===a.category)?.title || 'Notícias' %></span><h2><%= a.title %></h2><% if(a.summary){ %><p><%= a.summary %></p><% } %></div></a></article><% }) %></div><% }else{ %><div class="mapa-empty"><h2>Nenhum resultado encontrado</h2><p>Tente outro termo ou explore as notícias do portal.</p><a href="/category/noticias">Explorar notícias</a></div><% } %>
+<% }else if(page==='story'){ %>
+<article class="mapa-story">
+<div class="mapa-meta"><%= story.published?'Publicado no Mapa dos Slots':'Fonte: Ali213' %> · <time datetime="<%= story.capturedAt %>"><%= story.capturedAt.slice(0,10) %></time></div>
+<%- include('../partials/ads',{ads:data.ads,placement:'article_top'}) %>
+<% if(story.image){ %><figure><img src="<%= story.image %>" alt="<%= story.title %>"><figcaption>Imagem da edição de referência · Ali213</figcaption></figure><% } %>
+<% if(story.published){ %><p class="mapa-deck"><%= story.summary %></p><div class="mapa-prose"><%- story.body %></div><script type="application/ld+json"><%- json({'@context':'https://schema.org','@type':'NewsArticle',headline:story.title,description:story.summary,datePublished:story.capturedAt,mainEntityOfPage:canonical,inLanguage:'pt-BR',publisher:{'@type':'Organization',name:'Mapa dos Slots'}}) %></script>
+<% }else{ %><div class="mapa-source"><h2><%= story.category==='videos'?'Assista ao vídeo':'Leia a publicação original' %></h2><p>Esta chamada faz parte da edição de 30 de novembro de 2026. Para acessar o conteúdo completo, consulte a fonte original. <%= story.category==='videos'?'':' ' %></p><a class="mapa-button" href="<%= story.source %>" target="_blank" rel="noopener noreferrer">Abrir publicação original ↗</a><p>O Mapa dos Slots é um portal independente e não tem vínculo institucional com a publicação de origem.</p></div><% } %>
+<%- include('../partials/ads',{ads:data.ads,placement:'article_bottom'}) %>
+<nav class="mapa-story-nav"><a href="/category/<%= encodeURIComponent(story.category) %>">Mais sobre o tema</a><a href="/">Voltar ao início</a></nav>
+</article>
+<% }else if(page==='error'){ %><div class="mapa-empty"><p>A página que você procura não está disponível.</p><a class="mapa-button" href="/">Voltar ao início</a></div>
+<% }else{ %><div class="mapa-prose"><% paragraphs.forEach(p=>{ %><p><%= p %></p><% }) %></div><% } %>

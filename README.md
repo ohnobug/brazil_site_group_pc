@@ -2,7 +2,7 @@
 
 NestJS 11 + Express + EJS 服务端渲染的站群前台。页面直接返回完整 HTML，没有 Vue/React/SPA 或客户端 hydration。所有站点共用一个容器，通过网关保留的 `Host` 读取对应站点；未知或停用站点返回 404。
 
-域名模板：`brasilgiro.com` 使用汽车门户首页；`centraldogiro.com` 使用独立动漫门户；`jogosradar.com` 使用图书门户；`faroldoslots.com.br` 使用独立对比门户；`rotadosjogos.com.br` 使用 InfoMoney 参考布局的经济新闻门户。`universogiro.com.br` 使用 NBA China 参考布局的巴西葡语篮球门户。其余域名保留通用文章页面。文章、分类、广告、统计继续从管理 API 的公开快照读取。独立模板的静态目录/编辑内容与管理后台新发布文章共同展示。
+域名模板：`brasilgiro.com` 使用汽车门户首页；`centraldogiro.com` 使用独立动漫门户；`jogosradar.com` 使用图书门户；`faroldoslots.com.br` 使用独立对比门户；`rotadosjogos.com.br` 使用 InfoMoney 参考布局的经济新闻门户。`universogiro.com.br` 使用 NBA China 参考布局的巴西葡语篮球门户。`mapadosslots.com.br` 使用游侠网参考布局的巴西葡语游戏门户，缺失的外部广告区域由本地推荐内容补齐。其余域名保留通用文章页面。文章、分类、广告、统计继续从管理 API 的公开快照读取。独立模板的静态目录/编辑内容与管理后台新发布文章共同展示。
 
 数据缓存在 Node 服务中按**域名**独立保存，TTL 60 秒，并发请求合并；过期后 API 失败不会返回无限期旧内容。浏览器和网关不叠加缓存 TTL。发布或下架后，前台最多约 60 秒更新。
 

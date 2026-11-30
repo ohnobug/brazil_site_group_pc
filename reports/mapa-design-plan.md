@@ -1,0 +1,11 @@
+# Mapa dos Slots implementation
+
+Reference: https://www.ali213.net/, captured 2026-11-30. The live HTML and stylesheet are the visual reference. Preserve the 1200px desktop layout, gray background, orange highlights, 280×126 logo slot, icon sprite, game directory, three-column opening section and all eight lower sections. Per the user's clarification, use Brazilian Portuguese throughout, keep recognized game names and Mapa dos Slots identity. Fill all eight missing remote-ad regions with linked editorial cards; complete the empty game discovery list and short esports column.
+
+Files: src/mapa-slots.ts, src/generated/mapa-home.json, views/mapa/{layout,header,home,content,footer}.ejs, public/mapa/{reference.css,site.css,site.js,logo.svg,assets,sources.json}, scripts/prepare-mapa-reference.py, tests/mapa-slots.test.mjs. Add only import/registration in src/main.ts.
+
+Reuse the shared Nest/Express/EJS runtime, domain resolution, PublicContent, ads partial and analytics loader. Home is a localized static reference snapshot plus published backend articles. Search/category/detail pages use indexed metadata; reference articles link to the specific source, while operator articles show their published body. Search and errors are noindex. No original login, SDKs, ad execution or third-party tracking.
+
+Desktop uses the reference cascade. Small screens receive a separately bounded responsive override for readable columns and controls. Recreate tab, carousel, ranking expansion and pagination controls in local plain JS with keyboard support, visible focus and reduced-motion handling. No new framework dependencies.
+
+Browser reference screenshot timed out. Local screenshots were visually inspected at 1440×900 and 390×844. Desktop positioning and mobile document overflow were corrected from those observations. Browser search returned three Wukong results. DOM/CSS preservation does not establish zero pixel difference; no original-versus-local pixel-diff claim is made. Branding, Brazilian Portuguese, filled regions, responsive layouts and independent footer are intentional differences. Five unreachable source avatars use a neutral local silhouette. Raster reference artwork can retain embedded original lettering.

@@ -9,6 +9,7 @@ import { ContentService } from './content.service';
 import { farolSlotsMiddleware } from './farol-slots';
 import { rotaJogosMiddleware } from './rota-jogos';
 import { universoGiroMiddleware } from './universo-giro';
+import { mapaSlotsMiddleware } from './mapa-slots';
 
 export async function createApp() {
   const app = await NestFactory.create<NestExpressApplication>(AppModule, { logger: ['error', 'warn'] });
@@ -27,6 +28,7 @@ export async function createApp() {
   app.use(farolSlotsMiddleware(app.get(ContentService)));
   app.use(rotaJogosMiddleware(app.get(ContentService)));
   app.use(universoGiroMiddleware(app.get(ContentService)));
+  app.use(mapaSlotsMiddleware(app.get(ContentService)));
   await app.init();
   return app;
 }

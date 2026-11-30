@@ -1,0 +1,58 @@
+import type { Request, Response, NextFunction } from 'express';
+import type { PublicContent } from '../shared/types/content';
+import reference from './generated/mapa-home.json';
+
+const DOMAIN = 'mapadosslots.com.br';
+const normalize = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const xml = (s: string) => s.replace(/[<>&"']/g, c => ({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&apos;'}[c]!));
+const policies: Record<string, {title: string; paragraphs: string[]}> = {
+  '/sobre': {title:'Sobre o Mapa dos Slots', paragraphs:[
+    'O Mapa dos Slots é um portal independente para quem vive os games no Brasil. Reunimos notícias, análises, guias, vídeos e informações sobre jogos.',
+    'A página inicial reúne uma edição de referência de 30 de novembro de 2026, com chamadas do Ali213 adaptadas ao português brasileiro. Não temos vínculo institucional com a publicação de origem. As páginas de leitura identificam e apontam para a fonte específica, onde estão a reportagem completa e as atualizações.',
+    'Os conteúdos publicados pela administração aparecem de forma independente no portal. A navegação é gratuita e não exige cadastro.',
+  ]},
+  '/privacidade': {title:'Privacidade', paragraphs:[
+    'O portal oferece navegação pública e pesquisa de conteúdo, sem exigir cadastro nem solicitar dados de pagamento. A busca usa os termos digitados para filtrar as publicações.',
+    'A administração pode configurar anúncios e estatísticas de acesso. O serviço de estatísticas respeita a opção Do Not Track do navegador. Links externos seguem as políticas dos respectivos sites.',
+    'As publicações têm finalidade informativa. Imagens, marcas e nomes de jogos pertencem aos respectivos titulares.',
+  ]},
+};
+
+export function mapaSlotsMiddleware(content: {domain:(host: string)=>string; read:(host: string)=>Promise<PublicContent>}) {
+  return async (req: Request, res: Response, next: NextFunction) => {
+    if (!['GET', 'HEAD'].includes(req.method) || req.path === '/healthz') return next();
+    try { if (content.domain(req.headers.host || '') !== DOMAIN) return next(); } catch { return next(); }
+    try {
+      const data = await content.read(req.headers.host || '');
+      const path = req.path.replace(/\/$/, '') || '/';
+      const q = typeof req.query.q === 'string' ? req.query.q.slice(0,120) : '';
+      const published = data.articles.map(a => ({path:'/articles/'+encodeURIComponent(a.slug),title:a.title,category:data.categories.find(c=>c.id===a.categoryId)?.slug || 'noticias',image:'',source:'',capturedAt:a.publishedAt,summary:a.summary,body:a.body,published:true}));
+      const all = [...published, ...reference.articles.map(a=>({...a,summary:'',body:'',published:false}))];
+      const categories = [...reference.categories, ...data.categories.filter(c=>!reference.categories.some(r=>r.slug===c.slug)).map(c=>({path:'/category/'+encodeURIComponent(c.slug),title:c.name,slug:c.slug}))];
+      if (path === '/api/content') return res.json(data);
+      if (path === '/robots.txt') return res.type('text/plain').send(`User-agent: *\nAllow: /\nDisallow: /buscar\nDisallow: /api/\nSitemap: https://${DOMAIN}/sitemap.xml\n`);
+      if (path === '/sitemap.xml') {
+        const paths = ['/',...Object.keys(policies),...categories.map(c=>c.path),...all.map(a=>a.path)];
+        return res.type('application/xml').send('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+[...new Set(paths)].map(p=>`<url><loc>${xml('https://'+DOMAIN+p)}</loc></url>`).join('')+'</urlset>');
+      }
+      const story = all.find(a=>a.path===path);
+      const category = categories.find(c=>c.path===path);
+      let page = 'home', heading = 'Notícias, guias e jogos em destaque';
+      let items = all;
+      let paragraphs: string[] = [];
+      if (path === '/buscar') { page='listing';heading='Resultados da busca';items=q?all.filter(a=>normalize(a.title+' '+a.summary).includes(normalize(q))):all; }
+      else if (story) {page='story';heading=story.title;}
+      else if (category) {page='listing';heading=category.title;items=all.filter(a=>a.category===category.slug);}
+      else if (policies[path]) {page='info';heading=policies[path]!.title;paragraphs=policies[path]!.paragraphs;}
+      else if (path !== '/') {page='error';heading='Página não encontrada';res.status(404);}
+      const description = story?.summary || story?.title || 'Notícias de games, análises, guias, vídeos e jogos em destaque para o público brasileiro no Mapa dos Slots.';
+      return res.render('mapa/layout', {data,reference,page,heading,items,paragraphs,story,q,categories,published,
+        title:page==='home'?'Mapa dos Slots — Notícias, games e guias':heading+' | Mapa dos Slots', description,
+        isHome:page==='home', noindex:path==='/buscar'||page==='error',canonical:'https://'+DOMAIN+path,
+        json:(v: unknown)=>JSON.stringify(v).replace(/</g,'\\u003c')});
+    } catch (error) {
+      const status = (error as {getStatus?:()=>number}).getStatus?.() || 503;
+      return res.status(status).type('html').send('<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="robots" content="noindex"><title>Mapa dos Slots</title><h1>Conteúdo temporariamente indisponível</h1><p>Tente novamente mais tarde.</p></html>');
+    }
+  };
+}
