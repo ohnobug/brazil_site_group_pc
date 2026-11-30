@@ -6,6 +6,7 @@ import { AppModule } from './web.module';
 import { registerJogosRadar } from './jogos-radar';
 import { centralGiroMiddleware } from './central-giro';
 import { ContentService } from './content.service';
+import { farolSlotsMiddleware } from './farol-slots';
 
 export async function createApp() {
   const app = await NestFactory.create<NestExpressApplication>(AppModule, { logger: ['error', 'warn'] });
@@ -21,6 +22,7 @@ export async function createApp() {
   });
   registerJogosRadar(app);
   app.use(centralGiroMiddleware(app.get(ContentService)));
+  app.use(farolSlotsMiddleware(app.get(ContentService)));
   await app.init();
   return app;
 }

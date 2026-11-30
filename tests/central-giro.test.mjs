@@ -5,6 +5,7 @@ import { createRequire } from 'node:module';
 import path from 'node:path';
 const require = createRequire(import.meta.url);
 const express = require('express');
+const centralHome = require('../src/generated/central-home.json');
 const { centralGiroMiddleware } = require('../dist/src/central-giro.js');
 let server, port;
 const content = {
@@ -25,6 +26,7 @@ function request(route='/',host='centraldogiro.com') {
   return new Promise((resolve,reject) => { const req=http.get({ host:'127.0.0.1',port,path:route,headers:{Host:host}},res=>{const parts=[];res.on('data',c=>parts.push(c));res.on('end',()=>resolve({status:res.statusCode,headers:res.headers,body:Buffer.concat(parts).toString()}));});req.on('error',reject); });
 }
 test('independent home contains complete Portuguese SSR and no reference-site connection',async()=>{
+  assert.deepEqual(centralHome.rankings.map(items => items.length), [5, 5, 10]);
   const r=await request();assert.equal(r.status,200);assert.match(r.body,/<html lang="pt-BR">/);assert.match(r.body,/Bem-vindo ao Central do Giro/);assert.match(r.body,/Kusuriya no Hitorigoto/);assert.match(r.body,/Notícias de anime e mangá/);assert.match(r.body,/Artigo independente/);assert.match(r.body,/canonical" href="https:\/\/centraldogiro.com\/"/);assert.match(r.body,/application\/ld\+json/);assert.doesNotMatch(r.body,/myanimelist|mxj\.|__NUXT__|react-dom|cdn\.myanime/i);assert.equal(r.headers['cache-control'],'no-store');assert.match(r.body,/centralHomeAnalytics/);
 });
 test('every homepage internal navigation and asset resolves locally',async()=>{

@@ -1,0 +1,15 @@
+<div class="zms-sctable zms-sctable_ver3" id="cassinos">
+  <div class="zms-sctablerow1"><% [['rank','POS'],['site','CASSINO'],['bonus','BÔNUS'],['rate','MAIS INFO'],['vis','JOGAR']].forEach(([key,label]) => { %><div class="zms-zm-col zms-<%= key %>-col"><strong><%= label %></strong></div><% }) %></div>
+  <% offers.forEach((item,index) => { %>
+  <% if (index === 10 && page === 'home') { %><a class="farol-banner-link" href="/guias/giros-gratis"><picture><source media="(max-width:767px)" srcset="<%= home.telegramMobile %>"><img src="<%= home.telegramDesktop %>" alt="Confira a seleção de giros grátis" loading="lazy" width="1100" height="200"></picture></a><% } %>
+  <div class="zms-sctablerow2" id="casino-<%= item.slug %>">
+    <% if (item.badge) { const isNew = item.badge.toLowerCase() === 'novo'; %><div class="zms-wrap<%= isNew ? '-new' : '' %>"><div class="zms-ribbon<%= isNew ? '-new' : '' %>"><span><%= item.badge %></span></div></div><% } %>
+    <div class="zms-zm2-col zms-rank-col"><strong><span class="zms_ratecir"><%= home.offers.findIndex(x => x.slug === item.slug)+1 %></span></strong></div>
+    <div class="zms-zm2-col zms-site-col"><strong><a href="/cassinos/<%= item.slug %>" aria-label="<%= item.name %>"><img class="boxradius" src="<%= item.image %>" width="150" height="50" alt="<%= item.name %>" <%- index > 3 ? 'loading="lazy"' : '' %> decoding="async"></a></strong></div>
+    <div class="zms-zm2-col zms-bonus-col"><strong><span class="zms_bonper zmsbonus_text"><%= item.bonus %><br></span></strong><p>18+ | T&amp;C se aplica.<% if (item.review) { %> | <a href="/cassinos/<%= item.slug %>"><%= item.name %></a><% } %></p></div>
+    <div class="zms-zm2-col zms-rate-col list"><ul><% item.facts.forEach(fact => { %><li><span>✓</span> <%= fact %></li><% }) %></ul></div>
+    <div class="zms-zm2-col zms-vis-col"><strong><a class="zms-button playb" href="/cassinos/<%= item.slug %>" aria-label="Ver oferta de <%= item.name %>">JOGAR</a></strong></div>
+    <% if (item.hasTerms) { %><div class="zms-desc"><p>18+. Oferta de <%= item.name %>: <%= item.bonus %>. <%= item.facts.join('. ') %>. Condições, elegibilidade, jogos participantes, prazo de validade e requisitos de apostas são definidos pelo operador. Confirme os termos na origem antes de tomar uma decisão. Esta comparação é informativa; o Farol dos Slots não recebe depósitos nem realiza apostas.</p></div><% } %>
+  </div><% }) %>
+  <% if (offers.length > 28) { %><div class="btncontainer"><button class="loadmorebtn" id="loadmore" type="button" aria-expanded="false" aria-controls="cassinos">Carregue mais...</button></div><noscript><style>.farol-site .zms-sctable .zms-sctablerow2{display:flex!important}.farol-site .btncontainer{display:none}</style></noscript><% } %>
+</div>

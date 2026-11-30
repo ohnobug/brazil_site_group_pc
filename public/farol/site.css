@@ -1,0 +1,34 @@
+/* Narrow adaptations over the reference's preserved cascade. */
+:root{--farol-navy:#05052d;--farol-red:#ff0505;--farol-green:#65c82d}
+.farol-site [hidden]{display:none!important}
+.farol-site a:focus-visible,.farol-site button:focus-visible,.farol-site input:focus-visible{outline:3px solid #229ed9;outline-offset:4px}
+.farol-site .site-header .header-image{height:64px;object-fit:contain}
+.farol-banner-link{display:block;clear:both;line-height:0;margin-bottom:0}
+.farol-banner-link img{display:block;width:100%;height:auto;border:3px solid orange;border-radius:15px}
+.zms-sctable>.farol-banner-link{float:left;width:100%;margin-top:10px}
+.farol-site a.zms-button.playb{padding:15px;line-height:1.6}
+.farol-site .zms-site-col>strong>a{display:contents}
+.farol-site .zms-wrap,.farol-site .zms-wrap-new{pointer-events:none}
+.farol-site .entry-content:after{content:"";display:table;clear:both}
+.farol-site .zms-sctablerow2{scroll-margin-top:20px}
+.farol-site .farol-all-offers .zms-sctablerow2{display:flex!important}
+.farol-submenu-toggle{display:none}
+.farol-site .main-nav li:focus-within>ul{left:0;opacity:1;visibility:visible;pointer-events:auto;height:auto;overflow:visible}
+.farol-site .main-navigation .telegram-button{text-decoration:none}
+.farol-site .wp-block-table{overflow-x:auto}
+.farol-site .wp-block-table td{white-space:normal}
+.farol-site .published-article img,.farol-site .ad-creative img{max-width:100%;height:auto}
+.farol-site .ad-slot{clear:both;margin:20px 0;text-align:center}.ad-slot small{font-size:11px;color:#666}
+.farol-author{display:flex;align-items:center;gap:20px;margin:40px 0}.farol-author img{border-radius:50%}.farol-author p{margin:5px 0}.farol-author p:last-child{font-size:15px}
+.farol-footer-note{font-size:13px;max-width:800px;margin:14px auto}
+.farol-age{display:inline-flex;align-items:center;justify-content:center;border:3px solid var(--farol-navy);border-radius:50%;width:52px;height:52px;font-size:20px;font-weight:700}
+.farol-footer-search{display:flex;justify-content:center;gap:8px;margin-top:20px}.farol-footer-search input{min-width:0;max-width:220px}.farol-footer-search button{border:1px solid #ccc;cursor:pointer}
+.farol-search{margin:24px 0}.farol-search label{display:block}.farol-search>div{display:flex;gap:10px}.farol-search input{min-width:0;flex:1}.farol-search button{border:1px solid #ccc;cursor:pointer}
+.farol-breadcrumb{font-size:14px}.farol-offer-logo{margin:20px 0}.farol-notice{padding:20px;background:#f1f1f1;border-left:4px solid var(--farol-red)}
+@media(max-width:768px){
+ .farol-site #mobile-header{display:block!important}.farol-site #mobile-header .inside-navigation{display:flex;justify-content:space-between}.farol-site #mobile-header .mobile-header-logo{margin-right:auto}.farol-site #mobile-header .mobile-header-logo img{height:50px;width:150px;object-fit:contain}.farol-site .farol-mobile-toggle{display:block!important;font-size:24px;min-height:50px}
+ .farol-site #site-navigation{display:none}.farol-site #site-navigation.farol-open{display:block}.farol-site #site-navigation .inside-navigation{display:block}.farol-site #site-navigation.farol-open .main-nav>ul{display:block}.farol-site #site-navigation .main-nav>ul>li{float:none;position:relative}.farol-site #site-navigation .main-nav>ul>li>a{padding-right:55px;line-height:48px}.farol-site #site-navigation .menu-bar-items{display:flex;justify-content:center;padding:10px}.farol-site #site-navigation .dropdown-menu-toggle{display:none}
+ .farol-site .farol-submenu-toggle{display:block;position:absolute;right:0;top:0;height:48px;width:48px;padding:0;border:0;background:transparent;color:white;font-size:22px}.farol-site #site-navigation .main-nav ul ul{display:none;position:static;width:100%;height:auto;opacity:1;visibility:visible;box-shadow:none;left:0}.farol-site #site-navigation .main-nav li.farol-submenu-open>ul{display:block}.farol-site #site-navigation ul ul a{line-height:1.5;padding:12px 35px}
+ .farol-site .entry-title{overflow-wrap:anywhere}.farol-site .zms-sctablerow2{max-width:100%}.farol-site .zms-bonus-col{overflow-wrap:anywhere}.farol-site .zms-rate-col.list{padding-left:24px!important;padding-right:24px!important}.farol-site .zms-vis-col a.zms-button.playb{width:75%}.farol-author{align-items:flex-start;gap:12px}.farol-author img{width:55px;height:55px}.farol-footer-search input{max-width:190px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
