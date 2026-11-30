@@ -1,0 +1,10 @@
+<div class="story-grid <%= typeof compact!=='undefined' && compact ? 'compact-grid' : '' %>">
+<% cards.forEach(item=> { %>
+<article class="story-card"><a href="<%= item.path %>">
+  <div class="card-photo"><% if(item.image){ %><img src="<%= item.image %>" alt="<%= item.title %>" loading="lazy" width="400" height="534"><% } else { %><span class="text-photo" aria-hidden="true">UG<span>BASQUETE</span></span><% } %>
+    <% if(item.kind==='video'){ %><span class="play-icon" aria-hidden="true">▶</span><span class="duration"><%= item.duration %></span><% } %>
+  </div>
+  <h3><%= item.title %></h3><time datetime="<%= item.date %>"><%= date(item.date) %></time>
+</a></article>
+<% }) %>
+</div>

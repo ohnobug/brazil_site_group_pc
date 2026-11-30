@@ -1,0 +1,38 @@
+<main id="main" class="container home-page">
+  <h1 class="sr-only">Universo Giro — Basquete e NBA em português</h1>
+  <section class="score-strip" aria-label="Resultados de 29 de novembro de 2026">
+    <div class="score-date"><a href="/partidas">Jogos e resultados</a><span>29 NOV 2026</span><a class="date-pill" href="/partidas">Ver rodada <span aria-hidden="true">⌄</span></a></div>
+    <button class="score-arrow" data-score-direction="-1" aria-label="Jogos anteriores">‹</button>
+    <div class="scores-track"><% reference.games.forEach(g=> { %><a class="score-card" href="<%= g.path %>"><span class="game-status"><%= g.status %></span><% ['away','home'].forEach(side=> { const t=teamByAbbr(g[side]); %><span class="score-team"><img src="<%= t.image %>" alt="" width="28" height="28"><span><%= t.abbr %></span><b class="<%= g[side+'Score']>g[side==='home'?'awayScore':'homeScore']?'winner':'' %>"><%= g[side+'Score'] %></b></span><% }) %><span class="score-link">Resumo <span aria-hidden="true">›</span></span></a><% }) %></div>
+    <button class="score-arrow" data-score-direction="1" aria-label="Próximos jogos">›</button>
+  </section>
+  <section class="hero" aria-label="Destaques do basquete" aria-roledescription="carrossel">
+    <% [reference.articles[0],reference.articles[5],reference.articles[3],reference.articles[20],reference.articles[7]].forEach((s,i)=> { %>
+    <article class="hero-slide" data-slide="<%= i %>" <%- i?'hidden':'' %>>
+      <div class="hero-photo"><img src="<%= s.image %>" alt="<%= s.title %>" width="1600" height="1000" <%- i?'loading="lazy"':'fetchpriority="high"' %>></div>
+      <div class="hero-content"><div class="hero-text"><span class="hero-kicker">Universo Giro · NBA</span><h2><%= s.title %></h2></div><a class="hero-link" href="<%= s.path %>">Confira</a></div>
+    </article>
+    <% }) %>
+    <div class="hero-controls"><% for(let i=0;i<5;i++){ %><button class="hero-indicator <%= i===0?'selected':'' %>" data-select-slide="<%= i %>" aria-label="Mostrar destaque <%= i+1 %>" aria-pressed="<%= i===0?'true':'false' %>"><span></span></button><% } %><button class="hero-pause" aria-label="Pausar destaques automáticos" aria-pressed="false">Ⅱ</button></div>
+  </section>
+  <%- include('../partials/ads',{ads:data.ads,placement:'home_top'}) %>
+  <div class="editorial-layout">
+    <div class="main-column">
+      <% if(published.length){ %><section class="panel"><div class="section-heading"><h2>Últimas do portal</h2><a href="/noticias">Ver mais <span aria-hidden="true">›</span></a></div><%- include('cards',{cards:published.slice(0,4)}) %></section><% } %>
+      <section class="panel"><div class="section-heading"><h2>Melhores momentos</h2><a href="/videos">Ver mais <span aria-hidden="true">›</span></a></div><%- include('cards',{cards:reference.videos.slice(0,4)}) %></section>
+      <section class="panel"><div class="section-heading"><h2>Notícias da NBA</h2><a href="/noticias">Ver mais <span aria-hidden="true">›</span></a></div><%- include('cards',{cards:reference.articles.slice(0,4)}) %></section>
+      <section class="panel"><div class="section-heading"><h2>NBA Cup</h2><a href="/nba-cup">Ver mais <span aria-hidden="true">›</span></a></div><%- include('cards',{cards:reference.articles.filter(s=>s.category==='nba-cup').slice(0,4)}) %></section>
+      <section class="panel"><div class="section-heading"><h2>Especiais</h2><a href="/especiais">Ver mais <span aria-hidden="true">›</span></a></div><%- include('cards',{cards:[reference.articles[5],reference.articles[6],reference.articles[8],reference.articles[20]]}) %></section>
+      <section class="panel brazil-panel"><div class="section-heading"><h2>Brasil no basquete</h2><a href="/brasil">Conheça <span aria-hidden="true">›</span></a></div><div class="brazil-grid"><% reference.players.slice(0,4).forEach(p=> { %><a href="<%= p.path %>" class="brazil-player"><div><img src="<%= p.image %>" alt="<%= p.name %>" loading="lazy" width="260" height="190"></div><h3><%= p.name %></h3><span>Trajetórias brasileiras <span aria-hidden="true">›</span></span></a><% }) %></div></section>
+    </div>
+    <aside class="sidebar" aria-label="Mais basquete">
+      <section class="panel hot-news"><div class="section-heading"><h2>Em destaque</h2><a href="/noticias">Mais ›</a></div><ul><% reference.articles.slice(0,10).forEach(s=> { %><li><a href="<%= s.path %>" title="<%= s.title %>"><%= s.title %></a></li><% }) %></ul></section>
+      <section class="panel leaders-panel"><div class="section-heading"><h2>Craques da rodada</h2></div><p class="edition-note">29/11/2026 · Pontos</p><ol><% reference.leaders.forEach((p,i)=> { %><li><a href="<%= p.path %>"><span class="leader-rank"><%= i+1 %></span><img src="<%= p.image %>" alt="" loading="lazy" width="54" height="40"><span class="leader-name"><b><%= p.name %></b><small><%= p.abbr %></small></span><strong><%= p.points %></strong></a></li><% }) %></ol><a class="panel-more" href="/estatisticas">Estatísticas da rodada <span aria-hidden="true">›</span></a></section>
+      <section class="panel teams-panel"><div class="section-heading"><h2>Equipes</h2><a href="/equipes">Todas ›</a></div><div class="conference-tabs" role="group" aria-label="Conferência"><button class="selected" data-conference="Leste" aria-pressed="true">Leste</button><button data-conference="Oeste" aria-pressed="false">Oeste</button></div><% ['Leste','Oeste'].forEach((conference,i)=> { %><ul data-conference-list="<%= conference %>" <%- i?'hidden':'' %>><% reference.teams.filter(t=>t.conference===conference).slice(0,8).forEach(t=> { %><li><a href="<%= t.path %>"><img src="<%= t.image %>" alt="" width="32" height="32" loading="lazy"><span><%= t.name %></span><span aria-hidden="true">›</span></a></li><% }) %></ul><% }) %><a class="panel-more" href="/classificacao">Acompanhar a classificação <span aria-hidden="true">›</span></a></section>
+      <a class="brazil-callout" href="/brasil"><span class="brazil-flag" aria-hidden="true">◆</span><span>O jogo é global.<strong>A torcida é brasileira.</strong><small>Brasil no basquete <span aria-hidden="true">›</span></small></span></a>
+      <section class="panel quicklinks"><div class="section-heading"><h2>Dentro do jogo</h2></div><a href="/partidas">Jogos e resultados <span>›</span></a><a href="/jogadores">Conheça os jogadores <span>›</span></a><a href="/especiais">Histórias e análises <span>›</span></a><a href="/sobre">Sobre o Universo Giro <span>›</span></a></section>
+    </aside>
+  </div>
+  <%- include('../partials/ads',{ads:data.ads,placement:'home_bottom'}) %>
+  <section class="league-teams"><h2>Uma liga. Trinta equipes. Infinitas histórias.</h2><div><% reference.teams.forEach(t=> { %><a href="<%= t.path %>" aria-label="<%= t.name %>" title="<%= t.name %>"><img src="<%= t.image %>" alt="<%= t.abbr %>" width="54" height="54" loading="lazy"></a><% }) %></div></section>
+</main>

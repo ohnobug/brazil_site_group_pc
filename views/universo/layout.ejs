@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title><%= title %></title><meta name="description" content="<%= description %>"><meta name="theme-color" content="#132851">
+  <link rel="canonical" href="<%= canonical %>"><link rel="icon" href="/universo/favicon.svg" type="image/svg+xml">
+  <meta property="og:site_name" content="Universo Giro"><meta property="og:title" content="<%= title %>"><meta property="og:description" content="<%= description %>"><meta property="og:url" content="<%= canonical %>"><meta property="og:type" content="<%= story ? 'article' : 'website' %>"><meta property="og:locale" content="pt_BR">
+  <% if (story?.image || isHome) { %><meta property="og:image" content="https://universogiro.com.br<%= story?.image || reference.articles[0].image %>"><% } %>
+  <% if (noindex) { %><meta name="robots" content="noindex,follow"><% } %>
+  <link rel="stylesheet" href="/universo/site.css?v=1"><script src="/universo/site.js?v=1" defer></script><script src="/js/site.js?v=1" defer></script>
+  <noscript><style>.ug-header{position:static;height:auto}.ug-site{padding-top:0}.header-content{flex-wrap:wrap}.primary-nav{position:static;display:flex;overflow:auto;order:4;flex-basis:100%;padding:0;max-height:none}.primary-nav>a{flex-shrink:0}.menu-toggle,.hero-controls{display:none}</style></noscript>
+  <% if (isHome) { %><link rel="preload" href="<%= reference.articles[0].image %>" as="image"><% } %>
+  <script type="application/ld+json"><%- json({'@context':'https://schema.org','@type':'WebSite',name:'Universo Giro',url:'https://universogiro.com.br/',inLanguage:'pt-BR',potentialAction:{'@type':'SearchAction',target:'https://universogiro.com.br/buscar?q={search_term_string}','query-input':'required name=search_term_string'}}) %></script>
+</head>
+<body class="ug-site" style="--arena-image:url('<%= reference.background %>')">
+<a class="skip-link" href="#main">Pular para o conteúdo</a>
+<%- include('header') %>
+<% if (isHome) { %><%- include('home') %><% } else { %>
+<main id="main" class="container inner-page">
+  <nav class="breadcrumbs" aria-label="Caminho da página"><a href="/">Início</a><span aria-hidden="true">/</span><span><%= heading %></span></nav>
+  <h1 class="page-title"><%= heading %></h1>
+  <%- include('content') %>
+</main>
+<% } %>
+<%- include('footer') %>
+<% if (data.site.umami) { %><span id="site-tracker" hidden data-config="<%= JSON.stringify(data.site.umami) %>"></span><% } %>
+<% if (isHome && data.site.analyticsCode) { %><div class="trusted-snippet" data-code="<%= data.site.analyticsCode %>" data-once="analytics:<%= data.site.id %>"></div><% } %>
+</body></html>
