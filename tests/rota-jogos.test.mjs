@@ -40,6 +40,19 @@ test('every Rota homepage internal navigation and resource resolves; font files 
  const css=fs.readFileSync('public/rota/reference.css','utf8');assert.doesNotMatch(css,/url\(https?:/);
  for(const [,url] of css.matchAll(/url\((\/rota\/[^)]+)\)/g))assert.ok(fs.existsSync('public'+url),url);
 });
+test('unfilled reference ad slots never leave permanent loading cards or blank banners',async()=>{
+ const {body}=await request();
+ assert.ok(!/data-ds-component="[^"]*skeleton|data-ads-type=|data-ds-component="ad"/.test(body),'no imported empty ad slots or loading skeletons');
+ const cards=[...body.matchAll(/<article[^>]*data-rota-component="editorial-fill"[^>]*>([\s\S]*?)<\/article>/g)];
+ assert.equal(cards.length,2);
+ for(const [,card] of cards){
+  const image=card.match(/src="(\/rota\/assets\/[^" ]+)"/);assert.ok(image,'replacement card has a real local image');
+  assert.equal((await request(image[1])).status,200);
+  const link=card.match(/href="(\/[^" ]+)"/);assert.ok(link);assert.equal((await request(link[1])).status,200);
+  assert.match(card,/<h[23][^>]*>[^<]+/);
+ }
+ assert.match(body,/Anúncio do Rota/,'configured portal ads continue to render');
+});
 test('Rota search and categories filter reference and newly published articles without executing input',async()=>{
  let r=await request('/buscar?q=exclusiva');assert.match(r.body,/1 resultado/);assert.match(r.body,/Atualização exclusiva Rota/);
  r=await request('/buscar?q=dolar');assert.match(r.body,/dólar/);

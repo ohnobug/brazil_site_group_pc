@@ -8,6 +8,7 @@ import re
 import sys
 import requests
 from bs4 import BeautifulSoup, Comment
+from rota_home_cleanup import complete_home, strip_empty_ad_slots
 
 ROOT = Path(__file__).resolve().parents[1]
 SNAPSHOT = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT.parent / 'reports/infomoney-reference/home.html'
@@ -156,6 +157,8 @@ main.main['id']='main'
 # Eager first image; all other assets remain native lazy images.
 first_image=main.find('img')
 if first_image: first_image['loading']='eager';first_image['fetchpriority']='high'
+complete_home(main, list(articles.values()))
+strip_empty_ad_slots(header)
 
 def fetch_asset(row):
     url, local = row
