@@ -1,0 +1,240 @@
+{
+  "environment": "production",
+  "sites": [
+    {
+      "domain": "brasilgiro.com",
+      "status": 200,
+      "title": "BrasilGiro — carros, lançamentos, avaliações e notícias",
+      "bytes": 29644,
+      "cache": "no-store"
+    },
+    {
+      "domain": "centraldogiro.com",
+      "status": 200,
+      "title": "Animes, Mangás e Comunidade · Central do Giro",
+      "bytes": 52616,
+      "cache": "no-store"
+    },
+    {
+      "domain": "jogosradar.com",
+      "status": 200,
+      "title": "Jogos Radar — Livros, romances e histórias para descobrir",
+      "bytes": 174868,
+      "cache": "no-store"
+    },
+    {
+      "domain": "exploraslots.com",
+      "status": 200,
+      "title": "Explora Slots",
+      "bytes": 3253,
+      "cache": "no-store"
+    },
+    {
+      "domain": "faroldoslots.com.br",
+      "status": 200,
+      "title": "Best Online Casinos in Brazil – Top-Rated Sites and Bonuses | Farol dos Slots",
+      "bytes": 96928,
+      "cache": "no-store"
+    },
+    {
+      "domain": "rotadosjogos.com.br",
+      "status": 200,
+      "title": "Rota dos Jogos",
+      "bytes": 3277,
+      "cache": "no-store"
+    },
+    {
+      "domain": "universogiro.com.br",
+      "status": 200,
+      "title": "Universo Giro",
+      "bytes": 3268,
+      "cache": "no-store"
+    },
+    {
+      "domain": "mapadosslots.com.br",
+      "status": 200,
+      "title": "Mapa dos Slots",
+      "bytes": 3277,
+      "cache": "no-store"
+    }
+  ],
+  "automotive_assets": [
+    {
+      "path": "/css/event.css?v=1",
+      "status": 200,
+      "bytes": 1610
+    },
+    {
+      "path": "/css/site.css?v=1",
+      "status": 200,
+      "bytes": 28746
+    },
+    {
+      "path": "/images/brand-1.png",
+      "status": 200,
+      "bytes": 53280
+    },
+    {
+      "path": "/images/brand-2.png",
+      "status": 200,
+      "bytes": 2057
+    },
+    {
+      "path": "/images/brand-3.png",
+      "status": 200,
+      "bytes": 13030
+    },
+    {
+      "path": "/images/brand-4.png",
+      "status": 200,
+      "bytes": 20163
+    },
+    {
+      "path": "/images/brand-5.png",
+      "status": 200,
+      "bytes": 37162
+    },
+    {
+      "path": "/images/brand-6.png",
+      "status": 200,
+      "bytes": 23247
+    },
+    {
+      "path": "/images/brand-7.png",
+      "status": 200,
+      "bytes": 6299
+    },
+    {
+      "path": "/images/brand-8.png",
+      "status": 200,
+      "bytes": 16595
+    },
+    {
+      "path": "/images/brand-9.png",
+      "status": 200,
+      "bytes": 20331
+    },
+    {
+      "path": "/images/car-1.jpg",
+      "status": 200,
+      "bytes": 8866
+    },
+    {
+      "path": "/images/car-10.jpg",
+      "status": 200,
+      "bytes": 10206
+    },
+    {
+      "path": "/images/car-11.jpg",
+      "status": 200,
+      "bytes": 9490
+    },
+    {
+      "path": "/images/car-12.jpg",
+      "status": 200,
+      "bytes": 9019
+    },
+    {
+      "path": "/images/car-13.jpg",
+      "status": 200,
+      "bytes": 10098
+    },
+    {
+      "path": "/images/car-14.jpg",
+      "status": 200,
+      "bytes": 9099
+    },
+    {
+      "path": "/images/car-2.jpg",
+      "status": 200,
+      "bytes": 9183
+    },
+    {
+      "path": "/images/car-3.jpg",
+      "status": 200,
+      "bytes": 10279
+    },
+    {
+      "path": "/images/car-4.jpg",
+      "status": 200,
+      "bytes": 9370
+    },
+    {
+      "path": "/images/car-5.jpg",
+      "status": 200,
+      "bytes": 10403
+    },
+    {
+      "path": "/images/car-6.jpg",
+      "status": 200,
+      "bytes": 9125
+    },
+    {
+      "path": "/images/car-7.jpg",
+      "status": 200,
+      "bytes": 10694
+    },
+    {
+      "path": "/images/car-8.jpg",
+      "status": 200,
+      "bytes": 9167
+    },
+    {
+      "path": "/images/car-9.jpg",
+      "status": 200,
+      "bytes": 10240
+    },
+    {
+      "path": "/images/feature-1.webp",
+      "status": 200,
+      "bytes": 108012
+    },
+    {
+      "path": "/images/feature-2.webp",
+      "status": 200,
+      "bytes": 101948
+    },
+    {
+      "path": "/images/feature-3.webp",
+      "status": 200,
+      "bytes": 110692
+    },
+    {
+      "path": "/images/feature-4.webp",
+      "status": 200,
+      "bytes": 13804
+    },
+    {
+      "path": "/images/feature-5.webp",
+      "status": 200,
+      "bytes": 184740
+    },
+    {
+      "path": "/images/feature-6.webp",
+      "status": 200,
+      "bytes": 125094
+    },
+    {
+      "path": "/images/feature-7.webp",
+      "status": 200,
+      "bytes": 113402
+    },
+    {
+      "path": "/images/feature-8.webp",
+      "status": 200,
+      "bytes": 230242
+    },
+    {
+      "path": "/images/feature-9.webp",
+      "status": 200,
+      "bytes": 24964
+    },
+    {
+      "path": "/js/site.js?v=1",
+      "status": 200,
+      "bytes": 4293
+    }
+  ],
+  "automotive_route_checks": 5,
+  "ssr_without_js": true
+}
