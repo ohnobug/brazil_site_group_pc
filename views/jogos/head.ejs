@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="<%= data.site.language || 'pt-BR' %>">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><%= title %></title>
+  <meta name="description" content="<%= description %>">
+  <% if (canonical) { %><link rel="canonical" href="<%= canonical %>"><% } %>
+  <% if (typeof noindex !== 'undefined' && noindex) { %><meta name="robots" content="noindex,follow"><% } %>
+  <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="<%= title %>"><meta property="og:description" content="<%= description %>">
+  <% if (canonical) { %><meta property="og:url" content="<%= canonical %>"><% } %>
+  <link rel="icon" href="/jogos/favicon.svg" type="image/svg+xml">
+  <% if (literary) { %><link rel="stylesheet" href="/jogos/3901ab3.css"><link rel="stylesheet" href="/jogos/79e63da.css"><link rel="stylesheet" href="/jogos/f5066e1.css"><% } %>
+  <link rel="stylesheet" href="/jogos/site.css?v=1">
+  <% if (literary) { %><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Jogos Radar","url":"https://jogosradar.com/","inLanguage":"pt-BR","potentialAction":{"@type":"SearchAction","target":"https://jogosradar.com/buscar?q={search_term_string}","query-input":"required name=search_term_string"}}</script><% } %>
+</head>
+<body class="<%= literary ? 'literary' : 'generic-site' %>">

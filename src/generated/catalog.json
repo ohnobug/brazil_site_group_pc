@@ -1,0 +1,311 @@
+{
+  "cars": [
+    {
+      "id": "car-1",
+      "name": "Nissan Sylphy",
+      "brand": "Nissan",
+      "image": "/images/car-1.jpg",
+      "type": "Sedã",
+      "electric": false
+    },
+    {
+      "id": "car-2",
+      "name": "Audi A6L",
+      "brand": "Audi",
+      "image": "/images/car-2.jpg",
+      "type": "Sedã",
+      "electric": false
+    },
+    {
+      "id": "car-3",
+      "name": "Toyota RAV4",
+      "brand": "Toyota",
+      "image": "/images/car-3.jpg",
+      "type": "SUV",
+      "electric": false
+    },
+    {
+      "id": "car-4",
+      "name": "Changan Q05",
+      "brand": "Changan",
+      "image": "/images/car-4.jpg",
+      "type": "SUV",
+      "electric": false
+    },
+    {
+      "id": "car-5",
+      "name": "Deepal S05",
+      "brand": "Deepal",
+      "image": "/images/car-5.jpg",
+      "type": "SUV",
+      "electric": true
+    },
+    {
+      "id": "car-6",
+      "name": "Chery QQ3 EV",
+      "brand": "Chery",
+      "image": "/images/car-6.jpg",
+      "type": "Hatch",
+      "electric": true
+    },
+    {
+      "id": "car-7",
+      "name": "Geely Xingyuan",
+      "brand": "Geely",
+      "image": "/images/car-7.jpg",
+      "type": "Hatch",
+      "electric": true
+    },
+    {
+      "id": "car-8",
+      "name": "Volkswagen Magotan",
+      "brand": "Volkswagen",
+      "image": "/images/car-8.jpg",
+      "type": "Sedã",
+      "electric": false
+    },
+    {
+      "id": "car-9",
+      "name": "Mercedes-Benz Classe E",
+      "brand": "Mercedes-Benz",
+      "image": "/images/car-9.jpg",
+      "type": "Sedã",
+      "electric": false
+    },
+    {
+      "id": "car-10",
+      "name": "Honda CR-V",
+      "brand": "Honda",
+      "image": "/images/car-10.jpg",
+      "type": "SUV",
+      "electric": false
+    },
+    {
+      "id": "car-11",
+      "name": "Volkswagen Lavida",
+      "brand": "Volkswagen",
+      "image": "/images/car-11.jpg",
+      "type": "Sedã",
+      "electric": false
+    },
+    {
+      "id": "car-12",
+      "name": "Toyota Camry",
+      "brand": "Toyota",
+      "image": "/images/car-12.jpg",
+      "type": "Sedã",
+      "electric": false
+    },
+    {
+      "id": "car-13",
+      "name": "Li Auto L6",
+      "brand": "Li Auto",
+      "image": "/images/car-13.jpg",
+      "type": "SUV",
+      "electric": false
+    },
+    {
+      "id": "car-14",
+      "name": "Volkswagen Sagitar",
+      "brand": "Volkswagen",
+      "image": "/images/car-14.jpg",
+      "type": "Sedã",
+      "electric": false
+    },
+    {
+      "id": "car-15",
+      "name": "Zeekr 7X",
+      "brand": "Zeekr",
+      "image": "/images/car-15.jpg",
+      "type": "SUV",
+      "electric": true
+    },
+    {
+      "id": "car-16",
+      "name": "BMW i3",
+      "brand": "BMW",
+      "image": "/images/car-16.jpg",
+      "type": "Hatch",
+      "electric": true
+    },
+    {
+      "id": "car-17",
+      "name": "BMW Série 3",
+      "brand": "BMW",
+      "image": "/images/car-17.jpg",
+      "type": "Sedã",
+      "electric": false
+    },
+    {
+      "id": "car-18",
+      "name": "Honda Accord",
+      "brand": "Honda",
+      "image": "/images/car-18.jpg",
+      "type": "Sedã",
+      "electric": false
+    },
+    {
+      "id": "car-19",
+      "name": "Volkswagen Passat",
+      "brand": "Volkswagen",
+      "image": "/images/car-19.jpg",
+      "type": "Sedã",
+      "electric": false
+    },
+    {
+      "id": "car-20",
+      "name": "BYD Seagull",
+      "brand": "BYD",
+      "image": "/images/car-20.jpg",
+      "type": "Hatch",
+      "electric": true
+    },
+    {
+      "id": "car-21",
+      "name": "Tesla Model Y",
+      "brand": "Tesla",
+      "image": "/images/car-21.jpg",
+      "type": "SUV",
+      "electric": true
+    }
+  ],
+  "brands": [
+    {
+      "name": "Volkswagen",
+      "image": "/images/brand-1.png"
+    },
+    {
+      "name": "BYD",
+      "image": "/images/brand-2.png"
+    },
+    {
+      "name": "Toyota",
+      "image": "/images/brand-3.png"
+    },
+    {
+      "name": "Audi",
+      "image": "/images/brand-4.png"
+    },
+    {
+      "name": "Mercedes-Benz",
+      "image": "/images/brand-5.png"
+    },
+    {
+      "name": "BMW",
+      "image": "/images/brand-6.png"
+    },
+    {
+      "name": "Honda",
+      "image": "/images/brand-7.png"
+    },
+    {
+      "name": "Nissan",
+      "image": "/images/brand-8.png"
+    },
+    {
+      "name": "Chery",
+      "image": "/images/brand-9.png"
+    }
+  ],
+  "editorials": [
+    {
+      "id": "feature-1",
+      "slug": "salao-guangzhou-2026",
+      "title": "Guangzhou 2026: os destaques do salão do automóvel",
+      "summary": "Uma seleção das novidades apresentadas no salão chinês: novos elétricos, SUVs e soluções de mobilidade.",
+      "category": "Lançamentos",
+      "image": "/images/feature-1.webp",
+      "publishedAt": "2026-11-30T09:00:00Z",
+      "sourceUrl": "https://www.pcauto.com.cn/guangzhou/2026?ad=28691",
+      "body": "<p>Uma seleção das novidades apresentadas no salão chinês: novos elétricos, SUVs e soluções de mobilidade.</p><p>Esta cobertura acompanha o mercado chinês e as apresentações do Salão de Guangzhou 2026. A presença de um modelo no evento não confirma sua comercialização no Brasil.</p><p>Para conferir todos os detalhes, imagens e informações de lançamento, consulte a reportagem original da PCauto, indicada abaixo. Preços anunciados na China são expressos em yuan (CNY) e não correspondem a preços de venda no Brasil.</p>"
+    },
+    {
+      "id": "feature-2",
+      "slug": "compactos-no-salao",
+      "title": "Compactos por fora, surpreendentes por dentro",
+      "summary": "Os pequenos carros urbanos mostram novas soluções para aproveitar o espaço interno no Salão de Guangzhou.",
+      "category": "Avaliações",
+      "image": "/images/feature-2.webp",
+      "publishedAt": "2026-11-30T09:00:00Z",
+      "sourceUrl": "https://pcauto.pcvideo.com.cn/video-73954.html?ad=28691",
+      "body": "<p>Os pequenos carros urbanos mostram novas soluções para aproveitar o espaço interno no Salão de Guangzhou.</p><p>Esta cobertura acompanha o mercado chinês e as apresentações do Salão de Guangzhou 2026. A presença de um modelo no evento não confirma sua comercialização no Brasil.</p><p>Para conferir todos os detalhes, imagens e informações de lançamento, consulte a reportagem original da PCauto, indicada abaixo. Preços anunciados na China são expressos em yuan (CNY) e não correspondem a preços de venda no Brasil.</p>"
+    },
+    {
+      "id": "feature-3",
+      "slug": "marcas-tradicionais",
+      "title": "A resposta das marcas tradicionais em Guangzhou",
+      "summary": "Eletrificação, tecnologia e novas propostas de design estão entre as apostas das fabricantes tradicionais no evento.",
+      "category": "Mercado",
+      "image": "/images/feature-3.webp",
+      "publishedAt": "2026-11-30T09:00:00Z",
+      "sourceUrl": "https://pcauto.pcvideo.com.cn/video-73940.html?ad=28691",
+      "body": "<p>Eletrificação, tecnologia e novas propostas de design estão entre as apostas das fabricantes tradicionais no evento.</p><p>Esta cobertura acompanha o mercado chinês e as apresentações do Salão de Guangzhou 2026. A presença de um modelo no evento não confirma sua comercialização no Brasil.</p><p>Para conferir todos os detalhes, imagens e informações de lançamento, consulte a reportagem original da PCauto, indicada abaixo. Preços anunciados na China são expressos em yuan (CNY) e não correspondem a preços de venda no Brasil.</p>"
+    },
+    {
+      "id": "feature-4",
+      "slug": "xpeng-iron",
+      "title": "XPeng IRON: o próximo passo da robótica",
+      "summary": "O robô humanoide da XPeng atrai a atenção dos visitantes e amplia o debate sobre tecnologia na indústria automotiva.",
+      "category": "Tecnologia",
+      "image": "/images/feature-4.webp",
+      "publishedAt": "2026-11-30T09:00:00Z",
+      "sourceUrl": "https://hj.pcauto.com.cn/video/3642911.html?ad=28691",
+      "body": "<p>O robô humanoide da XPeng atrai a atenção dos visitantes e amplia o debate sobre tecnologia na indústria automotiva.</p><p>Esta cobertura acompanha o mercado chinês e as apresentações do Salão de Guangzhou 2026. A presença de um modelo no evento não confirma sua comercialização no Brasil.</p><p>Para conferir todos os detalhes, imagens e informações de lançamento, consulte a reportagem original da PCauto, indicada abaixo. Preços anunciados na China são expressos em yuan (CNY) e não correspondem a preços de venda no Brasil.</p>"
+    },
+    {
+      "id": "feature-5",
+      "slug": "byd-seal-08",
+      "title": "BYD Seal 08: desempenho que chama a atenção",
+      "summary": "O novo modelo da BYD é um dos destaques da cobertura do salão. Conheça os pontos que diferenciam suas versões.",
+      "category": "Avaliações",
+      "image": "/images/feature-5.webp",
+      "publishedAt": "2026-11-30T09:00:00Z",
+      "sourceUrl": "https://hj.pcauto.com.cn/video/3642772.html?ad=28691",
+      "body": "<p>O novo modelo da BYD é um dos destaques da cobertura do salão. Conheça os pontos que diferenciam suas versões.</p><p>Esta cobertura acompanha o mercado chinês e as apresentações do Salão de Guangzhou 2026. A presença de um modelo no evento não confirma sua comercialização no Brasil.</p><p>Para conferir todos os detalhes, imagens e informações de lançamento, consulte a reportagem original da PCauto, indicada abaixo. Preços anunciados na China são expressos em yuan (CNY) e não correspondem a preços de venda no Brasil.</p>"
+    },
+    {
+      "id": "feature-6",
+      "slug": "yangwang-luxo",
+      "title": "Yangwang: os detalhes de uma nova visão de luxo",
+      "summary": "Acabamento, personalização e design estão no centro da proposta de luxo apresentada pela marca chinesa.",
+      "category": "Lançamentos",
+      "image": "/images/feature-6.webp",
+      "publishedAt": "2026-11-30T09:00:00Z",
+      "sourceUrl": "https://pcauto.pcvideo.com.cn/video-73919.html?ad=28691",
+      "body": "<p>Acabamento, personalização e design estão no centro da proposta de luxo apresentada pela marca chinesa.</p><p>Esta cobertura acompanha o mercado chinês e as apresentações do Salão de Guangzhou 2026. A presença de um modelo no evento não confirma sua comercialização no Brasil.</p><p>Para conferir todos os detalhes, imagens e informações de lançamento, consulte a reportagem original da PCauto, indicada abaixo. Preços anunciados na China são expressos em yuan (CNY) e não correspondem a preços de venda no Brasil.</p>"
+    },
+    {
+      "id": "feature-7",
+      "slug": "audi-q9",
+      "title": "Audi Q9: um novo capítulo para os grandes SUVs",
+      "summary": "O Q9 ganha destaque na apresentação da Audi em Guangzhou, com foco em espaço e posicionamento de luxo.",
+      "category": "Lançamentos",
+      "image": "/images/feature-7.webp",
+      "publishedAt": "2026-11-30T09:00:00Z",
+      "sourceUrl": "https://pcauto.pcvideo.com.cn/video-73921.html?ad=28691",
+      "body": "<p>O Q9 ganha destaque na apresentação da Audi em Guangzhou, com foco em espaço e posicionamento de luxo.</p><p>Esta cobertura acompanha o mercado chinês e as apresentações do Salão de Guangzhou 2026. A presença de um modelo no evento não confirma sua comercialização no Brasil.</p><p>Para conferir todos os detalhes, imagens e informações de lançamento, consulte a reportagem original da PCauto, indicada abaixo. Preços anunciados na China são expressos em yuan (CNY) e não correspondem a preços de venda no Brasil.</p>"
+    },
+    {
+      "id": "feature-8",
+      "slug": "yijing-x9",
+      "title": "Yijing X9: tecnologia para a família",
+      "summary": "O SUV familiar reúne espaço e recursos de assistência à condução na cobertura do Salão de Guangzhou.",
+      "category": "Avaliações",
+      "image": "/images/feature-8.webp",
+      "publishedAt": "2026-11-30T09:00:00Z",
+      "sourceUrl": "https://hj.pcauto.com.cn/video/3642480.html?ad=28691",
+      "body": "<p>O SUV familiar reúne espaço e recursos de assistência à condução na cobertura do Salão de Guangzhou.</p><p>Esta cobertura acompanha o mercado chinês e as apresentações do Salão de Guangzhou 2026. A presença de um modelo no evento não confirma sua comercialização no Brasil.</p><p>Para conferir todos os detalhes, imagens e informações de lançamento, consulte a reportagem original da PCauto, indicada abaixo. Preços anunciados na China são expressos em yuan (CNY) e não correspondem a preços de venda no Brasil.</p>"
+    },
+    {
+      "id": "feature-9",
+      "slug": "nio-inteligencia-artificial",
+      "title": "Nio aposta em uma nova etapa da inteligência artificial",
+      "summary": "A evolução dos recursos digitais e da experiência a bordo está entre os temas da marca na cobertura do evento.",
+      "category": "Tecnologia",
+      "image": "/images/feature-9.webp",
+      "publishedAt": "2026-11-30T09:00:00Z",
+      "sourceUrl": "https://hj.pcauto.com.cn/video/3642647.html?ad=28691",
+      "body": "<p>A evolução dos recursos digitais e da experiência a bordo está entre os temas da marca na cobertura do evento.</p><p>Esta cobertura acompanha o mercado chinês e as apresentações do Salão de Guangzhou 2026. A presença de um modelo no evento não confirma sua comercialização no Brasil.</p><p>Para conferir todos os detalhes, imagens e informações de lançamento, consulte a reportagem original da PCauto, indicada abaixo. Preços anunciados na China são expressos em yuan (CNY) e não correspondem a preços de venda no Brasil.</p>"
+    }
+  ]
+}

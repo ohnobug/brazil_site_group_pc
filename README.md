@@ -1,18 +1,21 @@
 # Brazil Site Group PC
 
-Nuxt 4 服务端渲染的站群前台。所有站点共用一个容器，通过网关保留的 `Host` 读取对应站点，仅展示已发布快照；未知或停用站点返回 404。
+NestJS 11 + Express + EJS 服务端渲染的站群前台。页面直接返回完整 HTML，没有 Vue/React/SPA 或客户端 hydration。所有站点共用一个容器，通过网关保留的 `Host` 读取对应站点；未知或停用站点返回 404。
+
+域名模板：`brasilgiro.com` 使用汽车门户首页；`centraldogiro.com` 使用独立动漫门户；`jogosradar.com` 使用图书门户。其余域名保留通用文章页面。文章、分类、广告、统计继续从管理 API 的公开快照读取。独立模板的静态目录/编辑内容与管理后台新发布文章共同展示。
 
 数据缓存在 Node 服务中按**域名**独立保存，TTL 60 秒，并发请求合并；过期后 API 失败不会返回无限期旧内容。浏览器和网关不叠加缓存 TTL。发布或下架后，前台最多约 60 秒更新。
 
 ```powershell
 npm ci
+# 根据 .env.example 设置 API_BASE、DEV_DOMAIN；开发默认端口 3000
 npm run dev
 npm run typecheck
 npm test
 npm run build
 ```
 
-`NUXT_API_BASE` 是仅服务端可见的 API 地址。开发时 `NUXT_DEV_DOMAIN` 将 localhost 映射到一个测试站点；UAT 可通过 `NUXT_PREVIEW_HOST` 和 `NUXT_PREVIEW_DOMAIN` 显式配置单个预览 Host，其余站点按真实域名隔离。
+`API_BASE` 是仅服务端可见的 API 地址。开发时 `DEV_DOMAIN` 将 localhost 映射到测试站点，默认 `brasilgiro.com`；UAT 可通过 `PREVIEW_HOST` 和 `PREVIEW_DOMAIN` 显式配置单个预览 Host。`HOST` / `PORT` 控制监听地址。现有 Compose 的 `NUXT_API_BASE` / `NUXT_PREVIEW_HOST` / `NUXT_PREVIEW_DOMAIN` / `NITRO_HOST` / `NITRO_PORT` 作为兼容别名继续生效，生产无需重写环境文件。
 
 Jenkinsfile 测试后构建镜像并推送 Harbor，按 Git SHA 部署 UAT。共享网关保留 Host 和 HTTPS 协议信息，新域名只需添加配置并经过校验后 reload，无需增加前台容器。
 
@@ -20,3 +23,9 @@ Jenkinsfile 测试后构建镜像并推送 Harbor，按 Git SHA 部署 UAT。共
 站点设置支持首页统计 JS（纯 JS 或 script 片段），仅首页首次挂载执行；广告位支持首页顶部/底部和文章顶部/底部，按站点隔离，可配置图片及链接或可信运营代码。脚本只在公开前台执行，后台表单不预执行代码。
 
 Umami SDK 根据后端公开配置自动加载，按当前站点域名过滤、排除后台 iframe 并遵守 Do Not Track。站点间不共享统计 ID。开发模式关闭服务端内容缓存，生产 60 秒 TTL 保持不变。
+
+`src/main.ts` 创建共享 Nest 应用，安全响应头在域名专属中间件前注册；`src/content.service.ts` 管理域名解析、API 和有界缓存。`src/web.module.ts` 处理汽车站与通用站。专属模板位于 `views/central`、`views/jogos`，资源位于 `public` 对应命名空间。公共健康检查 `/healthz`，内容兼容接口 `/api/content`。
+
+汽车首页参考 PCauto 2026-11-30 快照，资源来源见 `public/images/sources.json`，设计报告见 `reports/design-plan-2026-11-30-221500.md`。`scripts/prepare-reference-assets.py` 为离线维护工具，依赖 BeautifulSoup/Pillow；生产运行只依赖 npm 包。图像已压缩为 WebP。
+
+`npm test` 先编译，再运行缓存与 HTTP 集成测试，包括无 JS HTML、全部首页内链、图片、搜索筛选、详情、跨域隔离、失效缓存、广告统计和站点专属模板。发布由 Jenkins 构建不可变 SHA 镜像并部署 UAT，生产只推广验证过的 PC 镜像，保留当前 API/admin 镜像。

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="<%= automotive ? 'pt-BR' : site.language %>">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title><%= title %></title>
+  <meta name="description" content="<%= description %>">
+  <meta name="theme-color" content="#ff6400">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="<%= automotive ? 'BrasilGiro' : site.name %>">
+  <meta property="og:title" content="<%= title %>">
+  <meta property="og:description" content="<%= description %>">
+  <meta property="og:type" content="<%= pathname.startsWith('/articles/') ? 'article' : 'website' %>">
+  <meta property="og:url" content="<%= canonical %>">
+  <% if (automotive) { %><meta property="og:image" content="https://<%= site.domain %>/images/feature-1.webp"><% } %>
+  <% if (q || category || brand || type || electric) { %><meta name="robots" content="noindex,follow"><% } %>
+  <link rel="canonical" href="<%= canonical %>">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/site.css?v=1">
+  <% if (automotive) { %><link rel="stylesheet" href="/css/event.css?v=1"><% } %>
+  <script src="/js/site.js?v=1" defer></script>
+  <script type="application/ld+json"><%- json({ '@context':'https://schema.org', '@type':'WebSite', name: automotive ? 'BrasilGiro' : site.name, url:'https://'+site.domain, inLanguage: automotive ? 'pt-BR' : site.language, potentialAction:{'@type':'SearchAction',target:'https://'+site.domain+'/buscar?q={search_term_string}','query-input':'required name=search_term_string'} }) %></script>
+</head>
+<body class="<%= automotive ? 'automotive' : 'publication' %>">
+<a class="skip-link" href="#conteudo">Ir para o conteúdo</a>

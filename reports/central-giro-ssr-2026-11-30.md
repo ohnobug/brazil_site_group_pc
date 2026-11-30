@@ -1,0 +1,15 @@
+# Central do Giro independent SSR
+
+User requested the MyAnimeList homepage layout in Brazilian Portuguese for centraldogiro.com. The latest instructions require complete independence from the reference site and explicitly approve shared NestJS SSR and cross-chat deployment coordination.
+
+Runtime files owned by this task: `src/central-giro.ts`, `src/generated/central-home.json`, `src/generated/central-copy.json`, `views/central/`, `public/css/central-giro.css`, `public/js/central-giro.js`, `public/images/anime-home/`, `tests/central-giro.test.mjs`.
+
+Integration: import `centralGiroMiddleware` and `ContentService` in root `src/main.ts`, then `app.use(centralGiroMiddleware(app.get(ContentService)))` after static assets/view-engine setup and before `app.init()`. The middleware selects only centraldogiro.com and compatible explicit dev/preview domain mappings. It preserves shared ContentService validation, domain caching, published articles, advertisements and analytics. It sets no-store and security headers itself. Other domains pass through immediately. Root owner remains responsible for integrating and publishing the shared image; this task does not change shared package, Docker, controller or entry files.
+
+Public output is entirely EJS HTML. Home design follows the reference's 1060px container, 740/320 columns, 34px blue navigation, small typography, seasonal/episode/trailer carousels and gray ranking lists. Central do Giro branding and editorial banner text replace reference service branding. Mobile uses a single column. Local search, catalogue, manga introductions, rankings, editorial pages, discussions, recommendations, saved list, policy/help pages, robots and sitemap are independent local routes. Original community identities and counts are not presented as local activity. List storage is namespaced localStorage with validated IDs, quota/error handling and explicit removal.
+
+All anime artwork is packaged locally. No runtime HTML, CSS, JS, JSON or links reference myanimelist.net. Trailer detail loads a YouTube nocookie iframe only after an explicit play click; the public homepage does not preload or contact YouTube. Operator-configured Umami remains on the project's own statistics service.
+
+Validation: root TypeScript check and build passed. `node --test tests/central-giro.test.mjs`: 5/5 passed, including full Portuguese SSR, source-site disconnection, crawling all homepage internal links/local assets, escaped server search and empty states, independent detail/trailer/list/published pages, canonical/schema/sitemap, 404 and other-domain passthrough. No browser screenshot comparison was completed: in-app browser timed out; native browser was minimized and could not be activated through available CUA methods. Do not claim screenshot-level or exact pixel validation.
+
+Deployment: pending shared integration and production verification. Only the PC image should change; preserve live API/admin images. Final checks must include centraldogiro.com and the other two specialized site templates.

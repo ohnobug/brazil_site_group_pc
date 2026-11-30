@@ -1,0 +1,30 @@
+import 'reflect-metadata';
+import { NestFactory } from '@nestjs/core';
+import type { NestExpressApplication } from '@nestjs/platform-express';
+import { join } from 'node:path';
+import { AppModule } from './web.module';
+import { registerJogosRadar } from './jogos-radar';
+import { centralGiroMiddleware } from './central-giro';
+import { ContentService } from './content.service';
+
+export async function createApp() {
+  const app = await NestFactory.create<NestExpressApplication>(AppModule, { logger: ['error', 'warn'] });
+  app.disable('x-powered-by');
+  app.useStaticAssets(join(process.cwd(), 'public'), { maxAge: '1h', index: false });
+  app.setBaseViewsDir(join(process.cwd(), 'views'));
+  app.setViewEngine('ejs');
+  app.use((_req: unknown, res: { setHeader: (key: string, value: string) => void }, next: () => void) => {
+    res.setHeader('X-Content-Type-Options', 'nosniff');
+    res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+    res.setHeader('Cache-Control', 'no-store');
+    next();
+  });
+  registerJogosRadar(app);
+  app.use(centralGiroMiddleware(app.get(ContentService)));
+  await app.init();
+  return app;
+}
+
+if (require.main === module) {
+  createApp().then(app => app.listen(Number(process.env.PORT || process.env.NITRO_PORT || 3000), process.env.HOST || process.env.NITRO_HOST || '127.0.0.1'));
+}

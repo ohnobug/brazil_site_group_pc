@@ -1,1 +1,9 @@
-{ "extends": "./.nuxt/tsconfig.json" }
+{
+  "compilerOptions": {
+    "target": "ES2022", "module": "CommonJS", "moduleResolution": "Node",
+    "outDir": "dist", "rootDir": ".", "strict": true,
+    "experimentalDecorators": true, "emitDecoratorMetadata": true,
+    "esModuleInterop": true, "skipLibCheck": true, "resolveJsonModule": true
+  },
+  "include": ["src/**/*.ts", "shared/**/*.ts"]
+}

@@ -1,0 +1,7 @@
+<%- include('head') %><%- include('header') %>
+<main class="inner-main" id="conteudo"><p class="breadcrumbs"><a href="/">Início</a> / Catálogo</p><h1><%= query ? `Resultados para “${query}”` : author ? `Livros de ${author}` : 'Encontre sua próxima história' %></h1>
+<nav class="category-filters" aria-label="Filtrar por categoria"><a href="/catalogo" class="<%= !category ? 'active' : '' %>">Todos os livros</a><% for (const name of categories) { %><a href="/catalogo?categoria=<%= slug(name) %>" class="<%= category === slug(name) ? 'active' : '' %>"><%= name %></a><% } %></nav>
+<p class="result-count"><%= results.length %> <%= results.length === 1 ? 'livro encontrado' : 'livros encontrados' %></p>
+<% if (!results.length) { %><div class="empty-state"><h2>Nenhum livro encontrado</h2><p>Tente outro título, autor ou categoria.</p><a href="/catalogo">Explorar todos os livros →</a></div><% } %>
+<div class="catalog-grid"><% for (const book of results) { %><article class="catalog-book"><a href="/livros/<%= book.id %>" class="catalog-cover"><% if (book.cover) { %><img src="<%= book.cover %>" alt="Capa original de <%= book.title %>" loading="lazy" width="90" height="120"><% } %></a><div><span class="book-category"><%= book.category %></span><h2><a href="/livros/<%= book.id %>"><%= book.title %></a></h2><p class="book-author"><%= book.author %></p><p class="book-summary"><%= book.summary %></p></div></article><% } %></div>
+</main><%- include('footer') %>

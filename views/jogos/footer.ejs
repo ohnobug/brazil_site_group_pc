@@ -1,0 +1,5 @@
+<footer class="radar-footer"><div><nav aria-label="Rodapé"><a href="<%= literary ? '/sobre' : '/' %>">Sobre <%= data.site.name %></a><% if (literary) { %><a href="/catalogo">Catálogo</a><a href="/autores">Área do autor</a><a href="/privacidade">Privacidade</a><% } %></nav><p>© <%= year %> <%= data.site.name %> · <%= data.site.domain %></p><% if (literary) { %><p>Histórias para descobrir. Novos mundos para explorar.</p><% } %></div></footer>
+<% if (data.site.umami) { %><div id="site-tracker" hidden data-id="<%= data.site.umami.websiteId %>" data-domain="<%= data.site.umami.domain %>" data-script="<%= data.site.umami.scriptUrl %>"></div><% } %>
+<% if (typeof article === 'undefined' && canonical === `https://${data.site.domain}/` && data.site.analyticsCode) { %><div id="operator-analytics" hidden><%- data.site.analyticsCode.trimStart().startsWith('<') ? data.site.analyticsCode : '<script>'+data.site.analyticsCode.replace(/<\/script/gi, '<\\/script')+'</script>' %></div><% } %>
+<script src="/jogos/site.js?v=1" defer></script>
+</body></html>

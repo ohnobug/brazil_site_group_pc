@@ -1,0 +1,17 @@
+<aside class="sidebar" id="site-nav"><nav aria-label="Navegação principal">
+<a class="nav-item <%= active === 'Início' ? 'active' : '' %>" href="/"><span class="nav-icon">⌂</span><span>Início</span></a>
+<div class="nav-group"><span class="nav-label">ESCOLHER</span>
+<a class="nav-item <%= active === 'Carros' ? 'active' : '' %>" href="/carros"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 9 2-5h12l2 5M3 9h18v9H3zM6 18v3m12-3v3M6 13h2m8 0h2"/></svg><span>Carros</span></a>
+<a class="nav-item" href="/carros?eletrico=1"><span class="nav-icon">ϟ</span><span>Elétricos</span></a>
+<a class="nav-item <%= active === 'Notícias' ? 'active' : '' %>" href="/noticias"><span class="nav-icon">▤</span><span>Notícias</span></a>
+<a class="nav-item <%= active === 'Vídeos' ? 'active' : '' %>" href="/videos"><span class="nav-icon">▷</span><span>Vídeos</span></a></div>
+<div class="nav-group"><span class="nav-label">EXPLORAR</span>
+<a class="nav-item" href="/noticias?categoria=Avalia%C3%A7%C3%B5es"><span class="nav-icon">◈</span><span>Avaliações</span></a>
+<a class="nav-item <%= active === 'Fotos' ? 'active' : '' %>" href="/fotos"><span class="nav-icon">▧</span><span>Fotos</span></a>
+<a class="nav-item" href="/noticias?categoria=Lan%C3%A7amentos"><span class="nav-icon">↗</span><span>Lançamentos</span></a></div>
+<div class="nav-group"><span class="nav-label">SEU CARRO</span>
+<a class="nav-item" href="/carros?tipo=SUV"><span class="nav-icon">▱</span><span>SUVs</span></a>
+<a class="nav-item" href="/carros?tipo=Sed%C3%A3"><span class="nav-icon">▰</span><span>Sedãs</span></a>
+<a class="nav-item" href="/noticias?categoria=Tecnologia"><span class="nav-icon">⌘</span><span>Tecnologia</span></a></div>
+<a class="nav-item nav-about" href="/sobre"><span class="nav-icon">ⓘ</span><span>BrasilGiro</span></a>
+</nav></aside>
