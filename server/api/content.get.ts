@@ -1,7 +1,7 @@
 import type { PublicContent } from '../../shared/types/content';
 import { createDomainCache } from '../utils/domain-cache.mjs';
 
-const read = createDomainCache();
+const read = createDomainCache({ ttl: import.meta.dev ? 0 : 60_000 });
 export default defineEventHandler(async event => {
   const config = useRuntimeConfig(event);
   const raw = (getHeader(event, 'host') || '').toLowerCase();
