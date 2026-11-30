@@ -21,6 +21,10 @@
 
 ## 验证
 
-回归测试在旧模板上失败；修复后通过。本地 typecheck 和完整 npm test 通过，27 项测试、0 失败。npm test 同时完成 TypeScript build。Jenkins 和公网部署结果将在完成后追加。
+回归测试在旧模板上失败；修复后通过。本地与 Jenkins typecheck 和完整 npm test 通过，27 项测试、0 失败。npm test 同时完成 TypeScript build。Jenkins PC #9、production #12 成功，生产部署测试 14 项通过。
+
+生产代码 `5f5bd8d666444d8e669339b98ac056bd5e257817`，镜像摘要 `sha256:c00c8b6b3a3edfad75570afe793fa90a2c65fb19e1afaa77103daac29fbf2896`。UAT 和公网均确认：广告骨架及空原站广告组件为 0，替代卡片 2 张，72 个不同图片文件 HTTP 200、MIME 类型正确且能实际解码，3 个卡片相关链接均可访问。其余 7 站首页 SHA-256 与发布前完全一致。数据见 `reports/rota/placeholders-production.json`。
+
+生产只更新 PC，API/admin 镜像保持原值。备份 `20261130T111234233872Z.sql.gz`，容器健康、Nginx 校验/reload 和公网 TLS 检查通过。
 
 本轮未取得浏览器截图，不把 DOM 和资源验证表述为逐像素视觉验收。
