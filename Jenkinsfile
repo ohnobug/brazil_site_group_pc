@@ -33,4 +33,3 @@ python3 deploy/release.py "$SERVICE" "$REGISTRY/$PROJECT/brazil-site-group-$SERV
     }
   }
 }
-
