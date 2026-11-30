@@ -3,5 +3,6 @@
 <p class="rota-results" role="status"><%= items.length %> resultado<%= items.length===1?'':'s' %><% if (q) { %> para “<%= q %>”<% } %></p>
 <% } %>
 <% paragraphs.forEach(p=> { %><p class="rota-prose"><%= p %></p><% }) %>
+<% if (resource) { %><p class="rota-prose"><a class="rota-button" href="<%= resource.source %>" target="_blank" rel="noopener noreferrer">Abrir material na fonte <span aria-hidden="true">↗</span></a></p><% } %>
 <% if (!items.length) { %><p>Nenhum resultado encontrado. Tente outro termo ou <a href="/">volte à página inicial</a>.</p><% } %>
 <div class="rota-grid"><% items.forEach(item=> { %><article><a href="<%= item.path %>"><% if (item.image) { %><img src="<%= item.image %>" alt="" loading="lazy" width="400" height="240"><% } %><span class="rota-kicker"><%= item.published?'Rota dos Jogos':item.category.replaceAll('-',' ') %></span><h2><%= item.title %></h2></a></article><% }) %></div>

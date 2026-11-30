@@ -55,7 +55,7 @@ export function rotaJogosMiddleware(content: {domain:(host:string)=>string; read
         items=all.filter(a=>['minhas-financas','onde-investir','conteudos'].includes(a.category));
       } else if (path !== '/') {page='error';heading='Página não encontrada';res.status(404);}
       const description = article?.summary || (editorial ? 'Chamada editorial de referência: '+editorial.title : 'Notícias, economia, mercados e finanças no Rota dos Jogos.');
-      return res.render('rota/layout', {data,reference,page,heading,items,paragraphs,article,editorial,q,
+      return res.render('rota/layout', {data,reference,page,heading,items,paragraphs,article,editorial,resource,q,
         title:page==='home'?'Rota dos Jogos — Informação, economia e mercados':heading+' | Rota dos Jogos',
         description,canonical:'https://'+DOMAIN+path,isHome:page==='home',noindex:page==='search'||page==='error',
         json:(value:unknown)=>JSON.stringify(value).replace(/</g,'\\u003c')});

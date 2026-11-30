@@ -96,11 +96,13 @@ for part in parts.values():
                 categories.setdefault(dest, {'path':dest, 'title':text, 'slug':path.strip('/').split('/')[0]})
         else:
             dest = '/conteudos/' + (path.strip('/').split('/')[-1] or parsed.hostname or 'guias')
-            if parsed.hostname and 'youtube' in parsed.hostname:
-                dest='/videos'; categories.setdefault(dest, {'path':dest,'title':'Vídeos e podcasts','slug':'videos'})
-            else: pages.setdefault(dest, {'path':dest,'title':text})
+            if parsed.hostname and ('youtube' in parsed.hostname or parsed.hostname=='youtu.be'):
+                dest=href
+                a['target']='_blank'
+                a['rel']='noopener noreferrer'
+            else: pages.setdefault(dest, {'path':dest,'title':text,'source':href})
         a['href'] = dest
-        for k in ['target','onclick']: a.attrs.pop(k,None)
+        a.attrs.pop('onclick',None)
         if a.get('aria-label') == 'Fazer login': a['aria-label']='Sobre o portal'
         if text == 'Fazer login':
             span = a.find('span',class_='font-semibold')

@@ -733,11 +733,6 @@
       "slug": "perfil"
     },
     {
-      "path": "/videos",
-      "title": "Vídeos e podcasts",
-      "slug": "videos"
-    },
-    {
       "path": "/conteudos/canais-especiais",
       "title": "Canais especiais",
       "slug": "conteudos"
@@ -836,55 +831,68 @@
   "pages": [
     {
       "path": "/conteudos/planilha-gratis",
-      "title": "Planilha Grátis"
+      "title": "Planilha Grátis",
+      "source": "https://lps.infomoney.com.br/planilha-gratis/"
     },
     {
       "path": "/conteudos/curso-gratuito-ia-inscricao",
-      "title": "CURSO DE IA GRÁTIS"
+      "title": "CURSO DE IA GRÁTIS",
+      "source": "https://lps.infomoney.com.br/curso-gratuito-ia-inscricao/?utm_source=infomoney&utm_medium=contesp&utm_campaign=hot-topic&utm_term=hiperlink&utm_content=home"
     },
     {
       "path": "/conteudos/guia-tesouro-direto-inscricao",
-      "title": "Ebook O Mapa do Tesouro"
+      "title": "Ebook O Mapa do Tesouro",
+      "source": "https://lps.infomoney.com.br/guia-tesouro-direto-inscricao/?utm_source=infomoney&utm_medium=hot-topic&utm_campaign=tes&utm_term=hiperlink&utm_content=menu"
     },
     {
       "path": "/conteudos/ebook-de-milhas-aereas-inscricao",
-      "title": "Guia das milhas"
+      "title": "Guia das milhas",
+      "source": "https://lps.infomoney.com.br/ebook-de-milhas-aereas-inscricao?utm_source=infomoney&utm_medium=hot-topic&utm_campaign=ebm&utm_term=hiperlink&utm_content=home"
     },
     {
       "path": "/conteudos/infomoney-premium-inscricao",
-      "title": "Newsletter"
+      "title": "Newsletter",
+      "source": "https://lps.infomoney.com.br/infomoney-premium-inscricao/"
     },
     {
       "path": "/conteudos/20-prompts-de-ia-inscricao",
-      "title": "Saiba mais"
+      "title": "Saiba mais",
+      "source": "https://lps.infomoney.com.br/20-prompts-de-ia-inscricao/?utm_source=infomoney&utm_medium=promo&utm_campaign=pia-poup&utm_term=hiperlink&utm_content=home"
     },
     {
       "path": "/conteudos/simulador-pgbl",
-      "title": "Descubra quanto você pode economizar no IR 2027"
+      "title": "Descubra quanto você pode economizar no IR 2027",
+      "source": "https://lps.infomoney.com.br/simulador-pgbl/?utm_source=infomoney&utm_medium=contesp&utm_campaign=pgbl&utm_term=hiperlink&utm_content=home"
     },
     {
       "path": "/conteudos/planilha-viver-renda-fiis-inscricao",
-      "title": "Viver de Renda com FIIs"
+      "title": "Viver de Renda com FIIs",
+      "source": "https://lps.infomoney.com.br/planilha-viver-renda-fiis-inscricao/?utm_source=infomoneyu0026utm_medium=promou0026utm_campaign=pfiu0026utm_term=hiperlinku0026utm_content=home"
     },
     {
       "path": "/conteudos/0029VaHC3PWJpe8XVqUquy1f",
-      "title": "WhatsApp"
+      "title": "WhatsApp",
+      "source": "https://whatsapp.com/channel/0029VaHC3PWJpe8XVqUquy1f"
     },
     {
       "path": "/conteudos/infomoney",
-      "title": "Saiba mais"
+      "title": "Saiba mais",
+      "source": "https://www.instagram.com/infomoney/"
     },
     {
       "path": "/conteudos/InfoMoney",
-      "title": "Saiba mais"
+      "title": "Saiba mais",
+      "source": "https://www.facebook.com/InfoMoney"
     },
     {
       "path": "/conteudos/infomoney_noticias",
-      "title": "Saiba mais"
+      "title": "Saiba mais",
+      "source": "https://t.me/infomoney_noticias"
     },
     {
       "path": "/conteudos/@infomoney",
-      "title": "Saiba mais"
+      "title": "Saiba mais",
+      "source": "https://www.tiktok.com/@infomoney"
     }
   ]
 }
