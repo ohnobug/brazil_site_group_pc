@@ -1,0 +1,1358 @@
+{
+  "base": "https://46.250.237.49",
+  "home": {
+    "status": 200,
+    "bytes": 212138,
+    "sha256": "52a90742930de58adae459b9fd4ae201eafd4fb4f5ea7510ba9e807cc9e7b59f",
+    "stories": 10
+  },
+  "checks": {
+    "search": 200,
+    "empty": 200,
+    "category": 200,
+    "about": 200,
+    "robots": 200,
+    "sitemap": 200,
+    "notFound": 404
+  },
+  "resources": [
+    {
+      "path": "/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 212138
+    },
+    {
+      "path": "/advisor",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91362
+    },
+    {
+      "path": "/autor/daniel-carraretto",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91450
+    },
+    {
+      "path": "/autor/filipe-callil",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91426
+    },
+    {
+      "path": "/autor/marcio-apolinario",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91458
+    },
+    {
+      "path": "/blog/daniel-carraretto",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91432
+    },
+    {
+      "path": "/blog/marcio-apolinario",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91440
+    },
+    {
+      "path": "/blog/terapia-de-ideias",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91432
+    },
+    {
+      "path": "/brasil",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91356
+    },
+    {
+      "path": "/business",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 74083
+    },
+    {
+      "path": "/business/academias-smartfit-maquinas-mulheres",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72561
+    },
+    {
+      "path": "/business/chuvas-reduzem-temor-com-el-nino-e-animam-produtores-de-soja-em-mato-grosso",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72701
+    },
+    {
+      "path": "/business/como-crise-no-paraguai-testa-aposta-centenas-de-empresas-brasileiras",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72672
+    },
+    {
+      "path": "/business/global",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 74089
+    },
+    {
+      "path": "/business/global/apos-anos-de-bombardeios-russos-maior-siderurgica-da-ucrania-agora-e-alvo-de-tarifas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72853
+    },
+    {
+      "path": "/business/global/morre-dan-carney-cofundador-da-pizza-hut-que-transformou-a-rede-em-fenomeno-global",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72807
+    },
+    {
+      "path": "/business/global/placa-por-placa-russia-apaga-a-memoria-dos-horrores-do-gulag",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72573
+    },
+    {
+      "path": "/business/homem-do-dialogo-trabuco-e-elogiado-por-representantes-da-economia-real",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72722
+    },
+    {
+      "path": "/business/openai-acusa-apple-de-pressionar-fornecedores-para-barrar-seus-dispositivos",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72693
+    },
+    {
+      "path": "/business/startups-ex-google-criam-veiculo-para-investir-em-startups-no-brasil-e-portugal",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72673
+    },
+    {
+      "path": "/carreira",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91368
+    },
+    {
+      "path": "/colunistas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 71820
+    },
+    {
+      "path": "/colunistas/daniel-carraretto/trabuco-na-fazenda-um-bom-guia-para-subir-a-montanha-mais-alta-e-perigosa-ja-vista",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72446
+    },
+    {
+      "path": "/colunistas/marcio-apolinario/doze-anos-de-espera-167-milhoes-de-impacto-e-trabuco-no-meio-do-fogo",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72348
+    },
+    {
+      "path": "/colunistas/terapia-de-ideias/privacy-a-plataforma-que-ficou-famosa-pelo-18-agora-quer-cuidar-do-seu-dinheiro",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72633
+    },
+    {
+      "path": "/consumo",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91362
+    },
+    {
+      "path": "/conteudos",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91378
+    },
+    {
+      "path": "/conteudos/0029VaHC3PWJpe8XVqUquy1f",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 76934
+    },
+    {
+      "path": "/conteudos/20-prompts-de-ia-inscricao",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 77061
+    },
+    {
+      "path": "/conteudos/canais-especiais",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91436
+    },
+    {
+      "path": "/conteudos/canais-especiais/carro-por-assinatura",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91494
+    },
+    {
+      "path": "/conteudos/curso-gratuito-ia-inscricao",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 77103
+    },
+    {
+      "path": "/conteudos/cursos",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91376
+    },
+    {
+      "path": "/conteudos/ebook-de-milhas-aereas-inscricao",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 77097
+    },
+    {
+      "path": "/conteudos/ebooks",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91376
+    },
+    {
+      "path": "/conteudos/guia-tesouro-direto-inscricao",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 77121
+    },
+    {
+      "path": "/conteudos/infomoney-premium-inscricao",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 76952
+    },
+    {
+      "path": "/conteudos/planilha-gratis",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 76940
+    },
+    {
+      "path": "/conteudos/planilha-viver-renda-fiis-inscricao",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 77135
+    },
+    {
+      "path": "/conteudos/planilhas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91394
+    },
+    {
+      "path": "/conteudos/planilhas/calculadora-dividendos",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91504
+    },
+    {
+      "path": "/conteudos/planilhas/calculadora-renda-fixa",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91504
+    },
+    {
+      "path": "/conteudos/planilhas/controle-financeiro-pessoal",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91618
+    },
+    {
+      "path": "/conteudos/relatorios",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91404
+    },
+    {
+      "path": "/conteudos/simulador-pgbl",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 77175
+    },
+    {
+      "path": "/cotacoes/b3/bdr",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91366
+    },
+    {
+      "path": "/cotacoes/b3/etf",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91366
+    },
+    {
+      "path": "/cotacoes/b3/fii",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91366
+    },
+    {
+      "path": "/cotacoes/b3/indice/ibovespa",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91406
+    },
+    {
+      "path": "/cotacoes/cripto",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91378
+    },
+    {
+      "path": "/cotacoes/empresas-b3",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91404
+    },
+    {
+      "path": "/cotacoes/nasdaq",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91374
+    },
+    {
+      "path": "/cotacoes/nyse",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91362
+    },
+    {
+      "path": "/economia",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 71624
+    },
+    {
+      "path": "/economia/choques-de-precos-em-serie-devem-levar-inflacao-a-pico-em-quatro-anos",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72660
+    },
+    {
+      "path": "/economia/trabuco-diz-que-enfrentar-juro-alto-e-central-para-reduzir-o-custo-brasil",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72504
+    },
+    {
+      "path": "/esportes",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91368
+    },
+    {
+      "path": "/ferramentas/altas-e-baixas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91428
+    },
+    {
+      "path": "/ferramentas/cambio",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91416
+    },
+    {
+      "path": "/ferramentas/carteira-de-acompanhamento",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91500
+    },
+    {
+      "path": "/ferramentas/comparador-de-fundos",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91456
+    },
+    {
+      "path": "/ferramentas/comparador-renda-fixa",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91482
+    },
+    {
+      "path": "/ferramentas/inflacao",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91460
+    },
+    {
+      "path": "/ferramentas/juros-futuros-di",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91428
+    },
+    {
+      "path": "/ferramentas/simulador-xp",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91472
+    },
+    {
+      "path": "/guias",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91350
+    },
+    {
+      "path": "/js/site.js?v=1",
+      "status": 200,
+      "type": "text/javascript; charset=utf-8",
+      "bytes": 4293
+    },
+    {
+      "path": "/mercados",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 74904
+    },
+    {
+      "path": "/mercados/axia-axia3-vende-fatia-minoritaria-na-isa-energia-isae3-e-levanta-r-21-bi",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72727
+    },
+    {
+      "path": "/mercados/bbas3-itub4-petr4-vale3-recuperacao-vista-ou-risco-de-novas-quedas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72739
+    },
+    {
+      "path": "/mercados/caged-focus-divida-publica-agenda-30112026",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72546
+    },
+    {
+      "path": "/mercados/calendario-economico-da-semana-pib-no-brasil-e-emprego-nos-eua-sao-destaques",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72485
+    },
+    {
+      "path": "/mercados/dow-jones-futuro-sobe-no-inicio-de-semana-marcada-por-dados-de-emprego-nos-eua",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72734
+    },
+    {
+      "path": "/mercados/embraer-embj3-reage-apos-ameaca-de-tarifa-dos-eua-acao-pode-subir-mais-33",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72744
+    },
+    {
+      "path": "/mercados/glp-1-xp-atualiza-projecoes-para-farmacias-com-chegada-de-alternativas-mais-baratas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72813
+    },
+    {
+      "path": "/mercados/gpa-pcar3-negocia-acordo-tributario-com-a-receita-federal-e-a-pgfn",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72618
+    },
+    {
+      "path": "/mercados/mercados-day-trade-hoje-analistas-30112026",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72658
+    },
+    {
+      "path": "/mercados/mini-indice-hoje-futuro-ibovespa-winz26-30112026",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72557
+    },
+    {
+      "path": "/mercados/minidolar-hoje-futuro-do-dolar-wdof27-30112026",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72639
+    },
+    {
+      "path": "/mercados/o-que-mbrf-e-jbs-sinalizam-para-o-natal-e-como-isso-pode-afetar-as-acoes",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72652
+    },
+    {
+      "path": "/minhas-financas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 73536
+    },
+    {
+      "path": "/minhas-financas/deixou-de-pagar-tres-ou-mais-faturas-do-cartao-nos-ultimos-meses-veja-mudancas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72794
+    },
+    {
+      "path": "/minhas-financas/frota-e-gracyanne-justica-pode-bloquear-salarios-e-caches-por-dividas-entenda",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72823
+    },
+    {
+      "path": "/minhas-financas/pgbl-beneficios-alem-imposto-de-renda",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72671
+    },
+    {
+      "path": "/minhas-financas/plano-de-saude-pode-recusar-idosos-veja-o-que-diz-a-lei-e-como-reclamar",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72693
+    },
+    {
+      "path": "/minhas-financas/quais-operadoras-ainda-vendem-planos-de-saude-individuais-veja-lista",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72660
+    },
+    {
+      "path": "/minhas-financas/quem-vai-cuidar-do-seu-dinheiro-se-voce-perder-a-autonomia-na-velhice",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72735
+    },
+    {
+      "path": "/minhas-financas/seguro-de-vida-cobre-cancer-de-prostata-veja-quando-ele-paga-indenizacao",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72728
+    },
+    {
+      "path": "/mundo",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72880
+    },
+    {
+      "path": "/mundo/china-afirma-que-reunificacao-nao-pode-ser-impedida-apos-eleicoes-em-taiwan",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72785
+    },
+    {
+      "path": "/mundo/espanha-eleicoes-direita-conquista-maioria-no-pais-e-encerra-era-sanchez",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72552
+    },
+    {
+      "path": "/mundo/eua-pressionaram-venezuela-e-iraque-a-considerarem-saida-da-opep-dizem-fontes",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72719
+    },
+    {
+      "path": "/mundo/reino-unido-departamento-de-trabalho-e-pensoes-confirma-ciberataque-a-sistemas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72730
+    },
+    {
+      "path": "/mundo/trump-sobre-derrota-de-sanchez-nas-eleicoes-da-espanha-isso-e-uma-otima-noticia",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72461
+    },
+    {
+      "path": "/mundo/zelensky-diz-que-ucrania-esta-pronta-para-cessar-fogo-nas-linhas-atuais-da-guerra",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72763
+    },
+    {
+      "path": "/newsletters",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91386
+    },
+    {
+      "path": "/onde-investir",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 73929
+    },
+    {
+      "path": "/onde-investir/armor-dolar-piso-r-540-trabuco-negociador-e-socialista",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72530
+    },
+    {
+      "path": "/onde-investir/bolsa-juros-e-dolar-sob-efeito-trabuco-veja-o-que-fazer-com-o-dinheiro-agora",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72568
+    },
+    {
+      "path": "/onde-investir/cotas-de-fiis-descontadas-por-que-o-momento-pode-ser-de-oportunidade",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72652
+    },
+    {
+      "path": "/onde-investir/fii-vende-imovel-locado-ao-banco-do-brasil-por-r-14-milhoes-veja-lucro",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72803
+    },
+    {
+      "path": "/onde-investir/onde-investir-2027-convidados-programacao",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72475
+    },
+    {
+      "path": "/onde-investir/onde-investir-2027-xp-jp-morgan-alocacao",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72584
+    },
+    {
+      "path": "/onde-investir/outliers-infomoney-industria-fundos-captacao-2026",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72659
+    },
+    {
+      "path": "/onde-investir/por-que-investir-no-exterior-deixou-de-ser-apenas-protecao-contra-riscos-do-brasil",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72806
+    },
+    {
+      "path": "/onde-investir/somos-terriveis-em-inovacao-ceo-do-ifood-defende-cultura-de-experimentacao",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72798
+    },
+    {
+      "path": "/perfil",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91356
+    },
+    {
+      "path": "/podcasts",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91364
+    },
+    {
+      "path": "/politica",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 74432
+    },
+    {
+      "path": "/politica/anistia-a-golpistas-e-inegociavel-diz-presidente-do-pt",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72534
+    },
+    {
+      "path": "/politica/apos-troca-na-fazenda-moretti-deve-ser-mantido-no-planejamento-dizem-aliados",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72729
+    },
+    {
+      "path": "/politica/bolsonaro-tem-melhora-e-intestino-volta-a-funcionar-espontaneamente-diz-boletim",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72745
+    },
+    {
+      "path": "/politica/lula-define-tripe-do-quarto-mandato-e-depois-de-trabuco-anunciara-camilo-e-alckmin",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72802
+    },
+    {
+      "path": "/politica/lula-diz-que-quer-elevar-taxa-de-investimento-do-pais-a-mais-de-20-do-pib",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72623
+    },
+    {
+      "path": "/politica/lula-pede-desculpas-a-fernando-henrique-cometi-uma-gafe-muito-ruim",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72539
+    },
+    {
+      "path": "/politica/padilha-sobre-seguir-no-ministerio-da-saude-quem-decide-e-o-presidente",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72718
+    },
+    {
+      "path": "/politica/por-que-a-esquerda-resiste-a-trabuco-na-fazenda-entenda-as-criticas-ao-banqueiro",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72764
+    },
+    {
+      "path": "/politica/trabuco-deve-evitar-embates-e-dialogar-diretamente-com-seus-criticos-diz-meirelles",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72786
+    },
+    {
+      "path": "/politica/valdemar-disse-que-bolsonaro-esta-ciente-e-deu-aval-para-encontro-com-lula",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72714
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 71644
+    },
+    {
+      "path": "/rota/assets/054efaec921ffc06fa.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 4412
+    },
+    {
+      "path": "/rota/assets/06f7d878f3c63f5f85.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 11202
+    },
+    {
+      "path": "/rota/assets/07fac0898340935106.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 11076
+    },
+    {
+      "path": "/rota/assets/0d61b03a050ca975d6.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 3545
+    },
+    {
+      "path": "/rota/assets/0f40bc96f1e39ea173.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 17611
+    },
+    {
+      "path": "/rota/assets/164d51bbd4e46ecd27.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 34083
+    },
+    {
+      "path": "/rota/assets/1729505c25ba4b12bd.woff2",
+      "status": 200,
+      "type": "font/woff2",
+      "bytes": 74856
+    },
+    {
+      "path": "/rota/assets/179d85849ded393f5f.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 6156
+    },
+    {
+      "path": "/rota/assets/25ad71d468ec7413c6.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 1719
+    },
+    {
+      "path": "/rota/assets/26fcad2f6726538130.jpeg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 7514
+    },
+    {
+      "path": "/rota/assets/290efea38cdd1fde1c.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 20604
+    },
+    {
+      "path": "/rota/assets/2a7747f02fde23f3ea.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 1922
+    },
+    {
+      "path": "/rota/assets/2c59629448090869e8.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 1243
+    },
+    {
+      "path": "/rota/assets/2d521338d6d4e55082.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 16211
+    },
+    {
+      "path": "/rota/assets/306ae5ac495c4cdd7b.jpeg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 9039
+    },
+    {
+      "path": "/rota/assets/362fc139c44751a104.jpeg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 3685
+    },
+    {
+      "path": "/rota/assets/36b65368243dec3cf0.woff2",
+      "status": 200,
+      "type": "font/woff2",
+      "bytes": 79876
+    },
+    {
+      "path": "/rota/assets/3ca504ca6d9def6ad1.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 4188
+    },
+    {
+      "path": "/rota/assets/3d297b60e86c57973a.woff2",
+      "status": 200,
+      "type": "font/woff2",
+      "bytes": 73396
+    },
+    {
+      "path": "/rota/assets/40a67d8b4ce3cc4cce.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 18707
+    },
+    {
+      "path": "/rota/assets/42e3209677ef34d7a0.avif",
+      "status": 200,
+      "type": "image/avif",
+      "bytes": 50552
+    },
+    {
+      "path": "/rota/assets/438fbeeb77e3512d6c.jpeg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 6349
+    },
+    {
+      "path": "/rota/assets/45a531b4a8a57f3685.woff2",
+      "status": 200,
+      "type": "font/woff2",
+      "bytes": 79940
+    },
+    {
+      "path": "/rota/assets/4a9800c8bce1eb363e.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 12061
+    },
+    {
+      "path": "/rota/assets/4bf829066836fbd595.jpeg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 16186
+    },
+    {
+      "path": "/rota/assets/50f8885000981907cd.jpeg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 3914
+    },
+    {
+      "path": "/rota/assets/556291b4bb093252f8.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 5623
+    },
+    {
+      "path": "/rota/assets/57df0a396ab4121034.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 4890
+    },
+    {
+      "path": "/rota/assets/5a2bec72e360fcda6d.woff2",
+      "status": 200,
+      "type": "font/woff2",
+      "bytes": 78016
+    },
+    {
+      "path": "/rota/assets/5db218ffebe955b997.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 7245
+    },
+    {
+      "path": "/rota/assets/603f77257f332ccddd.jpeg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 1481
+    },
+    {
+      "path": "/rota/assets/60d9b139a7b28ea3d9.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 5053
+    },
+    {
+      "path": "/rota/assets/626f58903ad17b6831.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 5347
+    },
+    {
+      "path": "/rota/assets/63cd16451dc51333ae.woff2",
+      "status": 200,
+      "type": "font/woff2",
+      "bytes": 79992
+    },
+    {
+      "path": "/rota/assets/6413d62582de98175a.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 5432
+    },
+    {
+      "path": "/rota/assets/702d31f1176bd94cfc.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 48540
+    },
+    {
+      "path": "/rota/assets/732414e2a786cb0446.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 5367
+    },
+    {
+      "path": "/rota/assets/75dab3dde48b4e9484.jpeg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 2045
+    },
+    {
+      "path": "/rota/assets/7d7c923cd28878bb28.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 9883
+    },
+    {
+      "path": "/rota/assets/7e8729dd3d2eb61687.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 14956
+    },
+    {
+      "path": "/rota/assets/808b58d7a32034800c.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 13243
+    },
+    {
+      "path": "/rota/assets/8a6383d7e17099d132.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 6077
+    },
+    {
+      "path": "/rota/assets/8bd1ef1a7bb359302f.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 17162
+    },
+    {
+      "path": "/rota/assets/8d56dacb8986977962.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 4613
+    },
+    {
+      "path": "/rota/assets/8ef14348e06d8d3bb8.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 8511
+    },
+    {
+      "path": "/rota/assets/8f9ef6bcb3c01953c1.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 6208
+    },
+    {
+      "path": "/rota/assets/93379540002749ab33.woff2",
+      "status": 200,
+      "type": "font/woff2",
+      "bytes": 46704
+    },
+    {
+      "path": "/rota/assets/9b4feee510c0174dd2.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 3872
+    },
+    {
+      "path": "/rota/assets/9e38ecdfbf0adbef18.jpeg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 5144
+    },
+    {
+      "path": "/rota/assets/9e7560ef9581086c08.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 19922
+    },
+    {
+      "path": "/rota/assets/9fa68feea625ddd99f.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 4891
+    },
+    {
+      "path": "/rota/assets/a03498089f9a72a55a.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 7437
+    },
+    {
+      "path": "/rota/assets/a56380d0070afa384b.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 18882
+    },
+    {
+      "path": "/rota/assets/a5c5187e091673be7d.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 15947
+    },
+    {
+      "path": "/rota/assets/a74753b93fc32db5c5.woff2",
+      "status": 200,
+      "type": "font/woff2",
+      "bytes": 80312
+    },
+    {
+      "path": "/rota/assets/a7dc237dd6ad737ad2.jpeg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 1819
+    },
+    {
+      "path": "/rota/assets/ae54ace803803e8553.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 23588
+    },
+    {
+      "path": "/rota/assets/af25b0506f490efe8c.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 14187
+    },
+    {
+      "path": "/rota/assets/b9aa2d565da9315d0b.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 10723
+    },
+    {
+      "path": "/rota/assets/ba274a61a3e60ce651.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 3348
+    },
+    {
+      "path": "/rota/assets/bb44f330075bf428a8.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 4339
+    },
+    {
+      "path": "/rota/assets/bf2a4c4ebff737ed5d.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 7604
+    },
+    {
+      "path": "/rota/assets/c9496a0734b74efd2b.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 7417
+    },
+    {
+      "path": "/rota/assets/cbdb8c2de985a289c1.woff2",
+      "status": 200,
+      "type": "font/woff2",
+      "bytes": 80748
+    },
+    {
+      "path": "/rota/assets/ce38925c63aa07324e.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 4738
+    },
+    {
+      "path": "/rota/assets/cf092d06255b9b02ef.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 7042
+    },
+    {
+      "path": "/rota/assets/d9cd58772824e07c54.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 1866
+    },
+    {
+      "path": "/rota/assets/ddd958f37e8bd38c49.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 9912
+    },
+    {
+      "path": "/rota/assets/e164bfffa0312d0458.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 6335
+    },
+    {
+      "path": "/rota/assets/e1fd24379970da7800.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 16571
+    },
+    {
+      "path": "/rota/assets/e24723c7ffbc4b48c5.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 4540
+    },
+    {
+      "path": "/rota/assets/e4b7c1e872284585d3.jpeg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 6201
+    },
+    {
+      "path": "/rota/assets/ec46da55facbf17c4c.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 36267
+    },
+    {
+      "path": "/rota/assets/ec55aed21470eeec49.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 7222
+    },
+    {
+      "path": "/rota/assets/edfeeeb11baa9d019a.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 15699
+    },
+    {
+      "path": "/rota/assets/f3503170febc16adf4.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 15436
+    },
+    {
+      "path": "/rota/assets/f3b5e4c05467aefc30.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 7043
+    },
+    {
+      "path": "/rota/assets/f3d1eaad5d0b2340e8.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 7524
+    },
+    {
+      "path": "/rota/assets/f5f75149827a895b37.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 4819
+    },
+    {
+      "path": "/rota/assets/fc9c3cfcdb9546252f.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 10442
+    },
+    {
+      "path": "/rota/assets/fcf98ab69e21af8dad.jpeg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 8945
+    },
+    {
+      "path": "/rota/assets/fe32e1253b0accbc37.woff2",
+      "status": 200,
+      "type": "font/woff2",
+      "bytes": 76936
+    },
+    {
+      "path": "/rota/favicon.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 278
+    },
+    {
+      "path": "/rota/reference.css?v=1",
+      "status": 200,
+      "type": "text/css; charset=utf-8",
+      "bytes": 284911
+    },
+    {
+      "path": "/rota/site.css?v=1",
+      "status": 200,
+      "type": "text/css; charset=utf-8",
+      "bytes": 5752
+    },
+    {
+      "path": "/rota/site.js?v=1",
+      "status": 200,
+      "type": "text/javascript; charset=utf-8",
+      "bytes": 2463
+    },
+    {
+      "path": "/saude",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91354
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 71687
+    },
+    {
+      "path": "/tudo-sobre/furlacast",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91396
+    },
+    {
+      "path": "/tudo-sobre/seguros",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91384
+    },
+    {
+      "path": "/tudo-sobre/trader",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91378
+    },
+    {
+      "path": "/ultimas-noticias",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 91424
+    },
+    {
+      "path": "/web-stories",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72668
+    },
+    {
+      "path": "/web-stories/aprenda-a-controlar-suas-financas-com-planner-gratuito",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72249
+    },
+    {
+      "path": "/web-stories/as-maiores-altas-de-juros-da-historia-do-tesouro-direto",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72336
+    },
+    {
+      "path": "/web-stories/black-friday-contas-antes-de-comprar",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72412
+    },
+    {
+      "path": "/web-stories/black-friday-use-a-ia-para-te-ajudar",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72216
+    },
+    {
+      "path": "/web-stories/flavio-x-lula-tudo-sobre-o-2o-turno-das-eleicoes",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72203
+    },
+    {
+      "path": "/web-stories/o-que-e-circuit-breaker-entenda",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72820
+    },
+    {
+      "path": "/web-stories/por-que-trabuco-na-fazenda",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72786
+    },
+    {
+      "path": "/web-stories/selic-hoje-copom-mantem-taxa-de-juros-em-1375-ao-ano",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72327
+    },
+    {
+      "path": "/web-stories/taxas-dispararam-quando-comprar-tesouro",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72211
+    },
+    {
+      "path": "/web-stories/ws-flavio-bolsonaro-lula-quando-sera-segundo-turno",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 72384
+    }
+  ]
+}
