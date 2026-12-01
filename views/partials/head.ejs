@@ -18,10 +18,11 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/css/site.css?v=1">
   <% if (automotive) { %><link rel="stylesheet" href="/css/event.css?v=1"><% } %>
-  <link rel="stylesheet" href="/design/portals.css?v=20261201-3c42089b93">
+  <link rel="stylesheet" href="/design/portals.css?v=20261201-bg-unified-1">
+  <% if (automotive && pathname !== '/') { %><link rel="stylesheet" href="/css/brasilgiro-pages.css?v=20261201-bg-unified-1"><% } %>
   <script src="/js/site.js?v=1" defer></script>
 
 <%- include('seo', {seoName:automotive ? 'BrasilGiro' : site.name,seoImage:automotive ? '/images/feature-1.webp' : ''}) %>
 <link rel="stylesheet" href="/css/brazil-edition.css?v=1"></head>
-<body class="<%= automotive ? 'automotive' : 'publication' %>"><%- include('brazil-edition') %>
+<body class="<%= automotive ? 'automotive' + (pathname !== '/' ? ' automotive-pages' : '') : 'publication' %>"><%- include('brazil-edition') %>
 <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>

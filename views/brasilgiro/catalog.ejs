@@ -1,0 +1,7 @@
+<%- include('start') %>
+<header class="bg-page-heading"><div><h1>Encontre seu carro</h1><p>Explore modelos, marcas e carrocerias.</p></div></header>
+<section class="bg-catalog-panel" aria-label="Encontre seu carro"><%- include('filters') %><div class="bg-brand-row"><a href="/carros" <%- !brand ? 'aria-current="page"' : '' %>>Todas</a><% catalog.brands.forEach(b=>{ %><a href="/carros?marca=<%= encodeURIComponent(b.name) %>" <%- brand===b.name?'aria-current="page"':'' %>><img src="<%= b.image %>" alt="" width="32" height="32"><%= b.name %></a><% }) %></div></section>
+<div class="bg-results-heading"><h2><%= brand || type || (electric ? 'Modelos eletrificados' : 'Todos os modelos') %></h2><span><%= pagination.total %> <%= pagination.total===1?'modelo encontrado':'modelos encontrados' %></span></div>
+<div class="bg-car-grid"><% cars.forEach(car=>{ %><%- include('car-card',{car}) %><% }) %></div>
+<% if(!cars.length){ %><section class="empty-state panel"><h2>Nenhum modelo encontrado</h2><p>Experimente outra marca, carroceria ou nome de modelo.</p><a class="bg-outline-button" href="/carros">Ver todos os modelos →</a></section><% } %>
+<%- include('pagination') %><p class="bg-market-note">Catálogo de referência. Versões e disponibilidade podem variar entre mercados; consulte o fabricante sobre a oferta no Brasil.</p><%- include('end') %>

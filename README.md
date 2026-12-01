@@ -39,3 +39,9 @@ Universo Giro 专属模板位于 `views/universo`，资源位于 `public/univers
 Explora Slots 的 GIF 模板位于 `views/explora`，资源位于 `public/explora`，域名中间件为 `src/explora-gifs.ts`。首批 30 个真实 GIF 配有 pt-BR 标题、说明和情绪标签，本地 WebP 预览默认静止，用户可逐个或整页播放/暂停；分类、搜索、三页列表、详情、下载与来源说明均为独立页面。来源和文件校验值见 `public/explora/sources.json`；离线资源维护脚本为 `scripts/prepare-explora-gifs.py`。
 
 2026-12-01 八站视觉优化采用 Website Design 的可读性、间距、对比和响应式指导，按主题分别调整；样式位于 `public/design/portals.css`，Explora 使用独立样式。设计和 SEO 策略见 `reports/design-refresh-2026-12-01.md`、`reports/seo-strategy-2026-12-01.md`。搜索页允许爬虫读取 noindex；Rota、Universo、Mapa 的外部报道摘要页不提交索引，完整后台文章保持可索引。GIF 分页有独立 canonical，详情使用 ImageObject。
+
+
+BrasilGiro 的车型、新闻、视频和图库使用 `views/brasilgiro` 专属子页面与 `public/css/brasilgiro-pages.css`；`src/brasilgiro.ts` 适配已发布文章的分类、来源与首图，分类支持名称或 ID。车型筛选、新闻搜索与分页均为 SSR；车型图片入口为 `/fotos/:id`，视频详情为 `/videos/:slug`。PCauto 的新闻正文、封面、视频、图库与车型采集通过现有后台审核后展示，来源与配置边界见 API 仓库的 `docs/brasilgiro-collection.md`。
+
+
+车型详情与图库使用独立高清 WebP（`public/images/models`），来源、尺寸及校验值在 `src/generated/brasilgiro-media.json`。离线维护脚本 `scripts/prepare-brasilgiro-details.py` 需要 Pillow，遵守图源 robots 与请求间隔。

@@ -10,13 +10,14 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 
 /* BrasilGiro: a clearer automotive magazine and a readable car finder. */
 body.automotive { --orange:#c54b00; --orange-dark:#a73d00; --bg:#f2f4f7; --ink:#202b3b; --muted:#596579; --line:#e0e5eb; --header:76px; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; font-size:16px; }
-.automotive .topbar { height:76px; gap:24px; border-bottom:1px solid var(--line); box-shadow:none; }
+.automotive .brazil-edition { position:sticky; top:0; z-index:40; }
+.automotive .topbar { top:32px; height:76px; gap:24px; border-bottom:1px solid var(--line); box-shadow:none; }
 .automotive .brand { font-size:26px; }
 .automotive .brand small { font-size:9px; color:#596579; letter-spacing:1px; white-space:nowrap; }
 .automotive .global-search { height:44px; border:1px solid #aeb9c7; border-radius:7px; }
 .automotive .global-search input { font-size:15px; flex:1; min-width:0; }
 .automotive .global-search button { background:#c54b00; color:#fff; }
-.automotive .sidebar { top:76px; border-right:1px solid var(--line); }
+.automotive .sidebar { top:108px; border-right:1px solid var(--line); }
 .automotive .nav-item { font-size:12px; min-height:60px; }
 .automotive .nav-label { font-size:10px; color:#596579; }
 .automotive .page-main { max-width:1760px; margin-left:var(--sidebar); margin-right:0; padding-top:24px; }
@@ -50,6 +51,42 @@ body.automotive { --orange:#c54b00; --orange-dark:#a73d00; --bg:#f2f4f7; --ink:#
 .automotive .news-card h3 { font-size:16px; line-height:1.45; }
 .automotive .news-card p { font-size:14px; color:#596579; }
 .automotive .news-card-body { padding:16px; }
+/* Keep the homepage news rhythm consistent for both editorial and managed content. */
+.automotive .news-section .news-tabs { padding-block:6px; }
+.automotive .news-section .news-tabs h2 { flex-shrink:0; white-space:nowrap; }
+.automotive .news-section .news-grid { align-items:stretch; grid-auto-rows:1fr; gap:18px; }
+:where(.automotive .news-section) .news-card { display:flex; }
+.automotive .news-section .news-card { flex-direction:column; min-width:0; border:1px solid var(--line); border-radius:12px; box-shadow:0 2px 6px #172b4505; }
+.automotive .news-section .news-card>a { display:block; flex-shrink:0; aspect-ratio:16/10; overflow:hidden; background:#e8edf2; }
+.automotive .news-section .news-card>a>img { width:100%; height:100%; aspect-ratio:auto; object-fit:cover; }
+.automotive .news-section .news-card-body { display:flex; flex-direction:column; flex:1; min-width:0; padding:18px 16px 16px; }
+.automotive .news-section .eyebrow { font-size:11px; line-height:1.5; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.automotive .news-section .news-card h3 { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3; overflow:hidden; overflow-wrap:anywhere; min-height:4.35em; margin:8px 0 0; font-size:16px; line-height:1.45; letter-spacing:-.15px; }
+.automotive .news-section .news-card p { -webkit-line-clamp:3; min-height:4.8em; margin:10px 0 18px; font-size:14px; line-height:1.6; overflow-wrap:anywhere; }
+.automotive .news-section .card-source { margin-top:auto; padding-top:12px; border-top:1px solid var(--line); font-size:11px; line-height:1.5; overflow-wrap:anywhere; }
+.automotive .news-section .news-card:focus-within { border-color:var(--orange); box-shadow:0 4px 16px #172b4510; }
+.automotive .news-section .news-card>a:focus-visible { outline-offset:-4px; border-radius:11px 11px 0 0; }
+.automotive .news-section .load-more { width:min(100%,260px); min-height:44px; margin:22px auto 0; border:1px solid var(--line); border-radius:999px; color:var(--ink); font-weight:600; }
+.automotive .news-section .load-more span { color:var(--orange); }
+@media(hover:hover) {
+  .automotive .news-section .news-card:hover { border-color:#c8d2de; box-shadow:0 6px 20px #172b4510; }
+  .automotive .news-section .news-card:hover h3 a { color:var(--orange-dark); }
+  .automotive .news-section .load-more:hover { border-color:var(--orange); background:#fff8f3; color:var(--orange-dark); }
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference) {
+  .automotive .news-section .news-card { transition:border-color .18s ease,box-shadow .18s ease; }
+  .automotive .news-section .news-card>a>img { transition:transform .25s ease; }
+  .automotive .news-section .news-card:hover>a>img { transform:scale(1.025); }
+}
+@media(max-width:800px) {
+  .automotive .news-section .news-grid { gap:12px; }
+  .automotive .news-section .news-card-body { padding:14px 12px 12px; }
+  .automotive .news-section .news-card h3 { font-size:15px; }
+  .automotive .news-section .news-card p { font-size:13px; }
+}
+@media(max-width:360px) {
+  .automotive .news-section .news-grid { grid-template-columns:minmax(0,1fr); }
+}
 .automotive .slider-controls button { width:36px; height:36px; }
 .automotive .site-footer { margin-top:32px; padding:32px; }
 
@@ -277,7 +314,7 @@ body.mapa-site { background:#f0f3f6; color:#263344; font-family:system-ui,-apple
 @media(max-width:800px) {
   .automotive .topbar { height:72px; flex-wrap:wrap; }
   .automotive .page-main { padding:20px 16px 0; }
-  .automotive .sidebar { top:72px; }
+  .automotive .sidebar { top:104px; }
   .automotive .selector-panel { padding:20px 16px; min-height:0; }
   .automotive .recommend-tabs { overflow:auto; white-space:nowrap; padding-bottom:8px; }
   .automotive .recommend-tabs a { font-size:13px; }
