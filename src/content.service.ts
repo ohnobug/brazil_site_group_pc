@@ -2,10 +2,30 @@ import { Injectable, NotFoundException, ServiceUnavailableException } from '@nes
 import type { PublicContent } from '../shared/types/content';
 import type { SerialKind, ChapterDirectory, ChapterReading } from '../shared/types/chapters';
 
+export interface VehicleSpecification { id:number; title:string; year:number|null; sourceUrl:string; updatedAt:number; fields:{key:string;label:string;group:string;value:string;unit:string}[] }
+
 @Injectable()
 export class ContentService {
   private readonly cache = new Map<string, { value: PublicContent; expires: number }>();
   private readonly pending = new Map<string, Promise<PublicContent>>();
+  private readonly parameterCache = new Map<string,{items:VehicleSpecification[];expires:number}>();
+
+  async vehicleParameters(host:string, car:string):Promise<{items:VehicleSpecification[];unavailable?:boolean}> {
+    const domain=this.domain(host), key=domain+':'+car, cached=this.parameterCache.get(key);
+    if(cached && cached.expires>Date.now())return {items:cached.items};
+    const url=new URL(`/v1/public/cars/${encodeURIComponent(car)}/parameters`,process.env.API_BASE||process.env.NUXT_API_BASE||'http://127.0.0.1:18081');
+    url.searchParams.set('domain',domain);
+    try {
+      const response=await fetch(url,{signal:AbortSignal.timeout(8_000)});
+      if(response.status===404)return {items:[]};
+      if(!response.ok)throw new Error();
+      const result=await response.json() as {items:VehicleSpecification[]};
+      if(!Array.isArray(result.items)||result.items.length>300||result.items.some(row=>!Number.isInteger(row.id)||typeof row.title!=='string'||!Array.isArray(row.fields)||row.fields.some(field=>typeof field.label!=='string'||typeof field.value!=='string'||typeof field.unit!=='string')))throw new Error();
+      if(this.parameterCache.size>=1000)this.parameterCache.delete(this.parameterCache.keys().next().value!);
+      this.parameterCache.set(key,{items:result.items,expires:Date.now()+60_000});
+      return result;
+    }catch{return {items:[],unavailable:true};}
+  }
 
   domain(host: string): string {
     let domain = host.toLowerCase().replace(/:\d+$/, '').replace(/\.$/, '');

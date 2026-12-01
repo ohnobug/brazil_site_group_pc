@@ -59,7 +59,10 @@ class WebController {
     if (!selected) return this.notFound(res, m);
     if(selected.id!==id)return res.redirect(301,'/carros/'+selected.id);
     const detailImage = 'managed' in selected ? selected.image : modelMedia[selected.id as keyof typeof modelMedia]?.image || selected.image;
-    return res.render('brasilgiro/model', { ...m, title: `${selected.name} · BrasilGiro`, active: 'Carros', selected, detailImage, relatedCars: m.catalog.cars.filter(c => c.id !== selected.id && (c.brand === selected.brand || c.type === selected.type)).slice(0,4) });
+    const parameterId='managedId' in selected&&typeof selected.managedId==='string'?selected.managedId:selected.id;
+    const parameters='sourceModelId' in selected&&selected.sourceModelId?await this.content.vehicleParameters(req.headers.host||'',parameterId):{items:[]};
+    const specification=parameters.items.find(row=>String(row.id)===query(req,'versao'))||parameters.items[0];
+    return res.render('brasilgiro/model', { ...m, title: `${selected.name} · BrasilGiro`, active: 'Carros', selected, detailImage, parameters, specification, relatedCars: m.catalog.cars.filter(c => c.id !== selected.id && (c.brand === selected.brand || c.type === selected.type)).slice(0,4) });
   }
 
   @Get(['buscar', 'noticias', 'videos', 'fotos']) async browse(@Req() req: Request, @Res() res: Response) {
