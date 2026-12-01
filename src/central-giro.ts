@@ -5,7 +5,7 @@ import type { PublicContent } from '../shared/types/content';
 import home from './generated/central-home.json';
 import copy from './generated/central-copy.json';
 
-type Entry = { title: string; href: string; image: string; summary?: string; body?: string[]; info?: string; members?: string; videoUrl?: string; kind?: string; publishedAt?: string };
+type Entry = { title: string; href: string; image: string; summary?: string; body?: string[]; info?: string; members?: string; videoUrl?: string; kind?: string; publishedAt?: string; sourceUrl?: string };
 const normalize = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const escapeXml = (value: string) => value.replace(/[<>&"']/g, c => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', '"': '&quot;', "'": '&apos;' }[c]!));
 const summaries: Record<string, string> = {
@@ -49,35 +49,45 @@ const navigation = [
   { label: 'Eventos', items: [['Guia da temporada', '/guias/temporada'], ['Aprenda a desenhar', '/guias/desenho']] },
   { label: 'Ajuda', items: [['Sobre o portal', '/sobre'], ['Perguntas frequentes', '/ajuda'], ['Privacidade', '/privacidade']] },
 ];
-export const centralSitemapPaths = () => ['/', '/explorar', '/explorar?tipo=manga', '/temporada', '/episodios', '/trailers', '/noticias', '/destaques', '/resenhas', '/recomendacoes', '/ranking/populares', '/ranking/em-exibicao', '/ranking/aguardados', ...Object.keys(guides), ...allAnime.map(item => item.href), ...mangas.map(item => item.href), ...editorial.map(item => item.href), ...home.trailers.map(item => item.href)];
+export const centralSitemapPaths = (anime: Entry[] = allAnime) => ['/', '/explorar', '/explorar?tipo=manga', '/temporada', '/episodios', '/trailers', '/noticias', '/destaques', '/resenhas', '/recomendacoes', '/ranking/populares', '/ranking/em-exibicao', '/ranking/aguardados', ...Object.keys(guides), ...anime.map(item => item.href), ...mangas.map(item => item.href), ...editorial.map(item => item.href), ...home.trailers.map(item => item.href)];
 
 export function renderCentralGiro(req: Request, res: Response, data: PublicContent): boolean {
   if (data.site.domain !== 'centraldogiro.com') return false;
+  const snapshot = data.central && data.central.rankings.length === 3 && data.central.rankings.every(group => group.length) && data.central.seasonal.length ? data.central : null;
+  const animeId = (item: Entry) => item.href.split('/')[2]!;
+  const seedById = new Map(allAnime.map(item => [animeId(item), item]));
+  const liveEntry = (item: Entry): Entry => {
+    const seed = seedById.get(animeId(item));
+    return { ...item, href: seed?.href || item.href, summary: seed && summaries[seed.title] ? seed.summary : item.summary };
+  };
+  const animeEntries = [...new Map([...allAnime, ...(snapshot?.catalog.map(liveEntry) || [])].map(item => [animeId(item), item])).values()];
+  const currentHome = snapshot ? { ...home, sourceDate: snapshot.sourceDate, seasonal: snapshot.seasonal.map(liveEntry), rankings: snapshot.rankings.map(group => group.map(liveEntry)) } : home;
+  const seasonLabel = snapshot?.seasonLabel || 'Animes da temporada — outono japonês de 2026';
   const siteMangas: Entry[] = [...managedComics(data), ...mangas];
   const publishedNews: Entry[] = data.articles.filter(item => item.language === 'pt-BR').map(item => ({ title: item.title, href: '/articles/' + encodeURIComponent(item.slug), image: '', summary: item.summary, kind: 'Notícia', publishedAt: item.publishedAt }));
   const newsEntries: Entry[] = publishedNews.length ? publishedNews : home.news.map((item, i) => ({ ...item, title: copy.news[i]?.[0] || item.title, summary: copy.news[i]?.[1], publishedAt: '2026-11-29T12:00:00Z' }));
   const path = req.path.replace(/\/$/, '') || '/';
   if (path === '/api/content') { res.json(data); return true; }
   if (path === '/robots.txt') { res.type('text/plain').send(robotsTxt('centraldogiro.com')); return true; }
-  if (path === '/sitemap.xml') { res.type('application/xml').send('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + [...new Set([...centralSitemapPaths(), ...siteMangas.map(item => item.href), ...data.articles.map(a => '/articles/' + encodeURIComponent(a.slug))])].map(p => `<url><loc>${escapeXml('https://centraldogiro.com' + p)}</loc></url>`).join('') + '</urlset>'); return true; }
+  if (path === '/sitemap.xml') { res.type('application/xml').send('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + [...new Set([...centralSitemapPaths(animeEntries), ...siteMangas.map(item => item.href), ...data.articles.map(a => '/articles/' + encodeURIComponent(a.slug))])].map(p => `<url><loc>${escapeXml('https://centraldogiro.com' + p)}</loc></url>`).join('') + '</urlset>'); return true; }
   const q = typeof req.query.q === 'string' ? req.query.q.slice(0, 120) : '';
   const type = req.query.tipo === 'manga' ? 'manga' : 'anime';
   let page = 'home', title = 'Animes, Mangás e Comunidade', items: Entry[] = [], selected: Entry | undefined, paragraphs: string[] = [], noindex = false;
-  if (path === '/explorar' || path === '/buscar') { page = 'browse'; title = q ? `Resultados para “${q}”` : type === 'manga' ? 'Explorar mangás' : 'Explorar animes'; items = (type === 'manga' ? siteMangas : allAnime).filter(item => normalize(item.title).includes(normalize(q))); noindex = path === '/buscar' || !!q; }
-  else if (path === '/temporada') { page = 'browse'; title = 'Animes da temporada — outono japonês de 2026'; items = home.seasonal; }
+  if (path === '/explorar' || path === '/buscar') { page = 'browse'; title = q ? `Resultados para “${q}”` : type === 'manga' ? 'Explorar mangás' : 'Explorar animes'; items = (type === 'manga' ? siteMangas : animeEntries).filter(item => normalize(item.title).includes(normalize(q))); noindex = path === '/buscar' || !!q; }
+  else if (path === '/temporada') { page = 'browse'; title = seasonLabel; items = currentHome.seasonal; }
   else if (path === '/episodios') { page = 'browse'; title = 'Episódios em destaque'; items = home.episodes; }
   else if (path === '/trailers') { page = 'browse'; title = 'Trailers de anime'; items = home.trailers; }
-  else if (path.startsWith('/ranking/')) { const index = ['/ranking/em-exibicao','/ranking/aguardados','/ranking/populares'].indexOf(path); if (index >= 0) { page = 'browse'; title = ['Melhores animes em exibição','Animes mais aguardados','Animes mais populares'][index]!; items = home.rankings[index]!; } else page = 'error'; }
+  else if (path.startsWith('/ranking/')) { const index = ['/ranking/em-exibicao','/ranking/aguardados','/ranking/populares'].indexOf(path); if (index >= 0) { page = 'browse'; title = ['Melhores animes em exibição','Animes mais aguardados','Animes mais populares'][index]!; items = currentHome.rankings[index]!; } else page = 'error'; }
   else if (['/noticias','/destaques','/resenhas'].includes(path)) { page = 'browse'; title = path === '/noticias' ? 'Notícias de anime e mangá' : path === '/destaques' ? 'Artigos em destaque' : 'Resenhas de anime'; items = path === '/noticias' ? newsEntries : editorial.filter(item => item.href.startsWith(path + '/')); }
   else if (path === '/recomendacoes') { page = 'recommendations'; title = 'Recomendações de anime'; }
-  else if (path === '/minha-lista') { page = 'list'; title = 'Minha lista'; items = [...allAnime, ...siteMangas, ...publishedNews, ...editorial, ...home.trailers]; noindex = true; }
+  else if (path === '/minha-lista') { page = 'list'; title = 'Minha lista'; items = [...animeEntries, ...siteMangas, ...publishedNews, ...editorial, ...home.trailers]; noindex = true; }
   else if (guides[path]) { page = 'info'; title = guides[path]!.title; paragraphs = guides[path]!.paragraphs; }
   else if (path === '/discussoes') { page = 'discussions'; title = 'Conversas sobre anime'; }
   else if (path.startsWith('/discussoes/')) { const topic = copy.discussions.find(item => path === '/discussoes/' + item[3]); if (topic) { page = 'info'; title = topic[0]!; paragraphs = ['Uma boa conversa começa com pontos de vista diferentes. Ao pensar neste tema, considere sua própria experiência com animes, os gêneros que prefere e as histórias que mais chamaram sua atenção.', 'Explore as resenhas e as recomendações do portal para conhecer outras perspectivas. Compare estilos, épocas e propostas antes de escolher a próxima obra para sua lista.']; } else page = 'error'; }
   else if (path.startsWith('/articles/')) { const article = data.articles.find(a => path === '/articles/' + a.slug); if (article) { page = 'published'; selected = {title:article.title, href:path, image:'', summary:article.summary, body:[article.body]}; title = article.title; } else page = 'error'; }
-  else if (path !== '/') { selected = [...allAnime, ...siteMangas, ...editorial, ...home.trailers].find(item => item.href === path); if (selected) { page = 'detail'; title = selected.title; } else page = 'error'; }
+  else if (path !== '/') { selected = [...animeEntries, ...siteMangas, ...editorial, ...home.trailers].find(item => item.href === path || (path.startsWith('/anime/') && item.href.startsWith('/anime/') && animeId(item) === path.split('/')[2])); if (selected) { page = 'detail'; title = selected.title; } else page = 'error'; }
   if (page === 'error') { res.status(404); title = 'Página não encontrada'; noindex = true; }
-  res.render('central/layout', { data, home, copy, navigation, newsEntries, newsDate: (date: string) => new Date(date).toLocaleDateString('pt-BR', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'America/Sao_Paulo' }), page, title: title + ' · Central do Giro', heading: title, description: selected?.summary || 'Descubra animes e mangás, explore notícias e recomendações e organize sua próxima história no Central do Giro, em português do Brasil.', canonical: 'https://centraldogiro.com' + (path === '/buscar' ? '/explorar' : path) + (['/explorar','/buscar'].includes(path) && type === 'manga' ? '?tipo=manga' : ''), q, type, items, selected, paragraphs, noindex, year: new Date().getUTCFullYear(), json: (value: unknown) => JSON.stringify(value).replace(/</g, '\\u003c') });
+  res.render('central/layout', { data, home: currentHome, seasonLabel, rankingSourceLabel: snapshot ? 'Dados: MyAnimeList' : 'Seleção editorial', catalogUpdatedAt: snapshot?.updatedAt || '', catalogUpdatedLabel: snapshot ? new Date(snapshot.updatedAt).toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo', dateStyle: 'short', timeStyle: 'short' }) : '', copy, navigation, newsEntries, newsDate: (date: string) => new Date(date).toLocaleDateString('pt-BR', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'America/Sao_Paulo' }), page, title: title + ' · Central do Giro', heading: title, description: selected?.summary || 'Descubra animes e mangás, explore notícias e recomendações e organize sua próxima história no Central do Giro, em português do Brasil.', canonical: 'https://centraldogiro.com' + (path === '/buscar' ? '/explorar' : path.startsWith('/anime/') && selected ? selected.href : path) + (['/explorar','/buscar'].includes(path) && type === 'manga' ? '?tipo=manga' : ''), q, type, items, selected, paragraphs, noindex, year: new Date().getUTCFullYear(), json: (value: unknown) => JSON.stringify(value).replace(/</g, '\\u003c') });
   return true;
 }
 
@@ -92,7 +102,21 @@ export function centralGiroMiddleware(content: { read(host: string): Promise<Pub
     res.setHeader('Cache-Control', 'no-store');
     res.setHeader('X-Content-Type-Options', 'nosniff');
     res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
-    try { if (!renderCentralGiro(req, res, await content.read(req.headers.host || ''))) next(); }
+    try {
+      const media = /^\/anime-media\/([a-f0-9]{64})\.webp$/.exec(req.path);
+      if (media) {
+        const base = process.env.API_BASE || process.env.NUXT_API_BASE || 'http://127.0.0.1:18081';
+        const response = await fetch(new URL('/v1/public/central/media/' + media[1], base), { signal: AbortSignal.timeout(10_000) });
+        if (response.status === 404) { res.status(404).end(); return; }
+        if (!response.ok || !response.headers.get('content-type')?.startsWith('image/webp')) { res.status(503).end(); return; }
+        const body = Buffer.from(await response.arrayBuffer());
+        if (body.length > 2_000_000) { res.status(503).end(); return; }
+        res.setHeader('Cache-Control', 'public, max-age=86400');
+        res.setHeader('ETag', '"' + media[1] + '"');
+        res.type('image/webp').send(body); return;
+      }
+      if (!renderCentralGiro(req, res, await content.read(req.headers.host || ''))) next();
+    }
     catch (error) {
       const status = (error as { getStatus?: () => number }).getStatus?.() || 503;
       res.status(status).type('html').send('<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="robots" content="noindex"><title>Central do Giro</title><h1>Conteúdo temporariamente indisponível</h1><p>Tente novamente mais tarde.</p></html>');

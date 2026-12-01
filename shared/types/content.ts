@@ -4,4 +4,6 @@ export interface PublicArticle { sourceUrl?: string; id: string; title: string; 
 export interface PublicCategory { id: string; siteId: string; name: string; slug: string }
 export interface PublicCatalog { id: string; slug: string; title: string; summary: string; imageUrl: string; enabled?: boolean; brand?: string; vehicleType?: string; powertrain?: string; author?: string; artist?: string; category?: string }
 export interface PublicGif { id: string; title: string; description: string; tags: string[]; image: string; poster: string; width: number; height: number; frames: number; bytes: number; source: string; sha256: string }
-export interface PublicContent { site: PublicSite; articles: PublicArticle[]; categories: PublicCategory[]; ads?: PublicAd[]; catalogs?: { cars: PublicCatalog[]; novels: PublicCatalog[]; comics: PublicCatalog[] }; gifs?: PublicGif[] }
+export interface PublicCentralEntry { title: string; href: string; image: string; summary: string; info: string; kind: string; sourceUrl: string }
+export interface PublicCentralSnapshot { sourceDate: string; updatedAt: string; seasonLabel: string; source: string; seasonal: PublicCentralEntry[]; rankings: PublicCentralEntry[][]; catalog: PublicCentralEntry[] }
+export interface PublicContent { site: PublicSite; articles: PublicArticle[]; categories: PublicCategory[]; ads?: PublicAd[]; catalogs?: { cars: PublicCatalog[]; novels: PublicCatalog[]; comics: PublicCatalog[] }; gifs?: PublicGif[]; central?: PublicCentralSnapshot | null }

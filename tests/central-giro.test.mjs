@@ -52,6 +52,34 @@ test('published Portuguese news feeds the home news section and news index with 
   assert.match(index.body,/Artigo independente/);
   assert.match(index.body,/href="\/articles\/artigo-independente"/);
 });
+
+test('live rankings and seasonal data update catalog, detail and sitemap without rebuilding',async()=>{
+  const fresh = {title:'Novo anime da temporada',href:'/anime/999900/Novo_anime',image:'/anime-media/'+'a'.repeat(64)+'.webp',summary:'Série de TV. 12 episódios.',info:'TV · 12 episódios · Nota 8,50',kind:'Anime',sourceUrl:'https://myanimelist.net/anime/999900'};
+  const known = {...fresh,title:'One Piece atualizado',href:'/anime/21/New_slug'};
+  content.central={sourceDate:'2026-12-01',updatedAt:'2026-12-01T08:00:00Z',seasonLabel:'Animes da temporada — outono japonês de 2026',source:'MyAnimeList',seasonal:[fresh],rankings:[[fresh],[known],[fresh]],catalog:[fresh,known]};
+  try {
+    const home=await request();assert.match(home.body,/Novo anime da temporada/);assert.match(home.body,/datetime="2026-12-01T08:00:00Z"/);assert.match(home.body,/Dados: MyAnimeList/);
+    assert.match((await request('/temporada')).body,/Novo anime da temporada/);
+    assert.match((await request('/ranking/aguardados')).body,/One Piece atualizado/);
+    assert.match((await request('/buscar?q=Novo%20anime')).body,/1 título encontrado/);
+    const detail=await request('/anime/999900/Novo_anime');assert.equal(detail.status,200);assert.match(detail.body,/12 episódios/);
+    const alias=await request('/anime/21/New_slug');assert.equal(alias.status,200);assert.match(alias.body,/canonical" href="https:\/\/centraldogiro.com\/anime\/21\/One_Piece"/);
+    assert.match((await request('/sitemap.xml')).body,/anime\/999900\/Novo_anime/);
+  } finally { delete content.central; }
+});
+
+test('anime media is proxied from the API with correct type and remains host scoped',async()=>{
+  const image=Buffer.from('RIFFtestWEBP');
+  const mediaServer=http.createServer((req,res)=>{if(req.url.endsWith('a'.repeat(64))){res.writeHead(200,{'Content-Type':'image/webp'});res.end(image);}else{res.writeHead(404);res.end();}});
+  await new Promise(resolve=>mediaServer.listen(0,'127.0.0.1',resolve));
+  const previous=process.env.API_BASE;process.env.API_BASE='http://127.0.0.1:'+mediaServer.address().port;
+  try {
+    const route='/anime-media/'+'a'.repeat(64)+'.webp';
+    const result=await request(route);assert.equal(result.status,200);assert.match(result.headers['content-type'],/image\/webp/);assert.match(result.headers['cache-control'],/max-age=86400/);assert.equal(result.body,image.toString());
+    assert.equal((await request('/anime-media/'+'b'.repeat(64)+'.webp')).status,404);
+    assert.equal((await request(route,'brasilgiro.com')).status,418);
+  } finally { if(previous===undefined)delete process.env.API_BASE;else process.env.API_BASE=previous;await new Promise(resolve=>mediaServer.close(resolve)); }
+});
 test('detail, list, trailer and published pages remain independent and return correct status',async()=>{
   let r=await request('/anime/21/One_Piece');assert.equal(r.status,200);assert.match(r.body,/Monkey D\. Luffy/);assert.match(r.body,/data-save=/);
   r=await request('/minha-lista');assert.match(r.body,/sem precisar de cadastro/);assert.match(r.body,/noindex,follow/);

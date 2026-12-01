@@ -18,7 +18,7 @@
 
     <div class="cg-footer-discovery">
       <h2>Encontre sua próxima história</h2>
-      <p>Curadoria editorial <span aria-hidden="true">·</span> Seleção de <time datetime="<%= home.sourceDate %>"><%= home.sourceDate.split('-').reverse().join('/') %></time></p>
+      <p><%= catalogUpdatedAt ? 'Dados: MyAnimeList' : 'Curadoria editorial' %> <span aria-hidden="true">·</span> <%= catalogUpdatedAt ? 'Atualização:' : 'Seleção de' %> <time datetime="<%= catalogUpdatedAt || home.sourceDate %>"><%= catalogUpdatedAt ? catalogUpdatedLabel : home.sourceDate.split('-').reverse().join('/') %></time></p>
     </div>
     <div class="cg-footer-rankings">
       <% const footerGroups = [
