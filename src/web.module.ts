@@ -4,6 +4,7 @@ import { ContentService } from './content.service';
 import catalog from './generated/catalog.json';
 import modelMedia from './generated/brasilgiro-media.json';
 import { managedCars } from './managed-catalogs';
+import { mergeAutomotiveCars, type AutomotiveCar } from './automotive-catalog';
 import type { PublicContent } from '../shared/types/content';
 import { descriptionText, robotsTxt } from './seo';
 import { articleCover, automotiveCategories, automotiveStories, filterStories, paginateAuto } from './brasilgiro';
@@ -22,7 +23,8 @@ class WebController {
     const automotive = isAutomotive(data);
     const stories = automotive ? automotiveStories(data.articles, catalog.editorials, data.categories) : [];
     const page = ['/carros','/noticias','/videos','/fotos'].includes(req.path) ? paginateAuto([], req.query.pagina).page : 1;
-    return { ...data, automotive, catalog: { ...catalog, cars: [...managedCars(data), ...catalog.cars] }, title: automotive ? 'BrasilGiro — carros, lançamentos, avaliações e notícias' : data.site.name,
+    const cars:AutomotiveCar[]=automotive ? mergeAutomotiveCars(managedCars(data),catalog.cars) : [...managedCars(data), ...catalog.cars];
+    return { ...data, automotive, catalog: { ...catalog, cars }, title: automotive ? 'BrasilGiro — carros, lançamentos, avaliações e notícias' : data.site.name,
       description: descriptionText(automotive ? 'Seu próximo carro começa aqui. Notícias, lançamentos, avaliações, fotos e novidades do mundo automotivo em português.' : data.site.description || `Publicações e novas descobertas no ${data.site.name}. Explore os conteúdos do portal em português.`),
       noindex: req.path === '/buscar' || !!Object.keys(req.query).find(k => ['q','categoria','marca','tipo','eletrico'].includes(k)) || (!automotive && req.path === '/' && !data.articles.length),
       canonical: `https://${data.site.domain}${req.path}${page>1?'?pagina='+page:''}`, pathname: req.path, q: query(req, 'q'), category: query(req, 'categoria'), brand: query(req, 'marca'), type: query(req, 'tipo'), electric: query(req, 'eletrico'),
@@ -46,15 +48,16 @@ class WebController {
     const m = await this.model(req);
     if (!m.automotive) return this.notFound(res, m);
     const cars = m.catalog.cars.filter(car => (!m.q || normalize(car.name + ' ' + car.brand).includes(normalize(m.q))) && (!m.brand || car.brand === m.brand) && (!m.type || car.type === m.type) && (!m.electric || car.electric));
-    const pagination = paginateAuto(cars, req.query.pagina);
+    const pagination = paginateAuto(cars, req.query.pagina,24);
     if (pagination.page > pagination.pages) return this.notFound(res, m);
     return res.render('brasilgiro/catalog', { ...m, title: 'Encontrar carros · BrasilGiro', active: 'Carros', cars: pagination.items, pagination });
   }
 
   @Get('carros/:id') async car(@Req() req: Request, @Param('id') id: string, @Res() res: Response) {
     const m = await this.model(req);
-    const selected = m.automotive && m.catalog.cars.find(car => car.id === id);
+    const selected = m.automotive && (m.catalog.cars.find(car => car.id === id || car.managedId === id) || catalog.cars.find(car=>car.id===id));
     if (!selected) return this.notFound(res, m);
+    if(selected.id!==id)return res.redirect(301,'/carros/'+selected.id);
     const detailImage = 'managed' in selected ? selected.image : modelMedia[selected.id as keyof typeof modelMedia]?.image || selected.image;
     return res.render('brasilgiro/model', { ...m, title: `${selected.name} · BrasilGiro`, active: 'Carros', selected, detailImage, relatedCars: m.catalog.cars.filter(c => c.id !== selected.id && (c.brand === selected.brand || c.type === selected.type)).slice(0,4) });
   }
@@ -79,8 +82,9 @@ class WebController {
 
   @Get('fotos/:id') async gallery(@Req() req: Request, @Param('id') id: string, @Res() res: Response) {
     const m = await this.model(req);
-    const selected = m.automotive && m.catalog.cars.find(car => car.id === id);
+    const selected = m.automotive && (m.catalog.cars.find(car => car.id === id || car.managedId === id) || catalog.cars.find(car=>car.id===id));
     if (!selected || !selected.image) return this.notFound(res, m);
+    if(selected.id!==id)return res.redirect(301,'/fotos/'+selected.id);
     const detailImage = 'managed' in selected ? selected.image : modelMedia[selected.id as keyof typeof modelMedia]?.image || selected.image;
     return res.render('brasilgiro/gallery', { ...m, title: `Fotos do ${selected.name} · BrasilGiro`, active: 'Fotos', selected, detailImage });
   }

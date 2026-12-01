@@ -1,6 +1,6 @@
 <form action="<%= pathname %>" class="bg-filters">
   <label>Marca<select name="marca" aria-label="Marca"><option value="">Todas as marcas</option><% [...new Set(catalog.cars.map(c=>c.brand))].sort().forEach(b=>{ %><option <%= brand===b?'selected':'' %>><%= b %></option><% }) %></select></label>
-  <label>Carroceria<select name="tipo" aria-label="Carroceria"><option value="">Todas as carrocerias</option><% ['SUV','Sedã','Hatch'].forEach(t=>{ %><option <%= type===t?'selected':'' %>><%= t %></option><% }) %></select></label>
+  <label>Categoria<select name="tipo" aria-label="Categoria"><option value="">Todas as categorias</option><% [...new Set(catalog.cars.map(c=>c.type).filter(Boolean))].sort().forEach(t=>{ %><option <%= type===t?'selected':'' %>><%= t %></option><% }) %></select></label>
   <label>Modelo<input name="q" aria-label="Modelo" value="<%= q %>" placeholder="Qual carro você procura?"></label>
   <label class="bg-check"><input type="checkbox" name="eletrico" value="1" <%= electric?'checked':'' %>> Eletrificados</label><button class="button-primary" type="submit">Filtrar</button><a href="<%= pathname %>" class="bg-reset">Limpar</a>
 </form>

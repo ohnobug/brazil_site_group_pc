@@ -11,7 +11,7 @@
 <a class="nav-item" href="/noticias?categoria=Lan%C3%A7amentos"><span class="nav-icon">↗</span><span>Lançamentos</span></a></div>
 <div class="nav-group"><span class="nav-label">SEU CARRO</span>
 <a class="nav-item" href="/carros?tipo=SUV"><span class="nav-icon">▱</span><span>SUVs</span></a>
-<a class="nav-item" href="/carros?tipo=Sed%C3%A3"><span class="nav-icon">▰</span><span>Sedãs</span></a>
+<% const secondaryType=catalog.cars.some(c=>c.type==='Compacto')?'Compacto':'Sedã'; %><a class="nav-item" href="/carros?tipo=<%= encodeURIComponent(secondaryType) %>"><span class="nav-icon">▰</span><span><%= secondaryType==='Compacto'?'Compactos':'Sedãs' %></span></a>
 <a class="nav-item" href="/noticias?categoria=Tecnologia"><span class="nav-icon">⌘</span><span>Tecnologia</span></a></div>
 <a class="nav-item nav-about" href="/sobre"><span class="nav-icon">ⓘ</span><span>BrasilGiro</span></a>
 </nav></aside>
