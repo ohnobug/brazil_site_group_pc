@@ -14,3 +14,7 @@ test('reference catalog remains available before real cars are ingested',()=>{
  assert.deepEqual(mergeAutomotiveCars([],reference),reference);
  assert.equal(mergeAutomotiveCars([{id:'manual',name:'Manual car',brand:'Brand',type:'SUV',electric:false,image:''}],reference).length,3);
 });
+test('an established catalog never restores hidden inventory from reference data',()=>{
+ assert.deepEqual(mergeAutomotiveCars([],reference,true),[]);
+ assert.equal(mergeAutomotiveCars([{id:'manual',name:'Manual car',brand:'Brand',type:'SUV',electric:false,image:''}],reference,true).length,1);
+});

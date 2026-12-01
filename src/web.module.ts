@@ -23,7 +23,7 @@ class WebController {
     const automotive = isAutomotive(data);
     const stories = automotive ? automotiveStories(data.articles, catalog.editorials, data.categories) : [];
     const page = ['/carros','/noticias','/videos','/fotos'].includes(req.path) ? paginateAuto([], req.query.pagina).page : 1;
-    const cars:AutomotiveCar[]=automotive ? mergeAutomotiveCars(managedCars(data),catalog.cars) : [...managedCars(data), ...catalog.cars];
+    const cars:AutomotiveCar[]=automotive ? mergeAutomotiveCars(managedCars(data),catalog.cars,data.managedCarCatalog) : [...managedCars(data), ...catalog.cars];
     return { ...data, automotive, catalog: { ...catalog, cars }, title: automotive ? 'BrasilGiro — carros, lançamentos, avaliações e notícias' : data.site.name,
       description: descriptionText(automotive ? 'Seu próximo carro começa aqui. Notícias, lançamentos, avaliações, fotos e novidades do mundo automotivo em português.' : data.site.description || `Publicações e novas descobertas no ${data.site.name}. Explore os conteúdos do portal em português.`),
       noindex: req.path === '/buscar' || !!Object.keys(req.query).find(k => ['q','categoria','marca','tipo','eletrico'].includes(k)) || (!automotive && req.path === '/' && !data.articles.length),
@@ -55,7 +55,7 @@ class WebController {
 
   @Get('carros/:id') async car(@Req() req: Request, @Param('id') id: string, @Res() res: Response) {
     const m = await this.model(req);
-    const selected = m.automotive && (m.catalog.cars.find(car => car.id === id || car.managedId === id) || catalog.cars.find(car=>car.id===id));
+    const selected = m.automotive && m.catalog.cars.find(car => car.id === id || car.managedId === id);
     if (!selected) return this.notFound(res, m);
     if(selected.id!==id)return res.redirect(301,'/carros/'+selected.id);
     const detailImage = 'managed' in selected ? selected.image : modelMedia[selected.id as keyof typeof modelMedia]?.image || selected.image;
@@ -85,7 +85,7 @@ class WebController {
 
   @Get('fotos/:id') async gallery(@Req() req: Request, @Param('id') id: string, @Res() res: Response) {
     const m = await this.model(req);
-    const selected = m.automotive && (m.catalog.cars.find(car => car.id === id || car.managedId === id) || catalog.cars.find(car=>car.id===id));
+    const selected = m.automotive && m.catalog.cars.find(car => car.id === id || car.managedId === id);
     if (!selected || !selected.image) return this.notFound(res, m);
     if(selected.id!==id)return res.redirect(301,'/fotos/'+selected.id);
     const detailImage = 'managed' in selected ? selected.image : modelMedia[selected.id as keyof typeof modelMedia]?.image || selected.image;
