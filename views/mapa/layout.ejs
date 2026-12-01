@@ -6,33 +6,25 @@
 <meta name="theme-color" content="#f76341"><link rel="icon" href="/mapa/favicon.svg" type="image/svg+xml">
 <meta property="og:site_name" content="Mapa dos Slots"><meta property="og:title" content="<%= title %>"><meta property="og:description" content="<%= description %>"><meta property="og:url" content="<%= canonical %>"><meta property="og:type" content="<%= story ? 'article':'website' %>"><meta property="og:locale" content="pt_BR">
 <% if(noindex){ %><meta name="robots" content="noindex,follow"><% } %>
-<link rel="stylesheet" href="/mapa/reference.css?v=1"><link rel="stylesheet" href="/mapa/site.css?v=1">
-<link rel="stylesheet" href="/mapa/layout.css?v=2">
-<link rel="stylesheet" href="/design/portals.css?v=20261201-3c42089b93">
-<link rel="stylesheet" href="/mapa/redesign.css?v=20261201-layout-fix-3">
-<% if(isHome){ %><link rel="stylesheet" href="/mapa/news-boards.css?v=20261201-1"><% } %>
-<% if(page==='story' && story?.published){ %><link rel="stylesheet" href="/mapa/article.css?v=20261201-1"><% } %>
-<script src="/mapa/site.js?v=1" defer></script><script src="/js/site.js?v=1" defer></script>
-<% if(isHome){ %><script src="/mapa/news-boards.js?v=20261201-1" defer></script><% } %>
-
+<link rel="stylesheet" href="/mapa/magazine.css?v=20261201-1">
+<% if(page==='story' && story?.published){ %><link rel="stylesheet" href="/mapa/article.css?v=20261201-2"><% } %>
+<script src="/mapa/magazine.js?v=20261201-1" defer></script><script src="/js/site.js?v=1" defer></script>
 <%- include('../partials/seo', {seoName:'Mapa dos Slots',seoImage:story?.image || ''}) %>
-<link rel="stylesheet" href="/css/brazil-edition.css?v=1"></head>
+</head>
 <body class="mapa-site <%= isHome?'mapa-home':'mapa-inner' %>"><%- include('../partials/brazil-edition') %>
 <a class="mapa-skip" href="#main">Pular para o conteúdo</a>
-<div class="index-container">
+
 <%- include('header') %>
-<main id="main">
+<main id="main" class="page-shell">
 <% if(isHome){ %>
 <h1 class="mapa-sr">Mapa dos Slots — Notícias, games e guias</h1>
 <%- include('../partials/ads',{ads:data.ads,placement:'home_top'}) %>
-<% if(published.length){ %><section class="mapa-published"><h2>Últimas do portal</h2><ul><% published.slice(0,12).forEach(a=>{ %><li><a href="<%= a.path %>"><%= a.title %></a><p><%= a.summary %></p></li><% }) %></ul></section><% } %>
 <%- include('home') %>
 <%- include('../partials/ads',{ads:data.ads,placement:'home_bottom'}) %>
 <% }else{ %>
-<div class="mapa-content"><nav class="mapa-crumb" aria-label="Caminho da página"><a href="/">Início</a> / <%= heading %></nav><h1><%= heading %></h1><%- include('content') %></div>
+<div class="mapa-content"><nav class="mapa-crumb" aria-label="Caminho da página"><a href="/">Início</a> / <%= story ? (categories.find(c=>c.slug===story.category)?.title || 'Notícias') : heading %></nav><h1><%= heading %></h1><%- include('content') %></div>
 <% } %>
 </main>
-</div>
 <%- include('footer') %>
 <% if(data.site.umami){ %><span id="site-tracker" hidden data-config="<%= JSON.stringify(data.site.umami) %>"></span><% } %>
 <% if(data.site.analyticsCode){ %><div class="trusted-snippet" data-code="<%= data.site.analyticsCode %>" data-once="analytics:<%= data.site.id %>"></div><% } %>

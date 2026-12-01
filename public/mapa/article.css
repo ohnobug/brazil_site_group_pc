@@ -1,4 +1,4 @@
-/* Full articles retain the readable type size over legacy paragraph resets. */
+/* Full source articles: retain every paragraph and original image at readable sizes. */
 .mapa-site .mapa-prose :is(p,li,td,th,blockquote){font-size:inherit;line-height:inherit}
-.mapa-site .mapa-prose>img{display:block;max-width:100%;height:auto;margin:28px auto;border-radius:8px}
+.mapa-site .mapa-prose>img{display:block;max-width:100%;height:auto;margin:32px auto}
 .mapa-site .mapa-prose p:empty{display:none}

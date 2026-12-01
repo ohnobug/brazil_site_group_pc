@@ -32,7 +32,10 @@ test('Mapa serves all eight reference sections in full SSR with own identity and
  for(let i=1;i<=8;i++)assert.ok(r.body.includes('section section'+i));
  assert.match(r.body,/canonical" href="https:\/\/mapadosslots.com.br\/"/);
  assert.doesNotMatch(r.body,/__NUXT__|ali-sso|realtime_hits|hm.baidu|onclick=|onfocus=/);
- assert.equal([...r.body.matchAll(/class="s1-toggle"/g)].length,1);
+ assert.equal([...r.body.matchAll(/class="cover"/g)].length,1);
+ assert.match(r.body,/mapa\/magazine.css/);assert.match(r.body,/mapa\/magazine.js/);
+ assert.doesNotMatch(r.body,/mapa\/(?:reference|redesign|news-boards)\.css/);
+ assert.match(r.body,/Catálogo completo de jogos/);
  assert.doesNotMatch(r.body,/<(?:script|img|link)[^>]*(?:src|href)="(?:https?:)?\/\/[^" ]*ali213/);
 });
 test('every Mapa homepage link and local asset resolves; reference stylesheet assets are local',async()=>{

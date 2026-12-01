@@ -1,0 +1,1 @@
+<% if(published.length){ %><section class="mapa-published"><span class="eyebrow">PUBLICADO NO MAPA</span><h2>Últimas do portal</h2><ul><% published.slice(0,12).forEach(a=>{ %><li><a href="<%= a.path %>"><%= a.title %></a><p><%= a.summary %></p></li><% }) %></ul></section><% } %>
