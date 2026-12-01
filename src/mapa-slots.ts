@@ -33,13 +33,22 @@ export function mapaSlotsMiddleware(content: {domain:(host: string)=>string; rea
       const data = await content.read(req.headers.host || '');
       const path = req.path.replace(/\/$/, '') || '/';
       const q = typeof req.query.q === 'string' ? req.query.q.slice(0,120) : '';
-      const published = data.articles.map(a => {
+      const sourceGroups = new Map<string, typeof data.articles>();
+      for (const article of data.articles) {
+        const key = sourceKey(article.sourceUrl || '') || 'article:' + article.slug;
+        const group = sourceGroups.get(key) || [];
+        group.push(article); sourceGroups.set(key, group);
+      }
+      const published = [...sourceGroups.values()].map(group => {
+        // A completed source translation supersedes old headline-only snapshots, without deleting them.
+        const a = group.find(article=>article.body.includes('/mapa/media/live/') || article.body.includes('Texto e imagens: Ali213')) || group[0]!;
         const original = referenceBySource.get(sourceKey(a.sourceUrl || ''));
-        return {path:original?.path || '/articles/'+encodeURIComponent(a.slug),alias:'/articles/'+encodeURIComponent(a.slug),title:a.title,category:original?.category || data.categories.find(c=>c.id===a.categoryId)?.slug || 'noticias',image:'',source:a.sourceUrl || '',capturedAt:a.publishedAt,summary:a.summary,body:a.body,published:true};
+        const first = group.reduce((old, article)=>article.publishedAt < old.publishedAt ? article : old);
+        return {path:original?.path || '/articles/'+encodeURIComponent(first.slug),alias:'/articles/'+encodeURIComponent(a.slug),aliases:group.map(article=>'/articles/'+encodeURIComponent(article.slug)),title:a.title,category:original?.category || data.categories.find(c=>c.id===a.categoryId)?.slug || 'noticias',image:'',source:a.sourceUrl || '',capturedAt:a.publishedAt,summary:a.summary,body:a.body,published:true};
       });
       const byPath = new Map(published.map(a=>[a.path,a]));
       const all = [...published, ...reference.articles.filter(a=>!byPath.has(a.path)).map(a=>({...a,summary:'',body:'',published:false}))];
-      const alias = published.find(a=>a.alias===path && a.path!==path);
+      const alias = published.find(a=>a.aliases.includes(path) && a.path!==path);
       if (alias) return res.redirect(301,alias.path);
       const categories = [...reference.categories, ...data.categories.filter(c=>!reference.categories.some(r=>r.slug===c.slug)).map(c=>({path:'/category/'+encodeURIComponent(c.slug),title:c.name,slug:c.slug}))];
       if (path === '/api/content') return res.json(data);

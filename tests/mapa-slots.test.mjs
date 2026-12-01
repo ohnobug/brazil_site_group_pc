@@ -79,3 +79,19 @@ test('article image proxy validates identifiers and cannot escape its Mapa host'
  assert.equal((await request('/mapa/media/live/invalid/no.png')).status,404);
  assert.equal((await request('/mapa/media/live/invalid/no.png','faroldoslots.com.br')).status,418);
 });
+
+test('complete source bodies replace duplicate headline snapshots while preserving old article addresses',async()=>{
+ const story=ref.articles.find(a=>a.path==='/conteudo/178b3481b0c8fd72');
+ const placeholder={id:'thin',slug:'thin',title:'Old title-only snapshot',summary:'',body:'<p>Legacy placeholder.</p>',sourceUrl:story.source,publishedAt:'2026-12-02T00:00:00Z',language:'pt-BR'};
+ const full={...placeholder,id:'full',slug:'full',title:'Palworld complete source',body:'<p>Complete original text.</p><p>Texto e imagens: Ali213</p>',publishedAt:'2026-12-01T00:00:00Z'};
+ data.articles.push(placeholder,full);
+ try{
+  let r=await request(story.path);assert.match(r.body,/Complete original text/);assert.doesNotMatch(r.body,/Legacy placeholder/);
+  for(const slug of ['thin','full']){r=await request('/articles/'+slug);assert.equal(r.status,301);assert.equal(r.headers.location,story.path);}
+  r=await request('/buscar?q=Palworld%20complete%20source');assert.match(r.body,/1 resultados/);
+  placeholder.sourceUrl=full.sourceUrl='https://www.ali213.net/news/html/2026-12/9999999.html';
+  placeholder.publishedAt='2026-11-30T00:00:00Z';
+  r=await request('/articles/thin');assert.equal(r.status,200);assert.match(r.body,/Complete original text/);
+  r=await request('/articles/full');assert.equal(r.status,301);assert.equal(r.headers.location,'/articles/thin');
+ }finally{data.articles.splice(-2);}
+});
