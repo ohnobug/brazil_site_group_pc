@@ -30,11 +30,11 @@ assert.ok(['localhost','127.0.0.1','[::1]'].includes(new URL(previewUrl).hostnam
    await page.locator('.to-index').focus();
    for(const section of [1,2,3,4,5,6,7,8]){
     await page.locator(`.section${section}`).evaluate(el=>window.scrollTo(0,el.getBoundingClientRect().top+scrollY-18));
-    await page.locator(`.section${section} img`).evaluateAll(images=>Promise.all(images.map(img=>{img.loading='eager';return img.decode().catch(()=>{});}))); 
+    await page.locator(`.section${section} img`).evaluateAll(images=>Promise.all(images.map(img=>{img.loading='eager';return img.decode().catch(()=>{});})));
     await page.screenshot({path:path.join(out,`section${section}-${width}.png`)});
    }
    if(width===1440){
-    await page.locator('img').evaluateAll(images=>Promise.all(images.map(img=>{img.loading='eager';return img.decode().catch(()=>{});}))); 
+    await page.locator('img').evaluateAll(images=>Promise.all(images.map(img=>{img.loading='eager';return img.decode().catch(()=>{});})));
     await page.screenshot({path:path.join(out,'homepage-full-1440.png'),fullPage:true});
    }
    metrics.errors=errors;report.push(metrics);console.log(JSON.stringify(metrics));
