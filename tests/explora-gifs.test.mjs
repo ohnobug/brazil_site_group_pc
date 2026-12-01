@@ -44,3 +44,18 @@ test('GIF detail has attribution, valid ImageObject, download and related reacti
  const sitemap=await request('/sitemap.xml');assert.ok(sitemap.body.includes('/gifs?page=2'));assert.ok(sitemap.body.includes('/gifs/'+gifs[0].id));assert.doesNotMatch(sitemap.body,/\/buscar|wifflegif/);
  assert.equal((await request('/','brasilgiro.com')).status,418);assert.equal((await request('/','exploraslots.com:503')).status,503);
 });
+
+test('collected GIFs expand the catalog, search, detail and sitemap beyond three pages',async()=>{
+ data.gifs=Array.from({length:120},(_,i)=>({id:'col-test-'+i,title:'Gatinho novo '+i,description:'Um gatinho em um momento divertido.',tags:['gatos','fofura'],width:320,height:240,frames:2,bytes:5120,sha256:'test',source:'https://source.example.org/gif/'+i,image:'/explora/media/live/col-test-'+i+'.gif',poster:'/explora/media/live/col-test-'+i+'.webp'}));
+ data.gifs.push({...data.gifs[0],id:'duplicate-seed',source:gifs[0].source});
+ try{
+  const home=await request();assert.equal(home.status,200);assert.match(home.body,/150 GIFs/);assert.match(home.body,/Página 1 de 13/);
+  const eighth=await request('/gifs?page=8');assert.equal(eighth.status,200);assert.match(eighth.body,/Página 8 de 13/);assert.match(eighth.body,/gif-pagination-gap/);
+  const pagination=eighth.body.match(/<nav class="gif-pagination"[\s\S]*?<\/nav>/)[0];assert.ok((pagination.match(/<a /g)||[]).length<=9);
+  assert.equal((await request('/gifs?page=13')).status,200);assert.equal((await request('/gifs?page=14')).status,404);
+  assert.match((await request('/buscar?q=Gatinho%20novo')).body,/120 GIFs/);
+  assert.match((await request('/gifs/col-test-0')).body,/Um gatinho em um momento divertido/);
+  const sitemap=await request('/sitemap.xml');assert.ok(sitemap.body.includes('/gifs?page=13'));assert.ok(sitemap.body.includes('/gifs/col-test-119'));
+  assert.equal((await request('/explora/media/live/nonexistent.gif')).status,404);
+ }finally{delete data.gifs;}
+});

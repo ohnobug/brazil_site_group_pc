@@ -1,6 +1,6 @@
 import type { Request, Response, NextFunction } from 'express';
 import type { PublicContent } from '../shared/types/content';
-import gifs from './generated/explora-gifs.json';
+import seedGifs from './generated/explora-gifs.json';
 import { descriptionText, robotsTxt } from './seo';
 
 const DOMAIN = 'exploraslots.com';
@@ -33,6 +33,20 @@ export function exploraGifsMiddleware(content:{domain:(host:string)=>string;read
     try {if(content.domain(req.headers.host||'')!==DOMAIN)return next();} catch{return next();}
     try {
       const data=await content.read(req.headers.host||'');
+      const seeds = new Set(seedGifs.map(g => g.source));
+      const gifs = [...(data.gifs || []).filter(g => !seeds.has(g.source)), ...seedGifs];
+      const media = /^\/explora\/media\/live\/([a-zA-Z0-9_-]{1,100})\.(gif|webp)$/.exec(req.path);
+      if (media) {
+        if (!data.gifs?.some(g => g.id === media[1])) return res.sendStatus(404);
+        const base = process.env.API_BASE || process.env.NUXT_API_BASE || 'http://127.0.0.1:18081';
+        const url = new URL('/v1/public/gifs/' + encodeURIComponent(media[1]!) + '/media/' + media[2], base);
+        url.searchParams.set('domain', DOMAIN);
+        const upstream = await fetch(url, { signal: AbortSignal.timeout(15_000) });
+        if (!upstream.ok) return res.sendStatus(upstream.status === 404 ? 404 : 503);
+        res.set('Cache-Control', 'public, max-age=86400, immutable');
+        if (upstream.headers.get('etag')) res.set('ETag', upstream.headers.get('etag')!);
+        return res.type(media[2] === 'gif' ? 'image/gif' : 'image/webp').send(Buffer.from(await upstream.arrayBuffer()));
+      }
       const path=req.path.replace(/\/$/,'')||'/';
       const q=typeof req.query.q==='string'?req.query.q.trim().slice(0,120):'';
       const pageText=typeof req.query.page==='string'?req.query.page:'1';
@@ -62,6 +76,9 @@ export function exploraGifsMiddleware(content:{domain:(host:string)=>string;read
       else if(!['/','/gifs'].includes(path)){page='error';heading='GIF não encontrado';noindex=true;res.status(404);}
       const total=items.length;
       const pages=Math.max(1,Math.ceil(total/PAGE_SIZE));
+      const visiblePages = Array.from({length:pages},(_,i)=>i+1).filter(i=>pages<=7||i===1||i===pages||Math.abs(i-pageNumber)<=1||(pageNumber<=3&&i<=5)||(pageNumber>=pages-2&&i>=pages-4));
+      const pagination: (number | null)[] = [];
+      visiblePages.forEach((i,index)=>{if(index&&i-visiblePages[index-1]!>1)pagination.push(null);pagination.push(i);});
       if(page==='listing'&&(!pageNumber||pageNumber>pages||sourcePath.length>3)) {page='error';heading='Página não encontrada';noindex=true;res.status(404);}
       if(page==='listing'&&!items.length)noindex=true;
       const basePath=tag?'/tags/'+tag.id:path==='/buscar'?'/buscar':'/gifs';
@@ -70,7 +87,7 @@ export function exploraGifsMiddleware(content:{domain:(host:string)=>string;read
       if(path==='/'&&pageNumber>1)return res.redirect(301,'/gifs?page='+pageNumber);
       const canonical='https://'+DOMAIN+(page==='listing'&&!tag&&path!=='/buscar'?(pageNumber>1?'/gifs?page='+pageNumber:'/'):path+(page==='listing'&&pageNumber>1?'?page='+pageNumber:''));
       return res.render('explora/layout',{data,page,heading,description:descriptionText(description),title:(page==='listing'&&!tag&&path!=='/buscar'?'GIFs e reações em português':heading)+(pageNumber>1&&page==='listing'?' — Página '+pageNumber:'')+' | Explora Slots',canonical,noindex,
-        items:page==='listing'?items.slice((pageNumber-1)*PAGE_SIZE,pageNumber*PAGE_SIZE):items,selected,article,tags,tag,labels,paragraphs,q,total,pages,pageNumber,pageHref,
+        items:page==='listing'?items.slice((pageNumber-1)*PAGE_SIZE,pageNumber*PAGE_SIZE):items,selected,article,tags,tag,labels,paragraphs,q,total,pages,pageNumber,pageHref,pagination,
         related:selected?gifs.filter(g=>g.id!==selected.id&&g.tags.some(t=>selected.tags.includes(t))).slice(0,8):[],
         json:(value:unknown)=>JSON.stringify(value).replace(/</g,'\\u003c')});
     }catch(error){

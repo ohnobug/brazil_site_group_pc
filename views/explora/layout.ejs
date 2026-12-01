@@ -6,7 +6,7 @@
 <% if(selected){ %><meta property="og:image" content="https://exploraslots.com<%= selected.poster %>"><% } %>
 <% if(noindex){ %><meta name="robots" content="noindex,follow"><% } %>
 <%- include('../partials/seo',{seoName:'Explora Slots',seoImage:selected?.poster || ''}) %>
-<link rel="stylesheet" href="/explora/site.css?v=20261201-5702a3d966"><script src="/explora/site.js?v=20261201-70c540c4c0" defer></script><script src="/js/site.js?v=1" defer></script>
+<link rel="stylesheet" href="/explora/site.css?v=20261201-a9fb65eb5f"><script src="/explora/site.js?v=20261201-70c540c4c0" defer></script><script src="/js/site.js?v=1" defer></script>
 <% if(selected){ %><script type="application/ld+json"><%- json({'@context':'https://schema.org','@type':'ImageObject',name:selected.title,description:selected.description,contentUrl:'https://exploraslots.com'+selected.image,thumbnailUrl:'https://exploraslots.com'+selected.poster,encodingFormat:'image/gif',width:selected.width,height:selected.height,inLanguage:'pt-BR',creditText:'Fonte consultada: WiffleGif',isBasedOn:selected.source,mainEntityOfPage:canonical}) %></script><% } %>
 <link rel="stylesheet" href="/css/brazil-edition.css?v=1"></head><body class="gif-site"><%- include('../partials/brazil-edition') %>
 <a class="gif-skip" href="#main">Pular para o conteúdo</a>
@@ -20,7 +20,7 @@
 <nav class="gif-chips" aria-label="Categorias de GIFs"><a href="/" class="<%= !tag&&!q?'active':'' %>" <% if(!tag&&!q){ %>aria-current="page"<% } %>>Todos</a><% tags.filter(t=>['humor','reacoes','gatos','cachorros','fofura','series','animacao'].includes(t.id)).forEach(t=>{ %><a href="/tags/<%= t.id %>" class="<%= tag?.id===t.id?'active':'' %>" <% if(tag?.id===t.id){ %>aria-current="page"<% } %>><%= t.label %></a><% }) %></nav>
 <%- include('../partials/ads',{ads:data.ads,placement:'home_top'}) %>
 <% if(items.length){ %><%- include('grid',{entries:items}) %><% }else{ %><section class="gif-empty"><h2>Nenhum GIF encontrado</h2><p>Tente uma emoção, um personagem ou uma palavra mais simples.</p><a class="gif-button" href="/">Explorar todos os GIFs</a></section><% } %>
-<% if(pages>1){ %><nav class="gif-pagination" aria-label="Paginação"><% if(pageNumber>1){ %><a href="<%= pageHref(pageNumber-1) %>" rel="prev">Anterior</a><% } %><% for(let i=1;i<=pages;i++){ %><a href="<%= pageHref(i) %>" class="<%= i===pageNumber?'active':'' %>" <% if(i===pageNumber){ %>aria-current="page"<% } %> aria-label="Página <%= i %>"><%= i %></a><% } %><% if(pageNumber<pages){ %><a href="<%= pageHref(pageNumber+1) %>" rel="next">Próxima</a><% } %></nav><% } %>
+<% if(pages>1){ %><nav class="gif-pagination" aria-label="Paginação"><% if(pageNumber>1){ %><a href="<%= pageHref(pageNumber-1) %>" rel="prev">Anterior</a><% } %><% pagination.forEach(i=>{ if(i===null){ %><span class="gif-pagination-gap" aria-hidden="true">…</span><% }else{ %><a href="<%= pageHref(i) %>" class="<%= i===pageNumber?'active':'' %>" <% if(i===pageNumber){ %>aria-current="page"<% } %> aria-label="Página <%= i %>"><%= i %></a><% } }); %><% if(pageNumber<pages){ %><a href="<%= pageHref(pageNumber+1) %>" rel="next">Próxima</a><% } %></nav><% } %>
 <% if(data.articles.length&&!tag&&!q&&pageNumber===1){ %><section class="gif-publications"><h2>Leituras do portal</h2><% data.articles.slice(0,4).forEach(a=>{ %><article><h3><a href="/articles/<%= encodeURIComponent(a.slug) %>"><%= a.title %></a></h3><p><%= a.summary %></p></article><% }) %></section><% } %>
 <%- include('../partials/ads',{ads:data.ads,placement:'home_bottom'}) %>
 <% }else if(page==='detail'){ %>
