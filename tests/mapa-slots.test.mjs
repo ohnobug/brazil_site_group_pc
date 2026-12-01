@@ -68,6 +68,7 @@ test('full translated sources enrich existing detail URLs with one canonical rou
  try {
   let r=await request(story.path);assert.equal(r.status,200);assert.match(r.body,/Primeiro parágrafo completo/);assert.match(r.body,/Último parágrafo completo/);assert.match(r.body,/Fonte original · Ali213/);assert.match(r.body,/Português do Brasil/);assert.match(r.body,/NewsArticle/);assert.doesNotMatch(r.body,/noindex|Leia a publicação original/);
   assert.ok(r.body.includes('rel="canonical" href="https://mapadosslots.com.br'+story.path+'"'));
+  assert.doesNotMatch(r.body,/<p class="mapa-deck">/);assert.match(r.body,/mapa\/article.css/);assert.match(r.body,/isBasedOn/);
   r=await request('/articles/'+imported.slug);assert.equal(r.status,301);assert.equal(r.headers.location,story.path);
   r=await request('/sitemap.xml');assert.ok(r.body.includes(story.path));assert.ok(!r.body.includes('/articles/'+imported.slug));
   r=await request('/buscar?q='+encodeURIComponent(imported.title));assert.match(r.body,/1 resultados/);

@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="/mapa/layout.css?v=2">
 <link rel="stylesheet" href="/design/portals.css?v=20261201-3c42089b93">
 <link rel="stylesheet" href="/mapa/redesign.css?v=20261201-layout-fix-3">
+<% if(page==='story' && story?.published){ %><link rel="stylesheet" href="/mapa/article.css?v=20261201-1"><% } %>
 <script src="/mapa/site.js?v=1" defer></script><script src="/js/site.js?v=1" defer></script>
 
 <%- include('../partials/seo', {seoName:'Mapa dos Slots',seoImage:story?.image || ''}) %>
