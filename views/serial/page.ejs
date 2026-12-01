@@ -1,0 +1,22 @@
+<%- include('head') %>
+<main id="conteudo" class="serial-main <%= reading ? 'serial-reading' : '' %>">
+  <nav class="serial-breadcrumbs" aria-label="Caminho de navegação"><a href="/">Início</a><span aria-hidden="true">/</span><a href="<%= root %>"><%= work.title %></a><% if(reading){ %><span aria-hidden="true">/</span><a href="<%= directoryUrl %>">Capítulos</a><% } %></nav>
+  <% if(reading){ const chapter=reading.chapter; %>
+    <header class="chapter-heading"><p class="chapter-number"><%= kind === 'novels' ? 'Capítulo' : 'Episódio' %> <%= chapter.number %></p><h1><%= chapter.title %></h1><a href="<%= root %>"><%= work.title %></a></header>
+    <nav class="reading-navigation" aria-label="Navegação dos capítulos">
+      <% if(reading.previous){ %><a class="serial-button secondary" rel="prev" href="<%= chapterUrl(reading.previous.id) %>">← Anterior</a><% }else{ %><span class="serial-button disabled" aria-disabled="true">← Anterior</span><% } %>
+      <a class="serial-button secondary" href="<%= directoryUrl %>">Capítulos</a>
+      <% if(reading.next){ %><a class="serial-button" rel="next" href="<%= chapterUrl(reading.next.id) %>">Próximo →</a><% }else{ %><span class="serial-button disabled" aria-disabled="true">Último capítulo</span><% } %>
+    </nav>
+    <%- ads('article_top') %>
+    <% if(kind === 'novels'){ %><article class="novel-prose" aria-label="Texto do capítulo"><% for(const paragraph of chapter.body.split(/\r?\n/).filter(value=>value.trim())){ %><p><%= paragraph %></p><% } %></article><% }else{ %><article class="comic-pages" aria-label="Páginas do capítulo"><% chapter.images.forEach((image,index)=>{ %><img src="<%= image %>" alt="<%= chapter.title %> — página <%= index+1 %>" loading="<%= index === 0 ? 'eager' : 'lazy' %>" decoding="async"><% }); %></article><% } %>
+    <%- ads('article_bottom') %>
+    <nav class="reading-navigation" aria-label="Continuar leitura"><% if(reading.previous){ %><a class="serial-button secondary" href="<%= chapterUrl(reading.previous.id) %>">← Anterior</a><% } %><a class="serial-button secondary" href="<%= directoryUrl %>">Capítulos</a><% if(reading.next){ %><a class="serial-button" href="<%= chapterUrl(reading.next.id) %>">Próximo →</a><% }else{ %><a class="serial-button" href="<%= root %>">Voltar à obra</a><% } %></nav>
+  <% }else{ %>
+    <section class="serial-work"><% if(work.imageUrl){ %><img class="serial-cover" src="<%= work.imageUrl %>" alt="Capa de <%= work.title %>"><% } %><div><p class="serial-category"><%= work.category || (kind === 'novels' ? 'Romance' : 'Mangá') %></p><h1><%= work.title %></h1><p class="serial-author"><%= work.author || '' %></p><p class="serial-summary"><%= work.summary %></p><% if(directory?.items.length){ %><a class="serial-button" href="<%= chapterUrl(directory.items[0].id) %>">Começar a ler</a><% } %><% if(kind === 'novels'){ %> <button type="button" class="serial-button secondary" data-save-book="<%= work.id %>" aria-pressed="false">Adicionar à minha estante</button><% } %></div></section>
+    <%- ads('article_top') %>
+    <section class="serial-directory" aria-label="Lista de capítulos"><header><h2>Capítulos</h2><% if(directory){ %><span><%= directory.total %> publicados</span><% } %></header>
+    <% if(!directory){ %><p role="status">Não foi possível carregar os capítulos.</p><a href="<%= directoryUrl %>">Tentar novamente</a><% }else if(!directory.items.length){ %><p class="serial-empty">Nenhum capítulo publicado.</p><% }else{ %><ol start="<%= (page-1)*directory.pageSize+1 %>"><% directory.items.forEach(chapter=>{ %><li><a href="<%= chapterUrl(chapter.id) %>"><span class="directory-number"><%= chapter.number %></span><span><%= chapter.title %></span><span aria-hidden="true">→</span></a></li><% }); %></ol><% if(directory.total>directory.pageSize){ %><nav class="directory-pagination" aria-label="Páginas do índice"><% if(page>1){ %><a rel="prev" href="<%= directoryUrl+'?pagina='+(page-1) %>">← Anterior</a><% } %><span>Página <%= page %> de <%= Math.ceil(directory.total/directory.pageSize) %></span><% if(page*directory.pageSize<directory.total){ %><a rel="next" href="<%= directoryUrl+'?pagina='+(page+1) %>">Próxima →</a><% } %></nav><% } %><% } %></section>
+    <%- ads('article_bottom') %>
+  <% } %>
+</main><%- include('footer') %>

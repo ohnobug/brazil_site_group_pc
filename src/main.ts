@@ -12,6 +12,7 @@ import { universoGiroMiddleware } from './universo-giro';
 import { mapaSlotsMiddleware } from './mapa-slots';
 import { searchPolicy } from './seo';
 import { exploraGifsMiddleware } from './explora-gifs';
+import { serialReadingMiddleware } from './serial-reading';
 
 export async function createApp() {
   const app = await NestFactory.create<NestExpressApplication>(AppModule, { logger: ['error', 'warn'] });
@@ -26,6 +27,7 @@ export async function createApp() {
     next();
   });
   app.use(searchPolicy);
+  app.use(serialReadingMiddleware(app.get(ContentService)));
   app.use(exploraGifsMiddleware(app.get(ContentService)));
   registerJogosRadar(app);
   app.use(centralGiroMiddleware(app.get(ContentService)));

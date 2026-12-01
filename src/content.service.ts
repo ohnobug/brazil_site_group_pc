@@ -1,5 +1,6 @@
 import { Injectable, NotFoundException, ServiceUnavailableException } from '@nestjs/common';
 import type { PublicContent } from '../shared/types/content';
+import type { SerialKind, ChapterDirectory, ChapterReading } from '../shared/types/chapters';
 
 @Injectable()
 export class ContentService {
@@ -29,6 +30,39 @@ export class ContentService {
     }).finally(() => this.pending.delete(domain));
     this.pending.set(domain, request);
     return request;
+  }
+
+  async chapterDirectory(host: string, kind: SerialKind, work: string, page = 1): Promise<ChapterDirectory> {
+    const value = await this.serial(host, kind, work, '', page) as ChapterDirectory;
+    if (value.work?.id !== work || !Array.isArray(value.items) || !Number.isInteger(value.total) || value.items.some(row => !row || typeof row.id !== 'string' || typeof row.title !== 'string' || !Number.isInteger(row.number))) throw new ServiceUnavailableException('Capítulos temporariamente indisponíveis');
+    return value;
+  }
+
+  async chapter(host: string, kind: SerialKind, work: string, chapter: string): Promise<ChapterReading> {
+    const value = await this.serial(host, kind, work, chapter) as ChapterReading;
+    if (value.work?.id !== work || value.chapter?.id !== chapter || typeof value.chapter.body !== 'string' || !Array.isArray(value.chapter.images) || value.chapter.images.some(url => typeof url !== 'string' || !this.publicImage(url))) throw new ServiceUnavailableException('Capítulo temporariamente indisponível');
+    if (typeof value.chapter.title !== 'string' || !Number.isInteger(value.chapter.number) || (kind === 'novels' ? !value.chapter.body.trim() : !value.chapter.images.length)) throw new ServiceUnavailableException('Capítulo temporariamente indisponível');
+    for (const neighbor of [value.previous, value.next]) if (neighbor !== null && (!neighbor || typeof neighbor.id !== 'string' || typeof neighbor.title !== 'string')) throw new ServiceUnavailableException('Capítulo temporariamente indisponível');
+    return value;
+  }
+
+  private publicImage(value: string): boolean {
+    if (/[\s\\]/.test(value)) return false;
+    if (value.startsWith('/') && !value.startsWith('//')) return true;
+    try { const url = new URL(value); return ['http:', 'https:'].includes(url.protocol) && !url.username && !url.password; } catch { return false; }
+  }
+
+  private async serial(host: string, kind: SerialKind, work: string, chapter = '', page = 1): Promise<unknown> {
+    const base = process.env.API_BASE || process.env.NUXT_API_BASE || 'http://127.0.0.1:18081';
+    const url = new URL(`/v1/public/chapters/${kind}/${encodeURIComponent(work)}${chapter ? '/' + encodeURIComponent(chapter) : ''}`, base);
+    url.searchParams.set('domain', this.domain(host));
+    if (!chapter) url.searchParams.set('page', String(page));
+    try {
+      const response = await fetch(url, { signal: AbortSignal.timeout(10_000), cache: 'no-store' });
+      if (response.status === 404) throw new NotFoundException('Capítulo ou obra não encontrado');
+      if (!response.ok) throw new Error('Chapter service unavailable');
+      return await response.json();
+    } catch (error) { if (error instanceof NotFoundException) throw error; throw new ServiceUnavailableException('Capítulos temporariamente indisponíveis'); }
   }
 
   private async fetch(domain: string): Promise<PublicContent> {

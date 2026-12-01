@@ -1,0 +1,4 @@
+<footer class="serial-footer">© <%= new Date().getUTCFullYear() %> <%= data.site.name %> · <a href="/">Início</a></footer>
+<% if (data.site.umami) { %><span id="serial-tracker" hidden data-config="<%= JSON.stringify(data.site.umami) %>"></span><% } %>
+<% if (data.site.analyticsCode) { %><div hidden id="operator-analytics"><%- data.site.analyticsCode.trimStart().startsWith('<') ? data.site.analyticsCode : '<script>'+data.site.analyticsCode.replace(/<\/script/gi, '<\\/script')+'</script>' %></div><% } %>
+<% if(kind === 'novels' && typeof reading !== 'undefined' && !reading){ %><script defer src="/jogos/site.js?v=1"></script><% } %><script defer src="/serial/reader.js?v=1"></script></body></html>
