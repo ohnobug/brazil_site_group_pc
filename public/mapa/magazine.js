@@ -50,5 +50,7 @@
   // Fit independent modules into columns without capping text height or adding nested scrolling.
   const grid=document.querySelector('.editorial-grid');
   if(grid&&'ResizeObserver'in window){let frame;const layout=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>{const style=getComputedStyle(grid),row=parseFloat(style.gridAutoRows),gap=parseFloat(style.rowGap);const masonry=matchMedia('(min-width:1100px)').matches;all(':scope > *',grid).forEach(item=>{if(!masonry){item.style.gridRowEnd='';return;}const height=item.getBoundingClientRect().height;item.style.gridRowEnd='span '+Math.ceil((height+gap)/(row+gap));});});};const observer=new ResizeObserver(layout);observer.observe(grid);all(':scope > *',grid).forEach(item=>observer.observe(item));layout();}
+  // Imported rating labels and obsolete source controls are static text, not dead buttons.
+  all('[role="button"]:not(button)').forEach(element=>{element.removeAttribute('role');element.removeAttribute('tabindex');element.removeAttribute('aria-label');});
   all('.s1-toggle-container,.s1-left,.s1-right,.s1-4-toggle,.s1-4-left,.s1-4-right').forEach(e=>e.remove());
 })();

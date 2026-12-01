@@ -27,3 +27,4 @@
 @media(max-width:639px){.brazil-edition{padding:4px 20px;font-size:9px;min-height:25px}}
 .part-title>h2,.part-title>h3{font-size:21px;font-weight:800;letter-spacing:-.5px}.part-title.big-title>h2{font-size:34px;letter-spacing:-1px}.s3-p1-ul .toggle-li>em,.s3-p1-ul .toggle-li>i{margin-right:7px;font-size:10px;color:#bdc5ce}.game-expand{min-height:44px;padding-top:9px}.newdown-head{min-height:44px;display:flex;align-items:center;gap:8px}.newdown-head>span{margin:0}.editorial-module .part-title{margin-bottom:16px}.edition-controls button:focus-visible{outline-color:#087a8e}
 @media(max-width:639px){.part-title>h2,.part-title>h3{font-size:22px}.part-title.big-title>h2{font-size:29px}}
+.toggle-ul:not([role=tablist])>.toggle-li{cursor:default}
