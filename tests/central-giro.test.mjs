@@ -39,6 +39,19 @@ test('search is server-rendered, accent-insensitive, safely escaped, with useful
   r=await request('/buscar?q=%22%3E%3Cscript%3Ebad%3C%2Fscript%3E');assert.doesNotMatch(r.body,/<script>bad/);
   r=await request('/explorar?tipo=manga');assert.match(r.body,/Explorar mangás/);
 });
+
+test('published Portuguese news feeds the home news section and news index with actual publication dates',async()=>{
+  const home=await request();
+  const news=home.body.split('<h2>Notícias de anime e mangá</h2>')[1].split('</section>')[0];
+  assert.match(news,/Artigo independente/);
+  assert.match(news,/datetime="2026-11-30T10:00:00Z"/);
+  assert.match(news,/cg-news-item--text/);
+  assert.doesNotMatch(news,/29 nov\. 2026/);
+  const index=await request('/noticias');
+  assert.equal(index.status,200);
+  assert.match(index.body,/Artigo independente/);
+  assert.match(index.body,/href="\/articles\/artigo-independente"/);
+});
 test('detail, list, trailer and published pages remain independent and return correct status',async()=>{
   let r=await request('/anime/21/One_Piece');assert.equal(r.status,200);assert.match(r.body,/Monkey D\. Luffy/);assert.match(r.body,/data-save=/);
   r=await request('/minha-lista');assert.match(r.body,/sem precisar de cadastro/);assert.match(r.body,/noindex,follow/);

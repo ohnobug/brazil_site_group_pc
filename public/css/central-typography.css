@@ -14,6 +14,7 @@ body.central-site {
 .central-site .cg-page .cg-muted { color: #536178; }
 .central-site :is(.cg-discussion h3, .cg-news-item h3) { font-size: var(--cg-type-item-title); line-height: 1.5; }
 .central-site .cg-news-item p:not(.cg-muted) { font-size: var(--cg-type-body); line-height: 1.65; }
+.central-site .cg-news-item.cg-news-item--text { grid-template-columns: minmax(0, 1fr); }
 .central-site .cg-page .cg-poster-caption { font-size: var(--cg-type-secondary); line-height: 1.45; }
 .central-site .cg-page .cg-banners p { font-size: var(--cg-type-secondary); line-height: 1.6; }
 .central-site .cg-page .cg-rank-info p { font-size: var(--cg-type-secondary); line-height: 1.5; }

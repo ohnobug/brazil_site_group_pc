@@ -5,7 +5,7 @@ import type { PublicContent } from '../shared/types/content';
 import home from './generated/central-home.json';
 import copy from './generated/central-copy.json';
 
-type Entry = { title: string; href: string; image: string; summary?: string; body?: string[]; info?: string; members?: string; videoUrl?: string; kind?: string };
+type Entry = { title: string; href: string; image: string; summary?: string; body?: string[]; info?: string; members?: string; videoUrl?: string; kind?: string; publishedAt?: string };
 const normalize = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const escapeXml = (value: string) => value.replace(/[<>&"']/g, c => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', '"': '&quot;', "'": '&apos;' }[c]!));
 const summaries: Record<string, string> = {
@@ -54,6 +54,8 @@ export const centralSitemapPaths = () => ['/', '/explorar', '/explorar?tipo=mang
 export function renderCentralGiro(req: Request, res: Response, data: PublicContent): boolean {
   if (data.site.domain !== 'centraldogiro.com') return false;
   const siteMangas: Entry[] = [...managedComics(data), ...mangas];
+  const publishedNews: Entry[] = data.articles.filter(item => item.language === 'pt-BR').map(item => ({ title: item.title, href: '/articles/' + encodeURIComponent(item.slug), image: '', summary: item.summary, kind: 'Notícia', publishedAt: item.publishedAt }));
+  const newsEntries: Entry[] = publishedNews.length ? publishedNews : home.news.map((item, i) => ({ ...item, title: copy.news[i]?.[0] || item.title, summary: copy.news[i]?.[1], publishedAt: '2026-11-29T12:00:00Z' }));
   const path = req.path.replace(/\/$/, '') || '/';
   if (path === '/api/content') { res.json(data); return true; }
   if (path === '/robots.txt') { res.type('text/plain').send(robotsTxt('centraldogiro.com')); return true; }
@@ -66,16 +68,16 @@ export function renderCentralGiro(req: Request, res: Response, data: PublicConte
   else if (path === '/episodios') { page = 'browse'; title = 'Episódios em destaque'; items = home.episodes; }
   else if (path === '/trailers') { page = 'browse'; title = 'Trailers de anime'; items = home.trailers; }
   else if (path.startsWith('/ranking/')) { const index = ['/ranking/em-exibicao','/ranking/aguardados','/ranking/populares'].indexOf(path); if (index >= 0) { page = 'browse'; title = ['Melhores animes em exibição','Animes mais aguardados','Animes mais populares'][index]!; items = home.rankings[index]!; } else page = 'error'; }
-  else if (['/noticias','/destaques','/resenhas'].includes(path)) { page = 'browse'; title = path === '/noticias' ? 'Notícias de anime e mangá' : path === '/destaques' ? 'Artigos em destaque' : 'Resenhas de anime'; items = editorial.filter(item => item.href.startsWith(path + '/')); }
+  else if (['/noticias','/destaques','/resenhas'].includes(path)) { page = 'browse'; title = path === '/noticias' ? 'Notícias de anime e mangá' : path === '/destaques' ? 'Artigos em destaque' : 'Resenhas de anime'; items = path === '/noticias' ? newsEntries : editorial.filter(item => item.href.startsWith(path + '/')); }
   else if (path === '/recomendacoes') { page = 'recommendations'; title = 'Recomendações de anime'; }
-  else if (path === '/minha-lista') { page = 'list'; title = 'Minha lista'; items = [...allAnime, ...siteMangas, ...editorial, ...home.trailers]; noindex = true; }
+  else if (path === '/minha-lista') { page = 'list'; title = 'Minha lista'; items = [...allAnime, ...siteMangas, ...publishedNews, ...editorial, ...home.trailers]; noindex = true; }
   else if (guides[path]) { page = 'info'; title = guides[path]!.title; paragraphs = guides[path]!.paragraphs; }
   else if (path === '/discussoes') { page = 'discussions'; title = 'Conversas sobre anime'; }
   else if (path.startsWith('/discussoes/')) { const topic = copy.discussions.find(item => path === '/discussoes/' + item[3]); if (topic) { page = 'info'; title = topic[0]!; paragraphs = ['Uma boa conversa começa com pontos de vista diferentes. Ao pensar neste tema, considere sua própria experiência com animes, os gêneros que prefere e as histórias que mais chamaram sua atenção.', 'Explore as resenhas e as recomendações do portal para conhecer outras perspectivas. Compare estilos, épocas e propostas antes de escolher a próxima obra para sua lista.']; } else page = 'error'; }
   else if (path.startsWith('/articles/')) { const article = data.articles.find(a => path === '/articles/' + a.slug); if (article) { page = 'published'; selected = {title:article.title, href:path, image:'', summary:article.summary, body:[article.body]}; title = article.title; } else page = 'error'; }
   else if (path !== '/') { selected = [...allAnime, ...siteMangas, ...editorial, ...home.trailers].find(item => item.href === path); if (selected) { page = 'detail'; title = selected.title; } else page = 'error'; }
   if (page === 'error') { res.status(404); title = 'Página não encontrada'; noindex = true; }
-  res.render('central/layout', { data, home, copy, navigation, page, title: title + ' · Central do Giro', heading: title, description: selected?.summary || 'Descubra animes e mangás, explore notícias e recomendações e organize sua próxima história no Central do Giro, em português do Brasil.', canonical: 'https://centraldogiro.com' + (path === '/buscar' ? '/explorar' : path) + (['/explorar','/buscar'].includes(path) && type === 'manga' ? '?tipo=manga' : ''), q, type, items, selected, paragraphs, noindex, year: new Date().getUTCFullYear(), json: (value: unknown) => JSON.stringify(value).replace(/</g, '\\u003c') });
+  res.render('central/layout', { data, home, copy, navigation, newsEntries, newsDate: (date: string) => new Date(date).toLocaleDateString('pt-BR', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'America/Sao_Paulo' }), page, title: title + ' · Central do Giro', heading: title, description: selected?.summary || 'Descubra animes e mangás, explore notícias e recomendações e organize sua próxima história no Central do Giro, em português do Brasil.', canonical: 'https://centraldogiro.com' + (path === '/buscar' ? '/explorar' : path) + (['/explorar','/buscar'].includes(path) && type === 'manga' ? '?tipo=manga' : ''), q, type, items, selected, paragraphs, noindex, year: new Date().getUTCFullYear(), json: (value: unknown) => JSON.stringify(value).replace(/</g, '\\u003c') });
   return true;
 }
 

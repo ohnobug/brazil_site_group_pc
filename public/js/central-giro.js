@@ -15,7 +15,7 @@
   let saved = [];
   try {
     const parsed = JSON.parse(localStorage.getItem(storageKey) || '[]');
-    if (Array.isArray(parsed)) saved = [...new Set(parsed.filter(value => typeof value === 'string' && /^\/(?:anime|manga|resenhas|noticias|destaques|trailers)\//.test(value)))].slice(0, 500);
+    if (Array.isArray(parsed)) saved = [...new Set(parsed.filter(value => typeof value === 'string' && /^\/(?:anime|manga|resenhas|noticias|destaques|trailers|articles)\//.test(value)))].slice(0, 500);
   } catch { /* Storage may be unavailable; public content remains usable. */ }
   const sync = () => {
     document.querySelectorAll('[data-save]').forEach(button => {
