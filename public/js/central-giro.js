@@ -1,5 +1,16 @@
 (() => {
   'use strict';
+  const footerGroups = [...document.querySelectorAll('.cg-footer-group')];
+  if (footerGroups.length) {
+    const compactFooter = window.matchMedia('(max-width: 47.99em)');
+    const syncFooterGroups = () => footerGroups.forEach((group, index) => {
+      const open = !compactFooter.matches || index === 0;
+      if (!open && group.contains(document.activeElement)) group.querySelector('summary')?.focus();
+      group.open = open;
+    });
+    syncFooterGroups();
+    compactFooter.addEventListener('change', syncFooterGroups);
+  }
   const storageKey = 'centraldogiro:watchlist:v1';
   let saved = [];
   try {

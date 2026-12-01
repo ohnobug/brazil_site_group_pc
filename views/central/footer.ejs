@@ -1,0 +1,61 @@
+<footer class="cg-footer" aria-label="Central do Giro">
+  <div class="cg-footer-inner">
+    <section class="cg-join" aria-labelledby="cg-join-title">
+      <div class="cg-join-copy">
+        <p class="cg-footer-eyebrow"><span aria-hidden="true">✦</span> Mais histórias. Do seu jeito.</p>
+        <h2 id="cg-join-title">Seu próximo <span>anime favorito</span> está aqui.</h2>
+        <p>Organize os animes que você assiste e descubra novas histórias.</p>
+      </div>
+      <div class="cg-footer-actions">
+        <a href="/minha-lista" class="cg-footer-primary">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h7M8 18h7M3 6h.01M3 12h.01M3 18h.01M19 14v8m-4-4h8"/></svg>
+          Criar minha lista
+        </a>
+        <a href="/explorar" class="cg-footer-secondary">Explorar o catálogo <span aria-hidden="true">↗</span></a>
+        <p class="cg-footer-list-note">Sem cadastro. Sua lista neste navegador.</p>
+      </div>
+    </section>
+
+    <div class="cg-footer-discovery">
+      <h2>Encontre sua próxima história</h2>
+      <p>Curadoria editorial <span aria-hidden="true">·</span> Seleção de <time datetime="<%= home.sourceDate %>"><%= home.sourceDate.split('-').reverse().join('/') %></time></p>
+    </div>
+    <div class="cg-footer-rankings">
+      <% const footerGroups = [
+        { title: 'Melhores animes em exibição', href: '/ranking/em-exibicao', label: 'Em exibição', tone: 'airing' },
+        { title: 'Animes mais aguardados', href: '/ranking/aguardados', label: 'Mais aguardados', tone: 'upcoming' },
+        { title: 'Animes mais populares', href: '/ranking/populares', label: 'Mais populares', tone: 'popular' }
+      ]; footerGroups.forEach((group, i) => { %>
+        <details class="cg-footer-group cg-footer-group--<%= group.tone %>" open>
+          <summary>
+            <h3><span class="cg-footer-category" aria-hidden="true"></span><%= group.title %></h3>
+            <svg class="cg-footer-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+          </summary>
+          <ol class="cg-footer-list">
+            <% home.rankings[i].slice(0, 5).forEach((item, rank) => { %>
+              <li>
+                <a href="<%= item.href %>">
+                  <span class="cg-footer-rank" aria-hidden="true"><%= String(rank + 1).padStart(2, '0') %></span>
+                  <img src="<%= item.image %>" alt="" width="32" height="44" loading="lazy" decoding="async">
+                  <span class="cg-footer-anime-title"><%= item.title %></span>
+                </a>
+              </li>
+            <% }) %>
+          </ol>
+          <a class="cg-footer-ranking-link" href="<%= group.href %>" aria-label="Ver ranking: <%= group.label %>">Ver ranking completo <span aria-hidden="true">↗</span></a>
+        </details>
+      <% }) %>
+    </div>
+
+    <div class="cg-footer-bottom">
+      <div class="cg-footer-identity">
+        <a href="/" class="cg-footer-brand" aria-label="Central do Giro — início">Central<span>do</span>Giro<span class="cg-footer-brand-dot" aria-hidden="true">.</span></a>
+        <p>Animes e mangás em português do Brasil.</p>
+      </div>
+      <nav aria-label="Links do rodapé">
+        <a href="/">Início</a><a href="/sobre">Sobre</a><a href="/ajuda">Perguntas frequentes</a><a href="/termos">Termos</a><a href="/privacidade">Privacidade</a><a href="/sitemap.xml">Mapa do site</a>
+      </nav>
+      <p class="cg-footer-copyright">© <%= year %> Central do Giro <span aria-hidden="true">·</span> Seu portal independente de animes e mangás.</p>
+    </div>
+  </div>
+</footer>
