@@ -1,0 +1,25 @@
+{
+  "source": "1bed2b8a61f29ff3855384ab424de9fac7751edc",
+  "pipeline": 12,
+  "status": "SUCCESS",
+  "http": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/mapa/layout.css?v=2",
+      "status": 200
+    },
+    {
+      "path": "/category/mobile",
+      "status": 200
+    },
+    {
+      "path": "/buscar?q=Wukong",
+      "status": 200
+    }
+  ],
+  "finalVisualReview": "blocked: Windows desktop access denied",
+  "productionPromoted": false
+}

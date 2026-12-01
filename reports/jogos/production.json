@@ -1,0 +1,23 @@
+{
+  "homepage": 200,
+  "newHomepage": true,
+  "htmlBytes": 174868,
+  "language": "pt-BR",
+  "h1": [
+    "Celebrar a vida. Escrever uma nova história."
+  ],
+  "canonical": "https://jogosradar.com/",
+  "hasChineseText": false,
+  "assetCount": 65,
+  "brokenAssets": [],
+  "finalCssMatches": true,
+  "routes": {
+    "/buscar?q=medico": 200,
+    "/catalogo?categoria=romance-de-epoca": 200,
+    "/livros/1879266": 200,
+    "/robots.txt": 200,
+    "/sitemap.xml": 200,
+    "/livros/99999999999": 404
+  },
+  "cssComparison": "Matches after CRLF/LF normalization"
+}

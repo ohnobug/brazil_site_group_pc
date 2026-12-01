@@ -1,0 +1,262 @@
+{
+  "checks": [
+    "Nest SSR homepage, language, one h1, published content, ad and homepage analytics",
+    "Carousel buttons change the visible headline",
+    "SSR search → book detail → add to bookshelf → remove",
+    "Server-side category filtering",
+    "Search text is escaped and empty state displayed",
+    "Unknown book 404, robots and full catalog sitemap",
+    "JavaScript disabled: homepage, complete links, search and article body render",
+    "Domain isolation: brasilgiro.com",
+    "Domain isolation: centraldogiro.com",
+    "Domain isolation: exploraslots.com",
+    "Domain isolation: faroldoslots.com.br",
+    "Domain isolation: rotadosjogos.com.br",
+    "Domain isolation: universogiro.com.br",
+    "Domain isolation: mapadosslots.com.br"
+  ],
+  "viewports": [
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "qm-banner-inner",
+          "right": 1680
+        },
+        {
+          "tag": "IMG",
+          "class": "js-banner-swiper-img",
+          "right": 1680
+        }
+      ]
+    },
+    {
+      "width": 1160,
+      "scroll": 1160,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "qm-banner-inner",
+          "right": 1540
+        },
+        {
+          "tag": "IMG",
+          "class": "js-banner-swiper-img",
+          "right": 1540
+        },
+        {
+          "tag": "LI",
+          "class": "qm-swiper-carousel-item",
+          "right": 1200
+        },
+        {
+          "tag": "DIV",
+          "class": "qm-card author-card",
+          "right": 1200
+        },
+        {
+          "tag": "DIV",
+          "class": "qm-card-inner",
+          "right": 1200
+        },
+        {
+          "tag": "DIV",
+          "class": "card-inner",
+          "right": 1200
+        },
+        {
+          "tag": "DIV",
+          "class": "top-row author-intr",
+          "right": 1180
+        },
+        {
+          "tag": "DIV",
+          "class": "right-col",
+          "right": 1180
+        },
+        {
+          "tag": "DIV",
+          "class": "bottom-row level-badge-box",
+          "right": 1180
+        },
+        {
+          "tag": "DIV",
+          "class": "bottom-row author-work",
+          "right": 1180
+        },
+        {
+          "tag": "DIV",
+          "class": "top-row reprsent-work",
+          "right": 1190
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "right": 1317
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "qm-banner-inner",
+          "right": 1344
+        },
+        {
+          "tag": "IMG",
+          "class": "js-banner-swiper-img",
+          "right": 1344
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "right": 779
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "qm-banner-inner",
+          "right": 1155
+        },
+        {
+          "tag": "IMG",
+          "class": "js-banner-swiper-img",
+          "right": 1155
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "right": 439
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "right": 396
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "right": 397
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "right": 407
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "right": 438
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "right": 421
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "right": 447
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "right": 437
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "right": 452
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "right": 409
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "class": "qm-banner-inner",
+          "right": 1120
+        },
+        {
+          "tag": "IMG",
+          "class": "js-banner-swiper-img",
+          "right": 1120
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "right": 355
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "right": 355
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "right": 335
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "right": 404
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "right": 361
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "right": 362
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "right": 344
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "right": 372
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "right": 403
+        },
+        {
+          "tag": "A",
+          "class": "",
+          "right": 339
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "requests": [
+    {
+      "url": "http://jogosradar.com:3000/livros/99999999999",
+      "status": 404
+    }
+  ]
+}
