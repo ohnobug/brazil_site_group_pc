@@ -14,7 +14,7 @@
 
 <%- include('../partials/seo', {seoName:'Universo Giro',seoImage:story?.image || (isHome ? reference.articles[0].image : '')}) %>
 <link rel="stylesheet" href="/css/brazil-edition.css?v=1"></head>
-<body class="ug-site" style="--arena-image:url('<%= reference.background %><%- include('../partials/brazil-edition') %>')">
+<body class="ug-site" style="--arena-image:url('<%= reference.background %>')"><%- include('../partials/brazil-edition') %>
 <a class="skip-link" href="#main">Pular para o conteúdo</a>
 <%- include('header') %>
 <% if (isHome) { %><%- include('home') %><% } else { %>
