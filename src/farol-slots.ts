@@ -1,7 +1,18 @@
 import { robotsTxt } from './seo';
 import type { Request, Response, NextFunction } from 'express';
 import type { PublicContent } from '../shared/types/content';
-import home from './generated/farol-home.json';
+import sourceHome from './generated/farol-home.json';
+import editorial from './farol-editorial-pt.json';
+import { guideGroups, guidePage, normalized, sourcePath, referenceSources } from './farol-pages';
+
+const labels: Record<string, string> = editorial.labels;
+const sections: Record<string, {title: string; paragraphs: string[]}> = editorial.sections;
+const home = {
+  ...sourceHome,
+  sections: sourceHome.sections.map(section => ({...section, ...sections[section.id]})),
+  navigation: sourceHome.navigation.map(entry => ({...entry, items: entry.items.map(item => ({...item, title: labels[item.title] || item.title}))})),
+  guides: sourceHome.guides.map(guide => ({...guide, title: labels[guide.title] || guide.title, paragraphs: guide.paragraphs.map(p => p.replace(guide.title, labels[guide.title] || guide.title))})),
+};
 
 const DOMAIN = 'faroldoslots.com.br';
 const escapeXml = (value: string) => value.replace(/[<>&"']/g, c => ({ '<':'&lt;', '>':'&gt;', '&':'&amp;', '"':'&quot;', "'":'&apos;' }[c]!));
@@ -23,28 +34,46 @@ export function farolSlotsMiddleware(content: { domain(host: string): string; re
       const data = await content.read(req.headers.host || '');
       const path = req.path.replace(/\/$/, '') || '/';
       const q = typeof req.query.q === 'string' ? req.query.q.slice(0,120) : '';
-      const sitemap = ['/', ...Object.keys(policies), ...home.offers.map(x => '/cassinos/' + x.slug), ...home.guides.map(x => x.path), ...data.articles.map(x => '/articles/' + encodeURIComponent(x.slug))];
+      const sitemap = ['/', '/cassinos', '/guias', '/articles', ...Object.keys(policies), ...home.offers.map(x => '/cassinos/' + x.slug), ...home.guides.map(x => x.path), ...data.articles.filter(x => !sourcePath(x)).map(x => '/articles/' + encodeURIComponent(x.slug))];
       if (path === '/api/content') return res.json(data);
       if (path === '/robots.txt') return res.type('text/plain').send(robotsTxt(DOMAIN));
       if (path === '/sitemap.xml') return res.type('application/xml').send('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + [...new Set(sitemap)].map(p => `<url><loc>${escapeXml('https://' + DOMAIN + p)}</loc></url>`).join('') + '</urlset>');
       let page = 'home', heading = 'Cassinos online: ofertas e condições';
-      let paragraphs: string[] = [], article: PublicContent['articles'][number] | undefined;
+      let paragraphs: string[] = [], article = data.articles.find(x => sourcePath(x) === path);
       const offer = home.offers.find(x => path === '/cassinos/' + x.slug);
       const guide = home.guides.find(x => x.path === path);
       let offers = home.offers;
       if (offer) { page = 'offer'; heading = offer.name; }
       else if (policies[path]) { page = 'info'; heading = policies[path]!.title; paragraphs = policies[path]!.paragraphs; }
-      else if (guide) { page = 'info'; heading = guide.title; paragraphs = guide.paragraphs; }
-      else if (path.startsWith('/articles/')) { article = data.articles.find(x => '/articles/' + x.slug === path); page = article ? 'article' : 'error'; heading = article?.title || 'Página não encontrada'; }
+      else if (guide) { page = 'guide'; heading = guide.title; paragraphs = guide.paragraphs; }
+      else if (path.startsWith('/articles/')) {
+        article = data.articles.find(x => '/articles/' + x.slug === path);
+        const destination = article && sourcePath(article);
+        if (destination) return res.redirect(301, destination);
+        page = article ? 'article' : 'error'; heading = article?.title || 'Página não encontrada';
+      }
+      else if (path === '/guias') { page = 'guides'; heading = 'Guias para comparar com clareza'; }
+      else if (path === '/articles') { page = 'news'; heading = 'Novidades e leituras do Farol'; }
+      else if (path === '/cassinos') { page = 'catalog'; heading = 'Catálogo de cassinos'; }
       else if (path === '/buscar') { page = 'search'; heading = 'Buscar cassinos'; offers = home.offers.filter(x => normalize(x.name + ' ' + x.bonus + ' ' + x.facts.join(' ')).includes(normalize(q))); }
-      else if (!['/', '/br/brazil', '/cassinos'].includes(path)) { page = 'error'; heading = 'Página não encontrada'; }
+      else if (!['/', '/br/brazil'].includes(path)) { page = 'error'; heading = 'Página não encontrada'; }
+      const kind = typeof req.query.tipo === 'string' && ['todos','giros','sem-deposito','pix'].includes(req.query.tipo) ? req.query.tipo : 'todos';
+      if (page === 'catalog') offers = offers.filter(x => {
+        const text = normalized(x.bonus + ' ' + x.facts.join(' '));
+        return (!q || text.includes(normalized(q)) || normalized(x.name).includes(normalized(q))) &&
+          (kind === 'todos' || (kind === 'giros' && /rodadas|giros/.test(text)) || (kind === 'sem-deposito' && /sem deposito|no cadastro|no registro/.test(normalized(x.bonus))) || (kind === 'pix' && /\bpix\b/.test(text)));
+      });
+      const guideDetails = guide ? guidePage(guide, home.offers, home.guides) : undefined;
       if (page === 'error') res.status(404);
       return res.render('farol/layout', {
-        data, home, page, heading, paragraphs, article, offer, offers, q,
+        data, home, page, heading, paragraphs, article, offer, offers, q, kind, guideDetails, guideGroups, sourcePath,
+        guideDirectory: home.guides.map(g => guidePage(g, home.offers, home.guides)),
+        sourceUrl: referenceSources[path] || '',
+        relatedOffers: home.offers.filter(x => x.slug !== offer?.slug).slice(0,4),
         title: heading + ' | Farol dos Slots',
-        description: article?.summary || 'Compare cassinos, bônus e condições de ofertas no Farol dos Slots. Guia informativo para maiores de 18 anos.',
-        canonical: 'https://' + DOMAIN + (['/br/brazil','/cassinos'].includes(path) ? '/' : path),
-        noindex: page === 'error' || page === 'search',
+        description: (article?.summary || guide?.paragraphs[0] || 'Compare cassinos, bônus e condições de ofertas no Farol dos Slots. Guia informativo para maiores de 18 anos.').slice(0,155),
+        canonical: 'https://' + DOMAIN + (path === '/br/brazil' ? '/' : path),
+        noindex: page === 'error' || page === 'search' || (page === 'catalog' && (!!q || kind !== 'todos')),
         isHome: page === 'home',
         json: (value: unknown) => JSON.stringify(value).replace(/</g, '\\u003c'),
       });

@@ -3,38 +3,33 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <title><%= title %></title><meta name="description" content="<%= description %>">
-  <meta name="theme-color" content="#05052d"><link rel="canonical" href="<%= canonical %>">
+  <meta name="theme-color" content="#112e38"><link rel="canonical" href="<%= canonical %>">
   <meta property="og:site_name" content="Farol dos Slots"><meta property="og:title" content="<%= title %>"><meta property="og:description" content="<%= description %>"><meta property="og:url" content="<%= canonical %>"><meta property="og:type" content="<%= article ? 'article' : 'website' %>"><meta property="og:locale" content="pt_BR">
   <% if (noindex) { %><meta name="robots" content="noindex,follow"><% } %>
   <link rel="icon" type="image/svg+xml" href="/farol/favicon.svg">
-  <link rel="stylesheet" href="/farol/reference.css?v=1"><link rel="stylesheet" href="/farol/site.css?v=1">
-  <link rel="stylesheet" href="/design/portals.css?v=20261201-3c42089b93">
-  <script src="/farol/site.js?v=1" defer></script><script src="/js/site.js?v=1" defer></script>
-
-<%- include('../partials/seo', {seoName:'Farol dos Slots',seoImage:offer?.image || ''}) %>
-<link rel="stylesheet" href="/css/brazil-edition.css?v=1"></head>
-<body class="wp-singular page-template-default page page-id-8447 page-parent wp-custom-logo wp-embed-responsive wp-theme-generatepress wp-child-theme-generatepress-child post-image-aligned-center sticky-menu-slide mobile-header mobile-header-logo no-sidebar nav-below-header separate-containers header-aligned-center dropdown-hover farol-site"><%- include('../partials/brazil-edition') %>
+  <link rel="stylesheet" href="/css/brazil-edition.css?v=1"><link rel="stylesheet" href="/farol/site.css?v=20261201-redesign">
+  <script src="/farol/site.js?v=20261201-redesign" defer></script><script src="/js/site.js?v=1" defer></script>
+  <%- include('../partials/seo', {seoName:'Farol dos Slots',seoImage:offer?.image || ''}) %>
+<noscript><style>.farol-menu-item:hover>.farol-submenu,.farol-menu-item:focus-within>.farol-submenu{display:block}@media(max-width:1000px){.farol-navigation,.farol-submenu,.farol-menu-item:hover>.farol-submenu{display:block}.farol-mobile-toggle,.farol-submenu-toggle{display:none}}</style></noscript>
+<% if (article) { %><script type="application/ld+json"><%- json({"@context":"https://schema.org","@type":"Article",headline:article.title,datePublished:article.publishedAt,inLanguage:article.language,mainEntityOfPage:canonical,publisher:{"@type":"Organization",name:"Farol dos Slots"}}) %></script><% } %>
+</head>
+<body class="farol-site <%= isHome ? 'farol-home' : 'farol-inner' %>">
+<%- include('../partials/brazil-edition') %>
 <a class="screen-reader-text skip-link" href="#main">Pular para o conteúdo</a>
 <%- include('header') %>
-<div class="site grid-container container hfeed" id="page"><div class="site-content" id="content"><div class="content-area" id="primary"><main class="site-main" id="main"><article class="post-8447 page type-page status-publish has-post-thumbnail" id="post-8447"><div class="inside-article">
-<header class="entry-header"><h1 class="entry-title"><%= heading %></h1><% if (isHome) { %><div class="profile-card"><div class="profile-info"><img class="profile-image" src="/farol/avatar.svg" alt="Equipe editorial Farol dos Slots" width="50" height="50"><div class="text-info"><div class="name"><span class="name-text">Farol dos Slots</span><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#ff0305" d="m12 0 3 3 4 1 1 4 4 4-4 3-1 4-4 1-3 4-4-4-4-1-1-4-3-3 3-4 1-4 4-1z"/><path fill="none" stroke="white" stroke-width="2" d="m6 12 4 4 8-9"/></svg></div><div class="profile-title">Equipe editorial – Farol dos Slots</div></div></div></div><% } %></header>
-<div class="entry-content">
-<% if (isHome) { %><%- include('../partials/ads', {ads:data.ads,placement:'home_top'}) %><%- include('home') %><%- include('../partials/ads', {ads:data.ads,placement:'home_bottom'}) %>
-<% } else if (page === 'offer') { %>
-  <p class="farol-breadcrumb"><a href="/">Início</a> › <a href="/cassinos">Cassinos</a> › <%= offer.name %></p>
-  <img class="farol-offer-logo boxradius" src="<%= offer.image %>" alt="<%= offer.name %>" width="150" height="50"><h2><%= offer.bonus %></h2>
-  <ul><% offer.facts.forEach(fact => { %><li><%= fact %></li><% }) %></ul>
-  <h2>Condições da oferta</h2><p>18+. Informações promocionais de referência. Elegibilidade, valores, jogos participantes, requisitos de apostas, limites de saque e prazos são definidos pelo operador e podem mudar. Confira todas as condições antes de usar qualquer serviço.</p>
-  <p class="farol-notice">Esta página é informativa. O link do parceiro será disponibilizado após a configuração pelo responsável do portal. O Farol dos Slots não recebe depósitos nem realiza apostas.</p>
-  <a class="button" href="/#casino-<%= offer.slug %>">← Voltar à comparação</a>
-<% } else if (page === 'search') { %>
-  <form class="farol-search" action="/buscar" method="get"><label for="search">Nome do cassino ou bônus</label><div><input id="search" type="search" name="q" value="<%= q %>" maxlength="120"><button type="submit">Buscar</button></div></form>
-  <p><%= offers.length %> resultado<%= offers.length === 1 ? '' : 's' %></p>
-  <% if (offers.length) { %><%- include('ranking') %><% } else { %><p>Nenhum cassino encontrado. Tente outro nome ou <a href="/">veja a lista completa</a>.</p><% } %>
-<% } else if (page === 'article') { %><%- include('../partials/ads', {ads:data.ads,placement:'article_top'}) %><p><%= article.summary %></p><div class="published-article"><%- article.body %></div><%- include('../partials/ads', {ads:data.ads,placement:'article_bottom'}) %>
-<% } else if (page === 'error') { %><p>A página que você procura não está disponível.</p><p><a href="/">Voltar ao início</a></p>
-<% } else { %><% paragraphs.forEach(p => { %><p><%= p %></p><% }) %><p><a href="/">← Voltar à comparação</a></p><% } %>
-</div></div></article></main></div></div></div>
+<main id="main">
+<% if (isHome) { %>
+<section class="farol-hero" aria-labelledby="hero-heading"><div class="farol-shell farol-hero-grid">
+  <div class="farol-hero-copy"><span class="farol-kicker">SEU GUIA NO UNIVERSO DOS CASSINOS</span><h1 id="hero-heading">Cassinos online.<br><em>Escolhas mais claras.</em></h1><p>Encontre o que importa entre tantas ofertas. Compare bônus, entenda as condições e escolha com informação.</p><div class="farol-hero-actions"><a class="farol-button" href="#cassinos">Explorar a comparação</a><a class="farol-text-link" href="#guias">Quero entender primeiro</a></div><div class="farol-hero-meta"><span>Conteúdo independente</span><span>Em português</span><span>Para maiores de 18 anos</span></div></div>
+  <aside class="farol-compass" aria-label="Como comparar"><div class="farol-compass-top"><svg width="42" height="42" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="m24 3 4 15 15 6-15 5-4 16-5-16L4 24l15-6L24 3Z" stroke="currentColor" stroke-width="1.5"/><circle cx="24" cy="24" r="5" fill="currentColor"/></svg><span>SEU PONTO DE PARTIDA</span></div><h2>Uma boa escolha<br>começa por aqui.</h2><ol><li><span>01</span><div><strong>Compare as opções</strong><p>Veja as ofertas lado a lado.</p></div></li><li><span>02</span><div><strong>Leia além do valor</strong><p>Entenda requisitos e restrições.</p></div></li><li><span>03</span><div><strong>Conheça seus limites</strong><p>Priorize tempo, gastos e bem-estar.</p></div></li></ol><div class="nomble-readmore-block"><button class="nomble-readmore-toggle" type="button" aria-controls="farol-introduction" aria-expanded="false" data-more-text="Como comparar" data-less-text="Mostrar menos">Como comparar</button><div id="farol-introduction" hidden><p>Confira elegibilidade, requisitos de apostas, prazo e limites de saque. Consulte as condições diretamente no operador e estabeleça um limite de gastos.</p></div></div></aside>
+</div></section>
+<div class="farol-shell farol-home-content"><%- include('../partials/ads', {ads:data.ads,placement:'home_top'}) %><%- include('home') %><%- include('../partials/ads', {ads:data.ads,placement:'home_bottom'}) %></div>
+<% } else { %>
+<div class="farol-shell farol-inner-content"><p class="farol-breadcrumb"><a href="/">Início</a><span aria-hidden="true">/</span><%= heading %></p><article><header class="entry-header"><span class="farol-kicker">FAROL DOS SLOTS</span><h1 class="entry-title"><%= heading %></h1></header><div class="entry-content">
+<%- include('subpage') %>
+</div></article></div>
+<% } %>
+</main>
 <%- include('footer') %>
 <% if (data.site.umami) { %><span id="site-tracker" hidden data-config="<%= JSON.stringify(data.site.umami) %>"></span><% } %>
 <% if (data.site.analyticsCode) { %><div class="trusted-snippet" data-code="<%= data.site.analyticsCode %>" data-once="analytics:<%= data.site.id %>"></div><% } %>
