@@ -13,8 +13,8 @@
   <% if (isHome) { %><link rel="preload" href="<%= reference.articles[0].image %>" as="image"><% } %>
 
 <%- include('../partials/seo', {seoName:'Universo Giro',seoImage:story?.image || (isHome ? reference.articles[0].image : '')}) %>
-</head>
-<body class="ug-site" style="--arena-image:url('<%= reference.background %>')">
+<link rel="stylesheet" href="/css/brazil-edition.css?v=1"></head>
+<body class="ug-site" style="--arena-image:url('<%= reference.background %><%- include('../partials/brazil-edition') %>')">
 <a class="skip-link" href="#main">Pular para o conteúdo</a>
 <%- include('header') %>
 <% if (isHome) { %><%- include('home') %><% } else { %>
@@ -26,5 +26,5 @@
 <% } %>
 <%- include('footer') %>
 <% if (data.site.umami) { %><span id="site-tracker" hidden data-config="<%= JSON.stringify(data.site.umami) %>"></span><% } %>
-<% if (isHome && data.site.analyticsCode) { %><div class="trusted-snippet" data-code="<%= data.site.analyticsCode %>" data-once="analytics:<%= data.site.id %>"></div><% } %>
+<% if (data.site.analyticsCode) { %><div class="trusted-snippet" data-code="<%= data.site.analyticsCode %>" data-once="analytics:<%= data.site.id %>"></div><% } %>
 </body></html>

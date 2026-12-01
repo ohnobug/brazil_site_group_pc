@@ -63,8 +63,8 @@ test('Rota search and categories filter reference and newly published articles w
 });
 test('reference calls identify their source; published articles retain full body and Article schema',async()=>{
  const reference=JSON.parse(fs.readFileSync('src/generated/rota-home.json','utf8'));
- let r=await request(reference.articles[0].path);assert.equal(r.status,200);assert.match(r.body,/Ler reportagem no InfoMoney/);assert.match(r.body,/portal independente/);assert.doesNotMatch(r.body,/rotaHomeAnalytics/);
- r=await request('/articles/atualizacao-rota');assert.equal(r.status,200);assert.match(r.body,/Conteúdo publicado na administração do Rota/);assert.match(r.body,/NewsArticle/);assert.doesNotMatch(r.body,/rotaHomeAnalytics/);
+ let r=await request(reference.articles[0].path);assert.equal(r.status,200);assert.match(r.body,/Ler reportagem no InfoMoney/);assert.match(r.body,/portal independente/);assert.match(r.body,/rotaHomeAnalytics/);
+ r=await request('/articles/atualizacao-rota');assert.equal(r.status,200);assert.match(r.body,/Conteúdo publicado na administração do Rota/);assert.match(r.body,/NewsArticle/);assert.match(r.body,/rotaHomeAnalytics/);
 });
 test('Rota respects disabled sites, errors, domain isolation and local SEO endpoints',async()=>{
  for(const route of ['/not-a-page','/articles/not-found'])assert.equal((await request(route)).status,404);

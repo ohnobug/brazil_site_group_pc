@@ -12,8 +12,8 @@
 <script src="/mapa/site.js?v=1" defer></script><script src="/js/site.js?v=1" defer></script>
 
 <%- include('../partials/seo', {seoName:'Mapa dos Slots',seoImage:story?.image || ''}) %>
-</head>
-<body class="mapa-site <%= isHome?'mapa-home':'mapa-inner' %>">
+<link rel="stylesheet" href="/css/brazil-edition.css?v=1"></head>
+<body class="mapa-site <%= isHome?'mapa-home':'mapa-inner' %><%- include('../partials/brazil-edition') %>">
 <a class="mapa-skip" href="#main">Pular para o conteúdo</a>
 <div class="index-container">
 <%- include('header') %>
@@ -31,5 +31,5 @@
 </div>
 <%- include('footer') %>
 <% if(data.site.umami){ %><span id="site-tracker" hidden data-config="<%= JSON.stringify(data.site.umami) %>"></span><% } %>
-<% if(isHome && data.site.analyticsCode){ %><div class="trusted-snippet" data-code="<%= data.site.analyticsCode %>" data-once="analytics:<%= data.site.id %>"></div><% } %>
+<% if(data.site.analyticsCode){ %><div class="trusted-snippet" data-code="<%= data.site.analyticsCode %>" data-once="analytics:<%= data.site.id %>"></div><% } %>
 </body></html>

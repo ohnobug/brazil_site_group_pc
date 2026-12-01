@@ -43,7 +43,7 @@ test('detail, list, trailer and published pages remain independent and return co
   let r=await request('/anime/21/One_Piece');assert.equal(r.status,200);assert.match(r.body,/Monkey D\. Luffy/);assert.match(r.body,/data-save=/);
   r=await request('/minha-lista');assert.match(r.body,/sem precisar de cadastro/);assert.match(r.body,/noindex,follow/);
   r=await request('/trailers/1');assert.equal(r.status,200);assert.match(r.body,/data-video="https:\/\/www\.youtube-nocookie\.com/);assert.doesNotMatch(r.body,/<iframe/);
-  r=await request('/articles/artigo-independente');assert.match(r.body,/Texto integral publicado no servidor/);assert.doesNotMatch(r.body,/centralHomeAnalytics/);
+  r=await request('/articles/artigo-independente');assert.match(r.body,/Texto integral publicado no servidor/);assert.match(r.body,/centralHomeAnalytics/);
   assert.equal((await request('/nonexistent')).status,404);assert.equal((await request('/ranking/nonexistent')).status,404);
 });
 test('sitemap contains independent local pages and middleware preserves other domains',async()=>{

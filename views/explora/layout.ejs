@@ -8,7 +8,7 @@
 <%- include('../partials/seo',{seoName:'Explora Slots',seoImage:selected?.poster || ''}) %>
 <link rel="stylesheet" href="/explora/site.css?v=20261201-b3c15ccdcd"><script src="/explora/site.js?v=20261201-70c540c4c0" defer></script><script src="/js/site.js?v=1" defer></script>
 <% if(selected){ %><script type="application/ld+json"><%- json({'@context':'https://schema.org','@type':'ImageObject',name:selected.title,description:selected.description,contentUrl:'https://exploraslots.com'+selected.image,thumbnailUrl:'https://exploraslots.com'+selected.poster,encodingFormat:'image/gif',width:selected.width,height:selected.height,inLanguage:'pt-BR',creditText:'Fonte consultada: WiffleGif',isBasedOn:selected.source,mainEntityOfPage:canonical}) %></script><% } %>
-</head><body class="gif-site">
+<link rel="stylesheet" href="/css/brazil-edition.css?v=1"></head><body class="gif-site"><%- include('../partials/brazil-edition') %>
 <a class="gif-skip" href="#main">Pular para o conteúdo</a>
 <header class="gif-header"><div class="gif-header-inner"><a class="gif-brand" href="/" aria-label="Explora Slots — início">Explora<span>Slots</span><small>GIFs</small></a>
 <nav class="gif-nav" aria-label="Navegação principal"><details><summary>Explorar</summary><div class="gif-dropdown"><a href="/">Todos os GIFs</a><% tags.filter(t=>['humor','gatos','cachorros','fofura','animais','series','filmes','animacao','esportes'].includes(t.id)).forEach(t=>{ %><a href="/tags/<%= t.id %>"><%= t.label %></a><% }) %></div></details><details><summary>Reações</summary><div class="gif-dropdown"><% tags.filter(t=>['reacoes','surpresa','aprovacao','desaprovacao','aplausos','alegria','tristeza','vergonha','silencio'].includes(t.id)).forEach(t=>{ %><a href="/tags/<%= t.id %>"><%= t.label %></a><% }) %></div></details></nav>
@@ -33,5 +33,5 @@
 <% }else{ %><section class="gif-empty"><h1><%= heading %></h1><p>Essa página não está disponível. Explore a coleção para encontrar outra reação.</p><a class="gif-button" href="/">Explorar GIFs</a></section><% } %>
 </main>
 <footer class="gif-footer"><a class="gif-brand" href="/">Explora<span>Slots</span><small>GIFs</small></a><p>Uma reação vale mais que mil palavras.</p><nav aria-label="Rodapé"><a href="/sobre">Sobre</a><a href="/privacidade">Privacidade</a><a href="/direitos-autorais">Créditos</a><a href="/sitemap.xml">Mapa do site</a></nav><small>© <%= new Date().getFullYear() %> Explora Slots · GIFs e reações em português do Brasil</small></footer>
-<% if(data.site.umami){ %><span id="site-tracker" hidden data-config="<%= JSON.stringify(data.site.umami) %>"></span><% } %><% if(page==='listing'&&!tag&&!q&&pageNumber===1&&data.site.analyticsCode){ %><div class="trusted-snippet" data-code="<%= data.site.analyticsCode %>" data-once="analytics:<%= data.site.id %>"></div><% } %>
+<% if(data.site.umami){ %><span id="site-tracker" hidden data-config="<%= JSON.stringify(data.site.umami) %>"></span><% } %><% if(data.site.analyticsCode){ %><div class="trusted-snippet" data-code="<%= data.site.analyticsCode %>" data-once="analytics:<%= data.site.id %>"></div><% } %>
 </body></html>

@@ -50,8 +50,8 @@ test('Mapa search and categories filter independently and escape search input',a
  r=await request('/category/local');assert.match(r.body,/Notícia exclusiva do Mapa/);assert.match(r.body,/1 resultados/);
 });
 test('Mapa published articles render body and schema; reference details point to the exact source',async()=>{
- let r=await request('/articles/local-news');assert.equal(r.status,200);assert.match(r.body,/Texto integral publicado pela administração/);assert.match(r.body,/NewsArticle/);assert.match(r.body,/Anúncio do artigo/);assert.doesNotMatch(r.body,/mapaHomeAnalytics/);
- const story=ref.articles.find(a=>a.image);r=await request(story.path);assert.equal(r.status,200);assert.ok(r.body.includes(story.source.replaceAll('&','&amp;')));assert.match(r.body,/portal independente/);assert.doesNotMatch(r.body,/mapaHomeAnalytics/);
+ let r=await request('/articles/local-news');assert.equal(r.status,200);assert.match(r.body,/Texto integral publicado pela administração/);assert.match(r.body,/NewsArticle/);assert.match(r.body,/Anúncio do artigo/);assert.match(r.body,/mapaHomeAnalytics/);
+ const story=ref.articles.find(a=>a.image);r=await request(story.path);assert.equal(r.status,200);assert.ok(r.body.includes(story.source.replaceAll('&','&amp;')));assert.match(r.body,/portal independente/);assert.match(r.body,/mapaHomeAnalytics/);
 });
 test('Mapa is host isolated and fails closed; SEO only includes local valid routes',async()=>{
  for(const route of ['/missing','/articles/missing','/conteudo/missing','/category/missing'])assert.equal((await request(route)).status,404);

@@ -4,6 +4,7 @@ import type { Request, Response, NextFunction } from 'express';
 import { join } from 'node:path';
 import { readFileSync } from 'node:fs';
 import { ContentService } from './content.service';
+import { managedBooks } from './managed-catalogs';
 import type { PublicAd, PublicContent } from '../shared/types/content';
 
 interface Book { id: string; title: string; author: string; category: string; categorySlug: string; summary: string; cover: string }
@@ -23,7 +24,8 @@ function renderAds(ads: PublicAd[], placement: string): string {
   }).join('');
 }
 function model(data: PublicContent, req: Request) {
-  return {data, literary:true, books, categories, slug, year:new Date().getUTCFullYear(), title:'Jogos Radar — Livros, romances e histórias para descobrir', description:'Descubra romances, fantasia, aventuras e autores em destaque. Explore os rankings e encontre sua próxima história no Jogos Radar.', canonical:`https://${data.site.domain}${req.path}`, ads:(placement:string)=>renderAds(data.ads||[],placement)};
+  const combined = [...managedBooks(data), ...books];
+  return {data, literary:true, books: combined, categories: [...new Set([...categories, ...combined.map(book => book.category).filter(Boolean)])], slug, year:new Date().getUTCFullYear(), title:'Jogos Radar — Livros, romances e histórias para descobrir', description:'Descubra romances, fantasia, aventuras e autores em destaque. Explore os rankings e encontre sua próxima história no Jogos Radar.', canonical:`https://${data.site.domain}${req.path}`, ads:(placement:string)=>renderAds(data.ads||[],placement)};
 }
 
 /** Register before Nest's shared routes. Only the Jogos Radar host is handled here. */
@@ -38,6 +40,7 @@ export function registerJogosRadar(app: NestExpressApplication) {
     try {
       const data=await content.read(req.headers.host||'');
       const m=model(data,req);
+      const books = m.books;
       const render=(view:string,extra:object={})=>res.set('Cache-Control','no-store').render('jogos/'+view,{...m,...extra});
       if(req.path==='/') return render('home');
       if(['/catalogo','/buscar'].includes(req.path)) {
@@ -45,7 +48,7 @@ export function registerJogosRadar(app: NestExpressApplication) {
         const results=books.filter(book=>(!q||normalize(`${book.title} ${book.author} ${book.category}`).includes(normalize(q)))&&(!category||book.categorySlug===category)&&(!author||book.author===author));
         return render('catalog',{results,query:q,category,author,title:q?`Busca: ${q} — Jogos Radar`:'Catálogo de livros — Jogos Radar',canonical:category?`https://${data.site.domain}/catalogo?categoria=${encodeURIComponent(category)}`:`https://${data.site.domain}/catalogo`,noindex:req.path==='/buscar'||!!(q||author)||!results.length});
       }
-      const bookMatch=req.path.match(/^\/livros\/([0-9]+(?:_[0-9]+)?)\/?$/);
+      const bookMatch=req.path.match(/^\/livros\/([a-zA-Z0-9_-]+)\/?$/);
       if(bookMatch){const book=books.find(book=>book.id===bookMatch[1]);if(book)return render('book',{book,title:`${book.title} — Jogos Radar`,description:book.summary});}
       const articleMatch=req.path.match(/^\/articles\/([^/]+)\/?$/);
       if(articleMatch){const article=data.articles.find(article=>article.slug===decodeURIComponent(articleMatch[1]));if(article)return render('article',{article,title:`${article.title} — Jogos Radar`,description:article.summary});}

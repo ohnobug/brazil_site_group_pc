@@ -12,8 +12,8 @@
   <script src="/farol/site.js?v=1" defer></script><script src="/js/site.js?v=1" defer></script>
 
 <%- include('../partials/seo', {seoName:'Farol dos Slots',seoImage:offer?.image || ''}) %>
-</head>
-<body class="wp-singular page-template-default page page-id-8447 page-parent wp-custom-logo wp-embed-responsive wp-theme-generatepress wp-child-theme-generatepress-child post-image-aligned-center sticky-menu-slide mobile-header mobile-header-logo no-sidebar nav-below-header separate-containers header-aligned-center dropdown-hover farol-site">
+<link rel="stylesheet" href="/css/brazil-edition.css?v=1"></head>
+<body class="wp-singular page-template-default page page-id-8447 page-parent wp-custom-logo wp-embed-responsive wp-theme-generatepress wp-child-theme-generatepress-child post-image-aligned-center sticky-menu-slide mobile-header mobile-header-logo no-sidebar nav-below-header separate-containers header-aligned-center dropdown-hover farol-site"><%- include('../partials/brazil-edition') %>
 <a class="screen-reader-text skip-link" href="#main">Pular para o conteúdo</a>
 <%- include('header') %>
 <div class="site grid-container container hfeed" id="page"><div class="site-content" id="content"><div class="content-area" id="primary"><main class="site-main" id="main"><article class="post-8447 page type-page status-publish has-post-thumbnail" id="post-8447"><div class="inside-article">
@@ -37,5 +37,5 @@
 </div></div></article></main></div></div></div>
 <%- include('footer') %>
 <% if (data.site.umami) { %><span id="site-tracker" hidden data-config="<%= JSON.stringify(data.site.umami) %>"></span><% } %>
-<% if (isHome && data.site.analyticsCode) { %><div class="trusted-snippet" data-code="<%= data.site.analyticsCode %>" data-once="analytics:<%= data.site.id %>"></div><% } %>
+<% if (data.site.analyticsCode) { %><div class="trusted-snippet" data-code="<%= data.site.analyticsCode %>" data-once="analytics:<%= data.site.id %>"></div><% } %>
 </body></html>

@@ -12,8 +12,8 @@
   <script src="/rota/site.js?v=1" defer></script><script src="/js/site.js?v=1" defer></script>
 
 <%- include('../partials/seo', {seoName:'Rota dos Jogos',seoImage:editorial?.image || ''}) %>
-</head>
-<body class="font-im-sans antialiased color-im-base-darker rota-site" style="--ancora-content-width:1328px">
+<link rel="stylesheet" href="/css/brazil-edition.css?v=1"></head>
+<body class="font-im-sans antialiased color-im-base-darker rota-site" style="--ancora-content-width:1328px"><%- include('../partials/brazil-edition') %>
 <a class="rota-skip" href="#main">Pular para o conteúdo</a>
 <%- include('header') %>
 <% if (isHome) { %>
@@ -34,5 +34,5 @@
 <% } %>
 <%- include('footer') %>
 <% if (data.site.umami) { %><span id="site-tracker" hidden data-config="<%= JSON.stringify(data.site.umami) %>"></span><% } %>
-<% if (isHome && data.site.analyticsCode) { %><div class="trusted-snippet" data-code="<%= data.site.analyticsCode %>" data-once="analytics:<%= data.site.id %>"></div><% } %>
+<% if (data.site.analyticsCode) { %><div class="trusted-snippet" data-code="<%= data.site.analyticsCode %>" data-once="analytics:<%= data.site.id %>"></div><% } %>
 </body></html>

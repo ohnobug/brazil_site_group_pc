@@ -50,8 +50,8 @@ test('search and category pages filter operator and reference content and escape
  r=await request('/videos');assert.match(r.body,/melhores momentos/);
 });
 test('published articles preserve body, schema and article ads; summaries and videos link to the specific official source',async()=>{
- let r=await request('/articles/publicacao-do-universo');assert.equal(r.status,200);assert.match(r.body,/Texto integral do artigo publicado/);assert.match(r.body,/NewsArticle/);assert.match(r.body,/Anúncio de artigo Universo/);assert.doesNotMatch(r.body,/universoHomeAnalytics/);
- for(const story of [ref.articles[0],ref.videos[0]]){r=await request(story.path);assert.equal(r.status,200);assert.ok(r.body.includes(story.source));assert.match(r.body,/portal independente/);assert.doesNotMatch(r.body,/universoHomeAnalytics/);}
+ let r=await request('/articles/publicacao-do-universo');assert.equal(r.status,200);assert.match(r.body,/Texto integral do artigo publicado/);assert.match(r.body,/NewsArticle/);assert.match(r.body,/Anúncio de artigo Universo/);assert.match(r.body,/universoHomeAnalytics/);
+ for(const story of [ref.articles[0],ref.videos[0]]){r=await request(story.path);assert.equal(r.status,200);assert.ok(r.body.includes(story.source));assert.match(r.body,/portal independente/);assert.match(r.body,/universoHomeAnalytics/);}
 });
 test('Universo fails closed for disabled sites and upstream errors, returns local SEO and leaves other hosts alone',async()=>{
  for(const route of ['/missing','/articles/missing','/equipes/missing','/partidas/missing'])assert.equal((await request(route)).status,404);

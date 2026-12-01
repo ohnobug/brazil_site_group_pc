@@ -47,11 +47,11 @@ test('all homepage links and rendered assets resolve within this deployment',asy
  for(const url of urls){const result=await request(url);assert.equal(result.status,200,url);}
 });
 test('JOGAR leads to local offer information and search is safe and useful',async()=>{
- let r=await request('/cassinos/flagman');assert.equal(r.status,200);assert.match(r.body,/Condições da oferta/);assert.match(r.body,/link do parceiro/);assert.doesNotMatch(r.body,/farolHomeAnalytics/);
+ let r=await request('/cassinos/flagman');assert.equal(r.status,200);assert.match(r.body,/Condições da oferta/);assert.match(r.body,/link do parceiro/);assert.match(r.body,/farolHomeAnalytics/);
  r=await request('/buscar?q=Flagman');assert.equal(r.status,200);assert.equal([...r.body.matchAll(/class="zms-sctablerow2"/g)].length,1);assert.match(r.body,/noindex,follow/);
  r=await request('/buscar?q=NoResultUnique9876');assert.match(r.body,/Nenhum cassino encontrado/);
  r=await request('/buscar?q=%22%3E%3Cscript%3Ebad%3C%2Fscript%3E');assert.doesNotMatch(r.body,/<script>bad/);
- r=await request('/articles/atualizacao-editorial');assert.equal(r.status,200);assert.match(r.body,/Conteúdo publicado no painel/);assert.doesNotMatch(r.body,/farolHomeAnalytics/);
+ r=await request('/articles/atualizacao-editorial');assert.equal(r.status,200);assert.match(r.body,/Conteúdo publicado no painel/);assert.match(r.body,/farolHomeAnalytics/);
 });
 test('unknown paths, disabled sites and upstream failure return correct statuses without taking over other domains',async()=>{
  assert.equal((await request('/missing-page')).status,404);

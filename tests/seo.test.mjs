@@ -33,6 +33,7 @@ test('all eight portals expose one canonical and a valid, separate identity grap
   for(const [domain,name] of Object.entries(sites)){
     const r=await request(domain);assert.equal(r.status,200,domain);
     assert.equal((r.body.match(/rel="canonical"/g)||[]).length,1,domain);
+    assert.match(r.body, /Edição Brasil/); assert.match(r.body, /Português \(Brasil\)/); assert.match(r.body, /<html lang="pt-BR">/);
     assert.ok(r.body.includes(`href="https://${domain}/"`),domain);
     const graphs=[...r.body.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m=>JSON.parse(m[1]));
     const graph=graphs.find(g=>g['@graph']);assert.ok(graph,domain);

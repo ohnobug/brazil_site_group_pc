@@ -13,6 +13,7 @@ const siteData = domain => ({
   site: { id: domain.replace(/\W/g,'-'), name: domain==='brasilgiro.com'?'Brasil Giro':'Site '+domain, domain, language:'pt-BR', description:'Conteúdo de '+domain,
     analyticsCode: 'window.__homeAnalytics = true;', umami:{websiteId:'test-website',scriptUrl:'https://stats.brasilgiro.com/script.js',domain}},
   categories:[{id:'local',siteId:'site',name:'Local',slug:'local'}],
+  catalogs:{cars:[{id:'admin-car',slug:'carro-admin',title:'Carro da administração',brand:'Marca local',vehicleType:'SUV',powertrain:'electric',imageUrl:'',summary:'Ficha gerida no painel'}],novels:[{id:'admin-novel',slug:'obra-admin',title:'Romance da administração',author:'Autora local',category:'Fantasia',imageUrl:'',summary:'Apresentação gerida no painel'}],comics:[{id:'admin-comic',slug:'manga-admin',title:'Mangá da administração',author:'Autor local',imageUrl:'',summary:'Sinopse gerida no painel'}]},
   articles:[{id:'article',title:'Artigo de '+domain,slug:'teste-publicado',categoryId:'local',summary:'Resumo publicado',body:'<p>Conteúdo publicado no servidor.</p>',language:'pt-BR',publishedAt:'2026-11-30T09:00:00Z'}],
   ads:[{id:'ad',name:'Anúncio de '+domain,placement:'home_top',kind:'image',imageUrl:'https://example.com/ad.png',linkUrl:'https://example.com/',code:'',sortOrder:0}],
 });
@@ -50,6 +51,17 @@ test('every automotive home internal link and local asset resolves',async()=> {
   const links=[...new Set([...body.matchAll(/(?:href|src)="(\/[^"#]*)"/g)].map(m=>m[1].replaceAll('&amp;','&')))];
   for(const path of links) {const result=await request(path);assert.equal(result.status,200,path+' should resolve');}
 });
+
+test('enabled admin metadata reaches each domain catalog, detail and sitemap',async()=> {
+  for (const [domain, listing, detail, title] of [
+    ['brasilgiro.com','/carros','/carros/admin-car','Carro da administração'],
+    ['jogosradar.com','/catalogo','/livros/admin-novel','Romance da administração'],
+    ['centraldogiro.com','/explorar?tipo=manga','/manga/admin-comic','Mangá da administração'],
+  ]) {
+    for (const path of [listing, detail]) { const r=await request(path,domain); assert.equal(r.status,200,domain+path); assert.ok(r.body.includes(title),domain+path); assert.doesNotMatch(r.body,/<img[^>]+src=""/); }
+    assert.ok((await request('/sitemap.xml',domain)).body.includes(detail));
+  }
+});
 test('search and filters return matching HTML, escape input and preserve useful empty state',async()=> {
   let r=await request('/carros?marca=Audi');assert.match(r.body,/Audi A6L/);assert.doesNotMatch(r.body,/class="catalog-card[^]*Nissan Sylphy/);
   r=await request('/carros?tipo=SUV');assert.match(r.body,/Toyota RAV4/);
@@ -58,7 +70,7 @@ test('search and filters return matching HTML, escape input and preserve useful 
   r=await request('/buscar?q=%22%3E%3Cscript%3Ealert(1)%3C%2Fscript%3E');assert.doesNotMatch(r.body,/<script>alert\(1\)/);assert.match(r.body,/noindex,follow/);
 });
 test('published articles and editorial detail have full text and Article schema',async()=> {
-  let r=await request('/articles/teste-publicado');assert.equal(r.status,200);assert.match(r.body,/Conteúdo publicado no servidor/);assert.match(r.body,/NewsArticle/);assert.doesNotMatch(r.body,/__homeAnalytics/);
+  let r=await request('/articles/teste-publicado');assert.equal(r.status,200);assert.match(r.body,/Conteúdo publicado no servidor/);assert.match(r.body,/NewsArticle/);assert.match(r.body,/__homeAnalytics/);
   r=await request('/articles/audi-q9');assert.equal(r.status,200);assert.match(r.body,/Audi Q9/);
   r=await request('/articles/does-not-exist');assert.equal(r.status,404);
   r=await request('/carros/car-1');assert.equal(r.status,200);assert.match(r.body,/Nissan Sylphy/);

@@ -40,7 +40,7 @@ test('search handles Portuguese accents, empty results and escaped input',async(
 test('GIF detail has attribution, valid ImageObject, download and related reactions',async()=>{
  const r=await request('/gifs/'+gifs[0].id);assert.equal(r.status,200);assert.match(r.body,/Baixar GIF/);assert.match(r.body,/Copiar link/);assert.match(r.body,/Fonte consultada/);assert.ok(r.body.includes(gifs[0].source));
  const schemas=[...r.body.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m=>JSON.parse(m[1]));assert.ok(schemas.some(s=>s['@type']==='ImageObject'&&s.encodingFormat==='image/gif'));
- assert.doesNotMatch(r.body,/exploraAnalytics/);
+ assert.match(r.body,/exploraAnalytics/);
  const sitemap=await request('/sitemap.xml');assert.ok(sitemap.body.includes('/gifs?page=2'));assert.ok(sitemap.body.includes('/gifs/'+gifs[0].id));assert.doesNotMatch(sitemap.body,/\/buscar|wifflegif/);
  assert.equal((await request('/','brasilgiro.com')).status,418);assert.equal((await request('/','exploraslots.com:503')).status,503);
 });

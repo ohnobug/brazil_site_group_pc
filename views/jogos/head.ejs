@@ -16,5 +16,5 @@
   <link rel="stylesheet" href="/design/portals.css?v=20261201-3c42089b93">
   <% if (literary) { %><% } %>
 <%- include('../partials/seo', {seoName:'Jogos Radar',seoImage:''}) %>
-</head>
-<body class="<%= literary ? 'literary' : 'generic-site' %>">
+<link rel="stylesheet" href="/css/brazil-edition.css?v=1"></head>
+<body class="<%= literary ? 'literary' : 'generic-site' %><%- include('../partials/brazil-edition') %>">
