@@ -39,7 +39,7 @@ test('all eight portals expose one canonical and a valid, separate identity grap
     const graphs=[...r.body.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m=>JSON.parse(m[1]));
     const graph=graphs.find(g=>g['@graph']);assert.ok(graph,domain);
     assert.ok(graph['@graph'].some(x=>x['@type']==='Organization'&&x.name===name&&x.url===`https://${domain}/`));
-    assert.match(r.body,/<meta name="twitter:card"/);assert.match(r.body,domain==='faroldoslots.com.br'?/\/farol\/site.css/:domain==='exploraslots.com'?/\/explora\/site.css/:domain==='mapadosslots.com.br'?/\/mapa\/magazine.css/:/\/design\/portals.css/);
+    assert.match(r.body,/<meta name="twitter:card"/);assert.match(r.body,domain==='faroldoslots.com.br'?/\/farol\/site.css/:domain==='exploraslots.com'?/\/explora\/site.css/:/\/design\/portals.css/);
   }
 });
 test('search is noindex but crawlable, and the complete GIF collection is indexable',async()=>{
