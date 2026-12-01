@@ -58,10 +58,10 @@
       item.querySelector('.farol-submenu-toggle')?.setAttribute('aria-expanded', String(open));
     };
     item.addEventListener('pointerenter', event => {
-      if (event.pointerType === 'mouse' && matchMedia('(min-width:1001px)').matches) setOpen(true);
+      if (event.pointerType === 'mouse' && matchMedia('(min-width:1101px)').matches) setOpen(true);
     });
     item.addEventListener('pointerleave', () => {
-      if (matchMedia('(min-width:1001px)').matches && !item.contains(document.activeElement)) setOpen(false);
+      if (matchMedia('(min-width:1101px)').matches && !item.contains(document.activeElement)) setOpen(false);
     });
     item.addEventListener('focusout', event => {
       if (!item.contains(event.relatedTarget)) setOpen(false);

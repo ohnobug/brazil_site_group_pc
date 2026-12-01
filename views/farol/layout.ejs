@@ -7,10 +7,10 @@
   <meta property="og:site_name" content="Farol dos Slots"><meta property="og:title" content="<%= title %>"><meta property="og:description" content="<%= description %>"><meta property="og:url" content="<%= canonical %>"><meta property="og:type" content="<%= article ? 'article' : 'website' %>"><meta property="og:locale" content="pt_BR">
   <% if (noindex) { %><meta name="robots" content="noindex,follow"><% } %>
   <link rel="icon" type="image/svg+xml" href="/farol/favicon.svg">
-  <link rel="stylesheet" href="/css/brazil-edition.css?v=1"><link rel="stylesheet" href="/farol/site.css?v=20261201-redesign">
-  <script src="/farol/site.js?v=20261201-redesign" defer></script><script src="/js/site.js?v=1" defer></script>
+  <link rel="stylesheet" href="/css/brazil-edition.css?v=1"><link rel="stylesheet" href="/farol/site.css?v=20261201-readable-type">
+  <script src="/farol/site.js?v=20261201-readable-type" defer></script><script src="/js/site.js?v=1" defer></script>
   <%- include('../partials/seo', {seoName:'Farol dos Slots',seoImage:offer?.image || ''}) %>
-<noscript><style>.farol-menu-item:hover>.farol-submenu,.farol-menu-item:focus-within>.farol-submenu{display:block}@media(max-width:1000px){.farol-navigation,.farol-submenu,.farol-menu-item:hover>.farol-submenu{display:block}.farol-mobile-toggle,.farol-submenu-toggle{display:none}}</style></noscript>
+<noscript><style>.farol-menu-item:hover>.farol-submenu,.farol-menu-item:focus-within>.farol-submenu{display:block}@media(max-width:1100px){.farol-navigation,.farol-submenu,.farol-menu-item:hover>.farol-submenu{display:block}.farol-mobile-toggle,.farol-submenu-toggle{display:none}}</style></noscript>
 <% if (article) { %><script type="application/ld+json"><%- json({"@context":"https://schema.org","@type":"Article",headline:article.title,datePublished:article.publishedAt,inLanguage:article.language,mainEntityOfPage:canonical,publisher:{"@type":"Organization",name:"Farol dos Slots"}}) %></script><% } %>
 </head>
 <body class="farol-site <%= isHome ? 'farol-home' : 'farol-inner' %>">
