@@ -2,6 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<base target="_blank">
 <title><%= title %></title><meta name="description" content="<%= description %>"><link rel="canonical" href="<%= canonical %>">
 <meta name="theme-color" content="#f76341"><link rel="icon" href="/mapa/favicon.svg" type="image/svg+xml">
 <meta property="og:site_name" content="Mapa dos Slots"><meta property="og:title" content="<%= title %>"><meta property="og:description" content="<%= description %>"><meta property="og:url" content="<%= canonical %>"><meta property="og:type" content="<%= story ? 'article':'website' %>"><meta property="og:locale" content="pt_BR">
@@ -18,7 +19,7 @@
 <%- include('../partials/seo', {seoName:'Mapa dos Slots',seoImage:story?.image || ''}) %>
 <link rel="stylesheet" href="/css/brazil-edition.css?v=1"></head>
 <body class="mapa-site <%= isHome?'mapa-home':'mapa-inner' %>"><%- include('../partials/brazil-edition') %>
-<a class="mapa-skip" href="#main">Pular para o conteúdo</a>
+<a class="mapa-skip" href="#main" target="_self">Pular para o conteúdo</a>
 <div class="index-container">
 <%- include('header') %>
 <main id="main">
