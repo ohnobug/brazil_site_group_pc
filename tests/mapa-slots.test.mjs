@@ -14,9 +14,10 @@ const data={site:{id:'mapa',name:'Mapa dos Slots',domain:'mapadosslots.com.br',l
  articles:[{id:'local',slug:'local-news',title:'Notícia exclusiva do Mapa',summary:'Resumo publicado pela administração',body:'<p>Texto integral publicado pela administração.</p>',categoryId:'local',publishedAt:'2026-11-30T08:00:00Z',language:'pt-BR'}],
  ads:[{id:'home',name:'Anúncio inicial',kind:'image',placement:'home_top',imageUrl:'/mapa/favicon.svg',linkUrl:'/sobre',sortOrder:0},{id:'article',name:'Anúncio do artigo',kind:'image',placement:'article_top',imageUrl:'/mapa/favicon.svg',linkUrl:'/sobre',sortOrder:0}]};
 let server,port;
+const pipelinePages=new Map();
 before(async()=>{
  const app=express();app.set('view engine','ejs');app.set('views',path.resolve('views'));app.use(express.static(path.resolve('public')));
- const service=new ContentService();app.use(mapaSlotsMiddleware({domain:h=>service.domain(h),read:async h=>{if(h.endsWith(':404')){const e=new Error('disabled');e.getStatus=()=>404;throw e;}if(h.endsWith(':503'))throw new Error('offline');return data;}}));
+ const service=new ContentService();app.use(mapaSlotsMiddleware({domain:h=>service.domain(h),mapaPage:async(_host,key)=>pipelinePages.get(key)||null,read:async h=>{if(h.endsWith(':404')){const e=new Error('disabled');e.getStatus=()=>404;throw e;}if(h.endsWith(':503'))throw new Error('offline');return data;}}));
  app.use((_req,res)=>res.status(418).send('other domain'));
  server=await new Promise(resolve=>{const s=app.listen(0,'127.0.0.1',()=>resolve(s));});port=server.address().port;
 });
@@ -49,9 +50,9 @@ test('Mapa search and categories filter independently and escape search input',a
  r=await request('/buscar?q=%22%3E%3Cscript%3Ebad%3C%2Fscript%3E');assert.doesNotMatch(r.body,/<script>bad/);assert.match(r.body,/noindex,follow/);
  r=await request('/category/local');assert.match(r.body,/Notícia exclusiva do Mapa/);assert.match(r.body,/1 resultados/);
 });
-test('Mapa published articles render body and schema; reference details point to the exact source',async()=>{
+test('Mapa published articles render full bodies; unfinished routes show local preparation without external body CTAs',async()=>{
  let r=await request('/articles/local-news');assert.equal(r.status,200);assert.match(r.body,/Texto integral publicado pela administração/);assert.match(r.body,/NewsArticle/);assert.match(r.body,/Anúncio do artigo/);assert.match(r.body,/mapaHomeAnalytics/);
- const story=ref.articles.find(a=>a.image);r=await request(story.path);assert.equal(r.status,200);assert.ok(r.body.includes(story.source.replaceAll('&','&amp;')));assert.match(r.body,/portal independente/);assert.match(r.body,/mapaHomeAnalytics/);
+ const story=ref.articles.find(a=>a.image);r=await request(story.path);assert.equal(r.status,200);assert.match(r.body,/Conteúdo em preparação/);assert.doesNotMatch(r.body,/Abrir publicação original|Leia a publicação original|consulte a fonte original/);assert.match(r.body,/noindex,follow/);assert.match(r.body,/mapaHomeAnalytics/);
 });
 test('Mapa is host isolated and fails closed; SEO only includes local valid routes',async()=>{
  for(const route of ['/missing','/articles/missing','/conteudo/missing','/category/missing'])assert.equal((await request(route)).status,404);
@@ -78,6 +79,15 @@ test('full translated sources enrich existing detail URLs with one canonical rou
 test('article image proxy validates identifiers and cannot escape its Mapa host',async()=>{
  assert.equal((await request('/mapa/media/live/invalid/no.png')).status,404);
  assert.equal((await request('/mapa/media/live/invalid/no.png','faroldoslots.com.br')).status,418);
+});
+
+test('pipeline delivers source topics and newly discovered pages as local Portuguese SSR',async()=>{
+ const original=ref.articles.find(a=>a.path==='/conteudo/6a5849af16fbadeb');
+ for(const key of ['6a5849af16fbadeb','aaaaaaaaaaaaaaaa']){
+  pipelinePages.set(key,{path:'/conteudo/'+key,title:'Phantom Blade Zero',category:'jogos',source:original.source,state:'published',checkedAt:1796157887,article:{id:'full-topic',slug:'full-topic',title:'Phantom Blade Zero: guia completo',summary:'Informações completas',body:'<p>Primeiro parágrafo do original traduzido.</p><p>Último parágrafo com as informações completas.</p>',publishedAt:'2026-12-01T00:00:00Z',language:'pt-BR'}});
+  try{const r=await request('/conteudo/'+key);assert.equal(r.status,200);assert.match(r.body,/Primeiro parágrafo do original traduzido/);assert.match(r.body,/Último parágrafo/);assert.doesNotMatch(r.body,/noindex|Conteúdo em preparação|Abrir publicação original/);assert.ok(r.body.includes('canonical" href="https://mapadosslots.com.br/conteudo/'+key+'"'));}
+  finally{pipelinePages.delete(key);}
+ }
 });
 
 test('complete source bodies replace duplicate headline snapshots while preserving old article addresses',async()=>{

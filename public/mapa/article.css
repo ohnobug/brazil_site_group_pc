@@ -2,3 +2,5 @@
 .mapa-site .mapa-prose :is(p,li,td,th,blockquote){font-size:inherit;line-height:inherit}
 .mapa-site .mapa-prose>img{display:block;max-width:100%;height:auto;margin:28px auto;border-radius:8px}
 .mapa-site .mapa-prose p:empty{display:none}
+.mapa-site .mapa-prose iframe{display:block;width:100%;aspect-ratio:16/9;height:auto;min-height:220px;border:0;margin:24px auto}
+.mapa-site .mapa-prose{overflow-wrap:anywhere}
