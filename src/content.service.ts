@@ -15,7 +15,7 @@ export class ContentService {
       const response=await fetch(url,{signal:AbortSignal.timeout(8_000),cache:'no-store'});
       if(!response.ok)return null;
       const value=await response.json() as MapaPage;
-      if(value.path!=='/conteudo/'+key || typeof value.state!=='string' || (value.article && (typeof value.article.body!=='string'||value.article.language!=='pt-BR')))return null;
+      if(!/^\/conteudo\/[a-f0-9]{16}$/.test(value.path) || typeof value.state!=='string' || (value.article && (typeof value.article.body!=='string'||value.article.language!=='pt-BR')))return null;
       return value;
     }catch{return null;}
   }

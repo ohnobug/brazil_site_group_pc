@@ -66,6 +66,7 @@ export function mapaSlotsMiddleware(content: {domain:(host: string)=>string; rea
       if (/^\/conteudo\/[a-f0-9]{16}$/.test(path) && content.mapaPage) {
         const detail = await content.mapaPage(req.headers.host || '',path.slice('/conteudo/'.length));
         if (detail) {
+          if (detail.path!==path) return res.redirect(301,detail.path);
           pipelineState = detail.state;
           if (detail.article) story = {path:detail.path,title:detail.article.title,category:detail.category,image:'',source:detail.source,capturedAt:detail.article.publishedAt,summary:detail.article.summary,body:detail.article.body,published:true};
           else if (!story) story = {path:detail.path,title:detail.title || 'Conteúdo em preparação',category:detail.category,image:'',source:detail.source,capturedAt:new Date((detail.checkedAt || Date.now()/1000)*1000).toISOString(),summary:'',body:'',published:false};
