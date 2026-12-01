@@ -6,7 +6,7 @@
 <% if(selected){ %><meta property="og:image" content="https://exploraslots.com<%= selected.poster %>"><% } %>
 <% if(noindex){ %><meta name="robots" content="noindex,follow"><% } %>
 <%- include('../partials/seo',{seoName:'Explora Slots',seoImage:selected?.poster || ''}) %>
-<link rel="stylesheet" href="/explora/site.css?v=20261201-b3c15ccdcd"><script src="/explora/site.js?v=20261201-70c540c4c0" defer></script><script src="/js/site.js?v=1" defer></script>
+<link rel="stylesheet" href="/explora/site.css?v=20261201-5702a3d966"><script src="/explora/site.js?v=20261201-70c540c4c0" defer></script><script src="/js/site.js?v=1" defer></script>
 <% if(selected){ %><script type="application/ld+json"><%- json({'@context':'https://schema.org','@type':'ImageObject',name:selected.title,description:selected.description,contentUrl:'https://exploraslots.com'+selected.image,thumbnailUrl:'https://exploraslots.com'+selected.poster,encodingFormat:'image/gif',width:selected.width,height:selected.height,inLanguage:'pt-BR',creditText:'Fonte consultada: WiffleGif',isBasedOn:selected.source,mainEntityOfPage:canonical}) %></script><% } %>
 <link rel="stylesheet" href="/css/brazil-edition.css?v=1"></head><body class="gif-site"><%- include('../partials/brazil-edition') %>
 <a class="gif-skip" href="#main">Pular para o conteúdo</a>
