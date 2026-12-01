@@ -2,14 +2,19 @@ import { robotsTxt } from './seo';
 import type { Request, Response, NextFunction } from 'express';
 import type { PublicContent } from '../shared/types/content';
 import reference from './generated/mapa-home.json';
+import { mapaArticleMedia } from './mapa-media';
 
 const DOMAIN = 'mapadosslots.com.br';
+function sourceKey(value: string) {
+  try {const url = new URL(value); return url.hostname.toLowerCase() + url.pathname.replace(/_1(?=\.html$)/,'');} catch {return '';}
+}
+const referenceBySource = new Map(reference.articles.map(article=>[sourceKey(article.source),article]));
 const normalize = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const xml = (s: string) => s.replace(/[<>&"']/g, c => ({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&apos;'}[c]!));
 const policies: Record<string, {title: string; paragraphs: string[]}> = {
   '/sobre': {title:'Sobre o Mapa dos Slots', paragraphs:[
     'O Mapa dos Slots é um portal independente para quem vive os games no Brasil. Reunimos notícias, análises, guias, vídeos e informações sobre jogos.',
-    'A página inicial reúne uma edição de referência de 30 de novembro de 2026, com chamadas do Ali213 adaptadas ao português brasileiro. Não temos vínculo institucional com a publicação de origem. As páginas de leitura identificam e apontam para a fonte específica, onde estão a reportagem completa e as atualizações.',
+    'A página inicial reúne uma edição de referência de 30 de novembro de 2026, com chamadas do Ali213 adaptadas ao português brasileiro. As reportagens disponíveis na íntegra são traduzidas para português do Brasil, com texto e imagens da publicação original e indicação da fonte. As demais chamadas apontam para a fonte específica e suas atualizações.',
     'Os conteúdos publicados pela administração aparecem de forma independente no portal. A navegação é gratuita e não exige cadastro.',
   ]},
   '/privacidade': {title:'Privacidade', paragraphs:[
@@ -23,12 +28,19 @@ export function mapaSlotsMiddleware(content: {domain:(host: string)=>string; rea
   return async (req: Request, res: Response, next: NextFunction) => {
     if (!['GET', 'HEAD'].includes(req.method) || req.path === '/healthz') return next();
     try { if (content.domain(req.headers.host || '') !== DOMAIN) return next(); } catch { return next(); }
+    if (req.path.startsWith('/mapa/media/live/')) return mapaArticleMedia(req,res);
     try {
       const data = await content.read(req.headers.host || '');
       const path = req.path.replace(/\/$/, '') || '/';
       const q = typeof req.query.q === 'string' ? req.query.q.slice(0,120) : '';
-      const published = data.articles.map(a => ({path:'/articles/'+encodeURIComponent(a.slug),title:a.title,category:data.categories.find(c=>c.id===a.categoryId)?.slug || 'noticias',image:'',source:'',capturedAt:a.publishedAt,summary:a.summary,body:a.body,published:true}));
-      const all = [...published, ...reference.articles.map(a=>({...a,summary:'',body:'',published:false}))];
+      const published = data.articles.map(a => {
+        const original = referenceBySource.get(sourceKey(a.sourceUrl || ''));
+        return {path:original?.path || '/articles/'+encodeURIComponent(a.slug),alias:'/articles/'+encodeURIComponent(a.slug),title:a.title,category:original?.category || data.categories.find(c=>c.id===a.categoryId)?.slug || 'noticias',image:'',source:a.sourceUrl || '',capturedAt:a.publishedAt,summary:a.summary,body:a.body,published:true};
+      });
+      const byPath = new Map(published.map(a=>[a.path,a]));
+      const all = [...published, ...reference.articles.filter(a=>!byPath.has(a.path)).map(a=>({...a,summary:'',body:'',published:false}))];
+      const alias = published.find(a=>a.alias===path && a.path!==path);
+      if (alias) return res.redirect(301,alias.path);
       const categories = [...reference.categories, ...data.categories.filter(c=>!reference.categories.some(r=>r.slug===c.slug)).map(c=>({path:'/category/'+encodeURIComponent(c.slug),title:c.name,slug:c.slug}))];
       if (path === '/api/content') return res.json(data);
       if (path === '/robots.txt') return res.type('text/plain').send(robotsTxt(DOMAIN));

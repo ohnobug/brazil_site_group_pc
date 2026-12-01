@@ -60,3 +60,21 @@ test('Mapa is host isolated and fails closed; SEO only includes local valid rout
  let r=await request('/sitemap.xml');assert.match(r.body,/articles\/local-news/);assert.doesNotMatch(r.body,/ali213.net|\/buscar/);
  r=await request('/robots.txt');assert.match(r.body,/mapadosslots.com.br\/sitemap.xml/);assert.doesNotMatch(r.body,/Disallow: \/buscar/);
 });
+
+test('full translated sources enrich existing detail URLs with one canonical route',async()=>{
+ const story=ref.articles.find(a=>a.path==='/conteudo/fb667641f6f815d5');assert.ok(story);
+ const imported={id:'col-'+ 'a'.repeat(40),slug:'col-'+ 'a'.repeat(40),title:'Monster Hunter Wilds: pré-carregamento no Switch 2',summary:'A edição de Hong Kong custa HKD 223.',body:'<p>Primeiro parágrafo completo.</p><img src="/mapa/media/live/sample.png" alt="Imagem original"><p>Último parágrafo completo.</p><p>Fonte original: Ali213</p>',sourceUrl:story.source,publishedAt:'2026-12-01T00:00:00Z',language:'pt-BR'};
+ data.articles.push(imported);
+ try {
+  let r=await request(story.path);assert.equal(r.status,200);assert.match(r.body,/Primeiro parágrafo completo/);assert.match(r.body,/Último parágrafo completo/);assert.match(r.body,/Fonte original · Ali213/);assert.match(r.body,/Português do Brasil/);assert.match(r.body,/NewsArticle/);assert.doesNotMatch(r.body,/noindex|Leia a publicação original/);
+  assert.ok(r.body.includes('rel="canonical" href="https://mapadosslots.com.br'+story.path+'"'));
+  r=await request('/articles/'+imported.slug);assert.equal(r.status,301);assert.equal(r.headers.location,story.path);
+  r=await request('/sitemap.xml');assert.ok(r.body.includes(story.path));assert.ok(!r.body.includes('/articles/'+imported.slug));
+  r=await request('/buscar?q='+encodeURIComponent(imported.title));assert.match(r.body,/1 resultados/);
+ } finally {data.articles.pop();}
+});
+
+test('article image proxy validates identifiers and cannot escape its Mapa host',async()=>{
+ assert.equal((await request('/mapa/media/live/invalid/no.png')).status,404);
+ assert.equal((await request('/mapa/media/live/invalid/no.png','faroldoslots.com.br')).status,418);
+});
