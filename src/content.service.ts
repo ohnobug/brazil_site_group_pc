@@ -4,6 +4,8 @@ import type { SerialKind, ChapterDirectory, ChapterReading } from '../shared/typ
 import type { MapaPage } from './mapa-slots';
 
 export interface VehicleSpecification { id:number; title:string; year:number|null; sourceUrl:string; updatedAt:number; fields:{key:string;label:string;group:string;value:string;unit:string}[] }
+export interface GalleryPhoto { id:number; variantId:number; year:number; category:string; categoryLabel:string; label:string; url:string; thumbnail:string; sourceUrl:string; index:number; previousId:number|null; nextId:number|null }
+export interface VehicleGallery { items:GalleryPhoto[]; selected:GalleryPhoto|null; variants:{id:number;year:number;title:string;count:number}[]; categories:{id:string;label:string;count:number}[]; variantId?:number; variantTitle?:string; total:number; totalPhotos:number; page:number; pages:number; updatedAt:number; status:string }
 
 @Injectable()
 export class ContentService {
@@ -22,6 +24,20 @@ export class ContentService {
   private readonly cache = new Map<string, { value: PublicContent; expires: number }>();
   private readonly pending = new Map<string, Promise<PublicContent>>();
   private readonly parameterCache = new Map<string,{items:VehicleSpecification[];expires:number}>();
+
+  async vehicleGallery(host:string,car:string,options:Record<string,string|number|boolean>={}):Promise<VehicleGallery> {
+    const empty:VehicleGallery={items:[],selected:null,variants:[],categories:[],total:0,totalPhotos:0,page:1,pages:1,updatedAt:0,status:'pending'};
+    const url=new URL(`/v1/public/cars/${encodeURIComponent(car)}/gallery`,process.env.API_BASE||process.env.NUXT_API_BASE||'http://127.0.0.1:18081');
+    url.searchParams.set('domain',this.domain(host));for(const [key,value] of Object.entries(options))url.searchParams.set(key,String(value));
+    try {
+      const response=await fetch(url,{signal:AbortSignal.timeout(10_000)});
+      if(response.status===404)return {...empty,status:'notfound'};
+      if(!response.ok)throw new Error();
+      const gallery=await response.json() as VehicleGallery;
+      if(!Array.isArray(gallery.items)||gallery.items.length>96||!Array.isArray(gallery.variants)||!Array.isArray(gallery.categories)||!Number.isInteger(gallery.total)||!Number.isInteger(gallery.totalPhotos)||gallery.items.some(row=>!Number.isInteger(row.id)||typeof row.url!=='string'||!this.publicImage(row.url)||typeof row.thumbnail!=='string'||!this.publicImage(row.thumbnail)))throw new Error();
+      return gallery;
+    }catch{return {...empty,status:'unavailable'};}
+  }
 
   async vehicleParameters(host:string, car:string):Promise<{items:VehicleSpecification[];unavailable?:boolean}> {
     const domain=this.domain(host), key=domain+':'+car, cached=this.parameterCache.get(key);

@@ -62,7 +62,8 @@ class WebController {
     const parameterId='managedId' in selected&&typeof selected.managedId==='string'?selected.managedId:selected.id;
     const parameters='sourceModelId' in selected&&selected.sourceModelId?await this.content.vehicleParameters(req.headers.host||'',parameterId):{items:[]};
     const specification=parameters.items.find(row=>String(row.id)===query(req,'versao'))||parameters.items[0];
-    return res.render('brasilgiro/model', { ...m, title: `${selected.name} · BrasilGiro`, active: 'Carros', selected, detailImage, parameters, specification, relatedCars: m.catalog.cars.filter(c => c.id !== selected.id && (c.brand === selected.brand || c.type === selected.type)).slice(0,4) });
+    const gallery=await this.content.vehicleGallery(req.headers.host||'',parameterId,{preview:true,pageSize:8});
+    return res.render('brasilgiro/model', { ...m, title: `${selected.name} · BrasilGiro`, active: 'Carros', selected, detailImage, parameters, specification, gallery, relatedCars: m.catalog.cars.filter(c => c.id !== selected.id && (c.brand === selected.brand || c.type === selected.type)).slice(0,4) });
   }
 
   @Get(['buscar', 'noticias', 'videos', 'fotos']) async browse(@Req() req: Request, @Res() res: Response) {
@@ -89,7 +90,18 @@ class WebController {
     if (!selected || !selected.image) return this.notFound(res, m);
     if(selected.id!==id)return res.redirect(301,'/fotos/'+selected.id);
     const detailImage = 'managed' in selected ? selected.image : modelMedia[selected.id as keyof typeof modelMedia]?.image || selected.image;
-    return res.render('brasilgiro/gallery', { ...m, title: `Fotos do ${selected.name} · BrasilGiro`, active: 'Fotos', selected, detailImage });
+    const managedId='managedId' in selected&&typeof selected.managedId==='string'?selected.managedId:selected.id;
+    const category=['exterior','interior','space','detail'].includes(query(req,'categoria'))?query(req,'categoria'):'all';
+    const numeric=(key:string,fallback=0)=>/^\d{1,10}$/.test(query(req,key))?Number(query(req,key)):fallback;
+    const gallery=await this.content.vehicleGallery(req.headers.host||'',managedId,{variant:numeric('versao'),category,page:numeric('pagina',1)||1,image:numeric('imagem')});
+    if(gallery.status==='notfound')return this.notFound(res,m);
+    const galleryHref=(values:{image?:number|null;category?:string;variant?:number;page?:number})=>{
+      const params=new URLSearchParams();const variant=values.variant||gallery.variantId;if(variant)params.set('versao',String(variant));
+      const kind=values.category||category;if(kind!=='all')params.set('categoria',kind);
+      if(values.image)params.set('imagem',String(values.image));if(values.page&&values.page>1)params.set('pagina',String(values.page));
+      return '/fotos/'+selected.id+(params.size?'?'+params.toString():'');
+    };
+    return res.render('brasilgiro/gallery', { ...m, title: `Fotos do ${selected.name} · BrasilGiro`, active: 'Fotos', selected, detailImage, gallery, galleryCategory:category, galleryHref });
   }
 
   @Get('videos/:slug') async video(@Req() req: Request, @Param('slug') slug: string, @Res() res: Response) {
