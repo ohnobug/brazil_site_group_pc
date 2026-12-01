@@ -27,7 +27,7 @@ function request(route='/',host='centraldogiro.com') {
 }
 test('independent home contains complete Portuguese SSR and no reference-site connection',async()=>{
   assert.deepEqual(centralHome.rankings.map(items => items.length), [5, 5, 10]);
-  const r=await request();assert.equal(r.status,200);assert.match(r.body,/<html lang="pt-BR">/);assert.match(r.body,/Bem-vindo ao Central do Giro/);assert.match(r.body,/Kusuriya no Hitorigoto/);assert.match(r.body,/Notícias de anime e mangá/);assert.match(r.body,/Artigo independente/);assert.match(r.body,/canonical" href="https:\/\/centraldogiro.com\/"/);assert.match(r.body,/application\/ld\+json/);assert.doesNotMatch(r.body,/myanimelist|mxj\.|__NUXT__|react-dom|cdn\.myanime/i);assert.equal(r.headers['cache-control'],'no-store');assert.match(r.body,/centralHomeAnalytics/);
+  const r=await request();assert.equal(r.status,200);assert.match(r.body,/<html lang="pt-BR">/);assert.match(r.body,/Seu próximo anime começa aqui/);assert.match(r.body,/Kusuriya no Hitorigoto/);assert.match(r.body,/Notícias de anime e mangá/);assert.match(r.body,/Artigo independente/);assert.match(r.body,/canonical" href="https:\/\/centraldogiro.com\/"/);assert.match(r.body,/application\/ld\+json/);assert.doesNotMatch(r.body,/myanimelist|mxj\.|__NUXT__|react-dom|cdn\.myanime/i);assert.equal(r.headers['cache-control'],'no-store');assert.match(r.body,/centralHomeAnalytics/);
 });
 test('every homepage internal navigation and asset resolves locally',async()=>{
   const r=await request();const paths=[...new Set([...r.body.matchAll(/(?:href|src)="(\/[^"#]*)"/g)].map(m=>m[1].replaceAll('&amp;','&')))];assert.ok(paths.length>40);

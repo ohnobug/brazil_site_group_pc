@@ -10,6 +10,8 @@ import { farolSlotsMiddleware } from './farol-slots';
 import { rotaJogosMiddleware } from './rota-jogos';
 import { universoGiroMiddleware } from './universo-giro';
 import { mapaSlotsMiddleware } from './mapa-slots';
+import { searchPolicy } from './seo';
+import { exploraGifsMiddleware } from './explora-gifs';
 
 export async function createApp() {
   const app = await NestFactory.create<NestExpressApplication>(AppModule, { logger: ['error', 'warn'] });
@@ -23,6 +25,8 @@ export async function createApp() {
     res.setHeader('Cache-Control', 'no-store');
     next();
   });
+  app.use(searchPolicy);
+  app.use(exploraGifsMiddleware(app.get(ContentService)));
   registerJogosRadar(app);
   app.use(centralGiroMiddleware(app.get(ContentService)));
   app.use(farolSlotsMiddleware(app.get(ContentService)));

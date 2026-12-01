@@ -1,3 +1,4 @@
+import { robotsTxt } from './seo';
 import type { Request, Response, NextFunction } from 'express';
 import type { PublicContent } from '../shared/types/content';
 import home from './generated/farol-home.json';
@@ -24,9 +25,9 @@ export function farolSlotsMiddleware(content: { domain(host: string): string; re
       const q = typeof req.query.q === 'string' ? req.query.q.slice(0,120) : '';
       const sitemap = ['/', ...Object.keys(policies), ...home.offers.map(x => '/cassinos/' + x.slug), ...home.guides.map(x => x.path), ...data.articles.map(x => '/articles/' + encodeURIComponent(x.slug))];
       if (path === '/api/content') return res.json(data);
-      if (path === '/robots.txt') return res.type('text/plain').send(`User-agent: *\nAllow: /\nDisallow: /buscar\nDisallow: /api/\nSitemap: https://${DOMAIN}/sitemap.xml\n`);
+      if (path === '/robots.txt') return res.type('text/plain').send(robotsTxt(DOMAIN));
       if (path === '/sitemap.xml') return res.type('application/xml').send('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + [...new Set(sitemap)].map(p => `<url><loc>${escapeXml('https://' + DOMAIN + p)}</loc></url>`).join('') + '</urlset>');
-      let page = 'home', heading = 'Best Online Casinos in Brazil – Top-Rated Sites and Bonuses';
+      let page = 'home', heading = 'Cassinos online: ofertas e condições';
       let paragraphs: string[] = [], article: PublicContent['articles'][number] | undefined;
       const offer = home.offers.find(x => path === '/cassinos/' + x.slug);
       const guide = home.guides.find(x => x.path === path);

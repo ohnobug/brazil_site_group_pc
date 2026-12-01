@@ -8,8 +8,10 @@
   <% if (noindex) { %><meta name="robots" content="noindex,follow"><% } %>
   <link rel="icon" href="/rota/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/rota/reference.css?v=1"><link rel="stylesheet" href="/rota/site.css?v=2">
+  <link rel="stylesheet" href="/design/portals.css?v=20261201-3c42089b93">
   <script src="/rota/site.js?v=1" defer></script><script src="/js/site.js?v=1" defer></script>
-  <script type="application/ld+json"><%- json({'@context':'https://schema.org','@type':'WebSite',name:'Rota dos Jogos',url:'https://rotadosjogos.com.br/',inLanguage:'pt-BR',potentialAction:{'@type':'SearchAction',target:'https://rotadosjogos.com.br/buscar?q={search_term_string}','query-input':'required name=search_term_string'}}) %></script>
+
+<%- include('../partials/seo', {seoName:'Rota dos Jogos',seoImage:editorial?.image || ''}) %>
 </head>
 <body class="font-im-sans antialiased color-im-base-darker rota-site" style="--ancora-content-width:1328px">
 <a class="rota-skip" href="#main">Pular para o conteúdo</a>

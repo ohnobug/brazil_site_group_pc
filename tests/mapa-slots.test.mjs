@@ -58,5 +58,5 @@ test('Mapa is host isolated and fails closed; SEO only includes local valid rout
  assert.equal((await request('/','mapadosslots.com.br:404')).status,404);assert.equal((await request('/','mapadosslots.com.br:503')).status,503);
  for(const host of ['brasilgiro.com','centraldogiro.com','jogosradar.com','faroldoslots.com.br','rotadosjogos.com.br','exploraslots.com','universogiro.com.br','mapadosslots.com.br.attacker.test'])assert.equal((await request('/',host)).status,418);
  let r=await request('/sitemap.xml');assert.match(r.body,/articles\/local-news/);assert.doesNotMatch(r.body,/ali213.net|\/buscar/);
- r=await request('/robots.txt');assert.match(r.body,/mapadosslots.com.br\/sitemap.xml/);assert.match(r.body,/Disallow: \/buscar/);
+ r=await request('/robots.txt');assert.match(r.body,/mapadosslots.com.br\/sitemap.xml/);assert.doesNotMatch(r.body,/Disallow: \/buscar/);
 });

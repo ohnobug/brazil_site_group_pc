@@ -13,13 +13,15 @@
   <meta property="og:type" content="<%= pathname.startsWith('/articles/') ? 'article' : 'website' %>">
   <meta property="og:url" content="<%= canonical %>">
   <% if (automotive) { %><meta property="og:image" content="https://<%= site.domain %>/images/feature-1.webp"><% } %>
-  <% if (q || category || brand || type || electric) { %><meta name="robots" content="noindex,follow"><% } %>
+  <% if (noindex) { %><meta name="robots" content="noindex,follow"><% } %>
   <link rel="canonical" href="<%= canonical %>">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/css/site.css?v=1">
   <% if (automotive) { %><link rel="stylesheet" href="/css/event.css?v=1"><% } %>
+  <link rel="stylesheet" href="/design/portals.css?v=20261201-3c42089b93">
   <script src="/js/site.js?v=1" defer></script>
-  <script type="application/ld+json"><%- json({ '@context':'https://schema.org', '@type':'WebSite', name: automotive ? 'BrasilGiro' : site.name, url:'https://'+site.domain, inLanguage: automotive ? 'pt-BR' : site.language, potentialAction:{'@type':'SearchAction',target:'https://'+site.domain+'/buscar?q={search_term_string}','query-input':'required name=search_term_string'} }) %></script>
+
+<%- include('seo', {seoName:automotive ? 'BrasilGiro' : site.name,seoImage:automotive ? '/images/feature-1.webp' : ''}) %>
 </head>
 <body class="<%= automotive ? 'automotive' : 'publication' %>">
 <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>

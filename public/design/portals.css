@@ -1,0 +1,401 @@
+/* Editorial refinements. Loaded after each portal's original styles. */
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+:where(button,input,select,textarea) { font-family: inherit; }
+:where(a,button,input,select,textarea,[tabindex]):focus-visible { outline: 3px solid #1469c8; outline-offset: 4px; }
+:where(img) { max-width: 100%; }
+:where(.prose,.rota-prose,.mapa-prose,.cg-prose,.article-body) { overflow-wrap: anywhere; }
+:where(.prose,.rota-prose,.mapa-prose,.cg-prose,.article-body) a { text-underline-offset: .2em; }
+:where(h1,h2,h3) { text-wrap: pretty; }
+:where(.empty-state,.mapa-empty) { line-height: 1.7; }
+
+/* BrasilGiro: a clearer automotive magazine and a readable car finder. */
+body.automotive { --orange:#c54b00; --orange-dark:#a73d00; --bg:#f2f4f7; --ink:#202b3b; --muted:#596579; --line:#e0e5eb; --header:76px; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; font-size:16px; }
+.automotive .topbar { height:76px; gap:24px; border-bottom:1px solid var(--line); box-shadow:none; }
+.automotive .brand { font-size:26px; }
+.automotive .brand small { font-size:9px; color:#596579; letter-spacing:1px; white-space:nowrap; }
+.automotive .global-search { height:44px; border:1px solid #aeb9c7; border-radius:7px; }
+.automotive .global-search input { font-size:15px; flex:1; min-width:0; }
+.automotive .global-search button { background:#c54b00; color:#fff; }
+.automotive .sidebar { top:76px; border-right:1px solid var(--line); }
+.automotive .nav-item { font-size:12px; min-height:60px; }
+.automotive .nav-label { font-size:10px; color:#596579; }
+.automotive .page-main { max-width:1760px; margin-left:var(--sidebar); margin-right:0; padding-top:24px; }
+.automotive .panel { border:1px solid #e2e7ee; border-radius:10px; box-shadow:0 3px 12px #172b4504; }
+.automotive .top-grid { gap:24px; }
+.automotive .selector-panel,.automotive .hot-panel { height:auto; min-height:365px; }
+.automotive .selector-panel { padding:24px; }
+.automotive .car-search-fields { min-height:76px; height:auto; border-color:#d8e0e9; background:#f8fafc; }
+.automotive .car-search-fields label { font-size:12px; color:#596579; }
+.automotive .car-search-fields select { font-size:15px; min-height:36px; color:#202b3b; }
+.automotive .button-primary { background:#c54b00; color:#fff; border:0; border-radius:6px; min-height:44px; font-size:14px; }
+.automotive .button-primary:hover { background:#a73d00; }
+.automotive .recommend-tabs { gap:22px; margin:20px 0 10px; font-size:14px; }
+.automotive .mini-car>a>span { font-size:13px; }
+.automotive .mini-car>div { font-size:12px; }
+.automotive .brand-strip { border-top:1px solid var(--line); padding-top:18px; margin-top:20px; }
+.automotive .brand-strip a { font-size:11px; color:#596579; }
+.automotive .hot-tabs { min-height:56px; }
+.automotive .hot-tabs a { font-size:14px; }
+.automotive .hot-list { padding:12px 20px; }
+.automotive .hot-list li { font-size:13px; min-height:29px; height:auto; }
+.automotive .hot-footer { font-size:13px; min-height:44px; }
+.automotive .highlights,.automotive .video-section,.automotive .photo-section,.automotive .brands-section { margin-top:24px; padding:24px; }
+.automotive .section-heading { margin-bottom:20px; }
+.automotive .section-heading h2 { font-size:24px; letter-spacing:-.5px; }
+.automotive .feature-topic { font-size:20px; }
+.automotive .feature-image { border-radius:7px; }
+.automotive .feature-caption { font-size:20px; line-height:1.35; padding:34px 18px 16px; background:linear-gradient(transparent,#071320e8); }
+.automotive .feature-secondary { font-size:18px; height:auto; min-height:52px; line-height:1.45; margin-top:18px; }
+.automotive .feature-line { font-size:14px; line-height:1.6; }
+.automotive .news-card h3 { font-size:16px; line-height:1.45; }
+.automotive .news-card p { font-size:14px; color:#596579; }
+.automotive .news-card-body { padding:16px; }
+.automotive .slider-controls button { width:36px; height:36px; }
+.automotive .site-footer { margin-top:32px; padding:32px; }
+
+/* Central: retain the blue identity, give the artwork and text room. */
+body.central-site { margin:0; background:#f1f4f9; }
+.central-site .cg-page { background:transparent; color:#202c42; font:14px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif; }
+.central-site .cg-shell { max-width:1200px; padding:0 24px; }
+.central-site .cg-header { height:88px; }
+.central-site .cg-logo { font-size:34px; letter-spacing:-1.8px; }
+.central-site .cg-japan { position:static; width:auto; height:auto; border:0; padding-left:24px; margin-right:auto; font-size:16px; letter-spacing:1px; }
+.central-site .cg-japan small { font-size:10px; line-height:1.5; }
+.central-site .cg-account { gap:8px; margin-left:0; }
+.central-site .cg-account>a { min-height:40px; display:inline-flex; align-items:center; justify-content:center; font-size:13px; border-radius:5px; padding:8px 14px; }
+.central-site .cg-account .cg-hide-ads { background:#fff; border-color:#c8d4e9; color:#244688; }
+.central-site .cg-nav { height:56px; padding:0 12px; border-radius:8px 8px 0 0; background:#244688; }
+.central-site .cg-nav>ul>li>button { height:56px; padding:0 14px; font-size:14px; }
+.central-site .cg-submenu { top:56px; border-radius:0 0 6px 6px; }
+.central-site .cg-submenu a { font-size:14px; padding:10px 14px; }
+.central-site .cg-search { height:36px; border-radius:5px; }
+.central-site .cg-search :is(input,select) { font-size:14px; }
+.central-site .cg-search button { width:38px; }
+.central-site .cg-announcement { padding:12px 20px; font-size:13px; background:#e7eefb; border:0; }
+.central-site .cg-main { padding:28px 14px; border:1px solid #dde4ef; border-top:0; background:#fff; }
+.central-site .cg-main>h1 { padding:0 14px 26px; background:none; border:0; font-size:30px; line-height:1.2; letter-spacing:-1px; color:#182c50; }
+.central-site .cg-columns { grid-template-columns:minmax(0,1fr) 300px; gap:24px; padding-top:0; }
+.central-site .cg-left { border:0; }
+.central-site .cg-right { padding:0; }
+.central-site .cg-widget { margin:0 14px 32px; }
+.central-site .cg-widget-heading { padding:0 0 12px; margin-bottom:16px; border-color:#dde4ef; line-height:1.4; }
+.central-site .cg-widget-heading h2 { font-size:18px; line-height:1.4; color:#182c50; }
+.central-site .cg-widget-heading>a { font-size:12px; }
+.central-site .cg-banners { gap:12px; }
+.central-site .cg-feature-art { height:160px; border-radius:6px; }
+.central-site .cg-banners p { font-size:13px; line-height:1.5; margin-top:10px; }
+.central-site .cg-track { gap:16px; }
+.central-site .cg-card { border:0; border-radius:6px; background:#f3f6fb; }
+.central-site .cg-season .cg-card,.central-site .cg-season .cg-poster { width:156px; height:220px; }
+.central-site .cg-card h3 { font:600 13px/1.5 system-ui,sans-serif; padding:8px; }
+.central-site .cg-ranking { background:#f3f6fb; border:1px solid #e4eaf3; border-radius:7px; padding:16px; margin-bottom:20px; }
+.central-site .cg-ranking-heading { background:transparent; border-bottom:1px solid #dce4f1; padding:0 0 12px; margin-bottom:16px; }
+.central-site .cg-ranking-heading h2 { font-size:14px; line-height:1.4; }
+.central-site .cg-rank-info h3 { font-size:13px; line-height:1.45; }
+.central-site .cg-rank-info p { font-size:12px; color:#59677c; }
+.central-site .cg-news-item { grid-template-columns:68px minmax(0,1fr); gap:16px; padding:16px 0; }
+.central-site .cg-news-item img { width:68px; height:94px; border-radius:4px; }
+.central-site .cg-news-item h3 { font-size:16px; line-height:1.45; }
+.central-site .cg-news-item p { font-size:14px; line-height:1.7; margin:6px 0; }
+.central-site .cg-muted { color:#59677c; }
+.central-site .cg-discussion { padding:16px 0; }
+.central-site .cg-discussion h3 { font-size:15px; }
+.central-site .cg-footer { background:#162b4c; color:#c8d5e9; font-size:13px; margin-top:40px; padding-block:40px; }
+.central-site .cg-footer a { color:#dce8ff; }
+.central-site .cg-footer-rankings h3 { color:#fff; font-size:15px; border-color:#3b5071; }
+.central-site .cg-footer nav { border-color:#3b5071; }
+.central-site .cg-join { padding:24px 0; }
+
+/* Jogos Radar: literary typography with its recognizable golden accent. */
+body.literary { --radar-accent:#f2c14e; --radar-hover:#935025; --radar-muted:#66605b; background:#fff; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; }
+.literary .qm-header-row.con { height:88px; }
+.literary .radar-logo strong { font-family:Georgia,serif; font-weight:700; font-size:30px; letter-spacing:-1px; }
+.literary .radar-mark { border-radius:8px; transform:none; }
+.literary .radar-slogan { font-size:13px; color:#68605a; letter-spacing:.4px; }
+.literary .qm-search { border-color:#92754b; height:40px; }
+.literary .qm-search input { font-size:15px; }
+.literary .a-search-btn { background:#f2c14e; color:#302516; }
+.literary .qm-mod-th .s-tit { font-family:Georgia,serif; color:#302516; }
+.literary .qm-mod-th .s-tit em { font-size:23px; }
+.literary .rank-list-box-title em { font-size:19px; line-height:1.4; }
+.literary .qm-card-inner { border:1px solid #e8e1d8; box-shadow:none; }
+.literary .qm-mod-th { margin-bottom:18px; }
+.literary .rank-list-box .s-title { font-size:16px; line-height:1.45; }
+.literary .rank-list-box .s-des,.literary .rank-list-box .s-author { font-size:12px; color:#68605a; }
+.literary .rank-list-box .s-heat { color:#8b5416; }
+.literary .book-list-item .s-title a { font-size:17px; line-height:1.5; }
+.literary .book-list-item .s-desc { font-size:14px; line-height:1.7; color:#68605a; }
+.literary .qm-book-cover { border-radius:3px 6px 6px 3px; box-shadow:3px 5px 12px #32281718; }
+.literary .qm-book-cover img { transition:transform .2s ease; }
+.literary .qm-book-cover:hover img { transform:scale(1.025); }
+.literary .category-list-item { font-size:13px; line-height:1.7; }
+.literary .qm-user-avator .iconfont { display:none; }
+.literary .radar-footer { background:#292720; color:#d1cdc4; margin-top:40px; padding:40px 20px; font-size:13px; }
+.literary .radar-footer nav { color:#fff; font-size:15px; }
+.literary .book-detail,.literary .prose { font-size:17px; line-height:1.8; }
+
+/* Farol: restrained comparison design and comfortable reading. */
+body.farol-site { --farol-navy:#111d36; --farol-red:#a93436; --farol-green:#176b55; background:#f4f6fa; color:#223047; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; font-size:16px; }
+.farol-site .site-header,.farol-site .main-navigation { background:#111d36; }
+.farol-site .inside-header { padding-block:18px; }
+.farol-site .site-header .header-image { height:48px; }
+.farol-site .main-navigation .main-nav ul li a { font-size:13px; letter-spacing:.1px; }
+.farol-site .inside-article { background:#fff; padding:40px; border-radius:8px; }
+.farol-site .site-content { padding-top:32px; }
+.farol-site .entry-title { font-size:clamp(28px,3vw,42px); line-height:1.2; letter-spacing:-1px; max-width:900px; color:#162b43; }
+.farol-site .profile-card { padding-block:16px; }
+.farol-site .entry-content { line-height:1.8; }
+.farol-site .entry-content :is(h2,h3) { color:#162b43; line-height:1.3; margin-block:32px 16px; }
+.farol-site .entry-content h2 { font-size:28px; }
+.farol-site .entry-content h3 { font-size:22px; }
+.farol-site .entry-content>p { max-width:78ch; }
+.farol-site .zms-sctablerow1 { background:#111d36; border:0; border-radius:7px 7px 0 0; padding-block:14px; font-size:12px; letter-spacing:.6px; }
+.farol-site .zms-sctablerow1 :is(.zms-rank-col,.zms-bonus-col,.zms-rate-col,.zms-vis-col) { color:#fff; }
+.farol-site .zms-sctablerow2 { background:#fff; border:1px solid #dce3ed; border-radius:7px; box-shadow:none; margin-top:12px; }
+.farol-site .zms-rank-col { color:#6a7689; font-size:21px; }
+.farol-site .zms-bonus-col strong { font-size:18px; line-height:1.4; color:#152943; }
+.farol-site .zms-rate-col.list { font-size:14px; line-height:1.6; }
+.farol-site a.zms-button.playb { display:inline-flex; align-items:center; justify-content:center; min-height:48px; background:#176b55; color:#fff; border:0; border-radius:6px; box-shadow:none; font-size:14px; letter-spacing:.8px; text-shadow:none; padding:12px 20px; }
+.farol-site a.zms-button.playb:hover { background:#10513f; }
+.farol-site .farol-banner-link img { border:0; border-radius:7px; }
+.farol-site .farol-notice { background:#eef4f7; border-color:#386b85; }
+.farol-site :is(input[type=search],input[type=text],button) { min-height:44px; }
+.farol-site .site-footer { background:#111d36; color:#d4dfed; }
+
+/* Rota: quiet financial editorial hierarchy, narrower and better balanced. */
+body.rota-site { --rota-ink:#1c2737; --rota-blue:#065bb6; --rota-line:#dde3ea; color:#1c2737; background:#fff; }
+.rota-site [data-ds-element=header-main] { background:#111d2b; min-height:84px; }
+.rota-site .top-menu-header { background:#111d2b; }
+.rota-site [data-ds-component=top-menu]>ul { display:flex; align-items:center; justify-content:center; gap:0; padding-inline:24px; }
+.rota-site [data-ds-component=top-menu]>ul>li { margin:0; padding-inline:10px; }
+.rota-site [data-ds-component=top-menu] a { display:inline-flex; align-items:center; min-height:44px; font-size:13px; white-space:nowrap; color:#d5deea; }
+.rota-site [data-ds-component=top-menu] [data-current=true] a { color:#fff; }
+.rota-site .rota-wordmark { font-family:Georgia,serif; font-size:32px; letter-spacing:-1.2px; }
+.rota-site [data-ds-component=card] { border-radius:6px; }
+.rota-site [data-ds-component=card] img { border-radius:5px; }
+.rota-site [data-ds-element=card-title] { letter-spacing:-.4px; line-height:1.35; text-wrap:pretty; }
+.rota-site [data-ds-component=section-title] { border-color:#dde3ea; }
+.rota-site .rota-content { padding-block:40px 64px; }
+.rota-site .rota-title { font-family:Georgia,serif; font-weight:700; font-size:clamp(32px,4vw,48px); line-height:1.15; letter-spacing:-1px; }
+.rota-site .rota-grid { gap:32px 24px; }
+.rota-site .rota-grid img { height:auto; aspect-ratio:16/10; border-radius:5px; }
+.rota-site .rota-grid h2,.rota-site .rota-grid h3 { font-size:21px; line-height:1.4; }
+.rota-site .rota-grid p { font-size:16px; color:#536176; }
+.rota-site .rota-kicker { font-size:12px; color:#526176; }
+.rota-site .rota-prose { max-width:72ch; margin-inline:auto; font-size:18px; line-height:1.85; }
+.rota-site .rota-search input { border-color:#8392a6; border-radius:5px; font-size:16px; }
+.rota-site .rota-button,.rota-site .rota-search button { background:#065bb6; border-radius:5px; min-height:44px; }
+.rota-site .splide__slide { border-radius:6px; overflow:hidden; }
+
+/* Universo: navy, court amber, stronger photography and scores. */
+body.ug-site { --primary:#102745; --link:#075eb4; --text:#213047; --muted:#58677a; --page:#f1f4f8; --rule:#dfe6ef; --radius:8px; padding-top:68px; background-image:none; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; font-size:16px; }
+.ug-site .ug-header { height:68px; background:#102745; border-bottom:1px solid #28405f; }
+.ug-site .primary-nav>a { height:68px; font-size:14px; border-bottom-width:3px; }
+.ug-site .primary-nav>a.active { border-color:#f2ba54; }
+.ug-site .brand-br { background:#f2ba54; }
+.ug-site .score-strip { height:154px; padding-block:18px; gap:8px; }
+.ug-site .scores-track { height:118px; gap:12px; }
+.ug-site .score-card { border:1px solid #dfe6ef; border-radius:7px; box-shadow:none; }
+.ug-site .game-status { font-size:11px; color:#58677a; }
+.ug-site .score-team { font-size:13px; }
+.ug-site .score-team b { font-size:18px; }
+.ug-site .score-link { font-size:12px; }
+.ug-site .hero { border-radius:9px; aspect-ratio:2.3; margin-bottom:28px; }
+.ug-site .hero-content { padding:0 48px 88px; }
+.ug-site .hero-text { width:48%; }
+.ug-site .hero h2 { font-size:clamp(30px,3.5vw,48px); font-weight:750; line-height:1.12; letter-spacing:-1.2px; }
+.ug-site .hero-kicker { color:#f2ba54; font-size:12px; font-weight:700; }
+.ug-site .hero-link { border:1px solid #fff9; border-radius:5px; height:46px; line-height:44px; width:132px; font-size:16px; margin-top:24px; font-weight:600; }
+.ug-site .hero-link:hover { background:#fff; color:#102745; }
+.ug-site .hero-controls { bottom:26px; }
+.ug-site .panel { border:1px solid #dfe6ef; border-radius:8px; padding:24px; margin-bottom:24px; box-shadow:none; }
+.ug-site .section-heading { margin-bottom:20px; padding-bottom:12px; border-bottom:1px solid #e4eaf2; }
+.ug-site .section-heading h2 { font-size:24px; letter-spacing:-.5px; }
+.ug-site .section-heading>a { font-size:13px; }
+.ug-site .sidebar .section-heading h2 { font-size:19px; }
+.ug-site .hot-news li { padding-block:14px; }
+.ug-site .hot-news li>a { font-size:15px; line-height:1.5; }
+.ug-site .card h3,.ug-site .story-card h3 { font-size:17px; line-height:1.4; }
+.ug-site .ug-footer { background:#102745; margin-top:40px; }
+.ug-site .article-body { font-size:18px; line-height:1.85; max-width:72ch; }
+
+/* Mapa: clearer sections and a compact, usable directory. */
+body.mapa-site { background:#f0f3f6; color:#263344; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; }
+.mapa-site .header { background:#fff; box-shadow:none; border-bottom:1px solid #e0e5eb; }
+.mapa-site .top-container { background:#fff; border:1px solid #dfe5ec; border-radius:8px; box-shadow:none; }
+.mapa-site .channel-con { background:#f6f8fb; border-top:1px solid #dfe5ec; box-shadow:none; }
+.mapa-site .index-header { background:transparent; }
+.mapa-site .index-header>div span,.mapa-site .index-header>a span { font-size:12px; color:#405168; }
+.mapa-site #main .section,.mapa-site #main>.section1>div,.mapa-site .mapa-slot-wide,.mapa-site .mapa-slot-side,.mapa-site .mapa-content { background:#fff; border:0; outline:1px solid #dfe5ec; border-radius:8px; box-shadow:none; }
+.mapa-site .mapa-editorial-slot h2 { color:#a53920; font-size:16px; }
+.mapa-site .part-title { border-color:#e1e6ed; }
+.mapa-site .part-title>span { font-weight:750; color:#263344; font-size:20px; }
+.mapa-site .s1-m-1,.mapa-site .s1-m-2,.mapa-site .s1-m-1 .toggle-con-ul,.mapa-site .s1-m-1 .toggle-con-li,.mapa-site .s1-m-1 .s1-m-li,.mapa-site .rdzx-ul,.mapa-site .rdzx-li { height:auto; min-height:0; }
+.mapa-site .s1-m-2 { margin-top:24px; }
+.mapa-site .news-link-ul li>a { font-size:13px; color:#35445a; }
+.mapa-site .news-link-ul li>a:hover { color:#a53920; }
+.mapa-site .toggle-style1-ul .toggle-li { color:#526176; }
+.mapa-site .toggle-style1-ul .toggle-li.active { color:#a53920; }
+.mapa-site .gifts-con { grid-template-columns:38px minmax(0,1fr) 64px 70px; }
+.mapa-site .three-col .gifts-con { grid-template-columns:38px minmax(0,1fr) 70px; }
+.mapa-site .gifts-ul .gifts-con a { min-width:68px; width:68px; padding:0 4px; font-size:11px; color:#fff; background:#b53e23; line-height:30px; height:30px; border-radius:5px; overflow:visible; text-overflow:clip; }
+.mapa-site .l-silde-last .gifts-con a { min-width:68px; }
+.mapa-site .gifts-con>span:last-child { overflow:visible; }
+.mapa-site .s3-to-buy1 { background:none; }
+.mapa-site .mapa-game-cta { background:#fbeee8; border-left:3px solid #b53e23; border-radius:5px; }
+.mapa-site .mapa-mobile-promo { background:#a63720; border-radius:5px; }
+.mapa-site .ranking-head { min-height:38px; height:auto; font-size:12px; }
+.mapa-site .ranking-container .part-title span { font-size:18px; }
+.mapa-site .mapa-prose,.mapa-site .mapa-deck { font-size:18px; line-height:1.85; }
+.mapa-site .mapa-content>h1 { font-size:clamp(28px,3vw,40px); line-height:1.2; letter-spacing:-.7px; }
+.mapa-site .mapa-search input { font-size:16px; border-color:#8392a6; }
+.mapa-site .mapa-footer-bottom { color:#e0e6ee; background:#18283d; }
+.mapa-site .mapa-footer-bottom>a,.mapa-site .mapa-footer-bottom a { color:#f5bba5; }
+
+@media(max-width:1100px) {
+  .central-site .cg-japan { display:none; }
+  .central-site .cg-columns { grid-template-columns:minmax(0,1fr) 270px; gap:12px; }
+  .automotive .top-grid { grid-template-columns:minmax(0,1fr); }
+  .automotive .hot-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4px 24px; }
+  .automotive .hot-panel { min-height:0; }
+  .automotive .recommend-tabs { gap:18px; }
+  .ug-site .primary-nav>a { padding-inline:6px; font-size:13px; }
+  .rota-site [data-ds-component=top-menu]>ul { justify-content:flex-start; }
+  .rota-site main .flex { min-width:0; }
+  .rota-site main .flex>div { min-width:0; overflow-wrap:anywhere; }
+  .mapa-site .channel-con { width:100%; max-width:100%; box-sizing:border-box; height:auto; max-height:390px; overflow:auto; }
+  .mapa-site .channel-con>.toggle-con-li,.mapa-site .channel-con>.toggle-con-li>ul { width:100%; box-sizing:border-box; }
+  .mapa-site .channel-con li { display:grid; grid-template-columns:70px minmax(0,1fr); width:100%; height:auto; min-height:42px; padding-block:6px; box-sizing:border-box; }
+  .mapa-site .channel-con li>div { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:4px; width:auto; height:auto; }
+  .mapa-site .channel-con li>div em { float:none; width:auto; max-width:100%; margin:0; }
+  .mapa-site .channel-con li>div em a { width:100%; max-width:100%; }
+  .mapa-site .section1 { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.35fr); gap:20px; }
+  .mapa-site .section1>div { float:none; width:auto; min-width:0; margin:0; box-sizing:border-box; }
+  .mapa-site .section1>.section1-right { grid-column:1/-1; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+  .mapa-site .section1-right>div { width:100%; min-width:0; margin:0; box-sizing:border-box; }
+}
+@media(max-width:800px) {
+  .automotive .topbar { height:72px; flex-wrap:wrap; }
+  .automotive .page-main { padding:20px 16px 0; }
+  .automotive .sidebar { top:72px; }
+  .automotive .selector-panel { padding:20px 16px; min-height:0; }
+  .automotive .recommend-tabs { overflow:auto; white-space:nowrap; padding-bottom:8px; }
+  .automotive .recommend-tabs a { font-size:13px; }
+  .automotive .car-search-fields select { font-size:14px; }
+  .automotive .car-search-fields label { font-size:11px; }
+  .automotive .car-search .find-car-label { display:none; }
+  .automotive .car-search-fields { flex:1; padding:12px; gap:10px; }
+  .automotive .brand-strip { padding-top:16px; }
+  .automotive .mini-car>a>span { font-size:13px; }
+  .automotive .highlights,.automotive .video-section,.automotive .photo-section,.automotive .brands-section { padding:20px 16px; }
+  .automotive .section-heading h2 { font-size:21px; }
+  .automotive .feature-topic { font-size:15px; }
+  .automotive .section-heading { gap:12px; }
+  .automotive .feature-caption { font-size:19px; }
+  .central-site .cg-shell { padding-inline:16px; }
+  .central-site .cg-header { height:80px; }
+  .central-site .cg-logo { font-size:28px; }
+  .central-site .cg-account>a { min-width:0; font-size:12px; padding:8px 10px; }
+  .central-site .cg-account .cg-hide-ads { display:none; }
+  .central-site .cg-nav { height:auto; min-height:96px; flex-wrap:wrap; padding:0 10px 12px; }
+  .central-site .cg-nav>ul { width:100%; height:44px; justify-content:space-between; }
+  .central-site .cg-nav>ul>li>button { height:44px; padding-inline:10px; font-size:13px; }
+  .central-site .cg-submenu { top:44px; }
+  .central-site .cg-search { width:100%; max-width:none; height:40px; }
+  .central-site .cg-search input { font-size:16px; }
+  .central-site .cg-announcement { font-size:12px; text-align:left; }
+  .central-site .cg-main { padding:24px 0; }
+  .central-site .cg-main>h1 { font-size:28px; padding-bottom:24px; }
+  .central-site .cg-columns { display:block; }
+  .central-site .cg-banners { gap:10px; }
+  .central-site .cg-feature-art { height:130px; padding:10px; }
+  .central-site .cg-feature-art>span { font-size:16px; }
+  .central-site .cg-right { padding:0 14px; }
+  .central-site .cg-ranking { margin-top:20px; }
+  .central-site .cg-footer-rankings { display:none; }
+  .literary .qm-search input { font-size:16px; }
+  .literary .qm-mod-th .s-tit em { font-size:21px; }
+  .literary .book-list-item .s-title a { font-size:16px; }
+  .literary .qm-card-inner { border-radius:6px!important; }
+  .farol-site .inside-article { padding:28px 20px; }
+  .farol-site .site-content { padding-top:16px; }
+  .farol-site .entry-title { font-size:30px; letter-spacing:-.7px; }
+  .farol-site .entry-content h2 { font-size:25px; }
+  .farol-site .zms-bonus-col strong { font-size:18px; }
+  .farol-site a.zms-button.playb { min-height:48px; }
+  .rota-site .rota-title { font-size:34px; }
+  .rota-site .rota-grid h2,.rota-site .rota-grid h3 { font-size:18px; }
+  .rota-site [data-ds-element=header-main] { min-height:76px; }
+  .ug-site .primary-nav>a { height:48px; font-size:16px; }
+  .ug-site .hero { aspect-ratio:1.25; }
+  .ug-site .hero-content { padding:24px 24px 72px; }
+  .ug-site .hero-text { width:100%; justify-content:flex-end; }
+  .ug-site .hero h2 { font-size:30px; max-width:21ch; }
+  .ug-site .hero-link { margin-top:18px; }
+  .ug-site .panel { padding:20px 16px; }
+  .ug-site .section-heading h2 { font-size:22px; }
+  .mapa-site .index-header { min-height:100px; height:auto; padding-bottom:12px; }
+  .mapa-site .index-header>div,.mapa-site .index-header>a { min-height:56px; }
+  .mapa-site .channel-con { max-height:230px; }
+  .mapa-site .gifts-con { grid-template-columns:34px minmax(0,1fr) 62px 70px; }
+  .mapa-site .three-col .gifts-con { grid-template-columns:34px minmax(0,1fr) 70px; }
+}
+@media(max-width:760px) {
+  .mapa-site .section1 { display:block; }
+  .mapa-site .section1>div { width:100%; margin:0 0 20px; }
+  .mapa-site .section1>.section1-right { display:block; }
+  .mapa-site .channel-con li>div { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .mapa-site .channel-con { max-height:230px; }
+  .mapa-site .channel-ul { box-sizing:border-box; width:100%; max-width:100%; }
+}
+@media(max-width:480px) {
+  .automotive .global-search input { font-size:14px; width:0; }
+  .automotive .global-search { max-width:none; }
+  .automotive .car-search-fields { display:grid; grid-template-columns:1fr 1fr; }
+  .automotive .car-search-fields label { min-width:0; }
+  .automotive .car-search-fields select { width:100%; font-size:14px; }
+  .automotive .car-search-fields .button-primary { grid-column:1/-1; font-size:14px; }
+  .automotive .hot-list { display:block; }
+  .automotive .hot-list li { min-height:34px; font-size:13px; }
+  .automotive .feature-topic { max-width:none; font-size:14px; margin-left:0; flex-basis:100%; }
+  .automotive .slider-controls { margin-left:auto; }
+  .central-site .cg-account>a:not(.cg-signup) { display:none; }
+  .central-site .cg-banners { display:grid; grid-template-columns:1fr; gap:20px; }
+  .central-site .cg-feature-art { height:140px; }
+  .central-site .cg-banners>a { display:grid; grid-template-columns:140px minmax(0,1fr); gap:14px; align-items:center; }
+  .central-site .cg-banners p { margin:0; font-size:14px; }
+  .central-site .cg-widget-heading h2 { font-size:17px; }
+  .central-site .cg-nav>ul>li>button { padding-inline:6px; font-size:12px; }
+  .central-site .cg-nav>ul { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); height:auto; }
+  .central-site .cg-nav>ul>li>button { width:100%; font-size:14px; }
+  .central-site .cg-nav .cg-search { margin-top:8px; }
+  .central-site .cg-nav>ul>li:nth-child(3n) .cg-submenu { left:auto; right:0; }
+  .literary .radar-logo strong { font-size:25px; }
+  .literary .radar-mark { width:36px; height:36px; }
+  .literary .qm-mod-th .s-tit em { font-size:20px; }
+  .farol-site .inside-article { padding:24px 16px; }
+  .farol-site .entry-title { font-size:28px; }
+  .rota-site .rota-content { padding-inline:20px; }
+  .rota-site .rota-grid { grid-template-columns:1fr; }
+  .rota-site .rota-wordmark { font-size:24px; }
+  .ug-site .hero h2 { font-size:28px; }
+  .ug-site .hero { aspect-ratio:1.05; }
+  .ug-site .hero-photo { width:100%; }
+  .ug-site .hero-photo img { width:100%; height:100%; object-fit:cover; }
+  .ug-site .hero-photo:after { background:linear-gradient(0deg,#061326ef,transparent 95%); box-shadow:none; }
+  .ug-site .hero-content { justify-content:flex-end; }
+  .ug-site .hero-text { min-height:0; }
+  .mapa-site .index-header { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; padding:16px 12px; }
+  .mapa-site .index-header>.to-index { position:static; grid-column:1/-1; grid-row:1; justify-self:center; width:210px; height:82px; min-height:0; margin:0 0 8px; background-size:210px 95px; }
+  .mapa-site .index-header>div,.mapa-site .index-header>a:not(.to-index) { float:none; width:auto; margin:0; min-height:60px; }
+  .mapa-site .index-header::after { display:none; }
+  .mapa-site .index-header .index-header-hover { max-width:280px; }
+  .mapa-site .channel-ul { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4px; padding:8px; }
+  .mapa-site .channel-ul .toggle-li { width:auto; min-height:44px; margin:0; padding-inline:8px; font-size:13px; }
+  .mapa-site .index-header>div span,.mapa-site .index-header>a span { font-size:11px; }
+  .mapa-site .part-title>span { font-size:19px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto; }
+  *,*::before,*::after { animation:none!important; transition:none!important; scroll-behavior:auto!important; }
+}

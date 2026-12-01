@@ -2,7 +2,7 @@
 
 NestJS 11 + Express + EJS 服务端渲染的站群前台。页面直接返回完整 HTML，没有 Vue/React/SPA 或客户端 hydration。所有站点共用一个容器，通过网关保留的 `Host` 读取对应站点；未知或停用站点返回 404。
 
-域名模板：`brasilgiro.com` 使用汽车门户首页；`centraldogiro.com` 使用独立动漫门户；`jogosradar.com` 使用图书门户；`faroldoslots.com.br` 使用独立对比门户；`rotadosjogos.com.br` 使用 InfoMoney 参考布局的经济新闻门户。`universogiro.com.br` 使用 NBA China 参考布局的巴西葡语篮球门户。`mapadosslots.com.br` 使用游侠网参考布局的巴西葡语游戏门户，缺失的外部广告区域由本地推荐内容补齐。其余域名保留通用文章页面。文章、分类、广告、统计继续从管理 API 的公开快照读取。独立模板的静态目录/编辑内容与管理后台新发布文章共同展示。
+域名模板：`exploraslots.com` 使用参考 WiffleGif 的独立巴西葡语 GIF 门户；`brasilgiro.com` 使用汽车门户首页；`centraldogiro.com` 使用独立动漫门户；`jogosradar.com` 使用图书门户；`faroldoslots.com.br` 使用独立对比门户；`rotadosjogos.com.br` 使用 InfoMoney 参考布局的经济新闻门户。`universogiro.com.br` 使用 NBA China 参考布局的巴西葡语篮球门户。`mapadosslots.com.br` 使用游侠网参考布局的巴西葡语游戏门户，缺失的外部广告区域由本地推荐内容补齐。其余域名保留通用文章页面。文章、分类、广告、统计继续从管理 API 的公开快照读取。独立模板的静态目录/编辑内容与管理后台新发布文章共同展示。
 
 数据缓存在 Node 服务中按**域名**独立保存，TTL 60 秒，并发请求合并；过期后 API 失败不会返回无限期旧内容。浏览器和网关不叠加缓存 TTL。发布或下架后，前台最多约 60 秒更新。
 
@@ -34,3 +34,8 @@ Umami SDK 根据后端公开配置自动加载，按当前站点域名过滤、�
 
 
 Universo Giro 专属模板位于 `views/universo`，资源位于 `public/universo`，域名中间件为 `src/universo-giro.ts`。`/partidas` 避开现有图书站静态目录 `/jogos`；新闻、视频、球队与球员详情、搜索、robots/sitemap 均为 SSR。编辑参考内容与 2026-11-29 赛果是注明日期的静态快照，后台新发布文章继续从 API 读取；完整视频与报道链接到对应官方来源。资源来源见 `public/universo/sources.json`，离线更新脚本为 `scripts/prepare-universo-reference.py`。本轮没有完成浏览器逐像素截图验收，详见 `reports/universo-design-plan.md` 与验证报告。
+
+
+Explora Slots 的 GIF 模板位于 `views/explora`，资源位于 `public/explora`，域名中间件为 `src/explora-gifs.ts`。首批 30 个真实 GIF 配有 pt-BR 标题、说明和情绪标签，本地 WebP 预览默认静止，用户可逐个或整页播放/暂停；分类、搜索、三页列表、详情、下载与来源说明均为独立页面。来源和文件校验值见 `public/explora/sources.json`；离线资源维护脚本为 `scripts/prepare-explora-gifs.py`。
+
+2026-12-01 八站视觉优化采用 Website Design 的可读性、间距、对比和响应式指导，按主题分别调整；样式位于 `public/design/portals.css`，Explora 使用独立样式。设计和 SEO 策略见 `reports/design-refresh-2026-12-01.md`、`reports/seo-strategy-2026-12-01.md`。搜索页允许爬虫读取 noindex；Rota、Universo、Mapa 的外部报道摘要页不提交索引，完整后台文章保持可索引。GIF 分页有独立 canonical，详情使用 ImageObject。

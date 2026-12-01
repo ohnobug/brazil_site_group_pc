@@ -1,3 +1,4 @@
+import { robotsTxt } from './seo';
 import type { Request, Response, NextFunction } from 'express';
 import type { PublicContent } from '../shared/types/content';
 import reference from './generated/rota-home.json';
@@ -32,9 +33,9 @@ export function rotaJogosMiddleware(content: {domain:(host:string)=>string; read
       const resource = reference.pages.find(p=>p.path===path);
       const editorial = reference.articles.find(a=>a.path===path);
       const article = data.articles.find(a=>'/articles/'+encodeURIComponent(a.slug)===path);
-      const urls = ['/',...Object.keys(policies),...reference.categories.map(c=>c.path),...reference.pages.map(p=>p.path),...all.map(a=>a.path),...data.categories.map(c=>'/category/'+encodeURIComponent(c.slug))];
+      const urls = ['/',...Object.keys(policies),...reference.categories.filter(c=>all.some(a=>a.category===c.slug)).map(c=>c.path),...reference.pages.map(p=>p.path),...published.map(a=>a.path),...data.categories.filter(c=>all.some(a=>a.category===c.slug)).map(c=>'/category/'+encodeURIComponent(c.slug))];
       if (path === '/api/content') return res.json(data);
-      if (path === '/robots.txt') return res.type('text/plain').send(`User-agent: *\nAllow: /\nDisallow: /buscar\nDisallow: /api/\nSitemap: https://${DOMAIN}/sitemap.xml\n`);
+      if (path === '/robots.txt') return res.type('text/plain').send(robotsTxt(DOMAIN));
       if (path === '/sitemap.xml') return res.type('application/xml').send('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+[...new Set(urls)].map(p=>`<url><loc>${escapeXml('https://'+DOMAIN+p)}</loc></url>`).join('')+'</urlset>');
       let page='home', heading='Informação que acompanha o seu mundo';
       let items=all, paragraphs:string[]=[];
@@ -47,7 +48,7 @@ export function rotaJogosMiddleware(content: {domain:(host:string)=>string; read
       else if (category) {
         page='category';heading=category.title;
         const matching=all.filter(a=>a.category===category.slug);
-        items=matching.length ? matching : all;
+        items=matching;
       } else if (resource) {
         page='resource';heading=resource.title;
         paragraphs=['Conhecimento para organizar suas decisões e entender melhor a relação entre economia, tecnologia e finanças pessoais.',
@@ -57,7 +58,7 @@ export function rotaJogosMiddleware(content: {domain:(host:string)=>string; read
       const description = article?.summary || (editorial ? 'Chamada editorial de referência: '+editorial.title : 'Notícias, economia, mercados e finanças no Rota dos Jogos.');
       return res.render('rota/layout', {data,reference,page,heading,items,paragraphs,article,editorial,resource,q,
         title:page==='home'?'Rota dos Jogos — Informação, economia e mercados':heading+' | Rota dos Jogos',
-        description,canonical:'https://'+DOMAIN+path,isHome:page==='home',noindex:page==='search'||page==='error',
+        description,canonical:'https://'+DOMAIN+path,isHome:page==='home',noindex:page==='search'||page==='error'||page==='editorial'||(page==='category'&&!items.length),
         json:(value:unknown)=>JSON.stringify(value).replace(/</g,'\\u003c')});
     } catch (error) {
       const status=(error as {getStatus?:()=>number}).getStatus?.() || 503;

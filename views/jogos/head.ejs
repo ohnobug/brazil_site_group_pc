@@ -13,6 +13,8 @@
   <link rel="icon" href="/jogos/favicon.svg" type="image/svg+xml">
   <% if (literary) { %><link rel="stylesheet" href="/jogos/3901ab3.css"><link rel="stylesheet" href="/jogos/79e63da.css"><link rel="stylesheet" href="/jogos/f5066e1.css"><% } %>
   <link rel="stylesheet" href="/jogos/site.css?v=1">
-  <% if (literary) { %><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Jogos Radar","url":"https://jogosradar.com/","inLanguage":"pt-BR","potentialAction":{"@type":"SearchAction","target":"https://jogosradar.com/buscar?q={search_term_string}","query-input":"required name=search_term_string"}}</script><% } %>
+  <link rel="stylesheet" href="/design/portals.css?v=20261201-3c42089b93">
+  <% if (literary) { %><% } %>
+<%- include('../partials/seo', {seoName:'Jogos Radar',seoImage:''}) %>
 </head>
 <body class="<%= literary ? 'literary' : 'generic-site' %>">

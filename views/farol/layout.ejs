@@ -8,8 +8,10 @@
   <% if (noindex) { %><meta name="robots" content="noindex,follow"><% } %>
   <link rel="icon" type="image/svg+xml" href="/farol/favicon.svg">
   <link rel="stylesheet" href="/farol/reference.css?v=1"><link rel="stylesheet" href="/farol/site.css?v=1">
+  <link rel="stylesheet" href="/design/portals.css?v=20261201-3c42089b93">
   <script src="/farol/site.js?v=1" defer></script><script src="/js/site.js?v=1" defer></script>
-  <script type="application/ld+json"><%- json({'@context':'https://schema.org','@type':'WebSite',name:'Farol dos Slots',url:'https://faroldoslots.com.br/',inLanguage:'pt-BR',potentialAction:{'@type':'SearchAction',target:'https://faroldoslots.com.br/buscar?q={search_term_string}','query-input':'required name=search_term_string'}}) %></script>
+
+<%- include('../partials/seo', {seoName:'Farol dos Slots',seoImage:offer?.image || ''}) %>
 </head>
 <body class="wp-singular page-template-default page page-id-8447 page-parent wp-custom-logo wp-embed-responsive wp-theme-generatepress wp-child-theme-generatepress-child post-image-aligned-center sticky-menu-slide mobile-header mobile-header-logo no-sidebar nav-below-header separate-containers header-aligned-center dropdown-hover farol-site">
 <a class="screen-reader-text skip-link" href="#main">Pular para o conteúdo</a>

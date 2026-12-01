@@ -1,3 +1,4 @@
+import { robotsTxt } from './seo';
 import type { Request, Response, NextFunction } from 'express';
 import type { PublicContent } from '../shared/types/content';
 import reference from './generated/universo-home.json';
@@ -64,15 +65,15 @@ export function universoGiroMiddleware(content: { domain:(host:string)=>string; 
       else if (path === '/classificacao') {page='standings';heading='Classificação da NBA';}
       else if (path === '/estatisticas') {page='stats';heading='Destaques da rodada';}
       else if (policies[path]) {page='info';heading=policies[path]!.title;paragraphs=policies[path]!.paragraphs;}
-      else if (path === '/robots.txt') return res.type('text/plain').send(`User-agent: *\nAllow: /\nDisallow: /buscar\nDisallow: /api/\nSitemap: https://${DOMAIN}/sitemap.xml\n`);
+      else if (path === '/robots.txt') return res.type('text/plain').send(robotsTxt(DOMAIN));
       else if (path === '/sitemap.xml') {
-        const urls=['/',...navigation.map(n=>n.path),'/brasil','/especiais',...Object.keys(policies),...stories.map(s=>s.path),...reference.teams.map(t=>t.path),...reference.players.map(p=>p.path),...reference.games.map(g=>g.path),...data.categories.map(c=>'/category/'+encodeURIComponent(c.slug))];
+        const urls=['/',...navigation.map(n=>n.path),'/brasil','/especiais',...Object.keys(policies),...published.map(s=>s.path),...reference.teams.map(t=>t.path),...reference.players.map(p=>p.path),...reference.games.map(g=>g.path),...data.categories.map(c=>'/category/'+encodeURIComponent(c.slug))];
         return res.type('application/xml').send('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+[...new Set(urls)].map(p=>`<url><loc>${xml('https://'+DOMAIN+p)}</loc></url>`).join('')+'</urlset>');
       } else if (path !== '/') {page='error';heading='Página não encontrada';res.status(404);}
       const description=story?.summary || 'Notícias de basquete, vídeos, equipes e resultados da NBA em português no Universo Giro. Um portal independente para a torcida brasileira.';
       return res.render('universo/layout', {data,reference,navigation,path,page,heading,items,paragraphs,story,team,player,game,q,published,
         title:page==='home'?'Universo Giro — Basquete, NBA e a paixão brasileira':heading+' | Universo Giro',description,
-        canonical:'https://'+DOMAIN+path,isHome:page==='home',noindex:path==='/buscar'||page==='error',
+        canonical:'https://'+DOMAIN+path,isHome:page==='home',noindex:path==='/buscar'||page==='error'||(page==='story'&&story?.kind!=='published')||(page==='listing'&&!items.length),
         teamByAbbr:(abbr:string)=>reference.teams.find(t=>t.abbr===abbr),
         date:(value:string)=>{const d=new Date(value);return Number.isNaN(d.getTime())?'':new Intl.DateTimeFormat('pt-BR',{day:'2-digit',month:'short',year:'numeric',timeZone:'America/Sao_Paulo'}).format(d);},
         json:(value:unknown)=>JSON.stringify(value).replace(/</g,'\\u003c')});

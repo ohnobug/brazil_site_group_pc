@@ -1,0 +1,18 @@
+<%
+// Use only verifiable identity and page fields; no invented people, ratings or dates.
+const seoOrigin = new URL(canonical).origin;
+const seoPageUrl = new URL(canonical);
+const seoIsBlocked = typeof noindex !== 'undefined' && noindex;
+const seoPicture = typeof seoImage === 'string' && seoImage ? new URL(seoImage, seoOrigin).href : '';
+const seoJson = value => JSON.stringify(value).replace(/</g, '\\u003c');
+const seoGraph = [
+  {'@type':'Organization','@id':seoOrigin+'/#organization',name:seoName,url:seoOrigin+'/'},
+  {'@type':'WebSite','@id':seoOrigin+'/#website',name:seoName,url:seoOrigin+'/',inLanguage:'pt-BR',publisher:{'@id':seoOrigin+'/#organization'}},
+  {'@type':'WebPage','@id':canonical+'#webpage',url:canonical,name:title,description:description,inLanguage:'pt-BR',isPartOf:{'@id':seoOrigin+'/#website'},...(seoPicture?{primaryImageOfPage:{'@type':'ImageObject',url:seoPicture}}:{})}
+];
+%>
+<% if(!seoIsBlocked){ %><meta name="robots" content="max-image-preview:large"><% } %>
+<meta name="twitter:card" content="<%= seoPicture ? 'summary_large_image' : 'summary' %>">
+<meta name="twitter:title" content="<%= title %>"><meta name="twitter:description" content="<%= description %>">
+<% if(seoPicture){ %><meta name="twitter:image" content="<%= seoPicture %>"><% } %>
+<script type="application/ld+json"><%- seoJson({'@context':'https://schema.org','@graph':seoGraph}) %></script>

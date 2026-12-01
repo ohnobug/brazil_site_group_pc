@@ -8,9 +8,11 @@
   <% if (story?.image || isHome) { %><meta property="og:image" content="https://universogiro.com.br<%= story?.image || reference.articles[0].image %>"><% } %>
   <% if (noindex) { %><meta name="robots" content="noindex,follow"><% } %>
   <link rel="stylesheet" href="/universo/site.css?v=1"><script src="/universo/site.js?v=1" defer></script><script src="/js/site.js?v=1" defer></script>
+  <link rel="stylesheet" href="/design/portals.css?v=20261201-3c42089b93">
   <noscript><style>.ug-header{position:static;height:auto}.ug-site{padding-top:0}.header-content{flex-wrap:wrap}.primary-nav{position:static;display:flex;overflow:auto;order:4;flex-basis:100%;padding:0;max-height:none}.primary-nav>a{flex-shrink:0}.menu-toggle,.hero-controls{display:none}</style></noscript>
   <% if (isHome) { %><link rel="preload" href="<%= reference.articles[0].image %>" as="image"><% } %>
-  <script type="application/ld+json"><%- json({'@context':'https://schema.org','@type':'WebSite',name:'Universo Giro',url:'https://universogiro.com.br/',inLanguage:'pt-BR',potentialAction:{'@type':'SearchAction',target:'https://universogiro.com.br/buscar?q={search_term_string}','query-input':'required name=search_term_string'}}) %></script>
+
+<%- include('../partials/seo', {seoName:'Universo Giro',seoImage:story?.image || (isHome ? reference.articles[0].image : '')}) %>
 </head>
 <body class="ug-site" style="--arena-image:url('<%= reference.background %>')">
 <a class="skip-link" href="#main">Pular para o conteúdo</a>

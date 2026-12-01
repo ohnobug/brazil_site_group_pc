@@ -1,3 +1,4 @@
+import { robotsTxt } from './seo';
 import type { Request, Response, NextFunction } from 'express';
 import type { PublicContent } from '../shared/types/content';
 import home from './generated/central-home.json';
@@ -53,7 +54,7 @@ export function renderCentralGiro(req: Request, res: Response, data: PublicConte
   if (data.site.domain !== 'centraldogiro.com') return false;
   const path = req.path.replace(/\/$/, '') || '/';
   if (path === '/api/content') { res.json(data); return true; }
-  if (path === '/robots.txt') { res.type('text/plain').send('User-agent: *\nAllow: /\nDisallow: /buscar\nDisallow: /minha-lista\nDisallow: /api/\nSitemap: https://centraldogiro.com/sitemap.xml\n'); return true; }
+  if (path === '/robots.txt') { res.type('text/plain').send(robotsTxt('centraldogiro.com')); return true; }
   if (path === '/sitemap.xml') { res.type('application/xml').send('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + [...new Set([...centralSitemapPaths(), ...data.articles.map(a => '/articles/' + encodeURIComponent(a.slug))])].map(p => `<url><loc>${escapeXml('https://centraldogiro.com' + p)}</loc></url>`).join('') + '</urlset>'); return true; }
   const q = typeof req.query.q === 'string' ? req.query.q.slice(0, 120) : '';
   const type = req.query.tipo === 'manga' ? 'manga' : 'anime';

@@ -3,6 +3,7 @@ import type { Request, Response } from 'express';
 import { ContentService } from './content.service';
 import catalog from './generated/catalog.json';
 import type { PublicContent } from '../shared/types/content';
+import { descriptionText, robotsTxt } from './seo';
 
 export const isAutomotive = (data: PublicContent) => data.site.domain === 'brasilgiro.com';
 const normalize = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -17,7 +18,8 @@ class WebController {
     const data = await this.content.read(req.headers.host || '');
     const automotive = isAutomotive(data);
     return { ...data, automotive, catalog, title: automotive ? 'BrasilGiro — carros, lançamentos, avaliações e notícias' : data.site.name,
-      description: automotive ? 'Seu próximo carro começa aqui. Notícias, lançamentos, avaliações, fotos e novidades do mundo automotivo em português.' : data.site.description,
+      description: descriptionText(automotive ? 'Seu próximo carro começa aqui. Notícias, lançamentos, avaliações, fotos e novidades do mundo automotivo em português.' : data.site.description || `Publicações e novas descobertas no ${data.site.name}. Explore os conteúdos do portal em português.`),
+      noindex: req.path === '/buscar' || !!Object.keys(req.query).find(k => ['q','categoria','marca','tipo','eletrico'].includes(k)) || (!automotive && req.path === '/' && !data.articles.length),
       canonical: `https://${data.site.domain}${req.path}`, pathname: req.path, q: query(req, 'q'), category: query(req, 'categoria'), brand: query(req, 'marca'), type: query(req, 'tipo'), electric: query(req, 'eletrico'),
       active: 'Início', articles: data.articles, editorials: automotive ? catalog.editorials : [],
       date: (value: string) => { const d = new Date(value); return Number.isNaN(+d) ? '' : new Intl.DateTimeFormat(data.site.language || 'pt-BR', { dateStyle: 'long', timeZone: 'America/Sao_Paulo' }).format(d); },
@@ -65,7 +67,7 @@ class WebController {
     const article = published || editorial;
     if (!article) return this.notFound(res, m);
     const categoryName = published ? m.categories.find(c => c.id === published.categoryId)?.name : editorial?.category;
-    return res.render('article', { ...m, title: `${article.title} · ${m.site.name}`, description: article.summary, article, categoryName, sourceUrl: editorial && !published ? editorial.sourceUrl : '', image: editorial && !published ? editorial.image : '' });
+    return res.render('article', { ...m, title: `${article.title} · ${m.site.name}`, description: descriptionText(article.summary), article, categoryName, sourceUrl: editorial && !published ? editorial.sourceUrl : '', image: editorial && !published ? editorial.image : '' });
   }
 
   @Get(['sobre', 'privacidade']) async info(@Req() req: Request, @Res() res: Response) {
@@ -75,16 +77,16 @@ class WebController {
 
   @Get('robots.txt') async robots(@Req() req: Request, @Res() res: Response) {
     const m = await this.model(req);
-    return res.type('text/plain').send(`User-agent: *\nAllow: /\nDisallow: /buscar\nDisallow: /api/\nSitemap: https://${m.site.domain}/sitemap.xml\n`);
+    return res.type('text/plain').send(robotsTxt(m.site.domain));
   }
 
   @Get('sitemap.xml') async sitemap(@Req() req: Request, @Res() res: Response) {
     const m = await this.model(req);
-    const paths = ['/', '/sobre', '/privacidade', ...(m.automotive ? ['/carros','/noticias','/fotos'] : []), ...m.articles.map(a => '/articles/' + a.slug), ...m.editorials.map(a => '/articles/' + a.slug), ...(m.automotive ? catalog.cars.map(c => '/carros/' + c.id) : [])];
+    const paths = [...(m.automotive || m.articles.length ? ['/'] : []), '/sobre', '/privacidade', ...(m.automotive ? ['/carros','/noticias','/fotos'] : []), ...m.articles.map(a => '/articles/' + encodeURIComponent(a.slug)), ...m.editorials.map(a => '/articles/' + a.slug), ...(m.automotive ? catalog.cars.map(c => '/carros/' + c.id) : [])];
     return res.type('application/xml').send('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + [...new Set(paths)].map(p => `<url><loc>${xml('https://' + m.site.domain + p)}</loc></url>`).join('') + '</urlset>');
   }
 
-  private notFound(res: Response, model: object) { return res.status(404).render('error', { ...model, title: 'Página não encontrada', message: 'A página que você procura não está disponível.' }); }
+  private notFound(res: Response, model: object) { return res.status(404).render('error', { ...model, noindex:true, title: 'Página não encontrada', message: 'A página que você procura não está disponível.' }); }
 }
 
 @Module({ controllers: [WebController], providers: [ContentService] })

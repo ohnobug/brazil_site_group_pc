@@ -58,5 +58,5 @@ test('Universo fails closed for disabled sites and upstream errors, returns loca
  assert.equal((await request('/','universogiro.com.br:404')).status,404);assert.equal((await request('/','universogiro.com.br:503')).status,503);
  for(const host of ['brasilgiro.com','centraldogiro.com','jogosradar.com','faroldoslots.com.br','rotadosjogos.com.br','mapadosslots.com.br','exploraslots.com','universogiro.com.br.attacker.test'])assert.equal((await request('/',host)).status,418);
  let r=await request('/sitemap.xml');assert.match(r.body,/articles\/publicacao-do-universo/);assert.match(r.body,/partidas\//);assert.doesNotMatch(r.body,/www.nba.com|\/buscar/);
- r=await request('/robots.txt');assert.match(r.body,/universogiro.com.br\/sitemap.xml/);assert.match(r.body,/Disallow: \/buscar/);
+ r=await request('/robots.txt');assert.match(r.body,/universogiro.com.br\/sitemap.xml/);assert.doesNotMatch(r.body,/Disallow: \/buscar/);
 });

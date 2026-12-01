@@ -32,7 +32,7 @@ function request(route='/',host='faroldoslots.com.br'){
 test('Farol serves the complete 50-row comparison as HTML with local identity, canonical and analytics',async()=>{
  const r=await request();assert.equal(r.status,200);assert.match(r.body,/<html lang="pt-BR">/);
  assert.equal([...r.body.matchAll(/class="zms-sctablerow2"/g)].length,50);
- assert.match(r.body,/Best Online Casinos in Brazil/);assert.match(r.body,/Farol dos Slots/);assert.match(r.body,/50 Rodadas Grátis Sem Depósito/);
+ assert.match(r.body,/Cassinos online: ofertas e condições/);assert.match(r.body,/Farol dos Slots/);assert.match(r.body,/50 Rodadas Grátis Sem Depósito/);
  assert.match(r.body,/canonical" href="https:\/\/faroldoslots.com.br\/"/);assert.match(r.body,/application\/ld\+json/);
  assert.match(r.body,/farolHomeAnalytics/);assert.match(r.body,/farol-test/);assert.match(r.body,/Anúncio do portal/);assert.match(r.body,/Atualização editorial/);
  assert.doesNotMatch(r.body,/zamsino\.com|Erik King|Zamedia|plausible|data-urid|__NUXT__|react-dom|jquery/i);
@@ -62,5 +62,5 @@ test('unknown paths, disabled sites and upstream failure return correct statuses
 });
 test('sitemap and robots describe local canonical pages only',async()=>{
  const sitemap=await request('/sitemap.xml');assert.equal(sitemap.status,200);assert.match(sitemap.body,/faroldoslots.com.br\/cassinos\/flagman/);assert.match(sitemap.body,/atualizacao-editorial/);assert.doesNotMatch(sitemap.body,/zamsino|\/br\/brazil|\/buscar/);
- const robots=await request('/robots.txt');assert.match(robots.body,/Disallow: \/buscar/);assert.match(robots.body,/Sitemap: https:\/\/faroldoslots.com.br\/sitemap.xml/);
+ const robots=await request('/robots.txt');assert.doesNotMatch(robots.body,/Disallow: \/buscar/);assert.match(robots.body,/Sitemap: https:\/\/faroldoslots.com.br\/sitemap.xml/);
 });

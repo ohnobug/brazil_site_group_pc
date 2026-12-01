@@ -71,5 +71,5 @@ test('Rota respects disabled sites, errors, domain isolation and local SEO endpo
  assert.equal((await request('/','rotadosjogos.com.br:404')).status,404);assert.equal((await request('/','rotadosjogos.com.br:503')).status,503);
  for(const host of ['brasilgiro.com','faroldoslots.com.br','centraldogiro.com','jogosradar.com','exploraslots.com','universogiro.com.br','mapadosslots.com.br','rotadosjogos.com.br.attacker.test'])assert.equal((await request('/',host)).status,418,host);
  const sitemap=await request('/sitemap.xml');assert.equal(sitemap.status,200);assert.match(sitemap.body,/articles\/atualizacao-rota/);assert.doesNotMatch(sitemap.body,/infomoney\.com|\/buscar/);
- const robots=await request('/robots.txt');assert.match(robots.body,/Disallow: \/buscar/);assert.match(robots.body,/rotadosjogos.com.br\/sitemap.xml/);
+ const robots=await request('/robots.txt');assert.doesNotMatch(robots.body,/Disallow: \/buscar/);assert.match(robots.body,/rotadosjogos.com.br\/sitemap.xml/);
 });

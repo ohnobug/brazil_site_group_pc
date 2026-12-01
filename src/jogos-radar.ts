@@ -1,3 +1,4 @@
+import { robotsTxt } from './seo';
 import type { NestExpressApplication } from '@nestjs/platform-express';
 import type { Request, Response, NextFunction } from 'express';
 import { join } from 'node:path';
@@ -42,14 +43,14 @@ export function registerJogosRadar(app: NestExpressApplication) {
       if(['/catalogo','/buscar'].includes(req.path)) {
         const q=query(req,'q'),category=query(req,'categoria'),author=query(req,'autor');
         const results=books.filter(book=>(!q||normalize(`${book.title} ${book.author} ${book.category}`).includes(normalize(q)))&&(!category||book.categorySlug===category)&&(!author||book.author===author));
-        return render('catalog',{results,query:q,category,author,title:q?`Busca: ${q} — Jogos Radar`:'Catálogo de livros — Jogos Radar',canonical:category?`https://${data.site.domain}/catalogo?categoria=${encodeURIComponent(category)}`:`https://${data.site.domain}/catalogo`,noindex:!!(q||author)});
+        return render('catalog',{results,query:q,category,author,title:q?`Busca: ${q} — Jogos Radar`:'Catálogo de livros — Jogos Radar',canonical:category?`https://${data.site.domain}/catalogo?categoria=${encodeURIComponent(category)}`:`https://${data.site.domain}/catalogo`,noindex:req.path==='/buscar'||!!(q||author)||!results.length});
       }
       const bookMatch=req.path.match(/^\/livros\/([0-9]+(?:_[0-9]+)?)\/?$/);
       if(bookMatch){const book=books.find(book=>book.id===bookMatch[1]);if(book)return render('book',{book,title:`${book.title} — Jogos Radar`,description:book.summary});}
       const articleMatch=req.path.match(/^\/articles\/([^/]+)\/?$/);
       if(articleMatch){const article=data.articles.find(article=>article.slug===decodeURIComponent(articleMatch[1]));if(article)return render('article',{article,title:`${article.title} — Jogos Radar`,description:article.summary});}
       if(['/autores','/sobre','/novidades','/privacidade','/estante'].includes(req.path)) return render('info',{route:req.path.slice(1),title:({'/autores':'Área do autor','/sobre':'Sobre nós','/novidades':'Novidades','/privacidade':'Privacidade','/estante':'Minha estante'}[req.path]||'Jogos Radar')+' — Jogos Radar',noindex:req.path==='/estante'});
-      if(req.path==='/robots.txt') return res.type('text/plain').send(`User-agent: *\nAllow: /\nDisallow: /buscar\nDisallow: /estante\nDisallow: /api/\nSitemap: https://${data.site.domain}/sitemap.xml\n`);
+      if(req.path==='/robots.txt') return res.type('text/plain').send(robotsTxt(data.site.domain));
       if(req.path==='/sitemap.xml') {
         const paths=['/','/catalogo','/sobre',...books.map(book=>`/livros/${book.id}`),...data.articles.map(article=>`/articles/${encodeURIComponent(article.slug)}`)];
         return res.type('application/xml').send(`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${paths.map(path=>`<url><loc>${escape(`https://${data.site.domain}${path}`)}</loc></url>`).join('')}</urlset>`);

@@ -1,3 +1,4 @@
+import { robotsTxt } from './seo';
 import type { Request, Response, NextFunction } from 'express';
 import type { PublicContent } from '../shared/types/content';
 import reference from './generated/mapa-home.json';
@@ -30,9 +31,9 @@ export function mapaSlotsMiddleware(content: {domain:(host: string)=>string; rea
       const all = [...published, ...reference.articles.map(a=>({...a,summary:'',body:'',published:false}))];
       const categories = [...reference.categories, ...data.categories.filter(c=>!reference.categories.some(r=>r.slug===c.slug)).map(c=>({path:'/category/'+encodeURIComponent(c.slug),title:c.name,slug:c.slug}))];
       if (path === '/api/content') return res.json(data);
-      if (path === '/robots.txt') return res.type('text/plain').send(`User-agent: *\nAllow: /\nDisallow: /buscar\nDisallow: /api/\nSitemap: https://${DOMAIN}/sitemap.xml\n`);
+      if (path === '/robots.txt') return res.type('text/plain').send(robotsTxt(DOMAIN));
       if (path === '/sitemap.xml') {
-        const paths = ['/',...Object.keys(policies),...categories.map(c=>c.path),...all.map(a=>a.path)];
+        const paths = ['/',...Object.keys(policies),...categories.filter(c=>all.some(a=>a.category===c.slug)).map(c=>c.path),...published.map(a=>a.path)];
         return res.type('application/xml').send('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+[...new Set(paths)].map(p=>`<url><loc>${xml('https://'+DOMAIN+p)}</loc></url>`).join('')+'</urlset>');
       }
       const story = all.find(a=>a.path===path);
@@ -48,7 +49,7 @@ export function mapaSlotsMiddleware(content: {domain:(host: string)=>string; rea
       const description = story?.summary || story?.title || 'Notícias de games, análises, guias, vídeos e jogos em destaque para o público brasileiro no Mapa dos Slots.';
       return res.render('mapa/layout', {data,reference,page,heading,items,paragraphs,story,q,categories,published,
         title:page==='home'?'Mapa dos Slots — Notícias, games e guias':heading+' | Mapa dos Slots', description,
-        isHome:page==='home', noindex:path==='/buscar'||page==='error',canonical:'https://'+DOMAIN+path,
+        isHome:page==='home', noindex:path==='/buscar'||page==='error'||(page==='story'&&!story?.published)||(page==='listing'&&!items.length),canonical:'https://'+DOMAIN+path,
         json:(v: unknown)=>JSON.stringify(v).replace(/</g,'\\u003c')});
     } catch (error) {
       const status = (error as {getStatus?:()=>number}).getStatus?.() || 503;

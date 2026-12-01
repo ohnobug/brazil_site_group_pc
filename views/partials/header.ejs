@@ -1,7 +1,7 @@
 <header class="topbar">
   <a class="brand" href="/" aria-label="<%= automotive ? 'BrasilGiro, início' : site.name %>"><% if (automotive) { %><span class="brand-mark" aria-hidden="true">G<span></span></span><span>brasil<b>giro</b><small>O MUNDO DOS CARROS</small></span><% } else { %><span><%= site.name %></span><% } %></a>
   <span class="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.3 7-13A7 7 0 0 0 5 8c0 6.7 7 13 7 13Z"/><circle cx="12" cy="8" r="2.5"/></svg>Brasil</span>
-  <form class="global-search" action="/buscar" role="search"><label class="sr-only" for="global-q">Buscar no site</label><input id="global-q" name="q" placeholder="Encontre carros, notícias e muito mais" value="<%= q %>" maxlength="200" required><button type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg><span>Buscar</span></button></form>
-  <nav class="header-links" aria-label="Links úteis"><a href="/carros?eletrico=1">Elétricos <span class="new-label">NOVO</span></a><a href="/noticias">Últimas notícias</a><a href="/sobre">Sobre nós</a></nav>
-  <button class="mobile-toggle" type="button" aria-label="Abrir navegação" aria-controls="site-nav" aria-expanded="false">☰</button>
+  <form class="global-search" action="/buscar" role="search"><label class="sr-only" for="global-q">Buscar no site</label><input id="global-q" name="q" placeholder="<%= automotive ? 'Encontre carros e notícias' : 'Buscar publicações' %>" value="<%= q %>" maxlength="200" required><button type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg><span>Buscar</span></button></form>
+  <nav class="header-links" aria-label="Links úteis"><a href="/carros?eletrico=1">Elétricos <span class="new-label">NOVO</span></a><a href="<%= automotive ? '/noticias' : '/' %>"><%= automotive ? 'Últimas notícias' : 'Publicações' %></a><a href="/sobre">Sobre nós</a></nav>
+  <% if(automotive){ %><button class="mobile-toggle" type="button" aria-label="Abrir navegação" aria-controls="site-nav" aria-expanded="false">☰</button><% } %>
 </header>
