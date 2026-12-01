@@ -1,7 +1,6 @@
 import { Injectable, NotFoundException, ServiceUnavailableException } from '@nestjs/common';
 import type { PublicContent } from '../shared/types/content';
 import type { SerialKind, ChapterDirectory, ChapterReading } from '../shared/types/chapters';
-import type { MapaPage } from './mapa-slots';
 
 export interface VehicleSpecification { id:number; title:string; year:number|null; sourceUrl:string; updatedAt:number; fields:{key:string;label:string;group:string;value:string;unit:string}[] }
 export interface GalleryPhoto { id:number; variantId:number; year:number; category:string; categoryLabel:string; label:string; url:string; thumbnail:string; sourceUrl:string; index:number; previousId:number|null; nextId:number|null }
@@ -9,18 +8,6 @@ export interface VehicleGallery { items:GalleryPhoto[]; selected:GalleryPhoto|nu
 
 @Injectable()
 export class ContentService {
-  async mapaPage(host:string,key:string):Promise<MapaPage|null> {
-    if(this.domain(host)!=='mapadosslots.com.br'||!/^[a-f0-9]{16}$/.test(key)) return null;
-    const url=new URL('/v1/public/mapa/pages/'+key,process.env.API_BASE||process.env.NUXT_API_BASE||'http://127.0.0.1:18081');
-    url.searchParams.set('domain','mapadosslots.com.br');
-    try {
-      const response=await fetch(url,{signal:AbortSignal.timeout(8_000),cache:'no-store'});
-      if(!response.ok)return null;
-      const value=await response.json() as MapaPage;
-      if(!/^\/conteudo\/[a-f0-9]{16}$/.test(value.path) || typeof value.state!=='string' || (value.article && (typeof value.article.body!=='string'||value.article.language!=='pt-BR')))return null;
-      return value;
-    }catch{return null;}
-  }
   private readonly cache = new Map<string, { value: PublicContent; expires: number }>();
   private readonly pending = new Map<string, Promise<PublicContent>>();
   private readonly parameterCache = new Map<string,{items:VehicleSpecification[];expires:number}>();

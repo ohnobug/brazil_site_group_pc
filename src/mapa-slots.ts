@@ -3,9 +3,6 @@ import type { Request, Response, NextFunction } from 'express';
 import type { PublicContent } from '../shared/types/content';
 import reference from './generated/mapa-home.json';
 import { mapaArticleMedia } from './mapa-media';
-import { createHash } from 'node:crypto';
-
-export interface MapaPage { path:string; title:string; category:string; source:string; state:string; checkedAt:number|null; article:PublicContent['articles'][number]|null }
 
 const DOMAIN = 'mapadosslots.com.br';
 function sourceKey(value: string) {
@@ -17,7 +14,7 @@ const xml = (s: string) => s.replace(/[<>&"']/g, c => ({'<':'&lt;','>':'&gt;','&
 const policies: Record<string, {title: string; paragraphs: string[]}> = {
   '/sobre': {title:'Sobre o Mapa dos Slots', paragraphs:[
     'O Mapa dos Slots é um portal independente para quem vive os games no Brasil. Reunimos notícias, análises, guias, vídeos e informações sobre jogos.',
-    'O portal reúne conteúdos do Ali213 traduzidos integralmente para português do Brasil, com imagens da publicação original e indicação da fonte. Uma rotina de atualização verifica novos conteúdos e alterações a cada oito horas. As páginas em preparação informam o andamento da publicação.',
+    'A página inicial reúne uma edição de referência de 30 de novembro de 2026, com chamadas do Ali213 adaptadas ao português brasileiro. As reportagens disponíveis na íntegra são traduzidas para português do Brasil, com texto e imagens da publicação original e indicação da fonte. As demais chamadas apontam para a fonte específica e suas atualizações.',
     'Os conteúdos publicados pela administração aparecem de forma independente no portal. A navegação é gratuita e não exige cadastro.',
   ]},
   '/privacidade': {title:'Privacidade', paragraphs:[
@@ -27,7 +24,7 @@ const policies: Record<string, {title: string; paragraphs: string[]}> = {
   ]},
 };
 
-export function mapaSlotsMiddleware(content: {domain:(host: string)=>string; read:(host: string)=>Promise<PublicContent>; mapaPage?:(host:string,key:string)=>Promise<MapaPage|null>}) {
+export function mapaSlotsMiddleware(content: {domain:(host: string)=>string; read:(host: string)=>Promise<PublicContent>}) {
   return async (req: Request, res: Response, next: NextFunction) => {
     if (!['GET', 'HEAD'].includes(req.method) || req.path === '/healthz') return next();
     try { if (content.domain(req.headers.host || '') !== DOMAIN) return next(); } catch { return next(); }
@@ -44,11 +41,10 @@ export function mapaSlotsMiddleware(content: {domain:(host: string)=>string; rea
       }
       const published = [...sourceGroups.values()].map(group => {
         // A completed source translation supersedes old headline-only snapshots, without deleting them.
-        const a = group.find(article=>article.id==='col-'+createHash('sha256').update(data.site.id+':mapa-page:'+article.sourceUrl).digest('hex').slice(0,40)) || group.find(article=>article.body.includes('/mapa/media/live/') || article.body.includes('Texto e imagens: Ali213')) || group[0]!;
+        const a = group.find(article=>article.body.includes('/mapa/media/live/') || article.body.includes('Texto e imagens: Ali213')) || group[0]!;
         const original = referenceBySource.get(sourceKey(a.sourceUrl || ''));
         const first = group.reduce((old, article)=>article.publishedAt < old.publishedAt ? article : old);
-        const owned = a.id==='col-'+createHash('sha256').update(data.site.id+':mapa-page:'+a.sourceUrl).digest('hex').slice(0,40);
-        return {path:original?.path || (owned && a.sourceUrl?'/conteudo/'+createHash('sha256').update(a.sourceUrl).digest('hex').slice(0,16):'/articles/'+encodeURIComponent(first.slug)),alias:'/articles/'+encodeURIComponent(a.slug),aliases:group.map(article=>'/articles/'+encodeURIComponent(article.slug)),title:a.title,category:original?.category || data.categories.find(c=>c.id===a.categoryId)?.slug || 'noticias',image:'',source:a.sourceUrl || '',capturedAt:a.publishedAt,summary:a.summary,body:a.body,published:true};
+        return {path:original?.path || '/articles/'+encodeURIComponent(first.slug),alias:'/articles/'+encodeURIComponent(a.slug),aliases:group.map(article=>'/articles/'+encodeURIComponent(article.slug)),title:a.title,category:original?.category || data.categories.find(c=>c.id===a.categoryId)?.slug || 'noticias',image:'',source:a.sourceUrl || '',capturedAt:a.publishedAt,summary:a.summary,body:a.body,published:true};
       });
       const byPath = new Map(published.map(a=>[a.path,a]));
       const all = [...published, ...reference.articles.filter(a=>!byPath.has(a.path)).map(a=>({...a,summary:'',body:'',published:false}))];
@@ -61,17 +57,7 @@ export function mapaSlotsMiddleware(content: {domain:(host: string)=>string; rea
         const paths = ['/',...Object.keys(policies),...categories.filter(c=>all.some(a=>a.category===c.slug)).map(c=>c.path),...published.map(a=>a.path)];
         return res.type('application/xml').send('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+[...new Set(paths)].map(p=>`<url><loc>${xml('https://'+DOMAIN+p)}</loc></url>`).join('')+'</urlset>');
       }
-      let story = all.find(a=>a.path===path);
-      let pipelineState = '';
-      if (/^\/conteudo\/[a-f0-9]{16}$/.test(path) && content.mapaPage) {
-        const detail = await content.mapaPage(req.headers.host || '',path.slice('/conteudo/'.length));
-        if (detail) {
-          if (detail.path!==path) return res.redirect(301,detail.path);
-          pipelineState = detail.state;
-          if (detail.article) story = {path:detail.path,title:detail.article.title,category:detail.category,image:'',source:detail.source,capturedAt:detail.article.publishedAt,summary:detail.article.summary,body:detail.article.body,published:true};
-          else if (!story) story = {path:detail.path,title:detail.title || 'Conteúdo em preparação',category:detail.category,image:'',source:detail.source,capturedAt:new Date((detail.checkedAt || Date.now()/1000)*1000).toISOString(),summary:'',body:'',published:false};
-        }
-      }
+      const story = all.find(a=>a.path===path);
       const category = categories.find(c=>c.path===path);
       let page = 'home', heading = 'Notícias, guias e jogos em destaque';
       let items = all;
@@ -82,7 +68,7 @@ export function mapaSlotsMiddleware(content: {domain:(host: string)=>string; rea
       else if (policies[path]) {page='info';heading=policies[path]!.title;paragraphs=policies[path]!.paragraphs;}
       else if (path !== '/') {page='error';heading='Página não encontrada';res.status(404);}
       const description = story?.summary || story?.title || 'Notícias de games, análises, guias, vídeos e jogos em destaque para o público brasileiro no Mapa dos Slots.';
-      return res.render('mapa/layout', {data,reference,page,heading,items,paragraphs,story,q,categories,published,pipelineState,
+      return res.render('mapa/layout', {data,reference,page,heading,items,paragraphs,story,q,categories,published,
         title:page==='home'?'Mapa dos Slots — Notícias, games e guias':heading+' | Mapa dos Slots', description,
         isHome:page==='home', noindex:path==='/buscar'||page==='error'||(page==='story'&&!story?.published)||(page==='listing'&&!items.length),canonical:'https://'+DOMAIN+path,
         json:(v: unknown)=>JSON.stringify(v).replace(/</g,'\\u003c')});
