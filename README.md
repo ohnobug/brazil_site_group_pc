@@ -45,3 +45,6 @@ BrasilGiro 的车型、新闻、视频和图库使用 `views/brasilgiro` 专属�
 
 
 车型详情与图库使用独立高清 WebP（`public/images/models`），来源、尺寸及校验值在 `src/generated/brasilgiro-media.json`。离线维护脚本 `scripts/prepare-brasilgiro-details.py` 需要 Pillow，遵守图源 robots 与请求间隔。
+
+
+Cine Tela Viva (`cinetelaviva.com.br`) 使用参考 BBC Brazil 专题的独立巴西葡语新闻列表。中间件 `src/cinetelaviva.ts`，模板 `views/cinetelaviva`，资源 `public/cinetelaviva`。支持后台文章、分类、葡语搜索、分页、选读来源、robots/sitemap 和独立 Umami。初始九条短摘要注明来源与日期，详情 noindex 且不提交 sitemap；后台完整文章正常索引。离线更新脚本 `scripts/prepare-cinetelaviva.py` 依赖 BeautifulSoup/Pillow，生产无需 Python。发布与回退记录见 `reports/cinetelaviva-2026-12-02.md`。
