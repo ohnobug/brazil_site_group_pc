@@ -46,3 +46,10 @@ test('American productions and co-productions are prioritized without treating o
  for(const country of ['Estados Unidos','United States','EUA','U.S.A.','USA / Reino Unido'])assert.ok(isAmerican({...american,country}));
  for(const country of ['Austrália','Estados Unidos Mexicanos','Reino Unido',''])assert.equal(isAmerican({...american,country}),false);
 });
+
+test('an editor-selected American landscape stays in the hero instead of enlarging a newer portrait poster',()=>{
+ const landscape={...film('landscape',['Ação'],'2026-10-01'),country:'Estados Unidos',featured:true,sortOrder:5,backdropUrl:'/images/landscape.jpg'};
+ const posterOnly={...film('new-poster',['Ação'],'2026-12-02'),country:'Estados Unidos',featured:true,sortOrder:0,backdropUrl:''};
+ assert.equal(homeHero([posterOnly,landscape]).id,'landscape');
+ assert.ok(homeSections([posterOnly,landscape]).find(row=>row.id==='recentes').items.some(work=>work.id==='new-poster'));
+});

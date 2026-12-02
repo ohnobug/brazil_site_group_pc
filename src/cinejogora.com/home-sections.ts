@@ -19,7 +19,8 @@ function americanSelection(works:ScreenWork[]):ScreenWork[]{
  return works.filter(isAmerican).sort((a,b)=>Number(documentary(a))-Number(documentary(b))||Number(b.featured)-Number(a.featured)||(a.sortOrder??99999)-(b.sortOrder??99999)||b.updatedAt.localeCompare(a.updatedAt));
 }
 export function homeHero(works:ScreenWork[]):ScreenWork|undefined{
- return americanSelection(works)[0]||works.find(work=>work.featured)||works[0];
+ const american=americanSelection(works);
+ return american.find(work=>work.featured&&work.backdropUrl)||american[0]||works.find(work=>work.featured)||works[0];
 }
 
 /** Curate real public works, spreading different films across the homepage. */

@@ -41,3 +41,10 @@
 .home-catalog-link .button:disabled{cursor:wait;opacity:.7}
 .home-catalog-link [hidden],.home-main .home-section[hidden]{display:none}
 .home-catalog-link #load-more-status{font-size:14px;margin:15px 0 0}
+
+/* Give a landscape backdrop its own composition instead of enlarging a poster. */
+.home-main .hero-with-backdrop .hero-image{object-position:left center}
+.home-main .hero-with-backdrop .hero-shade{background:linear-gradient(270deg,rgba(12,19,19,.97) 0%,rgba(12,19,19,.8) 35%,rgba(12,19,19,.08) 78%),linear-gradient(0deg,#101416 0%,transparent 40%)}
+.home-main .hero-with-backdrop .hero-content>p,.home-main .hero-with-backdrop .hero-content>h1,.home-main .hero-with-backdrop .hero-buttons{max-width:min(620px,52%);margin-left:auto}
+@media(max-width:950px) and (min-width:601px){.home-main .hero-with-backdrop h1{font-size:2.8rem}}
+@media(max-width:600px){.home-main .hero-with-backdrop{display:block;padding-top:220px}.home-main .hero-with-backdrop .hero-image{height:270px;object-position:left center}.home-main .hero-with-backdrop .hero-shade{height:285px;background:linear-gradient(0deg,#101416 0%,rgba(16,20,22,.1) 65%,transparent)}.home-main .hero-with-backdrop .hero-content{padding-block:12px 35px}.home-main .hero-with-backdrop .hero-content>p,.home-main .hero-with-backdrop .hero-content>h1,.home-main .hero-with-backdrop .hero-buttons{max-width:none;margin-left:0}.home-main .hero-with-backdrop h1{font-size:2.4rem}}

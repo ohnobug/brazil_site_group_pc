@@ -1,7 +1,7 @@
 <%-include('head')%>
 <main id="conteudo" class="home-main">
   <%if(hero){%>
-  <section class="hero">
+  <section class="hero <%=hero.backdropUrl?'hero-with-backdrop':''%>">
     <%if(safeMediaUrl(hero.backdropUrl||hero.posterUrl)){%><img class="hero-image" src="<%=hero.backdropUrl||hero.posterUrl%>" alt="Cena de <%=hero.title%>" fetchpriority="high"><%}%>
     <div class="hero-shade"></div>
     <div class="hero-content wrap">
