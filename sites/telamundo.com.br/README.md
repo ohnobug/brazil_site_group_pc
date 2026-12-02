@@ -15,6 +15,7 @@
 在本目录运行 `node download-patchy.cjs <缓存目录>`、`node package-patchy.cjs <缓存目录>` 和 `node --test statistics.test.cjs`。
 发布包只需带 `Dockerfile.patchy`、`nginx-patchy.conf`、`deploy-patchy.py` 和生成的 `patchy-release/`。
 生产运行 `python3 deploy-patchy.py <完整源码 SHA>`；测试环境加 `--uat`，仅验证独立候选容器，不改变测试网关及对外域名。
+随后在生产运行 `python3 configure-gateway.py`，为本站的独立上游启用 HTTP/1.1，确保共享网关后仍使用预压缩 Wasm 和资源文件。
 候选容器检查通过后再替换本系统；失败恢复此前独立镜像。脚本只更新本站的系统说明与来源，保留域名、启停、语言、站点 ID、统计绑定和自定义 JS。
 `download-bridge.js` 将缩放 iframe 的 Blob 下载交给同源顶层页面，文件不经过服务器。`app/`、`package-release.cjs`、`deploy.py`、`register-site.py` 为初始 miniPaint 版本的历史源码，升级后不再使用这些发布入口。
 
