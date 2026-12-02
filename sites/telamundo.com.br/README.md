@@ -12,7 +12,7 @@
 
 在本目录运行 `npm ci --prefix app`、`npm run build --prefix app`、`node package-release.cjs`。
 将 `Dockerfile`、`nginx.conf`、`deploy.py`、`release/` 作为同一包传至部署服务器。
-生产运行 `python3 deploy.py <完整源码 SHA>`；测试环境加 `--uat`。
+生产运行 `python3 deploy.py <完整源码 SHA>`；测试环境加 `--uat`，仅验证独立容器，不改变测试网关及对外域名。
 脚本仅操作独立容器和本域名的站点配置。站点由 `register-site.py` 单独登记，数据库按站点加锁修改。
 
 ## 基线与回退

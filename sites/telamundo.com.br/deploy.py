@@ -41,6 +41,9 @@ for attempt in range(15):
  time.sleep(2)
 else:raise RuntimeError('Editor container did not become healthy')
 run(['docker','exec','brazil-telamundo-editor','wget','-q','-O','/dev/null','http://127.0.0.1/dist/bundle.js'])
+if args.uat:
+ record.update({'status':'staged','health':health,'note':'Verified isolated application; public hostname remains assigned to production. UAT site stays disabled.'})
+ record_path.write_text(json.dumps(record,ensure_ascii=False,indent=2));print(json.dumps(record,ensure_ascii=False));sys.exit(0)
 
 def config(tls=False):
  proxy='''location / { resolver 127.0.0.11 valid=10s ipv6=off; set $editor brazil-telamundo-editor:80; proxy_pass http://$editor; proxy_set_header Host $host; proxy_set_header X-Real-IP $remote_addr; proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for; proxy_set_header X-Forwarded-Proto $scheme; }'''
@@ -67,16 +70,7 @@ with db.connect() as c:
  print(json.dumps(current))
 """)
 sys.path.insert(0,str(root/'deploy'))
-if args.uat:
- from gateway import apply_config,render
- def gateway():
-  import fcntl
-  with (root/'.gateway.lock').open('w') as lock:
-   fcntl.flock(lock,fcntl.LOCK_EX)
-   manifest=json.loads(subprocess.check_output([*compose,'exec','-T','api','.venv/bin/python','-m','app.export_nginx'],text=True))['sites']
-   apply_config(root,render(manifest,'46.250.237.49',Path('/opt/brazil-cicd/certs/local/live')))
-else:
- from production_runtime import gateway
+from production_runtime import gateway
 try:
  settings(True,config());gateway()
  if not args.uat:
