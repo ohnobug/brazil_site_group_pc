@@ -1,6 +1,6 @@
 export interface PublicSite { id: string; name: string; domain: string; language: string; description: string; analyticsCode?: string; umami?: { websiteId: string; scriptUrl: string; domain: string } | null }
 export interface PublicAd { id: string; name: string; placement: 'home_top' | 'home_bottom' | 'article_top' | 'article_bottom'; kind: 'image' | 'code'; imageUrl: string; linkUrl: string; code: string; sortOrder: number }
-export interface PublicArticle { sourceUrl?: string; id: string; title: string; slug: string; categoryId: string; summary: string; body: string; language: string; publishedAt: string }
+export interface PublicArticle { sourcePublishedAt?: string; sourceUrl?: string; id: string; title: string; slug: string; categoryId: string; summary: string; body: string; language: string; publishedAt: string }
 export interface PublicCategory { id: string; siteId: string; name: string; slug: string }
 export interface PublicCatalog { id: string; slug: string; title: string; summary: string; imageUrl: string; publishedChapterCount?: number; enabled?: boolean; brand?: string; vehicleType?: string; powertrain?: string; electrified?: boolean; sourceUrl?: string; sourceModelId?: number | null; sourceUpdatedAt?: number | null; author?: string; artist?: string; category?: string }
 export interface PublicGif { id: string; title: string; description: string; tags: string[]; image: string; poster: string; width: number; height: number; frames: number; bytes: number; source: string; sha256: string }

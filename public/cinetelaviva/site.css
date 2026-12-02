@@ -5,3 +5,5 @@
 @media(prefers-reduced-motion:no-preference){.lead-image img,.small-feature-image img,.story-image img{transition:opacity .18s ease}.nav-scroll a{transition:background .15s ease}}
 
 .utility-bar{font-size:12px}.category-label{font-size:12px}@media(max-width:440px){.utility-bar span:first-child,.utility-bar span:last-child{font-size:11px}.search-link,.menu-toggle{width:44px;min-width:44px}.feature-small time,.story-meta{font-size:12px}}@media(max-width:350px){.brand-name{font-size:23px}.utility-bar span:first-child,.utility-bar span:last-child{font-size:10px}}
+
+.pagination-mobile-label{display:none}.pagination-ellipsis{min-width:18px;text-align:center;color:var(--muted)}.edition-count{font-size:13px;color:var(--muted);margin:13px 0 0}@media(max-width:600px){.pagination-edge,.pagination-ellipsis,.pagination-full-label{display:none!important}.pagination-mobile-label{display:inline}.pagination{gap:6px}}

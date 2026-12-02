@@ -43,3 +43,11 @@ test('Viva isolates its domain, fails closed and returns 404 for unknown paths',
  assert.equal((await request('/','cinetelaviva.com.br:404')).status,404);assert.equal((await request('/','cinetelaviva.com.br:503')).status,503);
  for(const route of ['/missing','/leitura/missing','/editoria/missing'])assert.equal((await request(route)).status,404);
 });
+test('Viva supports a large published library with bounded pagination and original source dates',async()=>{
+ const original=[...data.articles];
+ try{
+  data.articles.push(...Array.from({length:100},(_,i)=>({id:'library-'+i,slug:'noticia-'+i,title:'Notícia do Brasil '+i,summary:'Texto da biblioteca de notícias.',body:'<p>Reportagem em português.</p>',categoryId:'cultura',publishedAt:'2026-12-02T12:00:00Z',sourcePublishedAt:'2026-11-20T12:00:00-03:00',sourceUrl:'https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/noticia-'+i})));
+  const r=await request('/?pagina=7');assert.equal(r.status,200);const pagination=r.body.match(/<nav class="pagination"[^]*?<\/nav>/)?.[0];assert.ok(pagination);assert.ok([...pagination.matchAll(/<a /g)].length<=7);assert.match(pagination,/Página 7/);assert.match(pagination,/pagination-edge/);assert.match(r.body,/Agência Brasil/);assert.match(r.body,/20 de nov/);
+  assert.equal((await request('/?pagina=14')).status,200);assert.equal((await request('/?pagina=15')).status,404);
+ }finally{data.articles.splice(0,data.articles.length,...original);}
+});

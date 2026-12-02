@@ -10,7 +10,8 @@ const policies: Record<string, { title: string; paragraphs: string[] }> = {
   '/sobre': { title: 'Sobre o Cine Tela Viva', paragraphs: [
     'O Cine Tela Viva é um portal independente em português do Brasil, dedicado a ajudar leitores brasileiros a acompanhar assuntos do país.',
     'A seleção inicial reúne breves resumos editoriais de referências públicas. Cada leitura identifica a fonte, a data informada por ela e um link para a reportagem original. Os resumos não substituem a cobertura completa.',
-    'O portal não é afiliado à BBC. As fotografias da seleção são creditadas à publicação de origem; marcas e direitos pertencem aos respectivos titulares.',
+    'As notícias da Agência Brasil são republicadas com indicação da fonte, autoria e data original, conforme a política de reprodução da EBC. A coleta periódica exclui materiais com restrição de reprodução.',
+    'O portal não é afiliado à BBC ou à EBC. As fotografias da seleção são creditadas à publicação de origem; marcas e direitos pertencem aos respectivos titulares.',
     'Artigos publicados pela administração aparecem na mesma lista. A seleção de referência foi consultada em 2 de dezembro de 2026 e não representa um serviço de notícias em tempo real.',
   ] },
   '/privacidade': { title: 'Privacidade e cookies', paragraphs: [
@@ -37,14 +38,15 @@ export function cineTelaVivaMiddleware(content: { domain: (host: string) => stri
         ...article, path: '/articles/' + encodeURIComponent(article.slug), published: true,
         category: data.categories.find(c => c.id === article.categoryId)?.slug || 'brasil',
         label: data.categories.find(c => c.id === article.categoryId)?.name || 'Brasil',
-        date: article.publishedAt, image: /<img\b[^>]*\bsrc=["'](https?:\/\/[^"'<>\s]+|\/[^/][^"'<>\s]*)["']/i.exec(article.body)?.[1] || '',
+        date: article.sourcePublishedAt || article.publishedAt, sourceLabel: article.sourceUrl?.startsWith('https://agenciabrasil.ebc.com.br/') ? 'Agência Brasil' : 'Cine Tela Viva', image: /<img\b[^>]*\bsrc=["'](https?:\/\/[^"'<>\s]+|\/[^/][^"'<>\s]*)["']/i.exec(article.body)?.[1] || '',
         alt: '', video: false, source: article.sourceUrl || '',
       })).sort((a, b) => Date.parse(b.date) - Date.parse(a.date));
-      const curated = reference.articles.map(article => ({ ...article, published: false, label: article.category === 'esporte' ? 'Esporte' : article.category === 'economia' ? 'Economia' : 'Política' }));
+      const curated = reference.articles.map(article => ({ ...article, published: false, sourceLabel: 'BBC', label: article.category === 'esporte' ? 'Esporte' : article.category === 'economia' ? 'Economia' : 'Política' }));
       const all = [...published, ...curated];
+      const navigation = [...reference.categories, ...data.categories.map(c=>({slug:c.slug,title:c.name}))].filter((c,i,rows)=>rows.findIndex(row=>row.slug===c.slug)===i);
       let items = all;
       const story = all.find(a => a.path === path);
-      const category = reference.categories.find(c => '/editoria/' + c.slug === path) || data.categories.map(c => ({ slug: c.slug, title: c.name })).find(c => '/editoria/' + c.slug === path);
+      const category = navigation.find(c => '/editoria/' + c.slug === path) || data.categories.map(c => ({ slug: c.slug, title: c.name })).find(c => '/editoria/' + c.slug === path);
       const policy = policies[path];
       let page = 'home', heading = 'Brasil';
       if (path === '/buscar') {
@@ -67,8 +69,10 @@ export function cineTelaVivaMiddleware(content: { domain: (host: string) => stri
       const isHome = page === 'home';
       const canonical = 'https://' + DOMAIN + path + (pageNumber > 1 && page !== 'error' ? '?pagina=' + pageNumber : '');
       const pageLink = (number: number) => path + '?' + new URLSearchParams({ ...(q ? { q } : {}), ...(number > 1 ? { pagina: String(number) } : {}) }).toString();
+      const numbers = [...new Set([1,pageNumber-1,pageNumber,pageNumber+1,pages])].filter(n=>n>=1&&n<=pages).sort((a,b)=>a-b);
+      const pageSlots:(number|null)[]=[]; for(const n of numbers){const prior=pageSlots.at(-1);if(typeof prior==='number'&&n-prior>1)pageSlots.push(null);pageSlots.push(n);}
       const description = story?.summary || 'Notícias e leituras sobre o Brasil. Política, economia e esporte em português brasileiro, com fontes e contexto.';
-      return res.render('cinetelaviva/layout', { data, reference, page, heading, story, policy, category, q, isHome, pageNumber, pages, total: items.length, items: items.slice((pageNumber - 1) * 8, pageNumber * 8), pageLink,
+      return res.render('cinetelaviva/layout', { data, reference, navigation, pageSlots, page, heading, story, policy, category, q, isHome, pageNumber, pages, total: items.length, items: items.slice((pageNumber - 1) * 8, pageNumber * 8), pageLink,
         title: isHome ? 'Brasil — Cine Tela Viva' : heading + ' | Cine Tela Viva', description, canonical,
         noindex: ['search', 'error'].includes(page) || (page === 'story' && !story?.published) || (page === 'category' && !items.length),
         dateLabel: (value: string) => { const date = new Date(/^\d{4}-\d{2}-\d{2}$/.test(value) ? value + 'T12:00:00Z' : value); return Number.isNaN(date.valueOf()) ? '' : date.toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo', day: 'numeric', month: 'short', year: 'numeric' }); },
