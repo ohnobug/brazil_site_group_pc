@@ -1,0 +1,236 @@
+{
+  "images": {
+    "api": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:7616397aac7b2f14d368ab5315dfa4d55c5f117f",
+    "admin": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:5494800fc15f584917394756b10b07a14b721737",
+    "pc": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:10937a6ccfa1b67cc82473ebfbc6e3afa1fdb77f"
+  },
+  "containers": {
+    "api": {
+      "id": "59db31633559",
+      "status": "running",
+      "health": "healthy"
+    },
+    "admin": {
+      "id": "651e238e8718",
+      "status": "running",
+      "health": "healthy"
+    },
+    "pc": {
+      "id": "c73af1237985",
+      "status": "running",
+      "health": "healthy"
+    },
+    "mysql": {
+      "id": "d44741b23668",
+      "status": "running",
+      "health": "healthy"
+    },
+    "nginx": {
+      "id": "5e6892ad0b28",
+      "status": "running",
+      "health": null
+    }
+  },
+  "data": {
+    "counts": {
+      "sites": 11,
+      "articles": 1052,
+      "categories": 0,
+      "tasks": 1052,
+      "ads": 0,
+      "published": 1052,
+      "administrators": 1,
+      "cars": 1499,
+      "novels": 10,
+      "comics": 0
+    },
+    "sites": [
+      {
+        "id": "30aca267-e8f3-5c5d-ba70-fdec05f647b0",
+        "domain": "exploraslots.com",
+        "enabledModules": [
+          "articles",
+          "ads",
+          "gifs"
+        ],
+        "notes": "对标：WiffleGif 动图门户",
+        "referenceUrl": "https://wifflegif.com/"
+      },
+      {
+        "id": "5051e21c-c403-583a-a20f-6fb2b1c084d7",
+        "domain": "centraldogiro.com",
+        "enabledModules": [
+          "articles",
+          "ads",
+          "comics"
+        ],
+        "notes": "对标：MyAnimeList",
+        "referenceUrl": "https://myanimelist.net/"
+      },
+      {
+        "id": "c0e10e92-5a4a-5eeb-b000-8e23b2e83449",
+        "domain": "jogosradar.com",
+        "enabledModules": [
+          "articles",
+          "ads",
+          "novels"
+        ],
+        "notes": "对标：七猫中文网",
+        "referenceUrl": "https://www.qimao.com/"
+      },
+      {
+        "id": "997c5fcc-36cf-57b8-8db3-f2425f48d1cb",
+        "domain": "brasilgiro.com",
+        "enabledModules": [
+          "articles",
+          "ads",
+          "cars"
+        ],
+        "notes": "对标：太平洋汽车（PCauto）",
+        "referenceUrl": "https://www.pcauto.com.cn/"
+      },
+      {
+        "id": "ac8ffd25-6d3a-5806-bf05-e1942ab8fe26",
+        "domain": "faroldoslots.com.br",
+        "enabledModules": [
+          "articles",
+          "ads"
+        ],
+        "notes": "对标：Zamsino 巴西站",
+        "referenceUrl": "https://zamsino.com/br/brazil/"
+      },
+      {
+        "id": "c22c09d4-8353-5ac9-9a5d-c04a643d39c6",
+        "domain": "rotadosjogos.com.br",
+        "enabledModules": [
+          "articles",
+          "ads"
+        ],
+        "notes": "对标：InfoMoney",
+        "referenceUrl": "https://www.infomoney.com.br/"
+      },
+      {
+        "id": "bb60be7c-ac91-50dc-97c7-e57096a05724",
+        "domain": "universogiro.com.br",
+        "enabledModules": [
+          "articles",
+          "ads"
+        ],
+        "notes": "对标：NBA 中国官网",
+        "referenceUrl": "https://china.nba.cn/index"
+      },
+      {
+        "id": "d915164b-f930-52ca-bc4f-c018807ca57c",
+        "domain": "mapadosslots.com.br",
+        "enabledModules": [
+          "articles",
+          "ads"
+        ],
+        "notes": "对标：游侠网（Ali213）",
+        "referenceUrl": "https://www.ali213.net/"
+      },
+      {
+        "id": "0f094558-7097-5bcf-8c0d-4be48a9ba847",
+        "domain": "cinejogora.com",
+        "enabledModules": [
+          "articles",
+          "ads",
+          "media"
+        ],
+        "notes": "对标：电影天堂（afhgrj.com）",
+        "referenceUrl": "https://www.afhgrj.com/"
+      },
+      {
+        "id": "8556e6d9-a99e-5369-9939-0b485b5608d2",
+        "domain": "pixeltelabr.com",
+        "enabledModules": [
+          "articles",
+          "ads"
+        ],
+        "notes": "对标：Poki；巴西葡语小游戏门户",
+        "referenceUrl": "https://poki.com/zh"
+      },
+      {
+        "id": "c085ed7c-3ef2-5b8f-bfe5-6c51631a74e6",
+        "domain": "cinetelaviva.com.br",
+        "enabledModules": [
+          "articles",
+          "ads"
+        ],
+        "notes": "对标：BBC Brazil 新闻专题；巴西葡语新闻门户",
+        "referenceUrl": "https://www.bbc.com/news/topics/cmj34zmw77wt"
+      }
+    ]
+  },
+  "releases": [
+    {
+      "file": "20261202T075617275960Z.json",
+      "time": "2026-12-02T07:56:17.275932+00:00",
+      "images": {
+        "api": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:7616397aac7b2f14d368ab5315dfa4d55c5f117f",
+        "admin": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:5494800fc15f584917394756b10b07a14b721737",
+        "pc": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:10937a6ccfa1b67cc82473ebfbc6e3afa1fdb77f"
+      },
+      "previous": {
+        "api": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:22ad04457bfd687865b7f53f64a74a1b64723533",
+        "admin": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:d9fc4db8d42ab552abd99e780826f6f1a41907c9",
+        "pc": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:10937a6ccfa1b67cc82473ebfbc6e3afa1fdb77f"
+      },
+      "changed": [
+        "api",
+        "admin"
+      ]
+    },
+    {
+      "file": "20261202T074803622377Z.json",
+      "time": "2026-12-02T07:48:03.622350+00:00",
+      "images": {
+        "api": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:22ad04457bfd687865b7f53f64a74a1b64723533",
+        "admin": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:d9fc4db8d42ab552abd99e780826f6f1a41907c9",
+        "pc": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:10937a6ccfa1b67cc82473ebfbc6e3afa1fdb77f"
+      },
+      "previous": {
+        "api": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:22ad04457bfd687865b7f53f64a74a1b64723533",
+        "admin": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:d9fc4db8d42ab552abd99e780826f6f1a41907c9",
+        "pc": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:4ad93dd489ae81331de99203a116e572a47f40d0"
+      },
+      "changed": [
+        "pc"
+      ]
+    },
+    {
+      "file": "20261202T020813562843Z.json",
+      "time": "2026-12-02T02:08:13.562803+00:00",
+      "images": {
+        "api": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:22ad04457bfd687865b7f53f64a74a1b64723533",
+        "admin": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:d9fc4db8d42ab552abd99e780826f6f1a41907c9",
+        "pc": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:4ad93dd489ae81331de99203a116e572a47f40d0"
+      },
+      "previous": {
+        "api": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:531f11f6670d1d85c1f5aa11bcb9f0dc363bfe45",
+        "admin": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:d9fc4db8d42ab552abd99e780826f6f1a41907c9",
+        "pc": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:4ad93dd489ae81331de99203a116e572a47f40d0"
+      },
+      "changed": [
+        "api"
+      ]
+    },
+    {
+      "file": "20261201T152944403511Z.json",
+      "time": "2026-12-01T15:29:44.403470+00:00",
+      "images": {
+        "api": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:531f11f6670d1d85c1f5aa11bcb9f0dc363bfe45",
+        "admin": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:d9fc4db8d42ab552abd99e780826f6f1a41907c9",
+        "pc": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:4ad93dd489ae81331de99203a116e572a47f40d0"
+      },
+      "previous": {
+        "api": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:6c43c1892c45135aefea2a53937855be41235326",
+        "admin": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:d9fc4db8d42ab552abd99e780826f6f1a41907c9",
+        "pc": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:4ad93dd489ae81331de99203a116e572a47f40d0"
+      },
+      "changed": [
+        "api"
+      ]
+    }
+  ]
+}

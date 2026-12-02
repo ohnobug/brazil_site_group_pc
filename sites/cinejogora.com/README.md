@@ -1,53 +1,49 @@
-# CineJogora：站点接入与版本检查点
+# CineJogora：巴西葡语影视站
 
-日期：2026-12-02（北京时间）
+2026-12-02 已在 UAT 和生产完成部署、启用与核验。
 
-## 已登记的站点
+- 网站：https://cinejogora.com/
+- 后台：https://admin.brasilgiro.com/brazil-admin/ ，选择 CineJogora → 影视管理。
+- 语言：巴西葡萄牙语 `pt-BR`；地区 BR；时区 `America/Sao_Paulo`。
+- 站点 ID / Umami Website ID：`0f094558-7097-5bcf-8c0d-4be48a9ba847`。
+- 模块：文章、广告、影视；模块在站点设置中单独选择。
+- 对标：https://www.afhgrj.com/ ，仅作为内部参考和备注保存。
 
-- 域名：`cinejogora.com`
-- 名称：CineJogora
-- 站点 ID：`0f094558-7097-5bcf-8c0d-4be48a9ba847`
-- 对标：电影天堂，https://www.afhgrj.com/
-- 内容语言：巴西葡萄牙语 `pt-BR`
-- 时区：`America/Sao_Paulo`
-- 初始管理模块：文章、广告；影视功能尚未实现。
-- 状态：已加入 UAT 和生产后台，暂未启用，页面尚未实现或发布。
-- Umami：已关联，Website ID 为 `0f094558-7097-5bcf-8c0d-4be48a9ba847`。
+## 页面和管理
 
-两个后台均已从 8 个站点增加到 9 个。通过既有管理员 API、CSRF 和工作区版本检查新增单个站点，响应验证原有站点和各类业务记录保持一致；没有创建示例文章、作品或章节。现有八站服务和线上镜像保持原样。
+前台有首页、电影/剧集/动漫/综艺分类、搜索/题材/年份/排序/分页、作品详情、季集列表、原生或 YouTube 播放、上下集、收藏和按集续播、关于/隐私、robots/sitemap、广告位及全站 Umami。影视资料和季集独立存储，不使用文章正文代替剧集。
 
-## 对标读取结果
+后台影视管理支持作品资料、封面、类别、作者/导演/演员、来源与许可、展示/推荐/排序；每部作品可管理季、集、播放源、字幕和上下架。影视 API 按站点/作品隔离，需登录和 CSRF，支持版本冲突保护。普通工作区 JSON 保存不会删除影视数据，完整备份需包含 MySQL 的 `media_works` 和 `media_episodes`。
 
-本机独立请求、UAT 请求及第三方公开读取通道均未取得对标页面。使用公开 DNS 核验后，`www.afhgrj.com` 返回 HTTP 502，页面明确显示“回源请求被中断”；裸域名返回 HTTP 444。没有关闭 TLS 校验，也没有把错误页当成网站页面。
+初始内容为 17 部有出处记录的 Blender 开放电影/系列，18 个播放条目。资料与界面使用巴西葡语，原始片名和音轨按实际来源保留，不将原声影片标成葡语配音。图片、影片来源、许可在 `catalog.json` 和详情页保留。种子程序仅补缺失记录，保留管理员修改；不包含依赖不可访问对标站的自动采集。
 
-公开存档仅找到 2025 年的早期记录，不能作为当前影视站的版式依据。需要可访问的对标地址，或者首页、列表页、详情页截图/HTML，才能继续按实际页面实现。当前没有宣称完成仿制，也没有公开发布通用页面替代。
+## 完整域名目录
 
-## 大改前 Git 基线
+- `src/cinejogora.com/`：按域名生效的服务端页面及公开 API 集成。
+- `views/cinejogora.com/`：页面模板。
+- `public/cinejogora.com/`：样式、脚本、图标和本地封面。
+- `sites/cinejogora.com/catalog.json`：初始资料与素材来源记录。
+- API 仓库 `app/cinejogora.com/catalog.json`、`app/seed_cinejogora.py`：部署种子。
+- Admin 仓库 `src/components/MediaPanel.vue`、`src/api/screenMedia.ts`：独立影视与分集管理。
 
-三仓库的共同日期标签均为 `baseline/cinejogora.com/20261202-142716`，已推送各自远端。检查点使用当时远程 main 的完整已提交内容，没有混入共享工作区的未提交修改；后续开发使用独立导出目录。
+对标站持续返回 502/444，未取得可信当前页面，无法核验逐像素一致；已发布的是完整可用的巴西葡语影视门户，不是原站影视内容镜像。后续取得原站真实页面后可继续视觉对照。
 
-| 仓库 | 检查点提交 | 原 main 提交 |
-| --- | --- | --- |
-| API | `1fc3a82067d1bdd1c61bdf5f610f040e929db466` | `22ad04457bfd687865b7f53f64a74a1b64723533` |
-| Admin | `561274adfb1af44ee4cf4fc7aa5ce8fe58219b86` | `d9fc4db8d42ab552abd99e780826f6f1a41907c9` |
-| PC | `f55fb7c0ed972956d7c95f64cbee01788d37dba8` | `4ad93dd489ae81331de99203a116e572a47f40d0` |
+## 发布和验证
 
-## 当时的线上镜像
+API CI #48、Admin #33、PC #39 成功；生产 API/Admin 推广 #51 成功。最终核验时镜像：
 
 ```text
-API   46.250.237.49:8443/brazil-site-group/brazil-site-group-api:22ad04457bfd687865b7f53f64a74a1b64723533
-Admin 46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:d9fc4db8d42ab552abd99e780826f6f1a41907c9
-PC    46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:4ad93dd489ae81331de99203a116e572a47f40d0
+api   46.250.237.49:8443/brazil-site-group/brazil-site-group-api:7616397aac7b2f14d368ab5315dfa4d55c5f117f
+admin 46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:5494800fc15f584917394756b10b07a14b721737
+pc    46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:10937a6ccfa1b67cc82473ebfbc6e3afa1fdb77f
 ```
 
-本轮没有替换这些镜像。将来若需要线上恢复，先检查当前发布记录，优先复用已验证镜像，并只选择本次实际变更的服务，避免覆盖其他任务后续发布。
+PC 包含本任务 `ca9f85a`、`cf968ec` 及其他任务的后续更新，不能整体退回旧 PC 基线。API/Admin/PC/MySQL 健康；公开页面、图片、目录、播放数据、跨站隔离、Umami 绑定、全体已启用域名均通过核验；两个原生 MP4 源返回 206。真实浏览器流程在隔离环境完成，生产只读核验。
 
-## 回退范围
+详细检查、截图、发布前后镜像和精确回退命令见 [验证与发布记录](../../reports/validation-fix-2026-12-02-154500.md)。原始证据在 [生产核验](../../reports/cinejogora.com/production-public.json)。
 
-本次仅新增后台站点数据和这份接入记录，没有修改业务代码或样式。仅撤销本次文档提交的精确命令是：
+## 基线与恢复
 
-```powershell
-git -C E:/brazil_site_group/pc revert task/cinejogora.com-registration/20261202-142716
-```
+大改前已推送三仓库日期标签 `baseline/cinejogora.com-complete/20261202-143929`。本任务使用隔离源码和临时 Git 索引，未混入其他任务未提交内容。发布前再次读取当前线上镜像，并在生产锁内保留未选中的服务。
 
-此命令不回退其他任务，不删除后台站点，不恢复数据库，也不删除文章、图片、数据库或采集记录。站点当前已经停用；如需改变或删除其数据库记录，另行取得明确的数据操作要求。继续大改前，应再次确认远端代码和线上镜像是否已经更新。
+优先在后台单独停用 CineJogora，保留数据和其他站点。代码撤回使用上述报告中的独立功能提交 `git revert`，保留图片与来源；若其他站点选用了影视模块，不整体降级共享 API/Admin。代码/样式回退保留文章、图片、数据库和采集记录，不执行数据回滚。

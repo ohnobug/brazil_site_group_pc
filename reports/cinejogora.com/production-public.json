@@ -1,0 +1,86 @@
+{
+  "domain": "cinejogora.com",
+  "homeStatus": 200,
+  "language": "pt-BR",
+  "portugueseBrazilText": true,
+  "imageCount": 9,
+  "pages": [
+    {
+      "path": "/catalogo",
+      "status": 200
+    },
+    {
+      "path": "/filmes",
+      "status": 200
+    },
+    {
+      "path": "/series",
+      "status": 200
+    },
+    {
+      "path": "/animacoes",
+      "status": 200
+    },
+    {
+      "path": "/variedades",
+      "status": 200
+    },
+    {
+      "path": "/minha-lista",
+      "status": 200
+    },
+    {
+      "path": "/sobre",
+      "status": 200
+    },
+    {
+      "path": "/privacidade",
+      "status": 200
+    },
+    {
+      "path": "/obra/sintel",
+      "status": 200
+    },
+    {
+      "path": "/buscar?q=Sintel",
+      "status": 200
+    },
+    {
+      "path": "/cinejogora.com/site.css",
+      "status": 200
+    },
+    {
+      "path": "/cinejogora.com/site.js",
+      "status": 200
+    },
+    {
+      "path": "/cinejogora.com/icon.svg",
+      "status": 200
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200
+    }
+  ],
+  "missingStatus": 404,
+  "watchPath": "/assistir/sintel/22113b46-9f90-5bca-8908-7d1cb4c805fe",
+  "nativePlayer": true,
+  "sources": [
+    {
+      "url": "https://archive.org/download/Sintel/sintel-2048-stereo_512kb.mp4",
+      "status": 206,
+      "contentRange": "bytes 0-63/77410288"
+    },
+    {
+      "url": "https://archive.org/download/BigBuckBunny_328/BigBuckBunny_512kb.mp4",
+      "status": 206,
+      "contentRange": "bytes 0-63/43315070"
+    }
+  ],
+  "contentWrites": 0,
+  "analyticsEvents": 0
+}
