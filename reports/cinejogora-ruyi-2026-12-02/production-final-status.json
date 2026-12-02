@@ -1,0 +1,2087 @@
+{
+  "domain": "cinejogora.com",
+  "language": "pt-BR",
+  "sources": [
+    {
+      "id": "ruyi-7c3b6f4450505182176e907a062e98b1",
+      "url": "https://cj.rycjapi.com/api.php/provide/vod/",
+      "name": "如意资源 · 最新影视与分集",
+      "limit": 5,
+      "fields": {},
+      "format": "json",
+      "target": "media",
+      "adapter": "ruyi",
+      "enabled": true,
+      "maxPages": 1,
+      "translate": true,
+      "autoPublish": true,
+      "categoryName": "",
+      "itemSelector": "",
+      "detailSelector": "",
+      "sourceLanguage": "zh-CN"
+    }
+  ],
+  "runs": [
+    {
+      "id": "01796205496618886089-0e01de50-1729-4c0d-b8e7-96ccff602022",
+      "sourceId": "ruyi-7c3b6f4450505182176e907a062e98b1",
+      "status": "succeeded",
+      "createdAt": 1796205496,
+      "updatedAt": 1796206025,
+      "stage": "ai",
+      "counts": {
+        "imported": 200
+      },
+      "source": {
+        "url": "https://cj.rycjapi.com/api.php/provide/vod/",
+        "name": "如意资源 · 最新影视与分集",
+        "limit": 30,
+        "fields": {},
+        "format": "json",
+        "target": "media",
+        "adapter": "ruyi",
+        "enabled": true,
+        "maxPages": 1,
+        "translate": true,
+        "autoPublish": true,
+        "categoryName": "",
+        "itemSelector": "",
+        "detailSelector": "",
+        "sourceLanguage": "zh-CN"
+      },
+      "message": "200 部电影已完成翻译及发布",
+      "trigger": "manual",
+      "batchKey": "da59cf470c889960922d3180d6c59e3e8bae84321ce66e48770501442ec08f8f",
+      "requested": 200,
+      "translationRepairIds": [
+        "89629",
+        "90685",
+        "91026",
+        "90365",
+        "90041",
+        "89739",
+        "89634",
+        "89405"
+      ],
+      "translationRepairProvider": "Codex",
+      "items": [
+        {
+          "id": "00f9681df994918c9c1a14391d96011b6d1e54375a52f557c784a62e5b4cb0e4",
+          "status": "imported",
+          "originalTitle": "上流罪网：跨国名表盗卖集团",
+          "translatedTitle": "Crime de Elite: A Quadrilha Internacional de Roubo de Relógios de Luxo",
+          "recordId": "66b04639-7021-591a-8005-f87f99986766",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "01612693197a26b1079b5adaa4a9185e24cc836f09a71e813e889a589894848b",
+          "status": "imported",
+          "originalTitle": "爱是愤怒",
+          "translatedTitle": "Love Is Anger",
+          "recordId": "caef58a8-4cc2-5697-9630-a23213ed57be",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "0292ee5d98a90c93ecbdc6e4438cf0d7cc019fb705997c75401cfb7bcfdb899a",
+          "status": "imported",
+          "originalTitle": "托尼2026",
+          "translatedTitle": "Tony 2026",
+          "recordId": "01a77074-7cba-55d7-b1c1-bc9c9d471446",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "02c42a48a30af5648ec8b0840118cae676e3d09b70343766c6733f2d851c46fa",
+          "status": "imported",
+          "originalTitle": "胡桃夹子2026",
+          "translatedTitle": "O Quebra-Nozes 2026",
+          "recordId": "862dc38c-5dcc-512c-a8f9-c518c8b6ec01",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "088cb83aebc1f310282101cbd5834efd5fb451d22cab48621646ffa8699d9953",
+          "status": "imported",
+          "originalTitle": "寄生狂潮",
+          "translatedTitle": "Parasite Onslaught",
+          "recordId": "5d60e454-c150-5bde-b495-070eb0e6c738",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "08b89c449ea7a8c2de2cde4242742f00c40ebc601496bc8bbee48f0454fd8d20",
+          "status": "imported",
+          "originalTitle": "污点",
+          "translatedTitle": "Stain",
+          "recordId": "2ca49313-90b1-5da1-bddf-14be89af9aee",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "0a8738904b373018135ed2eaad269843ba12bf08e4d9b9284eabcd8e693c2eb7",
+          "status": "imported",
+          "originalTitle": "泥面人",
+          "translatedTitle": "Clayface",
+          "recordId": "2897e5f4-9a7a-5d3a-875e-8e9acd9297c4",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "0a878e06a2663b47a2d968ec9b045446067a8233c77911ed3d09d795709a678f",
+          "status": "imported",
+          "originalTitle": "我想留在你身边",
+          "translatedTitle": "I Want to Stay by Your Side",
+          "recordId": "b177c4d1-ea67-502b-9307-75a547818e7e",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "0d266504188168b203fa32d60af2cd6cf408bb89cd1fc2bb7d1343fa60ebdf9f",
+          "status": "imported",
+          "originalTitle": "交换身份过圣诞",
+          "translatedTitle": "Trocando de Identidade no Natal",
+          "recordId": "45df96ad-7b1a-55b2-b739-cc61b9753331",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "0e9f557eedb5e4a5ccfd44bb01088cf1b425f7d3b557b5fea5c7e9ad95e5301a",
+          "status": "imported",
+          "originalTitle": "水怪2026",
+          "translatedTitle": "Water Monster 2026",
+          "recordId": "08b027b4-b2a9-5f41-a780-29a16239b6ff",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "0ff5d315916e10d2123c9ae463ac6f5f750a0f29ee08e730da9b0385f193056a",
+          "status": "imported",
+          "originalTitle": "大秦文公",
+          "translatedTitle": "Duke Wen of Qin",
+          "recordId": "b3b31d76-5d26-52e0-8893-55e09be883b8",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "108911712b5340ee30dd65bb3e323f532eb23d301f67db3627ddfe4bc513d907",
+          "status": "imported",
+          "originalTitle": "长尾豹历险记",
+          "translatedTitle": "Surprend-moi ce soir... ou à jamais",
+          "recordId": "35fbaf94-bc86-51b7-be42-ee4d595f63b2",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "128f5d621f0887cfdec857de775d58a205f0fa8e48ac99a52ec600594989e80e",
+          "status": "imported",
+          "originalTitle": "罗伯・洛：小教父本色",
+          "translatedTitle": "Rob Lowe: O Autêntico Outsider",
+          "recordId": "ad2fc30c-9d59-5a41-8b0a-8e9220a6501e",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "13271eadb22cd8ad38cbd0e0124e866c1724e7a7ce1c949d4ae8d4b8aa7c8979",
+          "status": "imported",
+          "originalTitle": "阿里·G：我系水？",
+          "translatedTitle": "Ali G: Ai Lá Eu?",
+          "recordId": "f14fc6e0-3a9e-58b5-9761-f777a3581280",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "13863da00be6ff35e939b745c11f5302ef3b0d5eaa22981f5286ba56ad5d6507",
+          "status": "imported",
+          "originalTitle": "温柔的怪物",
+          "translatedTitle": "The Gentle Monster",
+          "recordId": "0d1d6fa3-ad76-5482-a9a6-4e6c36e4ec08",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "166d581f69d9efa46a5e0e91a6093d3defecff6858d4bff6c40c7e5e6aa4ecc0",
+          "status": "imported",
+          "originalTitle": "理查德·阿维顿：传奇摄影师",
+          "translatedTitle": "Richard Avedon: Fotógrafo Lendário",
+          "recordId": "7a940fd2-0643-5eee-8dec-e7c8c83a76e4",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "17b69d76c883ce2a602e28228ae4a04c79cebfba82b4b8452988e253e330df1a",
+          "status": "imported",
+          "originalTitle": "画中伊人",
+          "translatedTitle": "You Are My Soulmate",
+          "recordId": "6fe8ab25-2303-568e-9dbc-69fec0c21d84",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "1a86c7efec97b2f72ebdf3a99f5032c52e9dfe990a14599250686b70a202e979",
+          "status": "imported",
+          "originalTitle": "消逝之人",
+          "translatedTitle": "The Vanished Man",
+          "recordId": "346157d1-629c-5639-a968-25285f7f3e9b",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "1d0f3aaee1c633b95667add5b30c1a7e9aa0ca730a4e0350c03363cd210605c4",
+          "status": "imported",
+          "originalTitle": "坠落2：死点",
+          "translatedTitle": "The Fall 2",
+          "recordId": "f9dc9945-4ede-58f5-b5e0-e9a2750420c4",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "1d529e3600fe2a97d393c15e0d9110c216c206682f93e47ee3e7c9a920bb2454",
+          "status": "imported",
+          "originalTitle": "2.6秒：内陆之死",
+          "translatedTitle": "2,6 segundos: Morte no Interior",
+          "recordId": "9c9ad701-d227-507c-90e9-41a0c07d485b",
+          "error": "",
+          "episodeCount": 4,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "1e893a50b5418f1a5aeb2934ecc5b701d67a38e47650c55ee4d9ed2820689c19",
+          "status": "imported",
+          "originalTitle": "另一个妈妈",
+          "translatedTitle": "A Outra Mãe",
+          "recordId": "a677f120-38de-59e3-a5ba-bc4dbce297f5",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "1ebcccb641fd8ca9619d6fec571a279f1d40e8e33f51b9d39e58b4c291ca7184",
+          "status": "imported",
+          "originalTitle": "最轻的触碰",
+          "translatedTitle": "The Lightest Touch",
+          "recordId": "fe75122a-48d9-5e76-8a0b-83a6aba53ece",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "222f926532ba17e5fb0c61be2d96f0e37bec8934e231104aadb4f7eb32e8d435",
+          "status": "imported",
+          "originalTitle": "血色机库",
+          "translatedTitle": "Hangar de Sangue",
+          "recordId": "52e240ac-f0ae-5c40-b1e0-18c94775a7ff",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "223cd2f96f605e3d0cf5c4170dd1b75b26224b561e5a76d4d059cb02679dcd95",
+          "status": "imported",
+          "originalTitle": "小黄人与大怪兽",
+          "translatedTitle": "Minions e o Grande Monstro",
+          "recordId": "3b0b0910-9da8-5b55-bab9-b4adf8c005f6",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "228358677f60c7bcd114ded13a922aa727ed2e09016ef502d6735fca066c958a",
+          "status": "imported",
+          "originalTitle": "一切如你所见",
+          "translatedTitle": "Tudo Como Você Vê",
+          "recordId": "f57b6832-961a-53f3-88b0-e660ce2cd4b2",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "2324523d2f9da6331a1902f21873eb06498d4832b36c38ac240465cd4b2f9cb5",
+          "status": "imported",
+          "originalTitle": "高危假日",
+          "translatedTitle": "Férias de Alto Risco",
+          "recordId": "087080b9-6145-5c52-8416-25317359ae4d",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "26aaaab60115549c091b741f150832c2021525eecbb8abaa42405156cc1e0234",
+          "status": "imported",
+          "originalTitle": "我最好的朋友2026",
+          "translatedTitle": "Minhas Melhores Amigas 2026",
+          "recordId": "bd8e6d32-d5db-5ada-9ef8-6ac96f2ede2a",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "28ed7e19d1d4d6c69b737ed8ca6ace7affd261ac4019d5b39aa7ff5807ee864d",
+          "status": "imported",
+          "originalTitle": "妈，我怀了外星宝宝",
+          "translatedTitle": "Mom, I'm Pregnant with an Alien Baby",
+          "recordId": "0deb304a-e4d4-567d-902f-2cb20348ed14",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "2b967af91812dafa6f0d4d0a08bd4bcbf91f867839db3c3232636bae8a4cd2af",
+          "status": "imported",
+          "originalTitle": "忘却之岛",
+          "translatedTitle": "Esquecer-Me-Nunca Ilha",
+          "recordId": "1739051c-37ef-5d3a-9588-196d25f1671b",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "2d97471ebc30c66f15f0a34698a8732818785a73fefcc590d13f11d6545c6c8d",
+          "status": "imported",
+          "originalTitle": "突如其来",
+          "translatedTitle": "Inevitável",
+          "recordId": "251a2989-bf51-57ea-bce2-048b0f094b9b",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "2dc32682d6207d9b32898af71a96e7e23fe178446473fd04ffcc146e0bd24155",
+          "status": "imported",
+          "originalTitle": "电竞女孩",
+          "translatedTitle": "E-Sports Girl",
+          "recordId": "cbb3053e-a6ef-5f75-bd8e-ea5a75e75055",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "2e6d03f73b29ed195fcf7c6feeda2d6acb90231ae6f8616a11db97d6ee093240",
+          "status": "imported",
+          "originalTitle": "沃德河",
+          "translatedTitle": "Ward River",
+          "recordId": "7564c0fc-2c5d-5047-a8bc-b2ad1765820f",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "308994acdb6768e181a6f902f2bca1fe6712005114aa7f5afdecc022be8481d4",
+          "status": "imported",
+          "originalTitle": "懦夫",
+          "translatedTitle": "Covarde",
+          "recordId": "3df66423-4a05-56fb-a042-c93c5defb38a",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "30d7ab4fff725396d3543d7b9feb866cd8cb12200627fa29739ae8fbf57fc126",
+          "status": "imported",
+          "originalTitle": "浮夸特攻队",
+          "translatedTitle": "The Outrageous Squadron",
+          "recordId": "7647c900-8c50-5426-b093-5a9cca5c74a4",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "314a4c343deb5cb055266c3056ad58ea1d4497fa078f72c0655114be8d38de01",
+          "status": "imported",
+          "originalTitle": "爸爸",
+          "translatedTitle": "Pai",
+          "recordId": "7c1ea9e2-16af-51f6-acff-b573ad02fdc2",
+          "error": "",
+          "episodeCount": 2,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "3154b855a48a7c5d2da10e5703ef57cc237bf59116c005f846f070185fb816d1",
+          "status": "imported",
+          "originalTitle": "巨蛇闯体校",
+          "translatedTitle": "Giant Snake Attacks the Sports School",
+          "recordId": "43578691-f75a-552c-a3aa-f64ae01d6855",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "31e948c217a4ee19e0efb88c3d98e2345ee904ff4cda347e5ecdf1879363175c",
+          "status": "imported",
+          "originalTitle": "屋下无人",
+          "translatedTitle": "Ninguém sob este teto",
+          "recordId": "578a4126-3c61-5ab1-bc88-4aee1059f682",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "Codex"
+        },
+        {
+          "id": "3233feb1d46f32fed0a6e4fd796c90bcdc40f82d49f33e70446af5516ec9d079",
+          "status": "imported",
+          "originalTitle": "敦煌英雄",
+          "translatedTitle": "Dunhuang Heroes",
+          "recordId": "95e6006a-1aac-5dc2-94db-7c25fd94e3cb",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "323971f7efb43fd992c8debeb007a70967f7dbe48b0e43d0fd18770da7d60b3d",
+          "status": "imported",
+          "originalTitle": "看见豹之地·寻护者第二季",
+          "translatedTitle": "Land of the Leopards: The Seekers and Protectors Season 2",
+          "recordId": "e189a771-ea65-58a0-bdc5-995adac8cf17",
+          "error": "",
+          "episodeCount": 2,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "33b295fe0ff83f24bc866f99edd39b8bf8613bb7066efa945a933deb9cde9e59",
+          "status": "imported",
+          "originalTitle": "舞蹈交响诗",
+          "translatedTitle": "Symphony of Dance",
+          "recordId": "4088aadf-cfa4-5fde-9da9-dcbc94e7f078",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "350d3a4734e919d8b8593cfece15b877fa21140a4b76fe0994a54ab8cf8de875",
+          "status": "imported",
+          "originalTitle": "鼠一般的你",
+          "translatedTitle": "Você, como um rato",
+          "recordId": "f16a3a21-460b-5fe4-b96a-b09db88d9777",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "Codex"
+        },
+        {
+          "id": "37098e7513d6e02922027807727319d3fa225ee2f5b54c0265c870733061f265",
+          "status": "imported",
+          "originalTitle": "灰姑娘的三个愿望",
+          "translatedTitle": "The Three Wishes of Cinderella",
+          "recordId": "817b163e-3518-5d7a-9f82-df11b3b69d59",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "38d36874e973c9bea954fec770646af36a65f995d63f11d1cfe34f0daa43f2b3",
+          "status": "imported",
+          "originalTitle": "太平间助手",
+          "translatedTitle": "The Mortuary Assistant",
+          "recordId": "8158d9ff-e490-5358-86d2-4cd67c9ff2cb",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "39613710bcbcb5f11c01c5a278ac4f17ce5e46d19c17d39b2ca7398e9b7df658",
+          "status": "imported",
+          "originalTitle": "极限逃生2026",
+          "translatedTitle": "Extreme Escape 2026",
+          "recordId": "e79b7ef1-6b72-5e8a-8062-21df72b6c110",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "39d98385c962241d9f6392a0e794c4f9f8fe10022e849a85348fbef2518aea08",
+          "status": "imported",
+          "originalTitle": "植物学家",
+          "translatedTitle": "O Botânico",
+          "recordId": "b1a4e6ef-2fa2-513e-93a5-4f305b80d444",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "3aa4c1f70a54407a12b71e3cad6eb31db29375c350d0ba93f2a2b6378cf3e45d",
+          "status": "imported",
+          "originalTitle": "战邮1942",
+          "translatedTitle": "O Correio de Guerra de 1942",
+          "recordId": "9f286468-f48d-55f7-aa12-8319f3e206f0",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "3b22639afaabaf4a8c220f70b1f353d943a28232d475c17c9f27535bc1649af9",
+          "status": "imported",
+          "originalTitle": "仲夏惊魂夜",
+          "translatedTitle": "Terror na Noite de Pleno Verão",
+          "recordId": "1a6877f8-0d33-539a-bb3d-9a6d1310f5b3",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "4131123e1c2f94be4fc2f62712968b4754b8acdd8677621f5f8581d6004b6875",
+          "status": "imported",
+          "originalTitle": "电动维纳斯",
+          "translatedTitle": "Vênus Elétrica",
+          "recordId": "c95334e8-29e3-54e4-bfb1-590f86ad2e20",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "425483cb6e0d87a41164703dbfea9f2fe9ae819572f63d99364b551452732c72",
+          "status": "imported",
+          "originalTitle": "追逐：F1学院",
+          "translatedTitle": "Chase: F1 Academy",
+          "recordId": "7fe161a7-78fa-593e-8316-b945478419f0",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "43e176652bad9a94f271425248d2fb87ef869da58dc5f48c605a22640911391c",
+          "status": "imported",
+          "originalTitle": "哆啦A梦：新·大雄的海底鬼岩城",
+          "translatedTitle": "Doraemon: Nobita no Kekka no Daibouken no Umi no Kaijuu",
+          "recordId": "56549097-d449-5467-8222-7c5caf0394e4",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "44bb90251ce09ef9ce3eceaeeacf270140be8b494d47b1a0ebf39737d2dfbb32",
+          "status": "imported",
+          "originalTitle": "逃出布迪秀",
+          "translatedTitle": "Escape from Buddy Show",
+          "recordId": "fd34a137-155a-528d-ba41-16e148830855",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "44cd19569b86647b1260c2bab8887a2b9dd3837b864d340a003c039e1f70ec7f",
+          "status": "imported",
+          "originalTitle": "童话继姐妹",
+          "translatedTitle": "The Fairy Tale Stepsisters",
+          "recordId": "44069a7d-af59-5245-876e-222be1ea5f07",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "45aafeac79ce55e929f3e1ac1aff5446c4a41a541ddc114410deaf6f5939cc30",
+          "status": "imported",
+          "originalTitle": "误杀瞒天记3",
+          "translatedTitle": "Drishyam 3",
+          "recordId": "7a84fd2f-dbbd-5017-8c1e-87af636bdf9d",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "475eb28b4ff84273a14b8f599406d29b822056c0a55d727f4561b980b0314a28",
+          "status": "imported",
+          "originalTitle": "停下那辆火车！",
+          "translatedTitle": "Pare Esse Trem!",
+          "recordId": "43e30a9e-285d-5f17-a0dd-337ec9956aaf",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "4ac348093d75ce12d48f9df0d70c7c8de64c450776a4ed295525df09171d7cf0",
+          "status": "imported",
+          "originalTitle": "地下城の怪物先生",
+          "translatedTitle": "Sr. Monstro da cidade subterrânea",
+          "recordId": "7f97d0d9-153b-5b5c-bef9-e2aa635ff363",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "Codex"
+        },
+        {
+          "id": "4c28e8311fa27a6844f9a9e17fd769caf617ac73022cd713f5cc28db3fbe10c8",
+          "status": "imported",
+          "originalTitle": "机动战士高达闪光的哈萨维喀耳刻的魔女",
+          "translatedTitle": "Mobile Suit Gundam: Hathaway's Flash - A Bruxa de Circe",
+          "recordId": "c5bf5079-ce0a-5b5b-8732-b63f580dc489",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "4cff54be71990d72615cafef8e427f1270f2ff63cb571f1bb67c7a4b76e822bb",
+          "status": "imported",
+          "originalTitle": "生日礼物2026",
+          "translatedTitle": "O Presente de Aniversário 2026",
+          "recordId": "0e91e4b7-f900-5c97-8654-008aa92f7fb1",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "4f2d9454e0dfc782fae0d57e638f7c3bf2c8ce756af3e72e58d81327bd7efc10",
+          "status": "imported",
+          "originalTitle": "马登2026",
+          "translatedTitle": "Madden 2026",
+          "recordId": "10edf6f5-500f-5c9b-be39-3fe410feb4c0",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "5092d0c25d2949dead60104a7899882e929ff1e420c30777f5e0cefaedd5ccd3",
+          "status": "imported",
+          "originalTitle": "蜘蛛侠：崭新之日",
+          "translatedTitle": "Homem-Aranha: Um Novo Dia",
+          "recordId": "86dfa15c-4baf-51d6-bdcf-c000fa406a2f",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "51df3759e7cddf5df1d9a30f42e30cf106f227ca76d686d936fb54154e300c88",
+          "status": "imported",
+          "originalTitle": "天才谋杀法",
+          "translatedTitle": "Uma Arte de Matar",
+          "recordId": "9fcc37c4-532d-5f6e-bebf-e54bd3131445",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "524c89f3ef66f1f4d6d60fd1b43049e3d880b1868a3fbb6d96986f46912af2b2",
+          "status": "imported",
+          "originalTitle": "一位好律师",
+          "translatedTitle": "Um Bom Advogado",
+          "recordId": "482be167-986f-5425-a58e-df7967d70cff",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "54d8352fab30e8d61c8872a1ed01b10de3da671dda170633413805e595f520e2",
+          "status": "imported",
+          "originalTitle": "鲍比·李：千呼万唤",
+          "translatedTitle": "Bobby Lee: Queridinho do Público",
+          "recordId": "a49774ee-0c86-5a4c-aaa2-35cf16e022bb",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "577d6e45636633ddb07cfeac93f2fcd536b0754df6eaba8687b566da22439067",
+          "status": "imported",
+          "originalTitle": "苏珊娜·冯·里希特霍芬：时间无法抹去的事",
+          "translatedTitle": "Suzane von Richthofen: O Que o Tempo Não Apaga",
+          "recordId": "e1cfca90-dc3c-5e68-832e-db085d707f8b",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "59d5af97ef39ef15987e8514841b46cc1ff51dc1af0f9ff681d5c2cc7740b6f0",
+          "status": "imported",
+          "originalTitle": "怒鲨狂潮",
+          "translatedTitle": "Tidal Sharks",
+          "recordId": "866b353b-bdb4-5a1c-8aa6-0a0ad9053d51",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "59e0a30b358bbaf3d569ebef75ce07b29668bbf361b9d9412815a728cbfab100",
+          "status": "imported",
+          "originalTitle": "三国第一部：争洛阳",
+          "translatedTitle": "Three Kingdoms Parte 1: A Batalha por Luoyang",
+          "recordId": "70f31f01-b36f-5e0c-8da8-0c410c23bddc",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "59e398244582cc459fd78bb79bc5c19a06c0c01dcd52b4443cfc8e0acc128a43",
+          "status": "imported",
+          "originalTitle": "小镇警长",
+          "translatedTitle": "O Xerife da Cidade Pequena",
+          "recordId": "1fa6bfef-d399-5da5-9ea3-082125d93a4a",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "5b3e766cbaa37901e11b9bc695f385e458ead6aea0ed292a2237dcf9da2ee3be",
+          "status": "imported",
+          "originalTitle": "SCTV：你从未听说过的最伟大的节目",
+          "translatedTitle": "SCTV: O Maior Programa que Você Nunca Ouviu Falar",
+          "recordId": "6309bf75-b384-59e1-8255-afe432a7d436",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "5c7e7028d6149d61f5d14e27acecfe861958c807f708878ac0de13b81a42a964",
+          "status": "imported",
+          "originalTitle": "为了你的母亲",
+          "translatedTitle": "Por Sua Mãe",
+          "recordId": "b9bf9d0f-13e5-53b8-904d-921823efd7b4",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "5dd15a9e7bb7a3f6c8682d284e31547096706ac9ad49da1fb8be0e179df6d73a",
+          "status": "imported",
+          "originalTitle": "给我球！",
+          "translatedTitle": "Battle of the Sexes",
+          "recordId": "bbe0ce9c-aad3-5809-98b4-cb3d9a3a97e9",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "616a50e85fa7eca63e40ea7ded3cba771d95a8c6f75662cbad8accf860944920",
+          "status": "imported",
+          "originalTitle": "复活男",
+          "translatedTitle": "Ressuscitado",
+          "recordId": "82908686-e8e7-5309-9c83-c5bf7bd195d4",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "619572536a45670fa2d3bc991c7cae04a3cca09748178cb326c9eb8fdddd8872",
+          "status": "imported",
+          "originalTitle": "社交清算",
+          "translatedTitle": "Ressarcimento Social",
+          "recordId": "967030fa-1127-5428-a0d1-4603acdd5bc1",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "6201daec1e5b7ecb79d16c6bdcfddb6d5d9006b719c28bbad199d58ff67550ba",
+          "status": "imported",
+          "originalTitle": "卡伦·里德的审判：雪地警员死亡谜案",
+          "translatedTitle": "O Julgamento de Karen Read: O Mistério da Morte do Policial na Neve",
+          "recordId": "f814b8bf-0cfa-569a-bea0-cc4570100ddc",
+          "error": "",
+          "episodeCount": 3,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "62d1a4c4b405ba0c288ccfbaaf0f400157f4a50674d7cd33f3a93bc25361481b",
+          "status": "imported",
+          "originalTitle": "猛鬼乐园",
+          "translatedTitle": "Haunted Land",
+          "recordId": "279e4d3d-3abe-5575-9738-e6df616ed142",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "6315eb9c803aaf96e8f4766204100928481b3e24b717bc8cba56f58ea3608607",
+          "status": "imported",
+          "originalTitle": "泰森·富里：重量级拳王",
+          "translatedTitle": "Tyson Fury: O Rei dos Pesados",
+          "recordId": "8611b383-7624-5d60-90ae-cb2e5aebe249",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "63275bc81586aa93a494d3cd34388e555fa134e57554b7c1e187c77399f89eb1",
+          "status": "imported",
+          "originalTitle": "百烛游戏3",
+          "translatedTitle": "The 100 Candles Game 3",
+          "recordId": "771978b8-062d-57c6-85d4-8b1ea1c8bce7",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "63f205d343a85e30989179895bc2c7814bb84922d9fb93c77fd697c771c8891d",
+          "status": "imported",
+          "originalTitle": "完美说谎者",
+          "translatedTitle": "Perfeitos Mentirosos",
+          "recordId": "e73ac9e0-7839-5736-8eb5-dd638e6ba9a9",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "645f5501977cb2b41df814abd4802c8ccd9f50fa1189b4349a493859c2c61dc5",
+          "status": "imported",
+          "originalTitle": "老千：别西卜之歌",
+          "translatedTitle": "Tazza: One-Eyed Jack",
+          "recordId": "4418bac3-e2db-52ef-aa03-7914df383369",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "6533c91759259921309378e5485dff3fcc0a2494efb5f67200c72d75c4a5b32d",
+          "status": "imported",
+          "originalTitle": "猛鬼大学4",
+          "translatedTitle": "Haunted Universities 4",
+          "recordId": "de83203b-ed3e-5f27-89a8-0494e5f0d22e",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "66dfbac1b861d70fcb6a72ab0fc5cd177b11946b10cd95ea014cbb72c4b030b2",
+          "status": "imported",
+          "originalTitle": "天启Z：新世界",
+          "translatedTitle": "Apocalipse Z: O Novo Mundo",
+          "recordId": "a1fef1bb-78ed-50db-8066-6c2ece212f43",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "6769bc73759ea6b9a5d63c00fc6386f2485bb1ae6fa59dd896b72f44aeda8de9",
+          "status": "imported",
+          "originalTitle": "你是电影",
+          "translatedTitle": "You Are the Movie",
+          "recordId": "f8000796-45b9-565d-8947-7b4daac18fde",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "68b7c185db1f7179767dbc53af0a9252547c35c9fb39346fc04cae0f3a9f1635",
+          "status": "imported",
+          "originalTitle": "茫然女王",
+          "translatedTitle": "The Alive Queen",
+          "recordId": "d2e4a644-cca4-57ee-b923-801494e9afac",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "6d244c1612972d5a2c67f81bd4d3d40a89d6a30af7d79c83c794ba58f6ce2533",
+          "status": "imported",
+          "originalTitle": "重生2",
+          "translatedTitle": "Nascer de Novo 2",
+          "recordId": "e30b37a8-51a1-5078-841e-d2ca9684b20f",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "6d9bdc7e50259c0f1c7cc784fa252674efac98fd5cf791d7e138562da16d8386",
+          "status": "imported",
+          "originalTitle": "狗狗的完美圣诞节",
+          "translatedTitle": "O Natal Perfeito do Cachorro",
+          "recordId": "f879a125-f306-58b9-8c37-5d2729d28281",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "70b8490dca4a449cd4671669615a33020c019de93de05942b52b6c3587c65269",
+          "status": "imported",
+          "originalTitle": "黄金时段布道者",
+          "translatedTitle": "The Preachers of Prime Time",
+          "recordId": "23773afb-78ca-5e07-b6bb-437c322303ed",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "7255035143f2353506b578ea377c730d69d5661828e43cd1a4714b3b42fab27d",
+          "status": "imported",
+          "originalTitle": "什么意思夫妇",
+          "translatedTitle": "O Que Significa Casal",
+          "recordId": "afd5a0ad-0c1b-5d5f-bda9-067f8c22c2f0",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "7386faca4884366054a4bf23def3d7e18ecae66debe91e1253815b26f0de5f03",
+          "status": "imported",
+          "originalTitle": "黑色圣诞福音",
+          "translatedTitle": "Black Nativity",
+          "recordId": "4fc7c785-ae4c-5180-8e11-34ee9d0167ca",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "7390e7bb11eb86050a946eccaacf0410728aaeb7d047b3d55c8eb7f2ac9e0918",
+          "status": "imported",
+          "originalTitle": "我看见两朵一样的云",
+          "translatedTitle": "Two Blue Clouds",
+          "recordId": "1dc553d6-1059-512c-b42e-2c12b6343359",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "740d00e28c24de267b918e1d16a7d004460ff05e28684e3bbd32ecea03a367a9",
+          "status": "imported",
+          "originalTitle": "无人守护：枕边杀局",
+          "translatedTitle": "Ninguém para Proteger: Um Jogo Mortal ao Alcance da Mão",
+          "recordId": "a9949af6-9665-53ec-a28c-80a236d3a0d7",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "77bad78ea5e27a3f57cca0c6bdc1c9b1e69ee75225c9c6192ca3df327f3a7371",
+          "status": "imported",
+          "originalTitle": "扣篮梦工厂",
+          "translatedTitle": "Alley-Oop Dream Factory",
+          "recordId": "4b349013-7da3-567d-bfb8-28b4772c7bb2",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "783bd1f78e492a19be51f6648af2ae606aa87b72bc846765ae6191371c460f90",
+          "status": "imported",
+          "originalTitle": "风雪同舟",
+          "translatedTitle": "Tempestade de Neve Compartilhada",
+          "recordId": "1875a353-032b-5803-ab92-830f58806eb0",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "784bb112f19278f4125b4c7606e2e8deb5e25ce5b9af8c767283ab41d2f2af94",
+          "status": "imported",
+          "originalTitle": "犯罪都市(日版)",
+          "translatedTitle": "A Cidade do Crime (versão japonesa)",
+          "recordId": "2f1ef6d5-fc1e-5d77-ac90-50dace2bb7b5",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "792aaab63dda9665003683fff19c4731deb019f95f5cc8750676cfba310de910",
+          "status": "imported",
+          "originalTitle": "我的美食向导第二季",
+          "translatedTitle": "Once Upon a Bite Temporada 2",
+          "recordId": "80d88a25-1cfb-5339-b36a-69371dfdb540",
+          "error": "",
+          "episodeCount": 12,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "7d35df00f98f1478f46c8bea51dd0c455c152b60e846232baf0892c2a79f9c3c",
+          "status": "imported",
+          "originalTitle": "大唐妖探",
+          "translatedTitle": "Detective Tang Dynasty",
+          "recordId": "a85395bd-96f8-5f4f-81ca-aa7a2047622d",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "7e3ddcea18bc757a6ca4f86e2e9029f233abe1f295bf96cf34078c2b6d76db5c",
+          "status": "imported",
+          "originalTitle": "鬼附体",
+          "translatedTitle": "Ghost Attached",
+          "recordId": "d2a104e1-a659-54a4-93ad-e52b06b87dc2",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "7eed7d0c40b8a08d5f22c383a9d4945c2afc4524d6bc9058c67136230cd4dcdd",
+          "status": "imported",
+          "originalTitle": "全县最棒的煎饼",
+          "translatedTitle": "O Melhor Panqueca do Condado",
+          "recordId": "ebc2fc32-34c1-5f1c-922a-3264804e26a5",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "7f85ae3ef147c16b9524ab8d43d250bf0466061f1006967cad6b509335cd8330",
+          "status": "imported",
+          "originalTitle": "四渡",
+          "translatedTitle": "Quatro Travessias",
+          "recordId": "0432f3f9-02bf-5b79-bf4e-137a8ffb8489",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "7fcf19b846d5e8339512a38a9504fd9aeb9ef93ad7d98559a01f76e5aab2fc03",
+          "status": "imported",
+          "originalTitle": "编个丈夫",
+          "translatedTitle": "O Marido de Vime",
+          "recordId": "53240fbc-48b8-509a-a8f0-7db706e50c9d",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "8249c64baec9bfc0d86480731cfdb9690617f66a8a61b7689fdd8ce92812f4df",
+          "status": "imported",
+          "originalTitle": "传奇小队",
+          "translatedTitle": "Mini Squadra",
+          "recordId": "e2b094b9-d19a-5580-bc93-a307118b3cba",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "8268b0817b8f6d04d94436e9b5205daa6ab1233960c33bee471cfc667f297683",
+          "status": "imported",
+          "originalTitle": "海豹小子",
+          "translatedTitle": "The Way of the Warrior Kid",
+          "recordId": "94970938-0f5c-5ae4-a84c-1f3c46feef53",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "826c582069de1fc0dba91083648c0f812d92308ffec5cc53e388aadaeeee56ba",
+          "status": "imported",
+          "originalTitle": "蓝色星球第三季",
+          "translatedTitle": "Blue Planet III",
+          "recordId": "3f4d779b-f0bd-53eb-aaaf-dfc824aa6fdd",
+          "error": "",
+          "episodeCount": 6,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "826db016b53a2869ab66eb7aedbc548a0a9455fa6b79a9e092cafc3ea3cad145",
+          "status": "imported",
+          "originalTitle": "高考，出题的秘密",
+          "translatedTitle": "Segredos do Exame Nacional",
+          "recordId": "61fb9255-59c4-5983-879a-7304b133040d",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "84f920196e5cc9d513b87ca9b4af3a3fee56b4267ac038b9aa6e1c799b8ea791",
+          "status": "imported",
+          "originalTitle": "守护解放西7",
+          "translatedTitle": "Guardando Jiefangxi 7",
+          "recordId": "16a6c43a-3937-52ce-8a32-094ec6faf2a3",
+          "error": "",
+          "episodeCount": 2,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "85bc33c78c6d3a848107f37e8438761a7de295cd486fbf169f96850d8bcd4d76",
+          "status": "imported",
+          "originalTitle": "向往的冒险",
+          "translatedTitle": "A Aventura Desejada",
+          "recordId": "07cfa3b0-21a5-5b28-a4df-826c8a2621d4",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "877c056c684b881e4d3dac3c4f5141a9dcf9ddf94c076ad2d96fcf56ba6c488b",
+          "status": "imported",
+          "originalTitle": "附带伤亡",
+          "translatedTitle": "Vítimas Colaterais",
+          "recordId": "971cb013-02ff-511c-a19d-92e0345c6062",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "8980036578b6ea39b0ba3fdd5950258fc10baac333032662997e51a3117522c6",
+          "status": "imported",
+          "originalTitle": "理智与情感",
+          "translatedTitle": "Razão e Sensibilidade",
+          "recordId": "eee2c43c-e0d8-58a7-9e10-dde04729e371",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "8a1ee097d5bee14e0146212222cafe368e384ee4b1ec715a4f202a3e4163145c",
+          "status": "imported",
+          "originalTitle": "入夜不再",
+          "translatedTitle": "Nunca mais ao anoitecer",
+          "recordId": "3e9b539e-5999-5bde-b32b-ab904f0b3e97",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "Codex"
+        },
+        {
+          "id": "8ad26b13b1e0037cdf334bfa27820f3f9c1d62fad5da7b14d0680a25831fa91c",
+          "status": "imported",
+          "originalTitle": "逃出绝命街",
+          "translatedTitle": "Flow Away to Doom Street",
+          "recordId": "6ac707eb-fc7a-5d3f-858b-ecd63fb1fd33",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "8bcd979a2643a236a72fc2fad2794dfed493327e2996eb0a9334c26c4acacc91",
+          "status": "imported",
+          "originalTitle": "寻色中国2",
+          "translatedTitle": "Capturando as Cores da China 2",
+          "recordId": "0b5086db-1e0d-5608-9d74-bf3cc3d6e521",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "8c46f608457d78b9c301bc572a730c4a34af465e89184323c4c10ba368674d65",
+          "status": "imported",
+          "originalTitle": "逝去的孩子",
+          "translatedTitle": "Patria ou El Niño Perdido",
+          "recordId": "76622969-604f-59ea-a325-b663837f77ee",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "8d0f1096f1c14d4727d823a59ffd05c5a0a5c33f33d18b18d9255e55f3221bcb",
+          "status": "imported",
+          "originalTitle": "史蒂芬·库里：大师画像",
+          "translatedTitle": "Stephen Curry: Um Retrato de Mestre",
+          "recordId": "c6800077-fe2d-54f5-8cf4-9285eeea7ede",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "8d6e29dfa077ba3fd5538f063f7d77ea81ab603c237b4c1b0020c06f035905d3",
+          "status": "imported",
+          "originalTitle": "空枪",
+          "translatedTitle": "Empty Gun",
+          "recordId": "f54eb606-d222-574b-86ae-01783c2a961c",
+          "error": "",
+          "episodeCount": 2,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "8edab2f4ea983001e0cb0b9e2680e9df7daaca89095c6c6035ccb7fdc6b6601d",
+          "status": "imported",
+          "originalTitle": "半山腰的索玛花",
+          "translatedTitle": "As Flores Suoma na Encosta da Montanha",
+          "recordId": "8449ba00-7e4b-5398-ac81-eb7be1487786",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "8f56b45420f0166445bb7a5391a5031e4c640ce0645cf96cc58fdcda9d1bcef2",
+          "status": "imported",
+          "originalTitle": "在浪中",
+          "translatedTitle": "In the Waves",
+          "recordId": "5e953f3f-1769-549e-897b-1fc627f481da",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "8f637bb25320b6a4eda776f926c7c8d59fdfb079f0a21d8f95a23ac5f8cc5d5c",
+          "status": "imported",
+          "originalTitle": "仰天一笑",
+          "translatedTitle": "Risada ao Céu",
+          "recordId": "5cdf2e14-1995-5ac7-b328-a6d427aca913",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "8f83342078c1e5d338acd2844c0a7d4f12369e7a616e2c93ec2c5535144963c3",
+          "status": "imported",
+          "originalTitle": "功夫女足",
+          "translatedTitle": "Shaolin Soccer Women (Kung Fu Women's Football)",
+          "recordId": "2f8569cf-0816-5ac3-8a5c-abad30cd236a",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "8fa4e9c3ee6fe9d22cda9feb57fe8258083fdcf43bdf2f8b2793af5a095273fc",
+          "status": "imported",
+          "originalTitle": "驱魔俱乐部",
+          "translatedTitle": "Exorcism Club",
+          "recordId": "d2f4c11c-ddfe-594a-9bcd-64d98e865fc2",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "95954e65b84abca62219c4906186eaecf41385adc6a25f7df3ffac86053b8da5",
+          "status": "imported",
+          "originalTitle": "汪汪队立大功大电影3：勇闯恐龙岛",
+          "translatedTitle": "PAW Patrol: The Movie 3: Dino Island Rescue",
+          "recordId": "0629f88e-72cc-5415-b7d9-de57217de1e0",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "968c28ca289654818e6743e0533fa0add44241d9c4aa2d61389cc3d03eaeb2d6",
+          "status": "imported",
+          "originalTitle": "年会不能停！2",
+          "translatedTitle": "Johnny Keep Walking! 2",
+          "recordId": "e0ed324a-b714-5b69-b1cc-7317c074d853",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "983feae5177a5c07c9da6455e3370c3c1590e9f938be99843f34ed263b31080d",
+          "status": "imported",
+          "originalTitle": "希望2026",
+          "translatedTitle": "Hope 2026",
+          "recordId": "a4f19dac-7636-5874-a96a-c021411a49d2",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "9a7cd1dce0fb69b291638005247087bf493f79ecf1c761d2df004a1588fb9910",
+          "status": "imported",
+          "originalTitle": "峡湾",
+          "translatedTitle": "Fjord",
+          "recordId": "a0425581-6d0f-5f41-9008-865c8fca35b3",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "9af8f357cb98aafcecafe4ed02a7ad4f8803080c762d70a0980967842e4e12dd",
+          "status": "imported",
+          "originalTitle": "生死制暴",
+          "translatedTitle": "Vida e morte no combate ao crime",
+          "recordId": "45283eb2-ff7b-54e2-9988-b1812e407ea8",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "Codex"
+        },
+        {
+          "id": "9c62323d08e95d13485df86e3dccd251930aef7fdc03f1b463c25ab18c7bdc49",
+          "status": "imported",
+          "originalTitle": "街头王国：奏响你的声音。",
+          "translatedTitle": "Reino de Rua: Faça sua Voz Ecoar.",
+          "recordId": "58c51f94-b6d1-5aa3-8cc9-f8fb867b536e",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "9c7cd56a6f63ff49a08a14fa58002ebb92ffeec74c418cc9ec2f2e60fa2a7427",
+          "status": "imported",
+          "originalTitle": "斗破苍穹剧场版双帝之战​",
+          "translatedTitle": "Battle Through the Heavens Filme: A Batalha dos Dois Imperadores",
+          "recordId": "914696a1-19db-588f-9b03-0fc7606d29db",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "9cd6748baf6cd98ac2d3a549cbec17007e68e68417db5feff603443a226d83c1",
+          "status": "imported",
+          "originalTitle": "余命一年买男人",
+          "translatedTitle": "Comprando um Homem com Um Ano de Vida",
+          "recordId": "0d221d73-b246-574d-805d-9db6fbb57b6e",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "9d0b92a86f0582721e3025869b10efce4cae3100530a467a43a08dc486e5e68c",
+          "status": "imported",
+          "originalTitle": "守护星2026",
+          "translatedTitle": "Guardian Angel 2026",
+          "recordId": "bd8afb45-5a26-56b0-b02b-e5506c00df1b",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "a02d5ece4a07673b53f24b09405430c5a9a6c6d793dcd6f732177aa01a752762",
+          "status": "imported",
+          "originalTitle": "我的妻子哭了",
+          "translatedTitle": "Minha Esposa Chorou",
+          "recordId": "93a069c4-9196-5e0c-8e4c-55ca7ff76dfa",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "a1508649f26d068fdd6b73fe2f49469a4c533d7ccde00a2b291ffd18a3cdd24b",
+          "status": "imported",
+          "originalTitle": "我们好一点",
+          "translatedTitle": "Melhores que Nós",
+          "recordId": "757aa977-1ed7-5e05-bbd8-02e2126400be",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "a18444a5cec18f261eb2409fe5250898b09ca0522428734332977524439d028e",
+          "status": "imported",
+          "originalTitle": "卡西莫多：巴黎灵魂",
+          "translatedTitle": "Quasimodo: A Alma de Paris",
+          "recordId": "5a372b89-45da-53e5-a302-d0b0fcadfd5d",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "a1ef76d12138683019e08fb1dc8513ace3706d9e286e24789c7753cd6174f416",
+          "status": "imported",
+          "originalTitle": "当爹当妈",
+          "translatedTitle": "Quando os Pais São a Mãe",
+          "recordId": "533e3c04-5c57-5c2a-b8f9-0b2fcdc968fb",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "a27135e42ad115d994fe176b6de529b9a828865e6c77775790745a35d764ec30",
+          "status": "imported",
+          "originalTitle": "蛊降",
+          "translatedTitle": "Ghu: O Feitiço",
+          "recordId": "12d771ab-f972-518b-871f-5e7cd47a20cf",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "a4cf1f6b9fd6b59a31cb70c8c8e9fe14f2962b23b1adf48cf565dd0ed7da6383",
+          "status": "imported",
+          "originalTitle": "你留下的痕迹",
+          "translatedTitle": "O Rastro Que Você Deixou",
+          "recordId": "f5eea735-1539-5026-95f2-6d949fb8b6cd",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "a4f9d62b86786d6f76ae5d4f33739a246f3ccccede9554d54d3021defa2e4210",
+          "status": "imported",
+          "originalTitle": "魔法情缘",
+          "translatedTitle": "Practical Magic",
+          "recordId": "f2fe877c-8d97-57db-b0ab-00416fc1f537",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "a64d0b0b8babe1e5cd98d9dfe15e68df835e0fde7138fd79724b848b2718481b",
+          "status": "imported",
+          "originalTitle": "落网之谜：墨西哥大毒枭的坠落",
+          "translatedTitle": "O Mistério da Captura: A Queda do Grande Chefão das Drogas do México",
+          "recordId": "812098b0-a11b-538d-adf4-9ca10caaa489",
+          "error": "",
+          "episodeCount": 3,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "a6e35fc3e14e60fdf475b215cd012564725810ce4807b04722703d0455951245",
+          "status": "imported",
+          "originalTitle": "失乐园2026",
+          "translatedTitle": "Paradise Lost 2026",
+          "recordId": "6a836b25-246e-598a-80d5-d39db735e3a7",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "a7feaa5e94df02d8e6f95b6a7c839ddd705ff5413b6a835466e43190007f0381",
+          "status": "imported",
+          "originalTitle": "迈克·泰森：迈克归来",
+          "translatedTitle": "Mike Tyson: O Retorno de Mike",
+          "recordId": "581cc9c1-8c48-50ec-b562-eb8d3eff7694",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "aa111a9e6622c0504dc113261a2028d1d114a95186e30ed1b8eed6384362fa01",
+          "status": "imported",
+          "originalTitle": "心乡迷踪",
+          "translatedTitle": "Heartstrings Missing",
+          "recordId": "a8a3bdf4-b60e-541b-8e67-0296cf43b690",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "ae040876b2ae67ead68885fb52eac06c5fb69f84f3706dced1d5aa7965d7c3fe",
+          "status": "imported",
+          "originalTitle": "远方的魔法树",
+          "translatedTitle": "The Faraway Tree",
+          "recordId": "caf7063c-ab38-5820-be76-ada8bb39f6e3",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "ae4972813337fee081c0fe0e0ddc06e274abc75657a919bf3c36558bcb5a69ec",
+          "status": "imported",
+          "originalTitle": "可能的爱",
+          "translatedTitle": "Possível Amor",
+          "recordId": "9178c529-3e6b-5fe5-be05-3404a940ee16",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "aecc6ba5e9f436039685c98ec879893cab14521009b27bdf05bc9b8711f6ed6f",
+          "status": "imported",
+          "originalTitle": "警督巴比塔・辛格",
+          "translatedTitle": "Inspetora Babita Singh",
+          "recordId": "abccd56a-128e-5453-9646-f83bc9a8cc05",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "b13ea739ef3d4d783af3b9c3954b41ebc91fa7a36a36f35e5f3e314e411332ce",
+          "status": "imported",
+          "originalTitle": "生化危机：爆发夜",
+          "translatedTitle": "Resident Evil: Nightfall",
+          "recordId": "8aa25db0-07f5-58b8-b15b-2e34abc9a4d9",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "b19815cf6cb984487247e59528342d0ebf56c74b33e3293bec7b4010f4aee246",
+          "status": "imported",
+          "originalTitle": "花绿青绽放之日",
+          "translatedTitle": "O Dia em que a Flor Verde e Azul Floresce",
+          "recordId": "122ac4e3-30c9-57d9-b2b3-ff0391a7e621",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "b2834e9019d9069057063ce264acfede3c71e8af38308f2b297203c8dbfc2aa6",
+          "status": "imported",
+          "originalTitle": "被夺走的女儿：娜塔莉·霍洛威失踪案",
+          "translatedTitle": "A Filha Raptada: O Desaparecimento de Natalee Holloway",
+          "recordId": "b8018272-dac0-549b-8616-ce627b3f76b1",
+          "error": "",
+          "episodeCount": 3,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "b46ac4b35fcd81f8c8505135777e0e845fb8e4d247c9e40389c4eb7498d50abd",
+          "status": "imported",
+          "originalTitle": "史努比特辑：史努比的12天",
+          "translatedTitle": "Snoopy Presents: For Auld Lang Syne... wait",
+          "recordId": "8bd3dc6a-978b-5993-9e2d-a17e930d6e9d",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "b4f708966e2a8629ef86fcc511f02387601feaf380a87fa142c1cca1e533005d",
+          "status": "imported",
+          "originalTitle": "老江湖",
+          "translatedTitle": "Old Fox",
+          "recordId": "1e647655-46fe-576d-a521-71049a9bc41f",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "b7ad8064ffc01dff6278371a01a6ad9b58b1cb7b96605091ba4166a081e1327c",
+          "status": "imported",
+          "originalTitle": "宝莲灯凡心问天",
+          "translatedTitle": "Lótus Sagrado: Um Coração Mortal Pergunta ao Céu",
+          "recordId": "9ab2640e-545d-52ee-8682-cad9109a4695",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "bc7872b9c3827b17c6318d57cd1d46bb71060c73e6b91a95f752db55fd5bfd71",
+          "status": "imported",
+          "originalTitle": "营救夜莺",
+          "translatedTitle": "Resgate do Rouxinol",
+          "recordId": "e6edd525-31f9-551d-bb1e-35ad9df94eed",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "bd1698f05cb19a1f76af87d62c099d831bb00123d35ecbfe7c3d673fea9cb439",
+          "status": "imported",
+          "originalTitle": "琪亚拉・法拉格尼：正面迎击",
+          "translatedTitle": "Chiara Ferragni: Enfrentando de Frente",
+          "recordId": "57f4e49f-e3ef-57ad-bacb-a6838a073062",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "bf32d3924841a944d7eed56fc22dd45ee905400f2981fd36956c49f8602bedbb",
+          "status": "imported",
+          "originalTitle": "诈死游戏",
+          "translatedTitle": "Dead Game",
+          "recordId": "720fc5c4-fc17-55b2-9f05-0a83ec6f55da",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "bf606979181c503245937a60c0470f9d40ed71cf7ffdb10ddcc60474fb4b9b0d",
+          "status": "imported",
+          "originalTitle": "门禁惊魂",
+          "translatedTitle": "The Gateway Horror",
+          "recordId": "cf4f8cc4-afba-5292-bdc3-ca8bfb17adfb",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "c014f16187aebd0cf843bc8e05605196fca8c7b1656da0a8edbc4afc043ccd8e",
+          "status": "imported",
+          "originalTitle": "多萝西",
+          "translatedTitle": "Dorothy",
+          "recordId": "460e3502-2576-5f5a-9a18-b01278669d17",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "c11329f28984a65d0c3e788899a428a1665e05f8bd8c0744246205d7dedd56a7",
+          "status": "imported",
+          "originalTitle": "小春，屁股摇起来！",
+          "translatedTitle": "Haru, mexa esse quadril!",
+          "recordId": "e460cd4d-6003-5ab1-b6a0-7dd595e2c10d",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "Codex"
+        },
+        {
+          "id": "c2971ced9804ab12255809706bb6abadae073b058ab4723897a0b83a27687729",
+          "status": "imported",
+          "originalTitle": "昏头转向",
+          "translatedTitle": "Cabeça a Prêmio",
+          "recordId": "c11d4127-6a1f-5327-903b-e34eebd88b4b",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "c375aebd4881645155608a019bdaec4eee31955a959700c2d49103e66715d7bb",
+          "status": "imported",
+          "originalTitle": "街头霸王",
+          "translatedTitle": "Street Fighter",
+          "recordId": "6d9ec880-5b7c-5ab1-888d-838b62489b6f",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "c3a103fbb5c38433074c429f8b34a3e9430c959f1e3cef4bb0d862e52f0b358d",
+          "status": "imported",
+          "originalTitle": "成为休曼",
+          "translatedTitle": "Being Heumann",
+          "recordId": "309ec795-c283-547b-8124-48810c0db429",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "c4465245e08cdc6ca711b35c3161d00e780dbb503740d53bdfe47793774ed0f3",
+          "status": "imported",
+          "originalTitle": "不存在的罪人",
+          "translatedTitle": "Verity: Falsa Verdade",
+          "recordId": "0ba75a90-21fe-584c-8646-5c1a1ff0460a",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "c53ef2d4fa3ba6b7e18c8da22b3737f0deea84107aac85162bafd647ab6fcbcd",
+          "status": "imported",
+          "originalTitle": "孤军突围",
+          "translatedTitle": "Alone We Stand",
+          "recordId": "733e4d57-8882-578a-8d11-8babd81e59d0",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "c98a5fe9de78ecfcac147641a9eb48a7c4b2ff0b35c530b77733171855fc3111",
+          "status": "imported",
+          "originalTitle": "法国饶舌巨星Ninho：成名代价",
+          "translatedTitle": "Superstar do rap francês Ninho: O Preço da Fama",
+          "recordId": "9526a2a7-aa18-5ab9-baaa-119426125961",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "ccc7bd0331ba60fad414fe089de863b6ab65cb160bf496b9fa705149ee6f00e3",
+          "status": "imported",
+          "originalTitle": "蚊子杯：最后一役",
+          "translatedTitle": "Mosquito Bowl: A última partida",
+          "recordId": "d5fcf5ec-04d4-5060-834b-0b1a2d82ef3d",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "cd951d79f54e22014079c5217face3bf3b9f0fa77e934aab35476beaf574279e",
+          "status": "imported",
+          "originalTitle": "坂本日常真人版",
+          "translatedTitle": "Sakamoto Days - Versão em Live Action",
+          "recordId": "9d7bf642-681b-5623-a87a-f68a01db57c5",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "ce0bada148438329becde80768714fc681bc6b64a4d7516962e79b1ca43259ab",
+          "status": "imported",
+          "originalTitle": "潜伏6",
+          "translatedTitle": "Insidious: The Red Door",
+          "recordId": "d00d0613-f194-548c-b125-b151edd14a20",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "cf02f63424bf1a6040938e64e8f47bf6ffd8e3335689f729fbe67912b7f1ea71",
+          "status": "imported",
+          "originalTitle": "拉塞尔·布兰德：公开的秘密",
+          "translatedTitle": "Russell Brand: Segredos às Claras",
+          "recordId": "02256c76-93ec-5832-b51e-ed27861d5b91",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "cf1467d19a2e6ebdf97b85d1f50db1c95007db29b99aa8490dff674d83f740d3",
+          "status": "imported",
+          "originalTitle": "人生一串第四季",
+          "translatedTitle": "Chuan Ran Ren Sheng Yi Chuan (Life on the String, String of Life) - 4ª Temporada",
+          "recordId": "62d55648-4e04-5c39-8468-99a9634e944f",
+          "error": "",
+          "episodeCount": 4,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "cf775a86e343bed04322bcb27194f1427a48d3ee50502b865baa5c99d1409ec1",
+          "status": "imported",
+          "originalTitle": "玩具总动员5",
+          "translatedTitle": "Toy Story 5",
+          "recordId": "60a3f423-4b4c-5b24-81ab-c53df3b3a394",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "d1d58d101a8d2379dd522a6a9445564b3d6647adba8952255b9f03ad215554a8",
+          "status": "imported",
+          "originalTitle": "八仙！",
+          "translatedTitle": "The Eight Immortals!",
+          "recordId": "e143d21a-bfce-57d9-9bda-ba07f23b409f",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "d38b5a96f61b3a711dd513d0493850503db8259880b104b86e8db096b56c511e",
+          "status": "imported",
+          "originalTitle": "安昂传奇：最后的气宗",
+          "translatedTitle": "A Lenda de Aang: O Último Mestre do Ar",
+          "recordId": "d9e61daf-eae0-516f-a388-8b016ecf79ca",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "d70fab72d3f4b0ca4540d296556a4e68a21926eda0787ba8b4db548fb5b18762",
+          "status": "imported",
+          "originalTitle": "一夜限定",
+          "translatedTitle": "Apenas por Uma Noite",
+          "recordId": "23c0a701-9104-5b13-87f7-0ebf4137a39f",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "d723d09791fb5dc0c3167cb414d2606c72791027c41fec0d356be8282d1401b8",
+          "status": "imported",
+          "originalTitle": "幸福圣诞在迪士尼：愿望成真之旅",
+          "translatedTitle": "Um Natal Feliz na Disney: Uma Jornada de Desejos Realizados",
+          "recordId": "b3c22f2c-4ebe-52c3-9e88-f0c5a7121ff6",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "d7c9969d4ad378123df2d36580b661ec5f0fbbcde858b1a44c67be2095fb0e63",
+          "status": "imported",
+          "originalTitle": "目不转睛",
+          "translatedTitle": "Olhar Fixo",
+          "recordId": "b3193b6e-bdff-5b75-8264-1d2bb9b72eb8",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "d7fbd6f4dc72ac714da734aa97fce34e48313fb9d160880d230dbd72e06f6a4b",
+          "status": "imported",
+          "originalTitle": "名侦探柯南：高速公路的堕天使",
+          "translatedTitle": "Detective Conan: The Fallen Angel of the Highway",
+          "recordId": "df4440c6-debf-504e-8638-3207ddc4ff85",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "d87b39da00d8e96a75e2954a03af6987f84f7754a900965940aa1dd4ede1f026",
+          "status": "imported",
+          "originalTitle": "辗转漂泊，打算一直单身吗？",
+          "translatedTitle": "Vagando de um lugar para outro, você pretende ficar solteira para sempre?",
+          "recordId": "19afb31c-8ec4-54e6-a482-2123ac751379",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "d8fdbbf29576a711a129c3798732aeedfd9cde7c6debb7631234d2aec86132d4",
+          "status": "imported",
+          "originalTitle": "碟仙怪谈",
+          "translatedTitle": "Dish Fairy Ghost Tales",
+          "recordId": "9158430a-f21b-57fb-a4d0-2fecfb01d80b",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "d97515d2c49bab92fb1947aab4af5d894c4d2ad3c001327b939a5b790cdf6fbc",
+          "status": "imported",
+          "originalTitle": "假面骑士Kabuto20周年天之继承者",
+          "translatedTitle": "Kamen Rider Kabuto 20º Aniversário: O Herdeiro do Céu",
+          "recordId": "a703dce9-e5ad-5a9a-972f-b9cc4a5d4a57",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "d9bbe955e6ab9ce87e8e774895f6860e361c9fb946f10b21222dcd6ff102dc48",
+          "status": "imported",
+          "originalTitle": "替子道歉",
+          "translatedTitle": "Desculpando em Nome do Filho",
+          "recordId": "2f3d0b97-26da-5199-a9de-d8e503e1023c",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "dd57122b4593b9708b65c4cd2d065228eafffe1d51ea57f259b83b62f58cc6d3",
+          "status": "imported",
+          "originalTitle": "禁忌问卷",
+          "translatedTitle": "Questionário Proibido",
+          "recordId": "b075e2eb-3194-5e01-b0f4-f037aa91ce19",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "ddc057757cf1cff2b33f8bece047a9ca3e2464316f2d571c29bac1fc7b2a8b26",
+          "status": "imported",
+          "originalTitle": "你最后留下的歌",
+          "translatedTitle": "A última canção que você deixou",
+          "recordId": "3d89d2c7-2734-54e6-be88-f5f67c5a1112",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "Codex"
+        },
+        {
+          "id": "e11fa2d4013b93c34e575c58080e6d3936fc7f11fb73323816529707e00f2aff",
+          "status": "imported",
+          "originalTitle": "野兽之心",
+          "translatedTitle": "Coração Selvagem",
+          "recordId": "2eef74f3-0dcc-509e-8090-f9e90ab08538",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "e399ab209baa9789ef5bd74a3fcb2c2550e946f3301e4d357f5bf0907e968a6c",
+          "status": "imported",
+          "originalTitle": "末世行者",
+          "translatedTitle": "The Last Man on Earth",
+          "recordId": "bf7959d4-98c0-587a-9924-24f1dc39c793",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "e3d13f9603999218cdb6ca7e848438c1e0721bfbd89ef75e3ce6ac32a824c7f6",
+          "status": "imported",
+          "originalTitle": "奥德赛",
+          "translatedTitle": "Odisséia",
+          "recordId": "cd802478-95aa-590e-bcd2-5af192e94e33",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "e6ef146544c96d3d453d24f6e9ea2f70851c01ee648a16c167b385883c451ea4",
+          "status": "imported",
+          "originalTitle": "去你的岛",
+          "translatedTitle": "Vá Para Sua Ilha",
+          "recordId": "b3dd306f-c734-5acf-a3f1-a9c90174626b",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "e70cfd21b051f064fe9bab4825fac844f0b4d5c45b64c31060f9336eb522abd0",
+          "status": "imported",
+          "originalTitle": "匹诺曹：弦断",
+          "translatedTitle": "Pinocchio: Unstrung",
+          "recordId": "497d3981-da44-5cb0-8ba8-fb7c174232a2",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "e7b3098850878bba83bf6e5d3ceba6bfce8a482bccab23685a8a8d973756ee7b",
+          "status": "imported",
+          "originalTitle": "迪士尼探险号：驶向新程",
+          "translatedTitle": "Disney Adventure: Rumo a uma Nova Jornada",
+          "recordId": "e4f85900-583a-5fed-9e81-dfec39241d57",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "e7ea6b80a2c63ff5732b6bb8986be0ec2af4b212949ba705d0f2194e87cfc73a",
+          "status": "imported",
+          "originalTitle": "尘缘2026",
+          "translatedTitle": "Destino de Poeira 2026",
+          "recordId": "25610ebb-2402-5b75-a189-90b9ae013856",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "e95ae69f4a8c420bad8503ea8f6d7b2797ce4b8c05f6331657369dad062a8416",
+          "status": "imported",
+          "originalTitle": "燃烧吧！爸爸",
+          "translatedTitle": "Burn It, Dad!",
+          "recordId": "9ec2f071-2928-546f-ab81-2a4c96c723eb",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "ea0e9a15f89bfa5e3e1b09296bd225d4c1389a756e833587a3fc5e9bae31a2e7",
+          "status": "imported",
+          "originalTitle": "坏兽",
+          "translatedTitle": "A Besta Ruim",
+          "recordId": "0f6a883a-841d-5905-a953-9d3f4765cc30",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "ecb9d3c294a64f523b3e143289cc9f5fb50a2817286e9ccff28ae6928117a580",
+          "status": "imported",
+          "originalTitle": "一个部门的诞生",
+          "translatedTitle": "O Nascimento de um Departamento",
+          "recordId": "f13a7de3-ff75-5314-b791-11ceda07e8b8",
+          "error": "",
+          "episodeCount": 2,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "ef7d799bed9397e7d6afab95af34ea5c4dbada4d37179864dc714858cfd2f587",
+          "status": "imported",
+          "originalTitle": "燃比娃",
+          "translatedTitle": "Ranbiwa",
+          "recordId": "db4e70d1-d90f-5655-ac19-94e38d396f0a",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "efc4743402b45481f7b4483bd2b085842b2cebf1ea4383c074038be86d32f985",
+          "status": "imported",
+          "originalTitle": "远征：拯救海洋",
+          "translatedTitle": "Expedição: Salvando os Oceanos",
+          "recordId": "21faf6d8-b882-5bc6-b4f6-1545a995cad2",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "f0e16e0429bec7ba8a0e38791eeeffbaf2666baaf3826b4f5c96afe2eae5490d",
+          "status": "imported",
+          "originalTitle": "艾伦2026",
+          "translatedTitle": "Arlen 2026",
+          "recordId": "bd5140c9-a77d-56f4-9c43-4b3fe5400ee7",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "f13d8fac6974cde8fc7b58df9c44840d59e0f829f2cfe05864931c702607c4d6",
+          "status": "imported",
+          "originalTitle": "矛山九叔",
+          "translatedTitle": "O Tio Nove do Monte Mao",
+          "recordId": "0b4c7f3a-c029-5cdf-8708-732272088063",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "f26fd59c7e560a8e587a313e19e66daaeb76cbf530284e413843da2606c0c28f",
+          "status": "imported",
+          "originalTitle": "欢迎来龙餐馆",
+          "translatedTitle": "Welcome to the Dragon Restaurant",
+          "recordId": "0e2fefed-3092-50da-aeb5-ba6509e780f2",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "f41952c4a95cfda4e420cf2f34ccd15c64bad180ba6ee010e4fc23f0bbac9c20",
+          "status": "imported",
+          "originalTitle": "偷十亿的男孩？",
+          "translatedTitle": "O Menino que Roubou Bilhões?",
+          "recordId": "627a678c-c18f-55d3-8db0-127ee5e60da5",
+          "error": "",
+          "episodeCount": 3,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "f459842ed0d8ce35e74b2b77dd168b93450eebcd0058da4e78238c388da0b702",
+          "status": "imported",
+          "originalTitle": "归鹭",
+          "translatedTitle": "Guilu (O Retorno da Garça)",
+          "recordId": "ba55ce0e-7509-5b8c-87ef-e22eac27f8e2",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "f51950a11cd40cd06b63e62c37cb971745619ecc62021e1f1b80c4574f5c0b70",
+          "status": "imported",
+          "originalTitle": "詹妮尔・詹姆斯：超浪漫",
+          "translatedTitle": "Janelle James: Super Romantic",
+          "recordId": "93a53cfb-5b87-5e71-baaa-0f4482e8edf5",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "f670701a2c074f6afad58af0090d5701625310f25d4fee3118da29ea2ebda027",
+          "status": "imported",
+          "originalTitle": "绝境反击",
+          "translatedTitle": "Counterattack",
+          "recordId": "e4ae8c30-f260-56cf-b6d5-c8ff5711ed50",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "f8aa0fccaaefb210c4f5a4ade98336ec9cd2431208aa3ee9c0f08b158e74c036",
+          "status": "imported",
+          "originalTitle": "奈特・巴盖兹：恭喜内森",
+          "translatedTitle": "Nate Bargatze: Felicitações, Nathan",
+          "recordId": "c822f6f9-a1e2-509d-9b94-45a62e5d7038",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "faaa8b299bcf4bf24d175fda855cf9aab94ffedae9308da98dee332c4c85c3bc",
+          "status": "imported",
+          "originalTitle": "黑球",
+          "translatedTitle": "Bola Preta",
+          "recordId": "c2e261c3-78ee-54f9-ac26-a189c6858aa4",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "fc490f615f1d587880332319e117c9dd2ea3e0d410e83b998ad530451df0fc4f",
+          "status": "imported",
+          "originalTitle": "鲸口脱险",
+          "translatedTitle": "Escape from the Whale",
+          "recordId": "1a2a2421-5dfb-59e2-9970-6b91b30f4e1b",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "fd63052cb28e22c9464f9dfb9ab849e0a02ae4197e79d58e9e11d0d87f86cf47",
+          "status": "imported",
+          "originalTitle": "蛛楼",
+          "translatedTitle": "Infestação",
+          "recordId": "cf80aeff-dae3-5e81-a353-da937de66827",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "fdaaff3a45d1d2b38cba2813b869e2948cc159909fb28e0d8a91254f4a360b37",
+          "status": "imported",
+          "originalTitle": "黑牢城",
+          "translatedTitle": "A Cidadela Negra",
+          "recordId": "ff09ebd5-209e-5973-98ea-97813112c6bd",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        },
+        {
+          "id": "ff91503534ad9a510a2208e3779032e7177273049f901f045c979bc77377117d",
+          "status": "imported",
+          "originalTitle": "失控撞劫",
+          "translatedTitle": "A Queda do Banco",
+          "recordId": "7ce3830d-18f7-525d-9d13-2cd887524664",
+          "error": "",
+          "episodeCount": 1,
+          "translationProvider": "configured-service"
+        }
+      ]
+    }
+  ],
+  "works": 217,
+  "episodes": 253,
+  "ruyiRecords": 200,
+  "schedules": [
+    {
+      "sourceId": "ruyi-7c3b6f4450505182176e907a062e98b1",
+      "enabled": true,
+      "nextRunAt": 1796208419,
+      "kind": "interval",
+      "time": "03:00",
+      "minutes": 60,
+      "timezone": "America/Sao_Paulo",
+      "lastRunAt": null,
+      "lastMessage": "等待下次采集"
+    }
+  ]
+}

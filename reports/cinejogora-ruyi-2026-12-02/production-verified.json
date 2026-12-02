@@ -1,0 +1,38 @@
+{
+  "domain": "cinejogora.com",
+  "production": true,
+  "publishedSelectedMovies": 200,
+  "validatedPosterHashes": 200,
+  "language": "pt-BR",
+  "hlsPlayerAvailable": true,
+  "sitemapIncludesSelected": true,
+  "source": {
+    "url": "https://cj.rycjapi.com/api.php/provide/vod/",
+    "name": "如意资源 · 最新影视与分集",
+    "limit": 5,
+    "fields": {},
+    "format": "json",
+    "target": "media",
+    "adapter": "ruyi",
+    "enabled": true,
+    "maxPages": 1,
+    "translate": true,
+    "autoPublish": true,
+    "categoryName": "",
+    "itemSelector": "",
+    "detailSelector": "",
+    "sourceLanguage": "zh-CN"
+  },
+  "schedule": {
+    "enabled": true,
+    "nextRunAt": 1796208419,
+    "kind": "interval",
+    "time": "03:00",
+    "minutes": 60,
+    "timezone": "America/Sao_Paulo",
+    "lastRunAt": null,
+    "lastMessage": "等待下次采集"
+  },
+  "contentWrites": 0,
+  "analyticsEvents": 0
+}
