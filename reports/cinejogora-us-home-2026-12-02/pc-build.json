@@ -1,0 +1,17 @@
+{
+  "service": "pc",
+  "builds": [
+    {
+      "number": 46,
+      "queueId": 390,
+      "result": "SUCCESS",
+      "building": false,
+      "url": "https://46.250.237.49/jenkins/job/brazil-site-group-pc/46/",
+      "duration": 184350,
+      "sha": "1a3608d83494423cd615b2a4ebb0c355e307a8f9",
+      "parameters": {
+        "DEPLOY": true
+      }
+    }
+  ]
+}
