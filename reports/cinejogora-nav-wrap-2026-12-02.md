@@ -11,3 +11,7 @@
 基线 `baseline/cinejogora.com-nav-wrap/20261202-193820`，提交 `b7aeb6d6ea75ff39045dccc1aa2bdbeb7242050a`，已推送。独立修复标签 `fix/cinejogora.com-nav-wrap/20261202-194112`；精确撤销命令：`git revert fix/cinejogora.com-nav-wrap/20261202-194112`。只撤销此导航样式与缓存版本，不回退其他站点代码，保留全部影片、图片、分集、文章、数据库及采集记录。
 
 发布前核对在线镜像，使用 CI 验证后的不可变 PC 镜像；仅更新 PC，保留其余服务实时版本。完成后追加线上验证结果。
+
+## 生产核验补记
+
+修复已独立发布，线上 PC 版本 `d92bb4103cd653e0670ab94ff3a171b19185586f`。CI #47 通过，沿用生产备份、发布锁、健康和公开站点检查，仅更新 PC。线上 320–1920px 共 11 个宽度、13 个按钮均无横向溢出，桌面两行；见 [production-verification.json](cinejogora-nav-wrap-2026-12-02/production-verification.json)。后续首页焦点图后台配置继续保留该换行样式。
