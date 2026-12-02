@@ -1,0 +1,457 @@
+{
+  "url": "https://pixeltelabr.com",
+  "routes": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 28859
+    },
+    {
+      "path": "/categoria/puzzle",
+      "status": 200,
+      "bytes": 8597
+    },
+    {
+      "path": "/jogo/2048",
+      "status": 200,
+      "bytes": 7638
+    },
+    {
+      "path": "/jogo/drive-mad",
+      "status": 200,
+      "bytes": 7156
+    },
+    {
+      "path": "/favoritos",
+      "status": 200,
+      "bytes": 11790
+    },
+    {
+      "path": "/recentes",
+      "status": 200,
+      "bytes": 11793
+    },
+    {
+      "path": "/buscar?q=mem%C3%B3ria",
+      "status": 200,
+      "bytes": 6096
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "bytes": 6114
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "bytes": 6000
+    },
+    {
+      "path": "/ajuda",
+      "status": 200,
+      "bytes": 6036
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "bytes": 103
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "bytes": 4341
+    },
+    {
+      "path": "/jogo/missing-game",
+      "status": 404,
+      "bytes": 5574
+    }
+  ],
+  "assets": [
+    {
+      "path": "/jogonova/icon.svg",
+      "status": 200,
+      "bytes": 187,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/site.css",
+      "status": 200,
+      "bytes": 14858,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/site.js",
+      "status": 200,
+      "bytes": 2278,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/2048.svg",
+      "status": 200,
+      "bytes": 1248,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/basketball-real.webp",
+      "status": 200,
+      "bytes": 19188,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/battle-blast.webp",
+      "status": 200,
+      "bytes": 30568,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/beauty-salon.webp",
+      "status": 200,
+      "bytes": 29002,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/blocky-blast-puzzle.webp",
+      "status": 200,
+      "bytes": 8674,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/blumgi-bounce.webp",
+      "status": 200,
+      "bytes": 13272,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/blumgi-slime.webp",
+      "status": 200,
+      "bytes": 11790,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/blumgi-soccer.webp",
+      "status": 200,
+      "bytes": 8152,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/campo-minado.svg",
+      "status": 200,
+      "bytes": 1277,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/captcha.webp",
+      "status": 200,
+      "bytes": 29158,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/cars-racing-masters.webp",
+      "status": 200,
+      "bytes": 23334,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/cat-pizza.webp",
+      "status": 200,
+      "bytes": 14164,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/chess-pro.webp",
+      "status": 200,
+      "bytes": 12796,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/city-car-driving-stunt-master.webp",
+      "status": 200,
+      "bytes": 28250,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/cobra-tropical.svg",
+      "status": 200,
+      "bytes": 1623,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/count-control-legends.webp",
+      "status": 200,
+      "bytes": 11806,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/country-balls-world-war.webp",
+      "status": 200,
+      "bytes": 14196,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/cryzen-io.webp",
+      "status": 200,
+      "bytes": 32590,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/draw-cat.webp",
+      "status": 200,
+      "bytes": 11704,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/drift-boss.webp",
+      "status": 200,
+      "bytes": 13984,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/drive-mad.webp",
+      "status": 200,
+      "bytes": 13698,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/find-the-needle-in-haystack.webp",
+      "status": 200,
+      "bytes": 30454,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/goods-master.webp",
+      "status": 200,
+      "bytes": 24744,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/jogo-da-velha.svg",
+      "status": 200,
+      "bytes": 1199,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/kick-the-buddy.webp",
+      "status": 200,
+      "bytes": 23754,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/level-devil.webp",
+      "status": 200,
+      "bytes": 3122,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/machine-eater.webp",
+      "status": 200,
+      "bytes": 32972,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/memoria-pop.svg",
+      "status": 200,
+      "bytes": 1554,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/minefun-io.webp",
+      "status": 200,
+      "bytes": 27686,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/monkey-mart.webp",
+      "status": 200,
+      "bytes": 15590,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/moto-x3m.webp",
+      "status": 200,
+      "bytes": 24782,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/my-perfect-hotel.webp",
+      "status": 200,
+      "bytes": 16934,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/neon-challenge-legends.webp",
+      "status": 200,
+      "bytes": 18210,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/penalty-shooters-2.webp",
+      "status": 200,
+      "bytes": 38298,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/petnest-io.webp",
+      "status": 200,
+      "bytes": 23744,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/planet-destruction.webp",
+      "status": 200,
+      "bytes": 29538,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/polytrack.webp",
+      "status": 200,
+      "bytes": 8920,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/prankster-3d.webp",
+      "status": 200,
+      "bytes": 15152,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/reflexo.svg",
+      "status": 200,
+      "bytes": 1072,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/retro-bowl.webp",
+      "status": 200,
+      "bytes": 3354,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/sea-catcher.webp",
+      "status": 200,
+      "bytes": 14842,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/slice-master.webp",
+      "status": 200,
+      "bytes": 12988,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/slime-keyboard-escape.webp",
+      "status": 200,
+      "bytes": 34260,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/stickman-climb-3d.webp",
+      "status": 200,
+      "bytes": 16604,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/stickman-hook.webp",
+      "status": 200,
+      "bytes": 7914,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/subway-surfers.webp",
+      "status": 200,
+      "bytes": 24836,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/theft-city.webp",
+      "status": 200,
+      "bytes": 35636,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/tic-tac-toe-3.webp",
+      "status": 200,
+      "bytes": 12762,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/tiny-baker-ocean-jelly-cake.webp",
+      "status": 200,
+      "bytes": 25284,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/trapped-in-the-dollhouse.webp",
+      "status": 200,
+      "bytes": 22336,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/true-love-calculator.webp",
+      "status": 200,
+      "bytes": 23302,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/under-the-red-sky.webp",
+      "status": 200,
+      "bytes": 15590,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/war-of-sticks.webp",
+      "status": 200,
+      "bytes": 15610,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/we-become-what-we-behold.webp",
+      "status": 200,
+      "bytes": 6628,
+      "matchesSource": true
+    }
+  ],
+  "existingSites": [
+    {
+      "domain": "exploraslots.com",
+      "status": 200,
+      "portuguese": true
+    },
+    {
+      "domain": "centraldogiro.com",
+      "status": 200,
+      "portuguese": true
+    },
+    {
+      "domain": "jogosradar.com",
+      "status": 200,
+      "portuguese": true
+    },
+    {
+      "domain": "brasilgiro.com",
+      "status": 200,
+      "portuguese": true
+    },
+    {
+      "domain": "faroldoslots.com.br",
+      "status": 200,
+      "portuguese": true
+    },
+    {
+      "domain": "rotadosjogos.com.br",
+      "status": 200,
+      "portuguese": true
+    },
+    {
+      "domain": "universogiro.com.br",
+      "status": 200,
+      "portuguese": true
+    },
+    {
+      "domain": "mapadosslots.com.br",
+      "status": 200,
+      "portuguese": true
+    }
+  ],
+  "trackerWebsiteId": "8556e6d9-a99e-5369-9939-0b485b5608d2"
+}
