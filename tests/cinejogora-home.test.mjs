@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {createRequire} from 'node:module';
-const require=createRequire(import.meta.url),{homeSections}=require('../dist/src/cinejogora.com/home-sections.js');
+const require=createRequire(import.meta.url),{homeSections,homeHero,isAmerican}=require('../dist/src/cinejogora.com/home-sections.js');
 const film=(id,genres=[],updatedAt='2026-01-01')=>({id,slug:id,title:id,kind:'movie',genres,updatedAt});
 
 test('homepage spreads recommendations and recent additions across different films without duplicates within a section',()=>{
@@ -32,4 +32,17 @@ test('small and empty catalogs are usable without inventing films or mutating so
  assert.ok(rows.every(row=>row.items.length>0&&row.items.length<=16));
  assert.deepEqual(rows.find(row=>row.id==='series').items.map(item=>item.id),['series']);
  assert.deepEqual(works,original);
+});
+
+test('American productions and co-productions are prioritized without treating other countries as American',()=>{
+ const korean={...film('korean',['Drama']),country:'Coreia do Sul',featured:true};
+ const documentary={...film('us-doc',['Documentário']),country:'Estados Unidos'};
+ const american={...film('us-film',['Ação']),country:'Canadá / Estados Unidos'};
+ const rows=homeSections([korean,documentary,american]);
+ assert.equal(rows[0].id,'cinema-americano');
+ assert.ok(rows[0].items.every(isAmerican));
+ assert.equal(homeHero([korean,documentary,american]).id,'us-film');
+ assert.equal(homeHero([]),undefined);
+ for(const country of ['Estados Unidos','United States','EUA','U.S.A.','USA / Reino Unido'])assert.ok(isAmerican({...american,country}));
+ for(const country of ['Austrália','Estados Unidos Mexicanos','Reino Unido',''])assert.equal(isAmerican({...american,country}),false);
 });

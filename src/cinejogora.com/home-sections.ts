@@ -9,10 +9,23 @@ export interface HomeSection {
 }
 
 const normalize=(value:string)=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('pt-BR').trim();
+export function isAmerican(work:ScreenWork):boolean{
+ const country=normalize(work.country||'').replace(/\./g,'');
+ return country.includes('美国')||/\b(?:estados unidos(?! mexicanos)|united states|usa|eua|us)\b/.test(country);
+}
+
+function americanSelection(works:ScreenWork[]):ScreenWork[]{
+ const documentary=(work:ScreenWork)=>work.genres.some(genre=>normalize(genre)==='documentario');
+ return works.filter(isAmerican).sort((a,b)=>Number(documentary(a))-Number(documentary(b))||Number(b.featured)-Number(a.featured)||(a.sortOrder??99999)-(b.sortOrder??99999)||b.updatedAt.localeCompare(a.updatedAt));
+}
+export function homeHero(works:ScreenWork[]):ScreenWork|undefined{
+ return americanSelection(works)[0]||works.find(work=>work.featured)||works[0];
+}
 
 /** Curate real public works, spreading different films across the homepage. */
 export function homeSections(works:ScreenWork[]):HomeSection[]{
  const unique=[...new Map(works.map(work=>[work.id,work])).values()];
+ unique.sort((a,b)=>Number(isAmerican(b))-Number(isAmerican(a)));
  const latest=[...unique].sort((a,b)=>b.updatedAt.localeCompare(a.updatedAt)||a.title.localeCompare(b.title,'pt-BR'));
  const seen=new Set<string>();
  const sections:HomeSection[]=[];
@@ -22,6 +35,7 @@ export function homeSections(works:ScreenWork[]):HomeSection[]{
   items.forEach(work=>seen.add(work.id));
   sections.push({id,title,nav,href,items});
  }
+ add('cinema-americano','Cinema dos Estados Unidos','Cinema americano','/filmes',americanSelection(unique));
  add('destaques','Escolhas para a sua próxima sessão','Destaques','/catalogo',unique);
  add('recentes','Adicionados recentemente','Novidades','/catalogo?ordem=latest',latest);
  const themes=[

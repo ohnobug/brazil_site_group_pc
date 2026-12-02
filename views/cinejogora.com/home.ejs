@@ -14,27 +14,35 @@
         <a class="button secondary" href="/obra/<%=hero.slug%>">Mais detalhes</a>
       </div>
     </div>
-    <div class="hero-selection wrap"><span>EM DESTAQUE</span><%for(const item of catalog.items.filter(row=>row.featured).slice(0,4)){%><a href="/obra/<%=item.slug%>"><%=item.title%></a><%}%></div>
+    <div class="hero-selection wrap"><span>EM DESTAQUE</span><%for(const item of (rows[0]?.id==='cinema-americano'?rows[0].items:catalog.items.filter(row=>row.featured)).slice(0,4)){%><a href="/obra/<%=item.slug%>"><%=item.title%></a><%}%></div>
   </section>
   <%}else{%>
   <section class="wrap intro"><h1>Sua próxima história começa aqui.</h1><p>Novos filmes e séries estão a caminho.</p></section>
   <%}%>
   <div class="wrap home-library">
     <%-ads('home_top')%>
-    <div class="home-library-heading"><p><strong><%=catalog.total.toLocaleString('pt-BR')%></strong> títulos para explorar</p><a href="/catalogo">Catálogo completo</a></div>
+    <div class="home-library-heading"><p>Encontre sua próxima sessão</p><a href="/catalogo">Catálogo completo</a></div>
     <%if(rows.length){%>
     <nav class="home-nav" aria-label="Seções de filmes"><%for(const row of rows){%><a href="#<%=row.id%>"><%=row.nav%></a><%}%></nav>
     <%}%>
     <%for(const row of rows){%>
     <section class="film-section home-section" id="<%=row.id%>" aria-labelledby="heading-<%=row.id%>">
       <header class="section-heading">
-        <div class="home-section-title"><h2 id="heading-<%=row.id%>"><%=row.title%></h2><span class="section-count"><%=row.items.length%> títulos</span></div>
-        <a href="<%=row.href%>" aria-label="Ver todos: <%=row.nav%>">Ver todos</a>
+        <div class="home-section-title"><h2 id="heading-<%=row.id%>"><%=row.title%></h2></div>
+        <a href="<%=row.href%>" aria-label="<%=row.id==='cinema-americano'?'Ver filmes':'Ver todos: '+row.nav%>"><%=row.id==='cinema-americano'?'Ver filmes':'Ver todos'%></a>
       </header>
       <div class="film-grid home-grid"><%for(const item of row.items){%><%-include('card',{item})%><%}%></div>
     </section>
     <%}%>
-    <div class="home-catalog-link"><p>A próxima história está esperando por você.</p><a class="button" href="/catalogo">Explorar os <%=catalog.total.toLocaleString('pt-BR')%> títulos</a></div>
+    <section class="film-section home-section" id="mais-filmes" hidden aria-labelledby="heading-mais-filmes">
+      <header class="section-heading"><h2 id="heading-mais-filmes">Continue explorando</h2></header>
+      <div class="film-grid home-grid" id="more-films-grid"></div>
+    </section>
+    <div class="home-catalog-link">
+      <button class="button" type="button" id="load-more-films" data-next-page="1" aria-controls="more-films-grid">Carregar mais</button>
+      <p id="load-more-status" role="status" aria-live="polite"></p>
+      <a href="/catalogo">Catálogo completo</a>
+    </div>
     <%-ads('home_bottom')%>
   </div>
 </main>

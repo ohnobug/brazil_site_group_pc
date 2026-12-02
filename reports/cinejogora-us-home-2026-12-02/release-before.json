@@ -1,0 +1,34 @@
+{
+  "images": {
+    "api": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:861d18c7eef70a7d625e580c1356dc662a720ad2",
+    "admin": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:ad7434e2b7f1a1be5f047488d85e97c055ecaa86",
+    "pc": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:ebc263733b8c937589247c066d3f2d372ebb09c6"
+  },
+  "containers": {
+    "api": {
+      "id": "a9ee492a06e3",
+      "status": "running",
+      "health": "healthy"
+    },
+    "admin": {
+      "id": "2904c9c417cf",
+      "status": "running",
+      "health": "healthy"
+    },
+    "pc": {
+      "id": "74621637fd48",
+      "status": "running",
+      "health": "healthy"
+    },
+    "mysql": {
+      "id": "d44741b23668",
+      "status": "running",
+      "health": "healthy"
+    },
+    "nginx": {
+      "id": "5e6892ad0b28",
+      "status": "running",
+      "health": null
+    }
+  }
+}

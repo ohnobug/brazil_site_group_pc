@@ -36,3 +36,8 @@
 .home-catalog-link p{color:var(--muted);font-size:16px;margin-bottom:18px}
 @media(max-width:950px){.home-section-title{display:block}.section-count{display:block;margin-top:7px}.home-main .hero{min-height:420px}.home-main .hero-selection a:nth-last-child(-n+2){display:none}}
 @media(max-width:600px){.home-main .hero{min-height:0}.home-main .hero-content{padding-block:38px 46px}.home-main .hero h1{font-size:2.6rem}.home-main .hero-summary{font-size:14px;line-height:1.75}.home-library-heading{font-size:13px;margin-top:13px;gap:10px}.home-library-heading>a{font-size:13px}.home-nav{margin-bottom:25px;padding-bottom:14px}.home-nav a{font-size:13px;padding-inline:15px}.home-section .section-heading h2{font-size:1.5rem}.home-section .section-heading>a{font-size:13px}.home-section{margin-bottom:38px}.home-grid{row-gap:25px}.home-grid .card-caption h3{font-size:14px}.home-grid .poster{aspect-ratio:2/3}}
+
+.home-catalog-link>a{display:inline-flex;align-items:center;min-height:44px;font-size:14px;color:var(--accent)}
+.home-catalog-link .button:disabled{cursor:wait;opacity:.7}
+.home-catalog-link [hidden],.home-main .home-section[hidden]{display:none}
+.home-catalog-link #load-more-status{font-size:14px;margin:15px 0 0}

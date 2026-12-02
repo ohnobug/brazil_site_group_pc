@@ -2,8 +2,8 @@ import type {Request,Response,NextFunction} from 'express';
 import {NotFoundException,ServiceUnavailableException} from '@nestjs/common';
 import {ContentService} from '../content.service';
 import type {PublicContent,PublicAd} from '../../shared/types/content';
-import {homeSections} from './home-sections';
-export interface ScreenWork {id:string;slug:string;title:string;originalTitle:string;kind:string;summary:string;posterUrl:string;backdropUrl:string;year:number|null;durationSeconds:number;director:string;cast:string[];genres:string[];country:string;audio:string;sourceUrl:string;license:string;featured:boolean;episodeCount:number;updatedAt:string}
+import {homeSections,homeHero} from './home-sections';
+export interface ScreenWork {id:string;slug:string;title:string;originalTitle:string;kind:string;summary:string;posterUrl:string;backdropUrl:string;year:number|null;durationSeconds:number;director:string;cast:string[];genres:string[];country:string;audio:string;sourceUrl:string;license:string;featured:boolean;sortOrder?:number;episodeCount:number;updatedAt:string}
 export interface ScreenEpisode {id:string;title:string;season:number;number:number;url?:string;subtitles?:{label:string;language:string;url:string}[]}
 interface Catalog {items:ScreenWork[];total:number;page:number;pageSize:number;genres:string[];years:number[]}
 interface Detail {work:ScreenWork;episodes:ScreenEpisode[]}
@@ -36,11 +36,19 @@ export function cineJogoraMiddleware(content:ContentService){
    if(req.path==='/sitemap.xml'){let all:ScreenWork[]=[];for(let p=1;p<=100;p++){const catalog=await get<Catalog>('',{page:String(p),limit:'100'});all.push(...catalog.items);if(p*100>=catalog.total)break;}const urls=['/','/catalogo','/filmes','/series','/animacoes','/variedades','/sobre','/privacidade',...all.map(row=>'/obra/'+row.slug)];return res.type('application/xml').send('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+urls.map(path=>'<url><loc>https://'+domain+xml(path)+'</loc></url>').join('')+'</urlset>');}
    if(req.path==='/'){
     const first=await get<Catalog>('',{limit:'100'});
-    const pages=await Promise.all(Array.from({length:Math.max(0,Math.min(3,Math.ceil(first.total/100))-1)},(_,index)=>get<Catalog>('',{limit:'100',page:String(index+2)})));
+    const pages=await Promise.all([
+     ...Array.from({length:Math.max(0,Math.min(3,Math.ceil(first.total/100))-1)},(_,index)=>get<Catalog>('',{limit:'100',page:String(index+2)})),
+     get<Catalog>('',{limit:'100',sort:'latest'}),
+    ]);
     const catalog={...first,items:[...new Map([first,...pages].flatMap(page=>page.items).map(item=>[item.id,item])).values()]};
-    const hero=catalog.items.find(row=>row.featured)||catalog.items[0];
+    const hero=homeHero(catalog.items);
     const detail=hero?await get<Detail>('/'+encodeURIComponent(hero.slug)):null;
-    return render('home',{catalog,hero,heroPlay:detail?.episodes[0]?'/assistir/'+hero.slug+'/'+detail.episodes[0].id:'',rows:homeSections(catalog.items)});
+    return render('home',{catalog,hero,heroPlay:hero&&detail?.episodes[0]?'/assistir/'+hero.slug+'/'+detail.episodes[0].id:'',rows:homeSections(catalog.items)});
+   }
+   if(req.path==='/inicio/mais'){
+    const catalog=await get<Catalog>('',{page:String(page),limit:'24',sort:'latest'});
+    const items=catalog.items.map(({slug,title,kind,year,genres,posterUrl,episodeCount})=>({slug,title,kind,year,genres,posterUrl,episodeCount}));
+    return res.set('Cache-Control','no-store').json({items,nextPage:page*catalog.pageSize<catalog.total?page+1:null});
    }
    if(categories[req.path]){const catalog=await get<Catalog>('',parameters);if(page>1&&!catalog.items.length)return res.status(404).render('cinejogora.com/error',{...model,status:404,title:'Página não encontrada',noindex:true});return render('catalog',{catalog,heading:categories[req.path].title,title:categories[req.path].title+' · CineJogora'});}
    if(req.path==='/minha-lista')return render('list',{title:'Minha lista · CineJogora'});
