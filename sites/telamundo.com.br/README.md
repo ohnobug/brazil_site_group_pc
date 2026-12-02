@@ -8,7 +8,7 @@
 - 本地图片在浏览器编辑；支持 PSD/PSB、文字、图层蒙版、调整图层与智能对象。浏览器版的内存和部分功能受限；OCR、外部滤镜库、打印等功能需桌面版。
 - 上游 21 个文件的来源、版本、大小和 SHA-256 见 `patchy-manifest.json`。使用官方预编译 Wasm，未修改 Patchy 的 C++ 引擎；保留原作者 MIT、第三方、libheif 和模型许可。
 - `statistics.js` 每次访问读取本站在站群管理器中的 Umami 绑定和自定义统计 JS，不重复计算缩放 iframe。默认统计尊重 Do Not Track，不附带查询参数及图片内容。
-- 同源 `/_analytics/script.js` / `/_analytics/api/send` 代理使统计与 Wasm 的 COOP/COEP 隔离兼容。代理仅转发这两个公开接口，不暴露管理接口。
+- 同源 `/_analytics/script.js` / `/_analytics/api/send` 通过现有私有 Docker 网络连接 `brazil-umami:3000`，使统计与 Wasm 的 COOP/COEP 隔离兼容。浏览器入口继续使用 HTTPS；代理仅转发这两个公开接口，不暴露管理接口。
 
 ## 构建与发布
 
