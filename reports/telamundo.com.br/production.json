@@ -1,0 +1,148 @@
+{
+  "time": "2026-12-02T09:43:50.510757+00:00",
+  "url": "https://telamundo.com.br/",
+  "site": {
+    "id": "4aec39e6-f0a2-571e-bd8a-59b2c539c2af",
+    "demo": false,
+    "name": "TelaMundo · 独立图片编辑器",
+    "notes": "独立系统：miniPaint 4.14.3，GitHub 3508 星（2026-12-02）。独立容器 brazil-telamundo-editor；由站群 Nginx 配置管理域名与启停，不使用文章/广告模块。访问：https://telamundo.com.br/ 。不支持原生 PSD/PSB 读写。",
+    "domain": "telamundo.com.br",
+    "enabled": true,
+    "language": "pt-BR",
+    "timezone": "America/Sao_Paulo",
+    "description": "Editor de imagens online em português brasileiro, com camadas, texto, filtros e exportação PNG/JPG/WebP. Baseado no miniPaint.",
+    "nginxConfig": "server { listen 80; server_name telamundo.com.br; location ^~ /.well-known/acme-challenge/ { root /var/www/certbot; try_files $uri =404; } location / { return 301 https://telamundo.com.br$request_uri; } }\nserver { listen 443 ssl; server_name telamundo.com.br; ssl_certificate /etc/letsencrypt/live/telamundo.com.br/fullchain.pem; ssl_certificate_key /etc/letsencrypt/live/telamundo.com.br/privkey.pem; ssl_protocols TLSv1.2 TLSv1.3; location / { resolver 127.0.0.11 valid=10s ipv6=off; set $editor brazil-telamundo-editor:80; proxy_pass http://$editor; proxy_set_header Host $host; proxy_set_header X-Real-IP $remote_addr; proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for; proxy_set_header X-Forwarded-Proto $scheme; } }",
+    "referenceUrl": "https://github.com/viliusle/miniPaint",
+    "analyticsCode": "",
+    "enabledModules": []
+  },
+  "tracker": {
+    "websiteId": "4aec39e6-f0a2-571e-bd8a-59b2c539c2af",
+    "scriptUrl": "https://stats.brasilgiro.com/script.js",
+    "domain": "telamundo.com.br"
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 5113,
+      "sha256": "5c717a3133fecb8e31a6e03bb83938a61b3564305ec9908d6f176d509790cd52"
+    },
+    {
+      "path": "/sobre.html",
+      "status": 200,
+      "bytes": 1698,
+      "sha256": "2694d15d58dd721e16b1be86a007a58e281a3a147d5d9406a0649db2214c7c05"
+    },
+    {
+      "path": "/dist/bundle.js",
+      "status": 200,
+      "bytes": 1367432,
+      "sha256": "e28f2abefc6390c7c1399634cd1e219c71dc83d89db82e915e63115ad78f6519"
+    },
+    {
+      "path": "/dist/bundle.js.LICENSE.txt",
+      "status": 200,
+      "bytes": 1138,
+      "sha256": "9e5986d30ba34559d55217fb3d9fd5d213307da6c66d6bd4565261c6f8c3a141"
+    },
+    {
+      "path": "/MIT-LICENSE.txt",
+      "status": 200,
+      "bytes": 1095,
+      "sha256": "67209670dd801be32bd392ecba2dadd32a5cff49481f6e702739ec77a9706749"
+    },
+    {
+      "path": "/images/favicon.png",
+      "status": 200,
+      "bytes": 4557,
+      "sha256": "10f9d4453abcd61027ff3b1887095a51cc07c5be6497b21851c49c73675191c8"
+    },
+    {
+      "path": "/src/js/libs/gifjs/gif.worker.js",
+      "status": 200,
+      "bytes": 10818,
+      "sha256": "18c83b69caebe952e13a0dd947b7bd768e5431a60153479dbfdef7be6daca091"
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "bytes": 91,
+      "sha256": "df486ae2769b155098f84d046e61176ae3a38759af9fbd66129ac79b23e46863"
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "bytes": 213,
+      "sha256": "6801f8621ddc39da8f9d99aa97f2feb8a96d06be4cfc99374bde9ad99a0603dd"
+    }
+  ],
+  "httpRedirect": 301,
+  "missingRoute": 404,
+  "sourceMap": 404,
+  "enabledSitesOriginTLS": [
+    {
+      "domain": "cinejogora.com",
+      "status": 200
+    },
+    {
+      "domain": "exploraslots.com",
+      "status": 200
+    },
+    {
+      "domain": "telamundo.com.br",
+      "status": 200
+    },
+    {
+      "domain": "centraldogiro.com",
+      "status": 200
+    },
+    {
+      "domain": "pixeltelabr.com",
+      "status": 200
+    },
+    {
+      "domain": "brasilgiro.com",
+      "status": 200
+    },
+    {
+      "domain": "faroldoslots.com.br",
+      "status": 200
+    },
+    {
+      "domain": "universogiro.com.br",
+      "status": 200
+    },
+    {
+      "domain": "cinetelaviva.com.br",
+      "status": 200
+    },
+    {
+      "domain": "jogosradar.com",
+      "status": 200
+    },
+    {
+      "domain": "rotadosjogos.com.br",
+      "status": 200
+    },
+    {
+      "domain": "mapadosslots.com.br",
+      "status": 200
+    }
+  ],
+  "container": {
+    "image": "brazil-telamundo-editor:f732023af9231566c78561543f56a238d9306a4a",
+    "id": "sha256:c941b6e9cb76f12e0b403b23887e5c9ae16c0f22aac9adc8316445b0daee41c6",
+    "healthy": true,
+    "publicPorts": {
+      "80/tcp": null
+    }
+  },
+  "sharedImages": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:b50c0da76d3aea1e833a1c6188f957ae96ec865b",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:8155b5c32978f791b04415ac73621a7d4b4366c8",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:2e4037c106c134247404fc31a4e4cba7a55d2f2c"
+  }
+}
+
+

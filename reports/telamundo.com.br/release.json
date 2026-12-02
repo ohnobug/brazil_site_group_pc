@@ -1,0 +1,49 @@
+{
+  "time": "2026-12-02T09:42:58.054045+00:00",
+  "sha": "f732023af9231566c78561543f56a238d9306a4a",
+  "sharedImagesBefore": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:7616397aac7b2f14d368ab5315dfa4d55c5f117f",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:5494800fc15f584917394756b10b07a14b721737",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:92bd246f74e95cf762357537c7598758e68d921c"
+  },
+  "previousSite": {
+    "id": "4aec39e6-f0a2-571e-bd8a-59b2c539c2af",
+    "demo": false,
+    "name": "TelaMundo · 独立图片编辑器",
+    "notes": "独立系统：miniPaint 4.14.3，GitHub 3508 星（2026-12-02）。独立容器 brazil-telamundo-editor；由站群 Nginx 配置管理域名与启停，不使用文章/广告模块。访问：https://telamundo.com.br/ 。不支持原生 PSD/PSB 读写。",
+    "domain": "telamundo.com.br",
+    "enabled": false,
+    "language": "pt-BR",
+    "timezone": "America/Sao_Paulo",
+    "description": "Editor de imagens online em português brasileiro, com camadas, texto, filtros e exportação PNG/JPG/WebP. Baseado no miniPaint.",
+    "nginxConfig": "",
+    "referenceUrl": "https://github.com/viliusle/miniPaint",
+    "analyticsCode": "",
+    "enabledModules": []
+  },
+  "image": "brazil-telamundo-editor:f732023af9231566c78561543f56a238d9306a4a",
+  "status": "deployed",
+  "health": "healthy",
+  "site": {
+    "id": "4aec39e6-f0a2-571e-bd8a-59b2c539c2af",
+    "name": "TelaMundo · 独立图片编辑器",
+    "domain": "telamundo.com.br",
+    "language": "pt-BR",
+    "timezone": "America/Sao_Paulo",
+    "enabled": true,
+    "description": "Editor de imagens online em português brasileiro, com camadas, texto, filtros e exportação PNG/JPG/WebP. Baseado no miniPaint.",
+    "notes": "独立系统：miniPaint 4.14.3，GitHub 3508 星（2026-12-02）。独立容器 brazil-telamundo-editor；由站群 Nginx 配置管理域名与启停，不使用文章/广告模块。访问：https://telamundo.com.br/ 。不支持原生 PSD/PSB 读写。",
+    "referenceUrl": "https://github.com/viliusle/miniPaint",
+    "demo": false,
+    "nginxConfig": "server { listen 80; server_name telamundo.com.br; location ^~ /.well-known/acme-challenge/ { root /var/www/certbot; try_files $uri =404; } location / { return 301 https://telamundo.com.br$request_uri; } }\nserver { listen 443 ssl; server_name telamundo.com.br; ssl_certificate /etc/letsencrypt/live/telamundo.com.br/fullchain.pem; ssl_certificate_key /etc/letsencrypt/live/telamundo.com.br/privkey.pem; ssl_protocols TLSv1.2 TLSv1.3; location / { resolver 127.0.0.11 valid=10s ipv6=off; set $editor brazil-telamundo-editor:80; proxy_pass http://$editor; proxy_set_header Host $host; proxy_set_header X-Real-IP $remote_addr; proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for; proxy_set_header X-Forwarded-Proto $scheme; } }",
+    "analyticsCode": "",
+    "enabledModules": []
+  },
+  "sharedImagesAfter": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:b50c0da76d3aea1e833a1c6188f957ae96ec865b",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:5494800fc15f584917394756b10b07a14b721737",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:92bd246f74e95cf762357537c7598758e68d921c"
+  }
+}
+
+
