@@ -1,0 +1,36 @@
+{
+  "verifiedAt": "2026-12-02T10:25:54.185Z",
+  "results": [
+    {
+      "path": "/catalogo",
+      "status": 200,
+      "oldVisible": []
+    },
+    {
+      "path": "/filmes",
+      "status": 200,
+      "oldVisible": []
+    },
+    {
+      "path": "/animacoes",
+      "status": 200,
+      "oldVisible": []
+    },
+    {
+      "path": "/obra/sintel",
+      "status": 404,
+      "oldVisible": []
+    },
+    {
+      "path": "/obra/ruyi-90152",
+      "status": 200,
+      "oldVisible": []
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "oldVisible": [],
+      "collectedWorks": 200
+    }
+  ]
+}
