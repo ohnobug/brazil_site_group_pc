@@ -15,13 +15,13 @@ class Help_about_class {
 			title: 'About',
 			params: [
 				{title: "", html: '<img style="width:64px;" class="about-logo" alt="" src="images/logo-colors.png" />'},
-				{title: "Name:", html: '<span class="about-name">miniPaint</span>'},
+				{title: "Name:", html: '<span class="about-name">TelaMundo · miniPaint</span>'},
 				{title: "Version:", value: VERSION},
-				{title: "Description:", value: "Online image editor."},
+				{title: "Description:", value: "Editor de imagens online em português brasileiro."},
 				{title: "Author:", value: 'ViliusL'},
 				{title: "Email:", html: '<a href="mailto:' + email + '">' + email + '</a>'},
 				{title: "GitHub:", html: '<a href="https://github.com/viliusle/miniPaint">https://github.com/viliusle/miniPaint</a>'},
-				{title: "Website:", html: '<a href="https://viliusle.github.io/miniPaint/">https://viliusle.github.io/miniPaint/</a>'},
+				{title: "Website:", html: '<a href="/sobre.html">Sobre o TelaMundo, privacidade e licença</a>'},
 			],
 		};
 		this.POP.show(settings);

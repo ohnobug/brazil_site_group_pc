@@ -41,7 +41,7 @@ class Tools_translate_class {
 			config.LANG = lang_code;
 		}
 		else {
-			alertify.error('Translate error, can not find dictionary: ' + lang_code);
+			alertify.error('Não foi possível encontrar o idioma: ' + lang_code);
 		}
 	}
 

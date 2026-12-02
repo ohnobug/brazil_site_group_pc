@@ -4,7 +4,7 @@
 		var that = this; //a reference to ourselves
 		var settings = {
 			css: "trn",
-			attrs: ["alt", "placeholder", "title"],
+			attrs: ["alt", "placeholder", "title", "aria-label"],
 			lang: "pt",
 			langDefault: "pt",
 		};

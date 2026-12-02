@@ -6,7 +6,7 @@ var Helper = new Helper_class();
 
     const template = `
         <div class="ui_color_picker_gradient">
-            <div class="secondary_pick" tabindex="0" role="figure" aria-label="Saturation vs value selection. Use left/right arrow keys to control saturation. Use up/down arrow keys to control value.">
+            <div class="secondary_pick" tabindex="0" role="figure" aria-label="Use as setas esquerda e direita para ajustar a saturação, e as setas para cima e para baixo para ajustar o brilho.">
                 <div class="saturation_gradient"></div>
                 <div class="value_gradient"></div>
                 <div class="handle"></div>

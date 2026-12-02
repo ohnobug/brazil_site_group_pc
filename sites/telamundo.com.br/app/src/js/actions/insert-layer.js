@@ -1,5 +1,6 @@
 import app from './../app.js';
 import config from './../config.js';
+import portuguese from '../languages/pt.json';
 import { Base_action } from './base.js';
 import alertify from './../../../node_modules/alertifyjs/build/alertify.min.js';
 
@@ -28,12 +29,13 @@ export class Insert_layer_action extends Base_action {
 		this.previous_auto_increment = app.Layers.auto_increment;
 		this.previous_selected_layer = config.layer;
 		let autoresize_as = null;
+		const toolName = config.TOOL.name.charAt(0).toUpperCase() + config.TOOL.name.slice(1);
 
 		// Default data
 		const layer = {
 			id: app.Layers.auto_increment,
 			parent_id: 0,
-			name: config.TOOL.name.charAt(0).toUpperCase() + config.TOOL.name.slice(1) + ' #' + app.Layers.auto_increment,
+			name: (config.LANG === 'pt' ? (portuguese[toolName] || 'Camada') : toolName) + ' #' + app.Layers.auto_increment,
 			type: null,
 			link: null,
 			x: 0,

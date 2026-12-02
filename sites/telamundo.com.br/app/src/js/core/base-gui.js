@@ -295,8 +295,8 @@ class Base_gui_class {
 		
 		if (lang != null && lang != config.LANG) {
 			config.LANG = lang.replace(/([^a-z]+)/gi, '');
-			this.Tools_translate.translate(config.LANG);
 		}
+		this.Tools_translate.translate(config.LANG);
 	}
 
 	autodetect_dimensions() {

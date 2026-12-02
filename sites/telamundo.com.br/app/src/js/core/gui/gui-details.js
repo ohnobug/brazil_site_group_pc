@@ -5,6 +5,7 @@
 
 import app from './../../app.js';
 import config from './../../config.js';
+import portuguese from '../../languages/pt.json';
 import Dialog_class from './../../libs/popup.js';
 import Text_class from './../../tools/text.js';
 import Base_layers_class from "../base-layers";
@@ -582,6 +583,7 @@ class GUI_details_class {
 			//title
 			var title = k[0].toUpperCase() + k.slice(1);
 			title = title.replace("_", " ");
+			if (config.LANG === 'pt') title = portuguese[title] || title;
 			let item_title = document.createElement('span');
 			item_title.className = 'trn label';
 			item_title.innerHTML = title;

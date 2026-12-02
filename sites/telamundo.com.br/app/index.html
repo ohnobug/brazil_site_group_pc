@@ -1,44 +1,48 @@
 <!DOCTYPE html>
-<html dir="ltr" lang="en-US">
+<html dir="ltr" lang="pt-BR">
 <head>
 	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 	<meta http-equiv="x-ua-compatible" content="IE=edge" />
-	<title>miniPaint - image editor</title>
-	<meta name="description" content="miniPaint is free online image editor using HTML5. Edit, adjust your images, add effects online in your browser, without installing anything..." />
-	<meta name="keywords" content="photo, image, picture, transparent, layers, free, edit, html5, canvas, javascript, online, photoshop, gimp, effects, sharpen, blur, magic eraser tool, clone tool, rotate, resize, photoshop online, online tools, tilt shift, sprites, keypoints" />
-	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=0" />
+	<title>TelaMundo — Editor de imagens online</title>
+	<meta name="description" content="Editor de imagens gratuito em português brasileiro. Crie com camadas, texto, recortes e filtros. Exporte em PNG, JPG ou WebP, direto no navegador." />
+	<meta name="keywords" content="editor de imagens, editor de fotos, camadas, texto, filtros, recortar, redimensionar, português brasileiro" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
 	<link rel="icon" sizes="192x192" href="images/favicon.png">
 	<!-- <link rel="manifest" href="dist/manifest.json"> -->
 	<!-- Google -->
-	<meta itemprop="name" content="miniPaint" />
-	<meta itemprop="description" content="miniPaint is free online image editor using HTML5. Edit, adjust your images, add effects online in your browser, without installing anything..." />
-	<meta itemprop="image" content="https://viliusle.github.io/miniPaint/images/preview.jpg" />
+	<meta itemprop="name" content="TelaMundo" />
+	<meta itemprop="description" content="Editor de imagens gratuito em português brasileiro. Crie com camadas, texto, recortes e filtros. Exporte em PNG, JPG ou WebP, direto no navegador." />
+	<meta itemprop="image" content="https://telamundo.com.br/images/preview.jpg" />
 	<!-- Twitter -->
 	<meta name="twitter:card" content="summary_large_image" />
-	<meta name="twitter:title" content="miniPaint" />
-	<meta name="twitter:description" content="miniPaint is free online image editor using HTML5. Edit, adjust your images, add effects online in your browser, without installing anything..." />
-	<meta name="twitter:image" content="https://viliusle.github.io/miniPaint/images/preview.jpg" />
-	<meta name="twitter:image:alt" content="miniPaint is free online image editor using HTML5. Edit, adjust your images, add effects online in your browser, without installing anything..." />
+	<meta name="twitter:title" content="TelaMundo" />
+	<meta name="twitter:description" content="Editor de imagens gratuito em português brasileiro. Crie com camadas, texto, recortes e filtros. Exporte em PNG, JPG ou WebP, direto no navegador." />
+	<meta name="twitter:image" content="https://telamundo.com.br/images/preview.jpg" />
+	<meta name="twitter:image:alt" content="Editor de imagens gratuito em português brasileiro. Crie com camadas, texto, recortes e filtros. Exporte em PNG, JPG ou WebP, direto no navegador." />
 	<!-- Facebook, Pinterest -->
-	<meta property="og:title" content="miniPaint" />
-	<meta property="og:type" content="article" />
-	<meta property="og:url" content="https://viliusle.github.io/miniPaint/" />
-	<meta property="og:image" content="https://viliusle.github.io/miniPaint/images/preview.jpg" />
-	<meta property="og:description" content="miniPaint is free online image editor using HTML5. Edit, adjust your images, add effects online in your browser, without installing anything..." />
-	<meta property="og:site_name" content="miniPaint" />
+	<meta property="og:title" content="TelaMundo" />
+	<meta property="og:type" content="website" />
+	<meta property="og:url" content="https://telamundo.com.br/" />
+	<meta property="og:image" content="https://telamundo.com.br/images/preview.jpg" />
+	<meta property="og:description" content="Editor de imagens gratuito em português brasileiro. Crie com camadas, texto, recortes e filtros. Exporte em PNG, JPG ou WebP, direto no navegador." />
+	<meta property="og:site_name" content="TelaMundo" />
 	
 	<script src="dist/bundle.js"></script>
+	<link rel="canonical" href="https://telamundo.com.br/" />
+	<meta property="og:locale" content="pt_BR" />
+	<script defer src="https://stats.brasilgiro.com/script.js" data-website-id="4aec39e6-f0a2-571e-bd8a-59b2c539c2af" data-domains="telamundo.com.br" data-do-not-track="true"></script>
 </head>
 <body>
+	<noscript>Ative o JavaScript para usar o TelaMundo. <a href="/sobre.html">Sobre o editor e privacidade</a>.</noscript>
 	<div class="wrapper">
 
-		<nav aria-label="Main Menu" class="main_menu" id="main_menu"></nav>
+		<nav aria-label="Menu principal" class="main_menu" id="main_menu"></nav>
 		
 		<div class="submenu">
-			<a class="logo" href="#">miniPaint</a>
+			<a class="logo" href="#" title="TelaMundo — baseado no miniPaint">TelaMundo</a>
 			<div class="block attributes" id="action_attributes"></div>
 			<button class="undo_button" id="undo_button" type="button">
-				<span class="sr_only">Undo</span>
+				<span class="sr_only">Desfazer</span>
 			</button>
 		</div>
 		
@@ -56,7 +60,7 @@
 					<div class="transparent-grid" id="canvas_minipaint_background"></div>
 					<canvas id="canvas_minipaint">
 						<div class="trn error">
-							Your browser does not support canvas or JavaScript is not enabled.
+							Seu navegador não oferece suporte à tela de edição ou o JavaScript está desativado.
 						</div>
 					</canvas>
 				</div>
@@ -92,10 +96,10 @@
 	</div>
 	<div class="mobile_menu">
 		<button class="left_mobile_menu" id="left_mobile_menu_button" type="button">
-			<span class="sr_only">Toggle Menu</span>
+			<span class="sr_only">Abrir ou fechar painel</span>
 		</button>
 		<button class="right_mobile_menu" id="mobile_menu_button" type="button">
-			<span class="sr_only">Toggle Menu</span>
+			<span class="sr_only">Abrir ou fechar painel</span>
 		</button>
 	</div>
 	<div class="hidden" id="tmp"></div>

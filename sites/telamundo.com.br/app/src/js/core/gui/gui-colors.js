@@ -13,8 +13,8 @@ const sidebarTemplate = `
 	<div class="ui_flex_group justify_content_space_between stacked">
 		<div id="selected_color_sample" class="ui_color_sample" title="Current Color Preview"></div>
 		<div class="ui_button_group">
-			<button id="toggle_color_picker_section_button" aria-pressed="true" class="ui_icon_button trn" title="Toggle Color Picker">
-				<span class="sr_only">Toggle Color Picker</span>
+			<button id="toggle_color_picker_section_button" aria-pressed="true" class="ui_icon_button trn" title="Alternar seletor de cores">
+				<span class="sr_only trn">Alternar seletor de cores</span>
 				<svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
 					<rect width="24" height="24" opacity="0" />
 					<path d="M19.54 5.08A10.61 10.61 0 0 0 11.91 2a10 10 0 0 0-.05 20 2.58 2.58 0 0 0 2.53-1.89 2.52 2.52 0 0 0-.57-2.28.5.5 0 0 1 .37-.83h1.65A6.15 6.15 0 0 0 22 11.33a8.48 8.48 0 0 0-2.46-6.25zM15.88 15h-1.65a2.49 2.49 0 0 0-1.87 4.15.49.49 0 0 1 .12.49c-.05.21-.28.34-.59.36a8 8 0 0 1-7.82-9.11A8.1 8.1 0 0 1 11.92 4H12a8.47 8.47 0 0 1 6.1 2.48 6.5 6.5 0 0 1 1.9 4.77A4.17 4.17 0 0 1 15.88 15z" />
@@ -24,8 +24,8 @@ const sidebarTemplate = `
 					<path d="M6.16 11.26a1.5 1.5 0 1 0 2.08.4 1.49 1.49 0 0 0-2.08-.4z" />
 				</svg>
 			</button>
-			<button id="toggle_color_channels_section_button" aria-pressed="true" class="ui_icon_button trn" title="Toggle Color Channels">
-				<span class="sr_only">Toggle Color Channels</span>
+			<button id="toggle_color_channels_section_button" aria-pressed="true" class="ui_icon_button trn" title="Alternar canais de cores">
+				<span class="sr_only trn">Alternar canais de cores</span>
 				<svg width="1em" height="1em" viewBox="0 0 16 16" class="bi bi-card-list" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
 					<path fill-rule="evenodd" d="M14.5 3h-13a.5.5 0 0 0-.5.5v9a.5.5 0 0 0 .5.5h13a.5.5 0 0 0 .5-.5v-9a.5.5 0 0 0-.5-.5zm-13-1A1.5 1.5 0 0 0 0 3.5v9A1.5 1.5 0 0 0 1.5 14h13a1.5 1.5 0 0 0 1.5-1.5v-9A1.5 1.5 0 0 0 14.5 2h-13z"/>
 					<path fill-rule="evenodd" d="M5 8a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7A.5.5 0 0 1 5 8zm0-2.5a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7a.5.5 0 0 1-.5-.5zm0 5a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7a.5.5 0 0 1-.5-.5z"/>
@@ -34,8 +34,8 @@ const sidebarTemplate = `
 					<circle cx="3.5" cy="10.5" r=".5"/>
 				</svg>
 			</button>
-			<button id="toggle_color_swatches_section_button" aria-pressed="true" class="ui_icon_button trn" title="Toggle Swatches">
-				<span class="sr_only">Toggle Swatches</span>
+			<button id="toggle_color_swatches_section_button" aria-pressed="true" class="ui_icon_button trn" title="Alternar amostras">
+				<span class="sr_only trn">Alternar amostras</span>
 				<svg width="1em" height="1em" viewBox="0 0 16 16" class="bi bi-grid-3x2" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
 					<path fill-rule="evenodd" d="M0 3.5A1.5 1.5 0 0 1 1.5 2h13A1.5 1.5 0 0 1 16 3.5v8a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 0 11.5v-8zM1.5 3a.5.5 0 0 0-.5.5V7h4V3H1.5zM5 8H1v3.5a.5.5 0 0 0 .5.5H5V8zm1 0h4v4H6V8zm4-1H6V3h4v4zm1 1v4h3.5a.5.5 0 0 0 .5-.5V8h-4zm0-1V3h3.5a.5.5 0 0 1 .5.5V7h-4z"/>
 				</svg>
@@ -46,7 +46,7 @@ const sidebarTemplate = `
 		<div id="color_swatches"></div>
 	</div>
 	<div id="color_section_picker" class="block_section">
-		<input id="color_picker_gradient" type="color" aria-label="Color Selection">
+		<input id="color_picker_gradient" type="color" aria-label="Seleção de cor">
 		<div class="ui_input_group stacked">
 			<label id="color_hex_label" title="Hex" class="label_width_small trn">Hex</label>
 			<input id="color_hex" aria-labelledby="color_hex_label" value="#000000" maxlength="7" type="text" />
@@ -55,39 +55,39 @@ const sidebarTemplate = `
 	<div id="color_section_channels" class="block_section color_section_channels">
 		<div class="ui_input_grid stacked">
 			<div class="ui_input_group">
-				<label id="rgb_r_label" title="Red" class="label_width_character text_red"><strong>R<span class="sr_only">ed</span></strong></label>
+				<label id="rgb_r_label" title="Red" class="label_width_character text_red"><strong>R<span class="sr_only trn">ed</span></strong></label>
 				<input id="rgb_r_range" aria-labelledby="rgb_r_label" type="range" min="0" max="255" class="color_picker" />
 				<input id="rgb_r" min="0" aria-labelledby="rgb_r_label" max="255" type="number" class="input_cw_3" />
 			</div>
 			<div class="ui_input_group">
-				<label id="rgb_g_label" title="Green" class="label_width_character text_green"><strong>G<span class="sr_only">reen</span></strong></label>
+				<label id="rgb_g_label" title="Green" class="label_width_character text_green"><strong>G<span class="sr_only trn">reen</span></strong></label>
 				<input id="rgb_g_range" aria-labelledby="rgb_g_label" type="range" min="0" max="255" class="color_picker" />
 				<input id="rgb_g" min="0" aria-labelledby="rgb_g_label" max="255" type="number" class="input_cw_3" />
 			</div>
 			<div class="ui_input_group">
-				<label id="rgb_b_label" title="Blue" class="label_width_character text_blue"><strong>B<span class="sr_only">lue</span></strong></label>
+				<label id="rgb_b_label" title="Blue" class="label_width_character text_blue"><strong>B<span class="sr_only trn">lue</span></strong></label>
 				<input id="rgb_b_range" aria-labelledby="rgb_b_label" type="range" min="0" max="255" class="color_picker" />
 				<input id="rgb_b" min="0" aria-labelledby="rgb_b_label" max="255" type="number" class="input_cw_3" />
 			</div>
 			<div class="ui_input_group">
-				<label id="rgb_a_label" title="Alpha" class="label_width_character text_muted"><strong>A<span class="sr_only">lpha</span></strong></label>
+				<label id="rgb_a_label" title="Alpha" class="label_width_character text_muted"><strong>A<span class="sr_only trn">lpha</span></strong></label>
 				<input id="rgb_a_range" aria-labelledby="rgb_a_label" type="range" min="0" max="255" class="color_picker" />
 				<input id="rgb_a" min="0" aria-labelledby="rgb_a_label" max="255" type="number" class="input_cw_3" />
 			</div>
 		</div>
 		<div class="ui_input_grid stacked">
 			<div class="ui_input_group">
-				<label id="hsl_h_label" title="Hue" class="label_width_character"><strong>H<span class="sr_only">ue</span></strong></label>
+				<label id="hsl_h_label" title="Hue" class="label_width_character"><strong>H<span class="sr_only trn">ue</span></strong></label>
 				<input id="hsl_h_range" aria-labelledby="hsl_h_label" type="range" min="0" max="360" class="color_picker" />
 				<input id="hsl_h" min="0" aria-labelledby="hsl_h_label" max="360" type="number" class="input_cw_3" />
 			</div>
 			<div class="ui_input_group">
-				<label id="hsl_s_label" title="Saturation" class="label_width_character"><strong>S<span class="sr_only">aturation</span></strong></label>
+				<label id="hsl_s_label" title="Saturation" class="label_width_character"><strong>S<span class="sr_only trn">aturation</span></strong></label>
 				<input id="hsl_s_range" aria-labelledby="hsl_s_label" type="range" min="0" max="100" class="color_picker" />
 				<input id="hsl_s" min="0" aria-labelledby="hsl_s_label"max="100" type="number" class="input_cw_3" />
 			</div>
 			<div class="ui_input_group">
-				<label id="hsl_l_label" title="Luminosity" class="label_width_character"><strong>L<span class="sr_only">uminosity</span></strong></label>
+				<label id="hsl_l_label" title="Luminosity" class="label_width_character"><strong>L<span class="sr_only trn">uminosity</span></strong></label>
 				<input id="hsl_l_range" aria-labelledby="hsl_l_label" type="range" min="0" max="100" class="color_picker" />
 				<input id="hsl_l" min="0" aria-labelledby="hsl_l_label"max="100" type="number" class="input_cw_3" />
 			</div>
@@ -98,7 +98,7 @@ const sidebarTemplate = `
 const dialogTemplate = `
 	<div class="ui_flex_group">
 		<div id="dialog_color_picker_group" class="ui_flex_group column">
-			<input id="dialog_color_picker_gradient" type="color" aria-label="Color Selection">
+			<input id="dialog_color_picker_gradient" type="color" aria-label="Seleção de cor">
 			<div class="block_section">
 				<div class="ui_input_grid stacked">
 					<div class="ui_input_group">
@@ -119,39 +119,39 @@ const dialogTemplate = `
 			</div>
 			<div class="ui_input_grid stacked">
 				<div class="ui_input_group">
-					<label id="dialog_rgb_r_label" title="Red" class="label_width_character text_red"><strong>R<span class="sr_only">ed</span></strong></label>
+					<label id="dialog_rgb_r_label" title="Red" class="label_width_character text_red"><strong>R<span class="sr_only trn">ed</span></strong></label>
 					<input id="dialog_rgb_r_range" aria-labelledby="dialog_rgb_r_label" type="range" min="0" max="255" class="color_picker" />
 					<input id="dialog_rgb_r" min="0" aria-labelledby="dialog_rgb_r_label" max="255" type="number" class="input_cw_3" />
 				</div>
 				<div class="ui_input_group">
-					<label id="dialog_rgb_g_label" title="Green" class="label_width_character text_green"><strong>G<span class="sr_only">reen</span></strong></label>
+					<label id="dialog_rgb_g_label" title="Green" class="label_width_character text_green"><strong>G<span class="sr_only trn">reen</span></strong></label>
 					<input id="dialog_rgb_g_range" aria-labelledby="dialog_rgb_g_label" type="range" min="0" max="255" class="color_picker" />
 					<input id="dialog_rgb_g" min="0" aria-labelledby="dialog_rgb_g_label" max="255" type="number" class="input_cw_3" />
 				</div>
 				<div class="ui_input_group">
-					<label id="dialog_rgb_b_label" title="Blue" class="label_width_character text_blue"><strong>B<span class="sr_only">lue</span></strong></label>
+					<label id="dialog_rgb_b_label" title="Blue" class="label_width_character text_blue"><strong>B<span class="sr_only trn">lue</span></strong></label>
 					<input id="dialog_rgb_b_range" aria-labelledby="dialog_rgb_b_label" type="range" min="0" max="255" class="color_picker" />
 					<input id="dialog_rgb_b" min="0" aria-labelledby="dialog_rgb_b_label" max="255" type="number" class="input_cw_3" />
 				</div>
 				<div class="ui_input_group">
-					<label id="dialog_rgb_a_label" title="Alpha" class="label_width_character text_muted"><strong>A<span class="sr_only">lpha</span></strong></label>
+					<label id="dialog_rgb_a_label" title="Alpha" class="label_width_character text_muted"><strong>A<span class="sr_only trn">lpha</span></strong></label>
 					<input id="dialog_rgb_a_range" aria-labelledby="dialog_rgb_a_label" type="range" min="0" max="255" class="color_picker" />
 					<input id="dialog_rgb_a" min="0" aria-labelledby="dialog_rgb_a_label" max="255" type="number" class="input_cw_3" />
 				</div>
 			</div>
 			<div class="ui_input_grid stacked">
 				<div class="ui_input_group">
-					<label id="dialog_hsl_h_label" title="Hue" class="label_width_character"><strong>H<span class="sr_only">ue</span></strong></label>
+					<label id="dialog_hsl_h_label" title="Hue" class="label_width_character"><strong>H<span class="sr_only trn">ue</span></strong></label>
 					<input id="dialog_hsl_h_range" aria-labelledby="dialog_hsl_h_label" type="range" min="0" max="360" class="color_picker" />
 					<input id="dialog_hsl_h" min="0" aria-labelledby="dialog_hsl_h_label" max="360" type="number" class="input_cw_3" />
 				</div>
 				<div class="ui_input_group">
-					<label id="dialog_hsl_s_label" title="Saturation" class="label_width_character"><strong>S<span class="sr_only">aturation</span></strong></label>
+					<label id="dialog_hsl_s_label" title="Saturation" class="label_width_character"><strong>S<span class="sr_only trn">aturation</span></strong></label>
 					<input id="dialog_hsl_s_range" aria-labelledby="dialog_hsl_s_label" type="range" min="0" max="100" class="color_picker" />
 					<input id="dialog_hsl_s" min="0" aria-labelledby="dialog_hsl_s_label"max="100" type="number" class="input_cw_3" />
 				</div>
 				<div class="ui_input_group">
-					<label id="dialog_hsl_l_label" title="Luminosity" class="label_width_character"><strong>L<span class="sr_only">uminosity</span></strong></label>
+					<label id="dialog_hsl_l_label" title="Luminosity" class="label_width_character"><strong>L<span class="sr_only trn">uminosity</span></strong></label>
 					<input id="dialog_hsl_l_range" aria-labelledby="dialog_hsl_l_label" type="range" min="0" max="100" class="color_picker" />
 					<input id="dialog_hsl_l" min="0" aria-labelledby="dialog_hsl_l_label"max="100" type="number" class="input_cw_3" />
 				</div>
