@@ -40,16 +40,16 @@ def main():
     def prepare(pair):
         index, (slug, title, summary, category, date, alt) = pair
         card = cards[index]
-        image = next(img['src'] for img in card.select('img') if 'ichef.bbci.co.uk' in img.get('src', ''))
+        image = next(img['src'] for img in card.select('img') if 'ichef.bbci.co.uk' in img.get('src', '')).replace('/news/480/', '/news/1536/')
         body = fetch(image)
         target = assets / (slug + '.webp')
-        Image.open(BytesIO(body)).convert('RGB').resize((720, 405), Image.Resampling.LANCZOS).save(target, 'WEBP', quality=86)
+        Image.open(BytesIO(body)).convert('RGB').resize((1200, 675), Image.Resampling.LANCZOS).save(target, 'WEBP', quality=86)
         # Preserve the day precision given by the topic card.
         article = dict(path='/leitura/'+slug, title=title, summary=summary, category=category, date=date,
                        image='/cinetelaviva/images/'+target.name, alt=alt,
                        video='/videos/' in card.select_one('a[href]')['href'],
                        source='https://www.bbc.com'+card.select_one('a[href]')['href'])
-        return article, dict(path=article['image'], source=image, article=article['source'], sha256=hashlib.sha256(target.read_bytes()).hexdigest(), width=720, height=405)
+        return article, dict(path=article['image'], source=image, article=article['source'], sha256=hashlib.sha256(target.read_bytes()).hexdigest(), width=1200, height=675)
     with ThreadPoolExecutor(max_workers=4) as executor:
         results = list(executor.map(prepare, enumerate(COPY)))
     result = dict(source=REFERENCE, sourceDate='2026-12-02', categories=[dict(slug='brasil',title='Brasil'),dict(slug='politica',title='Política'),dict(slug='economia',title='Economia'),dict(slug='esporte',title='Esporte')], articles=[row[0] for row in results])
