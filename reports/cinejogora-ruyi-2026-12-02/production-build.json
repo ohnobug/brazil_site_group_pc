@@ -1,0 +1,21 @@
+{
+  "service": "production",
+  "builds": [
+    {
+      "number": 55,
+      "queueId": 380,
+      "result": "SUCCESS",
+      "building": false,
+      "url": "https://46.250.237.49/jenkins/job/brazil-site-group-production/55/",
+      "duration": 1073408,
+      "sha": "861d18c7eef70a7d625e580c1356dc662a720ad2",
+      "parameters": {
+        "ACTION": "promote",
+        "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:b50c0da76d3aea1e833a1c6188f957ae96ec865b",
+        "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:8155b5c32978f791b04415ac73621a7d4b4366c8",
+        "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:2e4037c106c134247404fc31a4e4cba7a55d2f2c",
+        "SERVICES": "api,admin,pc"
+      }
+    }
+  ]
+}
