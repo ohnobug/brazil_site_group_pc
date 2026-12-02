@@ -31,4 +31,17 @@ git revert feature/cinejogora.com-home-expanded/20261202-185047
 
 只撤回本次首页代码与验证文档，不回退其他站点提交，不恢复旧镜像覆盖其他聊天的后续发布。回退保留全部电影、封面、文章、分集、数据库及采集记录；不执行数据回滚。
 
-仅发布 PC，并在发布前核对当前线上镜像和目标版本祖先关系；API/Admin 由生产锁内保留实时版本。发布结果将在完成后追加。
+仅发布 PC，并在发布前核对当前线上镜像和目标版本祖先关系；API/Admin 由生产锁内保留实时版本。发布已完成，实际结果见下。
+
+
+## 生产发布结果
+
+- PC CI #45 SUCCESS：构建与全部 85 项测试通过，镜像标签为 `ebc263733b8c937589247c066d3f2d372ebb09c6`。
+- 生产 #56 SUCCESS，选择服务仅 `pc`。上线前再次确认新版本包含当时线上 PC 的完整历史；发布流程备份数据库，验证 TLS、后台资源、API、全部启用站点及容器健康。
+- 实际线上 PC：`46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:ebc263733b8c937589247c066d3f2d372ebb09c6`。API/Admin 镜像与发布前一致，见 [发布前](cinejogora-home-expanded-2026-12-02/promote-before.json)、[发布后](cinejogora-home-expanded-2026-12-02/production-after.json)。
+- 线上桌面 1440px、手机 375px：各 12 个分区、192 张海报、170 部不同影片；194 张页面图片全部加载；旧示例影片为 0；无隐藏电影和横向溢出；Umami 仍绑定本站 websiteId。
+- 浏览器只读检查拦截统计和业务脚本，没有生成统计事件或写入测试数据。正常用户仍使用懒加载；核验时主动加载下方全部图片。
+- 已查看真实线上 [桌面两行海报](cinejogora-home-expanded-2026-12-02/production-1440-action.png)、[手机首屏](cinejogora-home-expanded-2026-12-02/production-375-top.png)；另保存纪录片栏目，确认后面的模块也正常。
+- 结果：[线上浏览器核验](cinejogora-home-expanded-2026-12-02/production-verification.json)、[CI 构建](cinejogora-home-expanded-2026-12-02/pc-build.json)、[生产构建](cinejogora-home-expanded-2026-12-02/production-build.json)。
+
+功能提交 `ebc263733b8c937589247c066d3f2d372ebb09c6`，回退命令仍为 `git revert feature/cinejogora.com-home-expanded/20261202-185047`。发布前已验证的 PC 镜像为 `46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:92bd246f74e95cf762357537c7598758e68d921c`；线上恢复应先确认有无其他站点后续发布，如有，基于最新版本定向撤回本次提交并重建，避免旧整包镜像覆盖其他任务。恢复默认保留所有电影、封面、分集、文章、数据库及采集记录。

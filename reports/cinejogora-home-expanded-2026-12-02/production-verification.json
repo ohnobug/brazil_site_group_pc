@@ -1,0 +1,206 @@
+{
+  "verifiedAt": "2026-12-02T11:08:42.501Z",
+  "method": "Read-only production browser inspection with script requests blocked; no analytics events or business data writes",
+  "results": [
+    {
+      "width": 1440,
+      "status": 200,
+      "title": "CineJogora · Filmes e séries para descobrir",
+      "lang": "pt-BR",
+      "sections": [
+        {
+          "id": "destaques",
+          "title": "Escolhas para a sua próxima sessão",
+          "cards": 16,
+          "visible": 16,
+          "columns": 8
+        },
+        {
+          "id": "recentes",
+          "title": "Adicionados recentemente",
+          "cards": 16,
+          "visible": 16,
+          "columns": 8
+        },
+        {
+          "id": "acao",
+          "title": "Ação em cada cena",
+          "cards": 16,
+          "visible": 16,
+          "columns": 8
+        },
+        {
+          "id": "comedia",
+          "title": "Comédias para relaxar",
+          "cards": 16,
+          "visible": 16,
+          "columns": 8
+        },
+        {
+          "id": "suspense",
+          "title": "Suspense do começo ao fim",
+          "cards": 16,
+          "visible": 16,
+          "columns": 8
+        },
+        {
+          "id": "animacao",
+          "title": "Mundos de animação",
+          "cards": 16,
+          "visible": 16,
+          "columns": 8
+        },
+        {
+          "id": "romance",
+          "title": "Histórias de amor",
+          "cards": 16,
+          "visible": 16,
+          "columns": 8
+        },
+        {
+          "id": "terror",
+          "title": "Terror para a noite",
+          "cards": 16,
+          "visible": 16,
+          "columns": 8
+        },
+        {
+          "id": "drama",
+          "title": "Dramas que ficam com você",
+          "cards": 16,
+          "visible": 16,
+          "columns": 8
+        },
+        {
+          "id": "fantasia",
+          "title": "Além da imaginação",
+          "cards": 16,
+          "visible": 16,
+          "columns": 8
+        },
+        {
+          "id": "documentarios",
+          "title": "Documentários para descobrir",
+          "cards": 16,
+          "visible": 16,
+          "columns": 8
+        },
+        {
+          "id": "descobertas",
+          "title": "Mais filmes para descobrir",
+          "cards": 16,
+          "visible": 16,
+          "columns": 8
+        }
+      ],
+      "cards": 192,
+      "unique": 170,
+      "oldVisible": [],
+      "images": 194,
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "tracker": true,
+      "styles": "/cinejogora.com/site.css?v=3"
+    },
+    {
+      "width": 375,
+      "status": 200,
+      "title": "CineJogora · Filmes e séries para descobrir",
+      "lang": "pt-BR",
+      "sections": [
+        {
+          "id": "destaques",
+          "title": "Escolhas para a sua próxima sessão",
+          "cards": 16,
+          "visible": 16,
+          "columns": 2
+        },
+        {
+          "id": "recentes",
+          "title": "Adicionados recentemente",
+          "cards": 16,
+          "visible": 16,
+          "columns": 2
+        },
+        {
+          "id": "acao",
+          "title": "Ação em cada cena",
+          "cards": 16,
+          "visible": 16,
+          "columns": 2
+        },
+        {
+          "id": "comedia",
+          "title": "Comédias para relaxar",
+          "cards": 16,
+          "visible": 16,
+          "columns": 2
+        },
+        {
+          "id": "suspense",
+          "title": "Suspense do começo ao fim",
+          "cards": 16,
+          "visible": 16,
+          "columns": 2
+        },
+        {
+          "id": "animacao",
+          "title": "Mundos de animação",
+          "cards": 16,
+          "visible": 16,
+          "columns": 2
+        },
+        {
+          "id": "romance",
+          "title": "Histórias de amor",
+          "cards": 16,
+          "visible": 16,
+          "columns": 2
+        },
+        {
+          "id": "terror",
+          "title": "Terror para a noite",
+          "cards": 16,
+          "visible": 16,
+          "columns": 2
+        },
+        {
+          "id": "drama",
+          "title": "Dramas que ficam com você",
+          "cards": 16,
+          "visible": 16,
+          "columns": 2
+        },
+        {
+          "id": "fantasia",
+          "title": "Além da imaginação",
+          "cards": 16,
+          "visible": 16,
+          "columns": 2
+        },
+        {
+          "id": "documentarios",
+          "title": "Documentários para descobrir",
+          "cards": 16,
+          "visible": 16,
+          "columns": 2
+        },
+        {
+          "id": "descobertas",
+          "title": "Mais filmes para descobrir",
+          "cards": 16,
+          "visible": 16,
+          "columns": 2
+        }
+      ],
+      "cards": 192,
+      "unique": 170,
+      "oldVisible": [],
+      "images": 194,
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "tracker": true,
+      "styles": "/cinejogora.com/site.css?v=3"
+    }
+  ]
+}
