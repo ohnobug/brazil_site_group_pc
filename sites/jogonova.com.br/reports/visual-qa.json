@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "tool": "Codex in-app browser through cua_repl",
+  "widths": [320, 375, 768, 1024, 1440],
+  "paths": ["/", "/letra/a/", "/palavra/appointment/", "/palavra/learn/", "/pronuncia/", "/praticar/"],
+  "layoutCases": 30,
+  "horizontalOverflows": 0,
+  "functionalChecks": ["Portuguese search for água", "word detail", "save favorite", "mark learned", "reveal meaning", "favorite survives navigation", "ten-question quiz and result review", "no English voice graceful Portuguese message"],
+  "consoleErrors": 0,
+  "limitation": "The in-app browser exposes no English TTS voice, so successful audible pronunciation cannot be verified here. The unavailable-voice message was verified."
+}
