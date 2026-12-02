@@ -66,3 +66,10 @@ PC    46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:4ad93dd489ae8133
 - 详细线上检查见同目录 `verification.json`。
 
 验证边界：浏览器已完成本地同版本的桌面和 390px 手机检查及全部本地游戏基础操作。生产浏览器连接连续超时，没有取得正式站截图，也没有宣称完成生产逐像素验收或 375/768/1440px 三档完整视觉验收。生产可用性、页面和资源一致性由真实 HTTPS 请求核对。
+
+
+## 收尾时的跨聊天状态
+
+本次收尾再次查询生产数据库，站点数已为 11：原有八站和 PixelTela BR 共 9 站启用，`cinejogora.com` 与 `cinetelaviva.com.br` 均为停用。后者已由另一个聊天新增为 BBC 主题参考的葡语新闻门户，相关源码提交 `295d8e51b91010cbf7337473fb3e40ad71287f59` 已进入远端 main；本任务的文档提交合并了它，没有覆盖该功能。
+
+因此，收尾时尚未用于站群站点的域名为四个：`jogopixelbr.com.br`、`telaflixbrasil.com.br`、`telamundo.com.br`、`jogonova.com.br`。前文五域名列表是初始核对快照，不代表其他聊天结束后的最终状态。
