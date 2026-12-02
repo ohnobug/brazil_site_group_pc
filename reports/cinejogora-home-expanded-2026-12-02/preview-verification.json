@@ -1,0 +1,351 @@
+{
+  "verifiedAt": "2026-12-02T10:49:06.538Z",
+  "method": "Sandbox SSR with read-only production catalog snapshot, local assets and no external browser requests",
+  "secondCatalogPageLoaded": true,
+  "results": [
+    {
+      "width": 1440,
+      "status": 200,
+      "lang": "pt-BR",
+      "sections": [
+        {
+          "id": "destaques",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 8
+        },
+        {
+          "id": "recentes",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 8
+        },
+        {
+          "id": "acao",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 8
+        },
+        {
+          "id": "comedia",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 8
+        },
+        {
+          "id": "suspense",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 8
+        },
+        {
+          "id": "animacao",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 8
+        },
+        {
+          "id": "romance",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 8
+        },
+        {
+          "id": "terror",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 8
+        },
+        {
+          "id": "drama",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 8
+        },
+        {
+          "id": "fantasia",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 8
+        },
+        {
+          "id": "documentarios",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 8
+        },
+        {
+          "id": "descobertas",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 8
+        }
+      ],
+      "cards": 192,
+      "unique": 170,
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "styles": "/cinejogora.com/site.css?v=3",
+      "sectionNavigation": true,
+      "genreNavigation": true
+    },
+    {
+      "width": 1024,
+      "status": 200,
+      "lang": "pt-BR",
+      "sections": [
+        {
+          "id": "destaques",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 6
+        },
+        {
+          "id": "recentes",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 6
+        },
+        {
+          "id": "acao",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 6
+        },
+        {
+          "id": "comedia",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 6
+        },
+        {
+          "id": "suspense",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 6
+        },
+        {
+          "id": "animacao",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 6
+        },
+        {
+          "id": "romance",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 6
+        },
+        {
+          "id": "terror",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 6
+        },
+        {
+          "id": "drama",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 6
+        },
+        {
+          "id": "fantasia",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 6
+        },
+        {
+          "id": "documentarios",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 6
+        },
+        {
+          "id": "descobertas",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 6
+        }
+      ],
+      "cards": 192,
+      "unique": 170,
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "styles": "/cinejogora.com/site.css?v=3",
+      "sectionNavigation": true,
+      "genreNavigation": true
+    },
+    {
+      "width": 768,
+      "status": 200,
+      "lang": "pt-BR",
+      "sections": [
+        {
+          "id": "destaques",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 4
+        },
+        {
+          "id": "recentes",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 4
+        },
+        {
+          "id": "acao",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 4
+        },
+        {
+          "id": "comedia",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 4
+        },
+        {
+          "id": "suspense",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 4
+        },
+        {
+          "id": "animacao",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 4
+        },
+        {
+          "id": "romance",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 4
+        },
+        {
+          "id": "terror",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 4
+        },
+        {
+          "id": "drama",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 4
+        },
+        {
+          "id": "fantasia",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 4
+        },
+        {
+          "id": "documentarios",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 4
+        },
+        {
+          "id": "descobertas",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 4
+        }
+      ],
+      "cards": 192,
+      "unique": 170,
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "styles": "/cinejogora.com/site.css?v=3",
+      "sectionNavigation": true,
+      "genreNavigation": true
+    },
+    {
+      "width": 375,
+      "status": 200,
+      "lang": "pt-BR",
+      "sections": [
+        {
+          "id": "destaques",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 2
+        },
+        {
+          "id": "recentes",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 2
+        },
+        {
+          "id": "acao",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 2
+        },
+        {
+          "id": "comedia",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 2
+        },
+        {
+          "id": "suspense",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 2
+        },
+        {
+          "id": "animacao",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 2
+        },
+        {
+          "id": "romance",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 2
+        },
+        {
+          "id": "terror",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 2
+        },
+        {
+          "id": "drama",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 2
+        },
+        {
+          "id": "fantasia",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 2
+        },
+        {
+          "id": "documentarios",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 2
+        },
+        {
+          "id": "descobertas",
+          "cards": 16,
+          "visibleCards": 16,
+          "columns": 2
+        }
+      ],
+      "cards": 192,
+      "unique": 170,
+      "brokenImages": [],
+      "horizontalOverflow": false,
+      "styles": "/cinejogora.com/site.css?v=3",
+      "sectionNavigation": true,
+      "genreNavigation": true
+    }
+  ]
+}

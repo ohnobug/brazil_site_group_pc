@@ -2,6 +2,7 @@ import type {Request,Response,NextFunction} from 'express';
 import {NotFoundException,ServiceUnavailableException} from '@nestjs/common';
 import {ContentService} from '../content.service';
 import type {PublicContent,PublicAd} from '../../shared/types/content';
+import {homeSections} from './home-sections';
 export interface ScreenWork {id:string;slug:string;title:string;originalTitle:string;kind:string;summary:string;posterUrl:string;backdropUrl:string;year:number|null;durationSeconds:number;director:string;cast:string[];genres:string[];country:string;audio:string;sourceUrl:string;license:string;featured:boolean;episodeCount:number;updatedAt:string}
 export interface ScreenEpisode {id:string;title:string;season:number;number:number;url?:string;subtitles?:{label:string;language:string;url:string}[]}
 interface Catalog {items:ScreenWork[];total:number;page:number;pageSize:number;genres:string[];years:number[]}
@@ -33,7 +34,14 @@ export function cineJogoraMiddleware(content:ContentService){
    const render=(view:string,values:Record<string,unknown>={})=>res.set('Cache-Control','no-store').render('cinejogora.com/'+view,{...model,...values});
    if(req.path==='/robots.txt')return res.type('text/plain').send('User-agent: *\nAllow: /\nSitemap: https://'+domain+'/sitemap.xml\n');
    if(req.path==='/sitemap.xml'){let all:ScreenWork[]=[];for(let p=1;p<=100;p++){const catalog=await get<Catalog>('',{page:String(p),limit:'100'});all.push(...catalog.items);if(p*100>=catalog.total)break;}const urls=['/','/catalogo','/filmes','/series','/animacoes','/variedades','/sobre','/privacidade',...all.map(row=>'/obra/'+row.slug)];return res.type('application/xml').send('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+urls.map(path=>'<url><loc>https://'+domain+xml(path)+'</loc></url>').join('')+'</urlset>');}
-   if(req.path==='/'){const catalog=await get<Catalog>('',{limit:'100'});const hero=catalog.items.find(row=>row.featured)||catalog.items[0];const detail=hero?await get<Detail>('/'+encodeURIComponent(hero.slug)):null;return render('home',{catalog,hero,heroPlay:detail?.episodes[0]?'/assistir/'+hero.slug+'/'+detail.episodes[0].id:'',rows:[{title:'Escolhas para a sua próxima sessão',href:'/catalogo',items:catalog.items.slice(0,8)},{title:'Mundos de animação',href:'/animacoes',items:catalog.items.filter(row=>row.genres.includes('Animação')||row.kind==='animation').slice(0,8)},{title:'Histórias em episódios',href:'/series',items:catalog.items.filter(row=>row.kind==='series').slice(0,8)}].filter(row=>row.items.length)});}
+   if(req.path==='/'){
+    const first=await get<Catalog>('',{limit:'100'});
+    const pages=await Promise.all(Array.from({length:Math.max(0,Math.min(3,Math.ceil(first.total/100))-1)},(_,index)=>get<Catalog>('',{limit:'100',page:String(index+2)})));
+    const catalog={...first,items:[...new Map([first,...pages].flatMap(page=>page.items).map(item=>[item.id,item])).values()]};
+    const hero=catalog.items.find(row=>row.featured)||catalog.items[0];
+    const detail=hero?await get<Detail>('/'+encodeURIComponent(hero.slug)):null;
+    return render('home',{catalog,hero,heroPlay:detail?.episodes[0]?'/assistir/'+hero.slug+'/'+detail.episodes[0].id:'',rows:homeSections(catalog.items)});
+   }
    if(categories[req.path]){const catalog=await get<Catalog>('',parameters);if(page>1&&!catalog.items.length)return res.status(404).render('cinejogora.com/error',{...model,status:404,title:'Página não encontrada',noindex:true});return render('catalog',{catalog,heading:categories[req.path].title,title:categories[req.path].title+' · CineJogora'});}
    if(req.path==='/minha-lista')return render('list',{title:'Minha lista · CineJogora'});
    if(req.path==='/sobre'||req.path==='/privacidade')return render('info',{title:(req.path==='/sobre'?'Sobre':'Privacidade')+' · CineJogora',privacy:req.path==='/privacidade'});

@@ -1,1 +1,41 @@
-<%-include('head')%><main id="conteudo"><%if(hero){%><section class="hero"><%if(safeMediaUrl(hero.backdropUrl||hero.posterUrl)){%><img class="hero-image" src="<%=hero.backdropUrl||hero.posterUrl%>" alt="Cena de <%=hero.title%>" fetchpriority="high"><%}%><div class="hero-shade"></div><div class="hero-content wrap"><p class="eyebrow"><span></span> HOJE É DIA DE UMA BOA HISTÓRIA</p><p class="hero-meta"><%=kindLabel(hero.kind)%> <%=hero.year?' · '+hero.year:''%> <%=duration(hero.durationSeconds)?' · '+duration(hero.durationSeconds):''%></p><h1><%=hero.title%></h1><p class="hero-summary"><%=hero.summary%></p><div class="hero-buttons"><a class="button" href="<%=heroPlay||'/obra/'+hero.slug%>"><span aria-hidden="true">▶</span> <%=heroPlay?'Assistir agora':'Conhecer o filme'%></a><a class="button secondary" href="/obra/<%=hero.slug%>">Mais detalhes</a></div><p class="brazil-edition">🇧🇷 Uma seleção para descobrir, em português do Brasil.</p></div><div class="hero-selection wrap"><span>EM DESTAQUE</span><%for(const item of catalog.items.filter(row=>row.featured).slice(0,4)){%><a href="/obra/<%=item.slug%>"><%=item.title%></a><%}%></div></section><%}else{%><section class="wrap intro"><h1>Sua próxima história começa aqui.</h1><p>Novos filmes e séries estão a caminho.</p></section><%}%><div class="wrap"><%-ads('home_top')%><nav class="genre-bar" aria-label="Explorar por tema"><a href="/catalogo">Todos os títulos</a><%for(const genre of catalog.genres.slice(0,7)){%><a href="/catalogo?genero=<%=encodeURIComponent(genre)%>"><%=genre%></a><%}%></nav><%for(const row of rows){%><section class="film-section"><header class="section-heading"><div><span class="section-kicker">EXPLORE O CINEJOGORA</span><h2><%=row.title%></h2></div><a href="<%=row.href%>">Ver todos</a></header><div class="film-grid"><%for(const item of row.items){%><%-include('card',{item})%><%}%></div></section><%}%><section class="discovery-banner"><div><p class="eyebrow">ESCOLHA SUA PRÓXIMA SESSÃO</p><h2>Histórias que merecem<br>um lugar na sua lista.</h2><p>Encontre aquele filme para hoje. Guarde os próximos para depois.</p></div><a class="button" href="/catalogo">Explorar o catálogo</a></section><%-ads('home_bottom')%></div></main><%-include('footer')%>
+<%-include('head')%>
+<main id="conteudo" class="home-main">
+  <%if(hero){%>
+  <section class="hero">
+    <%if(safeMediaUrl(hero.backdropUrl||hero.posterUrl)){%><img class="hero-image" src="<%=hero.backdropUrl||hero.posterUrl%>" alt="Cena de <%=hero.title%>" fetchpriority="high"><%}%>
+    <div class="hero-shade"></div>
+    <div class="hero-content wrap">
+      <p class="eyebrow"><span></span> HOJE É DIA DE UMA BOA HISTÓRIA</p>
+      <p class="hero-meta"><%=kindLabel(hero.kind)%><%=hero.year?' · '+hero.year:''%><%=duration(hero.durationSeconds)?' · '+duration(hero.durationSeconds):''%></p>
+      <h1><%=hero.title%></h1>
+      <p class="hero-summary"><%=hero.summary%></p>
+      <div class="hero-buttons">
+        <a class="button" href="<%=heroPlay||'/obra/'+hero.slug%>"><span aria-hidden="true">▶</span> <%=heroPlay?'Assistir agora':'Conhecer o filme'%></a>
+        <a class="button secondary" href="/obra/<%=hero.slug%>">Mais detalhes</a>
+      </div>
+    </div>
+    <div class="hero-selection wrap"><span>EM DESTAQUE</span><%for(const item of catalog.items.filter(row=>row.featured).slice(0,4)){%><a href="/obra/<%=item.slug%>"><%=item.title%></a><%}%></div>
+  </section>
+  <%}else{%>
+  <section class="wrap intro"><h1>Sua próxima história começa aqui.</h1><p>Novos filmes e séries estão a caminho.</p></section>
+  <%}%>
+  <div class="wrap home-library">
+    <%-ads('home_top')%>
+    <div class="home-library-heading"><p><strong><%=catalog.total.toLocaleString('pt-BR')%></strong> títulos para explorar</p><a href="/catalogo">Catálogo completo</a></div>
+    <%if(rows.length){%>
+    <nav class="home-nav" aria-label="Seções de filmes"><%for(const row of rows){%><a href="#<%=row.id%>"><%=row.nav%></a><%}%></nav>
+    <%}%>
+    <%for(const row of rows){%>
+    <section class="film-section home-section" id="<%=row.id%>" aria-labelledby="heading-<%=row.id%>">
+      <header class="section-heading">
+        <div class="home-section-title"><h2 id="heading-<%=row.id%>"><%=row.title%></h2><span class="section-count"><%=row.items.length%> títulos</span></div>
+        <a href="<%=row.href%>" aria-label="Ver todos: <%=row.nav%>">Ver todos</a>
+      </header>
+      <div class="film-grid home-grid"><%for(const item of row.items){%><%-include('card',{item})%><%}%></div>
+    </section>
+    <%}%>
+    <div class="home-catalog-link"><p>A próxima história está esperando por você.</p><a class="button" href="/catalogo">Explorar os <%=catalog.total.toLocaleString('pt-BR')%> títulos</a></div>
+    <%-ads('home_bottom')%>
+  </div>
+</main>
+<%-include('footer')%>
