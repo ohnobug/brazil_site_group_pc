@@ -1,0 +1,618 @@
+{
+  "url": "https://pixeltelabr.com",
+  "catalogGames": 48,
+  "homeGameLinks": 64,
+  "routes": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/categoria/puzzle",
+      "status": 200
+    },
+    {
+      "path": "/categoria/carros",
+      "status": 200
+    },
+    {
+      "path": "/categoria/2-jogadores",
+      "status": 200
+    },
+    {
+      "path": "/buscar?q=drive",
+      "status": 200
+    },
+    {
+      "path": "/favoritos",
+      "status": 200
+    },
+    {
+      "path": "/recentes",
+      "status": 200
+    },
+    {
+      "path": "/sobre",
+      "status": 200
+    },
+    {
+      "path": "/ajuda",
+      "status": 200
+    },
+    {
+      "path": "/privacidade",
+      "status": 200
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200
+    }
+  ],
+  "redirects": [
+    {
+      "path": "/jogo/true-love-calculator",
+      "status": 302,
+      "location": "https://poki.com/br/g/true-love-calculator"
+    },
+    {
+      "path": "/jogo/cryzen-io",
+      "status": 302,
+      "location": "https://poki.com/br/g/cryzen-io"
+    },
+    {
+      "path": "/jogo/theft-city",
+      "status": 302,
+      "location": "https://poki.com/br/g/theft-city"
+    },
+    {
+      "path": "/jogo/subway-surfers",
+      "status": 302,
+      "location": "https://poki.com/br/g/subway-surfers"
+    },
+    {
+      "path": "/jogo/minefun-io",
+      "status": 302,
+      "location": "https://poki.com/br/g/minefun-io"
+    },
+    {
+      "path": "/jogo/moto-x3m",
+      "status": 302,
+      "location": "https://poki.com/br/g/moto-x3m"
+    },
+    {
+      "path": "/jogo/drift-boss",
+      "status": 302,
+      "location": "https://poki.com/br/g/drift-boss"
+    },
+    {
+      "path": "/jogo/retro-bowl",
+      "status": 302,
+      "location": "https://poki.com/br/g/retro-bowl"
+    },
+    {
+      "path": "/jogo/stickman-hook",
+      "status": 302,
+      "location": "https://poki.com/br/g/stickman-hook"
+    },
+    {
+      "path": "/jogo/monkey-mart",
+      "status": 302,
+      "location": "https://poki.com/br/g/monkey-mart"
+    },
+    {
+      "path": "/jogo/blocky-blast-puzzle",
+      "status": 302,
+      "location": "https://poki.com/br/g/blocky-blast-puzzle"
+    },
+    {
+      "path": "/jogo/level-devil",
+      "status": 302,
+      "location": "https://poki.com/br/g/level-devil"
+    },
+    {
+      "path": "/jogo/chess-pro",
+      "status": 302,
+      "location": "https://poki.com/br/g/chess-pro"
+    },
+    {
+      "path": "/jogo/drive-mad",
+      "status": 302,
+      "location": "https://poki.com/br/g/drive-mad"
+    },
+    {
+      "path": "/jogo/find-the-needle-in-haystack",
+      "status": 302,
+      "location": "https://poki.com/br/g/find-the-needle-in-haystack"
+    },
+    {
+      "path": "/jogo/slice-master",
+      "status": 302,
+      "location": "https://poki.com/br/g/slice-master"
+    },
+    {
+      "path": "/jogo/sea-catcher",
+      "status": 302,
+      "location": "https://poki.com/br/g/sea-catcher"
+    },
+    {
+      "path": "/jogo/penalty-shooters-2",
+      "status": 302,
+      "location": "https://poki.com/br/g/penalty-shooters-2"
+    },
+    {
+      "path": "/jogo/count-control-legends",
+      "status": 302,
+      "location": "https://poki.com/br/g/count-control-legends"
+    },
+    {
+      "path": "/jogo/tic-tac-toe-3",
+      "status": 302,
+      "location": "https://poki.com/br/g/tic-tac-toe-3"
+    },
+    {
+      "path": "/jogo/country-balls-world-war",
+      "status": 302,
+      "location": "https://poki.com/br/g/country-balls-world-war"
+    },
+    {
+      "path": "/jogo/goods-master",
+      "status": 302,
+      "location": "https://poki.com/br/g/goods-master"
+    },
+    {
+      "path": "/jogo/planet-destruction",
+      "status": 302,
+      "location": "https://poki.com/br/g/planet-destruction"
+    },
+    {
+      "path": "/jogo/neon-challenge-legends",
+      "status": 302,
+      "location": "https://poki.com/br/g/neon-challenge-legends"
+    },
+    {
+      "path": "/jogo/my-perfect-hotel",
+      "status": 302,
+      "location": "https://poki.com/br/g/my-perfect-hotel"
+    },
+    {
+      "path": "/jogo/slime-keyboard-escape",
+      "status": 302,
+      "location": "https://poki.com/br/g/slime-keyboard-escape"
+    },
+    {
+      "path": "/jogo/blumgi-slime",
+      "status": 302,
+      "location": "https://poki.com/br/g/blumgi-slime"
+    },
+    {
+      "path": "/jogo/stickman-climb-3d",
+      "status": 302,
+      "location": "https://poki.com/br/g/stickman-climb-3d"
+    },
+    {
+      "path": "/jogo/blumgi-bounce",
+      "status": 302,
+      "location": "https://poki.com/br/g/blumgi-bounce"
+    },
+    {
+      "path": "/jogo/blumgi-soccer",
+      "status": 302,
+      "location": "https://poki.com/br/g/blumgi-soccer"
+    },
+    {
+      "path": "/jogo/under-the-red-sky",
+      "status": 302,
+      "location": "https://poki.com/br/g/under-the-red-sky"
+    },
+    {
+      "path": "/jogo/prankster-3d",
+      "status": 302,
+      "location": "https://poki.com/br/g/prankster-3d"
+    },
+    {
+      "path": "/jogo/tiny-baker-ocean-jelly-cake",
+      "status": 302,
+      "location": "https://poki.com/br/g/tiny-baker-ocean-jelly-cake"
+    },
+    {
+      "path": "/jogo/captcha",
+      "status": 302,
+      "location": "https://poki.com/br/g/captcha"
+    },
+    {
+      "path": "/jogo/kick-the-buddy",
+      "status": 302,
+      "location": "https://poki.com/br/g/kick-the-buddy"
+    },
+    {
+      "path": "/jogo/we-become-what-we-behold",
+      "status": 302,
+      "location": "https://poki.com/br/g/we-become-what-we-behold"
+    },
+    {
+      "path": "/jogo/machine-eater",
+      "status": 302,
+      "location": "https://poki.com/br/g/machine-eater"
+    },
+    {
+      "path": "/jogo/draw-cat",
+      "status": 302,
+      "location": "https://poki.com/br/g/draw-cat"
+    },
+    {
+      "path": "/jogo/cars-racing-masters",
+      "status": 302,
+      "location": "https://poki.com/br/g/cars-racing-masters"
+    },
+    {
+      "path": "/jogo/basketball-real",
+      "status": 302,
+      "location": "https://poki.com/br/g/basketball-real"
+    },
+    {
+      "path": "/jogo/petnest-io",
+      "status": 302,
+      "location": "https://poki.com/br/g/petnest-io"
+    },
+    {
+      "path": "/jogo/cat-pizza",
+      "status": 302,
+      "location": "https://poki.com/br/g/cat-pizza"
+    },
+    {
+      "path": "/jogo/city-car-driving-stunt-master",
+      "status": 302,
+      "location": "https://poki.com/br/g/city-car-driving-stunt-master"
+    },
+    {
+      "path": "/jogo/polytrack",
+      "status": 302,
+      "location": "https://poki.com/br/g/polytrack"
+    },
+    {
+      "path": "/jogo/war-of-sticks",
+      "status": 302,
+      "location": "https://poki.com/br/g/war-of-sticks"
+    },
+    {
+      "path": "/jogo/battle-blast",
+      "status": 302,
+      "location": "https://poki.com/br/g/battle-blast"
+    },
+    {
+      "path": "/jogo/trapped-in-the-dollhouse",
+      "status": 302,
+      "location": "https://poki.com/br/g/trapped-in-the-dollhouse"
+    },
+    {
+      "path": "/jogo/beauty-salon",
+      "status": 302,
+      "location": "https://poki.com/br/g/beauty-salon"
+    },
+    {
+      "path": "/jogo/2048",
+      "status": 302,
+      "location": "https://poki.com/br/g/2048"
+    },
+    {
+      "path": "/jogo/jogo-da-velha",
+      "status": 302,
+      "location": "https://poki.com/br/g/tic-tac-toe-ultimate"
+    },
+    {
+      "path": "/jogo/cobra-tropical",
+      "status": 302,
+      "location": "https://poki.com/br"
+    },
+    {
+      "path": "/jogo/memoria-pop",
+      "status": 302,
+      "location": "https://poki.com/br"
+    },
+    {
+      "path": "/jogo/campo-minado",
+      "status": 302,
+      "location": "https://poki.com/br"
+    },
+    {
+      "path": "/jogo/reflexo",
+      "status": 302,
+      "location": "https://poki.com/br"
+    }
+  ],
+  "assets": [
+    {
+      "path": "/jogonova/icon.svg",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/site.css?v=poki-links-20261202",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/site.js?v=poki-links-20261202",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/basketball-real.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/battle-blast.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/beauty-salon.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/blocky-blast-puzzle.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/blumgi-bounce.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/blumgi-slime.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/blumgi-soccer.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/captcha.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/cars-racing-masters.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/cat-pizza.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/chess-pro.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/city-car-driving-stunt-master.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/count-control-legends.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/country-balls-world-war.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/cryzen-io.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/draw-cat.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/drift-boss.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/drive-mad.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/find-the-needle-in-haystack.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/goods-master.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/kick-the-buddy.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/level-devil.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/machine-eater.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/minefun-io.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/monkey-mart.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/moto-x3m.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/my-perfect-hotel.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/neon-challenge-legends.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/penalty-shooters-2.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/petnest-io.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/planet-destruction.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/polytrack.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/prankster-3d.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/retro-bowl.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/sea-catcher.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/slice-master.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/slime-keyboard-escape.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/stickman-climb-3d.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/stickman-hook.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/subway-surfers.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/theft-city.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/tic-tac-toe-3.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/tiny-baker-ocean-jelly-cake.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/trapped-in-the-dollhouse.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/true-love-calculator.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/under-the-red-sky.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/war-of-sticks.webp",
+      "status": 200,
+      "matchesSource": true
+    },
+    {
+      "path": "/jogonova/thumbs/we-become-what-we-behold.webp",
+      "status": 200,
+      "matchesSource": true
+    }
+  ],
+  "otherSites": [
+    {
+      "domain": "exploraslots.com",
+      "status": 200
+    },
+    {
+      "domain": "centraldogiro.com",
+      "status": 200
+    },
+    {
+      "domain": "jogosradar.com",
+      "status": 200
+    },
+    {
+      "domain": "brasilgiro.com",
+      "status": 200
+    },
+    {
+      "domain": "faroldoslots.com.br",
+      "status": 200
+    },
+    {
+      "domain": "rotadosjogos.com.br",
+      "status": 200
+    },
+    {
+      "domain": "universogiro.com.br",
+      "status": 200
+    },
+    {
+      "domain": "mapadosslots.com.br",
+      "status": 200
+    }
+  ]
+}
