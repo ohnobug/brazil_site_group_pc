@@ -1,0 +1,13 @@
+{
+  "name": "telamundo-patchy-verification",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node verify-fixtures.cjs",
+    "fixture": "node create-fixture.cjs"
+  },
+  "dependencies": {
+    "ag-psd": "34.2.3",
+    "@napi-rs/canvas": "1.2.1"
+  }
+}

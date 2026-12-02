@@ -1,0 +1,141 @@
+{
+  "time": "2026-12-02T11:10:47.894666+00:00",
+  "url": "https://telamundo.com.br/",
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 20819,
+      "sha256": "914235b62573c310dd2786eb743a4c86ad439258d58a97d24f1f6dd0075b3fa0"
+    },
+    {
+      "path": "/locale.js",
+      "status": 200,
+      "bytes": 396,
+      "sha256": "ad7af0c88648a126ed1a39355979eb52dbd9b8108d3b7bdf71e1943f6ee84972"
+    },
+    {
+      "path": "/statistics.js",
+      "status": 200,
+      "bytes": 2879,
+      "sha256": "c300ca8f6c2f6a3ffc17d4d55ea27975d8e49017176e78952ff0c7a541e10c6f"
+    },
+    {
+      "path": "/download-bridge.js",
+      "status": 200,
+      "bytes": 1810,
+      "sha256": "682e7cfacdf91587663366d85bd1411ae6a343d5ab378c3fb0c1bd5261d04f52"
+    },
+    {
+      "path": "/sobre.html",
+      "status": 200,
+      "bytes": 2210,
+      "sha256": "0be7adfa4b21a7e8c715a818ea51698c25544b9649c46cfac4e0b2f4622de1a9"
+    },
+    {
+      "path": "/_site/config?domain=other.example",
+      "status": 200,
+      "bytes": 589,
+      "sha256": "6dd86b9c13e700c66970aafad0396b3d063b8e77d2a49a2c770ea54b173f142c"
+    },
+    {
+      "path": "/_analytics/script.js",
+      "status": 200,
+      "bytes": 9297,
+      "sha256": "673c7f43732f4b1bb27965c5121cbd6455746bcd4ccec3f82798f8054475b17e"
+    },
+    {
+      "path": "/LICENSE",
+      "status": 200,
+      "bytes": 1073,
+      "sha256": "bbc50c8c376e0e5980939be7df6769feed1a30289c7efc6391b204dfb15de88d"
+    },
+    {
+      "path": "/NOTICE-THIRD-PARTY.md",
+      "status": 200,
+      "bytes": 107573,
+      "sha256": "021724c976c030f3f286d458b0156882ff5cfed0cba8418007253ce9d79e66b8"
+    },
+    {
+      "path": "/libheif-COPYING.txt",
+      "status": 200,
+      "bytes": 44366,
+      "sha256": "fa81ce652315b013359d6e8e4744335f31a50c7c192907176d3632f78a3b4596"
+    },
+    {
+      "path": "/ai-models/MODEL-LICENSES.txt",
+      "status": 200,
+      "bytes": 13750,
+      "sha256": "1f803c314aa98972d7f26fdf974658b5c54645ffccce02c1a18316cd7ed3c2f2"
+    },
+    {
+      "path": "/onnxruntime-web-1.30.0/ort.wasm.min.mjs",
+      "status": 200,
+      "bytes": 50126,
+      "sha256": "219e6a1fc8a9938268d18efca3c91d310bd2f4a59bbd13744df5b2b7fc6cee3b"
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "bytes": 110,
+      "sha256": "22c4842619c09935bd0ee91b2533a8937d738e398df57571cc7558fa921e362b"
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "bytes": 211,
+      "sha256": "6f0c77c83ddebe9474ad0ff57c47d91d058d7c62f98fa0ae8ef8b131b3fc1f05"
+    },
+    {
+      "path": "/patchy.wasm",
+      "status": 200,
+      "encoding": "gzip",
+      "transferBytes": "38767736"
+    },
+    {
+      "path": "/patchy.data",
+      "status": 200,
+      "encoding": "gzip",
+      "transferBytes": "41763585"
+    }
+  ],
+  "site": {
+    "id": "4aec39e6-f0a2-571e-bd8a-59b2c539c2af",
+    "demo": false,
+    "name": "TelaMundo · 独立图片编辑器",
+    "notes": "独立系统：Patchy 1.45 浏览器版。巴西葡语；原生 PSD/PSB、文字、蒙版和智能对象。独立容器 brazil-telamundo-editor；使用站群管理器的 Umami 绑定及自定义统计 JS。旧 miniPaint 镜像已保留，可独立回退。",
+    "domain": "telamundo.com.br",
+    "enabled": true,
+    "language": "pt-BR",
+    "timezone": "America/Sao_Paulo",
+    "description": "Editor de imagens em português brasileiro com PSD/PSB, texto, máscaras, camadas e objetos inteligentes. Baseado no Patchy 1.45.",
+    "nginxConfig": "server { listen 80; server_name telamundo.com.br; location ^~ /.well-known/acme-challenge/ { root /var/www/certbot; try_files $uri =404; } location / { return 301 https://telamundo.com.br$request_uri; } }\nserver { listen 443 ssl; server_name telamundo.com.br; ssl_certificate /etc/letsencrypt/live/telamundo.com.br/fullchain.pem; ssl_certificate_key /etc/letsencrypt/live/telamundo.com.br/privkey.pem; ssl_protocols TLSv1.2 TLSv1.3; location / { resolver 127.0.0.11 valid=10s ipv6=off; set $editor brazil-telamundo-editor:80; proxy_http_version 1.1; proxy_pass http://$editor; proxy_set_header Host $host; proxy_set_header X-Real-IP $remote_addr; proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for; proxy_set_header X-Forwarded-Proto $scheme; } }",
+    "referenceUrl": "https://github.com/SethRobinson/Patchy",
+    "analyticsCode": "",
+    "enabledModules": []
+  },
+  "tracker": {
+    "websiteId": "4aec39e6-f0a2-571e-bd8a-59b2c539c2af",
+    "scriptUrl": "https://stats.brasilgiro.com/script.js",
+    "domain": "telamundo.com.br"
+  },
+  "stats": {
+    "status": "ok",
+    "stats": {
+      "pageviews": 6,
+      "visitors": 6,
+      "visits": 6,
+      "bounces": 6,
+      "totaltime": 0,
+      "comparison": {
+        "pageviews": 0,
+        "visitors": 0,
+        "visits": 0,
+        "bounces": 0,
+        "totaltime": 0
+      }
+    },
+    "url": "https://stats.brasilgiro.com"
+  },
+  "container": "brazil-telamundo-patchy:84bc2d00105004009b9fae5332235940c75f0405 healthy"
+}

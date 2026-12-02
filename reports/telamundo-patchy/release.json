@@ -1,0 +1,50 @@
+{
+  "time": "2026-12-02T11:03:25.699130+00:00",
+  "source": "84bc2d00105004009b9fae5332235940c75f0405",
+  "image": "brazil-telamundo-patchy:84bc2d00105004009b9fae5332235940c75f0405",
+  "previousImage": "brazil-telamundo-editor:f732023af9231566c78561543f56a238d9306a4a",
+  "previousCompose": "name: brazil-telamundo\nservices:\n  editor:\n    image: brazil-telamundo-editor:f732023af9231566c78561543f56a238d9306a4a\n    container_name: brazil-telamundo-editor\n    restart: unless-stopped\n    read_only: true\n    tmpfs: [/var/cache/nginx, /var/run, /tmp]\n    networks: [gateway]\nnetworks:\n  gateway:\n    external: true\n    name: brazil-production\n",
+  "sharedImagesBefore": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:861d18c7eef70a7d625e580c1356dc662a720ad2",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:ad7434e2b7f1a1be5f047488d85e97c055ecaa86",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:92bd246f74e95cf762357537c7598758e68d921c"
+  },
+  "previousSite": {
+    "id": "4aec39e6-f0a2-571e-bd8a-59b2c539c2af",
+    "demo": false,
+    "name": "TelaMundo · 独立图片编辑器",
+    "notes": "独立系统：miniPaint 4.14.3，GitHub 3508 星（2026-12-02）。独立容器 brazil-telamundo-editor；由站群 Nginx 配置管理域名与启停，不使用文章/广告模块。访问：https://telamundo.com.br/ 。不支持原生 PSD/PSB 读写。",
+    "domain": "telamundo.com.br",
+    "enabled": true,
+    "language": "pt-BR",
+    "timezone": "America/Sao_Paulo",
+    "description": "Editor de imagens online em português brasileiro, com camadas, texto, filtros e exportação PNG/JPG/WebP. Baseado no miniPaint.",
+    "nginxConfig": "server { listen 80; server_name telamundo.com.br; location ^~ /.well-known/acme-challenge/ { root /var/www/certbot; try_files $uri =404; } location / { return 301 https://telamundo.com.br$request_uri; } }\nserver { listen 443 ssl; server_name telamundo.com.br; ssl_certificate /etc/letsencrypt/live/telamundo.com.br/fullchain.pem; ssl_certificate_key /etc/letsencrypt/live/telamundo.com.br/privkey.pem; ssl_protocols TLSv1.2 TLSv1.3; location / { resolver 127.0.0.11 valid=10s ipv6=off; set $editor brazil-telamundo-editor:80; proxy_pass http://$editor; proxy_set_header Host $host; proxy_set_header X-Real-IP $remote_addr; proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for; proxy_set_header X-Forwarded-Proto $scheme; } }",
+    "referenceUrl": "https://github.com/viliusle/miniPaint",
+    "analyticsCode": "",
+    "enabledModules": []
+  },
+  "status": "deployed",
+  "site": {
+    "id": "4aec39e6-f0a2-571e-bd8a-59b2c539c2af",
+    "name": "TelaMundo · 独立图片编辑器",
+    "domain": "telamundo.com.br",
+    "language": "pt-BR",
+    "timezone": "America/Sao_Paulo",
+    "enabled": true,
+    "description": "Editor de imagens em português brasileiro com PSD/PSB, texto, máscaras, camadas e objetos inteligentes. Baseado no Patchy 1.45.",
+    "notes": "独立系统：Patchy 1.45 浏览器版。巴西葡语；原生 PSD/PSB、文字、蒙版和智能对象。独立容器 brazil-telamundo-editor；使用站群管理器的 Umami 绑定及自定义统计 JS。旧 miniPaint 镜像已保留，可独立回退。",
+    "referenceUrl": "https://github.com/SethRobinson/Patchy",
+    "demo": false,
+    "nginxConfig": "server { listen 80; server_name telamundo.com.br; location ^~ /.well-known/acme-challenge/ { root /var/www/certbot; try_files $uri =404; } location / { return 301 https://telamundo.com.br$request_uri; } }\nserver { listen 443 ssl; server_name telamundo.com.br; ssl_certificate /etc/letsencrypt/live/telamundo.com.br/fullchain.pem; ssl_certificate_key /etc/letsencrypt/live/telamundo.com.br/privkey.pem; ssl_protocols TLSv1.2 TLSv1.3; location / { resolver 127.0.0.11 valid=10s ipv6=off; set $editor brazil-telamundo-editor:80; proxy_pass http://$editor; proxy_set_header Host $host; proxy_set_header X-Real-IP $remote_addr; proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for; proxy_set_header X-Forwarded-Proto $scheme; } }",
+    "analyticsCode": "",
+    "enabledModules": []
+  },
+  "health": "healthy",
+  "containerImageId": "sha256:4bfe6beae31f04ea03907c44b4dd5e40f732cc7fe52adc9c7680c4a9bd43a7a3",
+  "sharedImagesAtVerification": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:02764255914b225d7d247f7cf4652ac20bcef810",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:ad7434e2b7f1a1be5f047488d85e97c055ecaa86",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:ebc263733b8c937589247c066d3f2d372ebb09c6"
+  }
+}
