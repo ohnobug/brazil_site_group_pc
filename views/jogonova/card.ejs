@@ -1,5 +1,7 @@
-<a class="game-card <%= typeof featuredCard !== 'undefined' && featuredCard ? 'game-card-featured' : '' %>" href="/jogo/<%= game.id %>" data-game-id="<%= game.id %>">
+<article class="game-tile <%= typeof featuredCard !== 'undefined' && featuredCard ? 'game-card-featured' : '' %>">
+<a class="game-card" href="<%= game.source %>" target="_blank" rel="noopener noreferrer" data-game-id="<%= game.id %>" aria-label="Jogar <%= game.title %> no Poki (abre em nova aba)">
  <img src="<%= game.image %>" alt="<%= game.title %>" width="360" height="360" loading="<%= typeof eager !== 'undefined' && eager ? 'eager' : 'lazy' %>" decoding="async">
- <% if(game.local){ %><span class="original-tag">PixelTela BR</span><% } %>
- <span class="card-label"><strong><%= game.title %></strong><span><%= game.local ? 'Jogar agora' : 'Conhecer o jogo' %></span></span>
+ <span class="card-label"><strong><%= game.title %></strong><span>Jogar no Poki</span></span>
 </a>
+<button class="card-favorite" type="button" data-favorite="<%= game.id %>" aria-pressed="false" aria-label="Adicionar <%= game.title %> aos favoritos">♡</button>
+</article>
