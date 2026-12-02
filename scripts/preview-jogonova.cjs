@@ -1,0 +1,2 @@
+const express=require('express');const {jogoNovaMiddleware}=require('../dist/src/jogonova');const path=require('node:path');
+const app=express();app.set('view engine','ejs');app.set('views',path.resolve('views'));app.use(express.static(path.resolve('public')));app.use(jogoNovaMiddleware({domain:()=> 'pixeltelabr.com',read:async()=>({site:{id:'preview',domain:'pixeltelabr.com',name:'PixelTela BR',language:'pt-BR',description:'Jogos online',umami:null},articles:[],categories:[],ads:[]})}));app.listen(3218,'127.0.0.1',()=>console.log('Local: http://127.0.0.1:3218'));

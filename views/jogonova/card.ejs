@@ -1,0 +1,5 @@
+<a class="game-card <%= typeof featuredCard !== 'undefined' && featuredCard ? 'game-card-featured' : '' %>" href="/jogo/<%= game.id %>" data-game-id="<%= game.id %>">
+ <img src="<%= game.image %>" alt="<%= game.title %>" width="360" height="360" loading="<%= typeof eager !== 'undefined' && eager ? 'eager' : 'lazy' %>" decoding="async">
+ <% if(game.local){ %><span class="original-tag">PixelTela BR</span><% } %>
+ <span class="card-label"><strong><%= game.title %></strong><span><%= game.local ? 'Jogar agora' : 'Conhecer o jogo' %></span></span>
+</a>

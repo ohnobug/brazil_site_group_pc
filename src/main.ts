@@ -14,6 +14,7 @@ import { searchPolicy } from './seo';
 import { exploraGifsMiddleware } from './explora-gifs';
 import { serialReadingMiddleware } from './serial-reading';
 import { cineJogoraMiddleware } from './cinejogora.com';
+import { jogoNovaMiddleware } from './jogonova';
 
 export async function createApp() {
   const app = await NestFactory.create<NestExpressApplication>(AppModule, { logger: ['error', 'warn'] });
@@ -29,6 +30,7 @@ export async function createApp() {
   });
   app.use(searchPolicy);
   app.use(cineJogoraMiddleware(app.get(ContentService)));
+  app.use(jogoNovaMiddleware(app.get(ContentService)));
   app.use(serialReadingMiddleware(app.get(ContentService)));
   app.use(exploraGifsMiddleware(app.get(ContentService)));
   registerJogosRadar(app);
