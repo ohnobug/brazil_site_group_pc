@@ -2,7 +2,7 @@ import type {Request,Response,NextFunction} from 'express';
 import {NotFoundException,ServiceUnavailableException} from '@nestjs/common';
 import {ContentService} from '../content.service';
 import type {PublicContent,PublicAd} from '../../shared/types/content';
-import {homeSections,homeHero} from './home-sections';
+import {homeSections} from './home-sections';
 export interface ScreenWork {id:string;slug:string;title:string;originalTitle:string;kind:string;summary:string;posterUrl:string;backdropUrl:string;year:number|null;durationSeconds:number;director:string;cast:string[];genres:string[];country:string;audio:string;sourceUrl:string;license:string;featured:boolean;sortOrder?:number;episodeCount:number;updatedAt:string}
 export interface ScreenEpisode {id:string;title:string;season:number;number:number;url?:string;subtitles?:{label:string;language:string;url:string}[]}
 interface Catalog {items:ScreenWork[];total:number;page:number;pageSize:number;genres:string[];years:number[]}
@@ -17,6 +17,20 @@ function youtube(value:string){try{const u=new URL(value);let id='';if(['youtube
 function ads(data:PublicContent,placement:string){return (data.ads||[]).filter(row=>row.placement===placement).map((row:PublicAd)=>row.kind==='code'?`<aside class="cine-ad" aria-label="Publicidade">${row.code}</aside>`:safeMediaUrl(row.imageUrl)?`<aside class="cine-ad" aria-label="Publicidade">${/^https:\/\//.test(row.linkUrl)?`<a href="${escape(row.linkUrl)}" rel="sponsored noopener" target="_blank">`:''}<img src="${escape(row.imageUrl)}" alt="${escape(row.name)}" loading="lazy">${/^https:\/\//.test(row.linkUrl)?'</a>':''}</aside>`:'').join('');}
 export function cineJogoraMiddleware(content:ContentService){
  async function get<T>(path:string,params:Record<string,string>={}):Promise<T>{try{const url=new URL('/v1/public/media'+path,process.env.API_BASE||process.env.NUXT_API_BASE||'http://127.0.0.1:18081');url.search=new URLSearchParams({domain,...params}).toString();const response=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(12000)});if(response.status===404)throw new NotFoundException();if(!response.ok)throw new Error();return await response.json() as T;}catch(error){if(error instanceof NotFoundException)throw error;throw new ServiceUnavailableException();}}
+ async function configuredHero():Promise<(Detail&{adId:string})|null>{
+  try{
+   const url=new URL('/v1/public/advertisements',process.env.API_BASE||process.env.NUXT_API_BASE||'http://127.0.0.1:18081');url.search=new URLSearchParams({domain,placement:'home_hero'}).toString();
+   const response=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(6000)});if(!response.ok)return null;
+   const value=await response.json() as {items:PublicAd[]};
+   for(const ad of value.items){
+    if(ad.placement!=='home_hero'||ad.kind!=='image'||!safeMediaUrl(ad.imageUrl))continue;
+    let slug='';try{const target=new URL(ad.linkUrl);if(target.hostname!==domain||target.username||target.password)continue;slug=target.pathname.match(/^\/obra\/([a-z0-9]+(?:-[a-z0-9]+)*)$/)?.[1]||'';}catch{continue;}
+    if(!slug)continue;
+    try{const detail=await get<Detail>('/'+encodeURIComponent(slug));return {...detail,work:{...detail.work,backdropUrl:ad.imageUrl},adId:ad.id};}catch(error){if(error instanceof NotFoundException)continue;throw error;}
+   }
+  }catch{}
+  return null;
+ }
  return async(req:Request,res:Response,next:NextFunction)=>{
   try{if(content.domain(req.headers.host||'')!==domain)return next();}catch{return next();}
   if(['/healthz','/api/content'].includes(req.path))return next();
@@ -35,15 +49,14 @@ export function cineJogoraMiddleware(content:ContentService){
    if(req.path==='/robots.txt')return res.type('text/plain').send('User-agent: *\nAllow: /\nSitemap: https://'+domain+'/sitemap.xml\n');
    if(req.path==='/sitemap.xml'){let all:ScreenWork[]=[];for(let p=1;p<=100;p++){const catalog=await get<Catalog>('',{page:String(p),limit:'100'});all.push(...catalog.items);if(p*100>=catalog.total)break;}const urls=['/','/catalogo','/filmes','/series','/animacoes','/variedades','/sobre','/privacidade',...all.map(row=>'/obra/'+row.slug)];return res.type('application/xml').send('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+urls.map(path=>'<url><loc>https://'+domain+xml(path)+'</loc></url>').join('')+'</urlset>');}
    if(req.path==='/'){
-    const first=await get<Catalog>('',{limit:'100'});
+    const [first,detail]=await Promise.all([get<Catalog>('',{limit:'100'}),configuredHero()]);
     const pages=await Promise.all([
      ...Array.from({length:Math.max(0,Math.min(3,Math.ceil(first.total/100))-1)},(_,index)=>get<Catalog>('',{limit:'100',page:String(index+2)})),
      get<Catalog>('',{limit:'100',sort:'latest'}),
     ]);
     const catalog={...first,items:[...new Map([first,...pages].flatMap(page=>page.items).map(item=>[item.id,item])).values()]};
-    const hero=homeHero(catalog.items);
-    const detail=hero?await get<Detail>('/'+encodeURIComponent(hero.slug)):null;
-    return render('home',{catalog,hero,heroPlay:hero&&detail?.episodes[0]?'/assistir/'+hero.slug+'/'+detail.episodes[0].id:'',rows:homeSections(catalog.items)});
+    const hero=detail?.work;
+    return render('home',{catalog,hero,heroAdId:detail?.adId||'',heroPlay:hero&&detail?.episodes[0]?'/assistir/'+hero.slug+'/'+detail.episodes[0].id:'',rows:homeSections(catalog.items)});
    }
    if(req.path==='/inicio/mais'){
     const catalog=await get<Catalog>('',{page:String(page),limit:'24',sort:'latest'});

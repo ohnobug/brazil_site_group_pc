@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {createRequire} from 'node:module';
-const require=createRequire(import.meta.url),{homeSections,homeHero,isAmerican}=require('../dist/src/cinejogora.com/home-sections.js');
+const require=createRequire(import.meta.url),{homeSections,isAmerican}=require('../dist/src/cinejogora.com/home-sections.js');
 const film=(id,genres=[],updatedAt='2026-01-01')=>({id,slug:id,title:id,kind:'movie',genres,updatedAt});
 
 test('homepage spreads recommendations and recent additions across different films without duplicates within a section',()=>{
@@ -41,15 +41,6 @@ test('American productions and co-productions are prioritized without treating o
  const rows=homeSections([korean,documentary,american]);
  assert.equal(rows[0].id,'cinema-americano');
  assert.ok(rows[0].items.every(isAmerican));
- assert.equal(homeHero([korean,documentary,american]).id,'us-film');
- assert.equal(homeHero([]),undefined);
  for(const country of ['Estados Unidos','United States','EUA','U.S.A.','USA / Reino Unido'])assert.ok(isAmerican({...american,country}));
  for(const country of ['Austrália','Estados Unidos Mexicanos','Reino Unido',''])assert.equal(isAmerican({...american,country}),false);
-});
-
-test('an editor-selected American landscape stays in the hero instead of enlarging a newer portrait poster',()=>{
- const landscape={...film('landscape',['Ação'],'2026-10-01'),country:'Estados Unidos',featured:true,sortOrder:5,backdropUrl:'/images/landscape.jpg'};
- const posterOnly={...film('new-poster',['Ação'],'2026-12-02'),country:'Estados Unidos',featured:true,sortOrder:0,backdropUrl:''};
- assert.equal(homeHero([posterOnly,landscape]).id,'landscape');
- assert.ok(homeSections([posterOnly,landscape]).find(row=>row.id==='recentes').items.some(work=>work.id==='new-poster'));
 });

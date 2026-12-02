@@ -1,7 +1,7 @@
 <%-include('head')%>
 <main id="conteudo" class="home-main">
   <%if(hero){%>
-  <section class="hero <%=hero.backdropUrl?'hero-with-backdrop':''%>">
+  <section class="hero <%=hero.backdropUrl?'hero-with-backdrop':''%>" data-ad-id="<%=heroAdId%>">
     <%if(safeMediaUrl(hero.backdropUrl||hero.posterUrl)){%><img class="hero-image" src="<%=hero.backdropUrl||hero.posterUrl%>" alt="Cena de <%=hero.title%>" fetchpriority="high"><%}%>
     <div class="hero-shade"></div>
     <div class="hero-content wrap">
@@ -16,8 +16,10 @@
     </div>
     <div class="hero-selection wrap"><span>EM DESTAQUE</span><%for(const item of (rows[0]?.id==='cinema-americano'?rows[0].items:catalog.items.filter(row=>row.featured)).slice(0,4)){%><a href="/obra/<%=item.slug%>"><%=item.title%></a><%}%></div>
   </section>
-  <%}else{%>
+  <%}else if(!catalog.items.length){%>
   <section class="wrap intro"><h1>Sua próxima história começa aqui.</h1><p>Novos filmes e séries estão a caminho.</p></section>
+  <%}else{%>
+  <h1 class="sr-only">Filmes e séries para descobrir</h1>
   <%}%>
   <div class="wrap home-library">
     <%-ads('home_top')%>
