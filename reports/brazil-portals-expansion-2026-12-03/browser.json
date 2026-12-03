@@ -1,0 +1,66 @@
+{
+  "environment": "Local SSR fixture, exact production templates; real Chromium via Edge; no production E2E",
+  "results": [
+    {
+      "kind": "catalog",
+      "width": 375,
+      "scrollWidth": 375,
+      "broken": [],
+      "cards": 24
+    },
+    {
+      "kind": "catalog",
+      "width": 768,
+      "scrollWidth": 768,
+      "broken": [],
+      "cards": 24
+    },
+    {
+      "kind": "catalog",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "broken": [],
+      "cards": 24
+    },
+    {
+      "kind": "catalog",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "broken": [],
+      "cards": 24
+    },
+    {
+      "kind": "gallery",
+      "width": 375,
+      "scrollWidth": 375,
+      "broken": [],
+      "cards": 24
+    },
+    {
+      "kind": "gallery",
+      "width": 768,
+      "scrollWidth": 768,
+      "broken": [],
+      "cards": 24
+    },
+    {
+      "kind": "gallery",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "broken": [],
+      "cards": 24
+    },
+    {
+      "kind": "gallery",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "broken": [],
+      "cards": 24
+    }
+  ],
+  "favoritesPersistence": true,
+  "clearSaved": true,
+  "emptySearch": true,
+  "detailNavigation": true,
+  "consoleErrors": []
+}

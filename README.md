@@ -1,6 +1,6 @@
 # Brazil Site Group PC
 
-新增巴西葡语双站：`jogopixelbr.com.br`（JogoPixel BR，参考 SlotCatalog 的游戏目录）与 `telaflixbrasil.com.br`（TelaFlix Brasil，参考 Behance 的创意作品画廊）。两站各有 8 个带出处的初始条目、SSR 搜索/分类/详情、浏览器本地收藏、后台文章/广告/独立 Umami 与独立 SEO。中间件为 `src/brazil-portals.ts`；模板和资源分别放在域名同名目录；共享部分在 `views/portal-shared` 与 `public/portals`。验证和恢复记录见 `reports/brazil-portals-2026-12-03`。
+巴西葡语双站：`jogopixelbr.com.br`（JogoPixel BR，参考 SlotCatalog 的游戏目录，31 项）与 `telaflixbrasil.com.br`（TelaFlix Brasil，参考 Behance 的创意作品画廊，33 项）。两站有 SSR 搜索/分类/分页/详情、浏览器本地收藏、后台文章/广告/独立 Umami 与独立 SEO。游戏二级页展示采集的结构与资源标签；作品二级页展示各自的视觉解读、署名和原作图片（新增 31 张详情图）。中间件为 `src/brazil-portals.ts`，采集快照为 `src/generated/portal-*.json`；模板和资源分别放在域名同名目录；共享部分在 `views/portal-shared` 与 `public/portals`。初版和扩充验证分别见 `reports/brazil-portals-2026-12-03`、`reports/brazil-portals-expansion-2026-12-03`。
 
 NestJS 11 + Express + EJS 服务端渲染的站群前台。页面直接返回完整 HTML，没有 Vue/React/SPA 或客户端 hydration。所有站点共用一个容器，通过网关保留的 `Host` 读取对应站点；未知或停用站点返回 404。
 

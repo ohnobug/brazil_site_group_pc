@@ -1,8 +1,15 @@
 import type {Request,Response,NextFunction} from 'express';
 import type {ContentService} from './content.service';
 import {robotsTxt} from './seo';
+import expansion from './generated/portal-expansion.json';
+import detailFacts from './generated/portal-detail-facts.json';
+import projectStories from './generated/portal-project-details.json';
+import detailMedia from './generated/portal-detail-media.json';
 
-export interface PortalEntry {id:string;title:string;credit:string;category:string;summary:string;source:string;rtp?:number;palette?:string[];}
+export interface PortalEntry {id:string;title:string;credit:string;category:string;summary:string;source:string;rtp?:number;palette?:string[];hasImage?:boolean;release?:string;variance?:string;lines?:number;maxWin?:number;}
+interface GameDetail {id:string;source:string;collected:string;features:string[];themes:string[];layout?:string;minBet?:number;maxBet?:number;hitFrequency?:number;type?:string;publisher?:string;}
+interface ProjectStory {overview:string;reading:string;highlights:string[];tools?:string[];contributors?:string[];published?:string;}
+interface DetailImage {projectId:string;image:string;source:string;width:number;height:number;}
 export const portalSites={
  'jogopixelbr.com.br':{brand:'JogoPixel BR',kind:'catalog',description:'Slots com a energia do Brasil. Explore jogos, temas e provedores em um catálogo editorial em português brasileiro.'},
  'telaflixbrasil.com.br':{brand:'TelaFlix Brasil',kind:'gallery',description:'Inspiração para criar. Uma seleção de identidade visual, interfaces e direção de arte para jogos, com um olhar brasileiro.'}
@@ -27,8 +34,17 @@ export const designEntries:PortalEntry[]=[
  {id:'pokerhouse',title:'PokerHouse — produto em foco',credit:'Créditos no projeto original',category:'interface',summary:'Verde intenso sobre preto, objetos 3D e hierarquia de navegação. O projeto reúne categorias de produto em uma interface visualmente consistente.',source:'https://www.behance.net/gallery/243228045/PokerHouse-Poker-Room-Online-Casino-Betting',palette:['#151b19','#53c958','#d4e6da']},
  {id:'piratechest',title:'PirateChest — direção de arte',credit:'Créditos no projeto original',category:'direcao-de-arte',summary:'Um universo de piratas apresentado com personagens, baús e luz dramática. A ambientação sustenta a identidade do projeto do primeiro contato às telas de conteúdo.',source:'https://www.behance.net/gallery/128715173/PirateChest-Casino-Landing-Page',palette:['#231616','#f6c449','#ea389d']}
 ];
-const catalogs=[{id:'carnaval',label:'Carnaval'},{id:'praia',label:'Praia e Rio'},{id:'brasil',label:'Cultura brasileira'},{id:'palco',label:'Palco e espetáculo'}];
+const catalogs=[{id:'carnaval',label:'Carnaval'},{id:'praia',label:'Praia e Rio'},{id:'brasil',label:'Cultura brasileira'},{id:'palco',label:'Palco e espetáculo'},{id:'futebol',label:'Futebol'},{id:'outros',label:'Outros jogos'}];
 const designs=[{id:'identidade',label:'Identidade visual'},{id:'interface',label:'UI/UX'},{id:'direcao-de-arte',label:'Direção de arte'},{id:'mobile',label:'Mobile'}];
+// Source facts stay in a dated, reviewable snapshot; do not request reference sites at runtime.
+for(const row of expansion.slots as PortalEntry[]){const existing=slotEntries.find(g=>g.id===row.id);if(existing)Object.assign(existing,row);else slotEntries.push(row);}
+designEntries.push(...expansion.design as PortalEntry[]);
+Object.assign(slotEntries.find(g=>g.id==='rio-carnival')!,{lines:50});
+Object.assign(slotEntries.find(g=>g.id==='cash-a-cabana')!,{release:'2023-01-05'});
+Object.assign(slotEntries.find(g=>g.id==='brazil-carnival')!,{rtp:95,lines:25});
+Object.assign(slotEntries.find(g=>g.id==='jeitinho-brasileiro')!,{rtp:95.5,lines:25,maxWin:10500,release:'2024-01-08',variance:'Média',source:'https://slotcatalog.com/en/slots/Jeitinho-Brasileiro'});
+Object.assign(designEntries.find(g=>g.id==='bozo-br')!,{credit:'Mylena M Queiroz / Mônica Carvalho'});
+slotEntries.sort((a,b)=>Number(a.hasImage===false)-Number(b.hasImage===false));
 const normalize=(v:string)=>v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('pt-BR');
 const xml=(v:string)=>v.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 export function brazilPortalsMiddleware(content:ContentService){
@@ -49,13 +65,14 @@ export function brazilPortalsMiddleware(content:ContentService){
    };
    if(path==='/robots.txt')return res.type('text/plain').send(robotsTxt(host));
    if(path==='/sitemap.xml'){
-    const routes=['/',...categories.map(c=>'/categoria/'+c.id),...entries.map(g=>prefix+g.id),...Object.keys(info),'/noticias',...data.articles.map(a=>'/noticia/'+a.slug)];
+    const paged=(p:string,count:number)=>Array.from({length:Math.max(1,Math.ceil(count/24))},(_,i)=>p+(i?'?pagina='+(i+1):''));
+    const routes=[...paged('/',entries.length),...categories.flatMap(c=>paged('/categoria/'+c.id,entries.filter(g=>g.category===c.id).length)),...entries.map(g=>prefix+g.id),...Object.keys(info),'/noticias',...data.articles.map(a=>'/noticia/'+a.slug)];
     return res.type('application/xml').send('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+routes.map(p=>'<url><loc>'+xml(base+p)+'</loc></url>').join('')+'</urlset>');
    }
    const query=(key:string)=>typeof req.query[key]==='string'?(req.query[key] as string).trim().slice(0,100):'';
    const q=query('q'),provider=query('provedor'),sort=query('ordem'),theme=query('tema');
    const category=categories.find(c=>path==='/categoria/'+c.id),entry=entries.find(g=>path===prefix+g.id);
-   let mode='list',heading=gallery?'Ideias que merecem um olhar.':'Slots com a energia do Brasil.',paragraphs:string[]=[],noindex=Object.keys(req.query).length>0;
+   let mode='list',heading=gallery?'Ideias que merecem um olhar.':'Slots com a energia do Brasil.',paragraphs:string[]=[],noindex=Object.keys(req.query).some(k=>k!=='pagina');
    let items=entries.filter(g=>(!q||normalize(g.title+' '+g.credit+' '+g.summary).includes(normalize(q)))&&(!provider||g.credit===provider)&&(!(category?.id||theme)||g.category===(category?.id||theme)));
    if(sort==='az')items=[...items].sort((a,b)=>a.title.localeCompare(b.title,'pt-BR'));
    if(sort==='rtp'&&!gallery)items=[...items].sort((a,b)=>(b.rtp||0)-(a.rtp||0));
@@ -69,8 +86,19 @@ export function brazilPortalsMiddleware(content:ContentService){
    const article=data.articles.find(a=>path==='/noticia/'+a.slug);
    if(article){mode='article';heading=article.title;}
    else if(!entry&&!category&&!info[path]&&!['/','/buscar','/salvos','/noticias',...(!gallery?['/provedores']:[])].includes(path)){mode='error';heading='Página não encontrada';res.status(404);noindex=true;}
+   const total=items.length,pageSize=24,pageCount=Math.max(1,Math.ceil(total/pageSize));
+   const pageValue=query('pagina'),pageNo=pageValue&&/^[1-9]\d{0,3}$/.test(pageValue)?Number(pageValue):1;
+   const pageUrl=(page:number)=>{const params=new URLSearchParams();for(const key of ['q','tema','provedor','ordem']){const value=query(key);if(value)params.set(key,value);}if(page>1)params.set('pagina',String(page));return path+(params.size?'?'+params:'');};
+   if(mode==='list'){
+    if((pageValue&&!/^[1-9]\d{0,3}$/.test(pageValue))||pageNo>pageCount){mode='error';heading='Página não encontrada';res.status(404);noindex=true;}
+    else items=items.slice((pageNo-1)*pageSize,pageNo*pageSize);
+   }
    const description=entry?.summary||article?.summary||site.description;
-   return res.render(host+'/page',{data,site,gallery,host,base,prefix,path,mode,heading,description,title:heading+' | '+site.brand,canonical:base+path,noindex,q,provider,sort,theme,category,entry,entries,items,categories,paragraphs,article,providers:[...new Set(entries.map(g=>g.credit))],image:(id:string)=>'/'+host+'/images/'+id+'.webp',categoryLabel:(id:string)=>categories.find(c=>c.id===id)?.label||id});
+   const facts=(detailFacts as GameDetail[]).find(f=>f.id===entry?.id);
+   const story=entry&&gallery?(projectStories as Record<string,ProjectStory>)[entry.id]:undefined;
+   const pictures=(detailMedia as DetailImage[]).filter(m=>m.projectId===entry?.id);
+   const related=entries.filter(g=>g.id!==entry?.id).map((g,index)=>({g,index,score:(entry?.credit!=='Créditos no projeto original'&&g.credit===entry?.credit?2:0)+(g.category===entry?.category?1:0)})).sort((a,b)=>b.score-a.score||a.index-b.index).slice(0,6).map(row=>row.g);
+   return res.render(host+'/page',{data,site,gallery,host,base,prefix,path,mode,heading,description,title:heading+' | '+site.brand,canonical:base+path+(mode==='list'&&pageNo>1?'?pagina='+pageNo:''),noindex,q,provider,sort,theme,category,entry,entries,items,total,pageNo,pageSize,pageCount,pageUrl,categories,paragraphs,article,facts,story,pictures,related,providers:[...new Set(entries.map(g=>g.credit))],image:(id:string)=>'/'+host+'/images/'+id+'.webp',categoryLabel:(id:string)=>categories.find(c=>c.id===id)?.label||id});
   }catch(error){const status=(error as {getStatus?:()=>number}).getStatus?.()||503;return res.status(status).type('html').send('<!doctype html><html lang="pt-BR"><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex"><title>'+site.brand+'</title><h1>Voltamos em instantes</h1><p>Não foi possível carregar o conteúdo. Tente novamente mais tarde.</p></html>');}
  };
 }

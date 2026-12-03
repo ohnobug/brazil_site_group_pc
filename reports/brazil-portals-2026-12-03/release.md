@@ -5,10 +5,12 @@
 在本任务隔离工作区、最新源码上仅撤销双站功能的命令：
 
 ```powershell
-git -C C:/Users/22815/.codex/worktrees/brazil-three-portals/photo-editor revert 0f7472088d9f7c4c9277c5e20efa3570c27a4243
+git -C C:/Users/22815/.codex/worktrees/brazil-three-portals/photo-editor revert --no-commit 0f7472088d9f7c4c9277c5e20efa3570c27a4243
+git -C C:/Users/22815/.codex/worktrees/brazil-three-portals/photo-editor restore --source=HEAD --staged --worktree -- public/jogopixelbr.com.br/images public/telaflixbrasil.com.br/images public/jogopixelbr.com.br/sources.json public/telaflixbrasil.com.br/sources.json
+git -C C:/Users/22815/.codex/worktrees/brazil-three-portals/photo-editor commit -m "revert: remove dual portal code while retaining collected images"
 ```
 
-如后续其他任务也修改了共享入口，在解决 `src/main.ts` 冲突时保留其他任务的注册，仅移除 `brazilPortalsMiddleware`。正常检查、构建并只推广 PC。此命令撤销本次新增的源码和打包静态资源，不删除 MySQL 文章、上传图片、站点登记、广告、统计或采集记录；历史图片仍保留于 Git 与基线。运营数据不回滚。
+如后续其他任务也修改了共享入口，在解决 `src/main.ts` 冲突时保留其他任务的注册，仅移除 `brazilPortalsMiddleware`。正常检查、构建并只推广 PC。上面的精确流程先撤销代码，再保留当前 HEAD 的图片目录和来源清单，不删除 MySQL 文章、运营图片、站点登记、广告、统计或采集记录。运营数据不回滚。
 
 若仅需立即下线，在后台分别停用 `jogopixelbr.com.br` 和 `telaflixbrasil.com.br`，保留数据。不要整体恢复旧 PC 镜像，除非已确认后续没有其他站点的新发布；优先在最新版本上使用上述单提交回退。
 
