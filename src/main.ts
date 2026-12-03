@@ -16,6 +16,7 @@ import { serialReadingMiddleware } from './serial-reading';
 import { cineJogoraMiddleware } from './cinejogora.com';
 import { jogoNovaMiddleware } from './jogonova';
 import { cineTelaVivaMiddleware } from './cinetelaviva';
+import { brazilPortalsMiddleware } from './brazil-portals';
 
 export async function createApp() {
   const app = await NestFactory.create<NestExpressApplication>(AppModule, { logger: ['error', 'warn'] });
@@ -30,6 +31,7 @@ export async function createApp() {
     next();
   });
   app.use(searchPolicy);
+  app.use(brazilPortalsMiddleware(app.get(ContentService)));
   app.use(cineTelaVivaMiddleware(app.get(ContentService)));
   app.use(cineJogoraMiddleware(app.get(ContentService)));
   app.use(jogoNovaMiddleware(app.get(ContentService)));

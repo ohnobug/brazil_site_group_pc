@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "baselineCommit": "7112652ee418fadaf7d71a400b055eeda563eed6",
+  "baselineTag": "baseline/brazil-three-portals/20261203",
+  "tagPushedBeforeEdits": true,
+  "sourceBase": "0d2c552",
+  "scope": ["jogopixelbr.com.br", "telaflixbrasil.com.br"],
+  "deferred": "Gambl reference site; user requested only two sites",
+  "productionImagesAtStart": {
+    "api": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:58c3814579a28608a31fed8a7be8528fca315db7",
+    "admin": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:431dd81d3bfb4a2318f31d4372c8e1a56ccbda11",
+    "pc": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:95e8ddf0b12d7277ca84968cbbb2c7cf451d9452"
+  },
+  "registration": {
+    "uatCountBefore": 12,
+    "uatCountAfter": 14,
+    "productionCountBefore": 13,
+    "productionCountAfter": 15,
+    "otherSiteRecordsUnchanged": true,
+    "initiallyEnabled": false,
+    "sites": [
+      {"domain":"jogopixelbr.com.br","id":"bb1472d9-8ba5-5663-b6ba-5d5fa07ea35f"},
+      {"domain":"telaflixbrasil.com.br","id":"b39f512f-4fdc-5d06-81f9-a8481e1e9bf7"}
+    ]
+  }
+}
