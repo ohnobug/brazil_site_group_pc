@@ -1,0 +1,20 @@
+[
+  {
+    "changed": [
+      "jogopixelbr.com.br",
+      "telaflixbrasil.com.br"
+    ],
+    "enabled": [
+      "jogopixelbr.com.br",
+      "telaflixbrasil.com.br"
+    ],
+    "otherSitesPreserved": true
+  },
+  {
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:702910f933d3233181fd05fb9bfe2f185a4d6283",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:08de014d49100e960524e4e56a87bddd9cf6f2d8",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:0f7472088d9f7c4c9277c5e20efa3570c27a4243"
+    }
+  }
+]
