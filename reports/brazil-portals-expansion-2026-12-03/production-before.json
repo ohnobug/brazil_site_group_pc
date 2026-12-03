@@ -1,0 +1,209 @@
+{
+  "images": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:702910f933d3233181fd05fb9bfe2f185a4d6283",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:08de014d49100e960524e4e56a87bddd9cf6f2d8",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:0f7472088d9f7c4c9277c5e20efa3570c27a4243"
+  },
+  "origin": [
+    {
+      "domain": "exploraslots.com",
+      "path": "/",
+      "status": 200,
+      "bytes": 19755,
+      "sha256": "dbe93fc0b20a31e3861f33255b326610d924d54ebb80c08727df14ab32a976c1"
+    },
+    {
+      "domain": "centraldogiro.com",
+      "path": "/",
+      "status": 200,
+      "bytes": 65212,
+      "sha256": "7beb386782d09e95f72ccae9afaf7885776e53fae679eefb2e3addddd98c0335"
+    },
+    {
+      "domain": "jogosradar.com",
+      "path": "/",
+      "status": 200,
+      "bytes": 176148,
+      "sha256": "06cb0e81f10e5eb89d7a9a27475a1e353a71c3bae8af81d2ca11b99fec1bde24"
+    },
+    {
+      "domain": "brasilgiro.com",
+      "path": "/",
+      "status": 200,
+      "bytes": 40799,
+      "sha256": "aef47e289c0024ad612c1a0b9fceb3250df2b3c8238af216ddd5e74b583f6a4d"
+    },
+    {
+      "domain": "faroldoslots.com.br",
+      "path": "/",
+      "status": 200,
+      "bytes": 128805,
+      "sha256": "d8f40bc1226e1696022a29eb4c32f34d8d6ff10e158c15ede96ef994c3d3d12a"
+    },
+    {
+      "domain": "rotadosjogos.com.br",
+      "path": "/",
+      "status": 200,
+      "bytes": 227348,
+      "sha256": "cb940a4f4476a937de58b81c65035d1edfd6305015a3fcb8efa377d14ad474b0"
+    },
+    {
+      "domain": "universogiro.com.br",
+      "path": "/",
+      "status": 200,
+      "bytes": 38957,
+      "sha256": "16dbda09e5a53f861ead9b12efb1431ca1e10487647fbf8748c5b56c6ce321c4"
+    },
+    {
+      "domain": "mapadosslots.com.br",
+      "path": "/",
+      "status": 200,
+      "bytes": 378494,
+      "sha256": "99f3ffa7e290f3e23f58dca0e1d8edf66203b61edcc3b7bf54316b4fa1bfbbe2"
+    },
+    {
+      "domain": "cinejogora.com",
+      "path": "/",
+      "status": 200,
+      "bytes": 121142,
+      "sha256": "9e1ad03a6a5b08a0f423e4c4e8ffec7cb0b36e0beacba223c495dd9ef47a6151"
+    },
+    {
+      "domain": "pixeltelabr.com",
+      "path": "/",
+      "status": 200,
+      "bytes": 53998,
+      "sha256": "c637be15d33042355fcec2ef46b9603ff30352c57632d156ce681fb248e69dd1"
+    },
+    {
+      "domain": "cinetelaviva.com.br",
+      "path": "/",
+      "status": 200,
+      "bytes": 15892,
+      "sha256": "c444e3b804429536f0df7241ac22000b92f0e55291f862c03945e070695a12cc"
+    },
+    {
+      "domain": "telamundo.com.br",
+      "path": "/",
+      "status": 200,
+      "bytes": 20819,
+      "sha256": "914235b62573c310dd2786eb743a4c86ad439258d58a97d24f1f6dd0075b3fa0"
+    },
+    {
+      "domain": "jogonova.com.br",
+      "path": "/",
+      "status": 200,
+      "bytes": 18835,
+      "sha256": "a44ccd34f8a981529904038c6c792fa7f3908a1a30b5f044784a31a1dc348453"
+    },
+    {
+      "domain": "jogopixelbr.com.br",
+      "path": "/",
+      "status": 200,
+      "bytes": 14853,
+      "sha256": "70319076150b9f7e8df3f250c6a3bdd079980fb087e5e635709e27ee3812d802"
+    },
+    {
+      "domain": "telaflixbrasil.com.br",
+      "path": "/",
+      "status": 200,
+      "bytes": 13672,
+      "sha256": "44e6be14486f3fc347bb2168f0e34085bd689c0ab28261fd2252cbf119179095"
+    },
+    {
+      "domain": "admin.brasilgiro.com",
+      "path": "/brazil-admin/",
+      "status": 200,
+      "bytes": 532,
+      "sha256": "e1726df2bfe95877c082d18e6afef9ced0a47cc2db7f0219d7ff935a1d7568b1"
+    },
+    {
+      "domain": "admin.brasilgiro.com",
+      "path": "/api/healthz",
+      "status": 200,
+      "bytes": 15,
+      "sha256": "a29ee2b15c494311c52521766e44af56a3ad2248e7a8ab465e5206463c13d288"
+    },
+    {
+      "domain": "stats.brasilgiro.com",
+      "path": "/api/heartbeat",
+      "status": 200,
+      "bytes": 11,
+      "sha256": "4062edaf750fb8074e7e83e0c9028c94e32468a8b6f1614774328ef045150f93"
+    }
+  ],
+  "public": [
+    {
+      "domain": "exploraslots.com",
+      "status": 200,
+      "bytes": 19755
+    },
+    {
+      "domain": "centraldogiro.com",
+      "status": 200,
+      "bytes": 65212
+    },
+    {
+      "domain": "jogosradar.com",
+      "status": 200,
+      "bytes": 176148
+    },
+    {
+      "domain": "brasilgiro.com",
+      "status": 200,
+      "bytes": 40799
+    },
+    {
+      "domain": "faroldoslots.com.br",
+      "status": 200,
+      "bytes": 128805
+    },
+    {
+      "domain": "rotadosjogos.com.br",
+      "status": 200,
+      "bytes": 227348
+    },
+    {
+      "domain": "universogiro.com.br",
+      "status": 200,
+      "bytes": 38957
+    },
+    {
+      "domain": "mapadosslots.com.br",
+      "status": 200,
+      "bytes": 378494
+    },
+    {
+      "domain": "cinejogora.com",
+      "status": 200,
+      "bytes": 121142
+    },
+    {
+      "domain": "pixeltelabr.com",
+      "status": 200,
+      "bytes": 53998
+    },
+    {
+      "domain": "cinetelaviva.com.br",
+      "status": 403
+    },
+    {
+      "domain": "telamundo.com.br",
+      "status": 200,
+      "bytes": 20819
+    },
+    {
+      "domain": "jogonova.com.br",
+      "status": 403
+    },
+    {
+      "domain": "jogopixelbr.com.br",
+      "status": 403
+    },
+    {
+      "domain": "telaflixbrasil.com.br",
+      "status": 403
+    }
+  ],
+  "enabledSites": 15
+}

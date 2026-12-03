@@ -1,0 +1,109 @@
+{
+  "time": "2026-12-03T08:34:23.484521+00:00",
+  "method": "Scoped PC release under promotion lock, strict SNI TLS origin regression checks; prior unrelated public Cloudflare 403 preserved",
+  "ci": "PC #50 SUCCESS; exact image and expanded routes verified in UAT before promotion",
+  "previous": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:702910f933d3233181fd05fb9bfe2f185a4d6283",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:08de014d49100e960524e4e56a87bddd9cf6f2d8",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:0f7472088d9f7c4c9277c5e20efa3570c27a4243"
+  },
+  "images": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:702910f933d3233181fd05fb9bfe2f185a4d6283",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:08de014d49100e960524e4e56a87bddd9cf6f2d8",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:1cf3576d8e40aad841244830c2bf79f201e0e0f2"
+  },
+  "backup": "20261203T073952894927Z.sql.gz",
+  "existingSites": [
+    {
+      "domain": "exploraslots.com",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "domain": "centraldogiro.com",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "domain": "jogosradar.com",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "domain": "brasilgiro.com",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "domain": "faroldoslots.com.br",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "domain": "rotadosjogos.com.br",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "domain": "universogiro.com.br",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "domain": "mapadosslots.com.br",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "domain": "cinejogora.com",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "domain": "pixeltelabr.com",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "domain": "cinetelaviva.com.br",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "domain": "telamundo.com.br",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "domain": "jogonova.com.br",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "domain": "jogopixelbr.com.br",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "domain": "telaflixbrasil.com.br",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "domain": "admin.brasilgiro.com",
+      "path": "/brazil-admin/",
+      "status": 200
+    },
+    {
+      "domain": "admin.brasilgiro.com",
+      "path": "/api/healthz",
+      "status": 200
+    },
+    {
+      "domain": "stats.brasilgiro.com",
+      "path": "/api/heartbeat",
+      "status": 200
+    }
+  ],
+  "releaseRecord": "/opt/brazil-site-group/releases/brazil-portals-expansion-20261203T083423Z.json"
+}
