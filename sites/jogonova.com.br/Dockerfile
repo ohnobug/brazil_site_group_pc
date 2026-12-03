@@ -1,6 +1,6 @@
 FROM node:22-alpine AS build
 WORKDIR /site
-COPY build.mjs site.css site.js logo.svg ./
+COPY build.mjs site.css site.js statistics.js logo.svg ./
 COPY data/ ./data/
 RUN node build.mjs
 FROM nginx:1.28-alpine
