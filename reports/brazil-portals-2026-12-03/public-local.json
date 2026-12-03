@@ -1,0 +1,21 @@
+{
+  "environment": "Public HTTPS through Cloudflare, local Windows host, IPv4, no browser scripts or synthetic statistics events",
+  "checks": [
+    {
+      "domain": "jogopixelbr.com.br",
+      "status": 200,
+      "bytes": 14853,
+      "portuguese": true,
+      "canonicalMatches": true,
+      "sha256": "70319076150b9f7e8df3f250c6a3bdd079980fb087e5e635709e27ee3812d802"
+    },
+    {
+      "domain": "telaflixbrasil.com.br",
+      "status": 200,
+      "bytes": 13672,
+      "portuguese": true,
+      "canonicalMatches": true,
+      "sha256": "44e6be14486f3fc347bb2168f0e34085bd689c0ab28261fd2252cbf119179095"
+    }
+  ]
+}
