@@ -1,0 +1,210 @@
+{
+  "revision": 4744,
+  "totalSites": 20,
+  "newSites": [
+    {
+      "id": "bench_b1_nexo",
+      "name": "Nexo PG",
+      "domain": "nexo-b1.test",
+      "enabled": false,
+      "reference": "https://2010b.com.br/",
+      "articles": 6,
+      "states": {
+        "draft": 6
+      },
+      "categories": 3
+    },
+    {
+      "id": "bench_b1_arco",
+      "name": "Arco PG",
+      "domain": "arco-b1.test",
+      "enabled": false,
+      "reference": "https://ir6.com.br/",
+      "articles": 6,
+      "states": {
+        "draft": 6
+      },
+      "categories": 3
+    },
+    {
+      "id": "bench_b1_vela",
+      "name": "Vela PG",
+      "domain": "vela-b1.test",
+      "enabled": false,
+      "reference": "https://1859bet.com.br/",
+      "articles": 6,
+      "states": {
+        "draft": 6
+      },
+      "categories": 3
+    },
+    {
+      "id": "bench_b1_pulso",
+      "name": "Pulso PG",
+      "domain": "pulso-b1.test",
+      "enabled": false,
+      "reference": "https://valeu777.com.br/",
+      "articles": 6,
+      "states": {
+        "draft": 6
+      },
+      "categories": 3
+    },
+    {
+      "id": "bench_b1_brisa",
+      "name": "Brisa 777",
+      "domain": "brisa-b1.test",
+      "enabled": false,
+      "reference": "https://betef.com.br/",
+      "articles": 6,
+      "states": {
+        "draft": 6
+      },
+      "categories": 3
+    }
+  ],
+  "existingEnabled": [
+    "exploraslots.com",
+    "centraldogiro.com",
+    "jogosradar.com",
+    "brasilgiro.com",
+    "faroldoslots.com.br",
+    "rotadosjogos.com.br",
+    "universogiro.com.br",
+    "mapadosslots.com.br",
+    "cinejogora.com",
+    "pixeltelabr.com",
+    "cinetelaviva.com.br",
+    "telamundo.com.br",
+    "jogonova.com.br",
+    "jogopixelbr.com.br",
+    "telaflixbrasil.com.br"
+  ],
+  "http": [
+    {
+      "host": "exploraslots.com",
+      "status": 200,
+      "title": "GIFs e reações em português | Explora Slots",
+      "bytes": 19755
+    },
+    {
+      "host": "centraldogiro.com",
+      "status": 200,
+      "title": "Animes, Mangás e Comunidade · Central do Giro",
+      "bytes": 65158
+    },
+    {
+      "host": "jogosradar.com",
+      "status": 200,
+      "title": "Jogos Radar — Livros, romances e histórias para descobrir",
+      "bytes": 176148
+    },
+    {
+      "host": "brasilgiro.com",
+      "status": 200,
+      "title": "BrasilGiro — carros, lançamentos, avaliações e notícias",
+      "bytes": 40799
+    },
+    {
+      "host": "faroldoslots.com.br",
+      "status": 200,
+      "title": "Cassinos online: ofertas e condições | Farol dos Slots",
+      "bytes": 128805
+    },
+    {
+      "host": "rotadosjogos.com.br",
+      "status": 200,
+      "title": "Rota dos Jogos — Informação, economia e mercados",
+      "bytes": 234860
+    },
+    {
+      "host": "universogiro.com.br",
+      "status": 200,
+      "title": "Universo Giro — Basquete, NBA e a paixão brasileira",
+      "bytes": 38957
+    },
+    {
+      "host": "mapadosslots.com.br",
+      "status": 200,
+      "title": "Mapa dos Slots — Notícias, games e guias",
+      "bytes": 378212
+    },
+    {
+      "host": "cinejogora.com",
+      "status": 200,
+      "title": "CineJogora · Filmes e séries para descobrir",
+      "bytes": 121142
+    },
+    {
+      "host": "pixeltelabr.com",
+      "status": 200,
+      "title": "PixelTela BR — Jogos online, diversão sem pausa",
+      "bytes": 53998
+    },
+    {
+      "host": "cinetelaviva.com.br",
+      "status": 200,
+      "title": "Brasil — Cine Tela Viva",
+      "bytes": 16339
+    },
+    {
+      "host": "telamundo.com.br",
+      "status": 200,
+      "title": "TelaMundo · 独立图片编辑器",
+      "bytes": 5046
+    },
+    {
+      "host": "jogonova.com.br",
+      "status": 200,
+      "title": "JogoNova Inglês",
+      "bytes": 4621
+    },
+    {
+      "host": "jogopixelbr.com.br",
+      "status": 200,
+      "title": "Slots com a energia do Brasil. | JogoPixel BR",
+      "bytes": 29142
+    },
+    {
+      "host": "telaflixbrasil.com.br",
+      "status": 200,
+      "title": "Ideias que merecem um olhar. | TelaFlix Brasil",
+      "bytes": 28477
+    },
+    {
+      "host": "nexo-b1.test",
+      "status": 404,
+      "title": "",
+      "bytes": 71
+    },
+    {
+      "host": "arco-b1.test",
+      "status": 404,
+      "title": "",
+      "bytes": 71
+    },
+    {
+      "host": "vela-b1.test",
+      "status": 404,
+      "title": "",
+      "bytes": 71
+    },
+    {
+      "host": "pulso-b1.test",
+      "status": 404,
+      "title": "",
+      "bytes": 71
+    },
+    {
+      "host": "brisa-b1.test",
+      "status": 404,
+      "title": "",
+      "bytes": 71
+    }
+  ],
+  "images": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:ca2b8dad53a9b7d078c79420504de43dd5359e1a",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:1411eb2c13c96a49120617c9eca23720e4368044",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:1cf3576d8e40aad841244830c2bf79f201e0e0f2"
+  }
+}

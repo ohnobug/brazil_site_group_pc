@@ -1,0 +1,90 @@
+{
+  "checkedAt": "2026-12-04T10:15:42.403224+00:00",
+  "domains": [
+    {
+      "domain": "arcopg.com.br",
+      "dnsReady": false,
+      "state": "pending-nameserver-delegation"
+    },
+    {
+      "domain": "brilhopg.com.br",
+      "dnsReady": false,
+      "state": "pending-nameserver-delegation"
+    },
+    {
+      "domain": "brisa777.com.br",
+      "dnsReady": false,
+      "state": "pending-nameserver-delegation"
+    },
+    {
+      "domain": "cinetelaviva.com.br",
+      "dnsReady": true,
+      "httpsStatus": 200,
+      "finalUrl": "https://cinetelaviva.com.br/",
+      "state": "verified"
+    },
+    {
+      "domain": "jogonova.com.br",
+      "dnsReady": true,
+      "httpsStatus": 200,
+      "finalUrl": "https://jogonova.com.br/",
+      "state": "verified"
+    },
+    {
+      "domain": "jogopixelbr.com.br",
+      "dnsReady": true,
+      "httpsStatus": 200,
+      "finalUrl": "https://jogopixelbr.com.br/",
+      "state": "verified"
+    },
+    {
+      "domain": "luapg777.com.br",
+      "dnsReady": false,
+      "state": "pending-nameserver-delegation"
+    },
+    {
+      "domain": "nexopg.com.br",
+      "dnsReady": false,
+      "state": "pending-nameserver-delegation"
+    },
+    {
+      "domain": "pulsopg.com.br",
+      "dnsReady": false,
+      "state": "pending-nameserver-delegation"
+    },
+    {
+      "domain": "ritmo777.com.br",
+      "dnsReady": false,
+      "state": "pending-nameserver-delegation"
+    },
+    {
+      "domain": "telaflixbrasil.com.br",
+      "dnsReady": true,
+      "httpsStatus": 200,
+      "finalUrl": "https://telaflixbrasil.com.br/",
+      "state": "verified"
+    },
+    {
+      "domain": "telamundo.com.br",
+      "dnsReady": true,
+      "httpsStatus": 200,
+      "finalUrl": "https://telamundo.com.br/",
+      "state": "verified"
+    },
+    {
+      "domain": "trevopg777.com.br",
+      "dnsReady": false,
+      "state": "pending-nameserver-delegation"
+    },
+    {
+      "domain": "velapg.com.br",
+      "dnsReady": false,
+      "state": "pending-nameserver-delegation"
+    },
+    {
+      "domain": "vivapg777.com.br",
+      "dnsReady": false,
+      "state": "pending-nameserver-delegation"
+    }
+  ]
+}

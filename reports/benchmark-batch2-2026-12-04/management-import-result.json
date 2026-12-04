@@ -1,0 +1,220 @@
+{
+  "revisionBefore": 4766,
+  "revisionAfter": 4767,
+  "created": {
+    "sites": 5,
+    "categories": 15,
+    "articles": 30
+  },
+  "bindings": [
+    {
+      "id": "bench_b1_nexo",
+      "before": "nexo-b1.test",
+      "domain": "nexopg.com.br"
+    },
+    {
+      "id": "bench_b1_arco",
+      "before": "arco-b1.test",
+      "domain": "arcopg.com.br"
+    },
+    {
+      "id": "bench_b1_vela",
+      "before": "vela-b1.test",
+      "domain": "velapg.com.br"
+    },
+    {
+      "id": "bench_b1_pulso",
+      "before": "pulso-b1.test",
+      "domain": "pulsopg.com.br"
+    },
+    {
+      "id": "bench_b1_brisa",
+      "before": "brisa-b1.test",
+      "domain": "brisa777.com.br"
+    }
+  ],
+  "existingContentUnchanged": true,
+  "sites": [
+    {
+      "id": "bench_b1_nexo",
+      "demo": false,
+      "name": "Nexo PG",
+      "notes": "首批原创仿站 B1-01；对标 2010b.com.br；域名待注册绑定（候选 nexopg.com.br）；页面与内容已重新设计；台账 benchmark-batch1-2026-12-04。 已绑定已购域名 nexopg.com.br；待公网 NS 生效及上线核验。",
+      "domain": "nexopg.com.br",
+      "enabled": false,
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "description": "Uma biblioteca de ideias, coleções e guias para descobrir experiências que combinam com o seu tempo.",
+      "nginxConfig": "",
+      "referenceUrl": "https://2010b.com.br/",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    },
+    {
+      "id": "bench_b1_arco",
+      "demo": false,
+      "name": "Arco PG",
+      "notes": "首批原创仿站 B1-02；对标 ir6.com.br；域名待注册绑定（候选 arcopg.com.br）；页面与内容已重新设计；台账 benchmark-batch1-2026-12-04。 已绑定已购域名 arcopg.com.br；待公网 NS 生效及上线核验。",
+      "domain": "arcopg.com.br",
+      "enabled": false,
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "description": "Histórias sobre como jogar, observar e escolher. Abra uma coleção e encontre uma nova maneira de aproveitar o seu tempo.",
+      "nginxConfig": "",
+      "referenceUrl": "https://ir6.com.br/",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    },
+    {
+      "id": "bench_b1_vela",
+      "demo": false,
+      "name": "Vela PG",
+      "notes": "首批原创仿站 B1-03；对标 1859bet.com.br；域名待注册绑定（候选 velapg.com.br）；页面与内容已重新设计；台账 benchmark-batch1-2026-12-04。 已绑定已购域名 velapg.com.br；待公网 NS 生效及上线核验。",
+      "domain": "velapg.com.br",
+      "enabled": false,
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "description": "Navegação, controles e organização: conheça os detalhes que tornam uma experiência digital mais fácil de usar.",
+      "nginxConfig": "",
+      "referenceUrl": "https://1859bet.com.br/",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    },
+    {
+      "id": "bench_b1_pulso",
+      "demo": false,
+      "name": "Pulso PG",
+      "notes": "首批原创仿站 B1-04；对标 valeu777.com.br；域名待注册绑定（候选 pulsopg.com.br）；页面与内容已重新设计；台账 benchmark-batch1-2026-12-04。 已绑定已购域名 pulsopg.com.br；待公网 NS 生效及上线核验。",
+      "domain": "pulsopg.com.br",
+      "enabled": false,
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "description": "Explicações diretas sobre jogos, navegação e hábitos digitais. Vá ao assunto que você procura, sem rodeios.",
+      "nginxConfig": "",
+      "referenceUrl": "https://valeu777.com.br/",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    },
+    {
+      "id": "bench_b1_brisa",
+      "demo": false,
+      "name": "Brisa 777",
+      "notes": "首批原创仿站 B1-05；对标 betef.com.br；域名待注册绑定（候选 brisa777.com.br）；页面与内容已重新设计；台账 benchmark-batch1-2026-12-04。 已绑定已购域名 brisa777.com.br；待公网 NS 生效及上线核验。",
+      "domain": "brisa777.com.br",
+      "enabled": false,
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "description": "Explore temas, compare experiências e encontre leituras úteis para a sua próxima descoberta digital.",
+      "nginxConfig": "",
+      "referenceUrl": "https://betef.com.br/",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    },
+    {
+      "id": "bench_b2_brilho",
+      "demo": false,
+      "name": "Brilho PG",
+      "notes": "第二批原创站 B2-1；对标 28bet.com.br；已购域名 brilhopg.com.br，待公网解析与上线核验；保留原有五站。",
+      "domain": "brilhopg.com.br",
+      "enabled": false,
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "description": "Um ponto de encontro para entender experiências digitais, escolher um assunto e encontrar uma leitura que faz sentido para você.",
+      "nginxConfig": "",
+      "referenceUrl": "https://28bet.com.br/",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    },
+    {
+      "id": "bench_b2_lua",
+      "demo": false,
+      "name": "Lua PG 777",
+      "notes": "第二批原创站 B2-2；对标 1994win.com.br；已购域名 luapg777.com.br，待公网解析与上线核验；保留原有五站。",
+      "domain": "luapg777.com.br",
+      "enabled": false,
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "description": "Leituras sobre jogos, interfaces e pequenos hábitos. Um lugar tranquilo para explorar um tema e seguir por curiosidade.",
+      "nginxConfig": "",
+      "referenceUrl": "https://1994win.com.br/",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    },
+    {
+      "id": "bench_b2_ritmo",
+      "demo": false,
+      "name": "Ritmo 777",
+      "notes": "第二批原创站 B2-3；对标 3355win.com.br；已购域名 ritmo777.com.br，待公网解析与上线核验；保留原有五站。",
+      "domain": "ritmo777.com.br",
+      "enabled": false,
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "description": "Conheça um conceito, leia um guia e volte quando quiser. Organize a sua descoberta digital em passos que cabem na sua rotina.",
+      "nginxConfig": "",
+      "referenceUrl": "https://3355win.com.br/",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    },
+    {
+      "id": "bench_b2_trevo",
+      "demo": false,
+      "name": "Trevo PG 777",
+      "notes": "第二批原创站 B2-4；对标 36slots.com.br；已购域名 trevopg777.com.br，待公网解析与上线核验；保留原有五站。",
+      "domain": "trevopg777.com.br",
+      "enabled": false,
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "description": "Coleções que aproximam jogos, navegação e ideias práticas. Escolha uma trilha, observe os detalhes e explore no seu próprio passo.",
+      "nginxConfig": "",
+      "referenceUrl": "https://36slots.com.br/",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    },
+    {
+      "id": "bench_b2_viva",
+      "demo": false,
+      "name": "Viva PG 777",
+      "notes": "第二批原创站 B2-5；对标 777lily.com.br；已购域名 vivapg777.com.br，待公网解析与上线核验；保留原有五站。",
+      "domain": "vivapg777.com.br",
+      "enabled": false,
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "description": "Conteúdos para abrir novas perspectivas sobre jogos e experiências digitais. Escolha o que combina com o seu momento e aproveite a leitura.",
+      "nginxConfig": "",
+      "referenceUrl": "https://777lily.com.br/",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    }
+  ],
+  "serverBackup": "/opt/brazil-site-group/backups/benchmark-batch2-20261204/workspace-revision-4766.json"
+}

@@ -1,0 +1,26 @@
+{
+  "recordedAt": "2026-12-04T10:17:55.953571+00:00",
+  "codeCommit": "d5fc83476e56458afdc8e2576644f5940086a951",
+  "baselineTag": "checkpoint/benchmark-batch1-20261204",
+  "productionImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:d5fc83476e56458afdc8e2576644f5940086a951",
+  "previousVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:1cf3576d8e40aad841244830c2bf79f201e0e0f2",
+  "serviceScope": [
+    "pc"
+  ],
+  "otherServiceImagesPreserved": true,
+  "codeOnlyRevertCommands": [
+    "git revert --no-commit d5fc83476e56458afdc8e2576644f5940086a951",
+    "git restore --source=HEAD --staged --worktree -- reports/",
+    "git commit -m \"revert: benchmark batch 1 templates; preserve records\""
+  ],
+  "revertConditions": "Use a clean checkout. Revert batch 2 before batch 1. Resolve any later code changes without replacing other tasks. Reuse the previous PC image directly only while the running PC still equals this batch image; otherwise retain later releases and revert the scoped code commit.",
+  "dataRollback": false,
+  "preserve": [
+    "all site records",
+    "all article/publication data",
+    "images",
+    "database",
+    "competitor archives",
+    "tracking reports"
+  ]
+}

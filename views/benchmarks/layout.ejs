@@ -1,0 +1,40 @@
+<!doctype html><html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title><%= title %></title>
+<meta name="description" content="<%= description %>"><meta name="robots" content="<%= noindex?'noindex,follow':'index,follow' %>"><link rel="canonical" href="<%= canonical %>">
+<meta name="theme-color" content="<%= design.accent %>"><meta property="og:title" content="<%= title %>"><meta property="og:description" content="<%= description %>"><meta property="og:type" content="<%= page==='article'?'article':'website' %>">
+<link rel="icon" type="image/svg+xml" href="/benchmarks/art/<%= design.key==='vela'?'mobile':design.key==='arco'?'journey':'puzzle' %>.svg"><link rel="stylesheet" href="/benchmarks/site.css">
+<script type="application/ld+json"><%- json({'@context':'https://schema.org','@type':page==='article'?'Article':'WebSite',name:title,url:canonical,description,inLanguage:'pt-BR'}) %></script>
+</head><body class="bench theme-<%= design.key %>" data-benchmark="<%= design.kind %>">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="masthead"><a class="wordmark" href="/" aria-label="<%= site.name %> — início"><span class="brand-symbol" aria-hidden="true"><%= ({nexo:'✳',arco:'a',vela:'▲',pulso:'∿',brisa:'b',brilho:'B',lua:'◒',ritmo:'r',trevo:'t',viva:'v'})[design.key] %></span><strong><%= site.name %></strong></a>
+ <nav class="desktop-nav" aria-label="Navegação principal"><a href="/" <%- pathname==='/'?'aria-current="page"':'' %>>Início</a><a href="/guias" <%- pathname==='/guias'?'aria-current="page"':'' %>>Explorar guias</a><a href="/sobre">Nossa ideia</a></nav>
+ <form class="search" action="/buscar" method="get" role="search"><label class="sr-only" for="search-top">Buscar um assunto</label><input id="search-top" name="q" value="<%= q %>" placeholder="Qual é a sua próxima descoberta?" maxlength="180"><button aria-label="Pesquisar" type="submit">↗</button></form>
+ <details class="mobile-menu"><summary aria-label="Abrir navegação">☰</summary><nav aria-label="Navegação móvel"><a href="/">Início</a><a href="/guias">Explorar guias</a><a href="/sobre">Nossa ideia</a><a href="/buscar">Buscar</a></nav></details>
+</header>
+<% if(preview){ %><div class="preview-label">Prévia editorial</div><% } %>
+<main id="conteudo" class="site-main">
+<% if(page==='home'){ %>
+ <%- include('ad',{placement:'home_top'}) %><%- include('home-'+design.key) %><%- include('ad',{placement:'home_bottom'}) %>
+<% }else if(page==='listing'){ %>
+ <section class="page-intro"><p class="eyebrow">Biblioteca · <%= site.name %></p><h1><%= heading %></h1><p><%= description %></p></section>
+ <% if(pathname==='/buscar'){ %><form action="/buscar" method="get" class="content-search" role="search"><label class="sr-only" for="search-content">Pesquisar guias</label><input id="search-content" name="q" value="<%= q %>" placeholder="Digite um assunto" maxlength="180"><button class="button">Pesquisar</button></form><% } %>
+ <nav class="category-nav" aria-label="Coleções"><a href="/guias">Todos os guias</a><% categories.forEach(c=>{ %><a href="<%= c.href %>"><%= c.name %> <span><%= c.count %></span></a><% }) %></nav>
+ <p class="result-count"><%= total %> <%= total===1?'guia encontrado':'guias encontrados' %></p>
+ <% if(items.length){ %><div class="card-grid"><% items.forEach((item,i)=>{ %><%- include('card',{item,i}) %><% }) %></div><% }else{ %><section class="empty"><h2>Uma nova busca pode abrir outros caminhos.</h2><p>Tente uma palavra mais curta ou explore as coleções.</p><a class="button" href="/guias">Ver todos os guias</a></section><% } %>
+ <% if(pages>1){ %><nav class="pagination" aria-label="Páginas"><% for(let p=1;p<=pages;p++){ %><a href="<%= pageHref(p) %>" <%- p===pageNumber?'aria-current="page"':'' %>><%= p %></a><% } %></nav><% } %>
+<% }else if(page==='article'){ %>
+ <div class="article-shell"><article><nav class="breadcrumb" aria-label="Você está aqui"><a href="/">Início</a> / <a href="/guias">Guias</a> / <span><%= selected.category %></span></nav><p class="eyebrow"><%= selected.category %> · <%= selected.minutes %> min de leitura</p><h1><%= selected.title %></h1><p class="article-lead"><%= selected.summary %></p><p class="byline">Equipe <%= site.name %> · Atualizado em <time datetime="<%= selected.publishedAt %>"><%= date(selected.publishedAt) %></time></p><img class="article-cover" src="<%= selected.image %>" alt="Ilustração editorial do guia" width="900" height="640"><%- include('ad',{placement:'article_top'}) %><div class="prose"><%- selected.body %></div><%- include('ad',{placement:'article_bottom'}) %></article>
+ <aside class="reading-aside"><span class="eyebrow">Próximas leituras</span><% articles.filter(a=>a.id!==selected.id).slice(0,3).forEach((a,i)=>{ %><a class="aside-story" href="<%= a.href %>"><span>0<%= i+1 %></span><h2><%= a.title %></h2><small><%= a.category %></small></a><% }) %><a href="/guias" class="text-link">Voltar à biblioteca ↗</a></aside></div>
+<% }else if(page==='information'){ %>
+ <article class="information prose"><p class="eyebrow"><%= site.name %></p><h1><%= heading %></h1>
+ <% if(pathname==='/sobre'){ %><p><%= design.intro %></p><h2>Conteúdo para explorar com clareza</h2><p>Organizamos leituras sobre jogos, controles, navegação e hábitos digitais. As categorias aproximam conteúdos relacionados e cada guia pode ser consultado de forma independente.</p><h2>Como usar o portal</h2><p>Escolha uma coleção, pesquise uma dúvida ou abra uma recomendação na página inicial. Os guias explicam conceitos e apresentam pontos de observação para diferentes experiências.</p>
+ <% }else if(pathname==='/privacidade'){ %><p>Você pode ler os conteúdos editoriais sem criar uma conta. As pesquisas no portal usam o termo informado para encontrar guias relacionados.</p><h2>Navegação e links</h2><p>O endereço de uma página e os termos de uma pesquisa podem constar nos registros técnicos necessários à entrega do serviço. Links externos, quando apresentados, possuem políticas próprias.</p><h2>Configurações do navegador</h2><p>As permissões e preferências de armazenamento podem ser controladas nas configurações do seu navegador. Esta página será atualizada quando novas funcionalidades forem disponibilizadas.</p>
+ <% }else{ %><p>Os conteúdos têm finalidade editorial e informativa. As descrições auxiliam na compreensão de conceitos e não garantem resultados em qualquer jogo ou serviço.</p><h2>Uso do conteúdo</h2><p>Consulte os guias respeitando o contexto de cada publicação. A disponibilidade e as regras de serviços externos podem mudar; verifique as informações diretamente no serviço correspondente.</p><% } %>
+ <a class="button" href="/guias">Explorar a biblioteca</a></article>
+<% }else{ %><section class="empty"><p class="eyebrow">Página não encontrada</p><h1><%= heading %></h1><p><%= description %></p><a class="button" href="/">Voltar ao início</a></section><% } %>
+</main>
+<footer class="site-footer"><div><a class="footer-brand" href="/"><%= site.name %></a><p><%= design.tagline %></p></div><nav aria-label="Links institucionais"><a href="/sobre">Sobre</a><a href="/privacidade">Privacidade</a><a href="/termos">Termos</a></nav><small>© <%= year %> <%= site.name %> · Leituras para descobrir, no seu ritmo.</small></footer>
+<% if(site.umami){ %><span id="site-tracker" hidden data-config="<%= JSON.stringify(site.umami) %>"></span><% } %>
+<% if(page==='home'&&site.analyticsCode){ %><div class="trusted-snippet" data-code="<%= site.analyticsCode %>" data-once="analytics:<%= site.id %>"></div><% } %>
+<script src="/js/site.js" defer></script>
+</body></html>

@@ -1,0 +1,11 @@
+const fs=require('node:fs'),path=require('node:path');
+const root=path.resolve(__dirname,'..'),folder=path.join(root,'reports/benchmark-batch1-2026-12-04'),file=path.join(folder,'ledger.json');
+const data=JSON.parse(fs.readFileSync(file,'utf8'));
+if(process.argv.includes('--managed'))for(const s of data.sites)if(s.siteId&&s.phase==='制作中')s.phase='已接入后台，待绑定域名';
+const selected=data.sites.filter(s=>s.siteId),pending=data.sites.filter(s=>!s.siteId);
+data.selected=selected.length;data.remaining=pending.length;data.updatedAt=new Date().toISOString();
+fs.writeFileSync(file,JSON.stringify(data,null,2)+'\n');
+const styles={directory:'目录导航',journal:'编辑杂志',mobile:'移动指南',library:'知识索引',discovery:'探索门户',spotlight:'聚光阅读台','night-reading':'夜读书签','reading-rhythm':'编号阅读带','collection-map':'分类地图','everyday-digest':'生活杂志'};
+const text=`# 站点对标与制作台账\n\n已采集可用站点 ${data.sourceTotal} 个；已选对标 ${selected.length} 个；剩余待选 ${pending.length} 个。对标标记不表示复制原站代码。全部采集文件保留。\n\n## 已选对标站\n\n| 新站 | 对标网站 | 原创布局 | 状态 | 已购/候选域名 | 本机预览 |\n|---|---|---|---|---|---|\n${selected.map(s=>`| ${s.siteName} | https://${s.reference}/ | ${styles[s.template]||s.template} | ${s.phase} | ${s.boundDomain||s.proposedDomain} | ${s.preview} |`).join('\n')}\n\n## 剩余待选 ${pending.length} 站\n\n| 对标域名 | 已采集页面 | 采集状态 | 制作状态 |\n|---|---:|---|---|\n${pending.map(s=>`| ${s.reference} | ${s.capturedPages} | ${s.captureStatus} | 待选择 |`).join('\n')}\n\n记录源：ledger.json。后台 referenceUrl 和 notes 保存同一对标关系，模板按稳定站点 ID 关联。原有五站与本次新制十站的十五域名总表另见域名对应记录。\n`;
+fs.writeFileSync(path.join(folder,'ledger.md'),text);
+console.log(JSON.stringify({selected:selected.length,remaining:pending.length,table:path.join(folder,'ledger.md')}));

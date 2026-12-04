@@ -1,0 +1,280 @@
+{
+  "checkedAt": "2026-12-04T10:15:42.225Z",
+  "domains": [
+    {
+      "domain": "arcopg.com.br",
+      "ns": {
+        "records": [
+          "a.auto.dns.br",
+          "b.auto.dns.br"
+        ]
+      },
+      "a": {
+        "error": "ENODATA"
+      },
+      "www": {
+        "error": "ENOTFOUND"
+      },
+      "delegated": false,
+      "pointsToProduction": false
+    },
+    {
+      "domain": "brilhopg.com.br",
+      "ns": {
+        "records": [
+          "a.auto.dns.br",
+          "b.auto.dns.br"
+        ]
+      },
+      "a": {
+        "error": "ENODATA"
+      },
+      "www": {
+        "error": "ENOTFOUND"
+      },
+      "delegated": false,
+      "pointsToProduction": false
+    },
+    {
+      "domain": "brisa777.com.br",
+      "ns": {
+        "records": [
+          "a.auto.dns.br",
+          "b.auto.dns.br"
+        ]
+      },
+      "a": {
+        "error": "ENODATA"
+      },
+      "www": {
+        "error": "ENOTFOUND"
+      },
+      "delegated": false,
+      "pointsToProduction": false
+    },
+    {
+      "domain": "cinetelaviva.com.br",
+      "ns": {
+        "records": [
+          "dylan.ns.cloudflare.com",
+          "gemma.ns.cloudflare.com"
+        ]
+      },
+      "a": {
+        "records": [
+          "216.128.173.106"
+        ]
+      },
+      "www": {
+        "records": [
+          "216.128.173.106"
+        ]
+      },
+      "delegated": true,
+      "pointsToProduction": true
+    },
+    {
+      "domain": "jogonova.com.br",
+      "ns": {
+        "records": [
+          "dylan.ns.cloudflare.com",
+          "gemma.ns.cloudflare.com"
+        ]
+      },
+      "a": {
+        "records": [
+          "216.128.173.106"
+        ]
+      },
+      "www": {
+        "records": [
+          "216.128.173.106"
+        ]
+      },
+      "delegated": true,
+      "pointsToProduction": true
+    },
+    {
+      "domain": "jogopixelbr.com.br",
+      "ns": {
+        "records": [
+          "dylan.ns.cloudflare.com",
+          "gemma.ns.cloudflare.com"
+        ]
+      },
+      "a": {
+        "records": [
+          "216.128.173.106"
+        ]
+      },
+      "www": {
+        "records": [
+          "216.128.173.106"
+        ]
+      },
+      "delegated": true,
+      "pointsToProduction": true
+    },
+    {
+      "domain": "luapg777.com.br",
+      "ns": {
+        "records": [
+          "a.auto.dns.br",
+          "b.auto.dns.br"
+        ]
+      },
+      "a": {
+        "error": "ENODATA"
+      },
+      "www": {
+        "error": "ENOTFOUND"
+      },
+      "delegated": false,
+      "pointsToProduction": false
+    },
+    {
+      "domain": "nexopg.com.br",
+      "ns": {
+        "records": [
+          "a.auto.dns.br",
+          "b.auto.dns.br"
+        ]
+      },
+      "a": {
+        "error": "ENODATA"
+      },
+      "www": {
+        "error": "ENOTFOUND"
+      },
+      "delegated": false,
+      "pointsToProduction": false
+    },
+    {
+      "domain": "pulsopg.com.br",
+      "ns": {
+        "records": [
+          "a.auto.dns.br",
+          "b.auto.dns.br"
+        ]
+      },
+      "a": {
+        "error": "ENODATA"
+      },
+      "www": {
+        "error": "ENOTFOUND"
+      },
+      "delegated": false,
+      "pointsToProduction": false
+    },
+    {
+      "domain": "ritmo777.com.br",
+      "ns": {
+        "records": [
+          "a.auto.dns.br",
+          "b.auto.dns.br"
+        ]
+      },
+      "a": {
+        "error": "ENODATA"
+      },
+      "www": {
+        "error": "ENOTFOUND"
+      },
+      "delegated": false,
+      "pointsToProduction": false
+    },
+    {
+      "domain": "telaflixbrasil.com.br",
+      "ns": {
+        "records": [
+          "dylan.ns.cloudflare.com",
+          "gemma.ns.cloudflare.com"
+        ]
+      },
+      "a": {
+        "records": [
+          "216.128.173.106"
+        ]
+      },
+      "www": {
+        "records": [
+          "216.128.173.106"
+        ]
+      },
+      "delegated": true,
+      "pointsToProduction": true
+    },
+    {
+      "domain": "telamundo.com.br",
+      "ns": {
+        "records": [
+          "dylan.ns.cloudflare.com",
+          "gemma.ns.cloudflare.com"
+        ]
+      },
+      "a": {
+        "records": [
+          "216.128.173.106"
+        ]
+      },
+      "www": {
+        "records": [
+          "216.128.173.106"
+        ]
+      },
+      "delegated": true,
+      "pointsToProduction": true
+    },
+    {
+      "domain": "trevopg777.com.br",
+      "ns": {
+        "records": [
+          "a.auto.dns.br",
+          "b.auto.dns.br"
+        ]
+      },
+      "a": {
+        "error": "ENODATA"
+      },
+      "www": {
+        "error": "ENOTFOUND"
+      },
+      "delegated": false,
+      "pointsToProduction": false
+    },
+    {
+      "domain": "velapg.com.br",
+      "ns": {
+        "records": [
+          "a.auto.dns.br",
+          "b.auto.dns.br"
+        ]
+      },
+      "a": {
+        "error": "ENODATA"
+      },
+      "www": {
+        "error": "ENOTFOUND"
+      },
+      "delegated": false,
+      "pointsToProduction": false
+    },
+    {
+      "domain": "vivapg777.com.br",
+      "ns": {
+        "records": [
+          "a.auto.dns.br",
+          "b.auto.dns.br"
+        ]
+      },
+      "a": {
+        "error": "ENODATA"
+      },
+      "www": {
+        "error": "ENOTFOUND"
+      },
+      "delegated": false,
+      "pointsToProduction": false
+    }
+  ]
+}

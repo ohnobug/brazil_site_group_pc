@@ -1,0 +1,34 @@
+{
+  "scenarios": [
+    {
+      "url": "http://127.0.0.1:4311/",
+      "title": "Nexo PG",
+      "overflow": false
+    },
+    {
+      "url": "http://127.0.0.1:4312/",
+      "title": "Arco PG",
+      "overflow": false
+    },
+    {
+      "url": "http://127.0.0.1:4313/",
+      "title": "Vela PG",
+      "overflow": false
+    },
+    {
+      "url": "http://127.0.0.1:4314/",
+      "title": "Pulso PG",
+      "overflow": false
+    },
+    {
+      "url": "http://127.0.0.1:4315/",
+      "title": "Brisa 777",
+      "overflow": false
+    }
+  ],
+  "report": {
+    "sites": 5,
+    "pending": 288,
+    "filter": true
+  }
+}

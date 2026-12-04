@@ -1,0 +1,596 @@
+{
+  "version": 1,
+  "sites": [
+    {
+      "id": "bench_b1_nexo",
+      "name": "Nexo PG",
+      "domain": "nexo-b1.test",
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "enabled": false,
+      "demo": false,
+      "description": "Uma biblioteca de ideias, coleções e guias para descobrir experiências que combinam com o seu tempo.",
+      "notes": "首批原创仿站 B1-01；对标 2010b.com.br；域名待注册绑定（候选 nexopg.com.br）；页面与内容已重新设计；台账 benchmark-batch1-2026-12-04。",
+      "referenceUrl": "https://2010b.com.br/",
+      "nginxConfig": "",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    },
+    {
+      "id": "bench_b1_arco",
+      "name": "Arco PG",
+      "domain": "arco-b1.test",
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "enabled": false,
+      "demo": false,
+      "description": "Histórias sobre como jogar, observar e escolher. Abra uma coleção e encontre uma nova maneira de aproveitar o seu tempo.",
+      "notes": "首批原创仿站 B1-02；对标 ir6.com.br；域名待注册绑定（候选 arcopg.com.br）；页面与内容已重新设计；台账 benchmark-batch1-2026-12-04。",
+      "referenceUrl": "https://ir6.com.br/",
+      "nginxConfig": "",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    },
+    {
+      "id": "bench_b1_vela",
+      "name": "Vela PG",
+      "domain": "vela-b1.test",
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "enabled": false,
+      "demo": false,
+      "description": "Navegação, controles e organização: conheça os detalhes que tornam uma experiência digital mais fácil de usar.",
+      "notes": "首批原创仿站 B1-03；对标 1859bet.com.br；域名待注册绑定（候选 velapg.com.br）；页面与内容已重新设计；台账 benchmark-batch1-2026-12-04。",
+      "referenceUrl": "https://1859bet.com.br/",
+      "nginxConfig": "",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    },
+    {
+      "id": "bench_b1_pulso",
+      "name": "Pulso PG",
+      "domain": "pulso-b1.test",
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "enabled": false,
+      "demo": false,
+      "description": "Explicações diretas sobre jogos, navegação e hábitos digitais. Vá ao assunto que você procura, sem rodeios.",
+      "notes": "首批原创仿站 B1-04；对标 valeu777.com.br；域名待注册绑定（候选 pulsopg.com.br）；页面与内容已重新设计；台账 benchmark-batch1-2026-12-04。",
+      "referenceUrl": "https://valeu777.com.br/",
+      "nginxConfig": "",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    },
+    {
+      "id": "bench_b1_brisa",
+      "name": "Brisa 777",
+      "domain": "brisa-b1.test",
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "enabled": false,
+      "demo": false,
+      "description": "Explore temas, compare experiências e encontre leituras úteis para a sua próxima descoberta digital.",
+      "notes": "首批原创仿站 B1-05；对标 betef.com.br；域名待注册绑定（候选 brisa777.com.br）；页面与内容已重新设计；台账 benchmark-batch1-2026-12-04。",
+      "referenceUrl": "https://betef.com.br/",
+      "nginxConfig": "",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "bench_b1_nexo_c_jogos",
+      "siteId": "bench_b1_nexo",
+      "name": "Jogos e coleções",
+      "slug": "jogos",
+      "description": "Jogos e coleções — Nexo PG"
+    },
+    {
+      "id": "bench_b1_nexo_c_celular",
+      "siteId": "bench_b1_nexo",
+      "name": "No celular",
+      "slug": "celular",
+      "description": "No celular — Nexo PG"
+    },
+    {
+      "id": "bench_b1_nexo_c_guias",
+      "siteId": "bench_b1_nexo",
+      "name": "Guias práticos",
+      "slug": "guias",
+      "description": "Guias práticos — Nexo PG"
+    },
+    {
+      "id": "bench_b1_arco_c_jogos",
+      "siteId": "bench_b1_arco",
+      "name": "Jogos e coleções",
+      "slug": "jogos",
+      "description": "Jogos e coleções — Arco PG"
+    },
+    {
+      "id": "bench_b1_arco_c_celular",
+      "siteId": "bench_b1_arco",
+      "name": "No celular",
+      "slug": "celular",
+      "description": "No celular — Arco PG"
+    },
+    {
+      "id": "bench_b1_arco_c_guias",
+      "siteId": "bench_b1_arco",
+      "name": "Guias práticos",
+      "slug": "guias",
+      "description": "Guias práticos — Arco PG"
+    },
+    {
+      "id": "bench_b1_vela_c_jogos",
+      "siteId": "bench_b1_vela",
+      "name": "Jogos e coleções",
+      "slug": "jogos",
+      "description": "Jogos e coleções — Vela PG"
+    },
+    {
+      "id": "bench_b1_vela_c_celular",
+      "siteId": "bench_b1_vela",
+      "name": "No celular",
+      "slug": "celular",
+      "description": "No celular — Vela PG"
+    },
+    {
+      "id": "bench_b1_vela_c_guias",
+      "siteId": "bench_b1_vela",
+      "name": "Guias práticos",
+      "slug": "guias",
+      "description": "Guias práticos — Vela PG"
+    },
+    {
+      "id": "bench_b1_pulso_c_jogos",
+      "siteId": "bench_b1_pulso",
+      "name": "Jogos e coleções",
+      "slug": "jogos",
+      "description": "Jogos e coleções — Pulso PG"
+    },
+    {
+      "id": "bench_b1_pulso_c_celular",
+      "siteId": "bench_b1_pulso",
+      "name": "No celular",
+      "slug": "celular",
+      "description": "No celular — Pulso PG"
+    },
+    {
+      "id": "bench_b1_pulso_c_guias",
+      "siteId": "bench_b1_pulso",
+      "name": "Guias práticos",
+      "slug": "guias",
+      "description": "Guias práticos — Pulso PG"
+    },
+    {
+      "id": "bench_b1_brisa_c_jogos",
+      "siteId": "bench_b1_brisa",
+      "name": "Jogos e coleções",
+      "slug": "jogos",
+      "description": "Jogos e coleções — Brisa 777"
+    },
+    {
+      "id": "bench_b1_brisa_c_celular",
+      "siteId": "bench_b1_brisa",
+      "name": "No celular",
+      "slug": "celular",
+      "description": "No celular — Brisa 777"
+    },
+    {
+      "id": "bench_b1_brisa_c_guias",
+      "siteId": "bench_b1_brisa",
+      "name": "Guias práticos",
+      "slug": "guias",
+      "description": "Guias práticos — Brisa 777"
+    }
+  ],
+  "articles": [
+    {
+      "id": "bench_b1_nexo_a_1",
+      "siteId": "bench_b1_nexo",
+      "title": "Wild Bandito: comece pela leitura da tela",
+      "slug": "wild-bandito-comece-pela-leitura-da-tela",
+      "categoryId": "bench_b1_nexo_c_jogos",
+      "summary": "Wild Bandito, da PG Soft, apresenta cinco colunas com quatro posições cada. Molduras douradas e símbolos especiais participam da organização das rodadas.",
+      "body": "<p>Wild Bandito, da PG Soft, apresenta cinco colunas com quatro posições cada. Molduras douradas e símbolos especiais participam da organização das rodadas.</p><h2>Uma ficha é um ponto de partida</h2><p>Observe primeiro a área dos símbolos e depois os controles. Essa separação ajuda a compreender o que foi um resultado e o que foi apenas uma animação.</p><p>Uma coluna é parte da estrutura do quadro; um símbolo é uma ocorrência dentro dela. Manter essa distinção facilita acompanhar a explicação de uma combinação sem atribuir um significado novo a cada movimento da animação.</p><h2>Para consultar com clareza</h2><ul><li>Identifique o título e a versão.</li><li>Localize as regras e a legenda.</li><li>Separe apresentação de resultado.</li></ul><p><a href=\"https://www.pgsoft.com/uploads/Games/Pdf/Wild_Bandito_Gameinformation_EN.pdf\" rel=\"noopener noreferrer\">Documentação do desenvolvedor consultada</a>.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://2010b.com.br/wild-bandito-como-jogar.html",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_nexo_a_2",
+      "siteId": "bench_b1_nexo",
+      "title": "Wild e Scatter em Wild Bandito: funções diferentes",
+      "slug": "wild-e-scatter-em-wild-bandito-funcoes-diferentes",
+      "categoryId": "bench_b1_nexo_c_jogos",
+      "summary": "O Wild de Wild Bandito substitui símbolos comuns, com exceção do Scatter. Cada um desses elementos precisa ser identificado pela sua função nas regras.",
+      "body": "<p>O Wild de Wild Bandito substitui símbolos comuns, com exceção do Scatter. Cada um desses elementos precisa ser identificado pela sua função nas regras.</p><h2>Uma regra precisa de condição</h2><p>Um ícone chamativo não tem necessariamente o mesmo papel que outro. Compare a legenda dos símbolos antes de interpretar uma sequência.</p><p>Leia também as exceções da legenda. Saber que um elemento substitui outros não basta: é preciso entender quais ficam de fora e se há uma condição específica para o recurso participar da rodada.</p><h2>Para consultar com clareza</h2><ul><li>Localize a condição do recurso.</li><li>Confira em qual etapa ele atua.</li><li>Observe a explicação completa.</li></ul><p><a href=\"https://www.pgsoft.com/uploads/Games/Pdf/Wild_Bandito_Gameinformation_EN.pdf\" rel=\"noopener noreferrer\">Documentação do desenvolvedor consultada</a>.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://2010b.com.br/wild-bandito-mecanicas.html",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_nexo_a_3",
+      "siteId": "bench_b1_nexo",
+      "title": "Música e cenário: a identidade visual de Wild Bandito",
+      "slug": "musica-e-cenario-a-identidade-visual-de-wild-bandito",
+      "categoryId": "bench_b1_nexo_c_jogos",
+      "summary": "A ambientação de Wild Bandito reúne referências mexicanas, músicos e personagens de uma narrativa de bandidos. Esses elementos formam a identidade visual do título.",
+      "body": "<p>A ambientação de Wild Bandito reúne referências mexicanas, músicos e personagens de uma narrativa de bandidos. Esses elementos formam a identidade visual do título.</p><h2>Transforme a curiosidade em observação</h2><p>A arte pode tornar uma interface memorável. Para entender uma rodada, porém, a leitura dos comandos e das regras continua sendo uma tarefa separada.</p><p>A trilha sonora e os acessórios dos personagens trabalham juntos para construir a atmosfera. Uma análise visual pode comentar esses elementos sem convertê-los em uma avaliação da probabilidade de qualquer resultado.</p><h2>Para consultar com clareza</h2><ul><li>Defina a pergunta da sua leitura.</li><li>Confira o contexto da referência.</li><li>Anote o que ainda exige confirmação.</li></ul><p><a href=\"https://www.pgsoft.com/uploads/Games/Pdf/Wild_Bandito_Gameinformation_EN.pdf\" rel=\"noopener noreferrer\">Documentação do desenvolvedor consultada</a>.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://2010b.com.br/wild-bandito-tema.html",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_nexo_a_4",
+      "siteId": "bench_b1_nexo",
+      "title": "Wild Bandito no celular: como reconhecer os controles",
+      "slug": "experiencia-no-celular",
+      "categoryId": "bench_b1_nexo_c_celular",
+      "summary": "Na versão móvel, o espaço disponível muda a apresentação dos controles e das informações. A leitura precisa distinguir saldo, valor da rodada e mensagens de resultado.",
+      "body": "<p>Na versão móvel, o espaço disponível muda a apresentação dos controles e das informações. A leitura precisa distinguir saldo, valor da rodada e mensagens de resultado.</p><h2>Um caminho de cada vez</h2><p>Use a orientação mais confortável e encontre o acesso às regras antes de continuar. Este portal oferece leitura de guias; a disponibilidade do jogo pertence ao serviço consultado.</p><p>Uma mensagem curta pode aparecer perto de um controle sem se referir à mesma ação. Pare a leitura quando necessário, amplie o texto e procure a legenda que identifica o indicador em questão.</p><h2>Para consultar com clareza</h2><ul><li>Confira o endereço que foi aberto.</li><li>Use menu, busca e retorno.</li><li>Ajuste o texto ao seu conforto.</li></ul>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://2010b.com.br/wild-bandito-celular.html",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_nexo_a_5",
+      "siteId": "bench_b1_nexo",
+      "title": "Como interpretar uma tabela de símbolos",
+      "slug": "como-interpretar-uma-tabela-de-simbolos",
+      "categoryId": "bench_b1_nexo_c_guias",
+      "summary": "Uma tabela de símbolos relaciona combinações, funções especiais e a unidade usada para apresentar valores. Ela deve ser consultada junto da configuração da versão aberta.",
+      "body": "<p>Uma tabela de símbolos relaciona combinações, funções especiais e a unidade usada para apresentar valores. Ela deve ser consultada junto da configuração da versão aberta.</p><h2>Uma regra precisa de condição</h2><p>Separe uma regra de combinação de um valor de exemplo. Um número destacado em uma tela não representa aquilo que acontecerá em todas as rodadas.</p><p>Confira a unidade apresentada pela tabela e o contexto do exemplo. Comparar valores sem observar essa base pode levar a interpretar como equivalente aquilo que foi calculado ou exibido em condições diferentes.</p><h2>Para consultar com clareza</h2><ul><li>Localize a condição do recurso.</li><li>Confira em qual etapa ele atua.</li><li>Observe a explicação completa.</li></ul>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://2010b.com.br/wild-bandito-premios.html",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_nexo_a_6",
+      "siteId": "bench_b1_nexo",
+      "title": "Preferência de estilo e expectativa de resultado",
+      "slug": "preferencia-de-estilo-e-expectativa-de-resultado",
+      "categoryId": "bench_b1_nexo_c_guias",
+      "summary": "Cascatas, música e personagens são critérios de preferência. Nenhum deles transforma um resultado aleatório em uma sequência que possa ser prevista.",
+      "body": "<p>Cascatas, música e personagens são critérios de preferência. Nenhum deles transforma um resultado aleatório em uma sequência que possa ser prevista.</p><h2>Use o termo dentro do contexto</h2><p>Compare o que você deseja observar na apresentação com o tempo que pretende dedicar à atividade. Uma escolha de entretenimento não deve depender de recuperar perdas.</p><p>Uma preferência por determinada arte pode orientar a escolha de uma leitura. Ela não deve criar a impressão de que uma série desfavorável ficou mais próxima de terminar por causa do tempo já dedicado.</p><h2>Para consultar com clareza</h2><ul><li>Identifique o significado do termo.</li><li>Compare conceitos sem misturá-los.</li><li>Consulte as condições da versão.</li></ul>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://2010b.com.br/wild-bandito-e-para-voce.html",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_arco_a_1",
+      "siteId": "bench_b1_arco",
+      "title": "Jogos casuais: por que o formato curto importa",
+      "slug": "jogos-casuais-por-que-o-formato-curto-importa",
+      "categoryId": "bench_b1_arco_c_jogos",
+      "summary": "Bibliotecas casuais organizam experiências leves em torno de sessões breves. A proposta pode reunir atividades visuais, desafios mentais e momentos de descontração.",
+      "body": "<p>Bibliotecas casuais organizam experiências leves em torno de sessões breves. A proposta pode reunir atividades visuais, desafios mentais e momentos de descontração.</p><h2>Transforme a curiosidade em observação</h2><p>O tamanho de uma sessão deve facilitar a escolha do leitor. Uma descrição clara do objetivo é mais útil do que uma promessa vaga de diversão sem fim.</p><p>Um formato breve precisa deixar claro onde começa e onde termina a atividade. Esse cuidado ajuda a reconhecer se a experiência cabe no intervalo disponível, em vez de apenas encadear novas recomendações.</p><h2>Para consultar com clareza</h2><ul><li>Defina a pergunta da sua leitura.</li><li>Confira o contexto da referência.</li><li>Anote o que ainda exige confirmação.</li></ul>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://ir6.com.br/",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_arco_a_2",
+      "siteId": "bench_b1_arco",
+      "title": "Coleções temáticas: organize uma sequência com intenção",
+      "slug": "colecoes-tematicas-organize-uma-sequencia-com-intencao",
+      "categoryId": "bench_b1_arco_c_jogos",
+      "summary": "Tutoriais de curadoria podem agrupar demos, playlists e atividades por tema ou ocasião. Uma coleção também precisa explicar a relação entre os itens selecionados.",
+      "body": "<p>Tutoriais de curadoria podem agrupar demos, playlists e atividades por tema ou ocasião. Uma coleção também precisa explicar a relação entre os itens selecionados.</p><h2>Transforme a curiosidade em observação</h2><p>Comece com uma pergunta que una os conteúdos. Depois, ordene as leituras para que cada etapa acrescente uma ideia, sem exigir que todas sejam abertas de uma vez.</p><p>Uma coleção pode ser organizada pelo nível de familiaridade, pelo tipo de interação ou pelo clima da atividade. Explicar esse critério permite que outra pessoa entenda por que aqueles conteúdos foram reunidos.</p><h2>Para consultar com clareza</h2><ul><li>Defina a pergunta da sua leitura.</li><li>Confira o contexto da referência.</li><li>Anote o que ainda exige confirmação.</li></ul>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://ir6.com.br/tutoriais.html",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_arco_a_3",
+      "siteId": "bench_b1_arco",
+      "title": "Demo, perfil e biblioteca: identifique cada função",
+      "slug": "demo-perfil-e-biblioteca-identifique-cada-funcao",
+      "categoryId": "bench_b1_arco_c_jogos",
+      "summary": "Em um hub casual, abrir uma demonstração e criar um perfil são ações distintas. Recursos de personalização podem depender de cadastro, enquanto uma leitura pode ser aberta diretamente.",
+      "body": "<p>Em um hub casual, abrir uma demonstração e criar um perfil são ações distintas. Recursos de personalização podem depender de cadastro, enquanto uma leitura pode ser aberta diretamente.</p><h2>Use o termo dentro do contexto</h2><p>Verifique o que o serviço exige para a ação desejada. No Arco PG, os guias editoriais podem ser consultados sem criar uma conta.</p><p>A existência de um perfil é uma característica do serviço consultado, não uma condição universal das experiências casuais. Procure uma descrição da ação que exige cadastro e do que pode ser consultado livremente.</p><h2>Para consultar com clareza</h2><ul><li>Identifique o significado do termo.</li><li>Compare conceitos sem misturá-los.</li><li>Consulte as condições da versão.</li></ul>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://ir6.com.br/faq.html",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_arco_a_4",
+      "siteId": "bench_b1_arco",
+      "title": "Encontre um tutorial no celular sem perder o caminho",
+      "slug": "experiencia-no-celular",
+      "categoryId": "bench_b1_arco_c_celular",
+      "summary": "Uma central de recursos usa assuntos, palavras de busca e guias de primeiros passos para orientar a navegação. Esses pontos de referência também ajudam em telas pequenas.",
+      "body": "<p>Uma central de recursos usa assuntos, palavras de busca e guias de primeiros passos para orientar a navegação. Esses pontos de referência também ajudam em telas pequenas.</p><h2>Um caminho de cada vez</h2><p>No celular, escolha um termo específico e confira o resumo antes de abrir um resultado. Voltar à categoria é uma forma simples de recuperar o contexto.</p><p>Categorias mantêm assuntos próximos, enquanto a busca responde ao termo digitado. Se uma palavra trouxer resultados amplos demais, acrescente o detalhe que motivou a sua pergunta e compare novamente os resumos.</p><h2>Para consultar com clareza</h2><ul><li>Confira o endereço que foi aberto.</li><li>Use menu, busca e retorno.</li><li>Ajuste o texto ao seu conforto.</li></ul>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://ir6.com.br/ajuda.html",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_arco_a_5",
+      "siteId": "bench_b1_arco",
+      "title": "Como acompanhar uma oficina digital com contexto",
+      "slug": "como-acompanhar-uma-oficina-digital-com-contexto",
+      "categoryId": "bench_b1_arco_c_guias",
+      "summary": "Uma programação ao vivo pode reunir comentários de playlists, oficinas e demonstrações de protótipos. O tema, o formato e os materiais de apoio precisam estar claros.",
+      "body": "<p>Uma programação ao vivo pode reunir comentários de playlists, oficinas e demonstrações de protótipos. O tema, o formato e os materiais de apoio precisam estar claros.</p><h2>Transforme a curiosidade em observação</h2><p>Antes de acompanhar um encontro, veja o que será apresentado e se haverá um material para consultar depois. Uma transmissão e um conteúdo gravado cumprem necessidades diferentes.</p><p>Distinguir demonstração, oficina e conversa ajuda a formar uma expectativa adequada. Quem deseja seguir um procedimento pode precisar de materiais diferentes de quem pretende apenas acompanhar uma apresentação comentada.</p><h2>Para consultar com clareza</h2><ul><li>Defina a pergunta da sua leitura.</li><li>Confira o contexto da referência.</li><li>Anote o que ainda exige confirmação.</li></ul>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://ir6.com.br/ao-vivo.html",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_arco_a_6",
+      "siteId": "bench_b1_arco",
+      "title": "Uma boa pergunta melhora a conversa em comunidade",
+      "slug": "uma-boa-pergunta-melhora-a-conversa-em-comunidade",
+      "categoryId": "bench_b1_arco_c_guias",
+      "summary": "Canais temáticos separam dúvidas técnicas, curadoria e conversas sobre eventos. Escolher o assunto adequado ajuda a dar contexto à mensagem.",
+      "body": "<p>Canais temáticos separam dúvidas técnicas, curadoria e conversas sobre eventos. Escolher o assunto adequado ajuda a dar contexto à mensagem.</p><h2>Transforme a curiosidade em observação</h2><p>Descreva a ação que tentou realizar e o que apareceu na tela. Evite enviar credenciais ou dados pessoais para tornar a pergunta mais completa.</p><p>Um canal de conversa reúne pessoas com experiências diferentes. Uma pergunta com contexto facilita respostas úteis; uma descrição do ambiente ou da etapa pode ajudar sem exigir o compartilhamento de informações privadas.</p><h2>Para consultar com clareza</h2><ul><li>Defina a pergunta da sua leitura.</li><li>Confira o contexto da referência.</li><li>Anote o que ainda exige confirmação.</li></ul>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://ir6.com.br/chat.html",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_vela_a_1",
+      "siteId": "bench_b1_vela",
+      "title": "Evento, mercado e bilhete: leia cada etapa",
+      "slug": "evento-mercado-e-bilhete-leia-cada-etapa",
+      "categoryId": "bench_b1_vela_c_jogos",
+      "summary": "Uma interface esportiva distingue o evento, o mercado escolhido e o bilhete de confirmação. Cotações e informações de partidas em andamento podem mudar durante a consulta.",
+      "body": "<p>Uma interface esportiva distingue o evento, o mercado escolhido e o bilhete de confirmação. Cotações e informações de partidas em andamento podem mudar durante a consulta.</p><h2>Use o termo dentro do contexto</h2><p>A página de um evento não é uma confirmação de registro. Confira os rótulos de cada etapa e o horário da informação antes de interpretar o que está sendo exibido.</p><p>Uma mudança de cotação durante a consulta pode tornar uma informação anterior desatualizada. O registro deve ser entendido pelas condições confirmadas na interface, e não por uma imagem ou valor visto em outra etapa.</p><h2>Para consultar com clareza</h2><ul><li>Identifique o significado do termo.</li><li>Compare conceitos sem misturá-los.</li><li>Consulte as condições da versão.</li></ul>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://1859bet.com.br/bet.html",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_vela_a_2",
+      "siteId": "bench_b1_vela",
+      "title": "Antes de instalar um app, confira a ficha técnica",
+      "slug": "antes-de-instalar-um-app-confira-a-ficha-tecnica",
+      "categoryId": "bench_b1_vela_c_jogos",
+      "summary": "Uma página de download costuma informar compatibilidade, versão e requisitos do aparelho. Esses campos precisam corresponder ao arquivo e ao serviço realmente consultados.",
+      "body": "<p>Uma página de download costuma informar compatibilidade, versão e requisitos do aparelho. Esses campos precisam corresponder ao arquivo e ao serviço realmente consultados.</p><h2>Transforme a curiosidade em observação</h2><p>Uma descrição antiga não comprova a versão atual. Prefira consultar a origem do aplicativo e as permissões solicitadas; este portal não distribui APK de terceiros.</p><p>A compatibilidade declarada é apenas uma parte da ficha. Também vale conferir se o destino do download pertence ao serviço esperado e se a solicitação de permissões corresponde à função anunciada.</p><h2>Para consultar com clareza</h2><ul><li>Defina a pergunta da sua leitura.</li><li>Confira o contexto da referência.</li><li>Anote o que ainda exige confirmação.</li></ul>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://1859bet.com.br/download.html",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_vela_a_3",
+      "siteId": "bench_b1_vela",
+      "title": "Organize um pedido de suporte em poucas informações",
+      "slug": "organize-um-pedido-de-suporte-em-poucas-informacoes",
+      "categoryId": "bench_b1_vela_c_jogos",
+      "summary": "Um atendimento pode ser dividido entre chat, correio eletrônico e orientação contextual. A descrição do problema ajuda a direcionar a dúvida para o canal adequado.",
+      "body": "<p>Um atendimento pode ser dividido entre chat, correio eletrônico e orientação contextual. A descrição do problema ajuda a direcionar a dúvida para o canal adequado.</p><h2>Transforme a curiosidade em observação</h2><p>Registre a página, o horário aproximado e a ação que produziu a falha. Esses detalhes costumam ser mais úteis do que repetir uma mensagem sem contexto.</p><p>Quando o problema for visual, descreva o elemento que ficou diferente e a sequência anterior. Evite reenviar uma operação sensível apenas para demonstrar a falha; um relato pode começar pela observação já registrada.</p><h2>Para consultar com clareza</h2><ul><li>Defina a pergunta da sua leitura.</li><li>Confira o contexto da referência.</li><li>Anote o que ainda exige confirmação.</li></ul>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://1859bet.com.br/ajuda-online.html",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_vela_a_4",
+      "siteId": "bench_b1_vela",
+      "title": "Guias no celular: legibilidade antes de velocidade",
+      "slug": "experiencia-no-celular",
+      "categoryId": "bench_b1_vela_c_celular",
+      "summary": "Uma apresentação de plataforma reúne navegação, ajuda e acesso móvel em uma mesma experiência. Na tela pequena, reconhecer cada destino é parte da leitura.",
+      "body": "<p>Uma apresentação de plataforma reúne navegação, ajuda e acesso móvel em uma mesma experiência. Na tela pequena, reconhecer cada destino é parte da leitura.</p><h2>Um caminho de cada vez</h2><p>Ajuste o tamanho do texto e procure o caminho de retorno. No Vela PG, o menu e a pesquisa levam às categorias e aos guias, sem exigir instalação.</p><p>Um menu recolhido pode reduzir a quantidade de opções visíveis sem remover os caminhos de navegação. Procure o controle de abertura e confirme o nome do destino antes de sair do conteúdo atual.</p><h2>Para consultar com clareza</h2><ul><li>Confira o endereço que foi aberto.</li><li>Use menu, busca e retorno.</li><li>Ajuste o texto ao seu conforto.</li></ul>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://1859bet.com.br/",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_vela_a_5",
+      "siteId": "bench_b1_vela",
+      "title": "Como ler respostas de um FAQ com atenção ao contexto",
+      "slug": "como-ler-respostas-de-um-faq-com-atencao-ao-contexto",
+      "categoryId": "bench_b1_vela_c_guias",
+      "summary": "Uma seção de perguntas frequentes reúne assuntos recorrentes, mas uma resposta depende da situação descrita. Termos, disponibilidade e procedimentos podem ser atualizados.",
+      "body": "<p>Uma seção de perguntas frequentes reúne assuntos recorrentes, mas uma resposta depende da situação descrita. Termos, disponibilidade e procedimentos podem ser atualizados.</p><h2>Use o termo dentro do contexto</h2><p>Veja a qual recurso a resposta se refere e se ela atende ao seu caso. Se faltar contexto, anote a dúvida específica para consultar a documentação do serviço.</p><p>Uma resposta genérica pode orientar os primeiros passos sem resolver todos os casos. Se houver divergência entre o texto e a tela atual, preserve o endereço e descreva exatamente o ponto que não corresponde.</p><h2>Para consultar com clareza</h2><ul><li>Identifique o significado do termo.</li><li>Compare conceitos sem misturá-los.</li><li>Consulte as condições da versão.</li></ul>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://1859bet.com.br/faq.html",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_vela_a_6",
+      "siteId": "bench_b1_vela",
+      "title": "Feedback de produto: transforme uma impressão em relato",
+      "slug": "feedback-de-produto-transforme-uma-impressao-em-relato",
+      "categoryId": "bench_b1_vela_c_guias",
+      "summary": "Relatos de comportamento inesperado e sugestões de clareza pertencem a tipos diferentes de feedback. Informar o objetivo da mensagem facilita a análise.",
+      "body": "<p>Relatos de comportamento inesperado e sugestões de clareza pertencem a tipos diferentes de feedback. Informar o objetivo da mensagem facilita a análise.</p><h2>Transforme a curiosidade em observação</h2><p>Explique o resultado esperado, descreva o que aconteceu e diga em qual tela ocorreu. Uma sugestão pode apontar uma dificuldade sem pressupor qual será a solução técnica.</p><p>Uma sugestão fica mais clara quando apresenta o objetivo da pessoa e a dificuldade encontrada. Dizer que uma informação foi difícil de localizar oferece um contexto diferente de afirmar que todo o recurso deixou de funcionar.</p><h2>Para consultar com clareza</h2><ul><li>Defina a pergunta da sua leitura.</li><li>Confira o contexto da referência.</li><li>Anote o que ainda exige confirmação.</li></ul>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://1859bet.com.br/feedback.html",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_pulso_a_1",
+      "siteId": "bench_b1_pulso",
+      "title": "Mahjong Ways: símbolos e transformações em perspectiva",
+      "slug": "mahjong-ways-simbolos-e-transformacoes-em-perspectiva",
+      "categoryId": "bench_b1_pulso_c_jogos",
+      "summary": "Mahjong Ways é um slot da PG Soft inspirado em peças de mahjong. Sua apresentação inclui transformação de símbolos dourados em Wild e sequências de novas quedas.",
+      "body": "<p>Mahjong Ways é um slot da PG Soft inspirado em peças de mahjong. Sua apresentação inclui transformação de símbolos dourados em Wild e sequências de novas quedas.</p><h2>Uma ficha é um ponto de partida</h2><p>O tema visual não transforma o título no jogo tradicional de mahjong. Leia as funções dos símbolos dentro das regras específicas desta versão.</p><p>O mesmo conjunto de peças pode ter significados diferentes em produtos diferentes. Ao ler sobre o slot, mantenha a explicação ligada ao título completo e à função que a documentação atribui aos símbolos.</p><h2>Para consultar com clareza</h2><ul><li>Identifique o título e a versão.</li><li>Localize as regras e a legenda.</li><li>Separe apresentação de resultado.</li></ul><p><a href=\"https://www.pgsoft.com/en/news/81/\" rel=\"noopener noreferrer\">Documentação do desenvolvedor consultada</a>.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://valeu777.com.br/jogos/mahjong-ways/",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_pulso_a_2",
+      "siteId": "bench_b1_pulso",
+      "title": "Diner Delights: o cardápio visual e seus multiplicadores",
+      "slug": "diner-delights-o-cardapio-visual-e-seus-multiplicadores",
+      "categoryId": "bench_b1_pulso_c_jogos",
+      "summary": "Diner Delights, da PG Soft, usa uma grade de seis por seis e ambientação de lanchonete. Multiplicadores e uma etapa de rodadas grátis fazem parte da descrição oficial.",
+      "body": "<p>Diner Delights, da PG Soft, usa uma grade de seis por seis e ambientação de lanchonete. Multiplicadores e uma etapa de rodadas grátis fazem parte da descrição oficial.</p><h2>Uma ficha é um ponto de partida</h2><p>Observe como a tela identifica uma combinação e como informa a etapa atual. O cenário de restaurante ajuda a reconhecer símbolos, mas não prevê resultados.</p><p>Uma grade extensa pode conter muitos elementos visuais ao mesmo tempo. Em uma leitura inicial, acompanhe a indicação de combinação e a legenda do multiplicador, sem tentar interpretar todos os desenhos de uma vez.</p><h2>Para consultar com clareza</h2><ul><li>Identifique o título e a versão.</li><li>Localize as regras e a legenda.</li><li>Separe apresentação de resultado.</li></ul><p><a href=\"https://www.pgsoft.com/ja/news/150/\" rel=\"noopener noreferrer\">Documentação do desenvolvedor consultada</a>.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://valeu777.com.br/jogos/diner-delights/",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_pulso_a_3",
+      "siteId": "bench_b1_pulso",
+      "title": "Pinata Wins: entenda o papel dos símbolos destacados",
+      "slug": "pinata-wins-entenda-o-papel-dos-simbolos-destacados",
+      "categoryId": "bench_b1_pulso_c_jogos",
+      "summary": "Pinata Wins, da PG Soft, apresenta cinco colunas de três posições em uma ambientação festiva. Molduras e multiplicadores possuem funções descritas no regulamento.",
+      "body": "<p>Pinata Wins, da PG Soft, apresenta cinco colunas de três posições em uma ambientação festiva. Molduras e multiplicadores possuem funções descritas no regulamento.</p><h2>Uma ficha é um ponto de partida</h2><p>Dê atenção ao nome da versão e à legenda dos recursos. Um símbolo destacado precisa ser interpretado pela regra correspondente, e não apenas pela sua aparência.</p><p>Uma moldura ou destaque gráfico pode comunicar uma mudança de estado. O efeito deve ser explicado pelo regulamento; a intensidade da animação não mede a frequência com que ele voltará a acontecer.</p><h2>Para consultar com clareza</h2><ul><li>Identifique o título e a versão.</li><li>Localize as regras e a legenda.</li><li>Separe apresentação de resultado.</li></ul><p><a href=\"https://www.pgsoft.com/ko/news/178/\" rel=\"noopener noreferrer\">Documentação do desenvolvedor consultada</a>.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://valeu777.com.br/jogos/pinata-wins/",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_pulso_a_4",
+      "siteId": "bench_b1_pulso",
+      "title": "Atalho no celular: endereço salvo não é um aplicativo",
+      "slug": "experiencia-no-celular",
+      "categoryId": "bench_b1_pulso_c_celular",
+      "summary": "Um atalho criado pelo navegador guarda um endereço para acesso posterior. No Android, essa opção costuma ficar no menu do Chrome; no iPhone, no compartilhamento do Safari.",
+      "body": "<p>Um atalho criado pelo navegador guarda um endereço para acesso posterior. No Android, essa opção costuma ficar no menu do Chrome; no iPhone, no compartilhamento do Safari.</p><h2>Um caminho de cada vez</h2><p>O atalho não implica que todos os conteúdos funcionem sem conexão. Confira o endereço salvo e mantenha o navegador atualizado para consultar a biblioteca.</p><p>Salvar um endereço é uma conveniência de navegação. Se o ícone levar a uma página diferente da esperada, confira o destino antes de informar qualquer dado ou seguir uma instrução de instalação.</p><h2>Para consultar com clareza</h2><ul><li>Confira o endereço que foi aberto.</li><li>Use menu, busca e retorno.</li><li>Ajuste o texto ao seu conforto.</li></ul>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://valeu777.com.br/download/",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_pulso_a_5",
+      "siteId": "bench_b1_pulso",
+      "title": "Limites de sessão: transforme o horário em decisão",
+      "slug": "limites-de-sessao-transforme-o-horario-em-decisao",
+      "categoryId": "bench_b1_pulso_c_guias",
+      "summary": "Uma sessão pode continuar além do tempo inicialmente previsto quando o encerramento fica sempre para depois. Um limite de horário precisa existir antes de iniciar a atividade.",
+      "body": "<p>Uma sessão pode continuar além do tempo inicialmente previsto quando o encerramento fica sempre para depois. Um limite de horário precisa existir antes de iniciar a atividade.</p><h2>Use o termo dentro do contexto</h2><p>Ao chegar ao horário combinado, interrompa a experiência. Continuar para recuperar uma perda muda a decisão original e pode ampliar consequências que você não pretendia assumir.</p><p>Um limite de duração deve continuar valendo mesmo quando uma sequência parece interessante. Decidir a hora de parar com antecedência ajuda a evitar que o encerramento dependa do último resultado exibido.</p><h2>Para consultar com clareza</h2><ul><li>Identifique o significado do termo.</li><li>Compare conceitos sem misturá-los.</li><li>Consulte as condições da versão.</li></ul>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://valeu777.com.br/faq/",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_pulso_a_6",
+      "siteId": "bench_b1_pulso",
+      "title": "Como relatar uma informação que parece desatualizada",
+      "slug": "como-relatar-uma-informacao-que-parece-desatualizada",
+      "categoryId": "bench_b1_pulso_c_guias",
+      "summary": "Uma correção editorial precisa identificar o trecho e a diferença observada no serviço consultado. Descrever a mudança permite comparar a informação com sua referência.",
+      "body": "<p>Uma correção editorial precisa identificar o trecho e a diferença observada no serviço consultado. Descrever a mudança permite comparar a informação com sua referência.</p><h2>Transforme a curiosidade em observação</h2><p>Anote a página, o conteúdo que precisa de revisão e a data da observação. Um relato preciso evita que uma impressão seja tratada como confirmação de um fato.</p><p>Relatos sobre mudanças precisam diferenciar o que foi observado do que foi concluído. Uma tela diferente pode indicar uma atualização, uma configuração ou uma falha, e essa distinção merece ser preservada no texto.</p><h2>Para consultar com clareza</h2><ul><li>Defina a pergunta da sua leitura.</li><li>Confira o contexto da referência.</li><li>Anote o que ainda exige confirmação.</li></ul>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://valeu777.com.br/feedback/",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_brisa_a_1",
+      "siteId": "bench_b1_brisa",
+      "title": "Slots, mesas e transmissões: categorias que não são sinônimas",
+      "slug": "slots-mesas-e-transmissoes-categorias-que-nao-sao-sinonimas",
+      "categoryId": "bench_b1_brisa_c_jogos",
+      "summary": "Catálogos podem separar slots, jogos de mesa e experiências com transmissão ao vivo. Cada categoria organiza regras e formas de interação diferentes.",
+      "body": "<p>Catálogos podem separar slots, jogos de mesa e experiências com transmissão ao vivo. Cada categoria organiza regras e formas de interação diferentes.</p><h2>Use o termo dentro do contexto</h2><p>Antes de comparar dois títulos, identifique a categoria de cada um. Uma lista extensa ou uma imagem promocional não descreve, por si só, como uma rodada funciona.</p><p>Agrupar conteúdos por categoria reduz comparações sem contexto. Uma descrição de transmissão não explica a regra de uma mesa, assim como a quantidade de títulos não informa as características de um slot específico.</p><h2>Para consultar com clareza</h2><ul><li>Identifique o significado do termo.</li><li>Compare conceitos sem misturá-los.</li><li>Consulte as condições da versão.</li></ul>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://betef.com.br/jogos.html",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_brisa_a_2",
+      "siteId": "bench_b1_brisa",
+      "title": "Mesa ao vivo: o que a transmissão realmente informa",
+      "slug": "mesa-ao-vivo-o-que-a-transmissao-realmente-informa",
+      "categoryId": "bench_b1_brisa_c_jogos",
+      "summary": "Uma mesa com transmissão combina vídeo, informações de rodada e controles da interface. Roleta, blackjack e baccarat mantêm regras próprias, mesmo quando compartilham o formato ao vivo.",
+      "body": "<p>Uma mesa com transmissão combina vídeo, informações de rodada e controles da interface. Roleta, blackjack e baccarat mantêm regras próprias, mesmo quando compartilham o formato ao vivo.</p><h2>Transforme a curiosidade em observação</h2><p>Observe se as informações da interface correspondem à etapa exibida. Qualidade de imagem e apresentação profissional não substituem a leitura do regulamento do serviço.</p><p>O vídeo oferece uma visão da apresentação, enquanto a interface organiza comandos e informações da sessão. A leitura deve considerar os dois elementos, mantendo a regra do jogo como referência para interpretar a etapa.</p><h2>Para consultar com clareza</h2><ul><li>Defina a pergunta da sua leitura.</li><li>Confira o contexto da referência.</li><li>Anote o que ainda exige confirmação.</li></ul>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://betef.com.br/casino.html",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_brisa_a_3",
+      "siteId": "bench_b1_brisa",
+      "title": "Crash: multiplicador crescente não revela o próximo resultado",
+      "slug": "crash-multiplicador-crescente-nao-revela-o-proximo-resultado",
+      "categoryId": "bench_b1_brisa_c_jogos",
+      "summary": "Jogos do tipo crash mostram um multiplicador que pode ser interrompido por um evento aleatório. O valor visto durante uma rodada não informa onde a seguinte terminará.",
+      "body": "<p>Jogos do tipo crash mostram um multiplicador que pode ser interrompido por um evento aleatório. O valor visto durante uma rodada não informa onde a seguinte terminará.</p><h2>Use o termo dentro do contexto</h2><p>Diferencie a animação do histórico e a regra de encerramento. Acompanhar a tela por mais tempo não oferece uma garantia de prever o próximo ponto de interrupção.</p><p>Um gráfico com resultados anteriores mostra um histórico, não o instante de interrupção da próxima rodada. Evite transformar uma sequência visual ou uma alternância de valores em um método de previsão.</p><h2>Para consultar com clareza</h2><ul><li>Identifique o significado do termo.</li><li>Compare conceitos sem misturá-los.</li><li>Consulte as condições da versão.</li></ul>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://betef.com.br/crash.html",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_brisa_a_4",
+      "siteId": "bench_b1_brisa",
+      "title": "Experiência móvel: compare navegação, permissões e conexão",
+      "slug": "experiencia-no-celular",
+      "categoryId": "bench_b1_brisa_c_celular",
+      "summary": "Uma experiência móvel pode usar navegador ou aplicativo do serviço. Menus, notificações e requisitos de conexão são características que precisam ser verificadas separadamente.",
+      "body": "<p>Uma experiência móvel pode usar navegador ou aplicativo do serviço. Menus, notificações e requisitos de conexão são características que precisam ser verificadas separadamente.</p><h2>Um caminho de cada vez</h2><p>No Brisa 777, a biblioteca funciona no navegador. Antes de instalar qualquer outro software, consulte sua origem e as permissões pedidas para a função desejada.</p><p>Notificações, armazenamento e conectividade são assuntos diferentes. Uma afirmação ampla sobre experiência móvel precisa ser dividida em recursos concretos para que cada um possa ser avaliado no contexto do serviço.</p><h2>Para consultar com clareza</h2><ul><li>Confira o endereço que foi aberto.</li><li>Use menu, busca e retorno.</li><li>Ajuste o texto ao seu conforto.</li></ul>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://betef.com.br/app.html",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_brisa_a_5",
+      "siteId": "bench_b1_brisa",
+      "title": "Calendário e mercado: organize a leitura de uma página esportiva",
+      "slug": "calendario-e-mercado-organize-a-leitura-de-uma-pagina-esportiva",
+      "categoryId": "bench_b1_brisa_c_guias",
+      "summary": "Uma página esportiva pode reunir competições, modalidades e eventos ao vivo. O calendário do evento e o mercado selecionado são informações complementares.",
+      "body": "<p>Uma página esportiva pode reunir competições, modalidades e eventos ao vivo. O calendário do evento e o mercado selecionado são informações complementares.</p><h2>Use o termo dentro do contexto</h2><p>A descrição de cobertura não comprova a disponibilidade de cada evento. Confira a partida, a etapa e a atualização exibida no momento da consulta.</p><p>Uma competição pode ter vários mercados e cada um descreve um evento de forma diferente. Leia o rótulo selecionado e a condição correspondente, sem presumir que todas as opções se refiram ao resultado final.</p><h2>Para consultar com clareza</h2><ul><li>Identifique o significado do termo.</li><li>Compare conceitos sem misturá-los.</li><li>Consulte as condições da versão.</li></ul>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://betef.com.br/esporte.html",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    },
+    {
+      "id": "bench_b1_brisa_a_6",
+      "siteId": "bench_b1_brisa",
+      "title": "Segurança anunciada: como separar afirmação e evidência",
+      "slug": "seguranca-anunciada-como-separar-afirmacao-e-evidencia",
+      "categoryId": "bench_b1_brisa_c_guias",
+      "summary": "Expressões como proteção total e segurança avançada são afirmações de apresentação. Para avaliar um serviço, procure informações verificáveis sobre o recurso descrito.",
+      "body": "<p>Expressões como proteção total e segurança avançada são afirmações de apresentação. Para avaliar um serviço, procure informações verificáveis sobre o recurso descrito.</p><h2>Transforme a curiosidade em observação</h2><p>Uma conexão HTTPS protege o transporte da página, mas não comprova todas as demais afirmações de uma plataforma. Leia cada evidência dentro do seu alcance real.</p><p>Analise o alcance de cada evidência. Um indicador de transporte seguro, uma página institucional e uma descrição de atendimento respondem a perguntas diferentes; nenhum deles deve ser usado como confirmação automática de todos os demais.</p><h2>Para consultar com clareza</h2><ul><li>Defina a pergunta da sua leitura.</li><li>Confira o contexto da referência.</li><li>Anote o que ainda exige confirmação.</li></ul>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "https://betef.com.br/plataforma.html",
+      "updatedAt": "2026-12-04T10:07:36.493Z"
+    }
+  ],
+  "tasks": [],
+  "ads": []
+}

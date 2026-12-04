@@ -1,0 +1,86 @@
+{
+  "checkedAt": "2026-12-04T10:22:00.988723+00:00",
+  "method": "Production Nginx at loopback with each actual Host header; independent of public DNS",
+  "originSites": [
+    {
+      "domain": "nexopg.com.br",
+      "originHttp": 200,
+      "template": "nexo",
+      "locale": "pt-BR",
+      "publishedArticles": 6,
+      "assets": 6
+    },
+    {
+      "domain": "arcopg.com.br",
+      "originHttp": 200,
+      "template": "arco",
+      "locale": "pt-BR",
+      "publishedArticles": 6,
+      "assets": 5
+    },
+    {
+      "domain": "velapg.com.br",
+      "originHttp": 200,
+      "template": "vela",
+      "locale": "pt-BR",
+      "publishedArticles": 6,
+      "assets": 6
+    },
+    {
+      "domain": "pulsopg.com.br",
+      "originHttp": 200,
+      "template": "pulso",
+      "locale": "pt-BR",
+      "publishedArticles": 6,
+      "assets": 3
+    },
+    {
+      "domain": "brisa777.com.br",
+      "originHttp": 200,
+      "template": "brisa",
+      "locale": "pt-BR",
+      "publishedArticles": 6,
+      "assets": 6
+    },
+    {
+      "domain": "brilhopg.com.br",
+      "originHttp": 200,
+      "template": "brilho",
+      "locale": "pt-BR",
+      "publishedArticles": 6,
+      "assets": 7
+    },
+    {
+      "domain": "luapg777.com.br",
+      "originHttp": 200,
+      "template": "lua",
+      "locale": "pt-BR",
+      "publishedArticles": 6,
+      "assets": 7
+    },
+    {
+      "domain": "ritmo777.com.br",
+      "originHttp": 200,
+      "template": "ritmo",
+      "locale": "pt-BR",
+      "publishedArticles": 6,
+      "assets": 7
+    },
+    {
+      "domain": "trevopg777.com.br",
+      "originHttp": 200,
+      "template": "trevo",
+      "locale": "pt-BR",
+      "publishedArticles": 6,
+      "assets": 7
+    },
+    {
+      "domain": "vivapg777.com.br",
+      "originHttp": 200,
+      "template": "viva",
+      "locale": "pt-BR",
+      "publishedArticles": 6,
+      "assets": 7
+    }
+  ]
+}

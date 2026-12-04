@@ -1,0 +1,103 @@
+{
+  "revisionBefore": 4732,
+  "revisionAfter": 4733,
+  "created": {
+    "sites": 5,
+    "categories": 15,
+    "articles": 30
+  },
+  "existingRecordsUnchanged": true,
+  "sites": [
+    {
+      "id": "bench_b1_nexo",
+      "demo": false,
+      "name": "Nexo PG",
+      "notes": "首批原创仿站 B1-01；对标 2010b.com.br；域名待注册绑定（候选 nexopg.com.br）；页面与内容已重新设计；台账 benchmark-batch1-2026-12-04。",
+      "domain": "nexo-b1.test",
+      "enabled": false,
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "description": "Uma biblioteca de ideias, coleções e guias para descobrir experiências que combinam com o seu tempo.",
+      "nginxConfig": "",
+      "referenceUrl": "https://2010b.com.br/",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    },
+    {
+      "id": "bench_b1_arco",
+      "demo": false,
+      "name": "Arco PG",
+      "notes": "首批原创仿站 B1-02；对标 ir6.com.br；域名待注册绑定（候选 arcopg.com.br）；页面与内容已重新设计；台账 benchmark-batch1-2026-12-04。",
+      "domain": "arco-b1.test",
+      "enabled": false,
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "description": "Histórias sobre como jogar, observar e escolher. Abra uma coleção e encontre uma nova maneira de aproveitar o seu tempo.",
+      "nginxConfig": "",
+      "referenceUrl": "https://ir6.com.br/",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    },
+    {
+      "id": "bench_b1_vela",
+      "demo": false,
+      "name": "Vela PG",
+      "notes": "首批原创仿站 B1-03；对标 1859bet.com.br；域名待注册绑定（候选 velapg.com.br）；页面与内容已重新设计；台账 benchmark-batch1-2026-12-04。",
+      "domain": "vela-b1.test",
+      "enabled": false,
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "description": "Navegação, controles e organização: conheça os detalhes que tornam uma experiência digital mais fácil de usar.",
+      "nginxConfig": "",
+      "referenceUrl": "https://1859bet.com.br/",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    },
+    {
+      "id": "bench_b1_pulso",
+      "demo": false,
+      "name": "Pulso PG",
+      "notes": "首批原创仿站 B1-04；对标 valeu777.com.br；域名待注册绑定（候选 pulsopg.com.br）；页面与内容已重新设计；台账 benchmark-batch1-2026-12-04。",
+      "domain": "pulso-b1.test",
+      "enabled": false,
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "description": "Explicações diretas sobre jogos, navegação e hábitos digitais. Vá ao assunto que você procura, sem rodeios.",
+      "nginxConfig": "",
+      "referenceUrl": "https://valeu777.com.br/",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    },
+    {
+      "id": "bench_b1_brisa",
+      "demo": false,
+      "name": "Brisa 777",
+      "notes": "首批原创仿站 B1-05；对标 betef.com.br；域名待注册绑定（候选 brisa777.com.br）；页面与内容已重新设计；台账 benchmark-batch1-2026-12-04。",
+      "domain": "brisa-b1.test",
+      "enabled": false,
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "description": "Explore temas, compare experiências e encontre leituras úteis para a sua próxima descoberta digital.",
+      "nginxConfig": "",
+      "referenceUrl": "https://betef.com.br/",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    }
+  ],
+  "serverBackup": "/opt/brazil-site-group/backups/benchmark-batch1-20261204/workspace-revision-4732.json"
+}
