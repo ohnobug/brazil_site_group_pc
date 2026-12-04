@@ -6,16 +6,16 @@
 
 | 新站 | 对标网站 | 原创布局 | 状态 | 已购/候选域名 | 本机预览 |
 |---|---|---|---|---|---|
-| Vela PG | https://1859bet.com.br/ | 移动指南 | 已绑定已购域名，待上线核验 | velapg.com.br | http://127.0.0.1:4313/ |
-| Lua PG 777 | https://1994win.com.br/ | 夜读书签 | 已绑定已购域名，待上线核验 | luapg777.com.br | http://127.0.0.1:4317/ |
-| Nexo PG | https://2010b.com.br/ | 目录导航 | 已绑定已购域名，待上线核验 | nexopg.com.br | http://127.0.0.1:4311/ |
-| Brilho PG | https://28bet.com.br/ | 聚光阅读台 | 已绑定已购域名，待上线核验 | brilhopg.com.br | http://127.0.0.1:4316/ |
-| Ritmo 777 | https://3355win.com.br/ | 编号阅读带 | 已绑定已购域名，待上线核验 | ritmo777.com.br | http://127.0.0.1:4318/ |
-| Trevo PG 777 | https://36slots.com.br/ | 分类地图 | 已绑定已购域名，待上线核验 | trevopg777.com.br | http://127.0.0.1:4319/ |
-| Viva PG 777 | https://777lily.com.br/ | 生活杂志 | 已绑定已购域名，待上线核验 | vivapg777.com.br | http://127.0.0.1:4320/ |
-| Brisa 777 | https://betef.com.br/ | 探索门户 | 已绑定已购域名，待上线核验 | brisa777.com.br | http://127.0.0.1:4315/ |
-| Arco PG | https://ir6.com.br/ | 编辑杂志 | 已绑定已购域名，待上线核验 | arcopg.com.br | http://127.0.0.1:4312/ |
-| Pulso PG | https://valeu777.com.br/ | 知识索引 | 已绑定已购域名，待上线核验 | pulsopg.com.br | http://127.0.0.1:4314/ |
+| Vela PG | https://1859bet.com.br/ | 移动指南 | 服务器已就绪，待 NS / HTTPS | velapg.com.br | http://127.0.0.1:4313/ |
+| Lua PG 777 | https://1994win.com.br/ | 夜读书签 | 服务器已就绪，待 NS / HTTPS | luapg777.com.br | http://127.0.0.1:4317/ |
+| Nexo PG | https://2010b.com.br/ | 目录导航 | 服务器已就绪，待 NS / HTTPS | nexopg.com.br | http://127.0.0.1:4311/ |
+| Brilho PG | https://28bet.com.br/ | 聚光阅读台 | 服务器已就绪，待 NS / HTTPS | brilhopg.com.br | http://127.0.0.1:4316/ |
+| Ritmo 777 | https://3355win.com.br/ | 编号阅读带 | 服务器已就绪，待 NS / HTTPS | ritmo777.com.br | http://127.0.0.1:4318/ |
+| Trevo PG 777 | https://36slots.com.br/ | 分类地图 | 服务器已就绪，待 NS / HTTPS | trevopg777.com.br | http://127.0.0.1:4319/ |
+| Viva PG 777 | https://777lily.com.br/ | 生活杂志 | 服务器已就绪，待 NS / HTTPS | vivapg777.com.br | http://127.0.0.1:4320/ |
+| Brisa 777 | https://betef.com.br/ | 探索门户 | 服务器已就绪，待 NS / HTTPS | brisa777.com.br | http://127.0.0.1:4315/ |
+| Arco PG | https://ir6.com.br/ | 编辑杂志 | 服务器已就绪，待 NS / HTTPS | arcopg.com.br | http://127.0.0.1:4312/ |
+| Pulso PG | https://valeu777.com.br/ | 知识索引 | 服务器已就绪，待 NS / HTTPS | pulsopg.com.br | http://127.0.0.1:4314/ |
 
 ## 剩余待选 283 站
 

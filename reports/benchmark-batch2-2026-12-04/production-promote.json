@@ -1,0 +1,15 @@
+{
+  "before": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:ca2b8dad53a9b7d078c79420504de43dd5359e1a",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:1411eb2c13c96a49120617c9eca23720e4368044",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:d5fc83476e56458afdc8e2576644f5940086a951"
+  },
+  "after": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:ca2b8dad53a9b7d078c79420504de43dd5359e1a",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:1411eb2c13c96a49120617c9eca23720e4368044",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:18515e21e996dd3f49e790ce18831b19d07389a9"
+  },
+  "pcCommit": "18515e21e996dd3f49e790ce18831b19d07389a9",
+  "scope": "pc",
+  "databaseRollback": false
+}

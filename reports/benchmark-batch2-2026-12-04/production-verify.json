@@ -1,0 +1,320 @@
+{
+  "revision": 4867,
+  "totalSites": 25,
+  "newSites": [
+    {
+      "id": "bench_b1_nexo",
+      "name": "Nexo PG",
+      "domain": "nexopg.com.br",
+      "enabled": true,
+      "language": "pt-BR",
+      "reference": "https://2010b.com.br/",
+      "articles": 6,
+      "states": {
+        "ready": 6
+      },
+      "publishedSnapshots": 6,
+      "categories": 3
+    },
+    {
+      "id": "bench_b1_arco",
+      "name": "Arco PG",
+      "domain": "arcopg.com.br",
+      "enabled": true,
+      "language": "pt-BR",
+      "reference": "https://ir6.com.br/",
+      "articles": 6,
+      "states": {
+        "ready": 6
+      },
+      "publishedSnapshots": 6,
+      "categories": 3
+    },
+    {
+      "id": "bench_b1_vela",
+      "name": "Vela PG",
+      "domain": "velapg.com.br",
+      "enabled": true,
+      "language": "pt-BR",
+      "reference": "https://1859bet.com.br/",
+      "articles": 6,
+      "states": {
+        "ready": 6
+      },
+      "publishedSnapshots": 6,
+      "categories": 3
+    },
+    {
+      "id": "bench_b1_pulso",
+      "name": "Pulso PG",
+      "domain": "pulsopg.com.br",
+      "enabled": true,
+      "language": "pt-BR",
+      "reference": "https://valeu777.com.br/",
+      "articles": 6,
+      "states": {
+        "ready": 6
+      },
+      "publishedSnapshots": 6,
+      "categories": 3
+    },
+    {
+      "id": "bench_b1_brisa",
+      "name": "Brisa 777",
+      "domain": "brisa777.com.br",
+      "enabled": true,
+      "language": "pt-BR",
+      "reference": "https://betef.com.br/",
+      "articles": 6,
+      "states": {
+        "ready": 6
+      },
+      "publishedSnapshots": 6,
+      "categories": 3
+    },
+    {
+      "id": "bench_b2_brilho",
+      "name": "Brilho PG",
+      "domain": "brilhopg.com.br",
+      "enabled": true,
+      "language": "pt-BR",
+      "reference": "https://28bet.com.br/",
+      "articles": 6,
+      "states": {
+        "ready": 6
+      },
+      "publishedSnapshots": 6,
+      "categories": 3
+    },
+    {
+      "id": "bench_b2_lua",
+      "name": "Lua PG 777",
+      "domain": "luapg777.com.br",
+      "enabled": true,
+      "language": "pt-BR",
+      "reference": "https://1994win.com.br/",
+      "articles": 6,
+      "states": {
+        "ready": 6
+      },
+      "publishedSnapshots": 6,
+      "categories": 3
+    },
+    {
+      "id": "bench_b2_ritmo",
+      "name": "Ritmo 777",
+      "domain": "ritmo777.com.br",
+      "enabled": true,
+      "language": "pt-BR",
+      "reference": "https://3355win.com.br/",
+      "articles": 6,
+      "states": {
+        "ready": 6
+      },
+      "publishedSnapshots": 6,
+      "categories": 3
+    },
+    {
+      "id": "bench_b2_trevo",
+      "name": "Trevo PG 777",
+      "domain": "trevopg777.com.br",
+      "enabled": true,
+      "language": "pt-BR",
+      "reference": "https://36slots.com.br/",
+      "articles": 6,
+      "states": {
+        "ready": 6
+      },
+      "publishedSnapshots": 6,
+      "categories": 3
+    },
+    {
+      "id": "bench_b2_viva",
+      "name": "Viva PG 777",
+      "domain": "vivapg777.com.br",
+      "enabled": true,
+      "language": "pt-BR",
+      "reference": "https://777lily.com.br/",
+      "articles": 6,
+      "states": {
+        "ready": 6
+      },
+      "publishedSnapshots": 6,
+      "categories": 3
+    }
+  ],
+  "existingEnabled": [
+    "exploraslots.com",
+    "centraldogiro.com",
+    "jogosradar.com",
+    "brasilgiro.com",
+    "faroldoslots.com.br",
+    "rotadosjogos.com.br",
+    "universogiro.com.br",
+    "mapadosslots.com.br",
+    "cinejogora.com",
+    "pixeltelabr.com",
+    "cinetelaviva.com.br",
+    "telamundo.com.br",
+    "jogonova.com.br",
+    "jogopixelbr.com.br",
+    "telaflixbrasil.com.br"
+  ],
+  "http": [
+    {
+      "host": "exploraslots.com",
+      "status": 200,
+      "title": "GIFs e reações em português | Explora Slots",
+      "bytes": 19755
+    },
+    {
+      "host": "centraldogiro.com",
+      "status": 200,
+      "title": "Animes, Mangás e Comunidade · Central do Giro",
+      "bytes": 65158
+    },
+    {
+      "host": "jogosradar.com",
+      "status": 200,
+      "title": "Jogos Radar — Livros, romances e histórias para descobrir",
+      "bytes": 176148
+    },
+    {
+      "host": "brasilgiro.com",
+      "status": 200,
+      "title": "BrasilGiro — carros, lançamentos, avaliações e notícias",
+      "bytes": 40799
+    },
+    {
+      "host": "faroldoslots.com.br",
+      "status": 200,
+      "title": "Cassinos online: ofertas e condições | Farol dos Slots",
+      "bytes": 128805
+    },
+    {
+      "host": "rotadosjogos.com.br",
+      "status": 200,
+      "title": "Rota dos Jogos — Informação, economia e mercados",
+      "bytes": 235325
+    },
+    {
+      "host": "universogiro.com.br",
+      "status": 200,
+      "title": "Universo Giro — Basquete, NBA e a paixão brasileira",
+      "bytes": 38957
+    },
+    {
+      "host": "mapadosslots.com.br",
+      "status": 200,
+      "title": "Mapa dos Slots — Notícias, games e guias",
+      "bytes": 378117
+    },
+    {
+      "host": "cinejogora.com",
+      "status": 200,
+      "title": "CineJogora · Filmes e séries para descobrir",
+      "bytes": 121142
+    },
+    {
+      "host": "pixeltelabr.com",
+      "status": 200,
+      "title": "PixelTela BR — Jogos online, diversão sem pausa",
+      "bytes": 53998
+    },
+    {
+      "host": "cinetelaviva.com.br",
+      "status": 200,
+      "title": "Brasil — Cine Tela Viva",
+      "bytes": 16339
+    },
+    {
+      "host": "telamundo.com.br",
+      "status": 200,
+      "title": "TelaMundo · 独立图片编辑器",
+      "bytes": 5046
+    },
+    {
+      "host": "jogonova.com.br",
+      "status": 200,
+      "title": "JogoNova Inglês",
+      "bytes": 4621
+    },
+    {
+      "host": "jogopixelbr.com.br",
+      "status": 200,
+      "title": "Slots com a energia do Brasil. | JogoPixel BR",
+      "bytes": 29142
+    },
+    {
+      "host": "telaflixbrasil.com.br",
+      "status": 200,
+      "title": "Ideias que merecem um olhar. | TelaFlix Brasil",
+      "bytes": 28477
+    },
+    {
+      "host": "nexopg.com.br",
+      "status": 200,
+      "title": "Nexo PG",
+      "bytes": 8057
+    },
+    {
+      "host": "arcopg.com.br",
+      "status": 200,
+      "title": "Arco PG",
+      "bytes": 6566
+    },
+    {
+      "host": "velapg.com.br",
+      "status": 200,
+      "title": "Vela PG",
+      "bytes": 8698
+    },
+    {
+      "host": "pulsopg.com.br",
+      "status": 200,
+      "title": "Pulso PG",
+      "bytes": 8080
+    },
+    {
+      "host": "brisa777.com.br",
+      "status": 200,
+      "title": "Brisa 777",
+      "bytes": 8389
+    },
+    {
+      "host": "brilhopg.com.br",
+      "status": 200,
+      "title": "Brilho PG",
+      "bytes": 8146
+    },
+    {
+      "host": "luapg777.com.br",
+      "status": 200,
+      "title": "Lua PG 777",
+      "bytes": 8021
+    },
+    {
+      "host": "ritmo777.com.br",
+      "status": 200,
+      "title": "Ritmo 777",
+      "bytes": 7984
+    },
+    {
+      "host": "trevopg777.com.br",
+      "status": 200,
+      "title": "Trevo PG 777",
+      "bytes": 7390
+    },
+    {
+      "host": "vivapg777.com.br",
+      "status": 200,
+      "title": "Viva PG 777",
+      "bytes": 8092
+    }
+  ],
+  "images": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:ca2b8dad53a9b7d078c79420504de43dd5359e1a",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:1411eb2c13c96a49120617c9eca23720e4368044",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:18515e21e996dd3f49e790ce18831b19d07389a9"
+  }
+}
