@@ -1,0 +1,386 @@
+{
+  "checkedAt": "2026-12-04T10:37:35.527516+00:00",
+  "configured": true,
+  "publicUrl": "https://stats.brasilgiro.com",
+  "beforeBindingCount": 15,
+  "sites": [
+    {
+      "siteId": "bench_b1_arco",
+      "name": "Arco PG",
+      "domain": "arcopg.com.br",
+      "linked": true,
+      "binding": {
+        "site_id": "bench_b1_arco",
+        "website_id": "573ce040-3943-5768-ae45-1665f7c42ce4",
+        "domain": "arcopg.com.br",
+        "name": "Arco PG"
+      },
+      "tracker": {
+        "websiteId": "573ce040-3943-5768-ae45-1665f7c42ce4",
+        "scriptUrl": "https://stats.brasilgiro.com/script.js",
+        "domain": "arcopg.com.br"
+      },
+      "remoteWebsite": {
+        "id": "573ce040-3943-5768-ae45-1665f7c42ce4",
+        "name": "Arco PG",
+        "domain": "arcopg.com.br"
+      },
+      "overviewStatus": "ok",
+      "stats7d": {
+        "pageviews": 0,
+        "visitors": 0,
+        "visits": 0,
+        "bounces": 0,
+        "totaltime": 0,
+        "comparison": {
+          "pageviews": 0,
+          "visitors": 0,
+          "visits": 0,
+          "bounces": 0,
+          "totaltime": 0
+        }
+      }
+    },
+    {
+      "siteId": "bench_b1_brisa",
+      "name": "Brisa 777",
+      "domain": "brisa777.com.br",
+      "linked": true,
+      "binding": {
+        "site_id": "bench_b1_brisa",
+        "website_id": "b9219065-54f0-5c31-99b5-65d29b46922c",
+        "domain": "brisa777.com.br",
+        "name": "Brisa 777"
+      },
+      "tracker": {
+        "websiteId": "b9219065-54f0-5c31-99b5-65d29b46922c",
+        "scriptUrl": "https://stats.brasilgiro.com/script.js",
+        "domain": "brisa777.com.br"
+      },
+      "remoteWebsite": {
+        "id": "b9219065-54f0-5c31-99b5-65d29b46922c",
+        "name": "Brisa 777",
+        "domain": "brisa777.com.br"
+      },
+      "overviewStatus": "ok",
+      "stats7d": {
+        "pageviews": 0,
+        "visitors": 0,
+        "visits": 0,
+        "bounces": 0,
+        "totaltime": 0,
+        "comparison": {
+          "pageviews": 0,
+          "visitors": 0,
+          "visits": 0,
+          "bounces": 0,
+          "totaltime": 0
+        }
+      }
+    },
+    {
+      "siteId": "bench_b1_nexo",
+      "name": "Nexo PG",
+      "domain": "nexopg.com.br",
+      "linked": true,
+      "binding": {
+        "site_id": "bench_b1_nexo",
+        "website_id": "ca8aa96d-513d-50d7-b2c6-3366f0993936",
+        "domain": "nexopg.com.br",
+        "name": "Nexo PG"
+      },
+      "tracker": {
+        "websiteId": "ca8aa96d-513d-50d7-b2c6-3366f0993936",
+        "scriptUrl": "https://stats.brasilgiro.com/script.js",
+        "domain": "nexopg.com.br"
+      },
+      "remoteWebsite": {
+        "id": "ca8aa96d-513d-50d7-b2c6-3366f0993936",
+        "name": "Nexo PG",
+        "domain": "nexopg.com.br"
+      },
+      "overviewStatus": "ok",
+      "stats7d": {
+        "pageviews": 0,
+        "visitors": 0,
+        "visits": 0,
+        "bounces": 0,
+        "totaltime": 0,
+        "comparison": {
+          "pageviews": 0,
+          "visitors": 0,
+          "visits": 0,
+          "bounces": 0,
+          "totaltime": 0
+        }
+      }
+    },
+    {
+      "siteId": "bench_b1_pulso",
+      "name": "Pulso PG",
+      "domain": "pulsopg.com.br",
+      "linked": true,
+      "binding": {
+        "site_id": "bench_b1_pulso",
+        "website_id": "f67bb4a0-1a34-5193-b5bc-cb0d36ba0baa",
+        "domain": "pulsopg.com.br",
+        "name": "Pulso PG"
+      },
+      "tracker": {
+        "websiteId": "f67bb4a0-1a34-5193-b5bc-cb0d36ba0baa",
+        "scriptUrl": "https://stats.brasilgiro.com/script.js",
+        "domain": "pulsopg.com.br"
+      },
+      "remoteWebsite": {
+        "id": "f67bb4a0-1a34-5193-b5bc-cb0d36ba0baa",
+        "name": "Pulso PG",
+        "domain": "pulsopg.com.br"
+      },
+      "overviewStatus": "ok",
+      "stats7d": {
+        "pageviews": 0,
+        "visitors": 0,
+        "visits": 0,
+        "bounces": 0,
+        "totaltime": 0,
+        "comparison": {
+          "pageviews": 0,
+          "visitors": 0,
+          "visits": 0,
+          "bounces": 0,
+          "totaltime": 0
+        }
+      }
+    },
+    {
+      "siteId": "bench_b1_vela",
+      "name": "Vela PG",
+      "domain": "velapg.com.br",
+      "linked": true,
+      "binding": {
+        "site_id": "bench_b1_vela",
+        "website_id": "99a7e486-9807-517d-b480-79bb22d1b393",
+        "domain": "velapg.com.br",
+        "name": "Vela PG"
+      },
+      "tracker": {
+        "websiteId": "99a7e486-9807-517d-b480-79bb22d1b393",
+        "scriptUrl": "https://stats.brasilgiro.com/script.js",
+        "domain": "velapg.com.br"
+      },
+      "remoteWebsite": {
+        "id": "99a7e486-9807-517d-b480-79bb22d1b393",
+        "name": "Vela PG",
+        "domain": "velapg.com.br"
+      },
+      "overviewStatus": "ok",
+      "stats7d": {
+        "pageviews": 0,
+        "visitors": 0,
+        "visits": 0,
+        "bounces": 0,
+        "totaltime": 0,
+        "comparison": {
+          "pageviews": 0,
+          "visitors": 0,
+          "visits": 0,
+          "bounces": 0,
+          "totaltime": 0
+        }
+      }
+    },
+    {
+      "siteId": "bench_b2_brilho",
+      "name": "Brilho PG",
+      "domain": "brilhopg.com.br",
+      "linked": true,
+      "binding": {
+        "site_id": "bench_b2_brilho",
+        "website_id": "7d88933e-a6f0-5b6a-aa6d-5252ef014265",
+        "domain": "brilhopg.com.br",
+        "name": "Brilho PG"
+      },
+      "tracker": {
+        "websiteId": "7d88933e-a6f0-5b6a-aa6d-5252ef014265",
+        "scriptUrl": "https://stats.brasilgiro.com/script.js",
+        "domain": "brilhopg.com.br"
+      },
+      "remoteWebsite": {
+        "id": "7d88933e-a6f0-5b6a-aa6d-5252ef014265",
+        "name": "Brilho PG",
+        "domain": "brilhopg.com.br"
+      },
+      "overviewStatus": "ok",
+      "stats7d": {
+        "pageviews": 0,
+        "visitors": 0,
+        "visits": 0,
+        "bounces": 0,
+        "totaltime": 0,
+        "comparison": {
+          "pageviews": 0,
+          "visitors": 0,
+          "visits": 0,
+          "bounces": 0,
+          "totaltime": 0
+        }
+      }
+    },
+    {
+      "siteId": "bench_b2_lua",
+      "name": "Lua PG 777",
+      "domain": "luapg777.com.br",
+      "linked": true,
+      "binding": {
+        "site_id": "bench_b2_lua",
+        "website_id": "70904616-7923-501c-a2ce-f62de10c9546",
+        "domain": "luapg777.com.br",
+        "name": "Lua PG 777"
+      },
+      "tracker": {
+        "websiteId": "70904616-7923-501c-a2ce-f62de10c9546",
+        "scriptUrl": "https://stats.brasilgiro.com/script.js",
+        "domain": "luapg777.com.br"
+      },
+      "remoteWebsite": {
+        "id": "70904616-7923-501c-a2ce-f62de10c9546",
+        "name": "Lua PG 777",
+        "domain": "luapg777.com.br"
+      },
+      "overviewStatus": "ok",
+      "stats7d": {
+        "pageviews": 0,
+        "visitors": 0,
+        "visits": 0,
+        "bounces": 0,
+        "totaltime": 0,
+        "comparison": {
+          "pageviews": 0,
+          "visitors": 0,
+          "visits": 0,
+          "bounces": 0,
+          "totaltime": 0
+        }
+      }
+    },
+    {
+      "siteId": "bench_b2_ritmo",
+      "name": "Ritmo 777",
+      "domain": "ritmo777.com.br",
+      "linked": true,
+      "binding": {
+        "site_id": "bench_b2_ritmo",
+        "website_id": "ebb625ea-c310-51cb-8524-ca7f3ee81a31",
+        "domain": "ritmo777.com.br",
+        "name": "Ritmo 777"
+      },
+      "tracker": {
+        "websiteId": "ebb625ea-c310-51cb-8524-ca7f3ee81a31",
+        "scriptUrl": "https://stats.brasilgiro.com/script.js",
+        "domain": "ritmo777.com.br"
+      },
+      "remoteWebsite": {
+        "id": "ebb625ea-c310-51cb-8524-ca7f3ee81a31",
+        "name": "Ritmo 777",
+        "domain": "ritmo777.com.br"
+      },
+      "overviewStatus": "ok",
+      "stats7d": {
+        "pageviews": 0,
+        "visitors": 0,
+        "visits": 0,
+        "bounces": 0,
+        "totaltime": 0,
+        "comparison": {
+          "pageviews": 0,
+          "visitors": 0,
+          "visits": 0,
+          "bounces": 0,
+          "totaltime": 0
+        }
+      }
+    },
+    {
+      "siteId": "bench_b2_trevo",
+      "name": "Trevo PG 777",
+      "domain": "trevopg777.com.br",
+      "linked": true,
+      "binding": {
+        "site_id": "bench_b2_trevo",
+        "website_id": "8aa68efd-0a82-54e6-94c7-c9e824b2bc44",
+        "domain": "trevopg777.com.br",
+        "name": "Trevo PG 777"
+      },
+      "tracker": {
+        "websiteId": "8aa68efd-0a82-54e6-94c7-c9e824b2bc44",
+        "scriptUrl": "https://stats.brasilgiro.com/script.js",
+        "domain": "trevopg777.com.br"
+      },
+      "remoteWebsite": {
+        "id": "8aa68efd-0a82-54e6-94c7-c9e824b2bc44",
+        "name": "Trevo PG 777",
+        "domain": "trevopg777.com.br"
+      },
+      "overviewStatus": "ok",
+      "stats7d": {
+        "pageviews": 0,
+        "visitors": 0,
+        "visits": 0,
+        "bounces": 0,
+        "totaltime": 0,
+        "comparison": {
+          "pageviews": 0,
+          "visitors": 0,
+          "visits": 0,
+          "bounces": 0,
+          "totaltime": 0
+        }
+      }
+    },
+    {
+      "siteId": "bench_b2_viva",
+      "name": "Viva PG 777",
+      "domain": "vivapg777.com.br",
+      "linked": true,
+      "binding": {
+        "site_id": "bench_b2_viva",
+        "website_id": "bf26ea04-a850-5a51-8c55-51173aeef049",
+        "domain": "vivapg777.com.br",
+        "name": "Viva PG 777"
+      },
+      "tracker": {
+        "websiteId": "bf26ea04-a850-5a51-8c55-51173aeef049",
+        "scriptUrl": "https://stats.brasilgiro.com/script.js",
+        "domain": "vivapg777.com.br"
+      },
+      "remoteWebsite": {
+        "id": "bf26ea04-a850-5a51-8c55-51173aeef049",
+        "name": "Viva PG 777",
+        "domain": "vivapg777.com.br"
+      },
+      "overviewStatus": "ok",
+      "stats7d": {
+        "pageviews": 0,
+        "visitors": 0,
+        "visits": 0,
+        "bounces": 0,
+        "totaltime": 0,
+        "comparison": {
+          "pageviews": 0,
+          "visitors": 0,
+          "visits": 0,
+          "bounces": 0,
+          "totaltime": 0
+        }
+      }
+    }
+  ],
+  "afterBindingCount": 25,
+  "existingBindingsUnchanged": true,
+  "uniqueWebsiteIds": 10,
+  "adminSso": {
+    "url": "https://stats.brasilgiro.com/brazil-sso",
+    "ticketCreated": true
+  },
+  "serverBackup": "/opt/brazil-site-group/backups/benchmark-analytics-20261204/20261204T103734Z-bindings.json"
+}

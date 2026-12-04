@@ -1,0 +1,428 @@
+{
+  "checkedAt": "2026-12-04T10:44:40.471Z",
+  "method": "Production Nginx snapshots replayed at each intended domain because public DNS is pending; live HTTPS Umami SDK loaded. Every event is intercepted before submission, so this test adds no visitor data.",
+  "sites": 10,
+  "pages": 40,
+  "eventsSubmitted": 0,
+  "sdkSha256": [
+    "673c7f43732f4b1bb27965c5121cbd6455746bcd4ccec3f82798f8054475b17e"
+  ],
+  "results": [
+    {
+      "domain": "arcopg.com.br",
+      "mode": "pageviews",
+      "checks": [
+        {
+          "path": "/",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "573ce040-3943-5768-ae45-1665f7c42ce4",
+          "hostname": "arcopg.com.br",
+          "eventUrl": "http://arcopg.com.br/"
+        },
+        {
+          "path": "/guias",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "573ce040-3943-5768-ae45-1665f7c42ce4",
+          "hostname": "arcopg.com.br",
+          "eventUrl": "http://arcopg.com.br/guias"
+        },
+        {
+          "path": "/guia/jogos-casuais-por-que-o-formato-curto-importa",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "573ce040-3943-5768-ae45-1665f7c42ce4",
+          "hostname": "arcopg.com.br",
+          "eventUrl": "http://arcopg.com.br/guia/jogos-casuais-por-que-o-formato-curto-importa"
+        },
+        {
+          "path": "/buscar?q=celular",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "573ce040-3943-5768-ae45-1665f7c42ce4",
+          "hostname": "arcopg.com.br",
+          "eventUrl": "http://arcopg.com.br/buscar?q=celular"
+        }
+      ],
+      "errors": [],
+      "unexpectedRequests": []
+    },
+    {
+      "domain": "brisa777.com.br",
+      "mode": "pageviews",
+      "checks": [
+        {
+          "path": "/",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "b9219065-54f0-5c31-99b5-65d29b46922c",
+          "hostname": "brisa777.com.br",
+          "eventUrl": "http://brisa777.com.br/"
+        },
+        {
+          "path": "/guias",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "b9219065-54f0-5c31-99b5-65d29b46922c",
+          "hostname": "brisa777.com.br",
+          "eventUrl": "http://brisa777.com.br/guias"
+        },
+        {
+          "path": "/guia/slots-mesas-e-transmissoes-categorias-que-nao-sao-sinonimas",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "b9219065-54f0-5c31-99b5-65d29b46922c",
+          "hostname": "brisa777.com.br",
+          "eventUrl": "http://brisa777.com.br/guia/slots-mesas-e-transmissoes-categorias-que-nao-sao-sinonimas"
+        },
+        {
+          "path": "/buscar?q=celular",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "b9219065-54f0-5c31-99b5-65d29b46922c",
+          "hostname": "brisa777.com.br",
+          "eventUrl": "http://brisa777.com.br/buscar?q=celular"
+        }
+      ],
+      "errors": [],
+      "unexpectedRequests": []
+    },
+    {
+      "domain": "nexopg.com.br",
+      "mode": "pageviews",
+      "checks": [
+        {
+          "path": "/",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "ca8aa96d-513d-50d7-b2c6-3366f0993936",
+          "hostname": "nexopg.com.br",
+          "eventUrl": "http://nexopg.com.br/"
+        },
+        {
+          "path": "/guias",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "ca8aa96d-513d-50d7-b2c6-3366f0993936",
+          "hostname": "nexopg.com.br",
+          "eventUrl": "http://nexopg.com.br/guias"
+        },
+        {
+          "path": "/guia/wild-bandito-comece-pela-leitura-da-tela",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "ca8aa96d-513d-50d7-b2c6-3366f0993936",
+          "hostname": "nexopg.com.br",
+          "eventUrl": "http://nexopg.com.br/guia/wild-bandito-comece-pela-leitura-da-tela"
+        },
+        {
+          "path": "/buscar?q=celular",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "ca8aa96d-513d-50d7-b2c6-3366f0993936",
+          "hostname": "nexopg.com.br",
+          "eventUrl": "http://nexopg.com.br/buscar?q=celular"
+        }
+      ],
+      "errors": [],
+      "unexpectedRequests": []
+    },
+    {
+      "domain": "pulsopg.com.br",
+      "mode": "pageviews",
+      "checks": [
+        {
+          "path": "/",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "f67bb4a0-1a34-5193-b5bc-cb0d36ba0baa",
+          "hostname": "pulsopg.com.br",
+          "eventUrl": "http://pulsopg.com.br/"
+        },
+        {
+          "path": "/guias",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "f67bb4a0-1a34-5193-b5bc-cb0d36ba0baa",
+          "hostname": "pulsopg.com.br",
+          "eventUrl": "http://pulsopg.com.br/guias"
+        },
+        {
+          "path": "/guia/mahjong-ways-simbolos-e-transformacoes-em-perspectiva",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "f67bb4a0-1a34-5193-b5bc-cb0d36ba0baa",
+          "hostname": "pulsopg.com.br",
+          "eventUrl": "http://pulsopg.com.br/guia/mahjong-ways-simbolos-e-transformacoes-em-perspectiva"
+        },
+        {
+          "path": "/buscar?q=celular",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "f67bb4a0-1a34-5193-b5bc-cb0d36ba0baa",
+          "hostname": "pulsopg.com.br",
+          "eventUrl": "http://pulsopg.com.br/buscar?q=celular"
+        }
+      ],
+      "errors": [],
+      "unexpectedRequests": []
+    },
+    {
+      "domain": "velapg.com.br",
+      "mode": "pageviews",
+      "checks": [
+        {
+          "path": "/",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "99a7e486-9807-517d-b480-79bb22d1b393",
+          "hostname": "velapg.com.br",
+          "eventUrl": "http://velapg.com.br/"
+        },
+        {
+          "path": "/guias",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "99a7e486-9807-517d-b480-79bb22d1b393",
+          "hostname": "velapg.com.br",
+          "eventUrl": "http://velapg.com.br/guias"
+        },
+        {
+          "path": "/guia/evento-mercado-e-bilhete-leia-cada-etapa",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "99a7e486-9807-517d-b480-79bb22d1b393",
+          "hostname": "velapg.com.br",
+          "eventUrl": "http://velapg.com.br/guia/evento-mercado-e-bilhete-leia-cada-etapa"
+        },
+        {
+          "path": "/buscar?q=celular",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "99a7e486-9807-517d-b480-79bb22d1b393",
+          "hostname": "velapg.com.br",
+          "eventUrl": "http://velapg.com.br/buscar?q=celular"
+        }
+      ],
+      "errors": [],
+      "unexpectedRequests": []
+    },
+    {
+      "domain": "brilhopg.com.br",
+      "mode": "pageviews",
+      "checks": [
+        {
+          "path": "/",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "7d88933e-a6f0-5b6a-aa6d-5252ef014265",
+          "hostname": "brilhopg.com.br",
+          "eventUrl": "http://brilhopg.com.br/"
+        },
+        {
+          "path": "/guias",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "7d88933e-a6f0-5b6a-aa6d-5252ef014265",
+          "hostname": "brilhopg.com.br",
+          "eventUrl": "http://brilhopg.com.br/guias"
+        },
+        {
+          "path": "/guia/fortune-dragon-leia-o-quadro-principal-e-o-multiplicador",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "7d88933e-a6f0-5b6a-aa6d-5252ef014265",
+          "hostname": "brilhopg.com.br",
+          "eventUrl": "http://brilhopg.com.br/guia/fortune-dragon-leia-o-quadro-principal-e-o-multiplicador"
+        },
+        {
+          "path": "/buscar?q=celular",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "7d88933e-a6f0-5b6a-aa6d-5252ef014265",
+          "hostname": "brilhopg.com.br",
+          "eventUrl": "http://brilhopg.com.br/buscar?q=celular"
+        }
+      ],
+      "errors": [],
+      "unexpectedRequests": []
+    },
+    {
+      "domain": "luapg777.com.br",
+      "mode": "pageviews",
+      "checks": [
+        {
+          "path": "/",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "70904616-7923-501c-a2ce-f62de10c9546",
+          "hostname": "luapg777.com.br",
+          "eventUrl": "http://luapg777.com.br/"
+        },
+        {
+          "path": "/guias",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "70904616-7923-501c-a2ce-f62de10c9546",
+          "hostname": "luapg777.com.br",
+          "eventUrl": "http://luapg777.com.br/guias"
+        },
+        {
+          "path": "/guia/fortune-tiger-reconheca-a-identidade-antes-dos-indicadores",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "70904616-7923-501c-a2ce-f62de10c9546",
+          "hostname": "luapg777.com.br",
+          "eventUrl": "http://luapg777.com.br/guia/fortune-tiger-reconheca-a-identidade-antes-dos-indicadores"
+        },
+        {
+          "path": "/buscar?q=celular",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "70904616-7923-501c-a2ce-f62de10c9546",
+          "hostname": "luapg777.com.br",
+          "eventUrl": "http://luapg777.com.br/buscar?q=celular"
+        }
+      ],
+      "errors": [],
+      "unexpectedRequests": []
+    },
+    {
+      "domain": "ritmo777.com.br",
+      "mode": "pageviews",
+      "checks": [
+        {
+          "path": "/",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "ebb625ea-c310-51cb-8524-ca7f3ee81a31",
+          "hostname": "ritmo777.com.br",
+          "eventUrl": "http://ritmo777.com.br/"
+        },
+        {
+          "path": "/guias",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "ebb625ea-c310-51cb-8524-ca7f3ee81a31",
+          "hostname": "ritmo777.com.br",
+          "eventUrl": "http://ritmo777.com.br/guias"
+        },
+        {
+          "path": "/guia/sugar-rush-leia-o-grupo-depois-a-sequencia",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "ebb625ea-c310-51cb-8524-ca7f3ee81a31",
+          "hostname": "ritmo777.com.br",
+          "eventUrl": "http://ritmo777.com.br/guia/sugar-rush-leia-o-grupo-depois-a-sequencia"
+        },
+        {
+          "path": "/buscar?q=celular",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "ebb625ea-c310-51cb-8524-ca7f3ee81a31",
+          "hostname": "ritmo777.com.br",
+          "eventUrl": "http://ritmo777.com.br/buscar?q=celular"
+        }
+      ],
+      "errors": [],
+      "unexpectedRequests": []
+    },
+    {
+      "domain": "trevopg777.com.br",
+      "mode": "pageviews",
+      "checks": [
+        {
+          "path": "/",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "8aa68efd-0a82-54e6-94c7-c9e824b2bc44",
+          "hostname": "trevopg777.com.br",
+          "eventUrl": "http://trevopg777.com.br/"
+        },
+        {
+          "path": "/guias",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "8aa68efd-0a82-54e6-94c7-c9e824b2bc44",
+          "hostname": "trevopg777.com.br",
+          "eventUrl": "http://trevopg777.com.br/guias"
+        },
+        {
+          "path": "/guia/fortune-dragon-um-mapa-para-os-elementos-da-tela",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "8aa68efd-0a82-54e6-94c7-c9e824b2bc44",
+          "hostname": "trevopg777.com.br",
+          "eventUrl": "http://trevopg777.com.br/guia/fortune-dragon-um-mapa-para-os-elementos-da-tela"
+        },
+        {
+          "path": "/buscar?q=celular",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "8aa68efd-0a82-54e6-94c7-c9e824b2bc44",
+          "hostname": "trevopg777.com.br",
+          "eventUrl": "http://trevopg777.com.br/buscar?q=celular"
+        }
+      ],
+      "errors": [],
+      "unexpectedRequests": []
+    },
+    {
+      "domain": "vivapg777.com.br",
+      "mode": "pageviews",
+      "checks": [
+        {
+          "path": "/",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "bf26ea04-a850-5a51-8c55-51173aeef049",
+          "hostname": "vivapg777.com.br",
+          "eventUrl": "http://vivapg777.com.br/"
+        },
+        {
+          "path": "/guias",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "bf26ea04-a850-5a51-8c55-51173aeef049",
+          "hostname": "vivapg777.com.br",
+          "eventUrl": "http://vivapg777.com.br/guias"
+        },
+        {
+          "path": "/guia/double-fortune-uma-celebracao-como-linguagem-visual",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "bf26ea04-a850-5a51-8c55-51173aeef049",
+          "hostname": "vivapg777.com.br",
+          "eventUrl": "http://vivapg777.com.br/guia/double-fortune-uma-celebracao-como-linguagem-visual"
+        },
+        {
+          "path": "/buscar?q=celular",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "bf26ea04-a850-5a51-8c55-51173aeef049",
+          "hostname": "vivapg777.com.br",
+          "eventUrl": "http://vivapg777.com.br/buscar?q=celular"
+        }
+      ],
+      "errors": [],
+      "unexpectedRequests": []
+    },
+    {
+      "domain": "arcopg.com.br",
+      "mode": "Do Not Track",
+      "checks": [
+        {
+          "path": "/",
+          "scripts": 0,
+          "events": 0,
+          "websiteId": null,
+          "hostname": null,
+          "eventUrl": null
+        }
+      ],
+      "errors": [],
+      "unexpectedRequests": []
+    }
+  ]
+}

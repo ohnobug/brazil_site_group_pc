@@ -1,0 +1,126 @@
+{
+  "checkedAt": "2026-12-04T10:37:58.261071+00:00",
+  "domains": [
+    {
+      "domain": "nexopg.com.br",
+      "name": "Nexo PG",
+      "dnsError": "[Errno 11001] getaddrinfo failed",
+      "http": {
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "https": {
+        "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+      },
+      "publicHttpsReady": false
+    },
+    {
+      "domain": "arcopg.com.br",
+      "name": "Arco PG",
+      "dnsError": "[Errno 11001] getaddrinfo failed",
+      "http": {
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "https": {
+        "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+      },
+      "publicHttpsReady": false
+    },
+    {
+      "domain": "velapg.com.br",
+      "name": "Vela PG",
+      "dnsError": "[Errno 11001] getaddrinfo failed",
+      "http": {
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "https": {
+        "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+      },
+      "publicHttpsReady": false
+    },
+    {
+      "domain": "pulsopg.com.br",
+      "name": "Pulso PG",
+      "dnsError": "[Errno 11001] getaddrinfo failed",
+      "http": {
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "https": {
+        "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+      },
+      "publicHttpsReady": false
+    },
+    {
+      "domain": "brisa777.com.br",
+      "name": "Brisa 777",
+      "dnsError": "[Errno 11001] getaddrinfo failed",
+      "http": {
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "https": {
+        "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+      },
+      "publicHttpsReady": false
+    },
+    {
+      "domain": "brilhopg.com.br",
+      "name": "Brilho PG",
+      "dnsError": "[Errno 11001] getaddrinfo failed",
+      "http": {
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "https": {
+        "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+      },
+      "publicHttpsReady": false
+    },
+    {
+      "domain": "luapg777.com.br",
+      "name": "Lua PG 777",
+      "dnsError": "[Errno 11001] getaddrinfo failed",
+      "http": {
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "https": {
+        "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+      },
+      "publicHttpsReady": false
+    },
+    {
+      "domain": "ritmo777.com.br",
+      "name": "Ritmo 777",
+      "dnsError": "[Errno 11001] getaddrinfo failed",
+      "http": {
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "https": {
+        "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+      },
+      "publicHttpsReady": false
+    },
+    {
+      "domain": "trevopg777.com.br",
+      "name": "Trevo PG 777",
+      "dnsError": "[Errno 11001] getaddrinfo failed",
+      "http": {
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "https": {
+        "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+      },
+      "publicHttpsReady": false
+    },
+    {
+      "domain": "vivapg777.com.br",
+      "name": "Viva PG 777",
+      "dnsError": "[Errno 11001] getaddrinfo failed",
+      "http": {
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      "https": {
+        "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+      },
+      "publicHttpsReady": false
+    }
+  ],
+  "httpsReady": 0
+}

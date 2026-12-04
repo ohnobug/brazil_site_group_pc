@@ -1,0 +1,68 @@
+{
+  "checkedAt": "2026-12-04T10:41:57.791Z",
+  "method": "Production Nginx snapshots replayed at each intended domain because public DNS is pending; live HTTPS Umami SDK loaded. Every event is intercepted before submission, so this test adds no visitor data.",
+  "sites": 1,
+  "pages": 4,
+  "eventsSubmitted": 0,
+  "sdkSha256": [
+    "673c7f43732f4b1bb27965c5121cbd6455746bcd4ccec3f82798f8054475b17e"
+  ],
+  "results": [
+    {
+      "domain": "arcopg.com.br",
+      "mode": "pageviews",
+      "checks": [
+        {
+          "path": "/",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "573ce040-3943-5768-ae45-1665f7c42ce4",
+          "hostname": "arcopg.com.br",
+          "eventUrl": "http://arcopg.com.br/"
+        },
+        {
+          "path": "/guias",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "573ce040-3943-5768-ae45-1665f7c42ce4",
+          "hostname": "arcopg.com.br",
+          "eventUrl": "http://arcopg.com.br/guias"
+        },
+        {
+          "path": "/guia/jogos-casuais-por-que-o-formato-curto-importa",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "573ce040-3943-5768-ae45-1665f7c42ce4",
+          "hostname": "arcopg.com.br",
+          "eventUrl": "http://arcopg.com.br/guia/jogos-casuais-por-que-o-formato-curto-importa"
+        },
+        {
+          "path": "/buscar?q=celular",
+          "scripts": 1,
+          "events": 1,
+          "websiteId": "573ce040-3943-5768-ae45-1665f7c42ce4",
+          "hostname": "arcopg.com.br",
+          "eventUrl": "http://arcopg.com.br/buscar?q=celular"
+        }
+      ],
+      "errors": [],
+      "unexpectedRequests": []
+    },
+    {
+      "domain": "arcopg.com.br",
+      "mode": "Do Not Track",
+      "checks": [
+        {
+          "path": "/",
+          "scripts": 0,
+          "events": 0,
+          "websiteId": null,
+          "hostname": null,
+          "eventUrl": null
+        }
+      ],
+      "errors": [],
+      "unexpectedRequests": []
+    }
+  ]
+}

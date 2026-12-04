@@ -1,0 +1,91 @@
+{
+  "checkedAt": "2026-12-04T10:36:33.982286+00:00",
+  "configured": true,
+  "publicUrl": "https://stats.brasilgiro.com",
+  "beforeBindingCount": 15,
+  "sites": [
+    {
+      "siteId": "bench_b1_arco",
+      "name": "Arco PG",
+      "domain": "arcopg.com.br",
+      "linked": false,
+      "binding": null,
+      "tracker": null
+    },
+    {
+      "siteId": "bench_b1_brisa",
+      "name": "Brisa 777",
+      "domain": "brisa777.com.br",
+      "linked": false,
+      "binding": null,
+      "tracker": null
+    },
+    {
+      "siteId": "bench_b1_nexo",
+      "name": "Nexo PG",
+      "domain": "nexopg.com.br",
+      "linked": false,
+      "binding": null,
+      "tracker": null
+    },
+    {
+      "siteId": "bench_b1_pulso",
+      "name": "Pulso PG",
+      "domain": "pulsopg.com.br",
+      "linked": false,
+      "binding": null,
+      "tracker": null
+    },
+    {
+      "siteId": "bench_b1_vela",
+      "name": "Vela PG",
+      "domain": "velapg.com.br",
+      "linked": false,
+      "binding": null,
+      "tracker": null
+    },
+    {
+      "siteId": "bench_b2_brilho",
+      "name": "Brilho PG",
+      "domain": "brilhopg.com.br",
+      "linked": false,
+      "binding": null,
+      "tracker": null
+    },
+    {
+      "siteId": "bench_b2_lua",
+      "name": "Lua PG 777",
+      "domain": "luapg777.com.br",
+      "linked": false,
+      "binding": null,
+      "tracker": null
+    },
+    {
+      "siteId": "bench_b2_ritmo",
+      "name": "Ritmo 777",
+      "domain": "ritmo777.com.br",
+      "linked": false,
+      "binding": null,
+      "tracker": null
+    },
+    {
+      "siteId": "bench_b2_trevo",
+      "name": "Trevo PG 777",
+      "domain": "trevopg777.com.br",
+      "linked": false,
+      "binding": null,
+      "tracker": null
+    },
+    {
+      "siteId": "bench_b2_viva",
+      "name": "Viva PG 777",
+      "domain": "vivapg777.com.br",
+      "linked": false,
+      "binding": null,
+      "tracker": null
+    }
+  ],
+  "afterBindingCount": 15,
+  "existingBindingsUnchanged": true,
+  "uniqueWebsiteIds": 0
+}
