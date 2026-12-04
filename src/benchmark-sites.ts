@@ -1,6 +1,9 @@
 import type { Request, Response, NextFunction } from 'express';
 import type { PublicContent } from '../shared/types/content';
-import catalog from './generated/benchmark-batch1.json';
+import firstBatch from './generated/benchmark-batch1.json';
+import secondBatch from './generated/benchmark-batch2.json';
+
+const catalog = [...firstBatch, ...secondBatch];
 
 export const benchmarkSites = catalog;
 const art = ['puzzle','arcade','strategy','mobile','guide','journey'];

@@ -1,0 +1,7 @@
+<section class="brilho-opening">
+ <div class="brilho-caption"><span class="eyebrow"><%= design.tagline %></span><span><%= articles.length %> guias · <%= categories.length %> coleções</span></div>
+ <div class="brilho-stage"><div><h1><%= heading %></h1><p><%= design.intro %></p><a class="button" href="/guias">Acender uma ideia ↗</a></div><img src="/benchmarks/art/spotlight.svg" width="900" height="640" alt="Um livro iluminado, pronto para uma nova descoberta"></div>
+</section>
+<nav class="brilho-topics" aria-label="Escolha um assunto"><% categories.forEach((c,i)=>{ %><a href="<%= c.href %>"><span>0<%= i+1 %></span><h2><%= c.name %></h2><b>↗</b></a><% }) %></nav>
+<section class="content-section"><div class="section-heading"><div><p class="eyebrow">No centro da conversa</p><h2>Uma leitura abre possibilidades.</h2></div><a href="/guias" class="text-link">Ver a seleção ↗</a></div><div class="brilho-reading"><% articles.forEach((item,i)=>{ %><%- include('card',{item,i}) %><% }) %></div></section>
+<section class="brilho-note"><p class="eyebrow">Comece com uma pergunta</p><h2>Qual detalhe você quer entender melhor?</h2><a class="button secondary" href="/buscar">Pesquisar um assunto ↗</a></section>

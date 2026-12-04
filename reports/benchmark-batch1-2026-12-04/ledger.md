@@ -1,18 +1,23 @@
 # 站点对标与制作台账
 
-已采集可用站点 293 个；本批选用 5 个；剩余待选 288 个。对标标记不表示复制原站代码。
+已采集可用站点 293 个；已选对标 10 个；剩余待选 283 个。对标标记不表示复制原站代码。全部采集文件保留。
 
-## 首批五站
+## 已选对标站
 
-| 新站 | 对标网站 | 新布局 | 状态 | 候选域名 | 预览 |
+| 新站 | 对标网站 | 原创布局 | 状态 | 已购/候选域名 | 本机预览 |
 |---|---|---|---|---|---|
-| Vela PG | https://1859bet.com.br/ | mobile | 已接入后台，待绑定域名 | velapg.com.br（待注册绑定） | http://127.0.0.1:4313/ |
-| Nexo PG | https://2010b.com.br/ | directory | 已接入后台，待绑定域名 | nexopg.com.br（待注册绑定） | http://127.0.0.1:4311/ |
-| Brisa 777 | https://betef.com.br/ | discovery | 已接入后台，待绑定域名 | brisa777.com.br（待注册绑定） | http://127.0.0.1:4315/ |
-| Arco PG | https://ir6.com.br/ | journal | 已接入后台，待绑定域名 | arcopg.com.br（待注册绑定） | http://127.0.0.1:4312/ |
-| Pulso PG | https://valeu777.com.br/ | library | 已接入后台，待绑定域名 | pulsopg.com.br（待注册绑定） | http://127.0.0.1:4314/ |
+| Vela PG | https://1859bet.com.br/ | 移动指南 | 已绑定已购域名，待上线核验 | velapg.com.br | http://127.0.0.1:4313/ |
+| Lua PG 777 | https://1994win.com.br/ | 夜读书签 | 已绑定已购域名，待上线核验 | luapg777.com.br | http://127.0.0.1:4317/ |
+| Nexo PG | https://2010b.com.br/ | 目录导航 | 已绑定已购域名，待上线核验 | nexopg.com.br | http://127.0.0.1:4311/ |
+| Brilho PG | https://28bet.com.br/ | 聚光阅读台 | 已绑定已购域名，待上线核验 | brilhopg.com.br | http://127.0.0.1:4316/ |
+| Ritmo 777 | https://3355win.com.br/ | 编号阅读带 | 已绑定已购域名，待上线核验 | ritmo777.com.br | http://127.0.0.1:4318/ |
+| Trevo PG 777 | https://36slots.com.br/ | 分类地图 | 已绑定已购域名，待上线核验 | trevopg777.com.br | http://127.0.0.1:4319/ |
+| Viva PG 777 | https://777lily.com.br/ | 生活杂志 | 已绑定已购域名，待上线核验 | vivapg777.com.br | http://127.0.0.1:4320/ |
+| Brisa 777 | https://betef.com.br/ | 探索门户 | 已绑定已购域名，待上线核验 | brisa777.com.br | http://127.0.0.1:4315/ |
+| Arco PG | https://ir6.com.br/ | 编辑杂志 | 已绑定已购域名，待上线核验 | arcopg.com.br | http://127.0.0.1:4312/ |
+| Pulso PG | https://valeu777.com.br/ | 知识索引 | 已绑定已购域名，待上线核验 | pulsopg.com.br | http://127.0.0.1:4314/ |
 
-## 剩余待选 288 站
+## 剩余待选 283 站
 
 | 对标域名 | 已采集页面 | 采集状态 | 制作状态 |
 |---|---:|---|---|
@@ -29,7 +34,6 @@
 | 18gbet.com.br | 431 | complete | 待选择 |
 | 192bet.com.br | 403 | complete | 待选择 |
 | 1948bet.com.br | 25 | complete | 待选择 |
-| 1994win.com.br | 199 | complete | 待选择 |
 | 2025happy.com.br | 17 | partial | 待选择 |
 | 2090winbet.com.br | 346 | complete | 待选择 |
 | 2216bet.com.br | 13 | complete | 待选择 |
@@ -40,17 +44,14 @@
 | 27bgame.com.br | 13 | partial | 待选择 |
 | 27ff.com.br | 17 | complete | 待选择 |
 | 27gamebet.com.br | 220 | complete | 待选择 |
-| 28bet.com.br | 40 | complete | 待选择 |
 | 2lbet.com.br | 17 | partial | 待选择 |
 | 2rbet.com.br | 40 | complete | 待选择 |
-| 3355win.com.br | 320 | complete | 待选择 |
 | 33r.com.br | 17 | partial | 待选择 |
 | 34bet.com.br | 18 | complete | 待选择 |
 | 35cbet.com.br | 18 | complete | 待选择 |
 | 35mbet.com.br | 199 | complete | 待选择 |
 | 3633betbet.com.br | 17 | complete | 待选择 |
 | 365riobet.com.br | 199 | complete | 待选择 |
-| 36slots.com.br | 327 | complete | 待选择 |
 | 36t.com.br | 13 | complete | 待选择 |
 | 36tbet.com.br | 13 | complete | 待选择 |
 | 3755bet.com.br | 199 | complete | 待选择 |
@@ -114,7 +115,6 @@
 | 7722bet.com.br | 431 | complete | 待选择 |
 | 776bet.com.br | 17 | complete | 待选择 |
 | 776v.com.br | 17 | partial | 待选择 |
-| 777lily.com.br | 346 | complete | 待选择 |
 | 777rr.com.br | 18 | complete | 待选择 |
 | 777t3.com.br | 403 | complete | 待选择 |
 | 779pgbet.com.br | 320 | complete | 待选择 |
@@ -305,4 +305,4 @@
 | zz789.com.br | 50 | complete | 待选择 |
 | zzwin69.com.br | 431 | complete | 待选择 |
 
-记录源：ledger.json。后台通过站点的 referenceUrl 和 notes 保存同一对标关系，模板按稳定站点 ID 关联。新品牌、EJS、CSS、插画与初始文章均为本项目新制作。
+记录源：ledger.json。后台 referenceUrl 和 notes 保存同一对标关系，模板按稳定站点 ID 关联。原有五站与本次新制十站的十五域名总表另见域名对应记录。

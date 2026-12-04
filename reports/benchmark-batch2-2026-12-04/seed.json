@@ -1,0 +1,596 @@
+{
+  "version": 2,
+  "sites": [
+    {
+      "id": "bench_b2_brilho",
+      "name": "Brilho PG",
+      "domain": "brilhopg.com.br",
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "enabled": false,
+      "demo": false,
+      "description": "Um ponto de encontro para entender experiências digitais, escolher um assunto e encontrar uma leitura que faz sentido para você.",
+      "notes": "第二批原创站 B2-1；对标 28bet.com.br；已购域名 brilhopg.com.br，待公网解析与上线核验；保留原有五站。",
+      "referenceUrl": "https://28bet.com.br/",
+      "nginxConfig": "",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    },
+    {
+      "id": "bench_b2_lua",
+      "name": "Lua PG 777",
+      "domain": "luapg777.com.br",
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "enabled": false,
+      "demo": false,
+      "description": "Leituras sobre jogos, interfaces e pequenos hábitos. Um lugar tranquilo para explorar um tema e seguir por curiosidade.",
+      "notes": "第二批原创站 B2-2；对标 1994win.com.br；已购域名 luapg777.com.br，待公网解析与上线核验；保留原有五站。",
+      "referenceUrl": "https://1994win.com.br/",
+      "nginxConfig": "",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    },
+    {
+      "id": "bench_b2_ritmo",
+      "name": "Ritmo 777",
+      "domain": "ritmo777.com.br",
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "enabled": false,
+      "demo": false,
+      "description": "Conheça um conceito, leia um guia e volte quando quiser. Organize a sua descoberta digital em passos que cabem na sua rotina.",
+      "notes": "第二批原创站 B2-3；对标 3355win.com.br；已购域名 ritmo777.com.br，待公网解析与上线核验；保留原有五站。",
+      "referenceUrl": "https://3355win.com.br/",
+      "nginxConfig": "",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    },
+    {
+      "id": "bench_b2_trevo",
+      "name": "Trevo PG 777",
+      "domain": "trevopg777.com.br",
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "enabled": false,
+      "demo": false,
+      "description": "Coleções que aproximam jogos, navegação e ideias práticas. Escolha uma trilha, observe os detalhes e explore no seu próprio passo.",
+      "notes": "第二批原创站 B2-4；对标 36slots.com.br；已购域名 trevopg777.com.br，待公网解析与上线核验；保留原有五站。",
+      "referenceUrl": "https://36slots.com.br/",
+      "nginxConfig": "",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    },
+    {
+      "id": "bench_b2_viva",
+      "name": "Viva PG 777",
+      "domain": "vivapg777.com.br",
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "enabled": false,
+      "demo": false,
+      "description": "Conteúdos para abrir novas perspectivas sobre jogos e experiências digitais. Escolha o que combina com o seu momento e aproveite a leitura.",
+      "notes": "第二批原创站 B2-5；对标 777lily.com.br；已购域名 vivapg777.com.br，待公网解析与上线核验；保留原有五站。",
+      "referenceUrl": "https://777lily.com.br/",
+      "nginxConfig": "",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "bench_b2_brilho_c_jogos",
+      "siteId": "bench_b2_brilho",
+      "name": "Jogos e ideias",
+      "slug": "jogos",
+      "description": "Jogos e ideias · Brilho PG"
+    },
+    {
+      "id": "bench_b2_brilho_c_celular",
+      "siteId": "bench_b2_brilho",
+      "name": "No celular",
+      "slug": "celular",
+      "description": "No celular · Brilho PG"
+    },
+    {
+      "id": "bench_b2_brilho_c_guias",
+      "siteId": "bench_b2_brilho",
+      "name": "Guias de descoberta",
+      "slug": "guias",
+      "description": "Guias de descoberta · Brilho PG"
+    },
+    {
+      "id": "bench_b2_lua_c_jogos",
+      "siteId": "bench_b2_lua",
+      "name": "Jogos e ideias",
+      "slug": "jogos",
+      "description": "Jogos e ideias · Lua PG 777"
+    },
+    {
+      "id": "bench_b2_lua_c_celular",
+      "siteId": "bench_b2_lua",
+      "name": "No celular",
+      "slug": "celular",
+      "description": "No celular · Lua PG 777"
+    },
+    {
+      "id": "bench_b2_lua_c_guias",
+      "siteId": "bench_b2_lua",
+      "name": "Guias de descoberta",
+      "slug": "guias",
+      "description": "Guias de descoberta · Lua PG 777"
+    },
+    {
+      "id": "bench_b2_ritmo_c_jogos",
+      "siteId": "bench_b2_ritmo",
+      "name": "Jogos e ideias",
+      "slug": "jogos",
+      "description": "Jogos e ideias · Ritmo 777"
+    },
+    {
+      "id": "bench_b2_ritmo_c_celular",
+      "siteId": "bench_b2_ritmo",
+      "name": "No celular",
+      "slug": "celular",
+      "description": "No celular · Ritmo 777"
+    },
+    {
+      "id": "bench_b2_ritmo_c_guias",
+      "siteId": "bench_b2_ritmo",
+      "name": "Guias de descoberta",
+      "slug": "guias",
+      "description": "Guias de descoberta · Ritmo 777"
+    },
+    {
+      "id": "bench_b2_trevo_c_jogos",
+      "siteId": "bench_b2_trevo",
+      "name": "Jogos e ideias",
+      "slug": "jogos",
+      "description": "Jogos e ideias · Trevo PG 777"
+    },
+    {
+      "id": "bench_b2_trevo_c_celular",
+      "siteId": "bench_b2_trevo",
+      "name": "No celular",
+      "slug": "celular",
+      "description": "No celular · Trevo PG 777"
+    },
+    {
+      "id": "bench_b2_trevo_c_guias",
+      "siteId": "bench_b2_trevo",
+      "name": "Guias de descoberta",
+      "slug": "guias",
+      "description": "Guias de descoberta · Trevo PG 777"
+    },
+    {
+      "id": "bench_b2_viva_c_jogos",
+      "siteId": "bench_b2_viva",
+      "name": "Jogos e ideias",
+      "slug": "jogos",
+      "description": "Jogos e ideias · Viva PG 777"
+    },
+    {
+      "id": "bench_b2_viva_c_celular",
+      "siteId": "bench_b2_viva",
+      "name": "No celular",
+      "slug": "celular",
+      "description": "No celular · Viva PG 777"
+    },
+    {
+      "id": "bench_b2_viva_c_guias",
+      "siteId": "bench_b2_viva",
+      "name": "Guias de descoberta",
+      "slug": "guias",
+      "description": "Guias de descoberta · Viva PG 777"
+    }
+  ],
+  "articles": [
+    {
+      "id": "bench_b2_brilho_a_1",
+      "siteId": "bench_b2_brilho",
+      "title": "O detalhe que transforma um desafio de lógica",
+      "slug": "jogos-de-logica",
+      "categoryId": "bench_b2_brilho_c_jogos",
+      "summary": "Leia o cenário, descubra as restrições e experimente uma ideia por vez.",
+      "body": "<p>O detalhe que transforma um desafio de lógica.</p><p>Um desafio pode parecer complicado quando todas as possibilidades aparecem ao mesmo tempo. Comece pelo objetivo: o que precisa mudar para concluir uma etapa? Em seguida, identifique aquilo que permanece fixo. Uma restrição ajuda a reduzir o número de caminhos que você precisa testar.</p><h2>Observe antes de continuar</h2><p>Observe como o cenário responde a uma ação. Uma tentativa curta fornece informação, mesmo quando não leva ao resultado esperado. Se houver uma opção de recomeçar, use-a para comparar duas abordagens sem misturar mudanças demais.</p><h2>Para colocar em prática</h2><ul><li>Separe o objetivo das pistas.</li><li>Teste uma hipótese pequena.</li><li>Explique para si o que mudou entre duas tentativas.</li></ul><p>Explore outros guias do Brilho PG para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_brilho_a_2",
+      "siteId": "bench_b2_brilho",
+      "title": "Antes da partida, conheça os comandos",
+      "slug": "controles-e-reflexos",
+      "categoryId": "bench_b2_brilho_c_jogos",
+      "summary": "Uma boa relação entre comando e resposta deixa mais espaço para aprender.",
+      "body": "<p>Antes da partida, conheça os comandos.</p><p>Antes de acompanhar uma sequência rápida, experimente os comandos isoladamente. Descubra se uma ação depende de toque, clique, arraste ou teclado. Procure também a indicação de pausa e retorno, para que a navegação continue previsível quando você precisar interromper a experiência.</p><h2>Observe antes de continuar</h2><p>Volume, posição da tela e conforto das mãos fazem parte do primeiro contato. Aumente a dificuldade somente depois de entender o que uma ação produz. Se a resposta não estiver clara, retorne às instruções ou escolha outra experiência.</p><h2>Para colocar em prática</h2><ul><li>Localize os comandos essenciais.</li><li>Confirme a resposta visual de cada ação.</li><li>Interrompa quando a postura deixar de ser confortável.</li></ul><p>Explore outros guias do Brilho PG para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_brilho_a_3",
+      "siteId": "bench_b2_brilho",
+      "title": "Uma escolha de cada vez no jogo de estratégia",
+      "slug": "primeiros-passos-em-estrategia",
+      "categoryId": "bench_b2_brilho_c_jogos",
+      "summary": "Compare alternativas e reconheça o que você precisa saber antes de decidir.",
+      "body": "<p>Uma escolha de cada vez no jogo de estratégia.</p><p>Uma decisão de estratégia envolve possibilidades e limites. Observe quais recursos estão disponíveis e quais escolhas deixam de existir depois de uma ação. Isso ajuda a distinguir uma decisão reversível de outra que exige mais atenção.</p><h2>Observe antes de continuar</h2><p>Experimente descrever duas alternativas antes de agir. O objetivo não é prever cada detalhe, mas perceber os critérios usados na comparação. Reavaliar uma ideia diante de informação nova faz parte do processo de aprendizagem.</p><h2>Para colocar em prática</h2><ul><li>Identifique as alternativas disponíveis.</li><li>Observe custos e consequências.</li><li>Mude de plano quando o cenário mudar.</li></ul><p>Explore outros guias do Brilho PG para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_brilho_a_4",
+      "siteId": "bench_b2_brilho",
+      "title": "Seu guia de leitura para o celular",
+      "slug": "experiencia-no-celular",
+      "categoryId": "bench_b2_brilho_c_celular",
+      "summary": "Tamanho de texto, orientação e caminhos de retorno merecem atenção na tela pequena.",
+      "body": "<p>Seu guia de leitura para o celular.</p><p>Uma leitura confortável no celular começa com texto legível e navegação fácil de reconhecer. Abra um conteúdo curto, observe o espaço entre linhas e confira se os botões podem ser acionados sem toques acidentais. A orientação da tela pode melhorar a leitura de determinados conteúdos.</p><h2>Observe antes de continuar</h2><p>Evite abrir uma sequência de abas sem entender de onde veio cada página. Use os caminhos de retorno e os nomes das categorias para se orientar. Uma conexão instável pode interromper o carregamento; aguarde a resposta antes de repetir um comando.</p><h2>Para colocar em prática</h2><ul><li>Ajuste o tamanho do texto quando necessário.</li><li>Verifique o destino de um link antes de continuar.</li><li>Use a navegação da página para voltar ao assunto anterior.</li></ul><p>Explore outros guias do Brilho PG para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_brilho_a_5",
+      "siteId": "bench_b2_brilho",
+      "title": "Encontre um assunto sem abrir dez abas",
+      "slug": "encontre-seu-proximo-guia",
+      "categoryId": "bench_b2_brilho_c_guias",
+      "summary": "A busca e as categorias ajudam a transformar uma pergunta em uma leitura útil.",
+      "body": "<p>Encontre um assunto sem abrir dez abas.</p><p>Uma pergunta específica costuma facilitar a escolha de um conteúdo. Em vez de abrir tudo ao mesmo tempo, comece com uma palavra que represente a sua dúvida. Depois, use o resumo e a categoria para decidir se o guia se aproxima do que você procura.</p><h2>Observe antes de continuar</h2><p>Os resultados de uma pesquisa são pontos de partida. Compare os títulos, leia a introdução e retorne à biblioteca quando o assunto não corresponder à sua expectativa. A mesma dúvida pode exigir mais de uma leitura ou uma expressão de busca diferente.</p><h2>Para colocar em prática</h2><ul><li>Use uma palavra ligada à sua pergunta.</li><li>Confira o resumo antes de abrir outra página.</li><li>Explore a categoria para encontrar temas relacionados.</li></ul><p>Explore outros guias do Brilho PG para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_brilho_a_6",
+      "siteId": "bench_b2_brilho",
+      "title": "Como criar uma pausa que cabe no seu dia",
+      "slug": "descobertas-no-seu-tempo",
+      "categoryId": "bench_b2_brilho_c_guias",
+      "summary": "Escolha um objetivo pequeno e reserve espaço para parar, observar e voltar depois.",
+      "body": "<p>Como criar uma pausa que cabe no seu dia.</p><p>O tempo de uma experiência não precisa ser definido pela quantidade de conteúdos disponíveis. Escolha o que deseja fazer naquele intervalo: entender uma regra, conhecer um conceito ou ler um guia. Um objetivo pequeno torna mais fácil perceber quando encerrar.</p><h2>Observe antes de continuar</h2><p>Fazer uma pausa ajuda a separar curiosidade de hábito. Você pode interromper uma leitura e retomá-la depois, sem obrigação de terminar uma sequência. Considere como a atividade se encaixa no restante do dia e ajuste a duração quando necessário.</p><h2>Para colocar em prática</h2><ul><li>Defina um objetivo compatível com o seu tempo.</li><li>Intercale atividades e pausas.</li><li>Encerre quando a experiência deixar de ser interessante.</li></ul><p>Explore outros guias do Brilho PG para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_lua_a_1",
+      "siteId": "bench_b2_lua",
+      "title": "Um enigma pode começar com uma boa pergunta",
+      "slug": "jogos-de-logica",
+      "categoryId": "bench_b2_lua_c_jogos",
+      "summary": "Leia o cenário, descubra as restrições e experimente uma ideia por vez.",
+      "body": "<p>Um enigma pode começar com uma boa pergunta.</p><p>Um desafio pode parecer complicado quando todas as possibilidades aparecem ao mesmo tempo. Comece pelo objetivo: o que precisa mudar para concluir uma etapa? Em seguida, identifique aquilo que permanece fixo. Uma restrição ajuda a reduzir o número de caminhos que você precisa testar.</p><h2>Observe antes de continuar</h2><p>Observe como o cenário responde a uma ação. Uma tentativa curta fornece informação, mesmo quando não leva ao resultado esperado. Se houver uma opção de recomeçar, use-a para comparar duas abordagens sem misturar mudanças demais.</p><h2>Para colocar em prática</h2><ul><li>Separe o objetivo das pistas.</li><li>Teste uma hipótese pequena.</li><li>Explique para si o que mudou entre duas tentativas.</li></ul><p>Explore outros guias do Lua PG 777 para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_lua_a_2",
+      "siteId": "bench_b2_lua",
+      "title": "Controles simples para uma experiência confortável",
+      "slug": "controles-e-reflexos",
+      "categoryId": "bench_b2_lua_c_jogos",
+      "summary": "Uma boa relação entre comando e resposta deixa mais espaço para aprender.",
+      "body": "<p>Controles simples para uma experiência confortável.</p><p>Antes de acompanhar uma sequência rápida, experimente os comandos isoladamente. Descubra se uma ação depende de toque, clique, arraste ou teclado. Procure também a indicação de pausa e retorno, para que a navegação continue previsível quando você precisar interromper a experiência.</p><h2>Observe antes de continuar</h2><p>Volume, posição da tela e conforto das mãos fazem parte do primeiro contato. Aumente a dificuldade somente depois de entender o que uma ação produz. Se a resposta não estiver clara, retorne às instruções ou escolha outra experiência.</p><h2>Para colocar em prática</h2><ul><li>Localize os comandos essenciais.</li><li>Confirme a resposta visual de cada ação.</li><li>Interrompa quando a postura deixar de ser confortável.</li></ul><p>Explore outros guias do Lua PG 777 para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_lua_a_3",
+      "siteId": "bench_b2_lua",
+      "title": "Veja o tabuleiro antes de pensar na estratégia",
+      "slug": "primeiros-passos-em-estrategia",
+      "categoryId": "bench_b2_lua_c_jogos",
+      "summary": "Compare alternativas e reconheça o que você precisa saber antes de decidir.",
+      "body": "<p>Veja o tabuleiro antes de pensar na estratégia.</p><p>Uma decisão de estratégia envolve possibilidades e limites. Observe quais recursos estão disponíveis e quais escolhas deixam de existir depois de uma ação. Isso ajuda a distinguir uma decisão reversível de outra que exige mais atenção.</p><h2>Observe antes de continuar</h2><p>Experimente descrever duas alternativas antes de agir. O objetivo não é prever cada detalhe, mas perceber os critérios usados na comparação. Reavaliar uma ideia diante de informação nova faz parte do processo de aprendizagem.</p><h2>Para colocar em prática</h2><ul><li>Identifique as alternativas disponíveis.</li><li>Observe custos e consequências.</li><li>Mude de plano quando o cenário mudar.</li></ul><p>Explore outros guias do Lua PG 777 para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_lua_a_4",
+      "siteId": "bench_b2_lua",
+      "title": "Conforto para explorar no celular",
+      "slug": "experiencia-no-celular",
+      "categoryId": "bench_b2_lua_c_celular",
+      "summary": "Tamanho de texto, orientação e caminhos de retorno merecem atenção na tela pequena.",
+      "body": "<p>Conforto para explorar no celular.</p><p>Uma leitura confortável no celular começa com texto legível e navegação fácil de reconhecer. Abra um conteúdo curto, observe o espaço entre linhas e confira se os botões podem ser acionados sem toques acidentais. A orientação da tela pode melhorar a leitura de determinados conteúdos.</p><h2>Observe antes de continuar</h2><p>Evite abrir uma sequência de abas sem entender de onde veio cada página. Use os caminhos de retorno e os nomes das categorias para se orientar. Uma conexão instável pode interromper o carregamento; aguarde a resposta antes de repetir um comando.</p><h2>Para colocar em prática</h2><ul><li>Ajuste o tamanho do texto quando necessário.</li><li>Verifique o destino de um link antes de continuar.</li><li>Use a navegação da página para voltar ao assunto anterior.</li></ul><p>Explore outros guias do Lua PG 777 para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_lua_a_5",
+      "siteId": "bench_b2_lua",
+      "title": "Da curiosidade à leitura: encontre seu caminho",
+      "slug": "encontre-seu-proximo-guia",
+      "categoryId": "bench_b2_lua_c_guias",
+      "summary": "A busca e as categorias ajudam a transformar uma pergunta em uma leitura útil.",
+      "body": "<p>Da curiosidade à leitura: encontre seu caminho.</p><p>Uma pergunta específica costuma facilitar a escolha de um conteúdo. Em vez de abrir tudo ao mesmo tempo, comece com uma palavra que represente a sua dúvida. Depois, use o resumo e a categoria para decidir se o guia se aproxima do que você procura.</p><h2>Observe antes de continuar</h2><p>Os resultados de uma pesquisa são pontos de partida. Compare os títulos, leia a introdução e retorne à biblioteca quando o assunto não corresponder à sua expectativa. A mesma dúvida pode exigir mais de uma leitura ou uma expressão de busca diferente.</p><h2>Para colocar em prática</h2><ul><li>Use uma palavra ligada à sua pergunta.</li><li>Confira o resumo antes de abrir outra página.</li><li>Explore a categoria para encontrar temas relacionados.</li></ul><p>Explore outros guias do Lua PG 777 para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_lua_a_6",
+      "siteId": "bench_b2_lua",
+      "title": "O valor de encerrar uma sessão no seu tempo",
+      "slug": "descobertas-no-seu-tempo",
+      "categoryId": "bench_b2_lua_c_guias",
+      "summary": "Escolha um objetivo pequeno e reserve espaço para parar, observar e voltar depois.",
+      "body": "<p>O valor de encerrar uma sessão no seu tempo.</p><p>O tempo de uma experiência não precisa ser definido pela quantidade de conteúdos disponíveis. Escolha o que deseja fazer naquele intervalo: entender uma regra, conhecer um conceito ou ler um guia. Um objetivo pequeno torna mais fácil perceber quando encerrar.</p><h2>Observe antes de continuar</h2><p>Fazer uma pausa ajuda a separar curiosidade de hábito. Você pode interromper uma leitura e retomá-la depois, sem obrigação de terminar uma sequência. Considere como a atividade se encaixa no restante do dia e ajuste a duração quando necessário.</p><h2>Para colocar em prática</h2><ul><li>Defina um objetivo compatível com o seu tempo.</li><li>Intercale atividades e pausas.</li><li>Encerre quando a experiência deixar de ser interessante.</li></ul><p>Explore outros guias do Lua PG 777 para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_ritmo_a_1",
+      "siteId": "bench_b2_ritmo",
+      "title": "Primeiro a pista, depois o movimento",
+      "slug": "jogos-de-logica",
+      "categoryId": "bench_b2_ritmo_c_jogos",
+      "summary": "Leia o cenário, descubra as restrições e experimente uma ideia por vez.",
+      "body": "<p>Primeiro a pista, depois o movimento.</p><p>Um desafio pode parecer complicado quando todas as possibilidades aparecem ao mesmo tempo. Comece pelo objetivo: o que precisa mudar para concluir uma etapa? Em seguida, identifique aquilo que permanece fixo. Uma restrição ajuda a reduzir o número de caminhos que você precisa testar.</p><h2>Observe antes de continuar</h2><p>Observe como o cenário responde a uma ação. Uma tentativa curta fornece informação, mesmo quando não leva ao resultado esperado. Se houver uma opção de recomeçar, use-a para comparar duas abordagens sem misturar mudanças demais.</p><h2>Para colocar em prática</h2><ul><li>Separe o objetivo das pistas.</li><li>Teste uma hipótese pequena.</li><li>Explique para si o que mudou entre duas tentativas.</li></ul><p>Explore outros guias do Ritmo 777 para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_ritmo_a_2",
+      "siteId": "bench_b2_ritmo",
+      "title": "Descubra o ritmo dos controles",
+      "slug": "controles-e-reflexos",
+      "categoryId": "bench_b2_ritmo_c_jogos",
+      "summary": "Uma boa relação entre comando e resposta deixa mais espaço para aprender.",
+      "body": "<p>Descubra o ritmo dos controles.</p><p>Antes de acompanhar uma sequência rápida, experimente os comandos isoladamente. Descubra se uma ação depende de toque, clique, arraste ou teclado. Procure também a indicação de pausa e retorno, para que a navegação continue previsível quando você precisar interromper a experiência.</p><h2>Observe antes de continuar</h2><p>Volume, posição da tela e conforto das mãos fazem parte do primeiro contato. Aumente a dificuldade somente depois de entender o que uma ação produz. Se a resposta não estiver clara, retorne às instruções ou escolha outra experiência.</p><h2>Para colocar em prática</h2><ul><li>Localize os comandos essenciais.</li><li>Confirme a resposta visual de cada ação.</li><li>Interrompa quando a postura deixar de ser confortável.</li></ul><p>Explore outros guias do Ritmo 777 para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_ritmo_a_3",
+      "siteId": "bench_b2_ritmo",
+      "title": "Planejar também é saber esperar",
+      "slug": "primeiros-passos-em-estrategia",
+      "categoryId": "bench_b2_ritmo_c_jogos",
+      "summary": "Compare alternativas e reconheça o que você precisa saber antes de decidir.",
+      "body": "<p>Planejar também é saber esperar.</p><p>Uma decisão de estratégia envolve possibilidades e limites. Observe quais recursos estão disponíveis e quais escolhas deixam de existir depois de uma ação. Isso ajuda a distinguir uma decisão reversível de outra que exige mais atenção.</p><h2>Observe antes de continuar</h2><p>Experimente descrever duas alternativas antes de agir. O objetivo não é prever cada detalhe, mas perceber os critérios usados na comparação. Reavaliar uma ideia diante de informação nova faz parte do processo de aprendizagem.</p><h2>Para colocar em prática</h2><ul><li>Identifique as alternativas disponíveis.</li><li>Observe custos e consequências.</li><li>Mude de plano quando o cenário mudar.</li></ul><p>Explore outros guias do Ritmo 777 para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_ritmo_a_4",
+      "siteId": "bench_b2_ritmo",
+      "title": "No celular: clareza do começo ao fim",
+      "slug": "experiencia-no-celular",
+      "categoryId": "bench_b2_ritmo_c_celular",
+      "summary": "Tamanho de texto, orientação e caminhos de retorno merecem atenção na tela pequena.",
+      "body": "<p>No celular: clareza do começo ao fim.</p><p>Uma leitura confortável no celular começa com texto legível e navegação fácil de reconhecer. Abra um conteúdo curto, observe o espaço entre linhas e confira se os botões podem ser acionados sem toques acidentais. A orientação da tela pode melhorar a leitura de determinados conteúdos.</p><h2>Observe antes de continuar</h2><p>Evite abrir uma sequência de abas sem entender de onde veio cada página. Use os caminhos de retorno e os nomes das categorias para se orientar. Uma conexão instável pode interromper o carregamento; aguarde a resposta antes de repetir um comando.</p><h2>Para colocar em prática</h2><ul><li>Ajuste o tamanho do texto quando necessário.</li><li>Verifique o destino de um link antes de continuar.</li><li>Use a navegação da página para voltar ao assunto anterior.</li></ul><p>Explore outros guias do Ritmo 777 para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_ritmo_a_5",
+      "siteId": "bench_b2_ritmo",
+      "title": "Como montar uma pequena lista de leituras",
+      "slug": "encontre-seu-proximo-guia",
+      "categoryId": "bench_b2_ritmo_c_guias",
+      "summary": "A busca e as categorias ajudam a transformar uma pergunta em uma leitura útil.",
+      "body": "<p>Como montar uma pequena lista de leituras.</p><p>Uma pergunta específica costuma facilitar a escolha de um conteúdo. Em vez de abrir tudo ao mesmo tempo, comece com uma palavra que represente a sua dúvida. Depois, use o resumo e a categoria para decidir se o guia se aproxima do que você procura.</p><h2>Observe antes de continuar</h2><p>Os resultados de uma pesquisa são pontos de partida. Compare os títulos, leia a introdução e retorne à biblioteca quando o assunto não corresponder à sua expectativa. A mesma dúvida pode exigir mais de uma leitura ou uma expressão de busca diferente.</p><h2>Para colocar em prática</h2><ul><li>Use uma palavra ligada à sua pergunta.</li><li>Confira o resumo antes de abrir outra página.</li><li>Explore a categoria para encontrar temas relacionados.</li></ul><p>Explore outros guias do Ritmo 777 para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_ritmo_a_6",
+      "siteId": "bench_b2_ritmo",
+      "title": "Experimente menos pressa e mais atenção",
+      "slug": "descobertas-no-seu-tempo",
+      "categoryId": "bench_b2_ritmo_c_guias",
+      "summary": "Escolha um objetivo pequeno e reserve espaço para parar, observar e voltar depois.",
+      "body": "<p>Experimente menos pressa e mais atenção.</p><p>O tempo de uma experiência não precisa ser definido pela quantidade de conteúdos disponíveis. Escolha o que deseja fazer naquele intervalo: entender uma regra, conhecer um conceito ou ler um guia. Um objetivo pequeno torna mais fácil perceber quando encerrar.</p><h2>Observe antes de continuar</h2><p>Fazer uma pausa ajuda a separar curiosidade de hábito. Você pode interromper uma leitura e retomá-la depois, sem obrigação de terminar uma sequência. Considere como a atividade se encaixa no restante do dia e ajuste a duração quando necessário.</p><h2>Para colocar em prática</h2><ul><li>Defina um objetivo compatível com o seu tempo.</li><li>Intercale atividades e pausas.</li><li>Encerre quando a experiência deixar de ser interessante.</li></ul><p>Explore outros guias do Ritmo 777 para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_trevo_a_1",
+      "siteId": "bench_b2_trevo",
+      "title": "Uma trilha de lógica para quem está começando",
+      "slug": "jogos-de-logica",
+      "categoryId": "bench_b2_trevo_c_jogos",
+      "summary": "Leia o cenário, descubra as restrições e experimente uma ideia por vez.",
+      "body": "<p>Uma trilha de lógica para quem está começando.</p><p>Um desafio pode parecer complicado quando todas as possibilidades aparecem ao mesmo tempo. Comece pelo objetivo: o que precisa mudar para concluir uma etapa? Em seguida, identifique aquilo que permanece fixo. Uma restrição ajuda a reduzir o número de caminhos que você precisa testar.</p><h2>Observe antes de continuar</h2><p>Observe como o cenário responde a uma ação. Uma tentativa curta fornece informação, mesmo quando não leva ao resultado esperado. Se houver uma opção de recomeçar, use-a para comparar duas abordagens sem misturar mudanças demais.</p><h2>Para colocar em prática</h2><ul><li>Separe o objetivo das pistas.</li><li>Teste uma hipótese pequena.</li><li>Explique para si o que mudou entre duas tentativas.</li></ul><p>Explore outros guias do Trevo PG 777 para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_trevo_a_2",
+      "siteId": "bench_b2_trevo",
+      "title": "Conheça as ações antes de aumentar o desafio",
+      "slug": "controles-e-reflexos",
+      "categoryId": "bench_b2_trevo_c_jogos",
+      "summary": "Uma boa relação entre comando e resposta deixa mais espaço para aprender.",
+      "body": "<p>Conheça as ações antes de aumentar o desafio.</p><p>Antes de acompanhar uma sequência rápida, experimente os comandos isoladamente. Descubra se uma ação depende de toque, clique, arraste ou teclado. Procure também a indicação de pausa e retorno, para que a navegação continue previsível quando você precisar interromper a experiência.</p><h2>Observe antes de continuar</h2><p>Volume, posição da tela e conforto das mãos fazem parte do primeiro contato. Aumente a dificuldade somente depois de entender o que uma ação produz. Se a resposta não estiver clara, retorne às instruções ou escolha outra experiência.</p><h2>Para colocar em prática</h2><ul><li>Localize os comandos essenciais.</li><li>Confirme a resposta visual de cada ação.</li><li>Interrompa quando a postura deixar de ser confortável.</li></ul><p>Explore outros guias do Trevo PG 777 para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_trevo_a_3",
+      "siteId": "bench_b2_trevo",
+      "title": "Mapeie suas alternativas de estratégia",
+      "slug": "primeiros-passos-em-estrategia",
+      "categoryId": "bench_b2_trevo_c_jogos",
+      "summary": "Compare alternativas e reconheça o que você precisa saber antes de decidir.",
+      "body": "<p>Mapeie suas alternativas de estratégia.</p><p>Uma decisão de estratégia envolve possibilidades e limites. Observe quais recursos estão disponíveis e quais escolhas deixam de existir depois de uma ação. Isso ajuda a distinguir uma decisão reversível de outra que exige mais atenção.</p><h2>Observe antes de continuar</h2><p>Experimente descrever duas alternativas antes de agir. O objetivo não é prever cada detalhe, mas perceber os critérios usados na comparação. Reavaliar uma ideia diante de informação nova faz parte do processo de aprendizagem.</p><h2>Para colocar em prática</h2><ul><li>Identifique as alternativas disponíveis.</li><li>Observe custos e consequências.</li><li>Mude de plano quando o cenário mudar.</li></ul><p>Explore outros guias do Trevo PG 777 para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_trevo_a_4",
+      "siteId": "bench_b2_trevo",
+      "title": "Uma trilha mais simples para o celular",
+      "slug": "experiencia-no-celular",
+      "categoryId": "bench_b2_trevo_c_celular",
+      "summary": "Tamanho de texto, orientação e caminhos de retorno merecem atenção na tela pequena.",
+      "body": "<p>Uma trilha mais simples para o celular.</p><p>Uma leitura confortável no celular começa com texto legível e navegação fácil de reconhecer. Abra um conteúdo curto, observe o espaço entre linhas e confira se os botões podem ser acionados sem toques acidentais. A orientação da tela pode melhorar a leitura de determinados conteúdos.</p><h2>Observe antes de continuar</h2><p>Evite abrir uma sequência de abas sem entender de onde veio cada página. Use os caminhos de retorno e os nomes das categorias para se orientar. Uma conexão instável pode interromper o carregamento; aguarde a resposta antes de repetir um comando.</p><h2>Para colocar em prática</h2><ul><li>Ajuste o tamanho do texto quando necessário.</li><li>Verifique o destino de um link antes de continuar.</li><li>Use a navegação da página para voltar ao assunto anterior.</li></ul><p>Explore outros guias do Trevo PG 777 para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_trevo_a_5",
+      "siteId": "bench_b2_trevo",
+      "title": "Use categorias para encontrar novas conexões",
+      "slug": "encontre-seu-proximo-guia",
+      "categoryId": "bench_b2_trevo_c_guias",
+      "summary": "A busca e as categorias ajudam a transformar uma pergunta em uma leitura útil.",
+      "body": "<p>Use categorias para encontrar novas conexões.</p><p>Uma pergunta específica costuma facilitar a escolha de um conteúdo. Em vez de abrir tudo ao mesmo tempo, comece com uma palavra que represente a sua dúvida. Depois, use o resumo e a categoria para decidir se o guia se aproxima do que você procura.</p><h2>Observe antes de continuar</h2><p>Os resultados de uma pesquisa são pontos de partida. Compare os títulos, leia a introdução e retorne à biblioteca quando o assunto não corresponder à sua expectativa. A mesma dúvida pode exigir mais de uma leitura ou uma expressão de busca diferente.</p><h2>Para colocar em prática</h2><ul><li>Use uma palavra ligada à sua pergunta.</li><li>Confira o resumo antes de abrir outra página.</li><li>Explore a categoria para encontrar temas relacionados.</li></ul><p>Explore outros guias do Trevo PG 777 para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_trevo_a_6",
+      "siteId": "bench_b2_trevo",
+      "title": "Uma descoberta por vez, sem perder o caminho",
+      "slug": "descobertas-no-seu-tempo",
+      "categoryId": "bench_b2_trevo_c_guias",
+      "summary": "Escolha um objetivo pequeno e reserve espaço para parar, observar e voltar depois.",
+      "body": "<p>Uma descoberta por vez, sem perder o caminho.</p><p>O tempo de uma experiência não precisa ser definido pela quantidade de conteúdos disponíveis. Escolha o que deseja fazer naquele intervalo: entender uma regra, conhecer um conceito ou ler um guia. Um objetivo pequeno torna mais fácil perceber quando encerrar.</p><h2>Observe antes de continuar</h2><p>Fazer uma pausa ajuda a separar curiosidade de hábito. Você pode interromper uma leitura e retomá-la depois, sem obrigação de terminar uma sequência. Considere como a atividade se encaixa no restante do dia e ajuste a duração quando necessário.</p><h2>Para colocar em prática</h2><ul><li>Defina um objetivo compatível com o seu tempo.</li><li>Intercale atividades e pausas.</li><li>Encerre quando a experiência deixar de ser interessante.</li></ul><p>Explore outros guias do Trevo PG 777 para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_viva_a_1",
+      "siteId": "bench_b2_viva",
+      "title": "Pequenos desafios, novas maneiras de pensar",
+      "slug": "jogos-de-logica",
+      "categoryId": "bench_b2_viva_c_jogos",
+      "summary": "Leia o cenário, descubra as restrições e experimente uma ideia por vez.",
+      "body": "<p>Pequenos desafios, novas maneiras de pensar.</p><p>Um desafio pode parecer complicado quando todas as possibilidades aparecem ao mesmo tempo. Comece pelo objetivo: o que precisa mudar para concluir uma etapa? Em seguida, identifique aquilo que permanece fixo. Uma restrição ajuda a reduzir o número de caminhos que você precisa testar.</p><h2>Observe antes de continuar</h2><p>Observe como o cenário responde a uma ação. Uma tentativa curta fornece informação, mesmo quando não leva ao resultado esperado. Se houver uma opção de recomeçar, use-a para comparar duas abordagens sem misturar mudanças demais.</p><h2>Para colocar em prática</h2><ul><li>Separe o objetivo das pistas.</li><li>Teste uma hipótese pequena.</li><li>Explique para si o que mudou entre duas tentativas.</li></ul><p>Explore outros guias do Viva PG 777 para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_viva_a_2",
+      "siteId": "bench_b2_viva",
+      "title": "O primeiro contato com um jogo de reflexo",
+      "slug": "controles-e-reflexos",
+      "categoryId": "bench_b2_viva_c_jogos",
+      "summary": "Uma boa relação entre comando e resposta deixa mais espaço para aprender.",
+      "body": "<p>O primeiro contato com um jogo de reflexo.</p><p>Antes de acompanhar uma sequência rápida, experimente os comandos isoladamente. Descubra se uma ação depende de toque, clique, arraste ou teclado. Procure também a indicação de pausa e retorno, para que a navegação continue previsível quando você precisar interromper a experiência.</p><h2>Observe antes de continuar</h2><p>Volume, posição da tela e conforto das mãos fazem parte do primeiro contato. Aumente a dificuldade somente depois de entender o que uma ação produz. Se a resposta não estiver clara, retorne às instruções ou escolha outra experiência.</p><h2>Para colocar em prática</h2><ul><li>Localize os comandos essenciais.</li><li>Confirme a resposta visual de cada ação.</li><li>Interrompa quando a postura deixar de ser confortável.</li></ul><p>Explore outros guias do Viva PG 777 para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_viva_a_3",
+      "siteId": "bench_b2_viva",
+      "title": "Estratégia como exercício de observação",
+      "slug": "primeiros-passos-em-estrategia",
+      "categoryId": "bench_b2_viva_c_jogos",
+      "summary": "Compare alternativas e reconheça o que você precisa saber antes de decidir.",
+      "body": "<p>Estratégia como exercício de observação.</p><p>Uma decisão de estratégia envolve possibilidades e limites. Observe quais recursos estão disponíveis e quais escolhas deixam de existir depois de uma ação. Isso ajuda a distinguir uma decisão reversível de outra que exige mais atenção.</p><h2>Observe antes de continuar</h2><p>Experimente descrever duas alternativas antes de agir. O objetivo não é prever cada detalhe, mas perceber os critérios usados na comparação. Reavaliar uma ideia diante de informação nova faz parte do processo de aprendizagem.</p><h2>Para colocar em prática</h2><ul><li>Identifique as alternativas disponíveis.</li><li>Observe custos e consequências.</li><li>Mude de plano quando o cenário mudar.</li></ul><p>Explore outros guias do Viva PG 777 para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_viva_a_4",
+      "siteId": "bench_b2_viva",
+      "title": "Leituras que acompanham você no celular",
+      "slug": "experiencia-no-celular",
+      "categoryId": "bench_b2_viva_c_celular",
+      "summary": "Tamanho de texto, orientação e caminhos de retorno merecem atenção na tela pequena.",
+      "body": "<p>Leituras que acompanham você no celular.</p><p>Uma leitura confortável no celular começa com texto legível e navegação fácil de reconhecer. Abra um conteúdo curto, observe o espaço entre linhas e confira se os botões podem ser acionados sem toques acidentais. A orientação da tela pode melhorar a leitura de determinados conteúdos.</p><h2>Observe antes de continuar</h2><p>Evite abrir uma sequência de abas sem entender de onde veio cada página. Use os caminhos de retorno e os nomes das categorias para se orientar. Uma conexão instável pode interromper o carregamento; aguarde a resposta antes de repetir um comando.</p><h2>Para colocar em prática</h2><ul><li>Ajuste o tamanho do texto quando necessário.</li><li>Verifique o destino de um link antes de continuar.</li><li>Use a navegação da página para voltar ao assunto anterior.</li></ul><p>Explore outros guias do Viva PG 777 para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_viva_a_5",
+      "siteId": "bench_b2_viva",
+      "title": "Uma biblioteca para guardar boas perguntas",
+      "slug": "encontre-seu-proximo-guia",
+      "categoryId": "bench_b2_viva_c_guias",
+      "summary": "A busca e as categorias ajudam a transformar uma pergunta em uma leitura útil.",
+      "body": "<p>Uma biblioteca para guardar boas perguntas.</p><p>Uma pergunta específica costuma facilitar a escolha de um conteúdo. Em vez de abrir tudo ao mesmo tempo, comece com uma palavra que represente a sua dúvida. Depois, use o resumo e a categoria para decidir se o guia se aproxima do que você procura.</p><h2>Observe antes de continuar</h2><p>Os resultados de uma pesquisa são pontos de partida. Compare os títulos, leia a introdução e retorne à biblioteca quando o assunto não corresponder à sua expectativa. A mesma dúvida pode exigir mais de uma leitura ou uma expressão de busca diferente.</p><h2>Para colocar em prática</h2><ul><li>Use uma palavra ligada à sua pergunta.</li><li>Confira o resumo antes de abrir outra página.</li><li>Explore a categoria para encontrar temas relacionados.</li></ul><p>Explore outros guias do Viva PG 777 para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    },
+    {
+      "id": "bench_b2_viva_a_6",
+      "siteId": "bench_b2_viva",
+      "title": "Faça do intervalo uma escolha consciente",
+      "slug": "descobertas-no-seu-tempo",
+      "categoryId": "bench_b2_viva_c_guias",
+      "summary": "Escolha um objetivo pequeno e reserve espaço para parar, observar e voltar depois.",
+      "body": "<p>Faça do intervalo uma escolha consciente.</p><p>O tempo de uma experiência não precisa ser definido pela quantidade de conteúdos disponíveis. Escolha o que deseja fazer naquele intervalo: entender uma regra, conhecer um conceito ou ler um guia. Um objetivo pequeno torna mais fácil perceber quando encerrar.</p><h2>Observe antes de continuar</h2><p>Fazer uma pausa ajuda a separar curiosidade de hábito. Você pode interromper uma leitura e retomá-la depois, sem obrigação de terminar uma sequência. Considere como a atividade se encaixa no restante do dia e ajuste a duração quando necessário.</p><h2>Para colocar em prática</h2><ul><li>Defina um objetivo compatível com o seu tempo.</li><li>Intercale atividades e pausas.</li><li>Encerre quando a experiência deixar de ser interessante.</li></ul><p>Explore outros guias do Viva PG 777 para aproximar ideias e escolher a próxima leitura com clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:40:38.998Z"
+    }
+  ],
+  "tasks": [],
+  "ads": []
+}

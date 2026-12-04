@@ -6,7 +6,7 @@
 <script type="application/ld+json"><%- json({'@context':'https://schema.org','@type':page==='article'?'Article':'WebSite',name:title,url:canonical,description,inLanguage:'pt-BR'}) %></script>
 </head><body class="bench theme-<%= design.key %>" data-benchmark="<%= design.kind %>">
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
-<header class="masthead"><a class="wordmark" href="/" aria-label="<%= site.name %> — início"><span class="brand-symbol" aria-hidden="true"><%= design.key==='nexo'?'✳':design.key==='arco'?'a':design.key==='vela'?'▲':design.key==='pulso'?'∿':'b' %></span><strong><%= site.name %></strong></a>
+<header class="masthead"><a class="wordmark" href="/" aria-label="<%= site.name %> — início"><span class="brand-symbol" aria-hidden="true"><%= ({nexo:'✳',arco:'a',vela:'▲',pulso:'∿',brisa:'b',brilho:'B',lua:'◒',ritmo:'r',trevo:'t',viva:'v'})[design.key] %></span><strong><%= site.name %></strong></a>
  <nav class="desktop-nav" aria-label="Navegação principal"><a href="/" <%- pathname==='/'?'aria-current="page"':'' %>>Início</a><a href="/guias" <%- pathname==='/guias'?'aria-current="page"':'' %>>Explorar guias</a><a href="/sobre">Nossa ideia</a></nav>
  <form class="search" action="/buscar" method="get" role="search"><label class="sr-only" for="search-top">Buscar um assunto</label><input id="search-top" name="q" value="<%= q %>" placeholder="Qual é a sua próxima descoberta?" maxlength="180"><button aria-label="Pesquisar" type="submit">↗</button></form>
  <details class="mobile-menu"><summary aria-label="Abrir navegação">☰</summary><nav aria-label="Navegação móvel"><a href="/">Início</a><a href="/guias">Explorar guias</a><a href="/sobre">Nossa ideia</a><a href="/buscar">Buscar</a></nav></details>

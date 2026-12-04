@@ -4,13 +4,13 @@ import path from 'node:path';
 import {createRequire} from 'node:module';
 const require=createRequire(process.env.PLAYWRIGHT_MODULE||'E:/brazil_site_group/competitor-mirrors/tools/package.json');
 const {chromium}=require('playwright');
-const catalog=JSON.parse(await fs.readFile('src/generated/benchmark-batch1.json','utf8'));
-const folder=path.resolve('reports/benchmark-batch1-2026-12-04/screenshots');await fs.mkdir(folder,{recursive:true});
+const catalog=[...JSON.parse(await fs.readFile('src/generated/benchmark-batch1.json','utf8')),...JSON.parse(await fs.readFile('src/generated/benchmark-batch2.json','utf8'))];
+const folder=path.resolve('reports/benchmark-batch2-2026-12-04/screenshots');await fs.mkdir(folder,{recursive:true});
 const cache=`${process.env.LOCALAPPDATA}/ms-playwright`;
 const exe=readdirSync(cache).filter(n=>/^chromium-\d+$/.test(n)).sort((a,b)=>+b.split('-')[1]-a.split('-')[1]).map(n=>`${cache}/${n}/chrome-win64/chrome.exe`).find(existsSync);
 const browser=await chromium.launch({headless:true,executablePath:exe});const results=[];
 for(const [i,site] of catalog.entries()){
- for(const width of [1440,768,375]){
+ for(const width of [1440,1024,768,375]){
   const context=await browser.newContext({viewport:{width,height:1000},deviceScaleFactor:1}),page=await context.newPage(),errors=[],external=[];
   page.on('pageerror',e=>errors.push(e.message));page.on('response',r=>{if(r.status()>=400)errors.push(r.status()+' '+r.url());});
   await page.route('**/*',r=>{if(!r.request().url().startsWith('http://127.0.0.1:')){external.push(r.request().url());return r.abort();}return r.continue();});
