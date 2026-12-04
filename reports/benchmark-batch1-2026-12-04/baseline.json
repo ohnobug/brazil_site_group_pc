@@ -1,0 +1,11 @@
+{
+  "recordedAt": "2026-12-04T09:01:37.911Z",
+  "gitCommit": "1cf3576d8e40aad841244830c2bf79f201e0e0f2",
+  "gitTag": "checkpoint/benchmark-batch1-20261204",
+  "productionImages": {
+    "pc": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:1cf3576d8e40aad841244830c2bf79f201e0e0f2",
+    "api": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:ca2b8dad53a9b7d078c79420504de43dd5359e1a",
+    "admin": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:1411eb2c13c96a49120617c9eca23720e4368044"
+  },
+  "existingSites": 15
+}

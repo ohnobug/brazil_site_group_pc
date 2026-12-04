@@ -1,0 +1,1 @@
+<% ads(placement).forEach(ad=>{ %><aside class="managed-ad" aria-label="Publicidade"><% if(ad.kind==='image'){ %><a href="<%= ad.linkUrl||'#' %>" rel="sponsored noopener"><img src="<%= ad.imageUrl %>" alt="<%= ad.name %>" loading="lazy"></a><% }else{ %><div class="trusted-snippet" data-code="<%= ad.code %>" data-once="ad:<%= ad.id %>"></div><% } %></aside><% }) %>

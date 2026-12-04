@@ -1,0 +1,596 @@
+{
+  "version": 1,
+  "sites": [
+    {
+      "id": "bench_b1_nexo",
+      "name": "Nexo PG",
+      "domain": "nexo-b1.test",
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "enabled": false,
+      "demo": false,
+      "description": "Uma biblioteca de ideias, coleções e guias para descobrir experiências que combinam com o seu tempo.",
+      "notes": "首批原创仿站 B1-01；对标 2010b.com.br；域名待注册绑定（候选 nexopg.com.br）；页面与内容已重新设计；台账 benchmark-batch1-2026-12-04。",
+      "referenceUrl": "https://2010b.com.br/",
+      "nginxConfig": "",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    },
+    {
+      "id": "bench_b1_arco",
+      "name": "Arco PG",
+      "domain": "arco-b1.test",
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "enabled": false,
+      "demo": false,
+      "description": "Histórias sobre como jogar, observar e escolher. Abra uma coleção e encontre uma nova maneira de aproveitar o seu tempo.",
+      "notes": "首批原创仿站 B1-02；对标 ir6.com.br；域名待注册绑定（候选 arcopg.com.br）；页面与内容已重新设计；台账 benchmark-batch1-2026-12-04。",
+      "referenceUrl": "https://ir6.com.br/",
+      "nginxConfig": "",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    },
+    {
+      "id": "bench_b1_vela",
+      "name": "Vela PG",
+      "domain": "vela-b1.test",
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "enabled": false,
+      "demo": false,
+      "description": "Navegação, controles e organização: conheça os detalhes que tornam uma experiência digital mais fácil de usar.",
+      "notes": "首批原创仿站 B1-03；对标 1859bet.com.br；域名待注册绑定（候选 velapg.com.br）；页面与内容已重新设计；台账 benchmark-batch1-2026-12-04。",
+      "referenceUrl": "https://1859bet.com.br/",
+      "nginxConfig": "",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    },
+    {
+      "id": "bench_b1_pulso",
+      "name": "Pulso PG",
+      "domain": "pulso-b1.test",
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "enabled": false,
+      "demo": false,
+      "description": "Explicações diretas sobre jogos, navegação e hábitos digitais. Vá ao assunto que você procura, sem rodeios.",
+      "notes": "首批原创仿站 B1-04；对标 valeu777.com.br；域名待注册绑定（候选 pulsopg.com.br）；页面与内容已重新设计；台账 benchmark-batch1-2026-12-04。",
+      "referenceUrl": "https://valeu777.com.br/",
+      "nginxConfig": "",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    },
+    {
+      "id": "bench_b1_brisa",
+      "name": "Brisa 777",
+      "domain": "brisa-b1.test",
+      "language": "pt-BR",
+      "timezone": "America/Sao_Paulo",
+      "enabled": false,
+      "demo": false,
+      "description": "Explore temas, compare experiências e encontre leituras úteis para a sua próxima descoberta digital.",
+      "notes": "首批原创仿站 B1-05；对标 betef.com.br；域名待注册绑定（候选 brisa777.com.br）；页面与内容已重新设计；台账 benchmark-batch1-2026-12-04。",
+      "referenceUrl": "https://betef.com.br/",
+      "nginxConfig": "",
+      "analyticsCode": "",
+      "enabledModules": [
+        "articles",
+        "ads"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "bench_b1_nexo_c_jogos",
+      "siteId": "bench_b1_nexo",
+      "name": "Jogos e coleções",
+      "slug": "jogos",
+      "description": "Jogos e coleções — Nexo PG"
+    },
+    {
+      "id": "bench_b1_nexo_c_celular",
+      "siteId": "bench_b1_nexo",
+      "name": "No celular",
+      "slug": "celular",
+      "description": "No celular — Nexo PG"
+    },
+    {
+      "id": "bench_b1_nexo_c_guias",
+      "siteId": "bench_b1_nexo",
+      "name": "Guias práticos",
+      "slug": "guias",
+      "description": "Guias práticos — Nexo PG"
+    },
+    {
+      "id": "bench_b1_arco_c_jogos",
+      "siteId": "bench_b1_arco",
+      "name": "Jogos e coleções",
+      "slug": "jogos",
+      "description": "Jogos e coleções — Arco PG"
+    },
+    {
+      "id": "bench_b1_arco_c_celular",
+      "siteId": "bench_b1_arco",
+      "name": "No celular",
+      "slug": "celular",
+      "description": "No celular — Arco PG"
+    },
+    {
+      "id": "bench_b1_arco_c_guias",
+      "siteId": "bench_b1_arco",
+      "name": "Guias práticos",
+      "slug": "guias",
+      "description": "Guias práticos — Arco PG"
+    },
+    {
+      "id": "bench_b1_vela_c_jogos",
+      "siteId": "bench_b1_vela",
+      "name": "Jogos e coleções",
+      "slug": "jogos",
+      "description": "Jogos e coleções — Vela PG"
+    },
+    {
+      "id": "bench_b1_vela_c_celular",
+      "siteId": "bench_b1_vela",
+      "name": "No celular",
+      "slug": "celular",
+      "description": "No celular — Vela PG"
+    },
+    {
+      "id": "bench_b1_vela_c_guias",
+      "siteId": "bench_b1_vela",
+      "name": "Guias práticos",
+      "slug": "guias",
+      "description": "Guias práticos — Vela PG"
+    },
+    {
+      "id": "bench_b1_pulso_c_jogos",
+      "siteId": "bench_b1_pulso",
+      "name": "Jogos e coleções",
+      "slug": "jogos",
+      "description": "Jogos e coleções — Pulso PG"
+    },
+    {
+      "id": "bench_b1_pulso_c_celular",
+      "siteId": "bench_b1_pulso",
+      "name": "No celular",
+      "slug": "celular",
+      "description": "No celular — Pulso PG"
+    },
+    {
+      "id": "bench_b1_pulso_c_guias",
+      "siteId": "bench_b1_pulso",
+      "name": "Guias práticos",
+      "slug": "guias",
+      "description": "Guias práticos — Pulso PG"
+    },
+    {
+      "id": "bench_b1_brisa_c_jogos",
+      "siteId": "bench_b1_brisa",
+      "name": "Jogos e coleções",
+      "slug": "jogos",
+      "description": "Jogos e coleções — Brisa 777"
+    },
+    {
+      "id": "bench_b1_brisa_c_celular",
+      "siteId": "bench_b1_brisa",
+      "name": "No celular",
+      "slug": "celular",
+      "description": "No celular — Brisa 777"
+    },
+    {
+      "id": "bench_b1_brisa_c_guias",
+      "siteId": "bench_b1_brisa",
+      "name": "Guias práticos",
+      "slug": "guias",
+      "description": "Guias práticos — Brisa 777"
+    }
+  ],
+  "articles": [
+    {
+      "id": "bench_b1_nexo_a_1",
+      "siteId": "bench_b1_nexo",
+      "title": "Puzzles para uma pausa de poucos minutos",
+      "slug": "jogos-de-logica",
+      "categoryId": "bench_b1_nexo_c_jogos",
+      "summary": "Objetivos, pistas e tentativas: organize o primeiro contato com um desafio de lógica.",
+      "body": "<p>Puzzles para uma pausa de poucos minutos: Um desafio de lógica fica mais interessante quando o objetivo é claro. Observe o tabuleiro, leia as instruções e identifique o que muda a cada movimento. A primeira tentativa serve para conhecer as regras, sem a obrigação de encontrar imediatamente a melhor resposta.</p><h2>O que observar</h2><p>Separe aquilo que você já sabe daquilo que ainda precisa testar. Em um puzzle, uma restrição costuma ser tão importante quanto uma pista. Recomeçar pode ajudar a perceber um padrão que passou despercebido na primeira leitura.</p><h2>Um roteiro para experimentar</h2><ul><li>Confirme o objetivo antes de começar.</li><li>Teste uma mudança de cada vez.</li><li>Use as pistas para aprender uma regra, não apenas para avançar.</li></ul><p>Nexo PG organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_nexo_a_2",
+      "siteId": "bench_b1_nexo",
+      "title": "Reflexos e controles: por onde começar",
+      "slug": "controles-e-reflexos",
+      "categoryId": "bench_b1_nexo_c_jogos",
+      "summary": "Entenda os controles, a resposta visual e o ritmo antes de aumentar a dificuldade.",
+      "body": "<p>Reflexos e controles: por onde começar: Experiências de reflexo dependem de uma relação simples entre ação e resposta. Antes de tentar uma sequência longa, descubra quais comandos estão disponíveis e como a tela comunica acertos, erros e mudanças de etapa.</p><h2>O que observar</h2><p>Uma rodada curta pode ser suficiente para avaliar se os controles fazem sentido para você. Ajuste o volume, verifique a orientação da tela e prefira uma posição confortável. Quando houver opções de acessibilidade, conheça cada uma antes de avançar.</p><h2>Um roteiro para experimentar</h2><ul><li>Experimente os comandos em uma etapa inicial.</li><li>Observe os sinais visuais e sonoros.</li><li>Faça uma pausa se a leitura ou o controle ficarem desconfortáveis.</li></ul><p>Nexo PG organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_nexo_a_3",
+      "siteId": "bench_b1_nexo",
+      "title": "Estratégia sem complicar a primeira partida",
+      "slug": "estrategia-com-clareza",
+      "categoryId": "bench_b1_nexo_c_jogos",
+      "summary": "Reconheça alternativas, consequências e informações antes de tomar a próxima decisão.",
+      "body": "<p>Estratégia sem complicar a primeira partida: Estratégia não significa decorar uma sequência única de ações. O ponto de partida é compreender quais decisões estão disponíveis, quais informações são conhecidas e o que pode mudar depois de uma escolha.</p><h2>O que observar</h2><p>Compare duas opções de cada vez e procure explicar a diferença entre elas com suas próprias palavras. Uma escolha que funciona em uma situação pode não servir em outra. Rever o caminho percorrido ajuda a transformar uma partida em aprendizado.</p><h2>Um roteiro para experimentar</h2><ul><li>Identifique as opções que estão realmente disponíveis.</li><li>Diferencie informação conhecida de expectativa.</li><li>Revise uma decisão importante ao final da experiência.</li></ul><p>Nexo PG organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_nexo_a_4",
+      "siteId": "bench_b1_nexo",
+      "title": "Uma biblioteca que funciona no celular",
+      "slug": "experiencia-no-celular",
+      "categoryId": "bench_b1_nexo_c_celular",
+      "summary": "Legibilidade, conexão e navegação são os primeiros itens de uma experiência móvel confortável.",
+      "body": "<p>Uma biblioteca que funciona no celular: Uma boa leitura no celular começa com texto legível, botões identificáveis e uma navegação que não exige adivinhar o próximo passo. Use o navegador atualizado e observe se a página se adapta à largura da tela sem esconder informações importantes.</p><h2>O que observar</h2><p>Recursos de zoom, tamanho do texto e modo de leitura podem melhorar o conforto. Se o navegador oferecer a opção de adicionar uma página à tela inicial, confira o endereço antes de criar o atalho. Um atalho do navegador não equivale à instalação de um aplicativo nativo.</p><h2>Um roteiro para experimentar</h2><ul><li>Confira o endereço da página aberta.</li><li>Teste o menu e o retorno à página anterior.</li><li>Ajuste o tamanho do texto quando necessário.</li></ul><p>Nexo PG organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_nexo_a_5",
+      "siteId": "bench_b1_nexo",
+      "title": "Como encontrar o guia certo no catálogo",
+      "slug": "guia-para-explorar",
+      "categoryId": "bench_b1_nexo_c_guias",
+      "summary": "Um roteiro simples para pesquisar conteúdos, comparar informações e voltar ao que importa.",
+      "body": "<p>Como encontrar o guia certo no catálogo: Comece pelo assunto que você quer entender. A busca ajuda quando há uma dúvida específica; as categorias funcionam melhor para descobrir temas relacionados. Leia o resumo e confira se o conteúdo responde à sua pergunta antes de seguir para outra página.</p><h2>O que observar</h2><p>Uma informação útil costuma explicar seus limites e dar contexto aos exemplos. Observe a data de atualização, diferencie descrição de opinião e mantenha uma referência dos conteúdos que deseja consultar novamente. A quantidade de páginas abertas não é uma medida de aprendizado.</p><h2>Um roteiro para experimentar</h2><ul><li>Transforme sua dúvida em uma pergunta curta.</li><li>Use as categorias para ampliar o contexto.</li><li>Volte ao índice quando mudar de assunto.</li></ul><p>Nexo PG organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_nexo_a_6",
+      "siteId": "bench_b1_nexo",
+      "title": "Seu próximo jogo, no seu próprio ritmo",
+      "slug": "tempo-e-descobertas",
+      "categoryId": "bench_b1_nexo_c_guias",
+      "summary": "Organize seu tempo de leitura e entretenimento com pausas e objetivos pequenos.",
+      "body": "<p>Seu próximo jogo, no seu próprio ritmo: Uma descoberta pode caber em poucos minutos. Antes de começar, escolha o que deseja fazer: conhecer uma regra, ler um guia ou explorar uma coleção. Um objetivo pequeno facilita perceber quando a experiência já cumpriu seu papel.</p><h2>O que observar</h2><p>Intercalar entretenimento com outras atividades ajuda a manter a atenção no que você escolheu fazer. Encerre uma sessão quando ela deixar de ser confortável ou interessante. O histórico de uma visita é uma referência para organizar leituras futuras, não uma obrigação de continuar.</p><h2>Um roteiro para experimentar</h2><ul><li>Escolha um objetivo possível para o tempo disponível.</li><li>Faça pausas entre atividades diferentes.</li><li>Retome um conteúdo apenas quando fizer sentido para você.</li></ul><p>Nexo PG organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_arco_a_1",
+      "siteId": "bench_b1_arco",
+      "title": "O prazer de resolver um pequeno enigma",
+      "slug": "jogos-de-logica",
+      "categoryId": "bench_b1_arco_c_jogos",
+      "summary": "Objetivos, pistas e tentativas: organize o primeiro contato com um desafio de lógica.",
+      "body": "<p>O prazer de resolver um pequeno enigma: Um desafio de lógica fica mais interessante quando o objetivo é claro. Observe o tabuleiro, leia as instruções e identifique o que muda a cada movimento. A primeira tentativa serve para conhecer as regras, sem a obrigação de encontrar imediatamente a melhor resposta.</p><h2>O que observar</h2><p>Separe aquilo que você já sabe daquilo que ainda precisa testar. Em um puzzle, uma restrição costuma ser tão importante quanto uma pista. Recomeçar pode ajudar a perceber um padrão que passou despercebido na primeira leitura.</p><h2>Um roteiro para experimentar</h2><ul><li>Confirme o objetivo antes de começar.</li><li>Teste uma mudança de cada vez.</li><li>Use as pistas para aprender uma regra, não apenas para avançar.</li></ul><p>Arco PG organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_arco_a_2",
+      "siteId": "bench_b1_arco",
+      "title": "O que faz um jogo rápido ser interessante",
+      "slug": "controles-e-reflexos",
+      "categoryId": "bench_b1_arco_c_jogos",
+      "summary": "Entenda os controles, a resposta visual e o ritmo antes de aumentar a dificuldade.",
+      "body": "<p>O que faz um jogo rápido ser interessante: Experiências de reflexo dependem de uma relação simples entre ação e resposta. Antes de tentar uma sequência longa, descubra quais comandos estão disponíveis e como a tela comunica acertos, erros e mudanças de etapa.</p><h2>O que observar</h2><p>Uma rodada curta pode ser suficiente para avaliar se os controles fazem sentido para você. Ajuste o volume, verifique a orientação da tela e prefira uma posição confortável. Quando houver opções de acessibilidade, conheça cada uma antes de avançar.</p><h2>Um roteiro para experimentar</h2><ul><li>Experimente os comandos em uma etapa inicial.</li><li>Observe os sinais visuais e sonoros.</li><li>Faça uma pausa se a leitura ou o controle ficarem desconfortáveis.</li></ul><p>Arco PG organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_arco_a_3",
+      "siteId": "bench_b1_arco",
+      "title": "Quando uma boa escolha muda a partida",
+      "slug": "estrategia-com-clareza",
+      "categoryId": "bench_b1_arco_c_jogos",
+      "summary": "Reconheça alternativas, consequências e informações antes de tomar a próxima decisão.",
+      "body": "<p>Quando uma boa escolha muda a partida: Estratégia não significa decorar uma sequência única de ações. O ponto de partida é compreender quais decisões estão disponíveis, quais informações são conhecidas e o que pode mudar depois de uma escolha.</p><h2>O que observar</h2><p>Compare duas opções de cada vez e procure explicar a diferença entre elas com suas próprias palavras. Uma escolha que funciona em uma situação pode não servir em outra. Rever o caminho percorrido ajuda a transformar uma partida em aprendizado.</p><h2>Um roteiro para experimentar</h2><ul><li>Identifique as opções que estão realmente disponíveis.</li><li>Diferencie informação conhecida de expectativa.</li><li>Revise uma decisão importante ao final da experiência.</li></ul><p>Arco PG organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_arco_a_4",
+      "siteId": "bench_b1_arco",
+      "title": "Leituras e jogos que acompanham o seu dia",
+      "slug": "experiencia-no-celular",
+      "categoryId": "bench_b1_arco_c_celular",
+      "summary": "Legibilidade, conexão e navegação são os primeiros itens de uma experiência móvel confortável.",
+      "body": "<p>Leituras e jogos que acompanham o seu dia: Uma boa leitura no celular começa com texto legível, botões identificáveis e uma navegação que não exige adivinhar o próximo passo. Use o navegador atualizado e observe se a página se adapta à largura da tela sem esconder informações importantes.</p><h2>O que observar</h2><p>Recursos de zoom, tamanho do texto e modo de leitura podem melhorar o conforto. Se o navegador oferecer a opção de adicionar uma página à tela inicial, confira o endereço antes de criar o atalho. Um atalho do navegador não equivale à instalação de um aplicativo nativo.</p><h2>Um roteiro para experimentar</h2><ul><li>Confira o endereço da página aberta.</li><li>Teste o menu e o retorno à página anterior.</li><li>Ajuste o tamanho do texto quando necessário.</li></ul><p>Arco PG organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_arco_a_5",
+      "siteId": "bench_b1_arco",
+      "title": "Um olhar editorial sobre os catálogos",
+      "slug": "guia-para-explorar",
+      "categoryId": "bench_b1_arco_c_guias",
+      "summary": "Um roteiro simples para pesquisar conteúdos, comparar informações e voltar ao que importa.",
+      "body": "<p>Um olhar editorial sobre os catálogos: Comece pelo assunto que você quer entender. A busca ajuda quando há uma dúvida específica; as categorias funcionam melhor para descobrir temas relacionados. Leia o resumo e confira se o conteúdo responde à sua pergunta antes de seguir para outra página.</p><h2>O que observar</h2><p>Uma informação útil costuma explicar seus limites e dar contexto aos exemplos. Observe a data de atualização, diferencie descrição de opinião e mantenha uma referência dos conteúdos que deseja consultar novamente. A quantidade de páginas abertas não é uma medida de aprendizado.</p><h2>Um roteiro para experimentar</h2><ul><li>Transforme sua dúvida em uma pergunta curta.</li><li>Use as categorias para ampliar o contexto.</li><li>Volte ao índice quando mudar de assunto.</li></ul><p>Arco PG organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_arco_a_6",
+      "siteId": "bench_b1_arco",
+      "title": "Uma pausa bem escolhida também conta",
+      "slug": "tempo-e-descobertas",
+      "categoryId": "bench_b1_arco_c_guias",
+      "summary": "Organize seu tempo de leitura e entretenimento com pausas e objetivos pequenos.",
+      "body": "<p>Uma pausa bem escolhida também conta: Uma descoberta pode caber em poucos minutos. Antes de começar, escolha o que deseja fazer: conhecer uma regra, ler um guia ou explorar uma coleção. Um objetivo pequeno facilita perceber quando a experiência já cumpriu seu papel.</p><h2>O que observar</h2><p>Intercalar entretenimento com outras atividades ajuda a manter a atenção no que você escolheu fazer. Encerre uma sessão quando ela deixar de ser confortável ou interessante. O histórico de uma visita é uma referência para organizar leituras futuras, não uma obrigação de continuar.</p><h2>Um roteiro para experimentar</h2><ul><li>Escolha um objetivo possível para o tempo disponível.</li><li>Faça pausas entre atividades diferentes.</li><li>Retome um conteúdo apenas quando fizer sentido para você.</li></ul><p>Arco PG organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_vela_a_1",
+      "siteId": "bench_b1_vela",
+      "title": "Leia as regras antes de tocar em começar",
+      "slug": "jogos-de-logica",
+      "categoryId": "bench_b1_vela_c_jogos",
+      "summary": "Objetivos, pistas e tentativas: organize o primeiro contato com um desafio de lógica.",
+      "body": "<p>Leia as regras antes de tocar em começar: Um desafio de lógica fica mais interessante quando o objetivo é claro. Observe o tabuleiro, leia as instruções e identifique o que muda a cada movimento. A primeira tentativa serve para conhecer as regras, sem a obrigação de encontrar imediatamente a melhor resposta.</p><h2>O que observar</h2><p>Separe aquilo que você já sabe daquilo que ainda precisa testar. Em um puzzle, uma restrição costuma ser tão importante quanto uma pista. Recomeçar pode ajudar a perceber um padrão que passou despercebido na primeira leitura.</p><h2>Um roteiro para experimentar</h2><ul><li>Confirme o objetivo antes de começar.</li><li>Teste uma mudança de cada vez.</li><li>Use as pistas para aprender uma regra, não apenas para avançar.</li></ul><p>Vela PG organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_vela_a_2",
+      "siteId": "bench_b1_vela",
+      "title": "Controles claros para partidas mais leves",
+      "slug": "controles-e-reflexos",
+      "categoryId": "bench_b1_vela_c_jogos",
+      "summary": "Entenda os controles, a resposta visual e o ritmo antes de aumentar a dificuldade.",
+      "body": "<p>Controles claros para partidas mais leves: Experiências de reflexo dependem de uma relação simples entre ação e resposta. Antes de tentar uma sequência longa, descubra quais comandos estão disponíveis e como a tela comunica acertos, erros e mudanças de etapa.</p><h2>O que observar</h2><p>Uma rodada curta pode ser suficiente para avaliar se os controles fazem sentido para você. Ajuste o volume, verifique a orientação da tela e prefira uma posição confortável. Quando houver opções de acessibilidade, conheça cada uma antes de avançar.</p><h2>Um roteiro para experimentar</h2><ul><li>Experimente os comandos em uma etapa inicial.</li><li>Observe os sinais visuais e sonoros.</li><li>Faça uma pausa se a leitura ou o controle ficarem desconfortáveis.</li></ul><p>Vela PG organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_vela_a_3",
+      "siteId": "bench_b1_vela",
+      "title": "O essencial de uma experiência previsível",
+      "slug": "estrategia-com-clareza",
+      "categoryId": "bench_b1_vela_c_jogos",
+      "summary": "Reconheça alternativas, consequências e informações antes de tomar a próxima decisão.",
+      "body": "<p>O essencial de uma experiência previsível: Estratégia não significa decorar uma sequência única de ações. O ponto de partida é compreender quais decisões estão disponíveis, quais informações são conhecidas e o que pode mudar depois de uma escolha.</p><h2>O que observar</h2><p>Compare duas opções de cada vez e procure explicar a diferença entre elas com suas próprias palavras. Uma escolha que funciona em uma situação pode não servir em outra. Rever o caminho percorrido ajuda a transformar uma partida em aprendizado.</p><h2>Um roteiro para experimentar</h2><ul><li>Identifique as opções que estão realmente disponíveis.</li><li>Diferencie informação conhecida de expectativa.</li><li>Revise uma decisão importante ao final da experiência.</li></ul><p>Vela PG organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_vela_a_4",
+      "siteId": "bench_b1_vela",
+      "title": "Prepare o navegador para uma boa leitura",
+      "slug": "experiencia-no-celular",
+      "categoryId": "bench_b1_vela_c_celular",
+      "summary": "Legibilidade, conexão e navegação são os primeiros itens de uma experiência móvel confortável.",
+      "body": "<p>Prepare o navegador para uma boa leitura: Uma boa leitura no celular começa com texto legível, botões identificáveis e uma navegação que não exige adivinhar o próximo passo. Use o navegador atualizado e observe se a página se adapta à largura da tela sem esconder informações importantes.</p><h2>O que observar</h2><p>Recursos de zoom, tamanho do texto e modo de leitura podem melhorar o conforto. Se o navegador oferecer a opção de adicionar uma página à tela inicial, confira o endereço antes de criar o atalho. Um atalho do navegador não equivale à instalação de um aplicativo nativo.</p><h2>Um roteiro para experimentar</h2><ul><li>Confira o endereço da página aberta.</li><li>Teste o menu e o retorno à página anterior.</li><li>Ajuste o tamanho do texto quando necessário.</li></ul><p>Vela PG organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_vela_a_5",
+      "siteId": "bench_b1_vela",
+      "title": "Seu checklist para explorar um novo portal",
+      "slug": "guia-para-explorar",
+      "categoryId": "bench_b1_vela_c_guias",
+      "summary": "Um roteiro simples para pesquisar conteúdos, comparar informações e voltar ao que importa.",
+      "body": "<p>Seu checklist para explorar um novo portal: Comece pelo assunto que você quer entender. A busca ajuda quando há uma dúvida específica; as categorias funcionam melhor para descobrir temas relacionados. Leia o resumo e confira se o conteúdo responde à sua pergunta antes de seguir para outra página.</p><h2>O que observar</h2><p>Uma informação útil costuma explicar seus limites e dar contexto aos exemplos. Observe a data de atualização, diferencie descrição de opinião e mantenha uma referência dos conteúdos que deseja consultar novamente. A quantidade de páginas abertas não é uma medida de aprendizado.</p><h2>Um roteiro para experimentar</h2><ul><li>Transforme sua dúvida em uma pergunta curta.</li><li>Use as categorias para ampliar o contexto.</li><li>Volte ao índice quando mudar de assunto.</li></ul><p>Vela PG organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_vela_a_6",
+      "siteId": "bench_b1_vela",
+      "title": "Uma rotina digital com menos interrupções",
+      "slug": "tempo-e-descobertas",
+      "categoryId": "bench_b1_vela_c_guias",
+      "summary": "Organize seu tempo de leitura e entretenimento com pausas e objetivos pequenos.",
+      "body": "<p>Uma rotina digital com menos interrupções: Uma descoberta pode caber em poucos minutos. Antes de começar, escolha o que deseja fazer: conhecer uma regra, ler um guia ou explorar uma coleção. Um objetivo pequeno facilita perceber quando a experiência já cumpriu seu papel.</p><h2>O que observar</h2><p>Intercalar entretenimento com outras atividades ajuda a manter a atenção no que você escolheu fazer. Encerre uma sessão quando ela deixar de ser confortável ou interessante. O histórico de uma visita é uma referência para organizar leituras futuras, não uma obrigação de continuar.</p><h2>Um roteiro para experimentar</h2><ul><li>Escolha um objetivo possível para o tempo disponível.</li><li>Faça pausas entre atividades diferentes.</li><li>Retome um conteúdo apenas quando fizer sentido para você.</li></ul><p>Vela PG organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_pulso_a_1",
+      "siteId": "bench_b1_pulso",
+      "title": "Lógica, objetivos e as primeiras decisões",
+      "slug": "jogos-de-logica",
+      "categoryId": "bench_b1_pulso_c_jogos",
+      "summary": "Objetivos, pistas e tentativas: organize o primeiro contato com um desafio de lógica.",
+      "body": "<p>Lógica, objetivos e as primeiras decisões: Um desafio de lógica fica mais interessante quando o objetivo é claro. Observe o tabuleiro, leia as instruções e identifique o que muda a cada movimento. A primeira tentativa serve para conhecer as regras, sem a obrigação de encontrar imediatamente a melhor resposta.</p><h2>O que observar</h2><p>Separe aquilo que você já sabe daquilo que ainda precisa testar. Em um puzzle, uma restrição costuma ser tão importante quanto uma pista. Recomeçar pode ajudar a perceber um padrão que passou despercebido na primeira leitura.</p><h2>Um roteiro para experimentar</h2><ul><li>Confirme o objetivo antes de começar.</li><li>Teste uma mudança de cada vez.</li><li>Use as pistas para aprender uma regra, não apenas para avançar.</li></ul><p>Pulso PG organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_pulso_a_2",
+      "siteId": "bench_b1_pulso",
+      "title": "Reflexo não precisa ser pressa",
+      "slug": "controles-e-reflexos",
+      "categoryId": "bench_b1_pulso_c_jogos",
+      "summary": "Entenda os controles, a resposta visual e o ritmo antes de aumentar a dificuldade.",
+      "body": "<p>Reflexo não precisa ser pressa: Experiências de reflexo dependem de uma relação simples entre ação e resposta. Antes de tentar uma sequência longa, descubra quais comandos estão disponíveis e como a tela comunica acertos, erros e mudanças de etapa.</p><h2>O que observar</h2><p>Uma rodada curta pode ser suficiente para avaliar se os controles fazem sentido para você. Ajuste o volume, verifique a orientação da tela e prefira uma posição confortável. Quando houver opções de acessibilidade, conheça cada uma antes de avançar.</p><h2>Um roteiro para experimentar</h2><ul><li>Experimente os comandos em uma etapa inicial.</li><li>Observe os sinais visuais e sonoros.</li><li>Faça uma pausa se a leitura ou o controle ficarem desconfortáveis.</li></ul><p>Pulso PG organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_pulso_a_3",
+      "siteId": "bench_b1_pulso",
+      "title": "Planejamento: um conceito de cada vez",
+      "slug": "estrategia-com-clareza",
+      "categoryId": "bench_b1_pulso_c_jogos",
+      "summary": "Reconheça alternativas, consequências e informações antes de tomar a próxima decisão.",
+      "body": "<p>Planejamento: um conceito de cada vez: Estratégia não significa decorar uma sequência única de ações. O ponto de partida é compreender quais decisões estão disponíveis, quais informações são conhecidas e o que pode mudar depois de uma escolha.</p><h2>O que observar</h2><p>Compare duas opções de cada vez e procure explicar a diferença entre elas com suas próprias palavras. Uma escolha que funciona em uma situação pode não servir em outra. Rever o caminho percorrido ajuda a transformar uma partida em aprendizado.</p><h2>Um roteiro para experimentar</h2><ul><li>Identifique as opções que estão realmente disponíveis.</li><li>Diferencie informação conhecida de expectativa.</li><li>Revise uma decisão importante ao final da experiência.</li></ul><p>Pulso PG organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_pulso_a_4",
+      "siteId": "bench_b1_pulso",
+      "title": "Como avaliar a leitura em telas pequenas",
+      "slug": "experiencia-no-celular",
+      "categoryId": "bench_b1_pulso_c_celular",
+      "summary": "Legibilidade, conexão e navegação são os primeiros itens de uma experiência móvel confortável.",
+      "body": "<p>Como avaliar a leitura em telas pequenas: Uma boa leitura no celular começa com texto legível, botões identificáveis e uma navegação que não exige adivinhar o próximo passo. Use o navegador atualizado e observe se a página se adapta à largura da tela sem esconder informações importantes.</p><h2>O que observar</h2><p>Recursos de zoom, tamanho do texto e modo de leitura podem melhorar o conforto. Se o navegador oferecer a opção de adicionar uma página à tela inicial, confira o endereço antes de criar o atalho. Um atalho do navegador não equivale à instalação de um aplicativo nativo.</p><h2>Um roteiro para experimentar</h2><ul><li>Confira o endereço da página aberta.</li><li>Teste o menu e o retorno à página anterior.</li><li>Ajuste o tamanho do texto quando necessário.</li></ul><p>Pulso PG organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_pulso_a_5",
+      "siteId": "bench_b1_pulso",
+      "title": "Um vocabulário simples para novos jogadores",
+      "slug": "guia-para-explorar",
+      "categoryId": "bench_b1_pulso_c_guias",
+      "summary": "Um roteiro simples para pesquisar conteúdos, comparar informações e voltar ao que importa.",
+      "body": "<p>Um vocabulário simples para novos jogadores: Comece pelo assunto que você quer entender. A busca ajuda quando há uma dúvida específica; as categorias funcionam melhor para descobrir temas relacionados. Leia o resumo e confira se o conteúdo responde à sua pergunta antes de seguir para outra página.</p><h2>O que observar</h2><p>Uma informação útil costuma explicar seus limites e dar contexto aos exemplos. Observe a data de atualização, diferencie descrição de opinião e mantenha uma referência dos conteúdos que deseja consultar novamente. A quantidade de páginas abertas não é uma medida de aprendizado.</p><h2>Um roteiro para experimentar</h2><ul><li>Transforme sua dúvida em uma pergunta curta.</li><li>Use as categorias para ampliar o contexto.</li><li>Volte ao índice quando mudar de assunto.</li></ul><p>Pulso PG organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_pulso_a_6",
+      "siteId": "bench_b1_pulso",
+      "title": "Limites de tempo e pausas que fazem sentido",
+      "slug": "tempo-e-descobertas",
+      "categoryId": "bench_b1_pulso_c_guias",
+      "summary": "Organize seu tempo de leitura e entretenimento com pausas e objetivos pequenos.",
+      "body": "<p>Limites de tempo e pausas que fazem sentido: Uma descoberta pode caber em poucos minutos. Antes de começar, escolha o que deseja fazer: conhecer uma regra, ler um guia ou explorar uma coleção. Um objetivo pequeno facilita perceber quando a experiência já cumpriu seu papel.</p><h2>O que observar</h2><p>Intercalar entretenimento com outras atividades ajuda a manter a atenção no que você escolheu fazer. Encerre uma sessão quando ela deixar de ser confortável ou interessante. O histórico de uma visita é uma referência para organizar leituras futuras, não uma obrigação de continuar.</p><h2>Um roteiro para experimentar</h2><ul><li>Escolha um objetivo possível para o tempo disponível.</li><li>Faça pausas entre atividades diferentes.</li><li>Retome um conteúdo apenas quando fizer sentido para você.</li></ul><p>Pulso PG organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_brisa_a_1",
+      "siteId": "bench_b1_brisa",
+      "title": "Uma primeira coleção de jogos de lógica",
+      "slug": "jogos-de-logica",
+      "categoryId": "bench_b1_brisa_c_jogos",
+      "summary": "Objetivos, pistas e tentativas: organize o primeiro contato com um desafio de lógica.",
+      "body": "<p>Uma primeira coleção de jogos de lógica: Um desafio de lógica fica mais interessante quando o objetivo é claro. Observe o tabuleiro, leia as instruções e identifique o que muda a cada movimento. A primeira tentativa serve para conhecer as regras, sem a obrigação de encontrar imediatamente a melhor resposta.</p><h2>O que observar</h2><p>Separe aquilo que você já sabe daquilo que ainda precisa testar. Em um puzzle, uma restrição costuma ser tão importante quanto uma pista. Recomeçar pode ajudar a perceber um padrão que passou despercebido na primeira leitura.</p><h2>Um roteiro para experimentar</h2><ul><li>Confirme o objetivo antes de começar.</li><li>Teste uma mudança de cada vez.</li><li>Use as pistas para aprender uma regra, não apenas para avançar.</li></ul><p>Brisa 777 organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_brisa_a_2",
+      "siteId": "bench_b1_brisa",
+      "title": "O que observar nas experiências de reflexo",
+      "slug": "controles-e-reflexos",
+      "categoryId": "bench_b1_brisa_c_jogos",
+      "summary": "Entenda os controles, a resposta visual e o ritmo antes de aumentar a dificuldade.",
+      "body": "<p>O que observar nas experiências de reflexo: Experiências de reflexo dependem de uma relação simples entre ação e resposta. Antes de tentar uma sequência longa, descubra quais comandos estão disponíveis e como a tela comunica acertos, erros e mudanças de etapa.</p><h2>O que observar</h2><p>Uma rodada curta pode ser suficiente para avaliar se os controles fazem sentido para você. Ajuste o volume, verifique a orientação da tela e prefira uma posição confortável. Quando houver opções de acessibilidade, conheça cada uma antes de avançar.</p><h2>Um roteiro para experimentar</h2><ul><li>Experimente os comandos em uma etapa inicial.</li><li>Observe os sinais visuais e sonoros.</li><li>Faça uma pausa se a leitura ou o controle ficarem desconfortáveis.</li></ul><p>Brisa 777 organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_brisa_a_3",
+      "siteId": "bench_b1_brisa",
+      "title": "Cinco perguntas antes de escolher uma estratégia",
+      "slug": "estrategia-com-clareza",
+      "categoryId": "bench_b1_brisa_c_jogos",
+      "summary": "Reconheça alternativas, consequências e informações antes de tomar a próxima decisão.",
+      "body": "<p>Cinco perguntas antes de escolher uma estratégia: Estratégia não significa decorar uma sequência única de ações. O ponto de partida é compreender quais decisões estão disponíveis, quais informações são conhecidas e o que pode mudar depois de uma escolha.</p><h2>O que observar</h2><p>Compare duas opções de cada vez e procure explicar a diferença entre elas com suas próprias palavras. Uma escolha que funciona em uma situação pode não servir em outra. Rever o caminho percorrido ajuda a transformar uma partida em aprendizado.</p><h2>Um roteiro para experimentar</h2><ul><li>Identifique as opções que estão realmente disponíveis.</li><li>Diferencie informação conhecida de expectativa.</li><li>Revise uma decisão importante ao final da experiência.</li></ul><p>Brisa 777 organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_brisa_a_4",
+      "siteId": "bench_b1_brisa",
+      "title": "Leve suas leituras favoritas para o celular",
+      "slug": "experiencia-no-celular",
+      "categoryId": "bench_b1_brisa_c_celular",
+      "summary": "Legibilidade, conexão e navegação são os primeiros itens de uma experiência móvel confortável.",
+      "body": "<p>Leve suas leituras favoritas para o celular: Uma boa leitura no celular começa com texto legível, botões identificáveis e uma navegação que não exige adivinhar o próximo passo. Use o navegador atualizado e observe se a página se adapta à largura da tela sem esconder informações importantes.</p><h2>O que observar</h2><p>Recursos de zoom, tamanho do texto e modo de leitura podem melhorar o conforto. Se o navegador oferecer a opção de adicionar uma página à tela inicial, confira o endereço antes de criar o atalho. Um atalho do navegador não equivale à instalação de um aplicativo nativo.</p><h2>Um roteiro para experimentar</h2><ul><li>Confira o endereço da página aberta.</li><li>Teste o menu e o retorno à página anterior.</li><li>Ajuste o tamanho do texto quando necessário.</li></ul><p>Brisa 777 organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_brisa_a_5",
+      "siteId": "bench_b1_brisa",
+      "title": "Como comparar um portal sem se perder",
+      "slug": "guia-para-explorar",
+      "categoryId": "bench_b1_brisa_c_guias",
+      "summary": "Um roteiro simples para pesquisar conteúdos, comparar informações e voltar ao que importa.",
+      "body": "<p>Como comparar um portal sem se perder: Comece pelo assunto que você quer entender. A busca ajuda quando há uma dúvida específica; as categorias funcionam melhor para descobrir temas relacionados. Leia o resumo e confira se o conteúdo responde à sua pergunta antes de seguir para outra página.</p><h2>O que observar</h2><p>Uma informação útil costuma explicar seus limites e dar contexto aos exemplos. Observe a data de atualização, diferencie descrição de opinião e mantenha uma referência dos conteúdos que deseja consultar novamente. A quantidade de páginas abertas não é uma medida de aprendizado.</p><h2>Um roteiro para experimentar</h2><ul><li>Transforme sua dúvida em uma pergunta curta.</li><li>Use as categorias para ampliar o contexto.</li><li>Volte ao índice quando mudar de assunto.</li></ul><p>Brisa 777 organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    },
+    {
+      "id": "bench_b1_brisa_a_6",
+      "siteId": "bench_b1_brisa",
+      "title": "Descobertas leves para uma semana diferente",
+      "slug": "tempo-e-descobertas",
+      "categoryId": "bench_b1_brisa_c_guias",
+      "summary": "Organize seu tempo de leitura e entretenimento com pausas e objetivos pequenos.",
+      "body": "<p>Descobertas leves para uma semana diferente: Uma descoberta pode caber em poucos minutos. Antes de começar, escolha o que deseja fazer: conhecer uma regra, ler um guia ou explorar uma coleção. Um objetivo pequeno facilita perceber quando a experiência já cumpriu seu papel.</p><h2>O que observar</h2><p>Intercalar entretenimento com outras atividades ajuda a manter a atenção no que você escolheu fazer. Encerre uma sessão quando ela deixar de ser confortável ou interessante. O histórico de uma visita é uma referência para organizar leituras futuras, não uma obrigação de continuar.</p><h2>Um roteiro para experimentar</h2><ul><li>Escolha um objetivo possível para o tempo disponível.</li><li>Faça pausas entre atividades diferentes.</li><li>Retome um conteúdo apenas quando fizer sentido para você.</li></ul><p>Brisa 777 organiza este tema para que você possa comparar ideias, consultar explicações e escolher o seu próximo passo com mais clareza.</p>",
+      "language": "pt-BR",
+      "status": "draft",
+      "sourceUrl": "",
+      "updatedAt": "2026-12-04T09:01:37.911Z"
+    }
+  ],
+  "tasks": [],
+  "ads": []
+}
