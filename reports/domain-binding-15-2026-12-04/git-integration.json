@@ -1,0 +1,12 @@
+{
+  "baselineMain": "40db1fac6ff6d24afd9e9b61a566c28dd812c802",
+  "baselineTag": "checkpoint/benchmark-main-integration-20261204",
+  "featureBranch": "feat/benchmark-batch2-20261204",
+  "featureHead": "3acf54704cb47380c35741c7a1ce6de4bcf0b761",
+  "integrationCommit": "b8b55fa9b625ef5134b82c7bd4e2364ddd5be84e",
+  "preservedExistingMainCommits": true,
+  "validation": {"typecheck": "passed", "tests": 98, "failed": 0},
+  "runningProductionPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:18515e21e996dd3f49e790ce18831b19d07389a9",
+  "integrationDeploysOtherMainChangesToProduction": false,
+  "databaseRollback": false
+}
