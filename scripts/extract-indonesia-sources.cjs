@@ -7,6 +7,8 @@ const mapping=JSON.parse(fs.readFileSync(path.join(folder,'mapping.json'),'utf8'
 const sha=s=>crypto.createHash('sha256').update(s).digest('hex');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const translations=new Map(),records=[],sourceImages=new Map();
+const recoveriesFile='E:/brazil_site_group/.codex-tmp/indonesia-media-recoveries-20261207.json';
+const recoveries=fs.existsSync(recoveriesFile)?JSON.parse(fs.readFileSync(recoveriesFile,'utf8')):{};
 const voidTags=new Set(['img','br','hr']);
 const allowed=new Set(['div','section','article','p','h2','h3','h4','h5','h6','ul','ol','li','dl','dt','dd','table','thead','tbody','tfoot','tr','th','td','caption','strong','b','em','i','a','img','figure','figcaption','blockquote','details','summary','span','br','hr','small','sup','sub','time']);
 function kind(p,$){if(p==='/')return 'home';if(/termos|privacidade|responsavel|legal|licenc/.test(p))return 'policy';if($('main.jg-shell,.game-detail').length||/fortune|bonanza|mahjong|olympus|bandit|neko|ganesha|aviator|plinko|mines|sugar-rush|starlight|dog-house|le-zeus|anubis|book-of|joker|caishen|baccarat|big-bass|diner-delights|pinata|super-ace/.test(p))return 'game';if(/cadastro|login|conta|registro|entrar/.test(p))return 'account';if(/download|app|baixar/.test(p))return 'mobile';if(/bonus|promo|vip|presente|cashback|recompensa|agente/.test(p))return 'bonus';if(/pix|deposito|saque|pagamento/.test(p))return 'payment';if(/jogos|slots|cassino|esportes|torneio|crash|pescaria/.test(p))return 'collection';return 'guide';}
@@ -24,9 +26,11 @@ for(const site of mapping){
   let asset;if(/^https?:/.test(src))asset=images.find(a=>a.url===src);
   else{const local=path.posix.normalize(path.posix.join(path.posix.dirname(file),src.split(/[?#]/)[0]));asset=images.find(a=>a.file===local);}
   if(!asset)return null;
-  const original=fs.readFileSync(path.join(root,asset.file)),hash=sha(original),ext=path.extname(asset.file).toLowerCase()||(/png/.test(asset.type)?'.png':/webp/.test(asset.type)?'.webp':/svg/.test(asset.type)?'.svg':'.jpg');
+  const recovery=recoveries[asset.url];
+  const original=fs.readFileSync(recovery?.localFile||path.join(root,asset.file)),hash=sha(original),ext=path.extname(asset.file).toLowerCase()||(/png/.test(asset.type)?'.png':/webp/.test(asset.type)?'.webp':/svg/.test(asset.type)?'.svg':'.jpg');
+  if(!original.length)throw Error('Empty source image requires recovery: '+asset.url);
   const publicPath='/indonesia/source/'+site.key+'/'+hash.slice(0,20)+ext;
-  const entry={siteId:site.id,domain:site.domain,src:publicPath,sourceUrl:asset.url,sourceFile:asset.file,sha256:hash,bytes:original.length};sourceImages.set(site.id+publicPath,entry);return entry;
+  const entry={siteId:site.id,domain:site.domain,src:publicPath,sourceUrl:asset.url,sourceFile:asset.file,sha256:hash,bytes:original.length,...(recovery?{recoveryFile:recovery.localFile,recoveredAt:recovery.recoveredAt,recoveryUrl:recovery.recoveryUrl}:{})};sourceImages.set(site.id+publicPath,entry);return entry;
  }
  for(const page of pages){
   const html=fs.readFileSync(path.join(root,page.file),'utf8'),$=load(html),sourcePath=page.file==='index.html'?'/':new URL(page.finalUrl||page.url).pathname;
@@ -53,10 +57,10 @@ for(const site of mapping){
     attributes=' src="'+entry.src+'" loading="lazy" alt="'+token(attr.alt||title)+'"';
    }
    if(tag==='a'){
-    try{const url=new URL(attr.href||'',page.finalUrl||page.url);if((url.hostname===site.reference||url.hostname.endsWith('.'+site.reference))&&['http:','https:'].includes(url.protocol))attributes=' href="@@LINK_'+Buffer.from(url.pathname==='/'||url.pathname==='/index.html'?'/':url.pathname).toString('base64url')+'@@'+esc(url.hash)+'"';else tag='span';}catch{tag='span';}
+    try{const url=new URL(attr.href||'',page.finalUrl||page.url);if((url.hostname===site.reference||url.hostname.endsWith('.'+site.reference))&&['http:','https:'].includes(url.protocol))attributes=' href="@@LINK_'+Buffer.from(url.pathname==='/'||url.pathname==='/index.html'?'/':url.pathname).toString('base64url')+'@@'+esc(url.hash?'#src-'+url.hash.slice(1):'')+'"';else tag='span';}catch{tag='span';}
    }
    if(['td','th'].includes(tag))for(const k of ['colspan','rowspan'])if(/^\d{1,2}$/.test(attr[k]||''))attributes+=' '+k+'="'+attr[k]+'"';
-   if(attr.id&&/^[a-zA-Z][\w-]{0,70}$/.test(attr.id))attributes+=' id="'+esc(attr.id)+'"';
+   if(attr.id&&/^[a-zA-Z][\w-]{0,70}$/.test(attr.id))attributes+=' id="src-'+esc(attr.id)+'"';
    const children=(node.children||[]).map(render).join('');
    if(!voidTags.has(tag)&&!children.trim())return '';
    return '<'+tag+attributes+'>'+(!voidTags.has(tag)?children+'</'+tag+'>':'');
