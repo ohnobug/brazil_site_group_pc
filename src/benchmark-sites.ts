@@ -2,11 +2,11 @@ import type { Request, Response, NextFunction } from 'express';
 import type { PublicContent } from '../shared/types/content';
 import firstBatch from './generated/benchmark-batch1.json';
 import secondBatch from './generated/benchmark-batch2.json';
+import sourceMedia from './generated/benchmark-media.json';
 
 const catalog = [...firstBatch, ...secondBatch];
 
 export const benchmarkSites = catalog;
-const art = ['puzzle','arcade','strategy','mobile','guide','journey'];
 const text = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const safe = (value: string) => value.replace(/[<>&"']/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&apos;'}[c]!));
 const query = (req: Request,name: string) => typeof req.query[name]==='string'?String(req.query[name]).slice(0,180):'';
@@ -18,12 +18,14 @@ export function benchmarkSitesMiddleware(content: { read(host: string): Promise<
   try {data=await content.read(req.headers.host||'');}catch(error){return next(error);}
   const design=catalog.find(site=>site.id===data.site.id);
   if(!design)return next();
+  const media=(sourceMedia as Record<string,{hero:{src:string;alt:string};secondary:{src:string;alt:string};articles:Record<string,{src:string;alt:string}>}>)[design.id];
   const pathname=req.path;
   if(pathname.length>1&&pathname.endsWith('/'))return res.redirect(301,pathname.slice(0,-1)+(req.url.includes('?')?req.url.slice(req.url.indexOf('?')):''));
-  const articles=data.articles.map((a,i)=>{
+  const articles=data.articles.map(a=>{
    const first=/<img[^>]+src=["']([^"']+)["']/i.exec(a.body||'')?.[1];
-   const image=first&&(/^(https?:\/\/|\/(?!\/))/.test(first))?first:'/benchmarks/art/'+((design.articleArt as Record<string,string>)[a.slug]||art[i%art.length])+'.svg';
-   return {...a,image,href:'/guia/'+a.slug,category:data.categories.find(c=>c.id===a.categoryId)?.name||'Guias',minutes:Math.max(2,Math.ceil((a.body||'').replace(/<[^>]+>/g,' ').split(/\s+/).length/180))};
+   const captured=media.articles[a.id]||media.articles[a.slug]||media.hero;
+   const image=first&&(/^(https?:\/\/|\/(?!\/))/.test(first))?first:captured.src;
+   return {...a,image,imageAlt:captured.alt,href:'/guia/'+a.slug,category:data.categories.find(c=>c.id===a.categoryId)?.name||'Guias',minutes:Math.max(2,Math.ceil((a.body||'').replace(/<[^>]+>/g,' ').split(/\s+/).length/180))};
   });
   const categories=data.categories.map(c=>({...c,href:'/colecao/'+c.slug,count:articles.filter(a=>a.categoryId===c.id).length}));
   const preview=/\.(test|invalid)$/.test(data.site.domain);
@@ -43,7 +45,7 @@ export function benchmarkSitesMiddleware(content: { read(host: string): Promise<
   if(page!=='home')title=heading+' · '+data.site.name;
   const total=items.length,pages=Math.max(1,Math.ceil(total/12));
   const pageHref=(n:number)=>{const p=new URLSearchParams();if(q)p.set('q',q);if(n>1)p.set('pagina',String(n));return pathname+(p.size?'?'+p:'');};
-  return res.status(status).render('benchmarks/layout',{data,site:data.site,design,articles,categories,page,heading,title,description,selected,items:page==='listing'?items.slice((pageNumber-1)*12,pageNumber*12):items,q,pathname,total,pages,pageNumber,pageHref,preview,
+  return res.status(status).render('benchmarks/layout',{data,site:data.site,design,media,articles,categories,page,heading,title,description,selected,items:page==='listing'?items.slice((pageNumber-1)*12,pageNumber*12):items,q,pathname,total,pages,pageNumber,pageHref,preview,
    canonical:'https://'+data.site.domain+pathname+(pageNumber>1?'?pagina='+pageNumber:''),noindex:preview||status===404||pathname==='/buscar'||!articles.length,
    date:(date:string)=>{const d=new Date(date);return Number.isNaN(+d)?'':d.toLocaleDateString('pt-BR',{day:'numeric',month:'short',year:'numeric',timeZone:'America/Sao_Paulo'});},
    year:new Date().getUTCFullYear(),json:(value:unknown)=>JSON.stringify(value).replace(/</g,'\\u003c'),
