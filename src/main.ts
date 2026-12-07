@@ -18,6 +18,7 @@ import { jogoNovaMiddleware } from './jogonova';
 import { cineTelaVivaMiddleware } from './cinetelaviva';
 import { brazilPortalsMiddleware } from './brazil-portals';
 import { benchmarkSitesMiddleware } from './benchmark-sites';
+import { indonesiaCompatibilityMiddleware } from './indonesia-compatibility';
 
 export async function createApp() {
   const app = await NestFactory.create<NestExpressApplication>(AppModule, { logger: ['error', 'warn'] });
@@ -32,6 +33,7 @@ export async function createApp() {
     next();
   });
   app.use(searchPolicy);
+  app.use(indonesiaCompatibilityMiddleware);
   app.use(benchmarkSitesMiddleware(app.get(ContentService)));
   app.use(brazilPortalsMiddleware(app.get(ContentService)));
   app.use(cineTelaVivaMiddleware(app.get(ContentService)));
