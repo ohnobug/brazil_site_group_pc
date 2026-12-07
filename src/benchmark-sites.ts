@@ -18,6 +18,8 @@ export function benchmarkSitesMiddleware(content: { read(host: string): Promise<
   try {data=await content.read(req.headers.host||'');}catch(error){return next(error);}
   const design=catalog.find(site=>site.id===data.site.id);
   if(!design)return next();
+  // Newly imported source-scale records remain hidden until their home is published.
+  data={...data,articles:data.articles.filter(a=>!a.id.startsWith('bench_x_')&&!a.id.startsWith('bench_full_home_'))};
   const media=(sourceMedia as Record<string,{hero:{src:string;alt:string};secondary:{src:string;alt:string};articles:Record<string,{src:string;alt:string}>}>)[design.id];
   const pathname=req.path;
   if(pathname.length>1&&pathname.endsWith('/'))return res.redirect(301,pathname.slice(0,-1)+(req.url.includes('?')?req.url.slice(req.url.indexOf('?')):''));
