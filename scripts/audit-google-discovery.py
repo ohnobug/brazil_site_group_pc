@@ -12,7 +12,7 @@ class Head(HTMLParser):
   if tag=='link' and a.get('rel')=='canonical':self.canonical=a.get('href','')
 def get(url,bot=False):
  ua='Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)' if bot else 'Mozilla/5.0 (compatible; SiteGroup-Discovery-Audit/1.0)'
- with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':ua,'DNT':'1'}),context=context,timeout=25) as r:return r.status,dict(r.headers),r.read().decode('utf-8')
+ with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':ua,'DNT':'1'}),context=context,timeout=25) as r:return r.status,{k.lower():v for k,v in r.headers.items()},r.read().decode('utf-8')
 def stable_edge_html(html):
  # Cloudflare randomizes the XOR key for email obfuscation on each response.
  # Decode only that observed edge field; compare all remaining page HTML.
@@ -27,7 +27,7 @@ def audit(site):
   assert status==bot_status==200
   assert stable_edge_html(body)==stable_edge_html(bot_body),'Human and simulated crawler received different content'
   assert head.language=='id' and head.canonical==base+'/'
-  assert 'noindex' not in head.robots and 'noindex' not in headers.get('X-Robots-Tag','')
+  assert 'noindex' not in head.robots and 'noindex' not in headers.get('x-robots-tag','')
   _,_,robots=get(base+'/robots.txt',True)
   assert 'Sitemap: '+base+'/sitemap.xml' in robots and 'Disallow: /\n' not in robots
   _,_,xml=get(base+'/sitemap.xml',True)
@@ -40,9 +40,9 @@ def audit(site):
     assert (base+entry['path'] in urls)==entry['indexable'],'Sitemap eligibility mismatch: '+entry['path']
    for url in urls:
     status,headers,html=get(url,True);parsed=Head();parsed.feed(html)
-    assert status==200 and parsed.canonical==url and 'noindex' not in parsed.robots and 'noindex' not in headers.get('X-Robots-Tag',''),'Invalid sitemap URL: '+url
-   _,headers,html=get(base+'/cari?q=arsip',True);assert 'noindex' in headers.get('X-Robots-Tag','')
-   status,headers,html=get(base+'/peta-situs',True);assert status==200 and 'noindex' in headers.get('X-Robots-Tag','')
+    assert status==200 and parsed.canonical==url and 'noindex' not in parsed.robots and 'noindex' not in headers.get('x-robots-tag',''),'Invalid sitemap URL: '+url
+   _,headers,html=get(base+'/cari?q=arsip',True);assert 'noindex' in headers.get('x-robots-tag','')
+   status,headers,html=get(base+'/peta-situs',True);assert status==200 and 'noindex' in headers.get('x-robots-tag','')
    row['sitemapTargetsVerified']=len(urls)
   row['passed']=True
  except Exception as e:row.update(passed=False,error=str(e))
