@@ -1,0 +1,107 @@
+[
+  {
+    "name": "/brazil-site-group-production-pc-1",
+    "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:4075e61b578f280dd9bf50faa09494f270725af7",
+    "service": "pc",
+    "composeFiles": "/opt/brazil-site-group/compose.yaml",
+    "state": "running"
+  },
+  {
+    "name": "/brazil-site-group-production-admin-1",
+    "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:1411eb2c13c96a49120617c9eca23720e4368044",
+    "service": "admin",
+    "composeFiles": "/opt/brazil-site-group/compose.yaml",
+    "state": "running"
+  },
+  {
+    "name": "/brazil-site-group-production-ai-worker-1",
+    "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:ca2b8dad53a9b7d078c79420504de43dd5359e1a",
+    "service": "ai-worker",
+    "composeFiles": "/opt/brazil-site-group/compose.yaml,/opt/brazil-site-group/compose.pipeline.yaml",
+    "state": "running"
+  },
+  {
+    "name": "/brazil-site-group-production-mapa-backfill-1",
+    "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:ca2b8dad53a9b7d078c79420504de43dd5359e1a",
+    "service": "mapa-backfill",
+    "composeFiles": "/opt/brazil-site-group/compose.yaml,/opt/brazil-site-group/compose.pipeline.yaml",
+    "state": "running"
+  },
+  {
+    "name": "/brazil-site-group-production-collector-1",
+    "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:ca2b8dad53a9b7d078c79420504de43dd5359e1a",
+    "service": "collector",
+    "composeFiles": "/opt/brazil-site-group/compose.yaml,/opt/brazil-site-group/compose.pipeline.yaml",
+    "state": "running"
+  },
+  {
+    "name": "/brazil-site-group-production-api-1",
+    "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:ca2b8dad53a9b7d078c79420504de43dd5359e1a",
+    "service": "api",
+    "composeFiles": "/opt/brazil-site-group/compose.yaml",
+    "state": "running"
+  },
+  {
+    "name": "/brazil-jogonova-english",
+    "image": "brazil-jogonova-english:e0f9e8f68cc8f1835dbe05a0880899305e1a9b54",
+    "service": "english",
+    "composeFiles": "/opt/brazil-apps/jogonova.com.br/compose.yaml",
+    "state": "running"
+  },
+  {
+    "name": "/brazil-site-group-production-mapa-capture-1",
+    "image": "mitmproxy/mitmproxy:12.3.1",
+    "service": "mapa-capture",
+    "composeFiles": "/opt/brazil-site-group/compose.yaml,/opt/brazil-site-group/compose.pipeline.yaml",
+    "state": "running"
+  },
+  {
+    "name": "/brazil-telamundo-editor",
+    "image": "brazil-telamundo-patchy:84bc2d00105004009b9fae5332235940c75f0405",
+    "service": "editor",
+    "composeFiles": "/opt/brazil-apps/telamundo.com.br/compose.yaml",
+    "state": "running"
+  },
+  {
+    "name": "/brazil-site-group-production-rabbitmq-1",
+    "image": "rabbitmq:4.4-management-alpine",
+    "service": "rabbitmq",
+    "composeFiles": "/opt/brazil-site-group/compose.yaml,/opt/brazil-site-group/compose.pipeline.yaml",
+    "state": "running"
+  },
+  {
+    "name": "/brazil-site-group-production-redis-1",
+    "image": "redis:8-alpine",
+    "service": "redis",
+    "composeFiles": "/opt/brazil-site-group/compose.yaml,/opt/brazil-site-group/compose.pipeline.yaml",
+    "state": "running"
+  },
+  {
+    "name": "/brazil-umami",
+    "image": "docker.umami.is/umami-software/umami:3.5.0",
+    "service": "umami",
+    "composeFiles": "/opt/brazil-analytics/compose.yaml",
+    "state": "running"
+  },
+  {
+    "name": "/brazil-analytics-db-1",
+    "image": "postgres:16-alpine",
+    "service": "db",
+    "composeFiles": "/opt/brazil-analytics/compose.yaml",
+    "state": "running"
+  },
+  {
+    "name": "/brazil-site-group-production-nginx-1",
+    "image": "nginx:1.28-alpine",
+    "service": "nginx",
+    "composeFiles": "/opt/brazil-site-group/compose.yaml",
+    "state": "running"
+  },
+  {
+    "name": "/brazil-site-group-production-mysql-1",
+    "image": "mysql:8.4",
+    "service": "mysql",
+    "composeFiles": "/opt/brazil-site-group/compose.yaml",
+    "state": "running"
+  }
+]

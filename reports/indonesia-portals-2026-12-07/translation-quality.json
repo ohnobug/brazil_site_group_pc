@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-07T08:38:27.658Z",
+  "translated": 4482,
+  "total": 4482,
+  "numberMismatches": [],
+  "suspiciousUnchanged": [],
+  "currencyMismatches": [],
+  "shortTokens": [
+    {
+      "source": "O",
+      "target": "O"
+    },
+    {
+      "source": "ou",
+      "target": "atau"
+    },
+    {
+      "source": "A",
+      "target": "A"
+    }
+  ],
+  "acceptedNumberFormatting": [
+    {
+      "key": "224484a651d9b1e2a8eb8cf8",
+      "source": "Olá, fiz um depósito por PIX hoje às 20h10, no valor de R$ 30, e o saldo não foi atualizado. Envio o comprovante em anexo. E-mail da conta: o seu.",
+      "target": "Halo, saya melakukan setoran via PIX hari ini pukul 20.10, sebesar R$ 30, dan saldo tidak diperbarui. Saya lampirkan bukti transfer. Email akun: milik Anda.",
+      "reason": "Portuguese 20h10 and Indonesian 20.10 both denote 20:10; the numeric meaning is unchanged."
+    }
+  ],
+  "acceptedUnchanged": [
+    {
+      "key": "26d5c6c09e904cd50a278b89",
+      "source": "Av. Paulista, 1578, Conj. 1102, Bela Vista, São Paulo - SP, 01310-200, Brasil",
+      "reason": "Proper postal address or game title list; preserved intentionally."
+    },
+    {
+      "key": "3a58085d0eae3183beadb699",
+      "source": "Av. Brigadeiro Faria Lima, 3477, Conj. 141, Itaim Bibi, São Paulo - SP, 04538-133, Brasil",
+      "reason": "Proper postal address or game title list; preserved intentionally."
+    },
+    {
+      "key": "16d2a90fe4acc7be6510698a",
+      "source": "Rua Gomes de Carvalho, 1507, Conjunto 62, Vila Olímpia, São Paulo - SP, 04547-005, Brasil",
+      "reason": "Proper postal address or game title list; preserved intentionally."
+    },
+    {
+      "key": "edb990bcc2b3c234493ccc82",
+      "source": "Fortune Tiger, Fortune Ox, Fortune Rabbit, Fortune Snake, Fortune Dragon, Fortune Mouse",
+      "reason": "Proper postal address or game title list; preserved intentionally."
+    }
+  ],
+  "manualPostEdits": {
+    "O": "Portuguese standalone definite article omitted in Indonesian",
+    "A": "Portuguese standalone definite article omitted in Indonesian"
+  },
+  "passed": true
+}
