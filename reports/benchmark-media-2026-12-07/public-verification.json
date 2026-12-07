@@ -1,0 +1,902 @@
+{
+  "checkedAt": "2026-12-07T02:02:44.439511+00:00",
+  "images": [
+    {
+      "domain": "nexopg.com.br",
+      "src": "/benchmarks/media/nexo/47721c616ecd6597.webp",
+      "status": 200,
+      "bytes": 24154,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "arcopg.com.br",
+      "src": "/benchmarks/media/arco/e20988a70c8a2bc8.jpg",
+      "status": 200,
+      "bytes": 70294,
+      "contentType": "image/jpeg",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "arcopg.com.br",
+      "src": "/benchmarks/media/arco/3cf77169934b35c6.jpg",
+      "status": 200,
+      "bytes": 72929,
+      "contentType": "image/jpeg",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "arcopg.com.br",
+      "src": "/benchmarks/media/arco/809a39a99a589672.jpg",
+      "status": 200,
+      "bytes": 80526,
+      "contentType": "image/jpeg",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "velapg.com.br",
+      "src": "/benchmarks/media/vela/dea56489a16b8baf.webp",
+      "status": 200,
+      "bytes": 92340,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "velapg.com.br",
+      "src": "/benchmarks/media/vela/293192b6b6f18dac.webp",
+      "status": 200,
+      "bytes": 114490,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "velapg.com.br",
+      "src": "/benchmarks/media/vela/ff85b703c58150f5.webp",
+      "status": 200,
+      "bytes": 138782,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "velapg.com.br",
+      "src": "/benchmarks/media/vela/b8ed8900b4e39a82.webp",
+      "status": 200,
+      "bytes": 92800,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "velapg.com.br",
+      "src": "/benchmarks/media/vela/c434ba0852430c12.webp",
+      "status": 200,
+      "bytes": 107314,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "velapg.com.br",
+      "src": "/benchmarks/media/vela/503d8f8e7de6b3f0.webp",
+      "status": 200,
+      "bytes": 104580,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "pulsopg.com.br",
+      "src": "/benchmarks/media/pulso/ebadf0428d25b8a2.webp",
+      "status": 200,
+      "bytes": 136110,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "pulsopg.com.br",
+      "src": "/benchmarks/media/pulso/ddf7233e850b5e66.webp",
+      "status": 200,
+      "bytes": 106034,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "pulsopg.com.br",
+      "src": "/benchmarks/media/pulso/47275debec2546a2.webp",
+      "status": 200,
+      "bytes": 45892,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "pulsopg.com.br",
+      "src": "/benchmarks/media/pulso/dd6beaebfffa0ebe.webp",
+      "status": 200,
+      "bytes": 58274,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "pulsopg.com.br",
+      "src": "/benchmarks/media/pulso/582ded902efdf978.webp",
+      "status": 200,
+      "bytes": 79784,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "brisa777.com.br",
+      "src": "/benchmarks/media/brisa/5d55be4c15ce6294.webp",
+      "status": 200,
+      "bytes": 163174,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "brisa777.com.br",
+      "src": "/benchmarks/media/brisa/9ed3be8cbc7e2305.png",
+      "status": 200,
+      "bytes": 1406951,
+      "contentType": "image/png",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "brisa777.com.br",
+      "src": "/benchmarks/media/brisa/b0dd0fba43da7bca.png",
+      "status": 200,
+      "bytes": 1512925,
+      "contentType": "image/png",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "brisa777.com.br",
+      "src": "/benchmarks/media/brisa/21f4569702fc0369.webp",
+      "status": 200,
+      "bytes": 142470,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "brisa777.com.br",
+      "src": "/benchmarks/media/brisa/4c285b081a7c87f8.png",
+      "status": 200,
+      "bytes": 924119,
+      "contentType": "image/png",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "brisa777.com.br",
+      "src": "/benchmarks/media/brisa/cd824cf4b8ab0e4d.png",
+      "status": 200,
+      "bytes": 905233,
+      "contentType": "image/png",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "brilhopg.com.br",
+      "src": "/benchmarks/media/brilho/e74dc3752aa3213b.png",
+      "status": 200,
+      "bytes": 71028,
+      "contentType": "image/png",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "brilhopg.com.br",
+      "src": "/benchmarks/media/brilho/56b15100b76801d0.png",
+      "status": 200,
+      "bytes": 70702,
+      "contentType": "image/png",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "brilhopg.com.br",
+      "src": "/benchmarks/media/brilho/10aaae7d8c1fd4e4.png",
+      "status": 200,
+      "bytes": 51976,
+      "contentType": "image/png",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "brilhopg.com.br",
+      "src": "/benchmarks/media/brilho/7d0d37985d026a01.webp",
+      "status": 200,
+      "bytes": 133234,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "brilhopg.com.br",
+      "src": "/benchmarks/media/brilho/35f1db07fb4ad3f1.png",
+      "status": 200,
+      "bytes": 65512,
+      "contentType": "image/png",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "brilhopg.com.br",
+      "src": "/benchmarks/media/brilho/190758279a9e7170.png",
+      "status": 200,
+      "bytes": 62636,
+      "contentType": "image/png",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "luapg777.com.br",
+      "src": "/benchmarks/media/lua/707ea21c38e8a348.webp",
+      "status": 200,
+      "bytes": 38344,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "luapg777.com.br",
+      "src": "/benchmarks/media/lua/9bfe35541abefe70.webp",
+      "status": 200,
+      "bytes": 29726,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "luapg777.com.br",
+      "src": "/benchmarks/media/lua/bbe12a745b1be7eb.webp",
+      "status": 200,
+      "bytes": 27724,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "ritmo777.com.br",
+      "src": "/benchmarks/media/ritmo/6a99fd6e5b65323a.webp",
+      "status": 200,
+      "bytes": 48016,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "ritmo777.com.br",
+      "src": "/benchmarks/media/ritmo/6d18f6914ee27d69.webp",
+      "status": 200,
+      "bytes": 98850,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "ritmo777.com.br",
+      "src": "/benchmarks/media/ritmo/8ce265a8428ea4ba.webp",
+      "status": 200,
+      "bytes": 58302,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "ritmo777.com.br",
+      "src": "/benchmarks/media/ritmo/b8fcc27274488af5.webp",
+      "status": 200,
+      "bytes": 60850,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "ritmo777.com.br",
+      "src": "/benchmarks/media/ritmo/687899ae231f3942.webp",
+      "status": 200,
+      "bytes": 136652,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "trevopg777.com.br",
+      "src": "/benchmarks/media/trevo/0ada6f9b8ec2a75e.webp",
+      "status": 200,
+      "bytes": 90660,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "trevopg777.com.br",
+      "src": "/benchmarks/media/trevo/dfb9f047f97482d4.webp",
+      "status": 200,
+      "bytes": 93294,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "trevopg777.com.br",
+      "src": "/benchmarks/media/trevo/2c21ccb057535c64.webp",
+      "status": 200,
+      "bytes": 75808,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "trevopg777.com.br",
+      "src": "/benchmarks/media/trevo/d4d4fe32ca1c239e.webp",
+      "status": 200,
+      "bytes": 147818,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "trevopg777.com.br",
+      "src": "/benchmarks/media/trevo/1a32e28193111952.webp",
+      "status": 200,
+      "bytes": 75392,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "vivapg777.com.br",
+      "src": "/benchmarks/media/viva/1b0cc244602fa41e.webp",
+      "status": 200,
+      "bytes": 20776,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "vivapg777.com.br",
+      "src": "/benchmarks/media/viva/05d1963beeb5ec4e.webp",
+      "status": 200,
+      "bytes": 27034,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "vivapg777.com.br",
+      "src": "/benchmarks/media/viva/1e2b6590d78ef8b9.webp",
+      "status": 200,
+      "bytes": 15254,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    },
+    {
+      "domain": "vivapg777.com.br",
+      "src": "/benchmarks/media/viva/99e567de819d5f56.webp",
+      "status": 200,
+      "bytes": 23276,
+      "contentType": "image/webp",
+      "sha256MatchesSource": true
+    }
+  ],
+  "articles": [
+    {
+      "domain": "nexopg.com.br",
+      "articleId": "bench_b1_nexo_a_1",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "nexopg.com.br",
+      "articleId": "bench_b1_nexo_a_2",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "nexopg.com.br",
+      "articleId": "bench_b1_nexo_a_3",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "nexopg.com.br",
+      "articleId": "bench_b1_nexo_a_4",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "nexopg.com.br",
+      "articleId": "bench_b1_nexo_a_5",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "nexopg.com.br",
+      "articleId": "bench_b1_nexo_a_6",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "arcopg.com.br",
+      "articleId": "bench_b1_arco_a_1",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "arcopg.com.br",
+      "articleId": "bench_b1_arco_a_2",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "arcopg.com.br",
+      "articleId": "bench_b1_arco_a_3",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "arcopg.com.br",
+      "articleId": "bench_b1_arco_a_4",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "arcopg.com.br",
+      "articleId": "bench_b1_arco_a_5",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "arcopg.com.br",
+      "articleId": "bench_b1_arco_a_6",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "velapg.com.br",
+      "articleId": "bench_b1_vela_a_1",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "velapg.com.br",
+      "articleId": "bench_b1_vela_a_2",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "velapg.com.br",
+      "articleId": "bench_b1_vela_a_3",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "velapg.com.br",
+      "articleId": "bench_b1_vela_a_4",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "velapg.com.br",
+      "articleId": "bench_b1_vela_a_5",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "velapg.com.br",
+      "articleId": "bench_b1_vela_a_6",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "pulsopg.com.br",
+      "articleId": "bench_b1_pulso_a_1",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "pulsopg.com.br",
+      "articleId": "bench_b1_pulso_a_2",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "pulsopg.com.br",
+      "articleId": "bench_b1_pulso_a_3",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "pulsopg.com.br",
+      "articleId": "bench_b1_pulso_a_4",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "pulsopg.com.br",
+      "articleId": "bench_b1_pulso_a_5",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "pulsopg.com.br",
+      "articleId": "bench_b1_pulso_a_6",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "brisa777.com.br",
+      "articleId": "bench_b1_brisa_a_1",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "brisa777.com.br",
+      "articleId": "bench_b1_brisa_a_2",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "brisa777.com.br",
+      "articleId": "bench_b1_brisa_a_3",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "brisa777.com.br",
+      "articleId": "bench_b1_brisa_a_4",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "brisa777.com.br",
+      "articleId": "bench_b1_brisa_a_5",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "brisa777.com.br",
+      "articleId": "bench_b1_brisa_a_6",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "brilhopg.com.br",
+      "articleId": "bench_b2_brilho_a_1",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "brilhopg.com.br",
+      "articleId": "bench_b2_brilho_a_2",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "brilhopg.com.br",
+      "articleId": "bench_b2_brilho_a_3",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "brilhopg.com.br",
+      "articleId": "bench_b2_brilho_a_4",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "brilhopg.com.br",
+      "articleId": "bench_b2_brilho_a_5",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "brilhopg.com.br",
+      "articleId": "bench_b2_brilho_a_6",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "luapg777.com.br",
+      "articleId": "bench_b2_lua_a_1",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "luapg777.com.br",
+      "articleId": "bench_b2_lua_a_2",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "luapg777.com.br",
+      "articleId": "bench_b2_lua_a_3",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "luapg777.com.br",
+      "articleId": "bench_b2_lua_a_4",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "luapg777.com.br",
+      "articleId": "bench_b2_lua_a_5",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "luapg777.com.br",
+      "articleId": "bench_b2_lua_a_6",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "ritmo777.com.br",
+      "articleId": "bench_b2_ritmo_a_1",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "ritmo777.com.br",
+      "articleId": "bench_b2_ritmo_a_2",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "ritmo777.com.br",
+      "articleId": "bench_b2_ritmo_a_3",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "ritmo777.com.br",
+      "articleId": "bench_b2_ritmo_a_4",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "ritmo777.com.br",
+      "articleId": "bench_b2_ritmo_a_5",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "ritmo777.com.br",
+      "articleId": "bench_b2_ritmo_a_6",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "trevopg777.com.br",
+      "articleId": "bench_b2_trevo_a_1",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "trevopg777.com.br",
+      "articleId": "bench_b2_trevo_a_2",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "trevopg777.com.br",
+      "articleId": "bench_b2_trevo_a_3",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "trevopg777.com.br",
+      "articleId": "bench_b2_trevo_a_4",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "trevopg777.com.br",
+      "articleId": "bench_b2_trevo_a_5",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "trevopg777.com.br",
+      "articleId": "bench_b2_trevo_a_6",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "vivapg777.com.br",
+      "articleId": "bench_b2_viva_a_1",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "vivapg777.com.br",
+      "articleId": "bench_b2_viva_a_2",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "vivapg777.com.br",
+      "articleId": "bench_b2_viva_a_3",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "vivapg777.com.br",
+      "articleId": "bench_b2_viva_a_4",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "vivapg777.com.br",
+      "articleId": "bench_b2_viva_a_5",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    },
+    {
+      "domain": "vivapg777.com.br",
+      "articleId": "bench_b2_viva_a_6",
+      "status": 200,
+      "expectedSourceCover": true,
+      "ptBR": true,
+      "tracker": true,
+      "genericIllustration": false
+    }
+  ],
+  "imagesPassed": true,
+  "articlesPassed": true,
+  "releaseRecord": "/opt/brazil-site-group/releases/20261207T020159052454Z.json"
+}

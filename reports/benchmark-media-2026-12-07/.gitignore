@@ -1,0 +1,4 @@
+# Full local visual evidence remains on disk; retain representative screens in Git.
+/screenshots/*.png
+!/screenshots/viva-1440.png
+!/screenshots/viva-375.png
