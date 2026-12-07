@@ -1,0 +1,115 @@
+{
+  "verifiedAt": "2026-12-07T03:41:15.953204+00:00",
+  "browserAt": "2026-12-07T03:42:33.490Z",
+  "sites": [
+    {
+      "domain": "nexopg.com.br",
+      "reference": "2010b.com.br",
+      "sourcePaths": 430,
+      "published": 430,
+      "games": 9,
+      "images": 9,
+      "sourceWords": 106088,
+      "authoredWords": 177423
+    },
+    {
+      "domain": "arcopg.com.br",
+      "reference": "ir6.com.br",
+      "sourcePaths": 16,
+      "published": 16,
+      "games": 3,
+      "images": 4,
+      "sourceWords": 3193,
+      "authoredWords": 5390
+    },
+    {
+      "domain": "velapg.com.br",
+      "reference": "1859bet.com.br",
+      "sourcePaths": 12,
+      "published": 12,
+      "games": 0,
+      "images": 7,
+      "sourceWords": 5858,
+      "authoredWords": 3786
+    },
+    {
+      "domain": "pulsopg.com.br",
+      "reference": "valeu777.com.br",
+      "sourcePaths": 18,
+      "published": 18,
+      "games": 3,
+      "images": 3,
+      "sourceWords": 3000,
+      "authoredWords": 6134
+    },
+    {
+      "domain": "brisa777.com.br",
+      "reference": "betef.com.br",
+      "sourcePaths": 17,
+      "published": 17,
+      "games": 0,
+      "images": 11,
+      "sourceWords": 7424,
+      "authoredWords": 5898
+    },
+    {
+      "domain": "brilhopg.com.br",
+      "reference": "28bet.com.br",
+      "sourcePaths": 39,
+      "published": 39,
+      "games": 27,
+      "images": 31,
+      "sourceWords": 6541,
+      "authoredWords": 15025
+    },
+    {
+      "domain": "luapg777.com.br",
+      "reference": "1994win.com.br",
+      "sourcePaths": 198,
+      "published": 198,
+      "games": 6,
+      "images": 6,
+      "sourceWords": 54625,
+      "authoredWords": 80580
+    },
+    {
+      "domain": "ritmo777.com.br",
+      "reference": "3355win.com.br",
+      "sourcePaths": 319,
+      "published": 319,
+      "games": 8,
+      "images": 48,
+      "sourceWords": 79159,
+      "authoredWords": 132493
+    },
+    {
+      "domain": "trevopg777.com.br",
+      "reference": "36slots.com.br",
+      "sourcePaths": 326,
+      "published": 326,
+      "games": 8,
+      "images": 42,
+      "sourceWords": 72605,
+      "authoredWords": 136423
+    },
+    {
+      "domain": "vivapg777.com.br",
+      "reference": "777lily.com.br",
+      "sourcePaths": 345,
+      "published": 345,
+      "games": 8,
+      "images": 8,
+      "sourceWords": 69350,
+      "authoredWords": 146784
+    }
+  ],
+  "totalMappedPages": 1720,
+  "sourceImages": 169,
+  "allEnabledRoots": 25,
+  "allChecksPassed": true,
+  "codeRevision": "4075e61b578f280dd9bf50faa09494f270725af7",
+  "dataRevision": "8a3e0c29e216ce01a063c57d7331e88a3bb97527",
+  "baseline": "checkpoint/benchmark-fullscale-20261207",
+  "rollbackImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:fbd73f1778de0983c0dd2b28ab53a5f6676d338a",
+  "rollbackVerifiedWithExpandedContent": true
+}

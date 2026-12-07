@@ -1,0 +1,23 @@
+{
+  "before": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:ca2b8dad53a9b7d078c79420504de43dd5359e1a",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:1411eb2c13c96a49120617c9eca23720e4368044",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:1b60a0347502f6cd39062da7acf42258a719e274"
+  },
+  "after": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:ca2b8dad53a9b7d078c79420504de43dd5359e1a",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:1411eb2c13c96a49120617c9eca23720e4368044",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:4075e61b578f280dd9bf50faa09494f270725af7"
+  },
+  "scope": "pc",
+  "codeRevision": "4075e61b578f280dd9bf50faa09494f270725af7",
+  "rollbackImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:fbd73f1778de0983c0dd2b28ab53a5f6676d338a",
+  "rollbackVerified": true,
+  "compatDigests": [
+    "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:85303f96c3ca12c2431c086055320a8f7d062bdbb26d1641f4f97121f811c7f9"
+  ],
+  "databaseRollback": false,
+  "contentCheckpoint": "/opt/brazil-site-group/backups/benchmark-fullscale-20261207/20261207T022446Z/managed-content.json",
+  "frontendCheckpoint": "/opt/brazil-site-group/backups/benchmark-fullscale-20261207/20261207T033635Z",
+  "releaseRecord": "/opt/brazil-site-group/releases/20261207T033729235371Z.json"
+}
