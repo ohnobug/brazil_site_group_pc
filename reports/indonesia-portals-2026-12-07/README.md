@@ -41,6 +41,10 @@
 | [slotmentari.id](https://slotmentari.id/) | n995.com.br | 19/19 | 33 | 已接入 |
 | [koinpijar.id](https://koinpijar.id/) | sss55.com.br | 19/19 | 33 | 已接入 |
 
+## 源文覆盖追加复核
+
+再次对照采集的渲染后 HTML，独立核对 1,021 页全部正文文本段及段落、列表、表格、标题和折叠内容结构，结果全部通过。7,379 个 p 段落、8,464 个 li 列表项、8,108 个 td 与 5,303 个 th 单元格的数量逐页对应；未发现缺译段或归档内未采集的同站内容链接。逐页证据见 source-coverage-audit.json。本次仅增加检查与记录，没有扩写文章或改变线上内容。
+
 ## Git 基线与线上版本
 
 PC、API、管理端均在大改前创建并推送日期标签 `checkpoint/indonesia-portals-20261207`。PC 检查点 1f457de；API 检查点 ca2b8dad53a9b7d078c79420504de43dd5359e1a；管理端检查点 1411eb2c13c96a49120617c9eca23720e4368044。所有任务提交位于各仓库 `codex/indonesia-portals-20261207` 分支，未混入 E 盘其他任务的未提交改动。任务分支保留独立，避免触发共享 UAT 的主分支自动部署。

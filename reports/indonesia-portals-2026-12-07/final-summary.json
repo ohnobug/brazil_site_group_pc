@@ -1,5 +1,5 @@
 {
-  "completedAt": "2026-12-07T09:36:09.383Z",
+  "completedAt": "2026-12-07T09:57:03.923Z",
   "language": "id",
   "timezone": "Asia/Jakarta",
   "sites": 30,
@@ -16,6 +16,65 @@
   "liveBrowserScenes": 60,
   "liveBrowserTransport": "http://127.0.0.1:7891",
   "licensedTranslationConfirmed": true,
+  "sourceCoverage": {
+    "checkedAt": "2026-12-07T09:55:29.083Z",
+    "pages": 1021,
+    "structureCounts": {
+      "p": {
+        "source": 7379,
+        "translated": 7379
+      },
+      "li": {
+        "source": 8464,
+        "translated": 8464
+      },
+      "td": {
+        "source": 8108,
+        "translated": 8108
+      },
+      "th": {
+        "source": 5303,
+        "translated": 5303
+      },
+      "dt": {
+        "source": 196,
+        "translated": 196
+      },
+      "dd": {
+        "source": 196,
+        "translated": 196
+      },
+      "h2": {
+        "source": 4732,
+        "translated": 4732
+      },
+      "h3": {
+        "source": 1934,
+        "translated": 1934
+      },
+      "h4": {
+        "source": 0,
+        "translated": 0
+      },
+      "h5": {
+        "source": 0,
+        "translated": 0
+      },
+      "h6": {
+        "source": 0,
+        "translated": 0
+      },
+      "figcaption": {
+        "source": 840,
+        "translated": 840
+      },
+      "summary": {
+        "source": 2689,
+        "translated": 2689
+      }
+    },
+    "uncapturedInternalLinks": 0
+  },
   "perSite": [
     {
       "id": "indo_reelrimba",
