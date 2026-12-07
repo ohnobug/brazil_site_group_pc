@@ -1,0 +1,10 @@
+const express=require('express'),fs=require('node:fs'),path=require('node:path');
+const {indonesiaPortalsMiddleware}=require('../dist/src/indonesia-portals');
+const seed=require('../reports/indonesia-portals-2026-12-07/seed.json');
+const profiles=require('../src/generated/indonesia-portals.json');
+const app=express();app.set('views',path.resolve(__dirname,'../views'));app.set('view engine','ejs');app.enable('view cache');
+app.use(express.static(path.resolve(__dirname,'../public')));
+app.use(indonesiaPortalsMiddleware({read:async host=>{const p=Object.values(profiles).find(p=>host.startsWith(p.key+'.indonesia.test'));if(!p)throw Error('Unknown preview host');return {site:{...seed.sites.find(s=>s.id===p.id),domain:p.key+'.indonesia.test'},articles:seed.articles.filter(a=>a.siteId===p.id).map(a=>({...a,publishedAt:a.updatedAt})),categories:seed.categories.filter(c=>c.siteId===p.id),ads:[]};}}));
+app.use((_q,r)=>r.status(404).send('Not a preview host'));
+app.use((error,_q,r,_next)=>r.status(500).send(error.stack));
+app.listen(4511,'127.0.0.1',()=>console.log('Indonesian portal preview: 127.0.0.1:4511; use <key>.indonesia.test Host headers.'));
