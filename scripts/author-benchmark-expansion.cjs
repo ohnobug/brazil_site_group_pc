@@ -12,7 +12,8 @@ const baseline=[1,2].flatMap(b=>require(`../reports/benchmark-batch${b}-2026-12-
 const esc=s=>String(s).replace(/[<>&"']/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[c]));
 const hash=s=>crypto.createHash('sha256').update(s).digest('hex');
 const now=new Date().toISOString(),articles=[],categories=[],mediaLedger=[],runtime={};
-const groupSlugs={games:'jogos',guides:'guias',concepts:'glossario',comparisons:'comparativos',mobile:'no-celular',offers:'condicoes-e-ofertas',help:'ajuda',studios:'estudios',collections:'colecoes',editorial:'revista'};
+// Keep the original /colecao/jogos and /colecao/guias categories recoverable.
+const groupSlugs={games:'fichas-de-jogos',guides:'guias-praticos',concepts:'glossario',comparisons:'comparativos',mobile:'no-celular',offers:'condicoes-e-ofertas',help:'ajuda',studios:'estudios',collections:'colecoes',editorial:'revista'};
 const profiles={
  nexo:['Jogos, regras e caminhos para entender a tela.','Um catálogo que aproxima cada título de seus guias, conceitos e comparações.'],
  arco:['Descubra jogos e aprenda no seu ritmo.','Explore fichas, caminhos de leitura e respostas para navegar com mais contexto.'],
