@@ -1,0 +1,17 @@
+[
+  {
+    "event": "backed-up",
+    "backup": "/opt/brazil-site-group/backups/indonesia-portals-20261207/20261207T090958Z",
+    "savedAt": "2026-12-07T09:09:59.584845+00:00",
+    "targetSites": 0,
+    "totals": {
+      "sites": 25,
+      "categories": 139,
+      "articles": 9283,
+      "tasks": 9341,
+      "published": 9283,
+      "analytics_sites": 25
+    },
+    "scope": "thirty new Indonesian sites; originals and existing sites are retained"
+  }
+]
