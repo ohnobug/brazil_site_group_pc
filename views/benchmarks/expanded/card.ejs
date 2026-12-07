@@ -1,0 +1,4 @@
+<article class="fs-story <%= item.kind==='game'?'fs-game-card':'' %>">
+ <a class="fs-card-image" href="<%= item.path %>" tabindex="-1" aria-hidden="true"><img src="<%= item.image %>" alt="" width="320" height="220" loading="lazy"></a>
+ <div class="fs-card-copy"><span class="fs-label"><%= item.kind==='game'?(provider(item.games[0])||'Ficha de jogo'):item.category %></span><h3><a href="<%= item.path %>"><%= item.kind==='game'?item.title.split(':')[0]:item.title %></a></h3><% if(item.kind!=='game'){ %><p><%= item.summary %></p><% } %><a class="fs-card-link" href="<%= item.path %>"><%= item.kind==='game'?'Conhecer a ficha':'Ler o guia' %> <span aria-hidden="true">↗</span></a></div>
+</article>

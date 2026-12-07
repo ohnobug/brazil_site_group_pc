@@ -3,6 +3,7 @@ import type { PublicContent } from '../shared/types/content';
 import firstBatch from './generated/benchmark-batch1.json';
 import secondBatch from './generated/benchmark-batch2.json';
 import sourceMedia from './generated/benchmark-media.json';
+import {renderExpandedBenchmark} from './benchmark-expanded';
 
 const catalog = [...firstBatch, ...secondBatch];
 
@@ -18,6 +19,7 @@ export function benchmarkSitesMiddleware(content: { read(host: string): Promise<
   try {data=await content.read(req.headers.host||'');}catch(error){return next(error);}
   const design=catalog.find(site=>site.id===data.site.id);
   if(!design)return next();
+  if(renderExpandedBenchmark(req,res,data,design))return;
   // Newly imported source-scale records remain hidden until their home is published.
   data={...data,articles:data.articles.filter(a=>!a.id.startsWith('bench_x_')&&!a.id.startsWith('bench_full_home_'))};
   const media=(sourceMedia as Record<string,{hero:{src:string;alt:string};secondary:{src:string;alt:string};articles:Record<string,{src:string;alt:string}>}>)[design.id];
