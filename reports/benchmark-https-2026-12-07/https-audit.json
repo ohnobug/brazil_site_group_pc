@@ -1,0 +1,1576 @@
+{
+  "checkedAt": "2026-12-07T01:34:22.107259+00:00",
+  "newSites": [
+    {
+      "domain": "arcopg.com.br",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "finalUrl": "https://arcopg.com.br/",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/guias",
+          "status": 200,
+          "finalUrl": "https://arcopg.com.br/guias",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/guia/jogos-casuais-por-que-o-formato-curto-importa",
+          "status": 200,
+          "finalUrl": "https://arcopg.com.br/guia/jogos-casuais-por-que-o-formato-curto-importa",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/buscar?q=celular",
+          "status": 200,
+          "finalUrl": "https://arcopg.com.br/buscar?q=celular",
+          "expectedTemplate": true,
+          "ptBR": true
+        }
+      ],
+      "addresses": [
+        "216.128.173.106"
+      ],
+      "tls": {
+        "verified": true,
+        "subjectAltName": [
+          [
+            "DNS",
+            "arcopg.com.br"
+          ]
+        ],
+        "notBefore": "Dec  7 00:33:50 2026 GMT",
+        "notAfter": "Mar  7 00:33:49 2027 GMT",
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YE2"
+            ]
+          ]
+        ],
+        "version": "TLSv1.3"
+      },
+      "httpRedirect": {
+        "status": 200,
+        "finalUrl": "https://arcopg.com.br/"
+      },
+      "passed": true
+    },
+    {
+      "domain": "brisa777.com.br",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "finalUrl": "https://brisa777.com.br/",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/guias",
+          "status": 200,
+          "finalUrl": "https://brisa777.com.br/guias",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/guia/slots-mesas-e-transmissoes-categorias-que-nao-sao-sinonimas",
+          "status": 200,
+          "finalUrl": "https://brisa777.com.br/guia/slots-mesas-e-transmissoes-categorias-que-nao-sao-sinonimas",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/buscar?q=celular",
+          "status": 200,
+          "finalUrl": "https://brisa777.com.br/buscar?q=celular",
+          "expectedTemplate": true,
+          "ptBR": true
+        }
+      ],
+      "addresses": [
+        "216.128.173.106"
+      ],
+      "tls": {
+        "verified": true,
+        "subjectAltName": [
+          [
+            "DNS",
+            "brisa777.com.br"
+          ]
+        ],
+        "notBefore": "Dec  7 00:34:21 2026 GMT",
+        "notAfter": "Mar  7 00:34:20 2027 GMT",
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YE1"
+            ]
+          ]
+        ],
+        "version": "TLSv1.3"
+      },
+      "httpRedirect": {
+        "status": 200,
+        "finalUrl": "https://brisa777.com.br/"
+      },
+      "passed": true
+    },
+    {
+      "domain": "nexopg.com.br",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "finalUrl": "https://nexopg.com.br/",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/guias",
+          "status": 200,
+          "finalUrl": "https://nexopg.com.br/guias",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/guia/wild-bandito-comece-pela-leitura-da-tela",
+          "status": 200,
+          "finalUrl": "https://nexopg.com.br/guia/wild-bandito-comece-pela-leitura-da-tela",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/buscar?q=celular",
+          "status": 200,
+          "finalUrl": "https://nexopg.com.br/buscar?q=celular",
+          "expectedTemplate": true,
+          "ptBR": true
+        }
+      ],
+      "addresses": [
+        "216.128.173.106"
+      ],
+      "tls": {
+        "verified": true,
+        "subjectAltName": [
+          [
+            "DNS",
+            "nexopg.com.br"
+          ]
+        ],
+        "notBefore": "Dec  7 00:33:41 2026 GMT",
+        "notAfter": "Mar  7 00:33:40 2027 GMT",
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YE1"
+            ]
+          ]
+        ],
+        "version": "TLSv1.3"
+      },
+      "httpRedirect": {
+        "status": 200,
+        "finalUrl": "https://nexopg.com.br/"
+      },
+      "passed": true
+    },
+    {
+      "domain": "pulsopg.com.br",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "finalUrl": "https://pulsopg.com.br/",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/guias",
+          "status": 200,
+          "finalUrl": "https://pulsopg.com.br/guias",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/guia/mahjong-ways-simbolos-e-transformacoes-em-perspectiva",
+          "status": 200,
+          "finalUrl": "https://pulsopg.com.br/guia/mahjong-ways-simbolos-e-transformacoes-em-perspectiva",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/buscar?q=celular",
+          "status": 200,
+          "finalUrl": "https://pulsopg.com.br/buscar?q=celular",
+          "expectedTemplate": true,
+          "ptBR": true
+        }
+      ],
+      "addresses": [
+        "216.128.173.106"
+      ],
+      "tls": {
+        "verified": true,
+        "subjectAltName": [
+          [
+            "DNS",
+            "pulsopg.com.br"
+          ]
+        ],
+        "notBefore": "Dec  7 00:34:09 2026 GMT",
+        "notAfter": "Mar  7 00:34:08 2027 GMT",
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YE1"
+            ]
+          ]
+        ],
+        "version": "TLSv1.3"
+      },
+      "httpRedirect": {
+        "status": 200,
+        "finalUrl": "https://pulsopg.com.br/"
+      },
+      "passed": true
+    },
+    {
+      "domain": "velapg.com.br",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "finalUrl": "https://velapg.com.br/",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/guias",
+          "status": 200,
+          "finalUrl": "https://velapg.com.br/guias",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/guia/evento-mercado-e-bilhete-leia-cada-etapa",
+          "status": 200,
+          "finalUrl": "https://velapg.com.br/guia/evento-mercado-e-bilhete-leia-cada-etapa",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/buscar?q=celular",
+          "status": 200,
+          "finalUrl": "https://velapg.com.br/buscar?q=celular",
+          "expectedTemplate": true,
+          "ptBR": true
+        }
+      ],
+      "addresses": [
+        "216.128.173.106"
+      ],
+      "tls": {
+        "verified": true,
+        "subjectAltName": [
+          [
+            "DNS",
+            "velapg.com.br"
+          ]
+        ],
+        "notBefore": "Dec  7 00:33:59 2026 GMT",
+        "notAfter": "Mar  7 00:33:58 2027 GMT",
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YE2"
+            ]
+          ]
+        ],
+        "version": "TLSv1.3"
+      },
+      "httpRedirect": {
+        "status": 200,
+        "finalUrl": "https://velapg.com.br/"
+      },
+      "passed": true
+    },
+    {
+      "domain": "brilhopg.com.br",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "finalUrl": "https://brilhopg.com.br/",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/guias",
+          "status": 200,
+          "finalUrl": "https://brilhopg.com.br/guias",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/guia/fortune-dragon-leia-o-quadro-principal-e-o-multiplicador",
+          "status": 200,
+          "finalUrl": "https://brilhopg.com.br/guia/fortune-dragon-leia-o-quadro-principal-e-o-multiplicador",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/buscar?q=celular",
+          "status": 200,
+          "finalUrl": "https://brilhopg.com.br/buscar?q=celular",
+          "expectedTemplate": true,
+          "ptBR": true
+        }
+      ],
+      "addresses": [
+        "216.128.173.106"
+      ],
+      "tls": {
+        "verified": true,
+        "subjectAltName": [
+          [
+            "DNS",
+            "brilhopg.com.br"
+          ]
+        ],
+        "notBefore": "Dec  7 00:34:56 2026 GMT",
+        "notAfter": "Mar  7 00:34:55 2027 GMT",
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YE2"
+            ]
+          ]
+        ],
+        "version": "TLSv1.3"
+      },
+      "httpRedirect": {
+        "status": 200,
+        "finalUrl": "https://brilhopg.com.br/"
+      },
+      "passed": true
+    },
+    {
+      "domain": "luapg777.com.br",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "finalUrl": "https://luapg777.com.br/",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/guias",
+          "status": 200,
+          "finalUrl": "https://luapg777.com.br/guias",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/guia/fortune-tiger-reconheca-a-identidade-antes-dos-indicadores",
+          "status": 200,
+          "finalUrl": "https://luapg777.com.br/guia/fortune-tiger-reconheca-a-identidade-antes-dos-indicadores",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/buscar?q=celular",
+          "status": 200,
+          "finalUrl": "https://luapg777.com.br/buscar?q=celular",
+          "expectedTemplate": true,
+          "ptBR": true
+        }
+      ],
+      "addresses": [
+        "216.128.173.106"
+      ],
+      "tls": {
+        "verified": true,
+        "subjectAltName": [
+          [
+            "DNS",
+            "luapg777.com.br"
+          ]
+        ],
+        "notBefore": "Dec  7 00:34:47 2026 GMT",
+        "notAfter": "Mar  7 00:34:46 2027 GMT",
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YE1"
+            ]
+          ]
+        ],
+        "version": "TLSv1.3"
+      },
+      "httpRedirect": {
+        "status": 200,
+        "finalUrl": "https://luapg777.com.br/"
+      },
+      "passed": true
+    },
+    {
+      "domain": "ritmo777.com.br",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "finalUrl": "https://ritmo777.com.br/",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/guias",
+          "status": 200,
+          "finalUrl": "https://ritmo777.com.br/guias",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/guia/sugar-rush-leia-o-grupo-depois-a-sequencia",
+          "status": 200,
+          "finalUrl": "https://ritmo777.com.br/guia/sugar-rush-leia-o-grupo-depois-a-sequencia",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/buscar?q=celular",
+          "status": 200,
+          "finalUrl": "https://ritmo777.com.br/buscar?q=celular",
+          "expectedTemplate": true,
+          "ptBR": true
+        }
+      ],
+      "addresses": [
+        "216.128.173.106"
+      ],
+      "tls": {
+        "verified": true,
+        "subjectAltName": [
+          [
+            "DNS",
+            "ritmo777.com.br"
+          ]
+        ],
+        "notBefore": "Dec  7 00:34:35 2026 GMT",
+        "notAfter": "Mar  7 00:34:34 2027 GMT",
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YE2"
+            ]
+          ]
+        ],
+        "version": "TLSv1.3"
+      },
+      "httpRedirect": {
+        "status": 200,
+        "finalUrl": "https://ritmo777.com.br/"
+      },
+      "passed": true
+    },
+    {
+      "domain": "trevopg777.com.br",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "finalUrl": "https://trevopg777.com.br/",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/guias",
+          "status": 200,
+          "finalUrl": "https://trevopg777.com.br/guias",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/guia/fortune-dragon-um-mapa-para-os-elementos-da-tela",
+          "status": 200,
+          "finalUrl": "https://trevopg777.com.br/guia/fortune-dragon-um-mapa-para-os-elementos-da-tela",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/buscar?q=celular",
+          "status": 200,
+          "finalUrl": "https://trevopg777.com.br/buscar?q=celular",
+          "expectedTemplate": true,
+          "ptBR": true
+        }
+      ],
+      "addresses": [
+        "216.128.173.106"
+      ],
+      "tls": {
+        "verified": true,
+        "subjectAltName": [
+          [
+            "DNS",
+            "trevopg777.com.br"
+          ]
+        ],
+        "notBefore": "Dec  7 00:35:06 2026 GMT",
+        "notAfter": "Mar  7 00:35:05 2027 GMT",
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YE2"
+            ]
+          ]
+        ],
+        "version": "TLSv1.3"
+      },
+      "httpRedirect": {
+        "status": 200,
+        "finalUrl": "https://trevopg777.com.br/"
+      },
+      "passed": true
+    },
+    {
+      "domain": "vivapg777.com.br",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "finalUrl": "https://vivapg777.com.br/",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/guias",
+          "status": 200,
+          "finalUrl": "https://vivapg777.com.br/guias",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/guia/double-fortune-uma-celebracao-como-linguagem-visual",
+          "status": 200,
+          "finalUrl": "https://vivapg777.com.br/guia/double-fortune-uma-celebracao-como-linguagem-visual",
+          "expectedTemplate": true,
+          "ptBR": true
+        },
+        {
+          "path": "/buscar?q=celular",
+          "status": 200,
+          "finalUrl": "https://vivapg777.com.br/buscar?q=celular",
+          "expectedTemplate": true,
+          "ptBR": true
+        }
+      ],
+      "addresses": [
+        "216.128.173.106"
+      ],
+      "tls": {
+        "verified": true,
+        "subjectAltName": [
+          [
+            "DNS",
+            "vivapg777.com.br"
+          ]
+        ],
+        "notBefore": "Dec  7 00:33:31 2026 GMT",
+        "notAfter": "Mar  7 00:33:30 2027 GMT",
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YE2"
+            ]
+          ]
+        ],
+        "version": "TLSv1.3"
+      },
+      "httpRedirect": {
+        "status": 200,
+        "finalUrl": "https://vivapg777.com.br/"
+      },
+      "passed": true
+    }
+  ],
+  "existingSites": [
+    {
+      "domain": "exploraslots.com",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "finalUrl": "https://exploraslots.com/"
+        }
+      ],
+      "addresses": [
+        "216.128.173.106"
+      ],
+      "tls": {
+        "verified": true,
+        "subjectAltName": [
+          [
+            "DNS",
+            "exploraslots.com"
+          ]
+        ],
+        "notBefore": "Nov 30 05:15:20 2026 GMT",
+        "notAfter": "Feb 28 05:15:19 2027 GMT",
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YE1"
+            ]
+          ]
+        ],
+        "version": "TLSv1.3"
+      },
+      "httpRedirect": {
+        "status": 200,
+        "finalUrl": "https://exploraslots.com/"
+      },
+      "passed": true
+    },
+    {
+      "domain": "centraldogiro.com",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "finalUrl": "https://centraldogiro.com/"
+        }
+      ],
+      "addresses": [
+        "216.128.173.106"
+      ],
+      "tls": {
+        "verified": true,
+        "subjectAltName": [
+          [
+            "DNS",
+            "centraldogiro.com"
+          ]
+        ],
+        "notBefore": "Nov 30 05:15:29 2026 GMT",
+        "notAfter": "Feb 28 05:15:28 2027 GMT",
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YE2"
+            ]
+          ]
+        ],
+        "version": "TLSv1.3"
+      },
+      "httpRedirect": {
+        "status": 200,
+        "finalUrl": "https://centraldogiro.com/"
+      },
+      "passed": true
+    },
+    {
+      "domain": "jogosradar.com",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "finalUrl": "https://jogosradar.com/"
+        }
+      ],
+      "addresses": [
+        "216.128.173.106"
+      ],
+      "tls": {
+        "verified": true,
+        "subjectAltName": [
+          [
+            "DNS",
+            "jogosradar.com"
+          ]
+        ],
+        "notBefore": "Nov 30 05:15:40 2026 GMT",
+        "notAfter": "Feb 28 05:15:39 2027 GMT",
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YE1"
+            ]
+          ]
+        ],
+        "version": "TLSv1.3"
+      },
+      "httpRedirect": {
+        "status": 200,
+        "finalUrl": "https://jogosradar.com/"
+      },
+      "passed": true
+    },
+    {
+      "domain": "brasilgiro.com",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "finalUrl": "https://brasilgiro.com/"
+        }
+      ],
+      "addresses": [
+        "216.128.173.106"
+      ],
+      "tls": {
+        "verified": true,
+        "subjectAltName": [
+          [
+            "DNS",
+            "brasilgiro.com"
+          ]
+        ],
+        "notBefore": "Nov 30 05:15:49 2026 GMT",
+        "notAfter": "Feb 28 05:15:48 2027 GMT",
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YE1"
+            ]
+          ]
+        ],
+        "version": "TLSv1.3"
+      },
+      "httpRedirect": {
+        "status": 200,
+        "finalUrl": "https://brasilgiro.com/"
+      },
+      "passed": true
+    },
+    {
+      "domain": "faroldoslots.com.br",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "finalUrl": "https://faroldoslots.com.br/"
+        }
+      ],
+      "addresses": [
+        "216.128.173.106"
+      ],
+      "tls": {
+        "verified": true,
+        "subjectAltName": [
+          [
+            "DNS",
+            "faroldoslots.com.br"
+          ]
+        ],
+        "notBefore": "Nov 30 05:16:02 2026 GMT",
+        "notAfter": "Feb 28 05:16:01 2027 GMT",
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YE1"
+            ]
+          ]
+        ],
+        "version": "TLSv1.3"
+      },
+      "httpRedirect": {
+        "status": 200,
+        "finalUrl": "https://faroldoslots.com.br/"
+      },
+      "passed": true
+    },
+    {
+      "domain": "rotadosjogos.com.br",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "finalUrl": "https://rotadosjogos.com.br/"
+        }
+      ],
+      "addresses": [
+        "216.128.173.106"
+      ],
+      "tls": {
+        "verified": true,
+        "subjectAltName": [
+          [
+            "DNS",
+            "rotadosjogos.com.br"
+          ]
+        ],
+        "notBefore": "Nov 30 05:16:11 2026 GMT",
+        "notAfter": "Feb 28 05:16:10 2027 GMT",
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YE2"
+            ]
+          ]
+        ],
+        "version": "TLSv1.3"
+      },
+      "httpRedirect": {
+        "status": 200,
+        "finalUrl": "https://rotadosjogos.com.br/"
+      },
+      "passed": true
+    },
+    {
+      "domain": "universogiro.com.br",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "finalUrl": "https://universogiro.com.br/"
+        }
+      ],
+      "addresses": [
+        "216.128.173.106"
+      ],
+      "tls": {
+        "verified": true,
+        "subjectAltName": [
+          [
+            "DNS",
+            "universogiro.com.br"
+          ]
+        ],
+        "notBefore": "Nov 30 05:16:21 2026 GMT",
+        "notAfter": "Feb 28 05:16:20 2027 GMT",
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YE2"
+            ]
+          ]
+        ],
+        "version": "TLSv1.3"
+      },
+      "httpRedirect": {
+        "status": 200,
+        "finalUrl": "https://universogiro.com.br/"
+      },
+      "passed": true
+    },
+    {
+      "domain": "mapadosslots.com.br",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "finalUrl": "https://mapadosslots.com.br/"
+        }
+      ],
+      "addresses": [
+        "216.128.173.106"
+      ],
+      "tls": {
+        "verified": true,
+        "subjectAltName": [
+          [
+            "DNS",
+            "mapadosslots.com.br"
+          ]
+        ],
+        "notBefore": "Nov 30 05:16:30 2026 GMT",
+        "notAfter": "Feb 28 05:16:29 2027 GMT",
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YE1"
+            ]
+          ]
+        ],
+        "version": "TLSv1.3"
+      },
+      "httpRedirect": {
+        "status": 200,
+        "finalUrl": "https://mapadosslots.com.br/"
+      },
+      "passed": true
+    },
+    {
+      "domain": "cinejogora.com",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "finalUrl": "https://cinejogora.com/"
+        }
+      ],
+      "addresses": [
+        "216.128.173.106"
+      ],
+      "tls": {
+        "verified": true,
+        "subjectAltName": [
+          [
+            "DNS",
+            "cinejogora.com"
+          ]
+        ],
+        "notBefore": "Dec  2 06:43:30 2026 GMT",
+        "notAfter": "Mar  2 06:43:29 2027 GMT",
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YE2"
+            ]
+          ]
+        ],
+        "version": "TLSv1.3"
+      },
+      "httpRedirect": {
+        "status": 200,
+        "finalUrl": "https://cinejogora.com/"
+      },
+      "passed": true
+    },
+    {
+      "domain": "pixeltelabr.com",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "finalUrl": "https://pixeltelabr.com/"
+        }
+      ],
+      "addresses": [
+        "216.128.173.106"
+      ],
+      "tls": {
+        "verified": true,
+        "subjectAltName": [
+          [
+            "DNS",
+            "pixeltelabr.com"
+          ]
+        ],
+        "notBefore": "Dec  2 06:43:11 2026 GMT",
+        "notAfter": "Mar  2 06:43:10 2027 GMT",
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YE1"
+            ]
+          ]
+        ],
+        "version": "TLSv1.3"
+      },
+      "httpRedirect": {
+        "status": 200,
+        "finalUrl": "https://pixeltelabr.com/"
+      },
+      "passed": true
+    },
+    {
+      "domain": "cinetelaviva.com.br",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "finalUrl": "https://cinetelaviva.com.br/"
+        }
+      ],
+      "addresses": [
+        "216.128.173.106"
+      ],
+      "tls": {
+        "verified": true,
+        "subjectAltName": [
+          [
+            "DNS",
+            "cinetelaviva.com.br"
+          ],
+          [
+            "DNS",
+            "www.cinetelaviva.com.br"
+          ]
+        ],
+        "notBefore": "Dec  2 07:15:07 2026 GMT",
+        "notAfter": "Mar  2 07:15:06 2027 GMT",
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YE2"
+            ]
+          ]
+        ],
+        "version": "TLSv1.3"
+      },
+      "httpRedirect": {
+        "status": 200,
+        "finalUrl": "https://cinetelaviva.com.br/"
+      },
+      "passed": true
+    },
+    {
+      "domain": "telamundo.com.br",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "finalUrl": "https://telamundo.com.br/"
+        }
+      ],
+      "addresses": [
+        "216.128.173.106"
+      ],
+      "tls": {
+        "verified": true,
+        "subjectAltName": [
+          [
+            "DNS",
+            "telamundo.com.br"
+          ]
+        ],
+        "notBefore": "Dec  2 08:44:49 2026 GMT",
+        "notAfter": "Mar  2 08:44:48 2027 GMT",
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YE1"
+            ]
+          ]
+        ],
+        "version": "TLSv1.3"
+      },
+      "httpRedirect": {
+        "status": 200,
+        "finalUrl": "https://telamundo.com.br/"
+      },
+      "passed": true
+    },
+    {
+      "domain": "jogonova.com.br",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "finalUrl": "https://jogonova.com.br/"
+        }
+      ],
+      "addresses": [
+        "216.128.173.106"
+      ],
+      "tls": {
+        "verified": true,
+        "subjectAltName": [
+          [
+            "DNS",
+            "jogonova.com.br"
+          ],
+          [
+            "DNS",
+            "www.jogonova.com.br"
+          ]
+        ],
+        "notBefore": "Dec  2 09:25:37 2026 GMT",
+        "notAfter": "Mar  2 09:25:36 2027 GMT",
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YE1"
+            ]
+          ]
+        ],
+        "version": "TLSv1.3"
+      },
+      "httpRedirect": {
+        "status": 200,
+        "finalUrl": "https://jogonova.com.br/"
+      },
+      "passed": true
+    },
+    {
+      "domain": "jogopixelbr.com.br",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "finalUrl": "https://jogopixelbr.com.br/"
+        }
+      ],
+      "addresses": [
+        "216.128.173.106"
+      ],
+      "tls": {
+        "verified": true,
+        "subjectAltName": [
+          [
+            "DNS",
+            "jogopixelbr.com.br"
+          ]
+        ],
+        "notBefore": "Dec  3 06:46:52 2026 GMT",
+        "notAfter": "Mar  3 06:46:51 2027 GMT",
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YE2"
+            ]
+          ]
+        ],
+        "version": "TLSv1.3"
+      },
+      "httpRedirect": {
+        "status": 200,
+        "finalUrl": "https://jogopixelbr.com.br/"
+      },
+      "passed": true
+    },
+    {
+      "domain": "telaflixbrasil.com.br",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "finalUrl": "https://telaflixbrasil.com.br/"
+        }
+      ],
+      "addresses": [
+        "216.128.173.106"
+      ],
+      "tls": {
+        "verified": true,
+        "subjectAltName": [
+          [
+            "DNS",
+            "telaflixbrasil.com.br"
+          ]
+        ],
+        "notBefore": "Dec  3 06:47:02 2026 GMT",
+        "notAfter": "Mar  3 06:47:01 2027 GMT",
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YE2"
+            ]
+          ]
+        ],
+        "version": "TLSv1.3"
+      },
+      "httpRedirect": {
+        "status": 200,
+        "finalUrl": "https://telaflixbrasil.com.br/"
+      },
+      "passed": true
+    }
+  ],
+  "operation": {
+    "startedAt": "20261207T013152Z",
+    "scope": [
+      "vivapg777.com.br",
+      "nexopg.com.br",
+      "arcopg.com.br",
+      "velapg.com.br",
+      "pulsopg.com.br",
+      "brisa777.com.br",
+      "ritmo777.com.br",
+      "luapg777.com.br",
+      "brilhopg.com.br",
+      "trevopg777.com.br"
+    ],
+    "backup": "/opt/brazil-site-group/backups/benchmark-https-20261207/20261207T013152Z",
+    "applicationImagesChanged": false,
+    "databaseChanged": false,
+    "results": [
+      {
+        "domain": "vivapg777.com.br",
+        "issued": true,
+        "returncode": 0
+      },
+      {
+        "domain": "nexopg.com.br",
+        "issued": true,
+        "returncode": 0
+      },
+      {
+        "domain": "arcopg.com.br",
+        "issued": true,
+        "returncode": 0
+      },
+      {
+        "domain": "velapg.com.br",
+        "issued": true,
+        "returncode": 0
+      },
+      {
+        "domain": "pulsopg.com.br",
+        "issued": true,
+        "returncode": 0
+      },
+      {
+        "domain": "brisa777.com.br",
+        "issued": true,
+        "returncode": 0
+      },
+      {
+        "domain": "ritmo777.com.br",
+        "issued": true,
+        "returncode": 0
+      },
+      {
+        "domain": "luapg777.com.br",
+        "issued": true,
+        "returncode": 0
+      },
+      {
+        "domain": "brilhopg.com.br",
+        "issued": true,
+        "returncode": 0
+      },
+      {
+        "domain": "trevopg777.com.br",
+        "issued": true,
+        "returncode": 0
+      }
+    ],
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:ca2b8dad53a9b7d078c79420504de43dd5359e1a",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:1411eb2c13c96a49120617c9eca23720e4368044",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:18515e21e996dd3f49e790ce18831b19d07389a9"
+    },
+    "baselineGatewaySha256": "4f33dfbe19f82b0869096711f2c2b0d51ef7b0a1c890053ce381fb2c28392df5",
+    "gatewayReloaded": true,
+    "gatewaySha256": "218d090b591f1ec1de653d042606791dc50809c2261ef8264b3e1fa55e209440",
+    "finishedAt": "2026-12-07T01:33:44.135635+00:00"
+  },
+  "imagesUnchanged": true,
+  "renewalTimerActive": true
+}
