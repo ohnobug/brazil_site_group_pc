@@ -1,0 +1,368 @@
+{
+  "completedAt": "2026-12-07T09:22:44.105441+00:00",
+  "before": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:ca2b8dad53a9b7d078c79420504de43dd5359e1a",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:1411eb2c13c96a49120617c9eca23720e4368044",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:4075e61b578f280dd9bf50faa09494f270725af7"
+  },
+  "after": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:53c7c802ee2ed0efa09044d33fe4a538e59d616f",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:ad68ea9bf4aa32eaab72cfcb59bce6dcf23c9117",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:d9fb760c4dd7060426d301bbab5949508328e04c"
+  },
+  "digests": {
+    "api": [
+      "46.250.237.49:8443/brazil-site-group/brazil-site-group-api@sha256:050bb52d126ae0b63d8123499a333dc8d372c70aefd506567ea6712db02a79a8"
+    ],
+    "admin": [
+      "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin@sha256:3667a46f4609318b3af2b4a73a7c57b56f133bb217152a1172a1b02257c32d4b"
+    ],
+    "pc": [
+      "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:7893bb90d46244bc81055345cfa4c0bf828a1a2c0f57fc2acebd6ab6950f44a0"
+    ]
+  },
+  "rollbackImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:0084ae4b1e722f8cdfb820e2fe256cdbf6ae0890",
+  "compatDigests": [
+    "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:19183c68bec3ffb9e8884ed0536ebe15220d7e6be3063a1cce0af536bbbc0568"
+  ],
+  "checkpoint": "/opt/brazil-site-group/backups/indonesia-portals-20261207/release-20261207T092054Z",
+  "databaseRollback": false,
+  "containers": [
+    {
+      "Command": "\"certbot certonly --…\"",
+      "CreatedAt": "2026-12-07 09:22:36 +0000 UTC",
+      "HealthStatus": "none",
+      "ID": "a93f0a39f30f",
+      "Image": "certbot/certbot:v5.10.0",
+      "Labels": "com.docker.compose.config-hash=64755bde0cab55e9e220409884f0d27d7f48a0b2002ea96f2e3ef3a6e567f27f,com.docker.compose.depends_on=,com.docker.compose.image=sha256:5dbea7ae94694954c98489a7d46430180d1b3adbfee278a893c07c95e138cb4a,com.docker.compose.oneoff=True,com.docker.compose.project.config_files=/opt/brazil-site-group/compose.yaml,com.docker.compose.project.environment_file=/opt/brazil-site-group/images.env,com.docker.compose.project.working_dir=/opt/brazil-site-group,com.docker.compose.project=brazil-site-group-production,com.docker.compose.service=certbot,com.docker.compose.slug=239b9b0d593664e425979656eabb59ff26c6b1c3db4286cf86b5baa8e66c54d3,com.docker.compose.version=5.8.1,org.opencontainers.image.source=https://github.com/certbot/certbot",
+      "LocalVolumes": "2",
+      "Mounts": "/opt/brazil-si…,11b8325d1fd097…,brazil-site-gr…",
+      "Names": "brazil-site-group-production-certbot-run-239b9b0d5936",
+      "Networks": "brazil-production",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "80/tcp, 443/tcp",
+      "RunningFor": "7 seconds ago",
+      "Size": "4.65MB (virtual 191MB)",
+      "State": "running",
+      "Status": "Up 7 seconds"
+    },
+    {
+      "Command": "\"docker-entrypoint.s…\"",
+      "CreatedAt": "2026-12-07 09:22:18 +0000 UTC",
+      "HealthStatus": "healthy",
+      "ID": "7b20286032bd",
+      "Image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:d9fb760c4dd7060426d301bbab5949508328e04c",
+      "Labels": "com.docker.compose.config-hash=2ba31dcea32cb12251adddd6fde7d361a70358647961c1565a48ddf1daa51a9e,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:73b6c7e78ccb06be1eff3538016cae0523cf120839482fda2d4463ecce8a6267,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=/opt/brazil-site-group/compose.yaml,com.docker.compose.project.environment_file=/opt/brazil-site-group/images.env,com.docker.compose.project.working_dir=/opt/brazil-site-group,com.docker.compose.project=brazil-site-group-production,com.docker.compose.replace=pc-1,com.docker.compose.service=pc,com.docker.compose.version=5.8.1",
+      "LocalVolumes": "0",
+      "Mounts": "",
+      "Names": "brazil-site-group-production-pc-1",
+      "Networks": "brazil-production",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "3000/tcp",
+      "RunningFor": "25 seconds ago",
+      "Size": "4.1kB (virtual 506MB)",
+      "State": "running",
+      "Status": "Up 15 seconds (healthy)"
+    },
+    {
+      "Command": "\"/docker-entrypoint.…\"",
+      "CreatedAt": "2026-12-07 09:22:07 +0000 UTC",
+      "HealthStatus": "healthy",
+      "ID": "a4c391dd82bb",
+      "Image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:ad68ea9bf4aa32eaab72cfcb59bce6dcf23c9117",
+      "Labels": "com.docker.compose.config-hash=ccb51fb06dae56f5d7904afd9370e27299992efefc3757d17ca3a5c16bc894bc,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:a0f75b5f60e4d063ce1b224da85c485a9ae9e0de80f6084f5fddd70fc03723a6,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=/opt/brazil-site-group/compose.yaml,com.docker.compose.project.environment_file=/opt/brazil-site-group/images.env,com.docker.compose.project.working_dir=/opt/brazil-site-group,com.docker.compose.project=brazil-site-group-production,com.docker.compose.replace=admin-1,com.docker.compose.service=admin,com.docker.compose.version=5.8.1,maintainer=NGINX Docker Maintainers <docker-maint@nginx.com>",
+      "LocalVolumes": "0",
+      "Mounts": "",
+      "Names": "brazil-site-group-production-admin-1",
+      "Networks": "brazil-production",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "80/tcp",
+      "RunningFor": "36 seconds ago",
+      "Size": "81.9kB (virtual 69MB)",
+      "State": "running",
+      "Status": "Up 36 seconds (healthy)"
+    },
+    {
+      "Command": "\".venv/bin/python -m…\"",
+      "CreatedAt": "2026-12-07 09:21:59 +0000 UTC",
+      "HealthStatus": "healthy",
+      "ID": "149f349fcee4",
+      "Image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:53c7c802ee2ed0efa09044d33fe4a538e59d616f",
+      "Labels": "com.docker.compose.config-hash=250f7bcfaa0635527d9dac2ad77052c6ebf7fd945cda0f9944438180b8f4cb91,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:ea780f4fcb6368899ccbd4bf7abea9e922db0dc5552e786926f6d099f25488e9,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=/opt/brazil-site-group/compose.yaml,/opt/brazil-site-group/compose.pipeline.yaml,com.docker.compose.project.environment_file=/opt/brazil-site-group/images.env,com.docker.compose.project.working_dir=/opt/brazil-site-group,com.docker.compose.project=brazil-site-group-production,com.docker.compose.replace=mapa-backfill-1,com.docker.compose.service=mapa-backfill,com.docker.compose.version=5.8.1",
+      "LocalVolumes": "2",
+      "Mounts": "brazil-site-gr…,brazil-site-gr…",
+      "Names": "brazil-site-group-production-mapa-backfill-1",
+      "Networks": "brazil-production",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "8000/tcp",
+      "RunningFor": "44 seconds ago",
+      "Size": "12.3kB (virtual 302MB)",
+      "State": "running",
+      "Status": "Up 42 seconds (healthy)"
+    },
+    {
+      "Command": "\".venv/bin/python -m…\"",
+      "CreatedAt": "2026-12-07 09:21:59 +0000 UTC",
+      "HealthStatus": "healthy",
+      "ID": "2d8fb084cd4d",
+      "Image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:53c7c802ee2ed0efa09044d33fe4a538e59d616f",
+      "Labels": "com.docker.compose.config-hash=3aaba8b6b2946afcceabcb4299e9afe93460835bf3494ed73dbcdbd1335fd3b1,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:ea780f4fcb6368899ccbd4bf7abea9e922db0dc5552e786926f6d099f25488e9,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=/opt/brazil-site-group/compose.yaml,/opt/brazil-site-group/compose.pipeline.yaml,com.docker.compose.project.environment_file=/opt/brazil-site-group/images.env,com.docker.compose.project.working_dir=/opt/brazil-site-group,com.docker.compose.project=brazil-site-group-production,com.docker.compose.replace=ai-worker-1,com.docker.compose.service=ai-worker,com.docker.compose.version=5.8.1",
+      "LocalVolumes": "2",
+      "Mounts": "brazil-site-gr…,brazil-site-gr…",
+      "Names": "brazil-site-group-production-ai-worker-1",
+      "Networks": "brazil-production",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "8000/tcp",
+      "RunningFor": "44 seconds ago",
+      "Size": "12.3kB (virtual 302MB)",
+      "State": "running",
+      "Status": "Up 42 seconds (healthy)"
+    },
+    {
+      "Command": "\".venv/bin/python -m…\"",
+      "CreatedAt": "2026-12-07 09:21:59 +0000 UTC",
+      "HealthStatus": "healthy",
+      "ID": "09d9259dc4ae",
+      "Image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:53c7c802ee2ed0efa09044d33fe4a538e59d616f",
+      "Labels": "com.docker.compose.config-hash=917511942333d91cff91af40fd61c49bae87eefeb726a2c814a8d032dcaf543e,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:ea780f4fcb6368899ccbd4bf7abea9e922db0dc5552e786926f6d099f25488e9,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=/opt/brazil-site-group/compose.yaml,/opt/brazil-site-group/compose.pipeline.yaml,com.docker.compose.project.environment_file=/opt/brazil-site-group/images.env,com.docker.compose.project.working_dir=/opt/brazil-site-group,com.docker.compose.project=brazil-site-group-production,com.docker.compose.replace=collector-1,com.docker.compose.service=collector,com.docker.compose.version=5.8.1",
+      "LocalVolumes": "1",
+      "Mounts": "brazil-site-gr…",
+      "Names": "brazil-site-group-production-collector-1",
+      "Networks": "brazil-production",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "8000/tcp",
+      "RunningFor": "44 seconds ago",
+      "Size": "8.19kB (virtual 302MB)",
+      "State": "running",
+      "Status": "Up 42 seconds (healthy)"
+    },
+    {
+      "Command": "\".venv/bin/uvicorn a…\"",
+      "CreatedAt": "2026-12-07 09:21:49 +0000 UTC",
+      "HealthStatus": "healthy",
+      "ID": "76776601bf1d",
+      "Image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:53c7c802ee2ed0efa09044d33fe4a538e59d616f",
+      "Labels": "com.docker.compose.config-hash=ac999e3315521c11f7a04e41a7308ac8e163124a47b118f221de94c2ac90e17c,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:ea780f4fcb6368899ccbd4bf7abea9e922db0dc5552e786926f6d099f25488e9,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=/opt/brazil-site-group/compose.yaml,com.docker.compose.project.environment_file=/opt/brazil-site-group/images.env,com.docker.compose.project.working_dir=/opt/brazil-site-group,com.docker.compose.project=brazil-site-group-production,com.docker.compose.replace=api-1,com.docker.compose.service=api,com.docker.compose.version=5.8.1",
+      "LocalVolumes": "1",
+      "Mounts": "brazil-site-gr…",
+      "Names": "brazil-site-group-production-api-1",
+      "Networks": "brazil-production",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "8000/tcp",
+      "RunningFor": "54 seconds ago",
+      "Size": "4.1kB (virtual 302MB)",
+      "State": "running",
+      "Status": "Up 51 seconds (healthy)"
+    },
+    {
+      "Command": "\"/docker-entrypoint.…\"",
+      "CreatedAt": "2026-12-03 09:28:26 +0000 UTC",
+      "HealthStatus": "healthy",
+      "ID": "c9615a4aff57",
+      "Image": "brazil-jogonova-english:e0f9e8f68cc8f1835dbe05a0880899305e1a9b54",
+      "Labels": "com.docker.compose.config-hash=2e5b6b577b53bd6b71e8bb8664ff6f1641e27dbe94166242649e93eea258273f,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:d25c751b34c34c37e77b2d5ee682bab0344e63fadd84088fbd5fe9ffe72c8c45,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=/opt/brazil-apps/jogonova.com.br/compose.yaml,com.docker.compose.project.working_dir=/opt/brazil-apps/jogonova.com.br,com.docker.compose.project=brazil-jogonova-english,com.docker.compose.replace=brazil-jogonova-english,com.docker.compose.service=english,com.docker.compose.version=5.8.1,maintainer=NGINX Docker Maintainers <docker-maint@nginx.com>,org.opencontainers.image.revision=e0f9e8f68cc8f1835dbe05a0880899305e1a9b54",
+      "LocalVolumes": "0",
+      "Mounts": "",
+      "Names": "brazil-jogonova-english",
+      "Networks": "brazil-production",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "80/tcp",
+      "RunningFor": "4 days ago",
+      "Size": "4.1kB (virtual 126MB)",
+      "State": "running",
+      "Status": "Up 4 days (healthy)"
+    },
+    {
+      "Command": "\"mitmdump --listen-h…\"",
+      "CreatedAt": "2026-12-02 11:10:33 +0000 UTC",
+      "HealthStatus": "healthy",
+      "ID": "6b3d71d359a3",
+      "Image": "mitmproxy/mitmproxy:12.3.1",
+      "Labels": "com.docker.compose.config-hash=0f6813b2155f88f07761aebe2a8f2bced4df355b74da057d077bfcf768414eed,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:e2f810b6e618258dd4980716da143c4a8de0edcb3243264baea398e2185bbbfb,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=/opt/brazil-site-group/compose.yaml,/opt/brazil-site-group/compose.pipeline.yaml,com.docker.compose.project.environment_file=/opt/brazil-site-group/images.env,com.docker.compose.project.working_dir=/opt/brazil-site-group,com.docker.compose.project=brazil-site-group-production,com.docker.compose.replace=mapa-capture-1,com.docker.compose.service=mapa-capture,com.docker.compose.version=5.8.1,org.opencontainers.image.created=2026-10-25T23:31:01.395Z,org.opencontainers.image.description=An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.,org.opencontainers.image.licenses=MIT,org.opencontainers.image.revision=51c1d6b2d8d3367a773411eb7a3eeccec82b3ea7,org.opencontainers.image.source=https://github.com/mitmproxy/mitmproxy,org.opencontainers.image.title=mitmproxy,org.opencontainers.image.url=https://github.com/mitmproxy/mitmproxy,org.opencontainers.image.version=12.3.1",
+      "LocalVolumes": "2",
+      "Mounts": "brazil-site-gr…,/opt/brazil-si…,3e7c1e50b84aa5…",
+      "Names": "brazil-site-group-production-mapa-capture-1",
+      "Networks": "brazil-production",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "8080-8081/tcp",
+      "RunningFor": "4 days ago",
+      "Size": "12.3kB (virtual 261MB)",
+      "State": "running",
+      "Status": "Up 4 days (healthy)"
+    },
+    {
+      "Command": "\"/docker-entrypoint.…\"",
+      "CreatedAt": "2026-12-02 11:03:25 +0000 UTC",
+      "HealthStatus": "healthy",
+      "ID": "599471bf2671",
+      "Image": "brazil-telamundo-patchy:84bc2d00105004009b9fae5332235940c75f0405",
+      "Labels": "com.docker.compose.config-hash=f3f1d568b75cc070606a424ee622e4eb785b602910b5b2c0979c337cee7471c7,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:e560d9de6a137ecf04f3093f4b76570c2e4aed6a9fc461391d4691bcc5554815,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=/opt/brazil-apps/telamundo.com.br/compose.yaml,com.docker.compose.project.working_dir=/opt/brazil-apps/telamundo.com.br,com.docker.compose.project=brazil-telamundo,com.docker.compose.replace=brazil-telamundo-editor,com.docker.compose.service=editor,com.docker.compose.version=5.8.1,maintainer=NGINX Docker Maintainers <docker-maint@nginx.com>,org.opencontainers.image.revision=84bc2d00105004009b9fae5332235940c75f0405",
+      "LocalVolumes": "0",
+      "Mounts": "",
+      "Names": "brazil-telamundo-editor",
+      "Networks": "brazil-production",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "80/tcp",
+      "RunningFor": "4 days ago",
+      "Size": "4.1kB (virtual 388MB)",
+      "State": "running",
+      "Status": "Up 4 days (healthy)"
+    },
+    {
+      "Command": "\"docker-entrypoint.s…\"",
+      "CreatedAt": "2026-12-01 03:48:45 +0000 UTC",
+      "HealthStatus": "healthy",
+      "ID": "f61d8da86fe4",
+      "Image": "rabbitmq:4.4-management-alpine",
+      "Labels": "com.docker.compose.config-hash=3f381efe02bc0555ea6273151dea1a45bf87a395715a3550768ae56a50189ee6,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:9d1ca95b19187aabd2fb4f0c1191986a24327943e94a2196b8de6c76eb787c14,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=/opt/brazil-site-group/compose.yaml,/opt/brazil-site-group/compose.pipeline.yaml,com.docker.compose.project.environment_file=/opt/brazil-site-group/images.env,com.docker.compose.project.working_dir=/opt/brazil-site-group,com.docker.compose.project=brazil-site-group-production,com.docker.compose.service=rabbitmq,com.docker.compose.version=5.8.1",
+      "LocalVolumes": "1",
+      "Mounts": "brazil-site-gr…",
+      "Names": "brazil-site-group-production-rabbitmq-1",
+      "Networks": "brazil-production",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "4369/tcp, 5671-5672/tcp, 15671-15672/tcp, 15691-15692/tcp, 25672/tcp",
+      "RunningFor": "6 days ago",
+      "Size": "4.1kB (virtual 196MB)",
+      "State": "running",
+      "Status": "Up 6 days (healthy)"
+    },
+    {
+      "Command": "\"docker-entrypoint.s…\"",
+      "CreatedAt": "2026-12-01 03:48:45 +0000 UTC",
+      "HealthStatus": "healthy",
+      "ID": "a863c1f96b8f",
+      "Image": "redis:8-alpine",
+      "Labels": "com.docker.compose.config-hash=65217abc6d92d6c3efdc48e70b71b2e4fa22014542835ac3ab4eb9b2b0e3279e,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:bf33e63600ae8240c9f8b553c8fae427550dae17042bc24b06bbe06d3057c9bc,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=/opt/brazil-site-group/compose.yaml,/opt/brazil-site-group/compose.pipeline.yaml,com.docker.compose.project.environment_file=/opt/brazil-site-group/images.env,com.docker.compose.project.working_dir=/opt/brazil-site-group,com.docker.compose.project=brazil-site-group-production,com.docker.compose.service=redis,com.docker.compose.version=5.8.1",
+      "LocalVolumes": "1",
+      "Mounts": "brazil-site-gr…,/opt/brazil-si…",
+      "Names": "brazil-site-group-production-redis-1",
+      "Networks": "brazil-production",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "6379/tcp",
+      "RunningFor": "6 days ago",
+      "Size": "28.7kB (virtual 131MB)",
+      "State": "running",
+      "Status": "Up 6 days (healthy)"
+    },
+    {
+      "Command": "\"docker-entrypoint.s…\"",
+      "CreatedAt": "2026-11-30 08:04:13 +0000 UTC",
+      "HealthStatus": "healthy",
+      "ID": "45895af137e8",
+      "Image": "docker.umami.is/umami-software/umami:3.5.0",
+      "Labels": "com.docker.compose.config-hash=abd71d752b41855a6d39b77df87217b551d818cf426af93bb505e476fdb91090,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:27775432b252a187bd1e39c2e4e5e686ca71742f5fa08943ee2d18a1850ffc59,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=/opt/brazil-analytics/compose.yaml,com.docker.compose.project.working_dir=/opt/brazil-analytics,com.docker.compose.project=brazil-analytics,com.docker.compose.replace=brazil-umami,com.docker.compose.service=umami,com.docker.compose.version=5.8.1",
+      "LocalVolumes": "0",
+      "Mounts": "",
+      "Names": "brazil-umami",
+      "Networks": "brazil-analytics_database,brazil-production",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "127.0.0.1:3309->3000/tcp",
+      "RunningFor": "7 days ago",
+      "Size": "90.1kB (virtual 1.01GB)",
+      "State": "running",
+      "Status": "Up 7 days (healthy)"
+    },
+    {
+      "Command": "\"docker-entrypoint.s…\"",
+      "CreatedAt": "2026-11-30 07:28:47 +0000 UTC",
+      "HealthStatus": "healthy",
+      "ID": "72fe318af8a5",
+      "Image": "postgres:16-alpine",
+      "Labels": "com.docker.compose.config-hash=45e66c3c20500d9f1f7a0f119982fec2018f9298a54d38437f243c61b20bc4fc,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:9d9e487c1bd6413c52ccb3c02f46c8e37fa1e1d1a32a84519eb4e68d0ad1da30,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=/opt/brazil-analytics/compose.yaml,com.docker.compose.project.working_dir=/opt/brazil-analytics,com.docker.compose.project=brazil-analytics,com.docker.compose.service=db,com.docker.compose.version=5.8.1",
+      "LocalVolumes": "1",
+      "Mounts": "brazil-analyti…",
+      "Names": "brazil-analytics-db-1",
+      "Networks": "brazil-analytics_database",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "5432/tcp",
+      "RunningFor": "7 days ago",
+      "Size": "20.5kB (virtual 303MB)",
+      "State": "running",
+      "Status": "Up 7 days (healthy)"
+    },
+    {
+      "Command": "\"/docker-entrypoint.…\"",
+      "CreatedAt": "2026-11-30 06:12:11 +0000 UTC",
+      "HealthStatus": "none",
+      "ID": "5e6892ad0b28",
+      "Image": "nginx:1.28-alpine",
+      "Labels": "com.docker.compose.config-hash=26728603601457db754ede8cfa72465639128c3ffd5fb93cb3c75d96c57f1700,com.docker.compose.container-number=1,com.docker.compose.depends_on=admin:service_started:false,api:service_started:false,pc:service_started:false,com.docker.compose.image=sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=/opt/brazil-site-group/compose.yaml,com.docker.compose.project.environment_file=/opt/brazil-site-group/images.env,com.docker.compose.project.working_dir=/opt/brazil-site-group,com.docker.compose.project=brazil-site-group-production,com.docker.compose.service=nginx,com.docker.compose.version=5.8.1,maintainer=NGINX Docker Maintainers <docker-maint@nginx.com>",
+      "LocalVolumes": "1",
+      "Mounts": "/opt/brazil-si…,/opt/brazil-si…,brazil-site-gr…",
+      "Names": "brazil-site-group-production-nginx-1",
+      "Networks": "brazil-production",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "0.0.0.0:80->80/tcp, [::]:80->80/tcp, 0.0.0.0:443->443/tcp, [::]:443->443/tcp",
+      "RunningFor": "7 days ago",
+      "Size": "4.21MB (virtual 70.7MB)",
+      "State": "running",
+      "Status": "Up 7 days"
+    },
+    {
+      "Command": "\"docker-entrypoint.s…\"",
+      "CreatedAt": "2026-11-30 06:12:11 +0000 UTC",
+      "HealthStatus": "healthy",
+      "ID": "d44741b23668",
+      "Image": "mysql:8.4",
+      "Labels": "com.docker.compose.config-hash=db5f4b17e54158f816c710566ff4e4d00171b9d2455f5c5fa6d55684312ef883,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:f0c7a4430d773ef8433aae82e08cb02ade4a6ad806a18b1610a48a1728fbdfd5,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=/opt/brazil-site-group/compose.yaml,com.docker.compose.project.environment_file=/opt/brazil-site-group/images.env,com.docker.compose.project.working_dir=/opt/brazil-site-group,com.docker.compose.project=brazil-site-group-production,com.docker.compose.service=mysql,com.docker.compose.version=5.8.1",
+      "LocalVolumes": "1",
+      "Mounts": "brazil-site-gr…",
+      "Names": "brazil-site-group-production-mysql-1",
+      "Networks": "brazil-production",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "3306/tcp, 33060/tcp",
+      "RunningFor": "7 days ago",
+      "Size": "32.8kB (virtual 857MB)",
+      "State": "running",
+      "Status": "Up 7 days (healthy)"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "savedAt": "2026-12-07T09:35:04.433700+00:00",
+  "backup": "/opt/brazil-site-group/backups/indonesia-portals-20261207/published-20261207T093504Z",
+  "bytes": 1939718,
+  "sha256": "de91411abac20eadb4c0b02079be1ef60cbd3c676e9f448cb05eec4791b86c42",
+  "counts": {
+    "sites": 30,
+    "categories": 194,
+    "articles": 1021,
+    "tasks": 1021,
+    "published": 1021,
+    "ads": 0,
+    "analytics_sites": 30
+  },
+  "scope": "only 30 Indonesian sites; code rollback retains these records"
+}

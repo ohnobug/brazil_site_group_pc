@@ -106,4 +106,20 @@ elif action=='publish':
   rows=[dict(r) for r in connection.execute(select(published).where(published.c.site_id.in_(allowed))).mappings()]
   assert len(rows)==1021
  emit({'event':'published','articles':len(rows),'sites':30,'nativePublisherUsed':True,'databaseRollback':False,'perSite':[{'domain':s['domain'],'published':sum(r['site_id']==s['id'] for r in rows)} for s in planned_sites.values()]})
+elif action=='verify':
+ from app.article_publication_state import publication_has_changes
+ with database.connect() as connection:
+  stored={r['id']:r['data'] for r in connection.execute(select(articles.c.id,articles.c.data).where(articles.c.site_id.in_(allowed))).mappings()}
+  live={r['article_id']:r['data'] for r in connection.execute(select(published).where(published.c.site_id.in_(allowed))).mappings()}
+  task_rows=list(connection.execute(select(tasks.c.data).where(tasks.c.site_id.in_(allowed))).scalars())
+  bindings=list(connection.execute(select(analytics_sites).where(analytics_sites.c.site_id.in_(allowed))).mappings())
+  all_site_data=list(connection.execute(select(sites.c.data)).scalars())
+ assert stored==planned_articles,'Editable source translation changed'
+ assert set(live)==set(planned_articles),'Published article set is incomplete'
+ assert all(not publication_has_changes(a,live[key]) for key,a in planned_articles.items()),'Live body differs from native sanitized translation'
+ assert len(task_rows)==1021 and all(t['status']=='published' for t in task_rows)
+ assert len(bindings)==30 and len({b['website_id'] for b in bindings})==30
+ assert all('server_name www.'+s['domain']+';' in s['nginxConfig'] for s in all_site_data if s['id'] in allowed)
+ Workspace.model_validate(database.read()['workspace'])
+ emit({'event':'verified','sites':30,'editableArticles':len(stored),'publishedArticles':len(live),'publishedTasks':len(task_rows),'uniqueAnalyticsBindings':len(bindings),'allLiveBodiesMatchNativeSanitizedTranslation':True,'workspaceCapacityValid':True,'totals':totals,'perSite':[{'domain':s['domain'],'articles':sum(a['siteId']==s['id'] for a in live.values()),'analyticsWebsiteId':next(b['website_id'] for b in bindings if b['site_id']==s['id'])} for s in planned_sites.values()]})
 else:raise ValueError('Unsupported action')

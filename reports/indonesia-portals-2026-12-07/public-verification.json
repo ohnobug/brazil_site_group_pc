@@ -1,0 +1,728 @@
+{
+  "checkedAt": "2026-12-07T09:27:27.788064+00:00",
+  "sites": 55,
+  "passed": 55,
+  "analyticsScriptAvailable": true,
+  "results": [
+    {
+      "domain": "reelrimba.com",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "reelrimba.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:20:50 2027 GMT",
+          "status": 200
+        },
+        "www.reelrimba.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:20:50 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "kasinopijar.com",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "kasinopijar.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:21:00 2027 GMT",
+          "status": 200
+        },
+        "www.kasinopijar.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:21:00 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "embunspin.com",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "embunspin.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:21:10 2027 GMT",
+          "status": 200
+        },
+        "www.embunspin.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:21:10 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "slotseruni.com",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "slotseruni.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:21:19 2027 GMT",
+          "status": 200
+        },
+        "www.slotseruni.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:21:19 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "tirtareel.com",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "tirtareel.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:21:32 2027 GMT",
+          "status": 200
+        },
+        "www.tirtareel.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:21:32 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "putarpermata.com",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "putarpermata.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:21:42 2027 GMT",
+          "status": 200
+        },
+        "www.putarpermata.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:21:42 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "cerahspin.com",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "cerahspin.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:21:53 2027 GMT",
+          "status": 200
+        },
+        "www.cerahspin.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:21:53 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "koinlentera.com",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "koinlentera.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:22:03 2027 GMT",
+          "status": 200
+        },
+        "www.koinlentera.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:22:03 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "kasinoaruna.com",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "kasinoaruna.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:22:13 2027 GMT",
+          "status": 200
+        },
+        "www.kasinoaruna.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:22:13 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "lenterareel.com",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "lenterareel.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:22:23 2027 GMT",
+          "status": 200
+        },
+        "www.lenterareel.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:22:23 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "alunslot.com",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "alunslot.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:22:34 2027 GMT",
+          "status": 200
+        },
+        "www.alunslot.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:22:34 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "kiranaspin.com",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "kiranaspin.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:22:45 2027 GMT",
+          "status": 200
+        },
+        "www.kiranaspin.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:22:45 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "mahkotareel.com",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "mahkotareel.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:22:55 2027 GMT",
+          "status": 200
+        },
+        "www.mahkotareel.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:22:55 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "kasinokilau.com",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "kasinokilau.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:23:06 2027 GMT",
+          "status": 200
+        },
+        "www.kasinokilau.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:23:06 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "reelsenja.com",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "reelsenja.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:23:16 2027 GMT",
+          "status": 200
+        },
+        "www.reelsenja.com": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:23:16 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "reelnusa.id",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "reelnusa.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:23:27 2027 GMT",
+          "status": 200
+        },
+        "www.reelnusa.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:23:27 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "spinpermata.id",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "spinpermata.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:23:38 2027 GMT",
+          "status": 200
+        },
+        "www.spinpermata.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:23:38 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "slotaruna.id",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "slotaruna.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:23:49 2027 GMT",
+          "status": 200
+        },
+        "www.slotaruna.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:23:49 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "kasinosenja.id",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "kasinosenja.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:24:00 2027 GMT",
+          "status": 200
+        },
+        "www.kasinosenja.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:24:00 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "mahkotaspin.id",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "mahkotaspin.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:24:13 2027 GMT",
+          "status": 200
+        },
+        "www.mahkotaspin.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:24:13 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "reelceria.id",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "reelceria.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:24:23 2027 GMT",
+          "status": 200
+        },
+        "www.reelceria.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:24:23 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "kilaujackpot.id",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "kilaujackpot.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:24:33 2027 GMT",
+          "status": 200
+        },
+        "www.kilaujackpot.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:24:33 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "slotlentera.id",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "slotlentera.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:24:43 2027 GMT",
+          "status": 200
+        },
+        "www.slotlentera.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:24:43 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "putarhoki.id",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "putarhoki.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:24:53 2027 GMT",
+          "status": 200
+        },
+        "www.putarhoki.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:24:53 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "putaremas.id",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "putaremas.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:25:04 2027 GMT",
+          "status": 200
+        },
+        "www.putaremas.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:25:04 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "jackpotrimba.id",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "jackpotrimba.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:25:17 2027 GMT",
+          "status": 200
+        },
+        "www.jackpotrimba.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:25:17 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "spinseruni.id",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "spinseruni.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:25:27 2027 GMT",
+          "status": 200
+        },
+        "www.spinseruni.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:25:27 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "reelpelangi.id",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "reelpelangi.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:25:39 2027 GMT",
+          "status": 200
+        },
+        "www.reelpelangi.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:25:39 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "slotmentari.id",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "slotmentari.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:25:50 2027 GMT",
+          "status": 200
+        },
+        "www.slotmentari.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:25:50 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "koinpijar.id",
+      "newSite": true,
+      "httpsStatus": 200,
+      "wwwCanonicalRedirect": true,
+      "originTls": {
+        "koinpijar.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:26:00 2027 GMT",
+          "status": 200
+        },
+        "www.koinpijar.id": {
+          "tls": "TLSv1.3",
+          "notAfter": "Mar  7 08:26:00 2027 GMT",
+          "status": 301
+        }
+      },
+      "passed": true
+    },
+    {
+      "domain": "cinejogora.com",
+      "newSite": false,
+      "httpsStatus": 200,
+      "passed": true
+    },
+    {
+      "domain": "jogonova.com.br",
+      "newSite": false,
+      "httpsStatus": 200,
+      "passed": true
+    },
+    {
+      "domain": "exploraslots.com",
+      "newSite": false,
+      "httpsStatus": 200,
+      "passed": true
+    },
+    {
+      "domain": "telamundo.com.br",
+      "newSite": false,
+      "httpsStatus": 200,
+      "passed": true
+    },
+    {
+      "domain": "centraldogiro.com",
+      "newSite": false,
+      "httpsStatus": 200,
+      "passed": true
+    },
+    {
+      "domain": "pixeltelabr.com",
+      "newSite": false,
+      "httpsStatus": 200,
+      "passed": true
+    },
+    {
+      "domain": "brasilgiro.com",
+      "newSite": false,
+      "httpsStatus": 200,
+      "passed": true
+    },
+    {
+      "domain": "faroldoslots.com.br",
+      "newSite": false,
+      "httpsStatus": 200,
+      "passed": true
+    },
+    {
+      "domain": "telaflixbrasil.com.br",
+      "newSite": false,
+      "httpsStatus": 200,
+      "passed": true
+    },
+    {
+      "domain": "jogopixelbr.com.br",
+      "newSite": false,
+      "httpsStatus": 200,
+      "passed": true
+    },
+    {
+      "domain": "universogiro.com.br",
+      "newSite": false,
+      "httpsStatus": 200,
+      "passed": true
+    },
+    {
+      "domain": "arcopg.com.br",
+      "newSite": false,
+      "httpsStatus": 200,
+      "passed": true
+    },
+    {
+      "domain": "brisa777.com.br",
+      "newSite": false,
+      "httpsStatus": 200,
+      "passed": true
+    },
+    {
+      "domain": "nexopg.com.br",
+      "newSite": false,
+      "httpsStatus": 200,
+      "passed": true
+    },
+    {
+      "domain": "pulsopg.com.br",
+      "newSite": false,
+      "httpsStatus": 200,
+      "passed": true
+    },
+    {
+      "domain": "velapg.com.br",
+      "newSite": false,
+      "httpsStatus": 200,
+      "passed": true
+    },
+    {
+      "domain": "brilhopg.com.br",
+      "newSite": false,
+      "httpsStatus": 200,
+      "passed": true
+    },
+    {
+      "domain": "luapg777.com.br",
+      "newSite": false,
+      "httpsStatus": 200,
+      "passed": true
+    },
+    {
+      "domain": "ritmo777.com.br",
+      "newSite": false,
+      "httpsStatus": 200,
+      "passed": true
+    },
+    {
+      "domain": "trevopg777.com.br",
+      "newSite": false,
+      "httpsStatus": 200,
+      "passed": true
+    },
+    {
+      "domain": "vivapg777.com.br",
+      "newSite": false,
+      "httpsStatus": 200,
+      "passed": true
+    },
+    {
+      "domain": "cinetelaviva.com.br",
+      "newSite": false,
+      "httpsStatus": 200,
+      "passed": true
+    },
+    {
+      "domain": "jogosradar.com",
+      "newSite": false,
+      "httpsStatus": 200,
+      "passed": true
+    },
+    {
+      "domain": "rotadosjogos.com.br",
+      "newSite": false,
+      "httpsStatus": 200,
+      "passed": true
+    },
+    {
+      "domain": "mapadosslots.com.br",
+      "newSite": false,
+      "httpsStatus": 200,
+      "passed": true
+    }
+  ]
+}
