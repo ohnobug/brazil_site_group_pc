@@ -1,0 +1,265 @@
+{
+  "checkedAt": "2026-12-07T10:13:34.236963+00:00",
+  "phase": "before",
+  "sites": 30,
+  "passed": 11,
+  "method": "Public TLS, robots declaration, XML and simulated UA checks; no Search Console authorization and no proof of Google indexing",
+  "searchConsoleSubmitted": false,
+  "googleIndexingConfirmed": false,
+  "results": [
+    {
+      "domain": "reelrimba.com",
+      "phase": "before",
+      "failures": [],
+      "passed": false,
+      "error": "Human and simulated crawler received different HTML"
+    },
+    {
+      "domain": "kasinopijar.com",
+      "phase": "before",
+      "failures": [],
+      "passed": false,
+      "error": "Human and simulated crawler received different HTML"
+    },
+    {
+      "domain": "embunspin.com",
+      "phase": "before",
+      "failures": [],
+      "homeStatus": 200,
+      "simulatedGooglebotStatus": 200,
+      "sameHumanAndCrawlerHtml": true,
+      "sitemapUrls": 37,
+      "robotsSitemapDeclared": true,
+      "passed": true
+    },
+    {
+      "domain": "slotseruni.com",
+      "phase": "before",
+      "failures": [],
+      "homeStatus": 200,
+      "simulatedGooglebotStatus": 200,
+      "sameHumanAndCrawlerHtml": true,
+      "sitemapUrls": 31,
+      "robotsSitemapDeclared": true,
+      "passed": true
+    },
+    {
+      "domain": "tirtareel.com",
+      "phase": "before",
+      "failures": [],
+      "passed": false,
+      "error": "Human and simulated crawler received different HTML"
+    },
+    {
+      "domain": "putarpermata.com",
+      "phase": "before",
+      "failures": [],
+      "passed": false,
+      "error": "Human and simulated crawler received different HTML"
+    },
+    {
+      "domain": "cerahspin.com",
+      "phase": "before",
+      "failures": [],
+      "passed": false,
+      "error": "Human and simulated crawler received different HTML"
+    },
+    {
+      "domain": "koinlentera.com",
+      "phase": "before",
+      "failures": [],
+      "homeStatus": 200,
+      "simulatedGooglebotStatus": 200,
+      "sameHumanAndCrawlerHtml": true,
+      "sitemapUrls": 31,
+      "robotsSitemapDeclared": true,
+      "passed": true
+    },
+    {
+      "domain": "kasinoaruna.com",
+      "phase": "before",
+      "failures": [],
+      "passed": false,
+      "error": "Human and simulated crawler received different HTML"
+    },
+    {
+      "domain": "lenterareel.com",
+      "phase": "before",
+      "failures": [],
+      "homeStatus": 200,
+      "simulatedGooglebotStatus": 200,
+      "sameHumanAndCrawlerHtml": true,
+      "sitemapUrls": 31,
+      "robotsSitemapDeclared": true,
+      "passed": true
+    },
+    {
+      "domain": "alunslot.com",
+      "phase": "before",
+      "failures": [],
+      "passed": false,
+      "error": "Human and simulated crawler received different HTML"
+    },
+    {
+      "domain": "kiranaspin.com",
+      "phase": "before",
+      "failures": [],
+      "passed": false,
+      "error": "Human and simulated crawler received different HTML"
+    },
+    {
+      "domain": "mahkotareel.com",
+      "phase": "before",
+      "failures": [],
+      "passed": false,
+      "error": "Human and simulated crawler received different HTML"
+    },
+    {
+      "domain": "kasinokilau.com",
+      "phase": "before",
+      "failures": [],
+      "passed": false,
+      "error": "Human and simulated crawler received different HTML"
+    },
+    {
+      "domain": "reelsenja.com",
+      "phase": "before",
+      "failures": [],
+      "passed": false,
+      "error": "Human and simulated crawler received different HTML"
+    },
+    {
+      "domain": "reelnusa.id",
+      "phase": "before",
+      "failures": [],
+      "passed": false,
+      "error": "Human and simulated crawler received different HTML"
+    },
+    {
+      "domain": "spinpermata.id",
+      "phase": "before",
+      "failures": [],
+      "passed": false,
+      "error": "Human and simulated crawler received different HTML"
+    },
+    {
+      "domain": "slotaruna.id",
+      "phase": "before",
+      "failures": [],
+      "passed": false,
+      "error": "Human and simulated crawler received different HTML"
+    },
+    {
+      "domain": "kasinosenja.id",
+      "phase": "before",
+      "failures": [],
+      "passed": false,
+      "error": "Human and simulated crawler received different HTML"
+    },
+    {
+      "domain": "mahkotaspin.id",
+      "phase": "before",
+      "failures": [],
+      "passed": false,
+      "error": "Human and simulated crawler received different HTML"
+    },
+    {
+      "domain": "reelceria.id",
+      "phase": "before",
+      "failures": [],
+      "passed": false,
+      "error": "Human and simulated crawler received different HTML"
+    },
+    {
+      "domain": "kilaujackpot.id",
+      "phase": "before",
+      "failures": [],
+      "passed": false,
+      "error": "Human and simulated crawler received different HTML"
+    },
+    {
+      "domain": "slotlentera.id",
+      "phase": "before",
+      "failures": [],
+      "passed": false,
+      "error": "Human and simulated crawler received different HTML"
+    },
+    {
+      "domain": "putarhoki.id",
+      "phase": "before",
+      "failures": [],
+      "homeStatus": 200,
+      "simulatedGooglebotStatus": 200,
+      "sameHumanAndCrawlerHtml": true,
+      "sitemapUrls": 37,
+      "robotsSitemapDeclared": true,
+      "passed": true
+    },
+    {
+      "domain": "putaremas.id",
+      "phase": "before",
+      "failures": [],
+      "homeStatus": 200,
+      "simulatedGooglebotStatus": 200,
+      "sameHumanAndCrawlerHtml": true,
+      "sitemapUrls": 37,
+      "robotsSitemapDeclared": true,
+      "passed": true
+    },
+    {
+      "domain": "jackpotrimba.id",
+      "phase": "before",
+      "failures": [],
+      "homeStatus": 200,
+      "simulatedGooglebotStatus": 200,
+      "sameHumanAndCrawlerHtml": true,
+      "sitemapUrls": 31,
+      "robotsSitemapDeclared": true,
+      "passed": true
+    },
+    {
+      "domain": "spinseruni.id",
+      "phase": "before",
+      "failures": [],
+      "homeStatus": 200,
+      "simulatedGooglebotStatus": 200,
+      "sameHumanAndCrawlerHtml": true,
+      "sitemapUrls": 31,
+      "robotsSitemapDeclared": true,
+      "passed": true
+    },
+    {
+      "domain": "reelpelangi.id",
+      "phase": "before",
+      "failures": [],
+      "homeStatus": 200,
+      "simulatedGooglebotStatus": 200,
+      "sameHumanAndCrawlerHtml": true,
+      "sitemapUrls": 31,
+      "robotsSitemapDeclared": true,
+      "passed": true
+    },
+    {
+      "domain": "slotmentari.id",
+      "phase": "before",
+      "failures": [],
+      "homeStatus": 200,
+      "simulatedGooglebotStatus": 200,
+      "sameHumanAndCrawlerHtml": true,
+      "sitemapUrls": 31,
+      "robotsSitemapDeclared": true,
+      "passed": true
+    },
+    {
+      "domain": "koinpijar.id",
+      "phase": "before",
+      "failures": [],
+      "homeStatus": 200,
+      "simulatedGooglebotStatus": 200,
+      "sameHumanAndCrawlerHtml": true,
+      "sitemapUrls": 31,
+      "robotsSitemapDeclared": true,
+      "passed": true
+    }
+  ]
+}

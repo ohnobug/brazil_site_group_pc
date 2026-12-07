@@ -1,6 +1,7 @@
 import type {Request,Response,NextFunction} from 'express';
 import type {PublicArticle,PublicContent} from '../shared/types/content';
 import generated from './generated/indonesia-portals.json';
+import {indonesiaIndexDecision,indonesiaRobots,publicationDate} from './indonesia-seo';
 
 type Entry={id:string;path:string;sourcePath:string;sourceUrl:string;kind:string;group:string;title:string;gameName:string;provider:string;image:string;sourceWords:number;sourceParagraphs:number};
 type Profile={id:string;key:string;name:string;domain:string;reference:string;marker:string;layout:number;palette:number;sourcePages:number;groups:Record<string,{name:string;slug:string}>;entries:Entry[]};
@@ -23,6 +24,7 @@ export function indonesiaPortalsMiddleware(content:{read(host:string):Promise<Pu
   const entries=profile.entries.filter(e=>native.has(e.id)).map(e=>({...e,...native.get(e.id)!,path:e.path,image:e.image,provider:e.provider,kind:e.kind,group:e.group,minutes:Math.max(1,Math.ceil(native.get(e.id)!.body.replace(/<[^>]+>/g,' ').split(/\s+/).length/190))}));
   type Story=typeof entries[number];
   const articles=entries.filter(e=>e.kind!=='home'),games=articles.filter(e=>e.kind==='game');
+  const eligible=(entry:typeof entries[number])=>indonesiaIndexDecision(entry.id).indexable;
   const groups=data.categories.map(c=>({id:c.id,name:c.name,path:'/kategori/'+c.slug,count:articles.filter(e=>e.categoryId===c.id).length})).filter(c=>c.count);
   const studios=[...new Set(games.map(g=>g.provider).filter(Boolean))];
   const aliases=new Map(entries.map(e=>[e.sourcePath,e.path]));
@@ -41,11 +43,13 @@ export function indonesiaPortalsMiddleware(content:{read(host:string):Promise<Pu
   else if(route==='/cari'){heading=q?'Hasil pencarian: '+q:'Cari di '+data.site.name;items=q?articles.filter(e=>clean(e.title+' '+e.summary+' '+e.gameName+' '+e.provider).includes(clean(q))):articles;}
   else if(route==='/tentang'){page='about';heading='Tentang '+data.site.name;}
   else if(route==='/privasi-situs'){page='privacy';heading='Privasi situs dan statistik kunjungan';}
+  else if(route==='/peta-situs'){page='directory';heading='Peta arsip '+data.site.name;}
   else if(route.startsWith('/kategori/')){const group=groups.find(g=>g.path===route);if(group){heading=group.name;items=articles.filter(e=>e.categoryId===group.id);}else status=404;}
   else if(route==='/sitemap.xml'){
-   const paths=[...new Set(['/','/permainan','/panduan','/promosi','/tentang','/privasi-situs',...groups.map(g=>g.path),...entries.map(e=>e.path)])];
-   return res.type('application/xml').send('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+paths.map(p=>'<url><loc>'+xml('https://'+data.site.domain+p)+'</loc></url>').join('')+'</urlset>');
-  }else if(route==='/robots.txt')return res.type('text/plain').send(data.site.domain.endsWith('.test')?'User-agent: *\nDisallow: /\n':'User-agent: *\nAllow: /\nDisallow: /cari\nSitemap: https://'+data.site.domain+'/sitemap.xml\n');
+   const eligibleEntries=entries.filter(eligible);
+   const paths=[...new Set(['/','/tentang','/privasi-situs',...(games.slice(0,size).some(eligible)?['/permainan']:[]),...eligibleEntries.map(e=>e.path)])];
+   return res.type('application/xml').send('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+paths.map(p=>{const date=publicationDate(eligibleEntries.find(e=>e.path===p)?.publishedAt);return '<url><loc>'+xml('https://'+data.site.domain+p)+'</loc>'+(date?'<lastmod>'+date+'</lastmod>':'')+'</url>';}).join('')+'</urlset>');
+  }else if(route==='/robots.txt')return res.type('text/plain').send(indonesiaRobots(data.site.domain));
   else if(direct){page='article';selected=direct;heading=direct.title;description=direct.summary;}
   else status=404;
   if(studio)items=items.filter(e=>clean(e.provider)===clean(studio));
@@ -56,8 +60,15 @@ export function indonesiaPortalsMiddleware(content:{read(host:string):Promise<Pu
   const pagination=(n:number)=>{const params=new URLSearchParams();for(const [key,value] of Object.entries({q,studio,jenis:type,halaman:n>1?String(n):''}))if(value)params.set(key,value);return route+(params.size?'?'+params:'');};
   const related=selected?articles.filter(e=>e.id!==selected!.id&&(e.group===selected!.group||selected!.provider&&e.provider===selected!.provider)).slice(0,6):[];
   const privacy=entries.find(e=>/privacidade/.test(e.sourcePath)),terms=entries.find(e=>/termos/.test(e.sourcePath));
+  const visibleItems=items.slice((pageNumber-1)*size,pageNumber*size);
+  const noindex=status===404||route==='/cari'||!!studio||!!type||data.site.domain.endsWith('.test')||(page==='article'&&!!selected&&!eligible(selected))||(page==='list'&&(route!=='/permainan'||!visibleItems.some(eligible)))||page==='directory';
+  if(noindex)res.setHeader('X-Robots-Tag','noindex, follow');
+  const canonical='https://'+data.site.domain+route+(pageNumber>1?'?halaman='+pageNumber:'');
+  const pageTitle=route==='/'?data.site.name+' · Arsip permainan dari '+profile.reference:(page==='article'?'Arsip terjemahan: ':'')+heading+' · '+data.site.name;
+  if(route==='/')description='Arsip Bahasa Indonesia dari '+profile.reference+': '+entries.length+' halaman, termasuk '+games.length+' permainan. Sumber ditangkap pada 4 Desember 2026; informasi lama dipisahkan dari penawaran yang berlaku saat ini.';
+  const structuredData=page==='article'&&selected?{'@context':'https://schema.org','@type':'Article',headline:selected.title,url:canonical,mainEntityOfPage:canonical,inLanguage:'id',description:description.slice(0,300),datePublished:selected.publishedAt,isBasedOn:selected.sourceUrl,translationOfWork:{'@type':'CreativeWork',url:selected.sourceUrl,inLanguage:'pt-BR'}}:{'@context':'https://schema.org','@type':page==='home'?'WebSite':'CollectionPage',name:pageTitle,url:canonical,inLanguage:'id',description:description.slice(0,300)};
   return res.status(status).render('indonesia/layout',{site:data.site,profile,entries,articles,games,groups,studios,page,heading,description,selected,items:items.slice((pageNumber-1)*size,pageNumber*size),total,pages,pageNumber,pagination,q,studio,type,related,
-   canonical:'https://'+data.site.domain+route+(pageNumber>1?'?halaman='+pageNumber:''),title:route==='/'?data.site.name+' · Slot, permainan dan panduan':heading+' · '+data.site.name,noindex:status===404||route==='/cari'||!!studio||!!type||data.site.domain.endsWith('.test'),
+   canonical,title:pageTitle,noindex,structuredData,
    sourcePrivacy:privacy?.path,sourceTerms:terms?.path,
    ads:(placement:string)=>(data.ads||[]).filter(a=>a.placement===placement).sort((a,b)=>a.sortOrder-b.sortOrder),
    json:(value:unknown)=>JSON.stringify(value).replace(/</g,'\\u003c'),year:new Date().getUTCFullYear(),
