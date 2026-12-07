@@ -1,0 +1,1609 @@
+{
+  "checkedAt": "2026-12-07T07:51:29.732Z",
+  "targetIPv4": "216.128.173.106",
+  "totalDomains": 30,
+  "apiConfigured": 30,
+  "active": 26,
+  "delegated": 26,
+  "publicResolutionValid": 26,
+  "proxiedRecords": 60,
+  "proxyVerification": "Proxied records must resolve to Cloudflare IPv4 ranges; the authenticated DNS API separately verifies the origin IP.",
+  "domains": [
+    {
+      "domain": "reelrimba.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "f6adc5e035223dae448bd3b3e19e78d9",
+          "name": "reelrimba.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "d0be3bfdf045678849a5fa0a493a6c3e",
+          "name": "www.reelrimba.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.155.247",
+          "104.21.58.40"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.155.247",
+          "104.21.58.40"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "kasinopijar.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "d6dcd1dd65b94498f53bd079c7a82a95",
+          "name": "kasinopijar.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "09ba806c003c31eca221573143ad48cd",
+          "name": "www.kasinopijar.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.208.80",
+          "104.21.69.125"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.208.80",
+          "104.21.69.125"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "embunspin.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "3f356419e48637642bf9bb4b99e77f96",
+          "name": "embunspin.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "31c234f1caa7fa61e752d64f2c4e7b27",
+          "name": "www.embunspin.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.32.1",
+          "104.21.16.1"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.32.1",
+          "104.21.16.1"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "slotseruni.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "e90f0733ffd32ab2d10f72698eaec73c",
+          "name": "slotseruni.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "ad0fb7c7251a519e5c9051207556d3ec",
+          "name": "www.slotseruni.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.96.66",
+          "172.67.173.252"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.96.66",
+          "172.67.173.252"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "tirtareel.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "1dd4e9ab8631f605fee80c7276caa6d8",
+          "name": "tirtareel.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "409be050161c593a60dc429f19209a22",
+          "name": "www.tirtareel.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.160.160",
+          "104.21.14.223"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.14.223",
+          "172.67.160.160"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "putarpermata.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "bf375ede68e944ea15d2fd64a3fdbe29",
+          "name": "putarpermata.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "845dca933475e017c366e863c1a79e03",
+          "name": "www.putarpermata.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.207.102",
+          "104.21.69.100"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.207.102",
+          "104.21.69.100"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "cerahspin.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "7a604fa096760e7885ad7566ac921cb4",
+          "name": "cerahspin.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "65619bc54c39ef15ca802f9a6082fd9e",
+          "name": "www.cerahspin.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.153.93",
+          "104.21.88.207"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.153.93",
+          "104.21.88.207"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "koinlentera.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "0dffb7eed0d07d7f1f5f43d8d35bfb65",
+          "name": "koinlentera.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "83d6a97c71d42c0443f33177c70ac0a5",
+          "name": "www.koinlentera.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.218.92",
+          "104.21.17.11"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.218.92",
+          "104.21.17.11"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "kasinoaruna.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "ec0838e810bc92e2b4836b77b4417485",
+          "name": "kasinoaruna.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "1f849593edf0000e70beb8d2de503032",
+          "name": "www.kasinoaruna.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.215.89",
+          "104.21.86.56"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.86.56",
+          "172.67.215.89"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "lenterareel.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "8b752bb385e24324c68fa583caec4272",
+          "name": "lenterareel.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "c8cd3f6e2e084d48cc4abde41337f410",
+          "name": "www.lenterareel.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.205.96",
+          "104.21.77.74"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.205.96",
+          "104.21.77.74"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "alunslot.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "16f6d523f383934b53db6415d80ee24c",
+          "name": "alunslot.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "6cc2e305e32f310b9380715b1c3b7cb1",
+          "name": "www.alunslot.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.182.245",
+          "104.21.67.236"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.182.245",
+          "104.21.67.236"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "kiranaspin.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "f3b1c20249a8d06c8f83e741d932c2ee",
+          "name": "kiranaspin.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "d92f5cb1338d1c755082bc398d305f98",
+          "name": "www.kiranaspin.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.194.237",
+          "104.21.90.40"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.194.237",
+          "104.21.90.40"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "mahkotareel.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "b208046ac9676f9ef722fc4516325268",
+          "name": "mahkotareel.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "f00bd435da29d44b2d2962fe5b0a779d",
+          "name": "www.mahkotareel.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.142.67",
+          "104.21.27.108"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.142.67",
+          "104.21.27.108"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "kasinokilau.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "b2fd82debb83167268964305f630298e",
+          "name": "kasinokilau.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "24b98f30b99e650ee1b50dfef97e49e6",
+          "name": "www.kasinokilau.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.169.31",
+          "104.21.27.107"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.27.107",
+          "172.67.169.31"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "reelsenja.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "8258c4aec336b66f004d054a93db26c3",
+          "name": "reelsenja.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "db34f3ac03995e4a1977a44f13b3de52",
+          "name": "www.reelsenja.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.88.242",
+          "172.67.187.67"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.88.242",
+          "172.67.187.67"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "reelnusa.id",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "31ccc1a26c83193bee78d0ebb2244bd1",
+          "name": "reelnusa.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "cd70e38dbbf289d752db46c89d6a554b",
+          "name": "www.reelnusa.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.83.82",
+          "172.67.218.58"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.218.58",
+          "104.21.83.82"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "spinpermata.id",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "8f28061acd3e5682e55ef919d44204c4",
+          "name": "spinpermata.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "1e88d841dc672d7ef99fd2c9bea6a283",
+          "name": "www.spinpermata.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.139.84",
+          "104.21.38.219"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.139.84",
+          "104.21.38.219"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "slotaruna.id",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "07b6b33f9a13ca213a85daf8e66fda48",
+          "name": "slotaruna.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "6d3f9e651c6c571e3445e67097d7efeb",
+          "name": "www.slotaruna.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.208.100",
+          "104.21.34.208"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.34.208",
+          "172.67.208.100"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "kasinosenja.id",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "c4d98a85c39469603fb5c5d43b3d3638",
+          "name": "kasinosenja.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "6f33c55840781bd9c4a47335bb51aca0",
+          "name": "www.kasinosenja.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.24.84",
+          "172.67.218.19"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.218.19",
+          "104.21.24.84"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "mahkotaspin.id",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "04bc7848b155752212c356df17ebdc56",
+          "name": "mahkotaspin.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "c00c0e9f021c6994b33c8c0d6084b06f",
+          "name": "www.mahkotaspin.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.7.251",
+          "172.67.156.143"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.156.143",
+          "104.21.7.251"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "reelceria.id",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "3e70ad000b321126f8e4613d3d30595f",
+          "name": "reelceria.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "d8bd9d1d1387c60818ed89e0851872f6",
+          "name": "www.reelceria.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.128.142",
+          "104.21.1.54"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.128.142",
+          "104.21.1.54"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "kilaujackpot.id",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "5cc7bc5850e101946ba2f98cd19e2801",
+          "name": "kilaujackpot.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "248431c272323d76a6fcef7098f47596",
+          "name": "www.kilaujackpot.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.18.20",
+          "172.67.179.161"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.18.20",
+          "172.67.179.161"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "slotlentera.id",
+      "cloudflareStatus": "pending",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "3832e131b23c6378ab33dcb7155c562e",
+          "name": "slotlentera.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "fee737edcd8b7ad28ec8b07c8dc2d812",
+          "name": "www.slotlentera.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "a.share-dns.com",
+          "b.share-dns.net"
+        ]
+      },
+      "publicA": {
+        "error": "ENODATA"
+      },
+      "publicWWW": {
+        "error": "ENODATA"
+      },
+      "delegated": false,
+      "publicResolutionValid": false,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "putarhoki.id",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "b22d61c25d3c56277717db2cc4d15021",
+          "name": "putarhoki.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "f615535b780a807901ca6deb8c13e70a",
+          "name": "www.putarhoki.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.1.195",
+          "172.67.152.84"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.152.84",
+          "104.21.1.195"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "putaremas.id",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "86d1173df68981835686cf213e9ca2ac",
+          "name": "putaremas.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "efcfb8b2e70a350af6cb90a288aecfe9",
+          "name": "www.putaremas.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.79.175",
+          "172.67.146.212"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.146.212",
+          "104.21.79.175"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "jackpotrimba.id",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "020c87b95fc406ee57646d96ad97217e",
+          "name": "jackpotrimba.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "15161c448b2c539be6ac84612063ff3c",
+          "name": "www.jackpotrimba.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.19.63",
+          "172.67.185.76"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.19.63",
+          "172.67.185.76"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "spinseruni.id",
+      "cloudflareStatus": "pending",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "18bde836ea1a73c20b12a38aea3c352e",
+          "name": "spinseruni.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "817732e433d3060a1000fb19b819df80",
+          "name": "www.spinseruni.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "a.share-dns.com",
+          "b.share-dns.net"
+        ]
+      },
+      "publicA": {
+        "error": "ENODATA"
+      },
+      "publicWWW": {
+        "error": "ENODATA"
+      },
+      "delegated": false,
+      "publicResolutionValid": false,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "reelpelangi.id",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "00b505fe96f91d06b36bf7177623418e",
+          "name": "reelpelangi.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "96e4d90c0c167d78a762b3c6d268bad2",
+          "name": "www.reelpelangi.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.223.173",
+          "104.21.25.67"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.223.173",
+          "104.21.25.67"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "slotmentari.id",
+      "cloudflareStatus": "pending",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "e59efad512e73281308c74d1991031f0",
+          "name": "slotmentari.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "7db3a533feb24dd29bcd10179fa145bd",
+          "name": "www.slotmentari.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "a.share-dns.com",
+          "b.share-dns.net"
+        ]
+      },
+      "publicA": {
+        "error": "ENODATA"
+      },
+      "publicWWW": {
+        "error": "ENODATA"
+      },
+      "delegated": false,
+      "publicResolutionValid": false,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "koinpijar.id",
+      "cloudflareStatus": "pending",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "e698fe0c63829fa69f8b1f13764cf3be",
+          "name": "koinpijar.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "1c4e9a0c7cb707526ce6aee1196783b2",
+          "name": "www.koinpijar.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "a.share-dns.com",
+          "b.share-dns.net"
+        ]
+      },
+      "publicA": {
+        "error": "ENODATA"
+      },
+      "publicWWW": {
+        "error": "ENODATA"
+      },
+      "delegated": false,
+      "publicResolutionValid": false,
+      "directPublicTarget": false
+    }
+  ]
+}

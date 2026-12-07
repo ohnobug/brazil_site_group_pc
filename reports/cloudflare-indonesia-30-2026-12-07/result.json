@@ -1,0 +1,60 @@
+{
+  "checkedAt": "2026-12-07T07:51:29.732Z",
+  "targetIPv4": "216.128.173.106",
+  "totalDomains": 30,
+  "existingCorrectARecords": 60,
+  "created": 0,
+  "updated": 0,
+  "deleted": 0,
+  "cloudflareDNSMutated": false,
+  "active": 26,
+  "publicVerified": 26,
+  "proxiedRecords": 60,
+  "pending": [
+    {
+      "domain": "slotlentera.id",
+      "requiredNameservers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "currentRegistryNameservers": [
+        "a1.share-dns.com",
+        "b1.share-dns.net"
+      ]
+    },
+    {
+      "domain": "spinseruni.id",
+      "requiredNameservers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "currentRegistryNameservers": [
+        "a8.share-dns.com",
+        "b8.share-dns.net"
+      ]
+    },
+    {
+      "domain": "slotmentari.id",
+      "requiredNameservers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "currentRegistryNameservers": [
+        "a7.share-dns.com",
+        "b7.share-dns.net"
+      ]
+    },
+    {
+      "domain": "koinpijar.id",
+      "requiredNameservers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "currentRegistryNameservers": [
+        "a4.share-dns.com",
+        "b4.share-dns.net"
+      ]
+    }
+  ],
+  "privateBackup": "C:/Users/22815/.codex/cloudflare-dns-backups/indonesia-30-20261207/before.json"
+}

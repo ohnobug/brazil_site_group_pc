@@ -1,0 +1,1121 @@
+{
+  "createdAt": "2026-12-07T07:48:06.429Z",
+  "targetIPv4": "216.128.173.106",
+  "newRecordDefault": {
+    "type": "A",
+    "ttl": 1,
+    "proxied": false
+  },
+  "domains": [
+    {
+      "domain": "reelrimba.com",
+      "status": "active",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "f6adc5e035223dae448bd3b3e19e78d9",
+          "name": "reelrimba.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "d0be3bfdf045678849a5fa0a493a6c3e",
+          "name": "www.reelrimba.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "kasinopijar.com",
+      "status": "active",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "d6dcd1dd65b94498f53bd079c7a82a95",
+          "name": "kasinopijar.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "09ba806c003c31eca221573143ad48cd",
+          "name": "www.kasinopijar.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "embunspin.com",
+      "status": "active",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "3f356419e48637642bf9bb4b99e77f96",
+          "name": "embunspin.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "31c234f1caa7fa61e752d64f2c4e7b27",
+          "name": "www.embunspin.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "slotseruni.com",
+      "status": "active",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "e90f0733ffd32ab2d10f72698eaec73c",
+          "name": "slotseruni.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "ad0fb7c7251a519e5c9051207556d3ec",
+          "name": "www.slotseruni.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "tirtareel.com",
+      "status": "active",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "1dd4e9ab8631f605fee80c7276caa6d8",
+          "name": "tirtareel.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "409be050161c593a60dc429f19209a22",
+          "name": "www.tirtareel.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "putarpermata.com",
+      "status": "active",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "bf375ede68e944ea15d2fd64a3fdbe29",
+          "name": "putarpermata.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "845dca933475e017c366e863c1a79e03",
+          "name": "www.putarpermata.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "cerahspin.com",
+      "status": "active",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "7a604fa096760e7885ad7566ac921cb4",
+          "name": "cerahspin.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "65619bc54c39ef15ca802f9a6082fd9e",
+          "name": "www.cerahspin.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "koinlentera.com",
+      "status": "active",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "0dffb7eed0d07d7f1f5f43d8d35bfb65",
+          "name": "koinlentera.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "83d6a97c71d42c0443f33177c70ac0a5",
+          "name": "www.koinlentera.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "kasinoaruna.com",
+      "status": "active",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "ec0838e810bc92e2b4836b77b4417485",
+          "name": "kasinoaruna.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "1f849593edf0000e70beb8d2de503032",
+          "name": "www.kasinoaruna.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "lenterareel.com",
+      "status": "active",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "8b752bb385e24324c68fa583caec4272",
+          "name": "lenterareel.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "c8cd3f6e2e084d48cc4abde41337f410",
+          "name": "www.lenterareel.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "alunslot.com",
+      "status": "active",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "16f6d523f383934b53db6415d80ee24c",
+          "name": "alunslot.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "6cc2e305e32f310b9380715b1c3b7cb1",
+          "name": "www.alunslot.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "kiranaspin.com",
+      "status": "active",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "f3b1c20249a8d06c8f83e741d932c2ee",
+          "name": "kiranaspin.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "d92f5cb1338d1c755082bc398d305f98",
+          "name": "www.kiranaspin.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "mahkotareel.com",
+      "status": "active",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "b208046ac9676f9ef722fc4516325268",
+          "name": "mahkotareel.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "f00bd435da29d44b2d2962fe5b0a779d",
+          "name": "www.mahkotareel.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "kasinokilau.com",
+      "status": "active",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "b2fd82debb83167268964305f630298e",
+          "name": "kasinokilau.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "24b98f30b99e650ee1b50dfef97e49e6",
+          "name": "www.kasinokilau.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "reelsenja.com",
+      "status": "active",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "8258c4aec336b66f004d054a93db26c3",
+          "name": "reelsenja.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "db34f3ac03995e4a1977a44f13b3de52",
+          "name": "www.reelsenja.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "reelnusa.id",
+      "status": "active",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "31ccc1a26c83193bee78d0ebb2244bd1",
+          "name": "reelnusa.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "cd70e38dbbf289d752db46c89d6a554b",
+          "name": "www.reelnusa.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "spinpermata.id",
+      "status": "active",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "8f28061acd3e5682e55ef919d44204c4",
+          "name": "spinpermata.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "1e88d841dc672d7ef99fd2c9bea6a283",
+          "name": "www.spinpermata.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "slotaruna.id",
+      "status": "active",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "07b6b33f9a13ca213a85daf8e66fda48",
+          "name": "slotaruna.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "6d3f9e651c6c571e3445e67097d7efeb",
+          "name": "www.slotaruna.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "kasinosenja.id",
+      "status": "active",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "c4d98a85c39469603fb5c5d43b3d3638",
+          "name": "kasinosenja.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "6f33c55840781bd9c4a47335bb51aca0",
+          "name": "www.kasinosenja.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "mahkotaspin.id",
+      "status": "active",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "04bc7848b155752212c356df17ebdc56",
+          "name": "mahkotaspin.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "c00c0e9f021c6994b33c8c0d6084b06f",
+          "name": "www.mahkotaspin.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "reelceria.id",
+      "status": "active",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "3e70ad000b321126f8e4613d3d30595f",
+          "name": "reelceria.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "d8bd9d1d1387c60818ed89e0851872f6",
+          "name": "www.reelceria.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "kilaujackpot.id",
+      "status": "active",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "5cc7bc5850e101946ba2f98cd19e2801",
+          "name": "kilaujackpot.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "248431c272323d76a6fcef7098f47596",
+          "name": "www.kilaujackpot.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "slotlentera.id",
+      "status": "pending",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "3832e131b23c6378ab33dcb7155c562e",
+          "name": "slotlentera.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "fee737edcd8b7ad28ec8b07c8dc2d812",
+          "name": "www.slotlentera.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "putarhoki.id",
+      "status": "active",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "b22d61c25d3c56277717db2cc4d15021",
+          "name": "putarhoki.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "f615535b780a807901ca6deb8c13e70a",
+          "name": "www.putarhoki.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "putaremas.id",
+      "status": "active",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "86d1173df68981835686cf213e9ca2ac",
+          "name": "putaremas.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "efcfb8b2e70a350af6cb90a288aecfe9",
+          "name": "www.putaremas.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "jackpotrimba.id",
+      "status": "active",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "020c87b95fc406ee57646d96ad97217e",
+          "name": "jackpotrimba.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "15161c448b2c539be6ac84612063ff3c",
+          "name": "www.jackpotrimba.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "spinseruni.id",
+      "status": "pending",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "18bde836ea1a73c20b12a38aea3c352e",
+          "name": "spinseruni.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "817732e433d3060a1000fb19b819df80",
+          "name": "www.spinseruni.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "reelpelangi.id",
+      "status": "active",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "00b505fe96f91d06b36bf7177623418e",
+          "name": "reelpelangi.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "96e4d90c0c167d78a762b3c6d268bad2",
+          "name": "www.reelpelangi.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "slotmentari.id",
+      "status": "pending",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "e59efad512e73281308c74d1991031f0",
+          "name": "slotmentari.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "7db3a533feb24dd29bcd10179fa145bd",
+          "name": "www.slotmentari.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    },
+    {
+      "domain": "koinpijar.id",
+      "status": "pending",
+      "nameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "before": [
+        {
+          "id": "e698fe0c63829fa69f8b1f13764cf3be",
+          "name": "koinpijar.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "1c4e9a0c7cb707526ce6aee1196783b2",
+          "name": "www.koinpijar.id",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "operations": {
+        "deletes": [],
+        "patches": [],
+        "posts": []
+      }
+    }
+  ]
+}
