@@ -1,0 +1,262 @@
+{
+  "checkedAt": "2026-12-07T08:00:17.155Z",
+  "images": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:ca2b8dad53a9b7d078c79420504de43dd5359e1a",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:1411eb2c13c96a49120617c9eca23720e4368044",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:4075e61b578f280dd9bf50faa09494f270725af7"
+  },
+  "native": {
+    "counts": {
+      "sites": 25,
+      "articles": 9235,
+      "tasks": 9293,
+      "published": 9235,
+      "categories": 139
+    },
+    "sites": [
+      {
+        "id": "0f094558-7097-5bcf-8c0d-4be48a9ba847",
+        "name": "CineJogora",
+        "domain": "cinejogora.com",
+        "language": "pt-BR",
+        "referenceUrl": "https://www.afhgrj.com/",
+        "enabled": true
+      },
+      {
+        "id": "15c1304f-8ace-5f0a-9106-65e8b382564f",
+        "name": "JogoNova Inglês",
+        "domain": "jogonova.com.br",
+        "language": "pt-BR",
+        "referenceUrl": "https://basicenglishspeaking.com/3000-most-common-words/",
+        "enabled": true
+      },
+      {
+        "id": "30aca267-e8f3-5c5d-ba70-fdec05f647b0",
+        "name": "Explora Slots",
+        "domain": "exploraslots.com",
+        "language": "pt-BR",
+        "referenceUrl": "https://wifflegif.com/",
+        "enabled": true
+      },
+      {
+        "id": "4aec39e6-f0a2-571e-bd8a-59b2c539c2af",
+        "name": "TelaMundo · 独立图片编辑器",
+        "domain": "telamundo.com.br",
+        "language": "pt-BR",
+        "referenceUrl": "https://github.com/SethRobinson/Patchy",
+        "enabled": true
+      },
+      {
+        "id": "5051e21c-c403-583a-a20f-6fb2b1c084d7",
+        "name": "Central do Giro",
+        "domain": "centraldogiro.com",
+        "language": "pt-BR",
+        "referenceUrl": "https://myanimelist.net/",
+        "enabled": true
+      },
+      {
+        "id": "8556e6d9-a99e-5369-9939-0b485b5608d2",
+        "name": "PixelTela BR",
+        "domain": "pixeltelabr.com",
+        "language": "pt-BR",
+        "referenceUrl": "https://poki.com/zh",
+        "enabled": true
+      },
+      {
+        "id": "997c5fcc-36cf-57b8-8db3-f2425f48d1cb",
+        "name": "Brasil Giro",
+        "domain": "brasilgiro.com",
+        "language": "pt-BR",
+        "referenceUrl": "https://www.pcauto.com.cn/",
+        "enabled": true
+      },
+      {
+        "id": "ac8ffd25-6d3a-5806-bf05-e1942ab8fe26",
+        "name": "Farol dos Slots",
+        "domain": "faroldoslots.com.br",
+        "language": "pt-BR",
+        "referenceUrl": "https://zamsino.com/br/brazil/",
+        "enabled": true
+      },
+      {
+        "id": "b39f512f-4fdc-5d06-81f9-a8481e1e9bf7",
+        "name": "TelaFlix Brasil",
+        "domain": "telaflixbrasil.com.br",
+        "language": "pt-BR",
+        "referenceUrl": "https://www.behance.net/search/projects/slot%20brazil%20design?locale=zh_CN",
+        "enabled": true
+      },
+      {
+        "id": "bb1472d9-8ba5-5663-b6ba-5d5fa07ea35f",
+        "name": "JogoPixel BR",
+        "domain": "jogopixelbr.com.br",
+        "language": "pt-BR",
+        "referenceUrl": "https://slotcatalog.com/en/slot-themes/brazil",
+        "enabled": true
+      },
+      {
+        "id": "bb60be7c-ac91-50dc-97c7-e57096a05724",
+        "name": "Universo Giro",
+        "domain": "universogiro.com.br",
+        "language": "pt-BR",
+        "referenceUrl": "https://china.nba.cn/index",
+        "enabled": true
+      },
+      {
+        "id": "bench_b1_arco",
+        "name": "Arco PG",
+        "domain": "arcopg.com.br",
+        "language": "pt-BR",
+        "referenceUrl": "https://ir6.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "bench_b1_brisa",
+        "name": "Brisa 777",
+        "domain": "brisa777.com.br",
+        "language": "pt-BR",
+        "referenceUrl": "https://betef.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "bench_b1_nexo",
+        "name": "Nexo PG",
+        "domain": "nexopg.com.br",
+        "language": "pt-BR",
+        "referenceUrl": "https://2010b.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "bench_b1_pulso",
+        "name": "Pulso PG",
+        "domain": "pulsopg.com.br",
+        "language": "pt-BR",
+        "referenceUrl": "https://valeu777.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "bench_b1_vela",
+        "name": "Vela PG",
+        "domain": "velapg.com.br",
+        "language": "pt-BR",
+        "referenceUrl": "https://1859bet.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "bench_b2_brilho",
+        "name": "Brilho PG",
+        "domain": "brilhopg.com.br",
+        "language": "pt-BR",
+        "referenceUrl": "https://28bet.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "bench_b2_lua",
+        "name": "Lua PG 777",
+        "domain": "luapg777.com.br",
+        "language": "pt-BR",
+        "referenceUrl": "https://1994win.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "bench_b2_ritmo",
+        "name": "Ritmo 777",
+        "domain": "ritmo777.com.br",
+        "language": "pt-BR",
+        "referenceUrl": "https://3355win.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "bench_b2_trevo",
+        "name": "Trevo PG 777",
+        "domain": "trevopg777.com.br",
+        "language": "pt-BR",
+        "referenceUrl": "https://36slots.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "bench_b2_viva",
+        "name": "Viva PG 777",
+        "domain": "vivapg777.com.br",
+        "language": "pt-BR",
+        "referenceUrl": "https://777lily.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "c085ed7c-3ef2-5b8f-bfe5-6c51631a74e6",
+        "name": "Cine Tela Viva",
+        "domain": "cinetelaviva.com.br",
+        "language": "pt-BR",
+        "referenceUrl": "https://www.bbc.com/news/topics/cmj34zmw77wt",
+        "enabled": true
+      },
+      {
+        "id": "c0e10e92-5a4a-5eeb-b000-8e23b2e83449",
+        "name": "Jogos Radar",
+        "domain": "jogosradar.com",
+        "language": "pt-BR",
+        "referenceUrl": "https://www.qimao.com/",
+        "enabled": true
+      },
+      {
+        "id": "c22c09d4-8353-5ac9-9a5d-c04a643d39c6",
+        "name": "Rota dos Jogos",
+        "domain": "rotadosjogos.com.br",
+        "language": "pt-BR",
+        "referenceUrl": "https://www.infomoney.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "d915164b-f930-52ca-bc4f-c018807ca57c",
+        "name": "Mapa dos Slots",
+        "domain": "mapadosslots.com.br",
+        "language": "pt-BR",
+        "referenceUrl": "https://www.ali213.net/",
+        "enabled": true
+      }
+    ],
+    "usedSourceHosts": [
+      "0day.ali213.net",
+      "1859bet.com.br",
+      "1994win.com.br",
+      "2010b.com.br",
+      "28bet.com.br",
+      "3355win.com.br",
+      "36slots.com.br",
+      "777lily.com.br",
+      "agenciabrasil.ebc.com.br",
+      "betef.com.br",
+      "down.ali213.net",
+      "gl.ali213.net",
+      "in.ali213.net",
+      "ir6.com.br",
+      "m.ali213.net",
+      "myanimelist.net",
+      "ol.ali213.net",
+      "patch.ali213.net",
+      "pic.ali213.net",
+      "v.ali213.net",
+      "valeu777.com.br",
+      "wifflegif.com",
+      "www.ali213.net",
+      "www.infomoney.com.br",
+      "www.nba.com",
+      "www.pcauto.com.cn",
+      "zamsino.com"
+    ],
+    "translation": {
+      "enabled": true,
+      "protocol": "openai",
+      "apiBase": "https://46.250.237.49/translation/v1",
+      "model": "glm-5.3",
+      "timeoutSeconds": 95,
+      "revision": 1,
+      "updatedAt": 1796109486,
+      "keyConfigured": true,
+      "configured": true,
+      "source": "database"
+    },
+    "siteLanguageSchema": "<class 'str'>",
+    "articleLanguageSchema": "<class 'str'>"
+  }
+}
