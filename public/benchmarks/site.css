@@ -32,3 +32,6 @@
 .bench img[src^="/benchmarks/media/"]{object-fit:contain;background:color-mix(in srgb,var(--paper) 88%,var(--ink) 12%)}
 .pulso-art img[src^="/benchmarks/media/"]{border-radius:16px}
 .trevo-emblem:has(img[src^="/benchmarks/media/"]){border-radius:12px}
+
+/* Small source game tiles stay readable rather than stretching across a hero. */
+.viva-opening>img,.nexo-feature>img,.lua-orbit>img{max-width:320px;justify-self:center;min-height:0}
