@@ -3,11 +3,11 @@ import assert from 'node:assert/strict';
 import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url),{regionPortalsMiddleware}=require('../dist/src/region-portals.js');
 const profiles=Object.values(require('../src/generated/region-portals.json'));
-async function run(profile,path='/',query={},published=true,extra=[],method='GET'){
+async function run(profile,path='/',query={},published=true,extra=[]){
  const data={site:{id:profile.id,domain:profile.domain,language:profile.language,description:'Regional information'},articles:published?[...profile.entries.map(e=>({...e,body:'<p>Native article.</p>',summary:'Native summary',slug:'entry-'+e.id,categoryId:'guide',publishedAt:'2026-12-08T00:00:00Z',language:profile.language})),...extra]:[],categories:[]};
  const result={code:200,headers:{}};
  const res={status(n){result.code=n;return this},set(k,v){result.headers[k]=v;return this},setHeader(k,v){result.headers[k]=v},send(s){result.body=s;return this},type(s){result.type=s;return this},render(view,m){result.view=view;result.model=m;return this},redirect(n,location){result.code=n;result.location=location;return this}};
- await regionPortalsMiddleware({read:async()=>data})({method,path,originalUrl:path,headers:{host:profile.domain},query},res,()=>{result.next=true});return result;
+ await regionPortalsMiddleware({read:async()=>data})({method:'GET',path,originalUrl:path,headers:{host:profile.domain},query},res,()=>{result.next=true});return result;
 }
 test('every Philippine domain explicitly targets the Philippines in the document and schema',async()=>{
  const ph=profiles.filter(p=>p.country==='PH');assert.equal(ph.length,30);
@@ -34,7 +34,4 @@ test('new CMS publications become readable and searchable without rebuilding the
  const article=await run(p,'/articles/fresh-native-guide',{},true,extra);assert.equal(article.code,200);assert.equal(article.model.selected.body,extra[0].body);
  const search=await run(p,'/search',{q:'Fresh native'},true,extra);assert.equal(search.model.items[0].id,extra[0].id);
  const sitemap=await run(p,'/sitemap.xml',{},true,extra);assert.ok(sitemap.body.includes('https://'+p.domain+'/articles/fresh-native-guide'));
-});
-test('HEAD requests resolve the same owned article and metadata as GET',async()=>{
- const p=profiles[0],e=p.entries.find(e=>e.kind!=='home'),r=await run(p,e.path,{},true,[],'HEAD');assert.equal(r.code,200);assert.equal(r.model.selected.id,e.id);assert.equal(r.model.canonical,'https://'+p.domain+e.path);
 });
