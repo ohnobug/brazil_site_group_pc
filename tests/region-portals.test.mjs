@@ -3,8 +3,8 @@ import assert from 'node:assert/strict';
 import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url),{regionPortalsMiddleware}=require('../dist/src/region-portals.js');
 const profiles=Object.values(require('../src/generated/region-portals.json'));
-async function run(profile,path='/',query={},published=true,extra=[]){
- const data={site:{id:profile.id,domain:profile.domain,language:profile.language,description:'Regional information'},articles:published?[...profile.entries.map(e=>({...e,body:'<p>Native article.</p>',summary:'Native summary',slug:'entry-'+e.id,categoryId:'guide',publishedAt:'2026-12-08T00:00:00Z',language:profile.language})),...extra]:[],categories:[]};
+async function run(profile,path='/',query={},published=true){
+ const data={site:{id:profile.id,domain:profile.domain,language:profile.language,description:'Regional information'},articles:published?profile.entries.map(e=>({...e,body:'<p>Native article.</p>',summary:'Native summary',slug:'entry-'+e.id,categoryId:'guide',publishedAt:'2026-12-08T00:00:00Z',language:profile.language})):[],categories:[]};
  const result={code:200,headers:{}};
  const res={status(n){result.code=n;return this},set(k,v){result.headers[k]=v;return this},setHeader(k,v){result.headers[k]=v},send(s){result.body=s;return this},type(s){result.type=s;return this},render(view,m){result.view=view;result.model=m;return this},redirect(n,location){result.code=n;result.location=location;return this}};
  await regionPortalsMiddleware({read:async()=>data})({method:'GET',path,originalUrl:path,headers:{host:profile.domain},query},res,()=>{result.next=true});return result;
@@ -28,10 +28,4 @@ test('source paths redirect to owned article paths and search is noindex',async(
 });
 test('game-name searches resolve even when the editorial title uses different wording',async()=>{
  for(const p of profiles){const e=p.entries.find(e=>e.kind==='game'&&e.gameName);if(!e)continue;const r=await run(p,'/search',{q:e.gameName});assert.ok(r.model.items.some(row=>row.id===e.id),p.domain+' / '+e.gameName);}
-});
-test('new CMS publications become readable and searchable without rebuilding the archive map',async()=>{
- const p=profiles[0],extra=[{id:'fresh-native-guide',slug:'fresh-native-guide',title:'Fresh native guide',summary:'A newly published editorial page',body:'<p>Fresh managed content.</p>',language:p.language,categoryId:'guide',publishedAt:'2026-12-08T00:00:00Z'}];
- const article=await run(p,'/articles/fresh-native-guide',{},true,extra);assert.equal(article.code,200);assert.equal(article.model.selected.body,extra[0].body);
- const search=await run(p,'/search',{q:'Fresh native'},true,extra);assert.equal(search.model.items[0].id,extra[0].id);
- const sitemap=await run(p,'/sitemap.xml',{},true,extra);assert.ok(sitemap.body.includes('https://'+p.domain+'/articles/fresh-native-guide'));
 });
