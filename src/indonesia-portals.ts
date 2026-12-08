@@ -1,6 +1,7 @@
 import type {Request,Response,NextFunction} from 'express';
 import type {PublicArticle,PublicContent} from '../shared/types/content';
 import generated from './generated/indonesia-portals.json';
+import liveDirections from './generated/live-design-directions.json';
 import {indonesiaIndexDecision,indonesiaRobots,publicationDate} from './indonesia-seo';
 
 type Entry={id:string;path:string;sourcePath:string;sourceUrl:string;kind:string;group:string;title:string;gameName:string;provider:string;image:string;sourceWords:number;sourceParagraphs:number};
@@ -67,7 +68,7 @@ export function indonesiaPortalsMiddleware(content:{read(host:string):Promise<Pu
   const pageTitle=route==='/'?data.site.name+' · Arsip permainan dari '+profile.reference:(page==='article'?'Arsip terjemahan: ':'')+heading+' · '+data.site.name;
   if(route==='/')description='Arsip Bahasa Indonesia dari '+profile.reference+': '+entries.length+' halaman, termasuk '+games.length+' permainan. Sumber ditangkap pada 4 Desember 2026; informasi lama dipisahkan dari penawaran yang berlaku saat ini.';
   const structuredData=page==='article'&&selected?{'@context':'https://schema.org','@type':'Article',headline:selected.title,url:canonical,mainEntityOfPage:canonical,inLanguage:'id',description:description.slice(0,300),datePublished:selected.publishedAt,isBasedOn:selected.sourceUrl,translationOfWork:{'@type':'CreativeWork',url:selected.sourceUrl,inLanguage:'pt-BR'}}:{'@context':'https://schema.org','@type':page==='home'?'WebSite':'CollectionPage',name:pageTitle,url:canonical,inLanguage:'id',description:description.slice(0,300)};
-  return res.status(status).render('indonesia/layout',{site:data.site,profile,entries,articles,games,groups,studios,page,heading,description,selected,items:items.slice((pageNumber-1)*size,pageNumber*size),total,pages,pageNumber,pagination,q,studio,type,related,
+  return res.status(status).render('indonesia/layout',{site:data.site,profile,visual:(liveDirections as Record<string,{mode:string;tone:string;frame:string;font:string}>)[profile.key],entries,articles,games,groups,studios,page,heading,description,selected,items:items.slice((pageNumber-1)*size,pageNumber*size),total,pages,pageNumber,pagination,q,studio,type,related,
    canonical,title:pageTitle,noindex,structuredData,
    sourcePrivacy:privacy?.path,sourceTerms:terms?.path,
    ads:(placement:string)=>(data.ads||[]).filter(a=>a.placement===placement).sort((a,b)=>a.sortOrder-b.sortOrder),

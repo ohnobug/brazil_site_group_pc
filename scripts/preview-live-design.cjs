@@ -1,0 +1,11 @@
+const express=require('express'),path=require('node:path');
+const {indonesiaPortalsMiddleware}=require('../dist/src/indonesia-portals');
+const {benchmarkSitesMiddleware,benchmarkSites}=require('../dist/src/benchmark-sites');
+const profiles=Object.values(require('../src/generated/indonesia-portals.json'));
+const indonesia=require('E:/brazil_site_group/.codex-tmp/indonesia-sanitized-preview.json');
+const brazil=require('../reports/benchmark-expansion-2026-12-07/seed.json');
+const app=express();app.set('views',path.resolve(__dirname,'../views'));app.set('view engine','ejs');app.enable('view cache');app.use(express.static(path.resolve(__dirname,'../public')));
+const read=async host=>{const key=host.split('.')[0],p=profiles.find(p=>p.key===key),b=benchmarkSites.find(s=>s.key===key),seed=p?indonesia:brazil,id=p?.id||b?.id;if(!id)throw Error('Unknown preview host');return {site:{...seed.sites.find(s=>s.id===id),domain:host.split(':')[0]},articles:seed.articles.filter(a=>a.siteId===id).map(a=>({...a,publishedAt:a.updatedAt})),categories:seed.categories.filter(c=>c.siteId===id),ads:[]};};
+app.use((q,r,n)=>profiles.some(p=>q.hostname.startsWith(p.key+'.'))?indonesiaPortalsMiddleware({read})(q,r,n):benchmarkSitesMiddleware({read})(q,r,n));
+app.use((_q,r)=>r.status(404).send('Outside preview'));app.use((e,_q,r,_n)=>r.status(500).send(e.stack));
+app.listen(4521,'127.0.0.1',()=>console.log('40 site preview on :4521, <key>.indonesia.test or <key>.visual.test'));

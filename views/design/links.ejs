@@ -1,0 +1,1 @@
+<ol class="vd-links"><% list.forEach((item,i)=>{ %><li><a href="<%= item.path %>"><em><%= String(i+1).padStart(2,'0') %></em><span><strong><%= item.name||item.title %></strong><small><%= item.provider||item.category||labels.read %></small></span><b aria-hidden="true">↗</b></a></li><% }) %></ol>
