@@ -1,0 +1,458 @@
+{
+  "checkedAt": "2026-12-08T07:24:13.221572+00:00",
+  "images": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:53c7c802ee2ed0efa09044d33fe4a538e59d616f",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:ad68ea9bf4aa32eaab72cfcb59bce6dcf23c9117",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:962e56373c67126290c895b612eed6c0e1d2c6dd"
+  },
+  "native": {
+    "sites": [
+      {
+        "id": "0f094558-7097-5bcf-8c0d-4be48a9ba847",
+        "domain": "cinejogora.com",
+        "name": "CineJogora",
+        "language": "pt-BR",
+        "referenceUrl": "https://www.afhgrj.com/",
+        "enabled": true
+      },
+      {
+        "id": "15c1304f-8ace-5f0a-9106-65e8b382564f",
+        "domain": "jogonova.com.br",
+        "name": "JogoNova Inglês",
+        "language": "pt-BR",
+        "referenceUrl": "https://basicenglishspeaking.com/3000-most-common-words/",
+        "enabled": true
+      },
+      {
+        "id": "30aca267-e8f3-5c5d-ba70-fdec05f647b0",
+        "domain": "exploraslots.com",
+        "name": "Explora Slots",
+        "language": "pt-BR",
+        "referenceUrl": "https://wifflegif.com/",
+        "enabled": true
+      },
+      {
+        "id": "4aec39e6-f0a2-571e-bd8a-59b2c539c2af",
+        "domain": "telamundo.com.br",
+        "name": "TelaMundo · 独立图片编辑器",
+        "language": "pt-BR",
+        "referenceUrl": "https://github.com/SethRobinson/Patchy",
+        "enabled": true
+      },
+      {
+        "id": "5051e21c-c403-583a-a20f-6fb2b1c084d7",
+        "domain": "centraldogiro.com",
+        "name": "Central do Giro",
+        "language": "pt-BR",
+        "referenceUrl": "https://myanimelist.net/",
+        "enabled": true
+      },
+      {
+        "id": "8556e6d9-a99e-5369-9939-0b485b5608d2",
+        "domain": "pixeltelabr.com",
+        "name": "PixelTela BR",
+        "language": "pt-BR",
+        "referenceUrl": "https://poki.com/zh",
+        "enabled": true
+      },
+      {
+        "id": "997c5fcc-36cf-57b8-8db3-f2425f48d1cb",
+        "domain": "brasilgiro.com",
+        "name": "Brasil Giro",
+        "language": "pt-BR",
+        "referenceUrl": "https://www.pcauto.com.cn/",
+        "enabled": true
+      },
+      {
+        "id": "ac8ffd25-6d3a-5806-bf05-e1942ab8fe26",
+        "domain": "faroldoslots.com.br",
+        "name": "Farol dos Slots",
+        "language": "pt-BR",
+        "referenceUrl": "https://zamsino.com/br/brazil/",
+        "enabled": true
+      },
+      {
+        "id": "b39f512f-4fdc-5d06-81f9-a8481e1e9bf7",
+        "domain": "telaflixbrasil.com.br",
+        "name": "TelaFlix Brasil",
+        "language": "pt-BR",
+        "referenceUrl": "https://www.behance.net/search/projects/slot%20brazil%20design?locale=zh_CN",
+        "enabled": true
+      },
+      {
+        "id": "bb1472d9-8ba5-5663-b6ba-5d5fa07ea35f",
+        "domain": "jogopixelbr.com.br",
+        "name": "JogoPixel BR",
+        "language": "pt-BR",
+        "referenceUrl": "https://slotcatalog.com/en/slot-themes/brazil",
+        "enabled": true
+      },
+      {
+        "id": "bb60be7c-ac91-50dc-97c7-e57096a05724",
+        "domain": "universogiro.com.br",
+        "name": "Universo Giro",
+        "language": "pt-BR",
+        "referenceUrl": "https://china.nba.cn/index",
+        "enabled": true
+      },
+      {
+        "id": "bench_b1_arco",
+        "domain": "arcopg.com.br",
+        "name": "Arco PG",
+        "language": "pt-BR",
+        "referenceUrl": "https://ir6.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "bench_b1_brisa",
+        "domain": "brisa777.com.br",
+        "name": "Brisa 777",
+        "language": "pt-BR",
+        "referenceUrl": "https://betef.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "bench_b1_nexo",
+        "domain": "nexopg.com.br",
+        "name": "Nexo PG",
+        "language": "pt-BR",
+        "referenceUrl": "https://2010b.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "bench_b1_pulso",
+        "domain": "pulsopg.com.br",
+        "name": "Pulso PG",
+        "language": "pt-BR",
+        "referenceUrl": "https://valeu777.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "bench_b1_vela",
+        "domain": "velapg.com.br",
+        "name": "Vela PG",
+        "language": "pt-BR",
+        "referenceUrl": "https://1859bet.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "bench_b2_brilho",
+        "domain": "brilhopg.com.br",
+        "name": "Brilho PG",
+        "language": "pt-BR",
+        "referenceUrl": "https://28bet.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "bench_b2_lua",
+        "domain": "luapg777.com.br",
+        "name": "Lua PG 777",
+        "language": "pt-BR",
+        "referenceUrl": "https://1994win.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "bench_b2_ritmo",
+        "domain": "ritmo777.com.br",
+        "name": "Ritmo 777",
+        "language": "pt-BR",
+        "referenceUrl": "https://3355win.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "bench_b2_trevo",
+        "domain": "trevopg777.com.br",
+        "name": "Trevo PG 777",
+        "language": "pt-BR",
+        "referenceUrl": "https://36slots.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "bench_b2_viva",
+        "domain": "vivapg777.com.br",
+        "name": "Viva PG 777",
+        "language": "pt-BR",
+        "referenceUrl": "https://777lily.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "c085ed7c-3ef2-5b8f-bfe5-6c51631a74e6",
+        "domain": "cinetelaviva.com.br",
+        "name": "Cine Tela Viva",
+        "language": "pt-BR",
+        "referenceUrl": "https://www.bbc.com/news/topics/cmj34zmw77wt",
+        "enabled": true
+      },
+      {
+        "id": "c0e10e92-5a4a-5eeb-b000-8e23b2e83449",
+        "domain": "jogosradar.com",
+        "name": "Jogos Radar",
+        "language": "pt-BR",
+        "referenceUrl": "https://www.qimao.com/",
+        "enabled": true
+      },
+      {
+        "id": "c22c09d4-8353-5ac9-9a5d-c04a643d39c6",
+        "domain": "rotadosjogos.com.br",
+        "name": "Rota dos Jogos",
+        "language": "pt-BR",
+        "referenceUrl": "https://www.infomoney.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "d915164b-f930-52ca-bc4f-c018807ca57c",
+        "domain": "mapadosslots.com.br",
+        "name": "Mapa dos Slots",
+        "language": "pt-BR",
+        "referenceUrl": "https://www.ali213.net/",
+        "enabled": true
+      },
+      {
+        "id": "indo_alunslot",
+        "domain": "alunslot.com",
+        "name": "Alun Slot",
+        "language": "id",
+        "referenceUrl": "https://bet44k.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_cerahspin",
+        "domain": "cerahspin.com",
+        "name": "Cerah Spin",
+        "language": "id",
+        "referenceUrl": "https://387u.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_embunspin",
+        "domain": "embunspin.com",
+        "name": "Embun Spin",
+        "language": "id",
+        "referenceUrl": "https://1948bet.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_jackpotrimba",
+        "domain": "jackpotrimba.id",
+        "name": "Jackpot Rimba",
+        "language": "id",
+        "referenceUrl": "https://bebida777.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_kasinoaruna",
+        "domain": "kasinoaruna.com",
+        "name": "Kasino Aruna",
+        "language": "id",
+        "referenceUrl": "https://56zc.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_kasinokilau",
+        "domain": "kasinokilau.com",
+        "name": "Kasino Kilau",
+        "language": "id",
+        "referenceUrl": "https://br170.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_kasinopijar",
+        "domain": "kasinopijar.com",
+        "name": "Kasino Pijar",
+        "language": "id",
+        "referenceUrl": "https://136win.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_kasinosenja",
+        "domain": "kasinosenja.id",
+        "name": "Kasino Senja",
+        "language": "id",
+        "referenceUrl": "https://jxbet.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_kilaujackpot",
+        "domain": "kilaujackpot.id",
+        "name": "Kilau Jackpot",
+        "language": "id",
+        "referenceUrl": "https://suco777.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_kiranaspin",
+        "domain": "kiranaspin.com",
+        "name": "Kirana Spin",
+        "language": "id",
+        "referenceUrl": "https://bet5055.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_koinlentera",
+        "domain": "koinlentera.com",
+        "name": "Koin Lentera",
+        "language": "id",
+        "referenceUrl": "https://47qq.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_koinpijar",
+        "domain": "koinpijar.id",
+        "name": "Koin Pijar",
+        "language": "id",
+        "referenceUrl": "https://sss55.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_lenterareel",
+        "domain": "lenterareel.com",
+        "name": "Lentera Reel",
+        "language": "id",
+        "referenceUrl": "https://535bet.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_mahkotareel",
+        "domain": "mahkotareel.com",
+        "name": "Mahkota Reel",
+        "language": "id",
+        "referenceUrl": "https://bet5u.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_mahkotaspin",
+        "domain": "mahkotaspin.id",
+        "name": "Mahkota Spin",
+        "language": "id",
+        "referenceUrl": "https://okpg.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_putaremas",
+        "domain": "putaremas.id",
+        "name": "Putar Emas",
+        "language": "id",
+        "referenceUrl": "https://win3e.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_putarhoki",
+        "domain": "putarhoki.id",
+        "name": "Putar Hoki",
+        "language": "id",
+        "referenceUrl": "https://tqwin.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_putarpermata",
+        "domain": "putarpermata.com",
+        "name": "Putar Permata",
+        "language": "id",
+        "referenceUrl": "https://49bet.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_reelceria",
+        "domain": "reelceria.id",
+        "name": "Reel Ceria",
+        "language": "id",
+        "referenceUrl": "https://pk77.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_reelnusa",
+        "domain": "reelnusa.id",
+        "name": "Reel Nusa",
+        "language": "id",
+        "referenceUrl": "https://clc777.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_reelpelangi",
+        "domain": "reelpelangi.id",
+        "name": "Reel Pelangi",
+        "language": "id",
+        "referenceUrl": "https://jzjz.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_reelrimba",
+        "domain": "reelrimba.com",
+        "name": "Reel Rimba",
+        "language": "id",
+        "referenceUrl": "https://1558bet.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_reelsenja",
+        "domain": "reelsenja.com",
+        "name": "Reel Senja",
+        "language": "id",
+        "referenceUrl": "https://chc777.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_slotaruna",
+        "domain": "slotaruna.id",
+        "name": "Slot Aruna",
+        "language": "id",
+        "referenceUrl": "https://js55.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_slotlentera",
+        "domain": "slotlentera.id",
+        "name": "Slot Lentera",
+        "language": "id",
+        "referenceUrl": "https://u7pg.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_slotmentari",
+        "domain": "slotmentari.id",
+        "name": "Slot Mentari",
+        "language": "id",
+        "referenceUrl": "https://n995.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_slotseruni",
+        "domain": "slotseruni.com",
+        "name": "Slot Seruni",
+        "language": "id",
+        "referenceUrl": "https://10game.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_spinpermata",
+        "domain": "spinpermata.id",
+        "name": "Spin Permata",
+        "language": "id",
+        "referenceUrl": "https://ff7g.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_spinseruni",
+        "domain": "spinseruni.id",
+        "name": "Spin Seruni",
+        "language": "id",
+        "referenceUrl": "https://5588bet.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "indo_tirtareel",
+        "domain": "tirtareel.com",
+        "name": "Tirta Reel",
+        "language": "id",
+        "referenceUrl": "https://2rbet.com.br/",
+        "enabled": true
+      }
+    ],
+    "counts": {
+      "sites": 55,
+      "articles": 11617,
+      "published": 11617,
+      "analytics_sites": 55
+    }
+  }
+}

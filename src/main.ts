@@ -20,6 +20,7 @@ import { brazilPortalsMiddleware } from './brazil-portals';
 import { benchmarkSitesMiddleware } from './benchmark-sites';
 import { indonesiaCompatibilityMiddleware } from './indonesia-compatibility';
 import { indonesiaPortalsMiddleware } from './indonesia-portals';
+import { regionCompatibilityMiddleware } from './region-compatibility';
 
 export async function createApp() {
   const app = await NestFactory.create<NestExpressApplication>(AppModule, { logger: ['error', 'warn'] });
@@ -34,6 +35,7 @@ export async function createApp() {
     next();
   });
   app.use(searchPolicy);
+  app.use(regionCompatibilityMiddleware);
   app.use(indonesiaPortalsMiddleware(app.get(ContentService)));
   app.use(indonesiaCompatibilityMiddleware);
   app.use(benchmarkSitesMiddleware(app.get(ContentService)));
