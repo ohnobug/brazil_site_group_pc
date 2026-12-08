@@ -2,14 +2,14 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {createRequire} from 'node:module';
 const require=createRequire('E:/brazil_site_group/competitor-mirrors/tools/package.json'),{chromium}=require('playwright');
-const all=Object.values(JSON.parse(fs.readFileSync('src/generated/region-portals.json','utf8'))),sample=process.argv.includes('--sample');
+const all=Object.values(JSON.parse(fs.readFileSync('src/generated/region-portals.json','utf8'))),sample=process.argv.includes('--sample'),resume=process.argv.includes('--resume');
 const sites=sample?all.slice(0,6):all,widths=sample?[1440,375]:[1440,1024,768,375];
 const folder=path.resolve('reports/ph-bd-portals-2026-12-08/'+(sample?'preview-screenshots':'screenshots'));fs.mkdirSync(folder,{recursive:true});
 const cache=process.env.LOCALAPPDATA+'/ms-playwright';
 const executablePath=fs.readdirSync(cache).filter(n=>/^chromium-\d+$/.test(n)).sort((a,b)=>+b.split('-')[1]-a.split('-')[1]).map(n=>cache+'/'+n+'/chrome-win64/chrome.exe').find(fs.existsSync);
 const browser=await chromium.launch({headless:true,executablePath,args:['--no-proxy-server','--host-resolver-rules=MAP *.regions.test 127.0.0.1, EXCLUDE localhost']}),results=[];
 try{
- const jobs=sites.flatMap(site=>widths.map(width=>({site,width})));let nextJob=0;
+ const prior=resume?JSON.parse(fs.readFileSync(path.join(folder,'qa.json'),'utf8')).results:[];results.push(...prior.filter(r=>r.passed));const jobs=sites.flatMap(site=>widths.map(width=>({site,width}))).filter(({site,width})=>!results.some(r=>r.domain===site.domain&&r.width===width));let nextJob=0;
  await Promise.all(Array.from({length:3},async()=>{for(;;){const job=jobs[nextJob++];if(!job)return;const {site,width}=job;
   const context=await browser.newContext({viewport:{width,height:1000},extraHTTPHeaders:{DNT:'1'},serviceWorkers:'block'}),page=await context.newPage(),errors=[];
   await context.addInitScript(()=>Object.defineProperty(navigator,'doNotTrack',{get:()=> '1'}));

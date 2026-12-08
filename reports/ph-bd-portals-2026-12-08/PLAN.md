@@ -8,4 +8,6 @@
 
 ## 独立提交
 
-数据及原生访问兼容提交：b7c4514。原创界面提交：2e8011bb34220d32168f758db14cb22e270ab18f。界面精确回退：`git revert --no-edit 2e8011bb34220d32168f758db14cb22e270ab18f`，保留来源映射、图片、文章数据与兼容路由。管理端语言选项提交：bab225be41aa6d0f96d2e98b117244be5629c30a。
+数据及原生访问兼容提交：b7c4514。原创界面提交：2e8011bb34220d32168f758db14cb22e270ab18f。界面精确回退：`git revert --no-edit cbd3c3ae660b614b26da11cee1349fc9625e4ba1 ab6e83db663d47d3bf5ef9533f76f967ef4f8355 2e8011bb34220d32168f758db14cb22e270ab18f`，保留来源映射、图片、文章数据与兼容路由。管理端语言选项提交：bab225be41aa6d0f96d2e98b117244be5629c30a。
+
+图标独立提交：ab6e83db663d47d3bf5ef9533f76f967ef4f8355。发布前已合入另一任务已上线的 d7adbdc77d08f97153b48cccef26e51c13804add，避免覆盖巴西和印尼站的新界面；合并后 116 项测试全部通过。该版本额外保存为 checkpoint/ph-bd-live-before-20261208。
