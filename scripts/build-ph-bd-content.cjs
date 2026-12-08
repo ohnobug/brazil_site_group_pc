@@ -4,6 +4,8 @@ const root=path.resolve(__dirname,'..'),folder=path.join(root,'reports/ph-bd-por
 const source=JSON.parse(fs.readFileSync('E:/brazil_site_group/.codex-tmp/ph-bd-source-content-20261208.json','utf8'));
 const cf='E:/brazil_site_group/.codex-tmp/ph-bd-translation-cache-20261208.json';const cache=fs.existsSync(cf)?JSON.parse(fs.readFileSync(cf,'utf8')):{};
 const overrides=require('./ph-bd-localization-overrides.json');
+const gameNames=require('./ph-bd-game-names.json');
+const verifiedGames=require('./ph-bd-verified-games.json');
 Object.assign(cache,overrides.byKey);
 const hasTranslation=key=>Object.hasOwn(cache,key);
 const preview=process.argv.includes('--preview'),missing=source.segments.filter(s=>!hasTranslation(s.key));
@@ -28,6 +30,16 @@ function localHome(site,entries){
  if(site.country==='PH')return '<h2>'+esc(site.name)+' for readers in the Philippines</h2><p>Read game introductions and practical information in Philippine English. This collection brings together '+entries.length+' information pages, including '+games.length+' game profiles, with individual pages for the subjects covered in the reference collection.</p><h2>Explore the game features</h2><p>Start with a game profile to learn about the features, rules and studio information described in the reference material. A listing describes a subject; it does not establish that the game is available to every reader in the Philippines.</p><ul>'+gameLinks+'</ul><h2>Read practical guides</h2><p>The guide library explains topics such as account security, mobile browsing and how to read a provider’s terms. Use it to understand the questions to ask before relying on a feature or offer.</p><ul>'+guideLinks+'</ul><h2>Understand this website’s role</h2><p>'+esc(site.name)+' is an independent information website. It does not operate player accounts, accept deposits or wagers, provide an app or process withdrawals. Verify current availability, requirements and conditions directly with the relevant provider. Set limits and take breaks when engaging with games of chance.</p>';
  return '<h2>বাংলাদেশের পাঠকদের জন্য '+esc(site.name)+'</h2><p>সহজ বাংলায় গেম পরিচিতি ও ব্যবহারিক তথ্য পড়ুন। এই সংগ্রহে '+entries.length+'টি তথ্যপাতা ও '+games.length+'টি গেম পরিচিতি রয়েছে। সূত্রের সংগ্রহে থাকা বিষয়গুলো আলাদা পৃষ্ঠায় সাজানো হয়েছে।</p><h2>গেমের বৈশিষ্ট্য জানুন</h2><p>গেম পরিচিতি থেকে সূত্রে বর্ণিত বৈশিষ্ট্য, নিয়ম ও নির্মাতার তথ্য সম্পর্কে জানুন। কোনো গেম তালিকায় থাকলেই সেটি বাংলাদেশের প্রত্যেক পাঠকের জন্য পাওয়া যায়—এমন নিশ্চয়তা দেওয়া হয় না।</p><ul>'+gameLinks+'</ul><h2>ব্যবহারিক নির্দেশিকা পড়ুন</h2><p>অ্যাকাউন্ট নিরাপত্তা, মোবাইলে তথ্য পড়া ও প্রদানকারীর শর্ত বোঝার মতো বিষয় নির্দেশিকায় ব্যাখ্যা করা হয়। কোনো বৈশিষ্ট্য বা অফারের ওপর নির্ভর করার আগে কোন প্রশ্নগুলো যাচাই করা দরকার, তা বুঝতে এই তথ্য ব্যবহার করুন।</p><ul>'+guideLinks+'</ul><h2>ওয়েবসাইটের ভূমিকা বুঝুন</h2><p>'+esc(site.name)+' একটি স্বতন্ত্র তথ্যভিত্তিক ওয়েবসাইট। এখানে প্লেয়ার অ্যাকাউন্ট, টাকা জমা, বাজি ধরা, অ্যাপ সরবরাহ বা টাকা তোলার সেবা নেই। বর্তমান প্রাপ্যতা, যোগ্যতা ও শর্ত সংশ্লিষ্ট প্রদানকারীর কাছে যাচাই করুন। সুযোগনির্ভর গেমের ক্ষেত্রে সীমা রাখুন এবং বিরতি নিন।</p>';
 }
+function verifiedGameBody(site,e,entries,facts){
+ const en=site.country==='PH',related=entries.filter(r=>r.kind==='game'&&r.id!==e.id).slice(0,4);
+ const paragraphs=facts[en?'en':'bn'].map(t=>'<p>'+esc(t)+'</p>').join('');
+ return '<h2>'+esc(en?'A closer look at '+e.gameName:e.gameName+' সম্পর্কে জানুন')+'</h2>'+paragraphs+
+  '<figure><img src="'+esc(e.cover)+'" alt="'+esc(e.gameName)+'" loading="lazy"><figcaption>'+esc(e.gameName+' · '+facts.provider)+'</figcaption></figure>'+
+  '<h2>'+esc(en?'How to read the features':'বৈশিষ্ট্য বোঝার উপায়')+'</h2><p>'+esc(en?'Open the rules for the exact game edition before interpreting a symbol, bonus or multiplier. The base game and a free-spin feature may use different rules. A feature description explains an outcome mechanism; it cannot predict the result of an individual spin.':'প্রতীক, বোনাস বা গুণক বোঝার আগে নির্দিষ্ট সংস্করণের নিয়ম পড়ুন। মূল গেম ও ফ্রি স্পিনের নিয়ম আলাদা হতে পারে। বৈশিষ্ট্যের বিবরণ ফলাফলের প্রক্রিয়া বোঝায়; কোনো নির্দিষ্ট স্পিনের ফল অনুমান করে না।')+'</p>'+
+  '<h2>'+esc(en?'Details to compare':'তুলনার সময় যা দেখবেন')+'</h2><ul><li>'+esc(en?'Check the full title and studio; similarly named editions can have different rules.':'সম্পূর্ণ নাম ও নির্মাতা দেখুন; কাছাকাছি নামের সংস্করণের নিয়ম ভিন্ন হতে পারে।')+'</li><li>'+esc(en?'Read how Wilds, Scatters and feature triggers are defined in the game rules.':'Wild, Scatter ও বৈশিষ্ট্য চালুর শর্ত গেমের নিয়মে কীভাবে সংজ্ঞায়িত হয়েছে পড়ুন।')+'</li><li>'+esc(en?'If RTP is displayed, identify the active version. RTP is a long-term theoretical figure, not a promised session return.':'RTP দেখানো হলে সক্রিয় সংস্করণ শনাক্ত করুন। RTP দীর্ঘমেয়াদি তাত্ত্বিক মান; কোনো সেশনের নিশ্চিত ফেরত নয়।')+'</li></ul>'+
+  '<h2>'+esc(en?'Studio reference':'নির্মাতার সূত্র')+'</h2><p><a href="'+esc(facts.url)+'" rel="noopener noreferrer">'+esc(en?facts.provider+' · game information':facts.provider+' · গেমের তথ্য')+'</a></p>'+
+  '<h2>'+esc(en?'Continue exploring':'আরও জানুন')+'</h2><ul>'+related.map(r=>'<li><a href="'+esc(r.path)+'">'+esc(r.gameName)+'</a></li>').join('')+'</ul>';
+}
 const records=[],categories=[],profiles={},ledger=[];
 const now=new Date().toISOString();
 for(const site of source.sites){
@@ -37,15 +49,16 @@ for(const site of source.sites){
  const debrand=text=>sourceAliases.reduce((value,name)=>value.replace(new RegExp('\\b'+name+'\\b','gi'),providerLabel),text);
  const localize=value=>(typeof value==='object'?(value.key?(hasTranslation(value.key)?cache[value.key]:lookup.get(value.key)):value.literal):value).replaceAll('[[REF_NAME]]',providerLabel).replaceAll('[[REF_DOMAIN]]',site.domain);
  const entries=rows.map(r=>{
+  const gameSlug=r.sourcePath.replace(/\/(?:index\.html)?$/,'').split('/').pop().replace(/\.html$/,'');
+  const gameName=gameNames[gameSlug]||gameSlug.split('-').map(s=>['of','the','and'].includes(s)?s:s.charAt(0).toUpperCase()+s.slice(1)).join(' ');
   const policy=r.kind==='policy'?localPolicy(site,r.sourcePath):null;
-  const title=r.kind==='home'?site.name+(site.country==='PH'?' · Game guides for the Philippines':' · বাংলাদেশের পাঠকদের গেম নির্দেশিকা'):policy?.title||debrand(localize(r.title));
-  const description=r.kind==='home'?(site.country==='PH'?'Game introductions and practical guides written in Philippine English for readers in the Philippines.':'বাংলাদেশের পাঠকদের জন্য বাংলায় গেম পরিচিতি ও ব্যবহারিক নির্দেশিকা।'):policy?.summary||debrand(localize(r.description));
+  const title=r.kind==='home'?site.name+(site.country==='PH'?' · Game guides for the Philippines':' · বাংলাদেশের পাঠকদের গেম নির্দেশিকা'):r.kind==='game'?gameName+(site.country==='PH'?' · Features and game guide':' · গেমের বৈশিষ্ট্য ও নির্দেশিকা'):policy?.title||debrand(localize(r.title));
+  const description=r.kind==='home'?(site.country==='PH'?'Game introductions and practical guides written in Philippine English for readers in the Philippines.':'বাংলাদেশের পাঠকদের জন্য বাংলায় গেম পরিচিতি ও ব্যবহারিক নির্দেশিকা।'):r.kind==='game'?(site.country==='PH'?'Explore '+gameName+': game features, edition differences and the rules to check. An information guide for readers in the Philippines.':gameName+'-এর বৈশিষ্ট্য, সংস্করণের পার্থক্য ও যাচাই করার নিয়ম। বাংলাদেশের পাঠকদের জন্য তথ্যভিত্তিক নির্দেশিকা।'):policy?.summary||debrand(localize(r.description));
   const id=r.kind==='home'?'region_home_'+site.key:'region_art_'+site.key+'_'+sha(r.sourcePath).slice(0,14);
   const sourceSlug=r.sourcePath.replace(/\.html$/,'').split('/').filter(Boolean).pop()||'home';
-  let ownedPath=r.kind==='home'?'/':'/'+prefixes[r.kind]+'/'+slug(site.country==='PH'?title.replace(new RegExp(site.name,'gi'),''):englishPaths[sourceSlug]||sourceSlug);
+  let ownedPath=r.kind==='home'?'/':'/'+prefixes[r.kind]+'/'+slug(r.kind==='game'?gameName:site.country==='PH'?title.replace(new RegExp(site.name,'gi'),''):englishPaths[sourceSlug]||sourceSlug);
   if(paths.has(ownedPath))ownedPath+='-'+sha(r.sourcePath).slice(0,6);paths.add(ownedPath);
-  const gameName=r.sourcePath.replace(/\/(?:index\.html)?$/,'').split('/').pop().replace(/\.html$/,'').split('-').map(s=>['of','the','and'].includes(s)?s:s.charAt(0).toUpperCase()+s.slice(1)).join(' ');
-  return {...r,id,path:ownedPath,title,description,slug:r.kind==='home'?'home':slug(ownedPath.replace(/^\/[^/]+\//,'')),gameName:r.kind==='game'?gameName:'',category:r.kind==='home'?'guide':r.kind};
+  return {...r,id,path:ownedPath,title,description,slug:r.kind==='home'?'home':slug(ownedPath.replace(/^\/[^/]+\//,'')),gameName:r.kind==='game'?gameName:'',gameSlug,provider:verifiedGames[gameSlug]?.provider||r.provider,category:r.kind==='home'?'guide':r.kind};
  });
  const bySource=new Map(entries.map(e=>[e.sourcePath,e.path]));
  const resolve=src=>bySource.get(src)||bySource.get(src.replace(/\/index\.html$/,'/'))||bySource.get(src.endsWith('/')?src:src+'/')||bySource.get(src.endsWith('.html')?src:src+'.html');
@@ -53,6 +66,11 @@ for(const site of source.sites){
  for(const e of entries){
   let body=e.bodyTemplate.replace(/@@T_([a-f0-9]{24})@@/g,(_m,key)=>esc(localize({key}))).replace(/@@LINK_([a-zA-Z0-9_-]+)@@/g,(_m,encoded)=>{const original=Buffer.from(encoded,'base64url').toString();return resolve(original)||'@@UNMAPPED@@';});
   const $=load(body,null,false);
+  // Source review scores lack a documented methodology; omit their ranking blocks.
+  if(e.kind==='game'){
+   $('[id]').filter((i,n)=>/src-(?:nota|ranking|avaliacao)/i.test($(n).attr('id'))).remove();
+   $('a[href*="#src-nota"],a[href*="#src-ranking"],a[href*="#src-avaliacao"]').closest('li').remove();
+  }
   $('img').each((i,n)=>{const image=sourceImageIndex.get($(n).attr('src')),file=image?path.basename(image.sourceFile).toLowerCase():'';if(/logo|favicon/.test(file)||file.replace(/\.[^.]+$/,'')===e.sourceBrand.toLowerCase())$(n).remove();});
   $('a[href*="@@UNMAPPED@@"]').each((i,n)=>$(n).replaceWith($(n).contents()));
   $('a[href*="#"]').each((i,n)=>{const href=$(n).attr('href'),[owned,fragment]=href.split('#'),target=entries.find(r=>r.path===owned);if(!target||target.kind==='policy'||!target.bodyTemplate.includes('id="'+fragment+'"'))$(n).attr('href',owned||e.path);});
@@ -63,12 +81,12 @@ for(const site of source.sites){
   const sourceBrand=e.sourceBrand.replace(/(?:bet)+$/i,'');
   const sourceNames=[e.sourceBrand,...(sourceBrand.length>=3?[sourceBrand]:[])].sort((a,b)=>b.length-a.length);
   $('*').contents().filter((i,n)=>n.type==='text').each((i,n)=>{for(const name of sourceNames){const re=new RegExp('\\b'+name.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'\\b','gi');n.data=n.data.replace(re,providerLabel);}});
-  body=e.kind==='policy'?localPolicy(site,e.sourcePath).body:e.kind==='home'?localHome(site,entries):$.html();
+  body=e.kind==='policy'?localPolicy(site,e.sourcePath).body:e.kind==='home'?localHome(site,entries):e.kind==='game'&&verifiedGames[e.gameSlug]?verifiedGameBody(site,e,entries,verifiedGames[e.gameSlug]):$.html();
   if(!body.replace(/<[^>]+>/g,'').trim())body='<p>'+esc(e.title)+'</p>'+body;
   if(/@@T_|@@LINK_|\[\[REF_|\[\[NUM_/.test(body))throw Error('Unresolved body token '+e.id);
   const categoryId='region_cat_'+site.key+'_'+e.category;
   records.push({id:e.id,siteId:site.id,title:e.title.slice(0,200),slug:e.slug,categoryId,summary:e.description.slice(0,990),body,language:site.language,status:'ready',sourceUrl:e.sourceUrl,updatedAt:now});
-  ledger.push({siteId:site.id,domain:site.domain,articleId:e.id,path:e.path,sourceUrl:e.sourceUrl,sourceFile:e.sourceFile,sourceSha256:e.sourceSha256,adaptation:e.kind==='policy'?'regional-site-policy':e.kind==='home'?'original-regional-home':'regional-editorial',sourceWords:e.sourceWords,sourceParagraphs:e.sourceParagraphs,translationKeys:e.translationKeys,translatedSegments:e.translationKeys.filter(hasTranslation).length,totalSegments:e.translationKeys.length,bodySha256:sha(body),image:e.cover});
+  ledger.push({siteId:site.id,domain:site.domain,articleId:e.id,path:e.path,sourceUrl:e.sourceUrl,sourceFile:e.sourceFile,sourceSha256:e.sourceSha256,adaptation:e.kind==='policy'?'regional-site-policy':e.kind==='home'?'original-regional-home':verifiedGames[e.gameSlug]?'verified-game-rewrite':'regional-editorial',officialReference:verifiedGames[e.gameSlug]?.url,sourceWords:e.sourceWords,sourceParagraphs:e.sourceParagraphs,translationKeys:e.translationKeys,translatedSegments:e.translationKeys.filter(hasTranslation).length,totalSegments:e.translationKeys.length,bodySha256:sha(body),image:e.cover});
  }
  profiles[site.id]={...site,marker:'region_home_'+site.key,groups:Object.fromEntries(Object.entries(groups).map(([key,[name,groupSlug]])=>[key,{name,slug:groupSlug}])),entries:entries.map(e=>({id:e.id,path:e.path,sourcePath:e.sourcePath,sourceUrl:e.sourceUrl,kind:e.kind,group:e.category,title:e.title,gameName:e.gameName,provider:e.provider,image:e.cover,sourceWords:e.sourceWords,sourceParagraphs:e.sourceParagraphs}))};
 }
