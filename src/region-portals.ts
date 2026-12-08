@@ -30,7 +30,9 @@ export function regionPortalsMiddleware(content:{read(host:string):Promise<Publi
   if(data.site.id!==profile.id)return res.status(503).set('Retry-After','60').send('Content is being prepared');
   const published=new Map(data.articles.map(a=>[a.id,a]));
   if(!published.has(profile.marker))return res.status(503).set('Retry-After','60').set('X-Robots-Tag','noindex').send('Content is being prepared');
+  const knownIds=new Set(profile.entries.map(e=>e.id));
   const entries=profile.entries.filter(e=>published.has(e.id)).map(e=>({...e,...published.get(e.id)!,path:e.path,image:e.image,kind:e.kind,group:e.group,provider:e.provider}));
+  for(const a of data.articles.filter(a=>!knownIds.has(a.id))){const image=a.body.match(/<img\b[^>]*\bsrc=["']([^"']+)["']/i)?.[1]||'';entries.push({...a,path:'/articles/'+encodeURIComponent(a.slug),sourcePath:'/articles/'+encodeURIComponent(a.slug),sourceUrl:a.sourceUrl||'',kind:'guide',group:'guide',gameName:'',provider:'',image,sourceWords:a.body.replace(/<[^>]+>/g,' ').split(/\s+/).length});}
   const articles=entries.filter(e=>e.kind!=='home'),games=articles.filter(e=>e.kind==='game');
   const groups=data.categories.map(c=>({...c,path:'/topics/'+c.slug,count:articles.filter(e=>e.categoryId===c.id).length})).filter(c=>c.count);
   const route=req.path,direct=entries.find(e=>e.path===route);
@@ -67,6 +69,7 @@ export function regionPortalsMiddleware(content:{read(host:string):Promise<Publi
   const darkThemes=[['#bcf36b','#ffb657','#11191f','#edf3e8'],['#86d8da','#ffbd78','#101e27','#e5f1f4'],['#f2c36b','#bdc6f9','#211b23','#f3ece5'],['#b6d6ff','#ffab89','#141e36','#eef3ff'],['#b8e2cf','#e6b6b5','#152726','#e9f4ed']];
   return res.status(status).render('regions/layout',{site:data.site,profile,ui,extra:regionalExtra[profile.country],studios:[...new Set(games.map(e=>e.provider).filter(Boolean))],nocturne,theme:nocturne?darkThemes[profile.palette%darkThemes.length]:themes[profile.palette%themes.length],page,heading,description,metaDescription,title,canonical,noindex,schema,q,selected,entries,articles,games,groups,items:items.slice((number-1)*18,number*18),pages,number,total:items.length,preview,
    related:articles.filter(e=>e.id!==selected?.id&&e.group===selected?.group).slice(0,4),
+   ads:(placement:string)=>(data.ads||[]).filter(a=>a.placement===placement).sort((a,b)=>a.sortOrder-b.sortOrder),
    pageHref:(n:number)=>route+'?'+new URLSearchParams({...q?{q}:{},...n>1?{page:String(n)}:{}}),
    json:(value:unknown)=>JSON.stringify(value).replace(/</g,'\\u003c')});
  };
