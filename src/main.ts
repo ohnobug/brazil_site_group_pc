@@ -20,7 +20,6 @@ import { brazilPortalsMiddleware } from './brazil-portals';
 import { benchmarkSitesMiddleware } from './benchmark-sites';
 import { indonesiaCompatibilityMiddleware } from './indonesia-compatibility';
 import { indonesiaPortalsMiddleware } from './indonesia-portals';
-import { regionPortalsMiddleware } from './region-portals';
 import { regionCompatibilityMiddleware } from './region-compatibility';
 
 export async function createApp() {
@@ -36,7 +35,6 @@ export async function createApp() {
     next();
   });
   app.use(searchPolicy);
-  app.use(regionPortalsMiddleware(app.get(ContentService)));
   app.use(regionCompatibilityMiddleware);
   app.use(indonesiaPortalsMiddleware(app.get(ContentService)));
   app.use(indonesiaCompatibilityMiddleware);
