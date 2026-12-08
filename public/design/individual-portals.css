@@ -27,7 +27,7 @@
 .tone-goldpaper{--bg:#f5edcf;--surface:#fff9e7;--surface2:#e9daa5;--text:#39351e;--muted:#5e5631;--line:#c3b679;--accent:#6a5313;--on-accent:#fff}
 .tone-moss{--bg:#163524;--surface:#204932;--surface2:#305c3d;--text:#faf6df;--muted:#c4d3b2;--line:#5c7752;--accent:#e1d68b;--on-accent:#25351a;color-scheme:dark}
 .tone-rose{--bg:#f6e6e7;--surface:#fff8f5;--surface2:#e9c7cb;--text:#44282f;--muted:#6a4550;--line:#c79fa9;--accent:#90324f;--on-accent:#fff}
-.tone-rainbow{--bg:#f9f9f0;--surface:#fff;--surface2:#e6ead4;--text:#21373c;--muted:#536d70;--line:#b6c6bd;--accent:#2d6674;--on-accent:#fff}
+.tone-rainbow{--bg:#f9f9f0;--surface:#fff;--surface2:#e6ead4;--text:#21373c;--muted:#435c60;--line:#b6c6bd;--accent:#2d6674;--on-accent:#fff}
 .tone-sunflower{--bg:#f8edce;--surface:#fffbef;--surface2:#ecd998;--text:#3b3322;--muted:#615436;--line:#c6b576;--accent:#7b491b;--on-accent:#fff}
 .tone-terminal{--bg:#f0f1eb;--surface:#fffef7;--surface2:#dfe3d5;--text:#253831;--muted:#54695e;--line:#afc0b1;--accent:#2d614d;--on-accent:#fff}
 .visual-site .i-header,.visual-site .fs-header{background:var(--bg);color:var(--text);border-color:var(--line);gap:28px;padding:18px 32px;min-height:80px;max-width:1600px;margin:auto}
