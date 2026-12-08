@@ -7,7 +7,7 @@ const content=JSON.parse(fs.readFileSync(folder+'/content-audit.json','utf8'));
 const ledger=JSON.parse(fs.readFileSync(folder+'/provenance.json','utf8'));
 const issues=[],results=[];
 if(!content.translationComplete)issues.push({type:'translation-incomplete',missing:content.totalSegments-content.translatedSegments});
-const foreign=/\b(?:PIX|CPF|CNPJ|ANPD|LGPD|Brasil|Brazilian|Brazil|brasileir[oa]s?)\b|R\$\s*\d|\+55\s*\(?\d{2}|\b\d{2}\.\d{3}\.\d{3}\/\d{4}-\d{2}\b/i;
+const foreign=/\b(?:PIX|CPF|CNPJ|ANPD|LGPD|Brasil|Brazilian|Brazil|brasileir[oa]s?)\b|ব্রাজিল|পিক্স(?!েল)|সিপিএফ|সিএনপিজে|R\$\s*\d|\+55\s*\(?\d{2}|\b\d{2}\.\d{3}\.\d{3}\/\d{4}-\d{2}\b/i;
 const portuguese=/\b(?:cadastro|saque|depósito|usuário|jogando|português|privacidade)\b/i;
 for(const p of profiles){
  const site=seed.sites.find(s=>s.id===p.id),articles=seed.articles.filter(a=>a.siteId===p.id);
@@ -15,7 +15,7 @@ for(const p of profiles){
  let words=0;
  for(const e of p.entries){
   const a=articles.find(a=>a.id===e.id);if(!a){issues.push({domain:p.domain,type:'article-missing',id:e.id});continue;}
-  const $=load(a.body,null,false),text=$.text(),visible=a.title+' '+a.summary+' '+text;words+=text.split(/\s+/).length;
+  const $=load(a.body,null,false),text=$.text(),visible=a.title+' '+a.summary+' '+text+' '+$('img').map((i,n)=>$(n).attr('alt')||'').get().join(' ');words+=text.split(/\s+/).length;
   if(a.language!==p.language)issues.push({id:a.id,type:'language-tag'});
   if(/@@T_|@@LINK_|\[\[REF_|\[\[NUM_/.test(visible))issues.push({id:a.id,type:'unresolved-token'});
   if(foreign.test(visible))issues.push({id:a.id,type:'foreign-market-copy',sample:visible.match(foreign)?.[0]});
