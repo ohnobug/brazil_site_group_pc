@@ -6,6 +6,7 @@ const cf='E:/brazil_site_group/.codex-tmp/ph-bd-translation-cache-20261208.json'
 const overrides=require('./ph-bd-localization-overrides.json');
 const gameNames=require('./ph-bd-game-names.json');
 const verifiedGames=require('./ph-bd-verified-games.json');
+const pageLabels=require('./ph-bd-page-labels.json');
 Object.assign(cache,overrides.byKey);
 const hasTranslation=key=>Object.hasOwn(cache,key);
 const preview=process.argv.includes('--preview'),missing=source.segments.filter(s=>!hasTranslation(s.key));
@@ -47,13 +48,19 @@ for(const site of source.sites){
  const providerLabel=site.country==='PH'?'the referenced provider':'সংশ্লিষ্ট প্রদানকারী';
  const sourceAliases=[site.reference.split('.')[0],site.reference.split('.')[0].replace(/(?:bet)+$/i,'')].filter(v=>v.length>=3).sort((a,b)=>b.length-a.length);
  const debrand=text=>sourceAliases.reduce((value,name)=>value.replace(new RegExp('\\b'+name+'\\b','gi'),providerLabel),text);
- const localize=value=>(typeof value==='object'?(value.key?(hasTranslation(value.key)?cache[value.key]:lookup.get(value.key)):value.literal):value).replaceAll('[[REF_NAME]]',providerLabel).replaceAll('[[REF_DOMAIN]]',site.domain);
+ const localize=value=>{
+  const original=typeof value==='object'?(value.key?lookup.get(value.key):value.literal):value;
+  // Archived cash values are not advertised as the target market's current limits.
+  if(/^R\$\s*[\d.,]+$/.test(original||''))return site.country==='PH'?'See provider terms':'প্রদানকারীর শর্ত দেখুন';
+  return (typeof value==='object'?(value.key?(hasTranslation(value.key)?cache[value.key]:lookup.get(value.key)):value.literal):value).replaceAll('[[REF_NAME]]',providerLabel).replaceAll('[[REF_DOMAIN]]',site.domain);
+ };
  const entries=rows.map(r=>{
   const gameSlug=r.sourcePath.replace(/\/(?:index\.html)?$/,'').split('/').pop().replace(/\.html$/,'');
   const gameName=gameNames[gameSlug]||gameSlug.split('-').map(s=>['of','the','and'].includes(s)?s:s.charAt(0).toUpperCase()+s.slice(1)).join(' ');
   const policy=r.kind==='policy'?localPolicy(site,r.sourcePath):null;
-  const title=r.kind==='home'?site.name+(site.country==='PH'?' · Game guides for the Philippines':' · বাংলাদেশের পাঠকদের গেম নির্দেশিকা'):r.kind==='game'?gameName+(site.country==='PH'?' · Features and game guide':' · গেমের বৈশিষ্ট্য ও নির্দেশিকা'):policy?.title||debrand(localize(r.title));
-  const description=r.kind==='home'?(site.country==='PH'?'Game introductions and practical guides written in Philippine English for readers in the Philippines.':'বাংলাদেশের পাঠকদের জন্য বাংলায় গেম পরিচিতি ও ব্যবহারিক নির্দেশিকা।'):r.kind==='game'?(site.country==='PH'?'Explore '+gameName+': game features, edition differences and the rules to check. An information guide for readers in the Philippines.':gameName+'-এর বৈশিষ্ট্য, সংস্করণের পার্থক্য ও যাচাই করার নিয়ম। বাংলাদেশের পাঠকদের জন্য তথ্যভিত্তিক নির্দেশিকা।'):policy?.summary||debrand(localize(r.description));
+  const ownedLabel=pageLabels[gameSlug]?.[site.country==='PH'?0:1];
+  const title=r.kind==='home'?site.name+(site.country==='PH'?' · Game guides for the Philippines':' · বাংলাদেশের পাঠকদের গেম নির্দেশিকা'):r.kind==='game'?gameName+(site.country==='PH'?' · Features and game guide':' · গেমের বৈশিষ্ট্য ও নির্দেশিকা'):policy?.title||(ownedLabel?ownedLabel+' · '+site.name:debrand(localize(r.title)));
+  const description=r.kind==='home'?(site.country==='PH'?'Game introductions and practical guides written in Philippine English for readers in the Philippines.':'বাংলাদেশের পাঠকদের জন্য বাংলায় গেম পরিচিতি ও ব্যবহারিক নির্দেশিকা।'):r.kind==='game'?(site.country==='PH'?'Explore '+gameName+': game features, edition differences and the rules to check. An information guide for readers in the Philippines.':gameName+'-এর বৈশিষ্ট্য, সংস্করণের পার্থক্য ও যাচাই করার নিয়ম। বাংলাদেশের পাঠকদের জন্য তথ্যভিত্তিক নির্দেশিকা।'):policy?.summary||(ownedLabel?(site.country==='PH'?ownedLabel+'. Practical information for readers in the Philippines. Check current details directly with the relevant provider.':ownedLabel+'। বাংলাদেশের পাঠকদের জন্য ব্যবহারিক তথ্য। বর্তমান বিবরণ সংশ্লিষ্ট প্রদানকারীর কাছে যাচাই করুন।'):debrand(localize(r.description)));
   const id=r.kind==='home'?'region_home_'+site.key:'region_art_'+site.key+'_'+sha(r.sourcePath).slice(0,14);
   const sourceSlug=r.sourcePath.replace(/\.html$/,'').split('/').filter(Boolean).pop()||'home';
   let ownedPath=r.kind==='home'?'/':'/'+prefixes[r.kind]+'/'+slug(r.kind==='game'?gameName:site.country==='PH'?title.replace(new RegExp(site.name,'gi'),''):englishPaths[sourceSlug]||sourceSlug);
