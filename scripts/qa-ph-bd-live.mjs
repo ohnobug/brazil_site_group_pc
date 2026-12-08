@@ -6,7 +6,8 @@ const profiles=Object.values(JSON.parse(fs.readFileSync('src/generated/region-po
 const folder=path.resolve('reports/ph-bd-portals-2026-12-08/live-screenshots');fs.mkdirSync(folder,{recursive:true});
 const cache=process.env.LOCALAPPDATA+'/ms-playwright',executablePath=fs.readdirSync(cache).filter(s=>/^chromium-\d+$/.test(s)).sort((a,b)=>+b.split('-')[1]-a.split('-')[1]).map(s=>cache+'/'+s+'/chrome-win64/chrome.exe').find(fs.existsSync);
 const browser=await chromium.launch({headless:true,executablePath,proxy:{server:'http://127.0.0.1:7891'}}),results=[];
-const jobs=profiles.flatMap(site=>[1440,390].map(width=>({site,width})));let next=0;
+if(process.argv.includes('--resume')){const prior=JSON.parse(fs.readFileSync(path.join(folder,'qa.json'),'utf8'));results.push(...prior.results.filter(r=>r.passed));}
+const jobs=profiles.flatMap(site=>[1440,390].map(width=>({site,width}))).filter(({site,width})=>!results.some(r=>r.domain===site.domain&&r.width===width));let next=0;
 try{
  await Promise.all(Array.from({length:3},async()=>{for(;;){const job=jobs[next++];if(!job)return;const {site,width}=job;
   const context=await browser.newContext({viewport:{width,height:1000},extraHTTPHeaders:{DNT:'1'},serviceWorkers:'block'}),page=await context.newPage(),errors=[];
