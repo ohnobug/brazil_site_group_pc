@@ -1,5 +1,7 @@
 # Brazil Site Group PC
 
+后续站群改版的设计学习记录见 [DouPHP 整站设计学习手册](reports/douphp-design-study-2026-12-08/DESIGN-LEARNING.md)。它记录 24 套模板的整页、栏目、详情和手机观察，并关联全部 154 个公开预览的递归归档。逐站设计应同时区分导航、主视觉、章节、列表、详情与手机布局，完整保留源内容和图片；不能把不同编号或配色作为布局不同的证明。TelaMundo 按用户要求保持原样。
+
 巴西葡语双站：`jogopixelbr.com.br`（JogoPixel BR，参考 SlotCatalog 的游戏目录，31 项）与 `telaflixbrasil.com.br`（TelaFlix Brasil，参考 Behance 的创意作品画廊，33 项）。两站有 SSR 搜索/分类/分页/详情、浏览器本地收藏、后台文章/广告/独立 Umami 与独立 SEO。游戏二级页展示采集的结构与资源标签；作品二级页展示各自的视觉解读、署名和原作图片（新增 31 张详情图）。中间件为 `src/brazil-portals.ts`，采集快照为 `src/generated/portal-*.json`；模板和资源分别放在域名同名目录；共享部分在 `views/portal-shared` 与 `public/portals`。初版和扩充验证分别见 `reports/brazil-portals-2026-12-03`、`reports/brazil-portals-expansion-2026-12-03`。
 
 NestJS 11 + Express + EJS 服务端渲染的站群前台。页面直接返回完整 HTML，没有 Vue/React/SPA 或客户端 hydration。所有站点共用一个容器，通过网关保留的 `Host` 读取对应站点；未知或停用站点返回 404。

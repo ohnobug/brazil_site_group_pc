@@ -1,0 +1,60 @@
+const fs = require('node:fs');
+const {createRequire} = require('node:module');
+const requireTools = createRequire('E:/brazil_site_group/competitor-mirrors/tools/package.json');
+const {chromium} = requireTools('playwright');
+const {load} = requireTools('cheerio');
+const path = require('node:path');
+const study = 'E:/brazil_site_group/reports/douphp-design-study-2026-12-08';
+const archive = 'E:/brazil_site_group/design-reference-mirrors/DouPHP/2026-12-08';
+const exeRoot = process.env.LOCALAPPDATA + '/ms-playwright';
+const version = fs.readdirSync(exeRoot).filter(s => /^chromium-\d+$/.test(s)).sort((a,b)=>Number(b.split('-')[1])-Number(a.split('-')[1]))[0];
+const exe = exeRoot + '/' + version + '/chrome-win64/chrome.exe';
+const url = p => 'file:///' + p.replace(/\\/g,'/');
+(async () => {
+  const result = {checkedAt:new Date().toISOString(), study, archive, checks:[]};
+  const $ = load(fs.readFileSync(study + '/index.html','utf8'));
+  const missing = $('img').toArray().map(el => $(el).attr('src')).filter(src => !fs.existsSync(path.resolve(study,src)));
+  if (missing.length) throw Error('Missing notebook images: ' + missing.join(', '));
+  result.checks.push({name:'notebook images exist',count:$('img').length,missing:0});
+  const browser = await chromium.launch({headless:true,executablePath:exe});
+  try {
+    const page = await browser.newPage({viewport:{width:1440,height:1000}});
+    await page.goto(url(study + '/index.html'));
+    if (await page.locator('[data-case]').count() !== 24) throw Error('Incorrect case count');
+    await page.screenshot({path:study+'/notebook-desktop.png'});
+    await page.locator('#m148').scrollIntoViewIfNeeded();
+    await page.locator('#m148 [data-label="手机首屏"]').click();
+    if (!await page.locator('#m148 .case-visual img').getAttribute('src').then(s=>s.includes('390'))) throw Error('Screenshot tab failed');
+    await page.screenshot({path:study+'/notebook-case.png'});
+    await page.locator('.search').fill('m148');
+    const filtered = await page.locator('#catalog-table tbody tr:visible').count();
+    if (filtered !== 1) throw Error('Catalogue filtering failed: '+filtered);
+    result.checks.push({name:'24 cases, screenshot switching and catalogue filter',passed:true});
+    await page.setViewportSize({width:390,height:844});
+    await page.goto(url(study + '/index.html'));
+    const overflow = await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth);
+    if (overflow) throw Error('Notebook mobile overflow');
+    await page.screenshot({path:study+'/notebook-mobile.png'});
+    result.checks.push({name:'notebook mobile overflow',overflow:false});
+    await page.setViewportSize({width:1440,height:1000});
+    await page.goto(url(archive + '/index.html'));
+    const entries = await page.locator('#archive tbody tr').count();
+    if (entries !== 154) throw Error('Archive entry count: '+entries);
+    await page.locator('.search').fill('m150');
+    if (await page.locator('#archive tbody tr:visible').count() !== 1) throw Error('Archive filter failed');
+    result.checks.push({name:'154 archive entries and filter',passed:true});
+    const registry = JSON.parse(fs.readFileSync(archive+'/archive-index.json','utf8'));
+    const samples = registry.templates.filter(s=>s.localHome&&s.status==='complete').slice(0,3);
+    for (const sample of samples) {
+      await page.goto(url(archive + '/' + sample.localHome));
+      await page.waitForTimeout(300);
+      await page.screenshot({path:study + '/offline-' + sample.id + '.png'});
+      const data = await page.evaluate(()=>({title:document.title,text:document.body.innerText.length,images:document.images.length,broken:[...document.images].filter(i=>i.currentSrc && !i.complete || i.complete&&i.currentSrc&&!i.naturalWidth).length,scripts:[...document.scripts].filter(s=>!/(?:application|ld)\/json/.test(s.type)).length}));
+      if (data.scripts) throw Error('Executable scripts in static copy');
+      result.checks.push({name:'offline '+sample.id,...data});
+    }
+  } finally {await browser.close();}
+  fs.writeFileSync(study+'/reference-validation.json',JSON.stringify(result,null,2));
+  fs.copyFileSync(study+'/reference-validation.json','reports/douphp-design-study-2026-12-08/reference-validation.json');
+  console.log(JSON.stringify(result));
+})().catch(e=>{console.error(e);process.exitCode=1});
