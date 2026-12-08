@@ -16,6 +16,9 @@ body[data-portal="jogopixelbr.com.br"] .card-button,body[data-portal="jogopixelb
 .mapa-site .mapa-news-grid :is(.s1-m-1,.mapa-news-board) .news-link-ul li>a{font-size:16px;line-height:1.6;max-height:3.2em}
 .mapa-site .mapa-news-grid :is(.s1-m-1,.mapa-news-board) .news-link-ul li{min-height:42px;padding-block:7px}
 .mapa-site .mapa-news-grid .s1-l5-ul li>a{font-size:14px;min-height:44px;display:inline-flex;align-items:center}
+.mapa-site .s1-4-ul{width:100%;max-width:100%;position:relative;overflow:hidden}
+.mapa-site .s1-4-li,.mapa-site .s1-l4-img{width:100%;max-width:100%}
+.mapa-site .s1-l4-img img{width:100%;height:121px;object-fit:cover}
 .literary .book-list-item .s-desc{font-size:14px;line-height:1.65;color:#5d6670}
 .literary .category-list-item{font-size:14px;line-height:1.6}
 .literary .rank-list-box .s-heat{font-size:13px;color:#5c6670}
