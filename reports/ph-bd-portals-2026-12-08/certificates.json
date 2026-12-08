@@ -1,0 +1,546 @@
+{
+  "checkedAt": "2026-12-08T07:38:51.745364+00:00",
+  "results": [
+    {
+      "domain": "sinagslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/sinagslots.com/fullchain.pem",
+      "san": [
+        "sinagslots.com",
+        "www.sinagslots.com"
+      ]
+    },
+    {
+      "domain": "perlasslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/perlasslots.com/fullchain.pem",
+      "san": [
+        "perlasslots.com",
+        "www.perlasslots.com"
+      ]
+    },
+    {
+      "domain": "gintoslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/gintoslots.com/fullchain.pem",
+      "san": [
+        "gintoslots.com",
+        "www.gintoslots.com"
+      ]
+    },
+    {
+      "domain": "talaslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/talaslots.com/fullchain.pem",
+      "san": [
+        "talaslots.com",
+        "www.talaslots.com"
+      ]
+    },
+    {
+      "domain": "alonslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/alonslots.com/fullchain.pem",
+      "san": [
+        "alonslots.com",
+        "www.alonslots.com"
+      ]
+    },
+    {
+      "domain": "ligayaslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/ligayaslots.com/fullchain.pem",
+      "san": [
+        "ligayaslots.com",
+        "www.ligayaslots.com"
+      ]
+    },
+    {
+      "domain": "kislapslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/kislapslots.com/fullchain.pem",
+      "san": [
+        "kislapslots.com",
+        "www.kislapslots.com"
+      ]
+    },
+    {
+      "domain": "saganaslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/saganaslots.com/fullchain.pem",
+      "san": [
+        "saganaslots.com",
+        "www.saganaslots.com"
+      ]
+    },
+    {
+      "domain": "bituinslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/bituinslots.com/fullchain.pem",
+      "san": [
+        "bituinslots.com",
+        "www.bituinslots.com"
+      ]
+    },
+    {
+      "domain": "mutyaslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/mutyaslots.com/fullchain.pem",
+      "san": [
+        "mutyaslots.com",
+        "www.mutyaslots.com"
+      ]
+    },
+    {
+      "domain": "cebuslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/cebuslots.com/fullchain.pem",
+      "san": [
+        "cebuslots.com",
+        "www.cebuslots.com"
+      ]
+    },
+    {
+      "domain": "luzonslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/luzonslots.com/fullchain.pem",
+      "san": [
+        "luzonslots.com",
+        "www.luzonslots.com"
+      ]
+    },
+    {
+      "domain": "davaoslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/davaoslots.com/fullchain.pem",
+      "san": [
+        "davaoslots.com",
+        "www.davaoslots.com"
+      ]
+    },
+    {
+      "domain": "pinasslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/pinasslots.com/fullchain.pem",
+      "san": [
+        "pinasslots.com",
+        "www.pinasslots.com"
+      ]
+    },
+    {
+      "domain": "visayasslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/visayasslots.com/fullchain.pem",
+      "san": [
+        "visayasslots.com",
+        "www.visayasslots.com"
+      ]
+    },
+    {
+      "domain": "mindanaoslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/mindanaoslots.com/fullchain.pem",
+      "san": [
+        "mindanaoslots.com",
+        "www.mindanaoslots.com"
+      ]
+    },
+    {
+      "domain": "mahikaslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/mahikaslots.com/fullchain.pem",
+      "san": [
+        "mahikaslots.com",
+        "www.mahikaslots.com"
+      ]
+    },
+    {
+      "domain": "dilagslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/dilagslots.com/fullchain.pem",
+      "san": [
+        "dilagslots.com",
+        "www.dilagslots.com"
+      ]
+    },
+    {
+      "domain": "hirayaslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/hirayaslots.com/fullchain.pem",
+      "san": [
+        "hirayaslots.com",
+        "www.hirayaslots.com"
+      ]
+    },
+    {
+      "domain": "hiyasslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/hiyasslots.com/fullchain.pem",
+      "san": [
+        "hiyasslots.com",
+        "www.hiyasslots.com"
+      ]
+    },
+    {
+      "domain": "harayabet.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/harayabet.com/fullchain.pem",
+      "san": [
+        "harayabet.com",
+        "www.harayabet.com"
+      ]
+    },
+    {
+      "domain": "hiwagabet.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/hiwagabet.com/fullchain.pem",
+      "san": [
+        "hiwagabet.com",
+        "www.hiwagabet.com"
+      ]
+    },
+    {
+      "domain": "silahisbet.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/silahisbet.com/fullchain.pem",
+      "san": [
+        "silahisbet.com",
+        "www.silahisbet.com"
+      ]
+    },
+    {
+      "domain": "dalisaybet.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/dalisaybet.com/fullchain.pem",
+      "san": [
+        "dalisaybet.com",
+        "www.dalisaybet.com"
+      ]
+    },
+    {
+      "domain": "liwaywaybet.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/liwaywaybet.com/fullchain.pem",
+      "san": [
+        "liwaywaybet.com",
+        "www.liwaywaybet.com"
+      ]
+    },
+    {
+      "domain": "silakbobet.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/silakbobet.com/fullchain.pem",
+      "san": [
+        "silakbobet.com",
+        "www.silakbobet.com"
+      ]
+    },
+    {
+      "domain": "amihanbet.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/amihanbet.com/fullchain.pem",
+      "san": [
+        "amihanbet.com",
+        "www.amihanbet.com"
+      ]
+    },
+    {
+      "domain": "habagatbet.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/habagatbet.com/fullchain.pem",
+      "san": [
+        "habagatbet.com",
+        "www.habagatbet.com"
+      ]
+    },
+    {
+      "domain": "himigbet.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/himigbet.com/fullchain.pem",
+      "san": [
+        "himigbet.com",
+        "www.himigbet.com"
+      ]
+    },
+    {
+      "domain": "hirangbet.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/hirangbet.com/fullchain.pem",
+      "san": [
+        "hirangbet.com",
+        "www.hirangbet.com"
+      ]
+    },
+    {
+      "domain": "padmaslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/padmaslots.com/fullchain.pem",
+      "san": [
+        "padmaslots.com",
+        "www.padmaslots.com"
+      ]
+    },
+    {
+      "domain": "meghnaslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/meghnaslots.com/fullchain.pem",
+      "san": [
+        "meghnaslots.com",
+        "www.meghnaslots.com"
+      ]
+    },
+    {
+      "domain": "jamunaslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/jamunaslots.com/fullchain.pem",
+      "san": [
+        "jamunaslots.com",
+        "www.jamunaslots.com"
+      ]
+    },
+    {
+      "domain": "bongoslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/bongoslots.com/fullchain.pem",
+      "san": [
+        "bongoslots.com",
+        "www.bongoslots.com"
+      ]
+    },
+    {
+      "domain": "dhakaslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/dhakaslots.com/fullchain.pem",
+      "san": [
+        "dhakaslots.com",
+        "www.dhakaslots.com"
+      ]
+    },
+    {
+      "domain": "sylhetslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/sylhetslots.com/fullchain.pem",
+      "san": [
+        "sylhetslots.com",
+        "www.sylhetslots.com"
+      ]
+    },
+    {
+      "domain": "khulnaslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/khulnaslots.com/fullchain.pem",
+      "san": [
+        "khulnaslots.com",
+        "www.khulnaslots.com"
+      ]
+    },
+    {
+      "domain": "akashslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/akashslots.com/fullchain.pem",
+      "san": [
+        "akashslots.com",
+        "www.akashslots.com"
+      ]
+    },
+    {
+      "domain": "nodislots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/nodislots.com/fullchain.pem",
+      "san": [
+        "nodislots.com",
+        "www.nodislots.com"
+      ]
+    },
+    {
+      "domain": "meghslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/meghslots.com/fullchain.pem",
+      "san": [
+        "meghslots.com",
+        "www.meghslots.com"
+      ]
+    },
+    {
+      "domain": "shonaslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/shonaslots.com/fullchain.pem",
+      "san": [
+        "shonaslots.com",
+        "www.shonaslots.com"
+      ]
+    },
+    {
+      "domain": "rangpurslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/rangpurslots.com/fullchain.pem",
+      "san": [
+        "rangpurslots.com",
+        "www.rangpurslots.com"
+      ]
+    },
+    {
+      "domain": "kusumslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/kusumslots.com/fullchain.pem",
+      "san": [
+        "kusumslots.com",
+        "www.kusumslots.com"
+      ]
+    },
+    {
+      "domain": "fagunslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/fagunslots.com/fullchain.pem",
+      "san": [
+        "fagunslots.com",
+        "www.fagunslots.com"
+      ]
+    },
+    {
+      "domain": "notunslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/notunslots.com/fullchain.pem",
+      "san": [
+        "notunslots.com",
+        "www.notunslots.com"
+      ]
+    },
+    {
+      "domain": "sobujslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/sobujslots.com/fullchain.pem",
+      "san": [
+        "sobujslots.com",
+        "www.sobujslots.com"
+      ]
+    },
+    {
+      "domain": "chomokslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/chomokslots.com/fullchain.pem",
+      "san": [
+        "chomokslots.com",
+        "www.chomokslots.com"
+      ]
+    },
+    {
+      "domain": "bijoyslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/bijoyslots.com/fullchain.pem",
+      "san": [
+        "bijoyslots.com",
+        "www.bijoyslots.com"
+      ]
+    },
+    {
+      "domain": "shokalslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/shokalslots.com/fullchain.pem",
+      "san": [
+        "shokalslots.com",
+        "www.shokalslots.com"
+      ]
+    },
+    {
+      "domain": "rupshaslots.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/rupshaslots.com/fullchain.pem",
+      "san": [
+        "rupshaslots.com",
+        "www.rupshaslots.com"
+      ]
+    },
+    {
+      "domain": "jhilikbet.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/jhilikbet.com/fullchain.pem",
+      "san": [
+        "jhilikbet.com",
+        "www.jhilikbet.com"
+      ]
+    },
+    {
+      "domain": "jochhonabet.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/jochhonabet.com/fullchain.pem",
+      "san": [
+        "jochhonabet.com",
+        "www.jochhonabet.com"
+      ]
+    },
+    {
+      "domain": "ronginbet.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/ronginbet.com/fullchain.pem",
+      "san": [
+        "ronginbet.com",
+        "www.ronginbet.com"
+      ]
+    },
+    {
+      "domain": "rupalibet.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/rupalibet.com/fullchain.pem",
+      "san": [
+        "rupalibet.com",
+        "www.rupalibet.com"
+      ]
+    },
+    {
+      "domain": "shonarbet.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/shonarbet.com/fullchain.pem",
+      "san": [
+        "shonarbet.com",
+        "www.shonarbet.com"
+      ]
+    },
+    {
+      "domain": "polashbet.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/polashbet.com/fullchain.pem",
+      "san": [
+        "polashbet.com",
+        "www.polashbet.com"
+      ]
+    },
+    {
+      "domain": "bokulbet.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/bokulbet.com/fullchain.pem",
+      "san": [
+        "bokulbet.com",
+        "www.bokulbet.com"
+      ]
+    },
+    {
+      "domain": "shiulibet.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/shiulibet.com/fullchain.pem",
+      "san": [
+        "shiulibet.com",
+        "www.shiulibet.com"
+      ]
+    },
+    {
+      "domain": "jhinukbet.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/jhinukbet.com/fullchain.pem",
+      "san": [
+        "jhinukbet.com",
+        "www.jhinukbet.com"
+      ]
+    },
+    {
+      "domain": "mitalibet.com",
+      "success": true,
+      "cert": "/opt/brazil-site-group/certs/live/mitalibet.com/fullchain.pem",
+      "san": [
+        "mitalibet.com",
+        "www.mitalibet.com"
+      ]
+    }
+  ],
+  "passed": 60
+}

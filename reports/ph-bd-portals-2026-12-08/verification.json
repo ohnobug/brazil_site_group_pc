@@ -1,0 +1,3253 @@
+{
+  "checkedAt": "2026-12-08T07:27:38.072Z",
+  "targetIPv4": "216.128.173.106",
+  "totalDomains": 60,
+  "apiConfigured": 60,
+  "active": 60,
+  "delegated": 60,
+  "publicResolutionValid": 60,
+  "proxiedRecords": 120,
+  "proxyVerification": "Proxied records must resolve to Cloudflare IPv4 ranges; the authenticated DNS API separately verifies the origin IP.",
+  "domains": [
+    {
+      "domain": "sinagslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "51497300ab958704a2c48570c5575904",
+          "name": "sinagslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "cec43bd168f30a2b97e152c1c75d2ac1",
+          "name": "www.sinagslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.169.193",
+          "104.21.27.213"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.169.193",
+          "104.21.27.213"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "perlasslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "2a4f46628c185739f687dcad03082db4",
+          "name": "perlasslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "2748c4debc3a52f8f6bbd0f1dd42e3d5",
+          "name": "www.perlasslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.87.126",
+          "172.67.143.79"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.143.79",
+          "104.21.87.126"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "gintoslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "fb4f6e8cf56d9b08cfdfd3acb31f6818",
+          "name": "gintoslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "f6aed13b3a914f21879382b9f7701c9c",
+          "name": "www.gintoslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.49.137",
+          "172.67.163.129"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.49.137",
+          "172.67.163.129"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "talaslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "f1f76a095391adf3bf6f3e878ae068ad",
+          "name": "talaslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "077a474d80cb7db55059c8b3f490d77d",
+          "name": "www.talaslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.24.96",
+          "172.67.218.39"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.24.96",
+          "172.67.218.39"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "alonslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "90bfcf56249dde16d9d3e91701514d2c",
+          "name": "alonslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "b7a77895b795d9048e8eed0d53cb135a",
+          "name": "www.alonslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.164.127",
+          "104.21.15.215"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.164.127",
+          "104.21.15.215"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "ligayaslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "bd7708f38714070e367328b3a12512d8",
+          "name": "ligayaslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "086e86ac26b478af5e3f32ebca5bf667",
+          "name": "www.ligayaslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.89.117",
+          "172.67.141.161"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.89.117",
+          "172.67.141.161"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "kislapslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "6a9a4284495eccdb47133c98e4aecaec",
+          "name": "kislapslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "0c10208aae9c08d3e046e03e85924cca",
+          "name": "www.kislapslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.67.89",
+          "172.67.219.35"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.67.89",
+          "172.67.219.35"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "saganaslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "1d6c7a690ba1822c336aa5483c24d984",
+          "name": "saganaslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "2673c7366dddea7a060f8f69e26c9932",
+          "name": "www.saganaslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.46.117",
+          "172.67.138.76"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.138.76",
+          "104.21.46.117"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "bituinslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "e135078f0686ce765fa4ae363aef340d",
+          "name": "bituinslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "9493ab3fdf6ec9d7c5bd0330cef3a5d1",
+          "name": "www.bituinslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.185.239",
+          "104.21.36.54"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.36.54",
+          "172.67.185.239"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "mutyaslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "6ef9a9c25f5da251b60f6b4a98545e07",
+          "name": "mutyaslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "a093f0ea671966106f7392e8163dfded",
+          "name": "www.mutyaslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.189.84",
+          "104.21.73.89"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.73.89",
+          "172.67.189.84"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "cebuslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "f3c3a46d272a0aec72417c323b299ff8",
+          "name": "cebuslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "2003dafc69e0ce2501cb88bf87d164c1",
+          "name": "www.cebuslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.86.79",
+          "172.67.216.233"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.216.233",
+          "104.21.86.79"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "luzonslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "bdba943889b3d00b7af79a4a91897883",
+          "name": "luzonslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "a4ce510a9736396d1d4a525c4d3187c0",
+          "name": "www.luzonslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.131.32",
+          "104.21.3.193"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.131.32",
+          "104.21.3.193"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "davaoslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "3fc05fac6ec5668448e3fdde1743d9f9",
+          "name": "davaoslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "38b05b70ee815ae62aea3769d6d7296b",
+          "name": "www.davaoslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.73.89",
+          "172.67.189.84"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.189.84",
+          "104.21.73.89"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "pinasslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "bebc3d18b2b470407cc79c8bb647d016",
+          "name": "pinasslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "0ebdd9062fe3105f9bd6263e0095e1e6",
+          "name": "www.pinasslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.79.138",
+          "172.67.146.11"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.79.138",
+          "172.67.146.11"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "visayasslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "1b538f791bd6c55d0f1a29ffed70302e",
+          "name": "visayasslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "1d5538c7f65e09f185f293a70ee42f70",
+          "name": "www.visayasslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.197.58",
+          "104.21.68.167"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.68.167",
+          "172.67.197.58"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "mindanaoslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "1d1d1da4f08241fe95966bd94867f966",
+          "name": "mindanaoslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "a6eca5443ba0b868254e1bd4a094fdeb",
+          "name": "www.mindanaoslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.27.51",
+          "172.67.141.114"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.27.51",
+          "172.67.141.114"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "mahikaslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "2aa8666df527185482785cbcaa69e978",
+          "name": "mahikaslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "29aec463f6c0e491c0ab8c572d98df49",
+          "name": "www.mahikaslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.146.89",
+          "104.21.55.84"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.55.84",
+          "172.67.146.89"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "dilagslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "9234dc7e85f4de7ba4a90368aabfccd6",
+          "name": "dilagslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "bf52b569968381c96d721791dd08a4ae",
+          "name": "www.dilagslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.172.100",
+          "104.21.71.243"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.172.100",
+          "104.21.71.243"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "hirayaslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "15b36349e469653827b20d4669c13219",
+          "name": "hirayaslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "852581cab57b4cc0a5545306c6dda7dc",
+          "name": "www.hirayaslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.71.31",
+          "172.67.142.198"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.142.198",
+          "104.21.71.31"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "hiyasslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "c00e632ed5a648604a26f623806f3373",
+          "name": "hiyasslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "47224a06e9d20bd5dd5c496daaffece6",
+          "name": "www.hiyasslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.73.59",
+          "172.67.158.71"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.73.59",
+          "172.67.158.71"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "harayabet.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "fc7e40964707fa0a324b206109021de6",
+          "name": "harayabet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "45af7d4816f329f9a153323b3f7fb99c",
+          "name": "www.harayabet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.176.49",
+          "104.21.31.99"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.31.99",
+          "172.67.176.49"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "hiwagabet.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "06014b1abfdc25fc57c5ad0d257b1954",
+          "name": "hiwagabet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "c150f1d5842e26e48818cc3b4484da56",
+          "name": "www.hiwagabet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.176.197",
+          "104.21.17.128"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.17.128",
+          "172.67.176.197"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "silahisbet.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "94cdb6c36608773bbf9d51de097e054b",
+          "name": "silahisbet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "cc42d179cd9e88bdeb612cd3608e72b6",
+          "name": "www.silahisbet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.62.66",
+          "172.67.221.12"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.221.12",
+          "104.21.62.66"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "dalisaybet.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "0b4885716ece79fe844e0d5e17ee7873",
+          "name": "dalisaybet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "0be83057d7de54d7ef9f8c0100a3e0fe",
+          "name": "www.dalisaybet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.163.227",
+          "104.21.57.128"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.57.128",
+          "172.67.163.227"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "liwaywaybet.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "66cb2eda8c412ed6feed4d4b9fff60aa",
+          "name": "liwaywaybet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "ba8e9f2d4a5167934e44be3f1a65414c",
+          "name": "www.liwaywaybet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.219.195",
+          "104.21.24.171"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.219.195",
+          "104.21.24.171"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "silakbobet.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "b6518f69352b79199c2ba86bc3460f28",
+          "name": "silakbobet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "2f5d77803f82e0948edf607fa3fafcaf",
+          "name": "www.silakbobet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.63.173",
+          "172.67.148.213"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.148.213",
+          "104.21.63.173"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "amihanbet.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "ee40bcc372b33285157d9bca632d6d9f",
+          "name": "amihanbet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "67939024cc142a9e1935a6fea2a58e50",
+          "name": "www.amihanbet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.41.206",
+          "172.67.193.148"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.193.148",
+          "104.21.41.206"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "habagatbet.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "d796ffaad5f54a22b667ac5b36ad326b",
+          "name": "habagatbet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "b7b1c212d1c123e360fef052518a665e",
+          "name": "www.habagatbet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.207.51",
+          "104.21.61.68"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.207.51",
+          "104.21.61.68"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "himigbet.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "9e030ee53341d959f64bd5aef74e9a22",
+          "name": "himigbet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "f7f66293ddc914e299238fe79f016685",
+          "name": "www.himigbet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.14.185",
+          "172.67.160.37"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.160.37",
+          "104.21.14.185"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "hirangbet.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "ec52cb53e77ae55d76366b29c147155d",
+          "name": "hirangbet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "31bb03182fe2eb3b24f99cde7e71f5b3",
+          "name": "www.hirangbet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.35.216",
+          "172.67.179.231"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.35.216",
+          "172.67.179.231"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "padmaslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "e58ec56102184eab5e07d7492e038317",
+          "name": "padmaslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "c088cacf318a56da8696f796b01fc0ec",
+          "name": "www.padmaslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.141.224",
+          "104.21.89.122"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.141.224",
+          "104.21.89.122"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "meghnaslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "2c0b363d45d3961eb94e61172786e649",
+          "name": "meghnaslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "97f5f4b297d68caaf5e4eae995a25b0f",
+          "name": "www.meghnaslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.23.105",
+          "172.67.210.127"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.210.127",
+          "104.21.23.105"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "jamunaslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "3475c19bcad70f91e6383573fd90f4cd",
+          "name": "jamunaslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "b58b1375fdee572b0f729555e42d88d5",
+          "name": "www.jamunaslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.10.11",
+          "172.67.161.230"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.10.11",
+          "172.67.161.230"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "bongoslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "96ead11ff4d47942631e8e4b88620206",
+          "name": "bongoslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "a31bd49e16c0e37f1f83bf73e3d858aa",
+          "name": "www.bongoslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.38.117",
+          "172.67.222.148"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.222.148",
+          "104.21.38.117"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "dhakaslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "450275d4ea311cf8e7e3fc3262dd0236",
+          "name": "dhakaslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "926520ed395db7073bf1eec7e0545248",
+          "name": "www.dhakaslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.173.18",
+          "104.21.80.18"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.173.18",
+          "104.21.80.18"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "sylhetslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "0a8d5568b7b5c62c9b63063686aa5553",
+          "name": "sylhetslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "67413454fd88f2fd867a491882a000c8",
+          "name": "www.sylhetslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.92.120",
+          "172.67.192.254"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.192.254",
+          "104.21.92.120"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "khulnaslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "ae8ed52d63499d5f2d5fbeb5d4e2e136",
+          "name": "khulnaslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "e9cd27a610772d3e9f14c7916984045c",
+          "name": "www.khulnaslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.161.83",
+          "104.21.9.211"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.9.211",
+          "172.67.161.83"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "akashslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "fc38069463bddeabc6be01e21620205c",
+          "name": "akashslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "d877ec34c6b5fa583ba1afdcb47f0526",
+          "name": "www.akashslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.96.110",
+          "172.67.177.24"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.96.110",
+          "172.67.177.24"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "nodislots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "f28fc366c79e73ace41f01eb0fb2497d",
+          "name": "nodislots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "d23cae6bba27878bfb9e9ff41a0bbe2c",
+          "name": "www.nodislots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.72.169",
+          "172.67.187.34"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.72.169",
+          "172.67.187.34"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "meghslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "04ca664c630d70106729ad3a0301b8eb",
+          "name": "meghslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "7a7e21e958347d0bcd6f9e68c24e9ae2",
+          "name": "www.meghslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.207.106",
+          "104.21.69.103"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.69.103",
+          "172.67.207.106"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "shonaslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "ba580702405814d973bbaeb15148a5cd",
+          "name": "shonaslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "a7979e245f4013ec5a06e731087f0c4b",
+          "name": "www.shonaslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.179.66",
+          "104.21.75.169"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.179.66",
+          "104.21.75.169"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "rangpurslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "ebd0b3e1e672176c36acbb95472ec1c4",
+          "name": "rangpurslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "47d9b86d8cb0fa0a63d87a3f4e903eec",
+          "name": "www.rangpurslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.166.179",
+          "104.21.11.174"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.11.174",
+          "172.67.166.179"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "kusumslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "db9f5b482dc2cf0f2541a13f98aec49d",
+          "name": "kusumslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "b55d31e1f18e32cce42753aa3de0b267",
+          "name": "www.kusumslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.155.31",
+          "104.21.34.57"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.155.31",
+          "104.21.34.57"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "fagunslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "097a06e280a3fe3eb296c32251776244",
+          "name": "fagunslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "eac640dd1178503c45b859eb5a7ec54f",
+          "name": "www.fagunslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.56.120",
+          "172.67.150.213"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.56.120",
+          "172.67.150.213"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "notunslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "2e476146ff05f7d56124c77d843f6f0f",
+          "name": "notunslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "78ba5716d8b98ebe5745a993b82f2246",
+          "name": "www.notunslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.166.243",
+          "104.21.16.81"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.166.243",
+          "104.21.16.81"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "sobujslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "1c1ef866c53b4e444d12592ce0f7dc03",
+          "name": "sobujslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "bd586522baf0dceeb00d9553e1beb29b",
+          "name": "www.sobujslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.195.246",
+          "104.21.52.60"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.52.60",
+          "172.67.195.246"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "chomokslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "6d094fe13c8e071afdfc0a800f0ee971",
+          "name": "chomokslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "ab1a88db3d9448256644dde06c75c36a",
+          "name": "www.chomokslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.137.221",
+          "104.21.78.223"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.78.223",
+          "172.67.137.221"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "bijoyslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "c6d3ee7b9a9e11ea7706f01efc85b6b1",
+          "name": "bijoyslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "d37a86bf4a803381444b6b1664a901a6",
+          "name": "www.bijoyslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.45.58",
+          "172.67.210.105"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.45.58",
+          "172.67.210.105"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "shokalslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "b5929824105ed6243f8b3b224d4ed78a",
+          "name": "shokalslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "85d1b9412e7596f68fb32d93b1016b3d",
+          "name": "www.shokalslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.70.200",
+          "172.67.138.240"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.70.200",
+          "172.67.138.240"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "rupshaslots.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "c840eb40cee2206f3dfd14ceafef648a",
+          "name": "rupshaslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "457adcc7e4521af33f4edf9fe1aeb597",
+          "name": "www.rupshaslots.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.87.177",
+          "172.67.170.125"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.170.125",
+          "104.21.87.177"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "jhilikbet.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "7c11cd10cab159529dafb4ead4330840",
+          "name": "jhilikbet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "e46799ae3d6883351d5448705f90fc7b",
+          "name": "www.jhilikbet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.129.127",
+          "104.21.1.158"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.129.127",
+          "104.21.1.158"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "jochhonabet.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "a5cc6a0067063cd16c3297b1b6b09011",
+          "name": "jochhonabet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "e31a8ebdbe4555a8cbd6fdffcbb99dc5",
+          "name": "www.jochhonabet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.173.26",
+          "104.21.63.237"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.173.26",
+          "104.21.63.237"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "ronginbet.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "3975541ed0c97292a5715e59024e2e6d",
+          "name": "ronginbet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "3b0ecfd025268abbe03f78183a18ed36",
+          "name": "www.ronginbet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.4.126",
+          "172.67.132.21"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.132.21",
+          "104.21.4.126"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "rupalibet.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "eb406072cbcf60745b69bab3197a5717",
+          "name": "rupalibet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "c6af0a879aad9a14ae2206836aca8d7a",
+          "name": "www.rupalibet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.168.63",
+          "104.21.26.82"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.168.63",
+          "104.21.26.82"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "shonarbet.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "fe3fd95d157e8217e9213bd889b64f45",
+          "name": "shonarbet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "1bc10f4df694ca5941dff3531cbe7c5b",
+          "name": "www.shonarbet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.64.180",
+          "172.67.154.74"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.64.180",
+          "172.67.154.74"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "polashbet.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "b15cba30443900a22214ac2ccb2b21f4",
+          "name": "polashbet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "09a4553be390cd3675c94399c9d3de68",
+          "name": "www.polashbet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.35.252",
+          "172.67.181.198"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.35.252",
+          "172.67.181.198"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "bokulbet.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "d87a0a293f40bcc91b6eaa88401cc9fe",
+          "name": "bokulbet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "d54c130da5352ed1a03c9b44658a7c55",
+          "name": "www.bokulbet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.13.115",
+          "172.67.167.237"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.167.237",
+          "104.21.13.115"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "shiulibet.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "884bacf8eb7701b10d7d10fcad50c3ff",
+          "name": "shiulibet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "21118f71aa86b6ae543c6de84d926ae6",
+          "name": "www.shiulibet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "172.67.165.146",
+          "104.21.34.211"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.34.211",
+          "172.67.165.146"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "jhinukbet.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "d8e94cb0e633f839e9dd32b7b99e54cb",
+          "name": "jhinukbet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "fb2be2f24ee7ff8979a2a34e8368cd8b",
+          "name": "www.jhinukbet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.79.18",
+          "172.67.140.10"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "172.67.140.10",
+          "104.21.79.18"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    },
+    {
+      "domain": "mitalibet.com",
+      "cloudflareStatus": "active",
+      "assignedNameServers": [
+        "amy.ns.cloudflare.com",
+        "dale.ns.cloudflare.com"
+      ],
+      "records": [
+        {
+          "id": "2e13f0d358c34f0d026e6b90df0984b3",
+          "name": "mitalibet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        },
+        {
+          "id": "ad50711b880c10ad7981dbd2f3a60944",
+          "name": "www.mitalibet.com",
+          "type": "A",
+          "content": "216.128.173.106",
+          "ttl": 1,
+          "proxied": true,
+          "comment": null,
+          "tags": [],
+          "settings": {}
+        }
+      ],
+      "apiConfigured": true,
+      "publicNS": {
+        "records": [
+          "amy.ns.cloudflare.com",
+          "dale.ns.cloudflare.com"
+        ]
+      },
+      "publicA": {
+        "records": [
+          "104.21.79.215",
+          "172.67.148.209"
+        ]
+      },
+      "publicWWW": {
+        "records": [
+          "104.21.79.215",
+          "172.67.148.209"
+        ]
+      },
+      "delegated": true,
+      "publicResolutionValid": true,
+      "directPublicTarget": false
+    }
+  ]
+}
