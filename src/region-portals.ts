@@ -20,7 +20,7 @@ const homeHeadings={PH:['Slot game guides for the Philippines','Discover the gam
 
 export function regionPortalsMiddleware(content:{read(host:string):Promise<PublicContent>}){
  return async(req:Request,res:Response,next:NextFunction)=>{
-  if(req.method!=='GET'||req.path==='/healthz'||req.path.startsWith('/api/'))return next();
+  if(!['GET','HEAD'].includes(req.method)||req.path==='/healthz'||req.path.startsWith('/api/'))return next();
   const host=(req.headers.host||'').replace(/:\d+$/,'').toLowerCase();
   const profile=Object.values(profiles).find(p=>[p.domain,'www.'+p.domain,p.key+'.regions.test'].includes(host));
   if(!profile)return next();
