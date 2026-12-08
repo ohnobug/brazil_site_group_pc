@@ -1,4 +1,6 @@
 // Adapted from this project's Playwright mirror, with per-template path boundaries.
+// Fonts have an explicit bounded wait in the capture flow; retain the browser's actual fallback state.
+process.env.PW_TEST_SCREENSHOT_NO_FONTS_READY='1';
 import {createRequire} from 'node:module';
 const require=createRequire('E:/brazil_site_group/competitor-mirrors/tools/package.json');
 const {chromium}=require('playwright'),{load}=require('cheerio'),robotsParser=require('robots-parser');
@@ -91,6 +93,13 @@ function cssReferences(text,base) {
 }
 
 const cache = `${process.env.LOCALAPPDATA}/ms-playwright`;
+if(args.seed&&!args.force&&!args['retry-errors']&&!args['retry-assets']&&!args['retry-skipped']){
+ const priorFile=path.join(output,new URL(args.seed).hostname,'_mirror/manifest.json');
+ try{const previous=JSON.parse(await fs.readFile(priorFile,'utf8'));
+  const interrupted=(previous.errors||[]).some(e=>/Target.*closed|browser.*closed|Protocol error/i.test(e.error||''))||(previous.pages||[]).some(p=>/Target.*closed|browser.*closed/i.test(p.error||''));
+  if(previous.completed&&previous.summary?.status!=='failed'&&!interrupted){console.log(JSON.stringify({event:'resumed',...previous.summary}));process.exit(0);}
+ }catch{}
+}
 const found = existsSync(cache)?readdirSync(cache).filter(n=>/^chromium-\d+$/.test(n)).sort((a,b)=>Number(b.split('-')[1])-Number(a.split('-')[1])):[];
 const executablePath = found.flatMap(n=>[`${cache}/${n}/chrome-win64/chrome.exe`,`${cache}/${n}/chrome-win/chrome.exe`]).find(existsSync);
 const browser=await chromium.launch({headless:true,...(executablePath?{executablePath}:{}),...(args.proxy?{proxy:{server:String(args.proxy)}}:{}),args:['--disable-crash-reporter','--disable-dev-shm-usage']});
@@ -310,6 +319,15 @@ async function crawl(domain) {
    const expected=c.href && !/^(#|javascript:)/i.test(c.href)?normalize(c.href,url):null;
    const signature=expected && !c.code?hash(JSON.stringify([expected,c.text,c.listenerCode,c.attributes])):null;
    const detail={id:c.id,text:c.text,href:c.href,code:c.code,controlSignature:signature};
+   // An explicit external window.open is already a known out-of-scope link.
+   // Record it without launching a third-party popup on every inner page.
+   const literalOpen=/^javascript:\s*window\.open\s*\(\s*(['"])(.*?)\1\s*\)\s*;?$/i.exec(c.href);
+   if(literalOpen&&!c.code){const destination=normalize(literalOpen[2],url);
+    if(!destination||!documentScope(destination,domain)||unsafe(destination)||privateAddress(destination)){
+     m.interactions.push({page:url,...detail,destinations:destination?[destination]:[],via:'explicit-external-or-invalid-literal; not executed'});
+     if(destination)enqueue(destination,url,depth+1,'literal-external-window-open');continue;
+    }
+   }
    if(signature && navigationCache.has(signature)) {
     const destinations=navigationCache.get(signature);
     m.interactions.push({page:url,...detail,destinations,via:'previously-verified-identical-control'});
@@ -376,6 +394,8 @@ async function crawl(domain) {
    const retryPages=new Set(args['targeted-resume']?[]:(previous.interactions||[]).filter(i=>i.error).map(i=>i.page));
    for(const a of previous.assets||[])if(existsSync(path.join(dir,a.file))){savedAssets.set(normalize(a.url),a.file);m.assets.push(a);oldAssetFiles.add(a.file);}
    m.redirects.push(...(previous.redirects||[]));
+   for(const record of previous.skipped||[])skip(record.url,record.reason,record.from);
+   for(const key of ['assetRetryHistory','screenshotRepairs'])if(previous[key])m[key]=previous[key];
    for(const interaction of previous.interactions||[])for(const target of interaction.destinations||[])enqueue(target,interaction.page,1,'resumed-javascript-click');
    m.interactions.push(...(previous.interactions||[]).filter(i=>!retryPages.has(i.page)));
    for(const p of previous.pages||[]) {
@@ -441,7 +461,7 @@ async function crawl(domain) {
     if(url!==finalUrl)m.redirects.push({from:url,to:finalUrl,reason:'browser-redirect'});
     await discoverHtml(html,finalUrl,item.depth);
     for(const target of await page.evaluate(()=>window.__mirrorNavigation||[]))enqueue(target,finalUrl,item.depth+1,'history');
-    if(args['all-screenshots']){await page.screenshot({path:path.join(dir,'_mirror','screenshots',file+'.jpg'),type:'jpeg',quality:85,fullPage:true,timeout:12000,animations:'disabled'}).catch(async e=>{await fs.mkdir(path.dirname(path.join(dir,'_mirror','screenshots',file+'.jpg')),{recursive:true});await page.screenshot({path:path.join(dir,'_mirror','screenshots',file+'.jpg'),type:'jpeg',quality:85,fullPage:true,timeout:12000,animations:'disabled'}).catch(e=>m.errors.push({phase:'screenshot',url,error:e.message}));});}
+    if(args['all-screenshots']){await page.screenshot({path:path.join(dir,'_mirror','screenshots',file+'.jpg'),type:'jpeg',quality:85,fullPage:true,timeout:15000,animations:'allow'}).catch(async e=>{await fs.mkdir(path.dirname(path.join(dir,'_mirror','screenshots',file+'.jpg')),{recursive:true});await page.screenshot({path:path.join(dir,'_mirror','screenshots',file+'.jpg'),type:'jpeg',quality:85,fullPage:true,timeout:15000,animations:'allow'}).catch(e=>m.errors.push({phase:'screenshot',url,error:e.message}));});}
     if(!rootSuccess || url===rootFor(domain)) {
      rootSuccess=true;
      await page.screenshot({path:path.join(dir,'_mirror','homepage.png'),fullPage:true,timeout:12000,animations:'disabled'}).catch(e=>m.errors.push({phase:'screenshot',error:e.message}));
@@ -453,6 +473,8 @@ async function crawl(domain) {
    if(visited.size%5===0)await json(manifestFile,{...m,completed:false});
   }
   if(queue.length){m.errors.push({phase:'crawl',error:'page safety limit reached',remaining:queue.length});m.remaining=queue;}
+  await Promise.allSettled([...assetTasks]);
+  await page.close().catch(()=>{});
   state.current='downloading linked assets';
   await flushAssets();
   state.current='rewriting local links';

@@ -32,7 +32,7 @@ for (const item of plan.templates) {
     return relative + (fragment && !/^#!?\//.test(fragment) ? fragment : '');
   };
   const css = (text,base,current) => text.replace(/url\(\s*(["']?)(.*?)\1\s*\)/gi,(_,q,value)=>`url("${local(value.trim(),base,current)}")`).replace(/(@import\s+)["']([^"']+)["']/gi,(_,prefix,value)=>prefix+'"'+local(value,base,current)+'"');
-  const summary = {id:item.id,pages:pages.length,assets:m.assets.length,jsLinksResolved:0,jsLinksFrozen:0,missingFiles:[],localReferencesChecked:0,missingLocalReferences:[]};
+  const summary = {id:item.id,pages:pages.length,assets:m.assets.length,jsLinksResolved:0,jsLinksFrozen:0,staticLoadersRemoved:0,settledHomesUsed:0,missingFiles:[],localReferencesChecked:0,missingLocalReferences:[]};
   for (const asset of m.assets.filter(a=>/css/i.test(a.type))) {
     const raw = path.join(dir,'_mirror/raw-assets',asset.file);
     if (fs.existsSync(raw)) fs.writeFileSync(path.join(dir,asset.file),css(fs.readFileSync(raw,'utf8'),asset.url,asset.file));
@@ -40,7 +40,10 @@ for (const item of plan.templates) {
   for (const p of pages) {
     const raw = path.join(dir,'_mirror/rendered',p.file);
     if (!fs.existsSync(raw)) {summary.missingFiles.push(raw);continue;}
-    const $ = load(fs.readFileSync(raw,'utf8'));
+    const homeRecord=m.pages.find(x=>x.url===item.url&&x.file)||pages[0];
+    const settled=path.join(dir,'_mirror/settled-home/rendered.html');
+    const useSettled=p.file===homeRecord?.file&&m.settledHomeReference&&fs.existsSync(settled);
+    const $ = load(fs.readFileSync(useSettled?settled:raw,'utf8'));if(useSettled)summary.settledHomesUsed++;
     const base = normalize($('base[href]').attr('href') || p.finalUrl,p.finalUrl) || p.finalUrl;
     const interactions = (m.interactions || []).filter(i=>normalize(i.page)===normalize(p.finalUrl));
     $('base').remove();
@@ -48,6 +51,7 @@ for (const item of plan.templates) {
     $('script').each((_,el)=>{if(!/ld\+json|application\/json/i.test($(el).attr('type')||''))$(el).remove();});
     $('form').each((_,el)=>{$(el).attr('data-original-action',$(el).attr('action')||'').attr('action','#');});
     $('button[type=submit],input[type=submit]').attr('disabled','disabled');
+    if($('body').text().length>300)$('.preloader,#preloader,.pre-loader,.page-loader,#page-loader,#loader-wrapper,.loading-overlay').each((_,el)=>{const node=$(el);if(node.text().trim().length<120&&!node.find('main,article,section,h1').length){node.remove();summary.staticLoadersRemoved++;}});
     $('a,area').each((_,el)=>{
       const node=$(el), href=node.attr('href')||'', code=node.attr('onclick')||'';
       if (!/^javascript:/i.test(href) && !code && !interactions.some(i=>i.href===href)) return;
@@ -86,7 +90,7 @@ for (const item of plan.templates) {
   }
   const home=m.pages.find(p=>p.url===item.url&&p.file)||pages[0];
   if(home&&home.file!=='index.html')fs.writeFileSync(path.join(dir,'index.html'),`<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=./${escape(home.file)}"><a href="./${escape(home.file)}">Open captured preview</a>`);
-  m.offlinePostprocess={at:report.checkedAt,jsLinksResolved:summary.jsLinksResolved,jsLinksFrozen:summary.jsLinksFrozen,missingFiles:summary.missingFiles.length,localReferencesChecked:summary.localReferencesChecked,missingLocalReferences:summary.missingLocalReferences.length};
+  m.offlinePostprocess={at:report.checkedAt,jsLinksResolved:summary.jsLinksResolved,jsLinksFrozen:summary.jsLinksFrozen,staticLoadersRemoved:summary.staticLoadersRemoved,settledHomesUsed:summary.settledHomesUsed,missingFiles:summary.missingFiles.length,localReferencesChecked:summary.localReferencesChecked,missingLocalReferences:summary.missingLocalReferences.length};
   fs.writeFileSync(manifest,JSON.stringify(m,null,2));
   report.templates.push(summary);
 }

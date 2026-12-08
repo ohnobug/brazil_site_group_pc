@@ -9,6 +9,14 @@ replace("import { chromium } from 'playwright';\nimport { load } from 'cheerio';
 const require=createRequire('E:/brazil_site_group/competitor-mirrors/tools/package.json');
 const {chromium}=require('playwright'),{load}=require('cheerio'),robotsParser=require('robots-parser');`);
 replace("import { existsSync, readdirSync } from 'node:fs';", "import { existsSync, readdirSync, readFileSync, unlinkSync } from 'node:fs';");
+replace("const found = existsSync(cache)", `if(args.seed&&!args.force&&!args['retry-errors']&&!args['retry-assets']&&!args['retry-skipped']){
+ const priorFile=path.join(output,new URL(args.seed).hostname,'_mirror/manifest.json');
+ try{const previous=JSON.parse(await fs.readFile(priorFile,'utf8'));
+  const interrupted=(previous.errors||[]).some(e=>/Target.*closed|browser.*closed|Protocol error/i.test(e.error||''))||(previous.pages||[]).some(p=>/Target.*closed|browser.*closed/i.test(p.error||''));
+  if(previous.completed&&previous.summary?.status!=='failed'&&!interrupted){console.log(JSON.stringify({event:'resumed',...previous.summary}));process.exit(0);}
+ }catch{}
+}
+const found = existsSync(cache)`);
 replace("await fs.mkdir(output,{recursive:true});", `await fs.mkdir(output,{recursive:true});
 // A per-template lease prevents two managers from writing the same archive.
 const leaseFile=path.join(output,'crawl.lock');
@@ -42,13 +50,25 @@ replace("if(!finalUrl || !inScope(finalUrl,domain))", "if(!finalUrl || !document
 replace("scope:'apex and subdomains; external static dependencies only'","scope:'one public template preview path, recursive public HTML; external static dependencies only'");
 replace("const context=await browser.newContext({viewport:m.viewport,", "const context=await browser.newContext({extraHTTPHeaders:{DNT:'1'},viewport:m.viewport,");
 replace("logout|delete|remove|deposit|withdraw|pagar|apostar|sair/i", "logout|delete|remove|deposit|withdraw|pagar|apostar|sair|cart|order|buy|purchase|login|register|购买|下单|提交|购物车|登录|注册/i");
+replace("const detail={id:c.id,text:c.text,href:c.href,code:c.code,controlSignature:signature};", `const detail={id:c.id,text:c.text,href:c.href,code:c.code,controlSignature:signature};
+   // An explicit external window.open is already a known out-of-scope link.
+   // Record it without launching a third-party popup on every inner page.
+   const literalOpen=/^javascript:\\s*window\\.open\\s*\\(\\s*(['"])(.*?)\\1\\s*\\)\\s*;?$/i.exec(c.href);
+   if(literalOpen&&!c.code){const destination=normalize(literalOpen[2],url);
+    if(!destination||!documentScope(destination,domain)||unsafe(destination)||privateAddress(destination)){
+     m.interactions.push({page:url,...detail,destinations:destination?[destination]:[],via:'explicit-external-or-invalid-literal; not executed'});
+     if(destination)enqueue(destination,url,depth+1,'literal-external-window-open');continue;
+    }
+   }`);
 replace("await new Promise(r=>setTimeout(r,25))", "await new Promise(r=>setTimeout(r,75))");
 replace("if(!rootSuccess || url===`${originFor(domain)}/`) {", "if(args['all-screenshots']){await page.screenshot({path:path.join(dir,'_mirror','screenshots',file+'.png'),fullPage:true,timeout:12000,animations:'disabled'}).catch(async e=>{await fs.mkdir(path.dirname(path.join(dir,'_mirror','screenshots',file+'.png')),{recursive:true});await page.screenshot({path:path.join(dir,'_mirror','screenshots',file+'.png'),fullPage:true,timeout:12000,animations:'disabled'}).catch(e=>m.errors.push({phase:'screenshot',url,error:e.message}));});}\n    if(!rootSuccess || url===rootFor(domain)) {");
 replace("await probeLinks(finalUrl,item.depth);", "if(args['home-mobile']&&url===rootFor(domain)){await page.setViewportSize({width:390,height:1000});await page.waitForTimeout(500);await page.screenshot({path:path.join(dir,'_mirror','homepage-mobile.png'),fullPage:true,timeout:12000,animations:'disabled'}).catch(()=>{});await page.setViewportSize(m.viewport);await page.waitForTimeout(250);}\n    await probeLinks(finalUrl,item.depth);");
-replace("m.redirects.push(...(previous.redirects||[]));", "m.redirects.push(...(previous.redirects||[]));\n   for(const interaction of previous.interactions||[])for(const target of interaction.destinations||[])enqueue(target,interaction.page,1,'resumed-javascript-click');");
+replace("state.current='downloading linked assets';", "await Promise.allSettled([...assetTasks]);\n  await page.close().catch(()=>{});\n  state.current='downloading linked assets';");
+replace("m.redirects.push(...(previous.redirects||[]));", "m.redirects.push(...(previous.redirects||[]));\n   for(const record of previous.skipped||[])skip(record.url,record.reason,record.from);\n   for(const key of ['assetRetryHistory','screenshotRepairs'])if(previous[key])m[key]=previous[key];\n   for(const interaction of previous.interactions||[])for(const target of interaction.destinations||[])enqueue(target,interaction.page,1,'resumed-javascript-click');");
 replace("$('script').each((_,el)=>{if(!/ld\\+json|application\\/json/i.test($(el).attr('type')||''))$(el).remove();});", "$('script').each((_,el)=>{if(!/ld\\+json|application\\/json/i.test($(el).attr('type')||''))$(el).remove();});\n   $('form').each((_,el)=>{$(el).attr('data-original-action',$(el).attr('action')||'');$(el).attr('action','#');});\n   $('button[type=submit],input[type=submit]').attr('disabled','disabled');");
 source=source.replaceAll("path.join(dir,'_mirror','screenshots',file+'.png')", "path.join(dir,'_mirror','screenshots',file+'.jpg')");
 source=source.replaceAll("path:path.join(dir,'_mirror','screenshots',file+'.jpg'),fullPage:true", "path:path.join(dir,'_mirror','screenshots',file+'.jpg'),type:'jpeg',quality:85,fullPage:true");
-source="// Adapted from this project's Playwright mirror, with per-template path boundaries.\n"+source;
+source=source.replaceAll("type:'jpeg',quality:85,fullPage:true,timeout:12000,animations:'disabled'", "type:'jpeg',quality:85,fullPage:true,timeout:15000,animations:'allow'");
+source="// Adapted from this project's Playwright mirror, with per-template path boundaries.\n// Fonts have an explicit bounded wait in the capture flow; retain the browser's actual fallback state.\nprocess.env.PW_TEST_SCREENSHOT_NO_FONTS_READY='1';\n"+source;
 fs.writeFileSync('scripts/douphp-preview-mirror.mjs',source);
 console.log(JSON.stringify({prepared:'scripts/douphp-preview-mirror.mjs',bytes:Buffer.byteLength(source)}));

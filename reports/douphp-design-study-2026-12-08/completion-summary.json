@@ -1,0 +1,45 @@
+{
+  "completedAt": "2026-12-08T10:34:51.299Z",
+  "archiveRoot": "E:/brazil_site_group/design-reference-mirrors/DouPHP/2026-12-08",
+  "studyRoot": "E:/brazil_site_group/reports/douphp-design-study-2026-12-08",
+  "templates": 154,
+  "uniqueHtml": 8342,
+  "navigationRecords": 8623,
+  "staticResourceFiles": 14183,
+  "checksummedFiles": 49469,
+  "checksummedBytes": 4927939251,
+  "localReferencesChecked": 472536,
+  "missingLocalReferences": 0,
+  "missingFiles": 0,
+  "remainingQueue": 0,
+  "deepStudies": 24,
+  "homepageOverview": 154,
+  "settledHomeRecaptures": 17,
+  "pageErrorGroups": {
+    "HTTP 404": 786,
+    "timeout": 1,
+    "non-HTML download": 5
+  },
+  "assetErrorGroups": {
+    "network/TLS": 27,
+    "HTTP 404": 519,
+    "HTTP 403": 2,
+    "HTML instead of static resource": 9,
+    "HTTP 402": 2,
+    "other": 1,
+    "timeout": 2
+  },
+  "siteErrors": 0,
+  "persistentNavigationTimeouts": [
+    {
+      "template": "m104",
+      "url": "https://mb.douphp.com/m104/consultation.html",
+      "error": "page.goto: Timeout 28000ms exceeded."
+    }
+  ],
+  "sourcePrivatePlaceholders": 730,
+  "rawAndRenderedPreserved": true,
+  "mainCopies": "frozen scripts/forms; transient loading masks removed; verified JS navigation mapped locally; 17 settled native home DOM supplements used",
+  "productionChangedByThisTask": false,
+  "newSixty": "Existing Philippines/Bangladesh release independently verified: 60/60 HTTPS, language and H1; earlier 55/55 HTTPS check; 12 layouts in the existing release, not 60 independent layouts."
+}
