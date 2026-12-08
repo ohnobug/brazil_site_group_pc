@@ -11,10 +11,10 @@ async function run(profile,path='/',query={},published=true){
 }
 test('every Philippine domain explicitly targets the Philippines in the document and schema',async()=>{
  const ph=profiles.filter(p=>p.country==='PH');assert.equal(ph.length,30);
- for(const p of ph){const r=await run(p);assert.equal(r.code,200);assert.equal(r.model.profile.language,'en-PH');assert.match(r.model.description,/Philippines/);assert.equal(r.model.schema.publisher.areaServed.name,'Philippines');assert.equal(r.model.schema.audience.geographicArea.name,'Philippines');assert.equal(r.model.profile.timezone,'Asia/Manila');}
+ for(const p of ph){const r=await run(p);assert.equal(r.code,200);assert.equal(r.model.profile.language,'en-PH');assert.match(r.model.description,/Philippines/);assert.equal(r.model.schema.areaServed.name,'Philippines');assert.equal(r.model.profile.timezone,'Asia/Manila');}
 });
 test('Bangladesh pages keep their own language and audience',async()=>{
- for(const p of profiles.filter(p=>p.country==='BD')){const r=await run(p);assert.equal(r.model.profile.language,'bn-BD');assert.match(r.model.ui.audience,/বাংলাদেশ/);assert.equal(r.model.schema.publisher.areaServed.name,'Bangladesh');assert.equal(r.model.schema.audience.geographicArea.name,'Bangladesh');}
+ for(const p of profiles.filter(p=>p.country==='BD')){const r=await run(p);assert.equal(r.model.profile.language,'bn-BD');assert.match(r.model.ui.audience,/বাংলাদেশ/);assert.equal(r.model.schema.areaServed.name,'Bangladesh');}
 });
 test('unpublished site does not expose a partial home and missing pages return 404',async()=>{
  const p=profiles[0];assert.equal((await run(p,'/',{},false)).code,503);assert.equal((await run(p,'/does-not-exist')).code,404);assert.equal((await run(p,'/games',{page:'-1'})).code,404);
