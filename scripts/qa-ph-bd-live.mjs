@@ -9,7 +9,8 @@ const browser=await chromium.launch({headless:true,executablePath,proxy:{server:
 if(process.argv.includes('--resume')){const prior=JSON.parse(fs.readFileSync(path.join(folder,'qa.json'),'utf8'));results.push(...prior.results.filter(r=>r.passed));}
 const jobs=profiles.flatMap(site=>[1440,390].map(width=>({site,width}))).filter(({site,width})=>!results.some(r=>r.domain===site.domain&&r.width===width));let next=0;
 try{
- await Promise.all(Array.from({length:3},async()=>{for(;;){const job=jobs[next++];if(!job)return;const {site,width}=job;
+ const workers=Math.min(6,Math.max(1,Number(process.env.PH_BD_QA_WORKERS)||3));
+ await Promise.all(Array.from({length:workers},async()=>{for(;;){const job=jobs[next++];if(!job)return;const {site,width}=job;
   const context=await browser.newContext({viewport:{width,height:1000},extraHTTPHeaders:{DNT:'1'},serviceWorkers:'block'}),page=await context.newPage(),errors=[];
   await context.addInitScript(()=>Object.defineProperty(navigator,'doNotTrack',{get:()=> '1'}));
   page.on('pageerror',e=>errors.push(e.message));

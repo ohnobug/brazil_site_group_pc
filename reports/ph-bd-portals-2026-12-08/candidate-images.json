@@ -1,0 +1,14 @@
+{
+  "pc": {
+    "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:7de1c302d07d0d97215bc4f99412e2d428aa5179",
+    "digests": [
+      "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:59edc5f197207c576059f54240beed4767c821325c64bb786b4caa06408edfae"
+    ]
+  },
+  "admin": {
+    "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:bab225be41aa6d0f96d2e98b117244be5629c30a",
+    "digests": [
+      "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin@sha256:f4273c47ea336f96d96c296ea2202cea33e5cb73578ecde84924991f6ef92732"
+    ]
+  }
+}

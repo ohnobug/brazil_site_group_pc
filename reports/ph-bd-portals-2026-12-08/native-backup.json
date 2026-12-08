@@ -1,0 +1,19 @@
+{
+  "backup": "/opt/brazil-site-group/backups/ph-bd-portals-20261208/20261208T075819Z",
+  "savedAt": "2026-12-08T07:58:06.602Z",
+  "targetSites": 0,
+  "totals": {
+    "sites": 55,
+    "categories": 333,
+    "articles": 11652,
+    "tasks": 11710,
+    "published": 11652,
+    "analytics_sites": 55
+  },
+  "images": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:53c7c802ee2ed0efa09044d33fe4a538e59d616f",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:ad68ea9bf4aa32eaab72cfcb59bce6dcf23c9117",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:d7adbdc77d08f97153b48cccef26e51c13804add"
+  },
+  "scope": "Only sixty approved new regional sites; retain all existing articles, images, database and capture records"
+}

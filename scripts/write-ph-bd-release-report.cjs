@@ -43,7 +43,7 @@ const text=`# 菲律宾与孟加拉 60 站发布记录
 | Admin | ${live.before?.ADMIN_IMAGE?.split(':').pop()||'ad68ea9bf4aa32eaab72cfcb59bce6dcf23c9117'} | ${live.after?.ADMIN_IMAGE?.split(':').pop()||'待发布：'+admin} |
 | API | ${live.before?.API_IMAGE?.split(':').pop()||'53c7c802ee2ed0efa09044d33fe4a538e59d616f'} | ${live.after?.API_IMAGE?.split(':').pop()||'保持当前版本'} |
 
-PC 大改基线 ${q}962e56373c67126290c895b612eed6c0e1d2c6dd${q}，已推送日期标签 ${q}checkpoint/ph-bd-portals-20261208${q}。并发任务上线的 ${q}d7adbdc77d08f97153b48cccef26e51c13804add${q} 已合入，另存标签 ${q}checkpoint/ph-bd-live-before-20261208${q}。发布前镜像及摘要见 [production.json](production.json)。
+PC 大改基线 ${q}962e56373c67126290c895b612eed6c0e1d2c6dd${q}，已推送日期标签 ${q}checkpoint/ph-bd-portals-20261208${q}。并发任务上线的 ${q}d7adbdc77d08f97153b48cccef26e51c13804add${q} 已合入，另存标签 ${q}checkpoint/ph-bd-live-before-20261208${q}。PC 和 Admin 发布标签为 ${q}release/ph-bd-portals-20261208${q}，分别指向上表本次版本；PC 恢复标签 ${q}rollback/ph-bd-portals-20261208${q} 指向已验证恢复提交。发布前镜像及摘要见 [production.json](production.json)。
 
 原生内容范围备份：${q}${backup.backup||'待记录'}${q}。发布配置备份：${q}${live.checkpoint||'待记录'}${q}。备份由服务器保留，包含本次 60 站的原始状态、发布前镜像配置和网关配置。此次不迁移或回滚数据库结构。
 

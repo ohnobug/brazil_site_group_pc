@@ -1,0 +1,25 @@
+{
+  "action": "promote",
+  "completedAt": "2026-12-08T09:20:50.010627+00:00",
+  "before": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:53c7c802ee2ed0efa09044d33fe4a538e59d616f",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:ad68ea9bf4aa32eaab72cfcb59bce6dcf23c9117",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:d7adbdc77d08f97153b48cccef26e51c13804add"
+  },
+  "after": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:53c7c802ee2ed0efa09044d33fe4a538e59d616f",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:bab225be41aa6d0f96d2e98b117244be5629c30a",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:7de1c302d07d0d97215bc4f99412e2d428aa5179"
+  },
+  "digests": {
+    "pc": [
+      "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:59edc5f197207c576059f54240beed4767c821325c64bb786b4caa06408edfae"
+    ],
+    "admin": [
+      "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin@sha256:f4273c47ea336f96d96c296ea2202cea33e5cb73578ecde84924991f6ef92732"
+    ]
+  },
+  "checkpoint": "/opt/brazil-site-group/backups/ph-bd-portals-20261208/release-20261208T091948Z",
+  "databaseRollback": false,
+  "databaseSchemaMutation": false
+}

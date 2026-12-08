@@ -1,0 +1,957 @@
+{
+  "action": "verify",
+  "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:7de1c302d07d0d97215bc4f99412e2d428aa5179",
+  "validation": {
+    "checkedAt": "2026-12-08T09:21:49.916Z",
+    "sites": 60,
+    "pages": 1598,
+    "aliases": 1538,
+    "sourceImages": 1420,
+    "uniqueAnalyticsIds": 60,
+    "existingSitesChecked": 55,
+    "results": [
+      {
+        "domain": "sinagslots.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 49,
+        "aliases": 48,
+        "websiteId": "e6884392-1bb0-5e63-9ba2-1a410768b6a3",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "perlasslots.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "0268ccc1-b82e-54ba-ace2-2b5bbecd29eb",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "gintoslots.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 49,
+        "aliases": 48,
+        "websiteId": "af1979fc-e771-5f31-bb10-b4078fb76c1b",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "talaslots.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 19,
+        "aliases": 18,
+        "websiteId": "441f8155-a574-554b-b9e4-241a29a0bbf1",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "alonslots.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "2a4cd1aa-7e1c-544a-b206-95e8cf8e697e",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "ligayaslots.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "46973f67-4759-55f4-bcdf-08324d34fc5c",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "kislapslots.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "263dc53d-8549-515b-ba72-24a8797a1407",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "saganaslots.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 24,
+        "aliases": 23,
+        "websiteId": "7bc8b642-fa69-5884-9038-c68855fe3c20",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "bituinslots.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 19,
+        "aliases": 18,
+        "websiteId": "4897015c-3228-53e8-a1d9-0ac594678010",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "mutyaslots.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "7c059c83-6678-5951-a290-c1132e8efe17",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "cebuslots.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 19,
+        "aliases": 18,
+        "websiteId": "3f4f701b-6021-54fc-939e-164e938d540d",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "luzonslots.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "7a1bee64-5f03-5e7d-b8ad-be83a3cdb591",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "davaoslots.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "433d1c11-2c2e-5506-aad1-977db1b9a83c",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "pinasslots.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 49,
+        "aliases": 48,
+        "websiteId": "b0e75cdb-5791-534e-a9e8-4369d4985678",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "visayasslots.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "700da021-4a60-58f4-ab66-05fd213e7006",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "mindanaoslots.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "8d089ef3-0ae9-5e22-a78c-b85d713b1020",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "mahikaslots.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 40,
+        "aliases": 39,
+        "websiteId": "e2b41d8c-4606-5619-ace2-3dd6a77fe1bf",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "dilagslots.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 49,
+        "aliases": 48,
+        "websiteId": "4a14eaf9-420e-5f0d-bcf3-150b5b86fe75",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "hirayaslots.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "ee5fab3e-bf5b-50ea-86d3-14a36be9b4de",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "hiyasslots.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "296731b7-9739-57bc-8933-42e37ff080ae",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "harayabet.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "7ad05723-9fec-5d03-abfc-404b8878c375",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "hiwagabet.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "54be320e-e44d-5cd3-8ef8-01c5a16e8792",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "silahisbet.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 49,
+        "aliases": 48,
+        "websiteId": "abe371ac-4ccd-51f1-af52-39e0a31647cb",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "dalisaybet.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "3ef8ef24-6a53-5289-810e-6b1177ca600c",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "liwaywaybet.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "555b314f-41c1-5cd1-8844-6c225bb2bcfb",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "silakbobet.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "6853df79-11c6-5da5-a1c3-cbc93fc4ddbf",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "amihanbet.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "6053e420-8feb-52b9-9f27-5854b47d3b8a",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "habagatbet.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 49,
+        "aliases": 48,
+        "websiteId": "93c1f244-7465-5d9c-b506-16501f547adb",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "himigbet.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 19,
+        "aliases": 18,
+        "websiteId": "f80ba0a8-495a-5198-b487-0b5770fbe5ba",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "hirangbet.com",
+        "language": "en-PH",
+        "audience": "PH",
+        "pages": 19,
+        "aliases": 18,
+        "websiteId": "5671f2ad-ee20-5b06-a4d7-566280549f4d",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "padmaslots.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 49,
+        "aliases": 48,
+        "websiteId": "388a2f70-a8ad-54b6-8eb1-9e189deec7cb",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "meghnaslots.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "7948acaa-e157-52af-a824-3b0eee19932b",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "jamunaslots.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "81d4d8a4-e6db-5467-98ba-2c8420f9a764",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "bongoslots.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 49,
+        "aliases": 48,
+        "websiteId": "0212a818-2ac3-595a-96fa-434e0cd0f643",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "dhakaslots.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 24,
+        "aliases": 23,
+        "websiteId": "32aaeb2b-9583-5118-b475-d8f132c5ee5f",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "sylhetslots.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "2be856fc-cd06-5936-a2b5-befb6cf46043",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "khulnaslots.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 19,
+        "aliases": 18,
+        "websiteId": "4ca0c99d-6863-5515-9be1-705da4284e90",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "akashslots.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "5b98b893-7b2a-57cc-a7c2-dce4675986fa",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "nodislots.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 24,
+        "aliases": 23,
+        "websiteId": "cbc0df8a-f690-52b8-bfdd-e1d0efc249fd",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "meghslots.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 49,
+        "aliases": 48,
+        "websiteId": "6784f10e-678d-5195-a8e7-5025e06c0a7a",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "shonaslots.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 49,
+        "aliases": 48,
+        "websiteId": "665651ed-5f87-56d7-8ba2-91ff949bcf9a",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "rangpurslots.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 39,
+        "aliases": 38,
+        "websiteId": "87086843-538e-5aa1-94c0-9e7e334979de",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "kusumslots.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "60d601bd-98a0-574f-a3d5-a72b92708e71",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "fagunslots.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 49,
+        "aliases": 48,
+        "websiteId": "bc1fd637-d06b-5bb5-8103-05a0880aeae3",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "notunslots.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 19,
+        "aliases": 18,
+        "websiteId": "fa5b4bec-e75e-5522-9d3e-315ebffdd049",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "sobujslots.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "7d9d4b00-b053-5fb6-98cf-f60bb68b0a90",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "chomokslots.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 49,
+        "aliases": 48,
+        "websiteId": "04c1bb25-8651-55ee-8550-37135258e313",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "bijoyslots.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "a5da1b4a-7c4c-5449-b6bb-c494752c822f",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "shokalslots.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 49,
+        "aliases": 48,
+        "websiteId": "544af97a-8957-5f5d-9343-d47b1a07fc14",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "rupshaslots.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 19,
+        "aliases": 18,
+        "websiteId": "5acd054f-c4b1-591f-bbf0-6b851585e15b",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "jhilikbet.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "f13d63b6-d739-5502-9504-48d98ee63b8c",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "jochhonabet.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 19,
+        "aliases": 18,
+        "websiteId": "903a9d8a-df40-5983-a00f-3bc9a5089579",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "ronginbet.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "391f03ac-9c47-5edc-94de-d7ac8a8b4cd6",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "rupalibet.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 19,
+        "aliases": 18,
+        "websiteId": "1c5aec66-0e1e-5745-b260-57f527d22dcc",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "shonarbet.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "60a40158-bf08-5a07-a113-9da09b9d81a2",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "polashbet.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 39,
+        "aliases": 38,
+        "websiteId": "77a9b2fe-07f2-5f9e-8b38-f8af4a15da88",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "bokulbet.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "7db162e1-1960-5059-a073-1f3ec7732890",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "shiulibet.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 18,
+        "aliases": 17,
+        "websiteId": "421aeb99-af6e-598e-a29a-95eaf64696cf",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "jhinukbet.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 40,
+        "aliases": 39,
+        "websiteId": "44b7b730-9410-5482-9b88-07123b1edf2c",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      },
+      {
+        "domain": "mitalibet.com",
+        "language": "bn-BD",
+        "audience": "BD",
+        "pages": 19,
+        "aliases": 18,
+        "websiteId": "02c53243-82cd-5ce7-b31d-4b6c5f76e6cb",
+        "fullNativeBodies": true,
+        "search": true,
+        "sitemap": true,
+        "robots": true
+      }
+    ],
+    "existing": [
+      {
+        "domain": "cinejogora.com",
+        "status": 200
+      },
+      {
+        "domain": "jogonova.com.br",
+        "status": 200
+      },
+      {
+        "domain": "exploraslots.com",
+        "status": 200
+      },
+      {
+        "domain": "telamundo.com.br",
+        "status": 200
+      },
+      {
+        "domain": "centraldogiro.com",
+        "status": 200
+      },
+      {
+        "domain": "pixeltelabr.com",
+        "status": 200
+      },
+      {
+        "domain": "brasilgiro.com",
+        "status": 200
+      },
+      {
+        "domain": "faroldoslots.com.br",
+        "status": 200
+      },
+      {
+        "domain": "telaflixbrasil.com.br",
+        "status": 200
+      },
+      {
+        "domain": "jogopixelbr.com.br",
+        "status": 200
+      },
+      {
+        "domain": "universogiro.com.br",
+        "status": 200
+      },
+      {
+        "domain": "arcopg.com.br",
+        "status": 200
+      },
+      {
+        "domain": "brisa777.com.br",
+        "status": 200
+      },
+      {
+        "domain": "nexopg.com.br",
+        "status": 200
+      },
+      {
+        "domain": "pulsopg.com.br",
+        "status": 200
+      },
+      {
+        "domain": "velapg.com.br",
+        "status": 200
+      },
+      {
+        "domain": "brilhopg.com.br",
+        "status": 200
+      },
+      {
+        "domain": "luapg777.com.br",
+        "status": 200
+      },
+      {
+        "domain": "ritmo777.com.br",
+        "status": 200
+      },
+      {
+        "domain": "trevopg777.com.br",
+        "status": 200
+      },
+      {
+        "domain": "vivapg777.com.br",
+        "status": 200
+      },
+      {
+        "domain": "cinetelaviva.com.br",
+        "status": 200
+      },
+      {
+        "domain": "jogosradar.com",
+        "status": 200
+      },
+      {
+        "domain": "rotadosjogos.com.br",
+        "status": 200
+      },
+      {
+        "domain": "mapadosslots.com.br",
+        "status": 200
+      },
+      {
+        "domain": "alunslot.com",
+        "status": 200
+      },
+      {
+        "domain": "cerahspin.com",
+        "status": 200
+      },
+      {
+        "domain": "embunspin.com",
+        "status": 200
+      },
+      {
+        "domain": "jackpotrimba.id",
+        "status": 200
+      },
+      {
+        "domain": "kasinoaruna.com",
+        "status": 200
+      },
+      {
+        "domain": "kasinokilau.com",
+        "status": 200
+      },
+      {
+        "domain": "kasinopijar.com",
+        "status": 200
+      },
+      {
+        "domain": "kasinosenja.id",
+        "status": 200
+      },
+      {
+        "domain": "kilaujackpot.id",
+        "status": 200
+      },
+      {
+        "domain": "kiranaspin.com",
+        "status": 200
+      },
+      {
+        "domain": "koinlentera.com",
+        "status": 200
+      },
+      {
+        "domain": "koinpijar.id",
+        "status": 200
+      },
+      {
+        "domain": "lenterareel.com",
+        "status": 200
+      },
+      {
+        "domain": "mahkotareel.com",
+        "status": 200
+      },
+      {
+        "domain": "mahkotaspin.id",
+        "status": 200
+      },
+      {
+        "domain": "putaremas.id",
+        "status": 200
+      },
+      {
+        "domain": "putarhoki.id",
+        "status": 200
+      },
+      {
+        "domain": "putarpermata.com",
+        "status": 200
+      },
+      {
+        "domain": "reelceria.id",
+        "status": 200
+      },
+      {
+        "domain": "reelnusa.id",
+        "status": 200
+      },
+      {
+        "domain": "reelpelangi.id",
+        "status": 200
+      },
+      {
+        "domain": "reelrimba.com",
+        "status": 200
+      },
+      {
+        "domain": "reelsenja.com",
+        "status": 200
+      },
+      {
+        "domain": "slotaruna.id",
+        "status": 200
+      },
+      {
+        "domain": "slotlentera.id",
+        "status": 200
+      },
+      {
+        "domain": "slotmentari.id",
+        "status": 200
+      },
+      {
+        "domain": "slotseruni.com",
+        "status": 200
+      },
+      {
+        "domain": "spinpermata.id",
+        "status": 200
+      },
+      {
+        "domain": "spinseruni.id",
+        "status": 200
+      },
+      {
+        "domain": "tirtareel.com",
+        "status": 200
+      }
+    ]
+  }
+}

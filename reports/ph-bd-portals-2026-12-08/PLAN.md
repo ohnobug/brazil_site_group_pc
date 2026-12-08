@@ -8,6 +8,10 @@
 
 ## 独立提交
 
-数据及原生访问兼容提交：b7c4514。原创界面提交：2e8011bb34220d32168f758db14cb22e270ab18f。界面精确回退：`git revert --no-edit cbd3c3ae660b614b26da11cee1349fc9625e4ba1 ab6e83db663d47d3bf5ef9533f76f967ef4f8355 2e8011bb34220d32168f758db14cb22e270ab18f`，保留来源映射、图片、文章数据与兼容路由。管理端语言选项提交：bab225be41aa6d0f96d2e98b117244be5629c30a。
+数据及原生访问兼容提交：b7c4514。原创界面提交：2e8011bb34220d32168f758db14cb22e270ab18f。界面精确回退：`git revert --no-edit 248ad5b4b073943311058d747ba35273ed771ec9 7851cc9e06561e15f77ae864dab97c0a45d76cc9 28b2fb42edf0e610af9496180feee9dad4075043 cbd3c3ae660b614b26da11cee1349fc9625e4ba1 ab6e83db663d47d3bf5ef9533f76f967ef4f8355 2e8011bb34220d32168f758db14cb22e270ab18f`，保留来源映射、图片、文章数据与兼容路由。管理端语言选项提交：bab225be41aa6d0f96d2e98b117244be5629c30a。
 
 图标独立提交：ab6e83db663d47d3bf5ef9533f76f967ef4f8355。发布前已合入另一任务已上线的 d7adbdc77d08f97153b48cccef26e51c13804add，避免覆盖巴西和印尼站的新界面；合并后 116 项测试全部通过。该版本额外保存为 checkpoint/ph-bd-live-before-20261208。
+
+2026-12-08 已正式发布：PC 7de1c302d07d0d97215bc4f99412e2d428aa5179，Admin bab225be41aa6d0f96d2e98b117244be5629c30a，API 保持 53c7c802ee2ed0efa09044d33fe4a538e59d616f。发布标签 release/ph-bd-portals-20261208 已分别推送 PC 和 Admin 仓库；恢复标签 rollback/ph-bd-portals-20261208 指向 e12b80242ceb1646c64c7ea8d74d60871192c725，已验证保留所有 1,598 篇文章、1,420 张图片及原有 55 站。
+
+最终检查：118 项测试通过；60 站地区内容检查零问题；1,598 页线上正文、1,538 条来源跳转及 1,420 张图片校验通过；115 个新旧站公网 HTTPS 正常；240 个本地响应式场景与 120 个公网浏览器场景通过。本地首次检查有一个导航超时，保留首次结果并单独重测通过。最终发布、备份与恢复记录见 README.md。
