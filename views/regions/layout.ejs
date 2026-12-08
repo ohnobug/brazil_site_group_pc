@@ -15,7 +15,7 @@
 <div class="r-market"><span><%= ui.audience %></span><span><%= profile.country==='PH'?'English · Philippines':'বাংলা · বাংলাদেশ' %></span></div>
 <header class="r-header">
  <a class="r-brand" href="/" aria-label="<%= profile.name %>"><span class="r-mark" aria-hidden="true"><%= profile.name.charAt(0) %></span><span><%= profile.name %><small><%= ui.market %></small></span></a>
- <nav aria-label="<%= ui.all %>"><a href="/" <%- pathname==='/'?'aria-current="page"':'' %>><%= ui.home %></a><a href="/games" <%- pathname==='/games'?'aria-current="page"':'' %>><%= ui.games %></a><a href="/guides" <%- pathname==='/guides'?'aria-current="page"':'' %>><%= ui.guides %></a><a href="/about" <%- pathname==='/about'?'aria-current="page"':'' %>><%= ui.about %></a></nav>
+ <nav aria-label="<%= ui.all %>"><a href="/" <%- page==='home'?'aria-current="page"':'' %>><%= ui.home %></a><a href="/games"><%= ui.games %></a><a href="/guides"><%= ui.guides %></a><a href="/about"><%= ui.about %></a></nav>
  <form class="r-search" action="/search" role="search"><label class="r-sr" for="search"><%= ui.search %></label><input id="search" name="q" value="<%= q %>" placeholder="<%= ui.search %>" maxlength="200"><button type="submit" aria-label="<%= ui.search %>">⌕</button></form>
 </header>
 <main id="main" class="r-main">
