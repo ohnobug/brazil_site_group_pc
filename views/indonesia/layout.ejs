@@ -5,8 +5,9 @@
 <main id="konten" class="i-main"><% if(site.domain.endsWith('.test')){ %><p class="i-preview">Pratinjau lokal · penerjemahan belum diterbitkan</p><% } %>
 <% if(page==='home'){ %>
  <%- include('ad',{placement:'home_top'}) %>
+ <p class="i-home-provenance">Arsip terjemahan · <%= profile.reference %> · 4 Desember 2026</p>
  <%- include('../design/home',{
-   name:site.name,intro:description,total:entries.length,visual,
+   name:site.name,intro:selected?.summary||description,total:entries.length,visual,
    games:games.map(a=>({...a,name:a.gameName,category:profile.groups[a.group]?.name})),
    readings:articles.filter(a=>!['game','policy','collection'].includes(a.kind)).map(a=>({...a,category:profile.groups[a.group]?.name})),
    topics:groups,studios,catalogPath:games.length?'/permainan':'/panduan',searchPath:'/cari',studioPath:'/permainan?studio=',
