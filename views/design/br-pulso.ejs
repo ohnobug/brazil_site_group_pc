@@ -1,0 +1,2 @@
+<header class="vd-pulso-heading"><span class="vd-kicker">Jogos, ideias e modos de ler</span><h1><%= name %></h1><p><%= intro %></p></header>
+<div class="vd-pulso-timeline"><% pool.slice(0,5).forEach((item,i)=>{ %><a href="<%= item.path %>"><span class="vd-pulso-index">0<%= i+1 %></span><img src="<%= item.image %>" alt="<%= item.name||item.title %>" width="320" height="240"><div><small><%= item.provider||item.category||l.read %></small><h2><%= item.name||item.title %></h2><p><%= item.summary %></p></div><span class="vd-pulso-arrow">↗</span></a><% }) %></div>

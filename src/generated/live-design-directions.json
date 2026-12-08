@@ -1,42 +1,282 @@
 {
-  "reelrimba":{"mode":"lobby","tone":"forest","frame":"rail","font":"sans","reference":"10bb.com.br"},
-  "kasinopijar":{"mode":"gazette","tone":"ink","frame":"masthead","font":"serif","reference":"18gbet.com.br"},
-  "embunspin":{"mode":"appstore","tone":"cloud","frame":"compact","font":"sans","reference":"1948bet.com.br"},
-  "slotseruni":{"mode":"journal","tone":"paper","frame":"masthead","font":"serif","reference":"121betbet.com.br"},
-  "tirtareel":{"mode":"directory","tone":"sea","frame":"compact","font":"mono","reference":"3355win.com.br"},
-  "putarpermata":{"mode":"handbook","tone":"linen","frame":"rail","font":"serif","reference":"47qq.com.br"},
-  "cerahspin":{"mode":"cinema","tone":"wine","frame":"compact","font":"sans","reference":"455luck.com.br"},
-  "koinlentera":{"mode":"dossier","tone":"copper","frame":"masthead","font":"serif","reference":"48x.com.br"},
-  "kasinoaruna":{"mode":"newspaper","tone":"newsprint","frame":"masthead","font":"serif","reference":"099betbet.com.br"},
-  "lenterareel":{"mode":"arcade","tone":"electric","frame":"compact","font":"mono","reference":"27gamebet.com.br"},
-  "alunslot":{"mode":"gallery","tone":"gallery","frame":"masthead","font":"serif","reference":"148betbet.com.br"},
-  "kiranaspin":{"mode":"ledger","tone":"blueprint","frame":"rail","font":"sans","reference":"222hot.com.br"},
-  "mahkotareel":{"mode":"theatre","tone":"royal","frame":"masthead","font":"serif","reference":"192bet.com.br"},
-  "kasinokilau":{"mode":"almanac","tone":"ochre","frame":"compact","font":"serif","reference":"23betbet.com.br"},
-  "reelsenja":{"mode":"columns","tone":"terracotta","frame":"masthead","font":"serif","reference":"255bet.com.br"},
-  "reelnusa":{"mode":"mosaic","tone":"island","frame":"compact","font":"sans","reference":"26hbet.com.br"},
-  "spinpermata":{"mode":"atlas","tone":"midnight","frame":"rail","font":"sans","reference":"186betbet.com.br"},
-  "slotaruna":{"mode":"accordion","tone":"botanical","frame":"compact","font":"serif","reference":"27ff.com.br"},
-  "kasinosenja":{"mode":"comparison","tone":"peach","frame":"masthead","font":"sans","reference":"34bet.com.br"},
-  "mahkotaspin":{"mode":"dashboard","tone":"steel","frame":"rail","font":"sans","reference":"2090winbet.com.br"},
-  "reelceria":{"mode":"ribbon","tone":"mint","frame":"compact","font":"sans","reference":"35cbet.com.br"},
-  "kilaujackpot":{"mode":"knowledge","tone":"library","frame":"masthead","font":"serif","reference":"3633betbet.com.br"},
-  "slotlentera":{"mode":"blueprint","tone":"cyan","frame":"compact","font":"mono","reference":"43rbet.com.br"},
-  "putarhoki":{"mode":"digest","tone":"plum","frame":"masthead","font":"serif","reference":"444tigerbet.com.br"},
-  "putaremas":{"mode":"fieldbook","tone":"goldpaper","frame":"rail","font":"serif","reference":"516betbet.com.br"},
-  "jackpotrimba":{"mode":"woodland","tone":"moss","frame":"compact","font":"sans","reference":"522betbet.com.br"},
-  "spinseruni":{"mode":"posters","tone":"rose","frame":"masthead","font":"sans","reference":"551xbet.com.br"},
-  "reelpelangi":{"mode":"triptych","tone":"rainbow","frame":"compact","font":"sans","reference":"552xbet.com.br"},
-  "slotmentari":{"mode":"folio","tone":"sunflower","frame":"masthead","font":"serif","reference":"55simbet.com.br"},
-  "koinpijar":{"mode":"index","tone":"terminal","frame":"rail","font":"mono","reference":"55ubet.com.br"},
-  "arco":{"mode":"newspaper","tone":"newsprint","frame":"masthead","font":"serif","reference":"existing-source"},
-  "brisa":{"mode":"gallery","tone":"island","frame":"compact","font":"sans","reference":"existing-source"},
-  "nexo":{"mode":"lobby","tone":"midnight","frame":"rail","font":"sans","reference":"existing-source"},
-  "pulso":{"mode":"posters","tone":"plum","frame":"masthead","font":"sans","reference":"existing-source"},
-  "vela":{"mode":"handbook","tone":"library","frame":"rail","font":"serif","reference":"existing-source"},
-  "brilho":{"mode":"theatre","tone":"royal","frame":"masthead","font":"serif","reference":"existing-source"},
-  "lua":{"mode":"cinema","tone":"ink","frame":"compact","font":"sans","reference":"existing-source"},
-  "ritmo":{"mode":"gazette","tone":"terracotta","frame":"masthead","font":"serif","reference":"existing-source"},
-  "trevo":{"mode":"accordion","tone":"botanical","frame":"compact","font":"serif","reference":"existing-source"},
-  "viva":{"mode":"appstore","tone":"cloud","frame":"compact","font":"sans","reference":"existing-source"}
+  "reelrimba": {
+    "mode": "lobby",
+    "tone": "forest",
+    "frame": "rail",
+    "font": "sans",
+    "reference": "10bb.com.br"
+  },
+  "kasinopijar": {
+    "mode": "gazette",
+    "tone": "ink",
+    "frame": "masthead",
+    "font": "serif",
+    "reference": "18gbet.com.br"
+  },
+  "embunspin": {
+    "mode": "appstore",
+    "tone": "cloud",
+    "frame": "compact",
+    "font": "sans",
+    "reference": "1948bet.com.br"
+  },
+  "slotseruni": {
+    "mode": "journal",
+    "tone": "paper",
+    "frame": "masthead",
+    "font": "serif",
+    "reference": "121betbet.com.br"
+  },
+  "tirtareel": {
+    "mode": "directory",
+    "tone": "sea",
+    "frame": "compact",
+    "font": "mono",
+    "reference": "3355win.com.br"
+  },
+  "putarpermata": {
+    "mode": "handbook",
+    "tone": "linen",
+    "frame": "rail",
+    "font": "serif",
+    "reference": "47qq.com.br"
+  },
+  "cerahspin": {
+    "mode": "cinema",
+    "tone": "wine",
+    "frame": "compact",
+    "font": "sans",
+    "reference": "455luck.com.br"
+  },
+  "koinlentera": {
+    "mode": "dossier",
+    "tone": "copper",
+    "frame": "masthead",
+    "font": "serif",
+    "reference": "48x.com.br"
+  },
+  "kasinoaruna": {
+    "mode": "newspaper",
+    "tone": "newsprint",
+    "frame": "masthead",
+    "font": "serif",
+    "reference": "099betbet.com.br"
+  },
+  "lenterareel": {
+    "mode": "arcade",
+    "tone": "electric",
+    "frame": "compact",
+    "font": "mono",
+    "reference": "27gamebet.com.br"
+  },
+  "alunslot": {
+    "mode": "gallery",
+    "tone": "gallery",
+    "frame": "masthead",
+    "font": "serif",
+    "reference": "148betbet.com.br"
+  },
+  "kiranaspin": {
+    "mode": "ledger",
+    "tone": "blueprint",
+    "frame": "rail",
+    "font": "sans",
+    "reference": "222hot.com.br"
+  },
+  "mahkotareel": {
+    "mode": "theatre",
+    "tone": "royal",
+    "frame": "masthead",
+    "font": "serif",
+    "reference": "192bet.com.br"
+  },
+  "kasinokilau": {
+    "mode": "almanac",
+    "tone": "ochre",
+    "frame": "compact",
+    "font": "serif",
+    "reference": "23betbet.com.br"
+  },
+  "reelsenja": {
+    "mode": "columns",
+    "tone": "terracotta",
+    "frame": "masthead",
+    "font": "serif",
+    "reference": "255bet.com.br"
+  },
+  "reelnusa": {
+    "mode": "mosaic",
+    "tone": "island",
+    "frame": "compact",
+    "font": "sans",
+    "reference": "26hbet.com.br"
+  },
+  "spinpermata": {
+    "mode": "atlas",
+    "tone": "midnight",
+    "frame": "rail",
+    "font": "sans",
+    "reference": "186betbet.com.br"
+  },
+  "slotaruna": {
+    "mode": "accordion",
+    "tone": "botanical",
+    "frame": "compact",
+    "font": "serif",
+    "reference": "27ff.com.br"
+  },
+  "kasinosenja": {
+    "mode": "comparison",
+    "tone": "peach",
+    "frame": "masthead",
+    "font": "sans",
+    "reference": "34bet.com.br"
+  },
+  "mahkotaspin": {
+    "mode": "dashboard",
+    "tone": "steel",
+    "frame": "rail",
+    "font": "sans",
+    "reference": "2090winbet.com.br"
+  },
+  "reelceria": {
+    "mode": "ribbon",
+    "tone": "mint",
+    "frame": "compact",
+    "font": "sans",
+    "reference": "35cbet.com.br"
+  },
+  "kilaujackpot": {
+    "mode": "knowledge",
+    "tone": "library",
+    "frame": "masthead",
+    "font": "serif",
+    "reference": "3633betbet.com.br"
+  },
+  "slotlentera": {
+    "mode": "blueprint",
+    "tone": "cyan",
+    "frame": "compact",
+    "font": "mono",
+    "reference": "43rbet.com.br"
+  },
+  "putarhoki": {
+    "mode": "digest",
+    "tone": "plum",
+    "frame": "masthead",
+    "font": "serif",
+    "reference": "444tigerbet.com.br"
+  },
+  "putaremas": {
+    "mode": "fieldbook",
+    "tone": "goldpaper",
+    "frame": "rail",
+    "font": "serif",
+    "reference": "516betbet.com.br"
+  },
+  "jackpotrimba": {
+    "mode": "woodland",
+    "tone": "moss",
+    "frame": "compact",
+    "font": "sans",
+    "reference": "522betbet.com.br"
+  },
+  "spinseruni": {
+    "mode": "posters",
+    "tone": "rose",
+    "frame": "masthead",
+    "font": "sans",
+    "reference": "551xbet.com.br"
+  },
+  "reelpelangi": {
+    "mode": "triptych",
+    "tone": "rainbow",
+    "frame": "compact",
+    "font": "sans",
+    "reference": "552xbet.com.br"
+  },
+  "slotmentari": {
+    "mode": "folio",
+    "tone": "sunflower",
+    "frame": "masthead",
+    "font": "serif",
+    "reference": "55simbet.com.br"
+  },
+  "koinpijar": {
+    "mode": "index",
+    "tone": "terminal",
+    "frame": "rail",
+    "font": "mono",
+    "reference": "55ubet.com.br"
+  },
+  "arco": {
+    "mode": "br-arco",
+    "tone": "newsprint",
+    "frame": "masthead",
+    "font": "serif",
+    "reference": "existing-source"
+  },
+  "brisa": {
+    "mode": "br-brisa",
+    "tone": "island",
+    "frame": "compact",
+    "font": "sans",
+    "reference": "existing-source"
+  },
+  "nexo": {
+    "mode": "br-nexo",
+    "tone": "midnight",
+    "frame": "rail",
+    "font": "sans",
+    "reference": "existing-source"
+  },
+  "pulso": {
+    "mode": "br-pulso",
+    "tone": "plum",
+    "frame": "masthead",
+    "font": "sans",
+    "reference": "existing-source"
+  },
+  "vela": {
+    "mode": "br-vela",
+    "tone": "library",
+    "frame": "rail",
+    "font": "serif",
+    "reference": "existing-source"
+  },
+  "brilho": {
+    "mode": "br-brilho",
+    "tone": "royal",
+    "frame": "masthead",
+    "font": "serif",
+    "reference": "existing-source"
+  },
+  "lua": {
+    "mode": "br-lua",
+    "tone": "ink",
+    "frame": "compact",
+    "font": "sans",
+    "reference": "existing-source"
+  },
+  "ritmo": {
+    "mode": "br-ritmo",
+    "tone": "terracotta",
+    "frame": "masthead",
+    "font": "serif",
+    "reference": "existing-source"
+  },
+  "trevo": {
+    "mode": "br-trevo",
+    "tone": "botanical",
+    "frame": "compact",
+    "font": "serif",
+    "reference": "existing-source"
+  },
+  "viva": {
+    "mode": "br-viva",
+    "tone": "cloud",
+    "frame": "compact",
+    "font": "sans",
+    "reference": "existing-source"
+  }
 }

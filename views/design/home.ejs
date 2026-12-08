@@ -1,6 +1,7 @@
 <% const l=labels, pool=games.length?games:readings, lead=pool[0], secondary=pool.slice(1), topicLinks=topics.filter(t=>t.count>0), mode=visual.mode; %>
 <div class="vd vd-home-<%= mode %>" data-composition="<%= mode %>">
-<% if(mode==='lobby'){ %>
+<% if(mode.startsWith('br-')){ %><%- include(mode,{pool,lead,secondary,topicLinks,l}) %>
+<% }else if(mode==='lobby'){ %>
  <div class="vd-lobby-head"><div><p class="vd-kicker"><%= l.collection %></p><h1><%= name %></h1><p class="vd-deck"><%= intro %></p></div><a class="vd-action" href="<%= catalogPath %>"><%= l.explore %> ↗</a></div>
  <div class="vd-lobby-stage"><% pool.slice(0,5).forEach((item,i)=>{ %><div class="vd-lobby-item vd-item-<%= i %>"><%- include('tile',{item,labels:l,detail:i===0,eager:true}) %></div><% }) %></div>
  <nav class="vd-chip-nav" aria-label="<%= l.topics %>"><% topicLinks.forEach(t=>{ %><a href="<%= t.path %>"><%= t.name %> <b><%= t.count %></b></a><% }) %></nav>
