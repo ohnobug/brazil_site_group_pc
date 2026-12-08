@@ -1,6 +1,7 @@
 import type {Request,Response} from 'express';
 import type {PublicArticle,PublicContent} from '../shared/types/content';
 import raw from './generated/benchmark-expansion.json';
+import liveDirections from './generated/live-design-directions.json';
 
 type Entry={id:string;path:string;aliases:string[];kind:string;group:string;games:string[];title:string;slug:string;image:string;imageAlt:string;intent:string;term:string;focus:string;words:number;sourceWords:number};
 type Profile={key:string;headline:string;intro:string;marker:string;groups:Record<string,string>;entries:Entry[];games:{key:string;name:string;path:string;image:string;provider?:string}[]};
@@ -86,7 +87,7 @@ export function renderExpandedBenchmark(req:Request,res:Response,data:PublicCont
  const readingPicks:Story[]=[];for(let round=0;round<5;round++)for(const list of byGame.values())if(list[round])readingPicks.push(list[round]);
  if(!readingPicks.length)readingPicks.push(...content.filter(e=>!['game','collection','studio'].includes(e.kind)));
  const title=path==='/'?data.site.name+' · Jogos, guias e conceitos':heading+' · '+data.site.name;
- res.status(status).render('benchmarks/expanded/layout',{site:data.site,design,profile,entries,stories:content,readingPicks,games,groups,studios,provider,page,selected,items:items.slice((pageNumber-1)*pageSize,pageNumber*pageSize),heading,title,description,related,q,studio,game,kind,total,pages,pageNumber,pagination,path,preview,
+ res.status(status).render('benchmarks/expanded/layout',{site:data.site,design,profile,visual:(liveDirections as Record<string,{mode:string;tone:string;frame:string;font:string}>)[profile.key],entries,stories:content,readingPicks,games,groups,studios,provider,page,selected,items:items.slice((pageNumber-1)*pageSize,pageNumber*pageSize),heading,title,description,related,q,studio,game,kind,total,pages,pageNumber,pagination,path,preview,
   canonical:'https://'+data.site.domain+path+(pageNumber>1?'?pagina='+pageNumber:''),noindex:preview||status===404||path==='/buscar'||!!studio||!!game||!!kind,
   privacyPath:policy(true)?.path||'/privacidade',termsPath:policy(false)?.path||'/termos',
   date:(value:string)=>{const d=new Date(value);return Number.isNaN(+d)?'':d.toLocaleDateString('pt-BR',{day:'numeric',month:'short',year:'numeric',timeZone:'America/Sao_Paulo'});},

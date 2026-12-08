@@ -1,0 +1,5 @@
+const fs=require('node:fs'),css=fs.readFileSync('public/design/individual-portals.css','utf8');
+const luminance=hex=>{if(hex.length===3)hex=[...hex].map(c=>c+c).join('');const rgb=hex.match(/../g).map(c=>parseInt(c,16)/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4);return rgb.reduce((n,v,i)=>n+v*[.2126,.7152,.0722][i],0);};
+const ratio=(a,b)=>{const l=[luminance(a),luminance(b)].sort((a,b)=>a-b);return (l[1]+.05)/(l[0]+.05);};
+const results=[...css.matchAll(/\.tone-([a-z]+)\{([^}]+)\}/g)].map(m=>{const v=Object.fromEntries([...m[2].matchAll(/--([\w-]+):#([\da-f]+)/g)].map(x=>[x[1],x[2]]));return {tone:m[1],text:ratio(v.text,v.bg),muted:Math.min(...[v.bg,v.surface,v.surface2].map(b=>ratio(v.muted,b))),accent:Math.min(...[v.bg,v.surface,v.surface2].map(b=>ratio(v.accent,b))),button:ratio(v['on-accent'],v.accent)};});
+fs.writeFileSync('reports/design-review-2026-12-08/contrast.json',JSON.stringify({checkedAt:new Date().toISOString(),method:'WCAG relative luminance; foreground against all three theme surfaces',results},null,2)+'\n');console.log(JSON.stringify(results.filter(r=>r.muted<4.5||r.accent<4.5||r.button<4.5)));
