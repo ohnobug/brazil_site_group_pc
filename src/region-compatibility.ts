@@ -4,7 +4,7 @@ type Profile={id:string;domain:string;language:string;entries:{id:string;path:st
 const profiles=Object.values(generated) as unknown as Profile[];
 /** Native article access retained when the independent regional UI is reverted. */
 export function regionCompatibilityMiddleware(req:Request,res:Response,next:NextFunction){
- if(req.method!=='GET')return next();
+ if(!['GET','HEAD'].includes(req.method))return next();
  const host=(req.headers.host||'').replace(/:\d+$/,'').toLowerCase();
  const p=profiles.find(p=>p.domain===host);if(!p||req.path==='/'||req.path.startsWith('/articles/')||['/sitemap.xml','/robots.txt','/api/content','/healthz'].includes(req.path))return next();
  const entry=p.entries.find(e=>e.path===req.path||e.sourcePath===req.path);
