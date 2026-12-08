@@ -1,0 +1,393 @@
+{
+  "completedAt": "2026-12-08T07:54:42.088823+00:00",
+  "before": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:53c7c802ee2ed0efa09044d33fe4a538e59d616f",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:ad68ea9bf4aa32eaab72cfcb59bce6dcf23c9117",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:a2bde9849f3e109555594964ff1b715d5fb26f74"
+  },
+  "after": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:53c7c802ee2ed0efa09044d33fe4a538e59d616f",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:ad68ea9bf4aa32eaab72cfcb59bce6dcf23c9117",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:d7adbdc77d08f97153b48cccef26e51c13804add"
+  },
+  "pcRevision": "d7adbdc77d08f97153b48cccef26e51c13804add",
+  "digest": [
+    "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:2b18e0b4f9baee447c909fae15ec2cdf29e8ecddc6cccaacc4fb9514250470a5"
+  ],
+  "checkpoint": "/opt/brazil-site-group/backups/live-design-20261208/20261208T075407Z",
+  "databaseMutation": false,
+  "rollbackImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:a2bde9849f3e109555594964ff1b715d5fb26f74",
+  "isolatedValidation": {
+    "checkedAt": "2026-12-08T07:54:07.179Z",
+    "sites": 40,
+    "pages": 2741,
+    "sourceAliases": 1051,
+    "verifiedSourceImages": 1551,
+    "uniqueAnalyticsIds": 40,
+    "distinctHomeCompositions": 40,
+    "indexCandidates": 123,
+    "noindexArchives": 898,
+    "results": [
+      {
+        "domain": "reelrimba.com",
+        "language": "id",
+        "pages": 39,
+        "aliases": 38,
+        "websiteId": "b3033ba2-da5b-593a-907e-cc7203851be1",
+        "composition": "lobby",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "kasinopijar.com",
+        "language": "id",
+        "pages": 49,
+        "aliases": 48,
+        "websiteId": "0bfa26a6-136b-5eed-b2f2-b4446b9fafca",
+        "composition": "gazette",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "embunspin.com",
+        "language": "id",
+        "pages": 24,
+        "aliases": 23,
+        "websiteId": "d691ffbc-7000-531c-8a44-da1d4945f1dd",
+        "composition": "appstore",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "slotseruni.com",
+        "language": "id",
+        "pages": 19,
+        "aliases": 18,
+        "websiteId": "1cb845b9-6a60-5551-ad5d-a0681fa4d3fd",
+        "composition": "journal",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "tirtareel.com",
+        "language": "id",
+        "pages": 39,
+        "aliases": 38,
+        "websiteId": "120b4cd2-6054-5c71-b44f-fd964f39ce21",
+        "composition": "directory",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "putarpermata.com",
+        "language": "id",
+        "pages": 40,
+        "aliases": 39,
+        "websiteId": "87e798f1-b911-5dc6-9462-d714458fdfc9",
+        "composition": "handbook",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "cerahspin.com",
+        "language": "id",
+        "pages": 39,
+        "aliases": 38,
+        "websiteId": "52edcd11-0bbe-5fae-81e3-12fe756e3b3d",
+        "composition": "cinema",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "koinlentera.com",
+        "language": "id",
+        "pages": 19,
+        "aliases": 18,
+        "websiteId": "bb039dc7-ae04-56ae-907e-80228f51b17d",
+        "composition": "dossier",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "kasinoaruna.com",
+        "language": "id",
+        "pages": 39,
+        "aliases": 38,
+        "websiteId": "8f8b79c1-dd15-5d77-ae0b-3ba4089139bd",
+        "composition": "newspaper",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "lenterareel.com",
+        "language": "id",
+        "pages": 19,
+        "aliases": 18,
+        "websiteId": "5f29881f-2b91-5fed-9333-2dbfcdf17cf8",
+        "composition": "arcade",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "alunslot.com",
+        "language": "id",
+        "pages": 39,
+        "aliases": 38,
+        "websiteId": "34d7eaa7-96bf-5f11-a364-ba7a757af091",
+        "composition": "gallery",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "kiranaspin.com",
+        "language": "id",
+        "pages": 40,
+        "aliases": 39,
+        "websiteId": "7a3753ff-928a-5cd5-92f0-f4a1356cc549",
+        "composition": "ledger",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "mahkotareel.com",
+        "language": "id",
+        "pages": 49,
+        "aliases": 48,
+        "websiteId": "eda22763-51e6-5207-961f-13c61892cba2",
+        "composition": "theatre",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "kasinokilau.com",
+        "language": "id",
+        "pages": 49,
+        "aliases": 48,
+        "websiteId": "c0602973-d4b0-5b90-af12-e358bc9e1265",
+        "composition": "almanac",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "reelsenja.com",
+        "language": "id",
+        "pages": 49,
+        "aliases": 48,
+        "websiteId": "b4429c1c-9e03-5360-aa6b-3188d619b91c",
+        "composition": "columns",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "reelnusa.id",
+        "language": "id",
+        "pages": 39,
+        "aliases": 38,
+        "websiteId": "49896526-ed72-5089-8247-39a12d074ae5",
+        "composition": "mosaic",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "spinpermata.id",
+        "language": "id",
+        "pages": 39,
+        "aliases": 38,
+        "websiteId": "f25bf9a0-a574-5d49-953a-446dd4bfd23f",
+        "composition": "atlas",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "slotaruna.id",
+        "language": "id",
+        "pages": 49,
+        "aliases": 48,
+        "websiteId": "7e1a81f8-7deb-562e-ac2a-8515ddc84ee7",
+        "composition": "accordion",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "kasinosenja.id",
+        "language": "id",
+        "pages": 40,
+        "aliases": 39,
+        "websiteId": "59c4b538-0cb1-5c88-8004-afb9730eafd6",
+        "composition": "comparison",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "mahkotaspin.id",
+        "language": "id",
+        "pages": 40,
+        "aliases": 39,
+        "websiteId": "3518006f-48b6-5cec-bff8-b8291da94471",
+        "composition": "dashboard",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "reelceria.id",
+        "language": "id",
+        "pages": 39,
+        "aliases": 38,
+        "websiteId": "9a775f75-4fa3-5fb8-8888-647d09db4499",
+        "composition": "ribbon",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "kilaujackpot.id",
+        "language": "id",
+        "pages": 40,
+        "aliases": 39,
+        "websiteId": "71def73c-5891-5775-8445-9e6f378d7305",
+        "composition": "knowledge",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "slotlentera.id",
+        "language": "id",
+        "pages": 40,
+        "aliases": 39,
+        "websiteId": "e3e8aa3b-930e-582a-9ee8-b7a537b37cf9",
+        "composition": "blueprint",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "putarhoki.id",
+        "language": "id",
+        "pages": 24,
+        "aliases": 23,
+        "websiteId": "9d928b9b-e20c-5341-b109-c8fdb0f5e9a8",
+        "composition": "digest",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "putaremas.id",
+        "language": "id",
+        "pages": 24,
+        "aliases": 23,
+        "websiteId": "81ae2220-50f7-575c-956f-aaa1b4be8cdd",
+        "composition": "fieldbook",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "jackpotrimba.id",
+        "language": "id",
+        "pages": 19,
+        "aliases": 18,
+        "websiteId": "bc809329-a5ed-5077-9367-37dfd763966d",
+        "composition": "woodland",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "spinseruni.id",
+        "language": "id",
+        "pages": 19,
+        "aliases": 18,
+        "websiteId": "fbefca9f-8c67-59ed-900b-395b855bcd99",
+        "composition": "posters",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "reelpelangi.id",
+        "language": "id",
+        "pages": 19,
+        "aliases": 18,
+        "websiteId": "8b1281dc-3b9f-5f52-a18f-bcf11b656ebd",
+        "composition": "triptych",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "slotmentari.id",
+        "language": "id",
+        "pages": 19,
+        "aliases": 18,
+        "websiteId": "bc7285cf-b3ae-5831-8678-5e64b17fb77e",
+        "composition": "folio",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "koinpijar.id",
+        "language": "id",
+        "pages": 19,
+        "aliases": 18,
+        "websiteId": "b921b5d4-4748-5798-ab40-f04b712b33cb",
+        "composition": "index",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "nexopg.com.br",
+        "language": "pt-BR",
+        "pages": 430,
+        "aliases": 6,
+        "websiteId": "ca8aa96d-513d-50d7-b2c6-3366f0993936",
+        "composition": "br-nexo",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "arcopg.com.br",
+        "language": "pt-BR",
+        "pages": 16,
+        "aliases": 6,
+        "websiteId": "573ce040-3943-5768-ae45-1665f7c42ce4",
+        "composition": "br-arco",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "velapg.com.br",
+        "language": "pt-BR",
+        "pages": 12,
+        "aliases": 6,
+        "websiteId": "99a7e486-9807-517d-b480-79bb22d1b393",
+        "composition": "br-vela",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "pulsopg.com.br",
+        "language": "pt-BR",
+        "pages": 18,
+        "aliases": 6,
+        "websiteId": "f67bb4a0-1a34-5193-b5bc-cb0d36ba0baa",
+        "composition": "br-pulso",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "brisa777.com.br",
+        "language": "pt-BR",
+        "pages": 17,
+        "aliases": 6,
+        "websiteId": "b9219065-54f0-5c31-99b5-65d29b46922c",
+        "composition": "br-brisa",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "brilhopg.com.br",
+        "language": "pt-BR",
+        "pages": 39,
+        "aliases": 6,
+        "websiteId": "7d88933e-a6f0-5b6a-aa6d-5252ef014265",
+        "composition": "br-brilho",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "luapg777.com.br",
+        "language": "pt-BR",
+        "pages": 198,
+        "aliases": 6,
+        "websiteId": "70904616-7923-501c-a2ce-f62de10c9546",
+        "composition": "br-lua",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "ritmo777.com.br",
+        "language": "pt-BR",
+        "pages": 319,
+        "aliases": 6,
+        "websiteId": "ebb625ea-c310-51cb-8524-ca7f3ee81a31",
+        "composition": "br-ritmo",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "trevopg777.com.br",
+        "language": "pt-BR",
+        "pages": 326,
+        "aliases": 6,
+        "websiteId": "8aa68efd-0a82-54e6-94c7-c9e824b2bc44",
+        "composition": "br-trevo",
+        "fullLiveBodyPreserved": true
+      },
+      {
+        "domain": "vivapg777.com.br",
+        "language": "pt-BR",
+        "pages": 345,
+        "aliases": 6,
+        "websiteId": "bf26ea04-a850-5a51-8c55-51173aeef049",
+        "composition": "br-viva",
+        "fullLiveBodyPreserved": true
+      }
+    ]
+  }
+}

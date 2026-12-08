@@ -1,0 +1,38 @@
+{
+  "project": "brazil-site-group",
+  "projectId": 2,
+  "diskFreeBytes": 124769587200,
+  "before": {
+    "creation_time": "2026-11-30T04:03:23.955Z",
+    "hard": {
+      "storage": 6442450944
+    },
+    "id": 2,
+    "ref": {
+      "id": 2,
+      "name": "brazil-site-group",
+      "owner_name": ""
+    },
+    "update_time": "2026-12-08T07:26:53.000Z",
+    "used": {
+      "storage": 6254322478
+    }
+  },
+  "after": {
+    "creation_time": "2026-11-30T04:03:23.955Z",
+    "hard": {
+      "storage": 10737418240
+    },
+    "id": 2,
+    "ref": {
+      "id": 2,
+      "name": "brazil-site-group",
+      "owner_name": ""
+    },
+    "update_time": "0001-01-01T00:00:00.000Z",
+    "used": {
+      "storage": 6254322478
+    }
+  },
+  "changed": true
+}
