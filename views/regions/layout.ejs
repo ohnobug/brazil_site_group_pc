@@ -6,7 +6,6 @@
  <meta name="robots" content="<%= noindex?'noindex, follow':'index, follow' %>"><link rel="canonical" href="<%= canonical %>">
  <meta property="og:title" content="<%= title %>"><meta property="og:description" content="<%= description %>"><meta property="og:type" content="<%= page==='article'?'article':'website' %>"><meta property="og:url" content="<%= canonical %>"><meta property="og:locale" content="<%= profile.language.replace('-','_') %>">
  <meta name="geo.region" content="<%= profile.country %>"><meta name="theme-color" content="<%= theme[0] %>">
- <link rel="icon" type="image/svg+xml" href="/regions/brands/<%= profile.key %>.svg">
  <link rel="stylesheet" href="/regions/site.css?v=20261208-2"><script type="application/ld+json"><%- json(schema) %></script>
  <% if(!preview && site.umami?.domain===profile.domain){ %><script defer src="<%= site.umami.scriptUrl %>" data-website-id="<%= site.umami.websiteId %>" data-domains="<%= profile.domain %>" data-do-not-track="true"></script><% } %>
 </head>
