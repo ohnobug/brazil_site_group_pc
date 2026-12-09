@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-09",
+  "baselineTag": "checkpoint/site-messages-20261209",
+  "baselineCommits": {
+    "api": "53c7c802ee2ed0efa09044d33fe4a538e59d616f",
+    "admin": "bab225be41aa6d0f96d2e98b117244be5629c30a",
+    "pc": "d960783c8c1064182d40a4e55bfeec72efa2486e"
+  },
+  "gitRevertCommands": {
+    "api": "git revert --no-edit 56034e057a5546f8f3beda0007b012fb135f60bb 67a49a1578257e698b2d06b189d25d088020eafa",
+    "admin": "git revert --no-edit 167f2bab6db53e8594ce7b77e84264b3b71ff1dc 5e02a1c1474d9f101fa8fbe9325301d9050d057e",
+    "pc": "git revert --no-edit 56b060643eac210357ece5702220c6545cd662ff cf2e3dfb17d55d4da5051b00c9f15e33c2322d46"
+  },
+  "verifiedPriorImages": {
+    "api": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:53c7c802ee2ed0efa09044d33fe4a538e59d616f",
+    "admin": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:bab225be41aa6d0f96d2e98b117244be5629c30a",
+    "pc": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:d960783c8c1064182d40a4e55bfeec72efa2486e"
+  },
+  "preserve": ["articles", "published content", "original images", "SVG masters", "JPEG derivatives", "site_reader_messages", "collection records", "analytics bindings"],
+  "databaseRollback": false,
+  "schema": "Additive site_reader_messages table, retained on code rollback; independent of workspace saves and exports.",
+  "recovery": "Prefer the verified prior images after checking current production versions for concurrent releases. A full feature rollback disables new contact submissions and inbox access; retain all existing messages and article data. Do not restore SQL without explicit user instruction.",
+  "serverCheckpoint": "/opt/brazil-site-group/backups/site-messages-20261209",
+  "editorialCheckpoint": "/opt/brazil-site-group/backups/site-messages-20261209/editorial/managed-before.json"
+}

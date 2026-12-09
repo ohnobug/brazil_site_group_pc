@@ -3,6 +3,8 @@ const folder='reports/site-messages-2026-12-09/',action=process.argv[2];
 if(!['candidate','promote','verify'].includes(action))throw Error('Expected candidate/promote/verify');
 const reviewed=JSON.parse(fs.readFileSync('E:/brazil_site_group/reports/site-messages-2026-12-09/preview-validation.json'));if(!reviewed.passed||reviewed.scenes!==9)throw Error('Browser review missing');
 const images={};for(const service of ['api','admin','pc']){const build=JSON.parse(fs.readFileSync(folder+'build-'+service+'.json'));const sha=build.actions.filter(a=>a.lastBuiltRevision?.SHA1).at(-1)?.lastBuiltRevision.SHA1;if(build.building||build.result!=='SUCCESS'||!/^[a-f0-9]{40}$/.test(sha||''))throw Error('Build incomplete: '+service);images[service]='46.250.237.49:8443/brazil-site-group/brazil-site-group-'+service+':'+sha;}
+const revisions={api:'56034e057a5546f8f3beda0007b012fb135f60bb',admin:'167f2bab6db53e8594ce7b77e84264b3b71ff1dc',pc:'56b060643eac210357ece5702220c6545cd662ff'};
+for(const [service,sha] of Object.entries(revisions))if(images[service].split(':').at(-1)!==sha)throw Error('CI is not the reviewed revision: '+service);
 const expected={API_IMAGE:'46.250.237.49:8443/brazil-site-group/brazil-site-group-api:53c7c802ee2ed0efa09044d33fe4a538e59d616f',ADMIN_IMAGE:'46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:bab225be41aa6d0f96d2e98b117244be5629c30a',PC_IMAGE:'46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:d960783c8c1064182d40a4e55bfeec72efa2486e'};
 if(action==='promote'){const c=JSON.parse(fs.readFileSync(folder+'candidate.json'));if(JSON.stringify(c.images)!==JSON.stringify(images)||!c.validation?.contact?.passed)throw Error('Candidate does not match release');}
 const source='E:/brazil_site_group/reports/ph-bd-portals-2026-12-08/';
@@ -33,6 +35,8 @@ def validate(pc,api,admin):
  out=node(pc,"fetch('http://"+admin+"/').then(r=>r.text()).then(async html=>{if(!html.includes('/brazil-admin/assets/'))throw Error('Wrong admin build base');const match=html.match(/src=\"([^\"]+\\.js)\"/);if(!match)throw Error('Admin entry missing');const entry=await(await fetch('http://"+admin+"'+match[1].replace('/brazil-admin',''))).text();if(!entry.includes('MessagesPanel-'))throw Error('Inbox not present in admin build');console.log('ok')}).catch(e=>{console.error(e);process.exitCode=1})",{})
  return {'native':{k:native[k] for k in ['sites','pages','sourceImages','uniqueAnalyticsIds','existingSitesChecked']},'contact':contact,'admin':True}
 if action=='candidate':
+ current=dict(line.split('=',1) for line in (root/'images.env').read_text().splitlines() if '=' in line)
+ for key,value in payload['expected'].items():assert current[key]==value,'Concurrent production release before candidate: '+key
  names={s:'site-messages-candidate-'+s+'-20261209' for s in images}
  for name in names.values():assert subprocess.run(['docker','inspect',name],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode!=0,'Candidate already exists'
  runtime.backup()
@@ -65,9 +69,16 @@ elif action=='promote':
     for key,value in payload['expected'].items():assert current[key]==value,'Concurrent production release: '+key
    yield
  runtime.exclusive=guarded
+ original_verify=runtime.verify_public
+ result=None
+ def verify_release():
+  global result
+  original_verify()
+  result=validate('brazil-site-group-production-pc-1','brazil-site-group-production-api-1','brazil-site-group-production-admin-1')
+ runtime.verify_public=verify_release
  runtime.promote(images)
- result=validate('brazil-site-group-production-pc-1','brazil-site-group-production-api-1','brazil-site-group-production-admin-1')
- print('ACTION_JSON='+json.dumps({'action':action,'completedAt':datetime.now(timezone.utc).isoformat(),'images':images,'previous':payload['expected'],'validation':result,'checkpoint':str(folder),'dataRollback':False}),flush=True)
+ digests={s:json.loads(subprocess.check_output(['docker','inspect',image],text=True))[0]['RepoDigests'] for s,image in images.items()}
+ print('ACTION_JSON='+json.dumps({'action':action,'completedAt':datetime.now(timezone.utc).isoformat(),'images':images,'digests':digests,'previous':payload['expected'],'validation':result,'checkpoint':str(folder),'dataRollback':False}),flush=True)
 else:
  result=validate('brazil-site-group-production-pc-1','brazil-site-group-production-api-1','brazil-site-group-production-admin-1')
  print('ACTION_JSON='+json.dumps({'action':action,'images':images,'validation':result}),flush=True)
