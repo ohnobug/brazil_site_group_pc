@@ -1,0 +1,22 @@
+{
+  "action": "promote",
+  "completedAt": "2026-12-09T05:16:57.450743+00:00",
+  "before": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:53c7c802ee2ed0efa09044d33fe4a538e59d616f",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:bab225be41aa6d0f96d2e98b117244be5629c30a",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:476287a5bc03ab3c9c773d25c6ca0949cf9cefaf"
+  },
+  "after": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:53c7c802ee2ed0efa09044d33fe4a538e59d616f",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:bab225be41aa6d0f96d2e98b117244be5629c30a",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:d960783c8c1064182d40a4e55bfeec72efa2486e"
+  },
+  "digests": {
+    "pc": [
+      "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:2c2c4dcef9c1382d36a4605b4cbdc3bba71c8590e81d477453ed09a14ac4d46c"
+    ]
+  },
+  "checkpoint": "/opt/brazil-site-group/backups/regional-editorial-20261209/release-20261209T051618Z",
+  "databaseRollback": false,
+  "databaseSchemaMutation": false
+}
