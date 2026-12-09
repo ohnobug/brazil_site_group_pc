@@ -1,4 +1,4 @@
-const fs=require('node:fs'),zlib=require('node:zlib'),{spawn}=require('node:child_process');
+const fs=require('node:fs'),zlib=require('node:zlib'),{spawn,spawnSync}=require('node:child_process');
 const root="C:/Users/22815/.codex/worktrees/sixty-distinct-design-20261209/pc",folder="E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/03/",source="E:/brazil_site_group/reports/ph-bd-portals-2026-12-08/";
 const action=process.argv[2],revision=process.argv[3];
 if(!['candidate','promote','verify'].includes(action)||!/^[a-f0-9]{40}$/.test(revision||''))throw Error('Expected candidate/promote/verify and immutable PC revision');
@@ -18,7 +18,7 @@ const crypto=require('node:crypto');
 const editorialAssets=fs.readdirSync(root+'/public/editorial',{recursive:true}).filter(f=>/\.(svg|jpg|ttf|txt)$/.test(f)).map(f=>'public/editorial/'+f.split(String.fromCharCode(92)).join('/'));
 const uiFiles=[...editorialAssets,...fs.readdirSync(root+'/views/regions/distinct',{recursive:true}).filter(f=>f.endsWith('.ejs')).map(f=>'views/regions/distinct/'+f.split(String.fromCharCode(92)).join('/')),...['distinct.css','atoms.css','compositions.css','distinct-responsive.css'].map(f=>'public/regions/'+f)];
 packet.uiFiles=uiFiles.map(file=>({file,sha256:crypto.createHash('sha256').update(fs.readFileSync(root+'/'+file)).digest('hex')}));
-const verifier=fs.readFileSync(root+'/scripts/verify-ph-bd-runtime.cjs','utf8').replace(' for(const p of packet.profiles){'," for(const asset of packet.uiFiles){if(crypto.createHash('sha256').update(fs.readFileSync(asset.file)).digest('hex')!==asset.sha256)throw Error('UI artifact differs: '+asset.file);}\n for(const p of packet.profiles){").replace('   pages++;',"   if(e.kind==='home'&&!r.body.includes('data-design=\"'+p.key+'\"'))throw Error('New UI absent: '+p.domain);\n   pages++;");
+const verifier=fs.readFileSync(root+'/scripts/verify-ph-bd-runtime.cjs','utf8').replace(' for(const p of packet.profiles){'," for(const asset of packet.uiFiles){if(crypto.createHash('sha256').update(fs.readFileSync(asset.file)).digest('hex')!==asset.sha256)throw Error('UI artifact differs: '+asset.file);}\n for(const p of packet.profiles){").replace(' for(const image of packet.images){'," for(const site of [...packet.profiles,...packet.existingSites]){const r=await get(site.domain,'/contact');if(r.status!==200||!r.body.includes('name=\"message\"')||!r.body.includes('name=\"nonce\"')||!r.body.includes('data-website-id='))throw Error('Contact regression: '+site.domain); }\n for(const image of packet.images){").replace('   pages++;',"   if(e.kind==='home'&&!r.body.includes('data-design=\"'+p.key+'\"'))throw Error('New UI absent: '+p.domain);\n   pages++;");
 const remote=String.raw`
 import base64,contextlib,gzip,json,os,subprocess,sys,time
 from datetime import datetime,timezone
@@ -71,18 +71,19 @@ else:
   (checkpoint/'scope.json').write_text(json.dumps({'services':['pc'],'databaseRollback':False,'databaseSchemaMutation':False,'existingSitesPreserved':55,'newRegionalSites':60}))
  runtime.backup=scoped_checkpoint
  original_public_verify=runtime.verify_public
-def protected_verify(*args,**kwargs):
- result=original_public_verify(*args,**kwargs)
- container=subprocess.check_output([*runtime.COMPOSE,'ps','-q','pc'],text=True).strip()
- validate(container)
- return result
-runtime.verify_public=protected_verify
-runtime.promote({'pc':image})
+ def protected_verify(*args,**kwargs):
+  result=original_public_verify(*args,**kwargs)
+  container=subprocess.check_output([*runtime.COMPOSE,'ps','-q','pc'],text=True).strip()
+  validate(container)
+  return result
+ runtime.verify_public=protected_verify
+ runtime.promote({'pc':image})
  after=dict(line.split('=',1) for line in (root/'images.env').read_text().splitlines() if '=' in line)
  assert previous['API_IMAGE']==after['API_IMAGE'],'API must not be changed by this release'
  digests={s:json.loads(subprocess.check_output(['docker','inspect',after[s.upper()+'_IMAGE']],text=True))[0]['RepoDigests'] for s in ['pc']}
  print('ACTION_JSON='+json.dumps({'action':action,'completedAt':datetime.now(timezone.utc).isoformat(),'before':previous,'after':after,'digests':digests,'checkpoint':str(checkpoint),'databaseRollback':False,'databaseSchemaMutation':False}),flush=True)
 `;
+const syntax=spawnSync('C:/ProgramData/miniconda3/python.exe',['-c','import ast,sys;ast.parse(sys.stdin.read())'],{input:remote,encoding:'utf8',windowsHide:true});if(syntax.status)throw Error('Invalid release program: '+syntax.stderr);
 const child=spawn('ssh.exe',['-i','C:/Users/22815/.ssh/gitee','-o','BatchMode=yes','-o','StrictHostKeyChecking=yes','root@216.128.173.106','python3','-u','-'],{windowsHide:true,stdio:['pipe','pipe','pipe']});let out='',err='';
 child.stdout.on('data',d=>{out+=d;process.stdout.write(d)});child.stderr.on('data',d=>{err+=d;process.stderr.write(d)});child.stdin.end(remote);
 child.on('close',status=>{fs.writeFileSync(folder+action+'.log',out+err);const result=out.split('\n').find(s=>s.startsWith('ACTION_JSON='));if(result)fs.writeFileSync(folder+(action==='promote'?'production':action)+'.json',JSON.stringify(JSON.parse(result.slice(12)),null,2)+'\n');process.exitCode=status||0;});

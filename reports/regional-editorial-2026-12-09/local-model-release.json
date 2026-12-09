@@ -1,0 +1,44 @@
+{
+  "recordedAt": "2026-12-09T08:46:04.516Z",
+  "baselineTag": "checkpoint/local-model-pipeline-20261209",
+  "baselineCommit": "c2fb9e1",
+  "releaseCommit": "c6f567c27670c811496f7453f51851e03b712500",
+  "production": {
+    "action": "promote",
+    "completedAt": "2026-12-09T08:32:29.677097+00:00",
+    "before": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:56034e057a5546f8f3beda0007b012fb135f60bb",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:167f2bab6db53e8594ce7b77e84264b3b71ff1dc",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:e5a8bb968836683c723da7c4f96d98cec5ef9dff"
+    },
+    "after": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:56034e057a5546f8f3beda0007b012fb135f60bb",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:167f2bab6db53e8594ce7b77e84264b3b71ff1dc",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:c6f567c27670c811496f7453f51851e03b712500"
+    },
+    "digests": {
+      "pc": [
+        "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:f46d4812660e9d6d86a01ce73c1374b1d0a2eb7be7de8d0df84ec34133957073"
+      ]
+    },
+    "checkpoint": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-03/release-20261209T083146Z",
+    "databaseRollback": false,
+    "databaseSchemaMutation": false
+  },
+  "scope": {
+    "newLongFormPages": 6,
+    "previouslyPublishedPages": 6,
+    "totalPublishedPages": 12,
+    "remainingPages": 1586,
+    "newSvgJpgPairs": 68,
+    "sourceImageFilesPreserved": 1420,
+    "contactRoutesPreserved": 115,
+    "apiAndAdminUnchanged": true
+  },
+  "recovery": {
+    "gitRevert": "git revert --no-commit c6f567c27670c811496f7453f51851e03b712500 77894b45532ed121f610b7aac6a7d2d7b9fab8e5",
+    "retainPublishedImages": "git restore --source=c6f567c27670c811496f7453f51851e03b712500 -- public/editorial/20261209-v2",
+    "commitRecovery": "git commit -m \"Revert editorial runtime changes while retaining published artwork\"",
+    "note": "Do not redeploy the pre-assets e5a8bb9 image after native articles reference the new JPG files. Build and verify an asset-preserving rollback if code rollback is requested. Database articles, images, messages and capture records remain untouched; no data rollback is authorized."
+  }
+}
