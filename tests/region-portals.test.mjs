@@ -38,3 +38,17 @@ test('new CMS publications become readable and searchable without rebuilding the
 test('HEAD requests resolve the same owned article and metadata as GET',async()=>{
  const p=profiles[0],e=p.entries.find(e=>e.kind!=='home'),r=await run(p,e.path,{},true,[],'HEAD');assert.equal(r.code,200);assert.equal(r.model.selected.id,e.id);assert.equal(r.model.canonical,'https://'+p.domain+e.path);
 });
+
+test('native editorial covers reach game listings and revert to archive art when absent or unsafe',async()=>{
+ const p=profiles[0],e=p.entries.find(e=>e.kind==='game'),cover='/editorial/20261209-v2/'+p.key+'/game.en-PH.cover.jpg';
+ const article=body=>({...e,body,summary:'Revised native summary',slug:'native-game',language:p.language,categoryId:'games'});
+ const accepted=await run(p,e.path,{},true,[article('<p>Revised guide.</p><img src="'+cover+'">')]);
+ assert.equal(accepted.model.selected.image,cover);
+ const listing=await run(p,'/games',{},true,[article('<img src="'+cover+'">')]);
+ assert.equal(listing.model.items.find(item=>item.id===e.id).image,cover);
+ for(const src of ['https://external.example/game.cover.jpg','/editorial/../private.cover.jpg','/regions/ordinary.cover.jpg']){
+  const rejected=await run(p,e.path,{},true,[article('<img src="'+src+'">')]);
+  assert.equal(rejected.model.selected.image,e.image);
+ }
+ const removed=await run(p,e.path,{},true,[article('<p>No editorial cover.</p>')]);assert.equal(removed.model.selected.image,e.image);
+});

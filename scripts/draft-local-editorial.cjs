@@ -6,6 +6,7 @@ cards['fortune-tiger']={provider:'PG Soft',url:'https://www.pgsoft.com/uploads/G
 // the older source cards. Never infer technical rules from a game name.
 const primaryFile=root+'/approved-primary-facts.json';
 if(fs.existsSync(primaryFile))Object.assign(cards,read(primaryFile));
+cards['big-bass-bonanza']={...cards['big-bass-bonanza'],en:['Big Bass Bonanza is an original fishing-themed game with five reels and three rows, developed through the Pragmatic Play and Reel Kingdom partnership.','Three or more Scatter symbols trigger the bonus feature. In that feature the fisherman acts as a Wild and collects the displayed values on fish symbols.','Further fisherman symbols progress the bonus feature, adding spins and increasing collection multipliers under the game rules. This does not establish the absence of other functions in another mode.']};
 const queue=read(root+'/queue.json').jobs,args=process.argv.slice(2),pilot=args.includes('--pilot'),limit=Number(args.find(a=>/^\d+$/.test(a))||queue.length),concurrency=Number(process.env.LOCAL_EDITORIAL_CONCURRENCY||3),lock=root+'/draft.lock';
 if(require.main===module&&fs.existsSync(lock))throw Error('A drafting job may already be running; inspect its lock before resuming');
 let selected=queue.filter(j=>!fs.existsSync(root+'/raw-drafts/'+j.id+'.json'));
