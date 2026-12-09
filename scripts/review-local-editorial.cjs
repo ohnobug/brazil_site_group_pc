@@ -17,6 +17,8 @@ async function nextJob(){
   if(claimed>=limit)return null;
   for(const file of fs.readdirSync(root+'/raw-drafts').filter(f=>f.endsWith('.json'))){
    if(attempted.has(file)||fs.existsSync(root+'/codex-approved/'+file))continue;
+   const heldFile=root+'/held-drafts/'+file;
+   if(!process.argv.includes('--retry-held')&&fs.existsSync(heldFile)){const previous=read(heldFile);if(previous.policyVersion===policyVersion&&previous.writingPolicyVersion===writingPolicyVersion)continue;}
    const raw=read(root+'/raw-drafts/'+file);if(raw.writingPolicyVersion!==writingPolicyVersion)continue;
    const existing=root+'/reviewed-drafts/'+file;
    if(fs.existsSync(existing)){const d=read(existing);if(d.policyVersion===policyVersion&&d.writingPolicyVersion===writingPolicyVersion)continue;}
