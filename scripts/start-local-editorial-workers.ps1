@@ -1,0 +1,29 @@
+$ErrorActionPreference = 'Stop'
+$taskReportRoot = 'E:/brazil_site_group/reports/local-model-editorial-2026-12-09'
+$taskWorkspace = Split-Path -Parent $PSScriptRoot
+$taskNode = (Get-Command node.exe).Source
+$taskStamp = Get-Date -Format 'yyyyMMdd-HHmmss'
+$taskWorkers = @(
+    @{ Name = 'draft'; Script = 'draft-local-editorial.cjs'; Arguments = @(); Concurrency = 6 },
+    @{ Name = 'review'; Script = 'review-local-editorial.cjs'; Arguments = @('--watch'); Concurrency = 2 }
+)
+$taskRecords = @()
+foreach ($taskWorker in $taskWorkers) {
+    $taskLock = Join-Path $taskReportRoot ($taskWorker.Name + '.lock')
+    if (Test-Path -LiteralPath $taskLock) {
+        $taskExisting = Get-Content -LiteralPath $taskLock -Raw | ConvertFrom-Json
+        if (Get-Process -Id $taskExisting.pid -ErrorAction SilentlyContinue) {
+            $taskRecords += @{ name = $taskWorker.Name; pid = $taskExisting.pid; state = 'already-running' }
+            continue
+        }
+        Remove-Item -LiteralPath $taskLock
+    }
+    $env:LOCAL_EDITORIAL_CONCURRENCY = '6'
+    $env:LOCAL_REVIEW_CONCURRENCY = '2'
+    $taskOutput = Join-Path $taskReportRoot ($taskWorker.Name + '-' + $taskStamp + '.log')
+    $taskError = Join-Path $taskReportRoot ($taskWorker.Name + '-' + $taskStamp + '.error.log')
+    $taskProcess = Start-Process -FilePath $taskNode -ArgumentList (@('scripts/' + $taskWorker.Script) + $taskWorker.Arguments) -WorkingDirectory $taskWorkspace -WindowStyle Hidden -RedirectStandardOutput $taskOutput -RedirectStandardError $taskError -PassThru
+    $taskRecords += @{ name = $taskWorker.Name; pid = $taskProcess.Id; concurrency = $taskWorker.Concurrency; state = 'started'; output = $taskOutput; errors = $taskError }
+}
+$taskRecords | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath (Join-Path $taskReportRoot 'workers.json') -Encoding utf8
+$taskRecords | ConvertTo-Json -Depth 4
