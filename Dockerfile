@@ -6,7 +6,7 @@ COPY . .
 RUN npm run typecheck && npm run build && npm prune --omit=dev
 # Keep the large, immutable source archive in a separate image layer from
 # versioned editorial derivatives, which are added in reviewed batches.
-RUN mkdir -p /app/editorial-assets && if [ -d /app/public/editorial ]; then mv /app/public/editorial/. /app/editorial-assets/ && rmdir /app/public/editorial; fi
+RUN if [ -d /app/public/editorial ]; then mv /app/public/editorial /app/editorial-assets; else mkdir -p /app/editorial-assets; fi
 FROM node:22.22.3-alpine
 WORKDIR /app
 ENV NODE_ENV=production HOST=0.0.0.0 PORT=3000
