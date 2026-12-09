@@ -1,0 +1,328 @@
+{
+  "batchId": "regional-editorial-20261209-05",
+  "createdAt": "2026-12-09T12:40:49.915Z",
+  "siteIds": [
+    "region_sinagslots",
+    "region_perlasslots",
+    "region_gintoslots",
+    "region_talaslots",
+    "region_alonslots",
+    "region_ligayaslots",
+    "region_kislapslots",
+    "region_saganaslots",
+    "region_bituinslots",
+    "region_mutyaslots",
+    "region_cebuslots",
+    "region_luzonslots",
+    "region_davaoslots",
+    "region_pinasslots",
+    "region_visayasslots",
+    "region_mindanaoslots",
+    "region_mahikaslots",
+    "region_dilagslots",
+    "region_hirayaslots",
+    "region_hiyasslots",
+    "region_harayabet",
+    "region_hiwagabet",
+    "region_silahisbet",
+    "region_dalisaybet",
+    "region_liwaywaybet",
+    "region_silakbobet",
+    "region_amihanbet",
+    "region_habagatbet",
+    "region_himigbet",
+    "region_hirangbet",
+    "region_padmaslots",
+    "region_meghnaslots",
+    "region_jamunaslots",
+    "region_bongoslots",
+    "region_dhakaslots",
+    "region_sylhetslots",
+    "region_khulnaslots",
+    "region_akashslots",
+    "region_nodislots",
+    "region_meghslots",
+    "region_shonaslots",
+    "region_rangpurslots",
+    "region_kusumslots",
+    "region_fagunslots",
+    "region_notunslots",
+    "region_sobujslots",
+    "region_chomokslots",
+    "region_bijoyslots",
+    "region_shokalslots",
+    "region_rupshaslots",
+    "region_jhilikbet",
+    "region_jochhonabet",
+    "region_ronginbet",
+    "region_rupalibet",
+    "region_shonarbet",
+    "region_polashbet",
+    "region_bokulbet",
+    "region_shiulibet",
+    "region_jhinukbet",
+    "region_mitalibet"
+  ],
+  "patches": [
+    {
+      "id": "region_art_cebuslots_26e8ef10f433e5",
+      "siteId": "region_cebuslots",
+      "domain": "cebuslots.com",
+      "path": "/games/dragon-hatch",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "327f39ba5fa30019f22e42686ac70c13bc9c70943080b63ffaabdf5482ab4957",
+      "before": {
+        "title": "Dragon Hatch · Features and game guide",
+        "summary": "Explore Dragon Hatch: game features, edition differences and the rules to check. An information guide for readers in the Philippines.",
+        "body": "<h2>A closer look at Dragon Hatch</h2><p>Dragon Hatch uses a 5×5 arrangement of symbols and a dragon-egg theme. Winning symbols are collected as part of progression through its feature sequence.</p><p>The Earth, Water, Fire and Mother Dragon features affect how further combinations develop. Its cascading sequence and collected-symbol progress distinguish it from the unrelated compact Fortune games.</p><figure><img src=\"/regions/source/cebuslots/436e90876c5a5b7af29e.webp\" alt=\"Dragon Hatch\" loading=\"lazy\"><figcaption>Dragon Hatch · PG Soft</figcaption></figure><h2>How to read the features</h2><p>Open the rules for the exact game edition before interpreting a symbol, bonus or multiplier. The base game and a free-spin feature may use different rules. A feature description explains an outcome mechanism; it cannot predict the result of an individual spin.</p><h2>Details to compare</h2><ul><li>Check the full title and studio; similarly named editions can have different rules.</li><li>Read how Wilds, Scatters and feature triggers are defined in the game rules.</li><li>If RTP is displayed, identify the active version. RTP is a long-term theoretical figure, not a promised session return.</li></ul><h2>Studio reference</h2><p><a href=\"https://www.pgsoft.com/en/games/52/\">PG Soft · game information</a></p><h2>Continue exploring</h2><ul><li><a href=\"/games/aviator\">Aviator</a></li><li><a href=\"/games/grimms-bounty-hansel-gretel\">Grimms&#39; Bounty: Hansel &amp; Gretel</a></li><li><a href=\"/games/hip-hop-panda\">Hip Hop Panda</a></li><li><a href=\"/games/muay-thai-champion\">Muay Thai Champion</a></li></ul>"
+      },
+      "changes": {
+        "title": "Dragon Hatch: Reading the Dragons, the Grid and the Collection Rules Separately",
+        "summary": "A reading guide to Dragon Hatch’s 5×5 arrangement and four Dragon Features, distinguishing the archived four-dragon illustration from the publisher’s technical description.",
+        "body": "<figure><img src=\"/editorial/20261209-batch05/cebuslots/dragon-hatch.en-PH.cover.jpg\" alt=\"Dragon Hatch — Original edition artwork\" width=\"1600\" height=\"1000\" loading=\"lazy\" decoding=\"async\"><figcaption>Dragon Hatch — Original edition artwork</figcaption></figure><h2>A familiar image, an unfamiliar question</h2><p>Imagine you are browsing a game library and you come across a colourful illustration: four dragons — one breathing fire, another smiling in blue — standing together on a mound of gold coins. The picture looks exciting, but nowhere on the artwork is a game title printed. You wonder: does this image actually belong to <strong>Dragon Hatch</strong> by PG Soft? Could it represent a different edition, or even a completely different game? This hypothetical reading problem is worth examining before interpreting game mechanics from an illustration.</p><figure><img src=\"/editorial/20261209-batch05/cebuslots/dragon-hatch.en-PH.archive-0.jpg\" alt=\"Dragon Hatch — Archived source artwork\" width=\"1600\" height=\"1000\" loading=\"lazy\" decoding=\"async\"><figcaption>The archived four-dragon illustration has no printed game title in its original pixels. Surrounding labels are editorial additions; the separate cover uses a titled reference image.</figcaption></figure><h2>What the artwork actually shows</h2><p>The image depicts a group of four stylised dragons, including a red fire-breathing dragon and a blue smiling dragon, standing on a pile of gold coins. That is the full extent of what can be observed. Critically, <strong>no game title is visibly printed on the artwork</strong>, which means the image by itself cannot confirm which specific edition or version of a game it represents. In a market where similarly named titles can carry different rules, this absence of labelling is a meaningful gap.</p><h3>A tempting but unconfirmed connection</h3><p>Because the artwork shows four dragons, it is natural to wonder whether each dragon corresponds to one of Dragon Hatch's four named features — the Earth Dragon Feature, Water Dragon Feature, Fire Dragon Feature and Mother Dragon Feature, which are triggered by collecting winning symbols according to PG Soft's official game description. The thematic alignment is suggestive, but the image does not label or confirm that mapping. Treating the visual as proof of a one-to-one correspondence would go beyond what the artwork can establish.</p><h2>What the official source does confirm</h2><p>PG Soft's catalogue describes Dragon Hatch as a <strong>5 by 5 arrangement of symbols</strong> video slot featuring cascading play. The game's progression system involves collecting winning symbols to trigger the four Dragon Features listed above. These are mechanics documented in the publisher's own technical description, not inferred from artwork.</p><p>Notice the gap: the image tells you nothing about the grid size, the cascading mechanic, or how symbol collection advances through the feature sequence. A static promotional illustration is a thematic sketch, not a rules reference. The pictured gold-coin pile does not establish a payout, collection threshold or the effect of a particular Dragon Feature.</p><h2>Why artwork alone is an unreliable guide to mechanics</h2><h3>Edition confusion</h3><p>Slot developers sometimes release multiple editions or variants of a title, and these can differ in rules, feature triggers or payout structures. Without a visible title on the artwork, a player cannot use the image alone to determine which edition's rules apply. This is especially relevant when searching for information online, where images may be reused across pages for different games.</p><h3>Invisible systems</h3><p>The archived illustration does not document these aspects of Dragon Hatch:</p><ul><li><strong>Cascading wins.</strong> A rules explanation or sequence of screens is needed to follow the changing arrangement; this artwork does not show the steps.</li><li><strong>Symbol collection and feature progression.</strong> How collected symbols accumulate and unlock each Dragon Feature is a rule-based system, not a visual one.</li><li><strong>Return-to-player figures.</strong> No RTP or payout data is conveyed through artwork. If an RTP figure is displayed elsewhere, players should identify the active version, since RTP is a long-term theoretical figure, not a promised session return.</li></ul><h3>Base game versus feature rounds</h3><p>Even when you have the correct artwork, the base game and a free-spin or bonus feature may use different rules. A feature description explains an outcome mechanism; it cannot predict the result of an individual spin. Always open the in-game rules for the exact edition before interpreting any symbol, bonus or multiplier.</p><h2>Practical steps when artwork raises questions</h2><p>When you encounter game art without a clear title, a few habits can help. First, check the full title and studio name against the publisher's own catalogue — in this case, <a href=\"https://www.pgsoft.com/en/games/52/\">PG Soft's official game page</a> for Dragon Hatch. Second, read how Wilds, Scatters and feature triggers are defined in the game's own rules rather than relying on visual cues. Third, if you see an RTP figure displayed, confirm which version it belongs to, because different editions may carry different theoretical return percentages.</p><p>These steps are not about doubting every image you see. They help connect each interpretation to evidence about the exact game. For example, the 5×5 layout describes symbol positions, while collecting winning symbols describes progression. Counting four illustrated dragons does not establish four separate triggers or prove that each pictured creature corresponds to one named feature. Keep a note of the feature name, the stated condition and the reference used, then return to the rules for any threshold or effect that the catalogue summary does not explain.</p><h2>Frequently asked questions</h2><h3>Can I identify a slot game just from its promotional artwork?</h3><p>Not reliably. Without a visible title or edition label on the artwork, the image alone cannot confirm which game or version it represents. Always cross-reference with the publisher's official catalogue.</p><h3>Does Dragon Hatch's artwork show all four Dragon Features?</h3><p>The artwork depicts four dragons, and the game does feature four named Dragon Features (Earth, Water, Fire and Mother Dragon). However, the image does not label or confirm that each dragon corresponds to a specific feature. This mapping should not be assumed without verification from the game's rules.</p><h3>Where can I find verified information about Dragon Hatch?</h3><p>PG Soft's official game page at <a href=\"https://www.pgsoft.com/en/games/52/\">pgsoft.com</a> provides the publisher's own technical description of the game's grid layout and features.</p><h2>Continue exploring</h2><ul><li><a href=\"/games/aviator\">Aviator</a></li><li><a href=\"/games/grimms-bounty-hansel-gretel\">Grimms' Bounty: Hansel &amp; Gretel</a></li><li><a href=\"/games/hip-hop-panda\">Hip Hop Panda</a></li><li><a href=\"/games/muay-thai-champion\">Muay Thai Champion</a></li></ul>"
+      },
+      "afterBodySha256": "970e9de8bf1900d4c3d8a65d968374bf4b39f627cbb8e72511b4b19464b6b4df",
+      "sources": [
+        {
+          "url": "https://www.pgsoft.com/en/games/52/",
+          "role": "Official technical reference"
+        }
+      ],
+      "originalImages": [
+        "/regions/source/cebuslots/436e90876c5a5b7af29e.webp"
+      ],
+      "images": {
+        "cover": "/editorial/20261209-batch05/cebuslots/dragon-hatch.en-PH.cover.jpg",
+        "illustration": "/editorial/20261209-batch05/cebuslots/dragon-hatch.en-PH.archive-0.jpg",
+        "all": [
+          "/editorial/20261209-batch05/cebuslots/dragon-hatch.en-PH.cover.jpg",
+          "/editorial/20261209-batch05/cebuslots/dragon-hatch.en-PH.archive-0.jpg"
+        ]
+      },
+      "review": {
+        "bodySha256": "d8f2b17a4551442fcfb2fbec8abcc94fe670c902b7f59c5862c71dfb8b2f6108",
+        "words": 914,
+        "minimumSourceWords": 174,
+        "reviewer": "Codex",
+        "modelDraftOnly": true
+      }
+    },
+    {
+      "id": "region_art_dilagslots_13d8ea9059929a",
+      "siteId": "region_dilagslots",
+      "domain": "dilagslots.com",
+      "path": "/games/mahjong-ways-2",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "4aa65798c9b250564a200eb2bc6976a112afdf6b7437e5204737155943fe511e",
+      "before": {
+        "title": "Mahjong Ways 2 · Features and game guide",
+        "summary": "Explore Mahjong Ways 2: game features, edition differences and the rules to check. An information guide for readers in the Philippines.",
+        "body": "<h2>A closer look at Mahjong Ways 2</h2><p>Mahjong Ways 2 combines mahjong-tile imagery with five reels. The central reels have additional symbol positions, so it is not a simple 3×3 layout.</p><p>Golden mahjong symbols in winning combinations can transform into Wilds. Free spins use increasing multipliers, making symbol transformation and the multiplier sequence the two features to understand together.</p><figure><img src=\"/regions/source/dilagslots/20fb90128b3aed3c6e2c.png\" alt=\"Mahjong Ways 2\" loading=\"lazy\"><figcaption>Mahjong Ways 2 · PG Soft</figcaption></figure><h2>How to read the features</h2><p>Open the rules for the exact game edition before interpreting a symbol, bonus or multiplier. The base game and a free-spin feature may use different rules. A feature description explains an outcome mechanism; it cannot predict the result of an individual spin.</p><h2>Details to compare</h2><ul><li>Check the full title and studio; similarly named editions can have different rules.</li><li>Read how Wilds, Scatters and feature triggers are defined in the game rules.</li><li>If RTP is displayed, identify the active version. RTP is a long-term theoretical figure, not a promised session return.</li></ul><h2>Studio reference</h2><p><a href=\"https://www.pgsoft.com/en/games/60/\">PG Soft · game information</a></p><h2>Continue exploring</h2><ul><li><a href=\"/games/sweet-bonanza\">Sweet Bonanza</a></li><li><a href=\"/games/le-bandit\">Le Bandit</a></li><li><a href=\"/games/chaos-crew\">Chaos Crew</a></li><li><a href=\"/games/le-zeus\">Le Zeus</a></li></ul>"
+      },
+      "changes": {
+        "title": "Mahjong Ways 2 by PG Soft — Spotting the Right Edition Before You Read Its Rules",
+        "summary": "Mahjong Ways 2 by PG Soft features a 5-reel layout with expanded rows on the middle reels, golden symbol transformation into Wilds, and free spins with multipliers up to 10×. This guide walks through how to confirm you are looking at the correct game edition and understand its core mechanics.",
+        "body": "<figure><img src=\"/editorial/20261209-batch05/dilagslots/mahjong-ways-2.en-PH.cover.jpg\" alt=\"Mahjong Ways 2 — Original edition artwork\" width=\"1600\" height=\"1000\" loading=\"lazy\" decoding=\"async\"><figcaption>Mahjong Ways 2 — Original edition artwork</figcaption></figure><h2>The Confusion That Starts with a Name</h2><p>Imagine you are browsing a game library and you spot a title that reads something like \"Mahjong Ways\" — but there is a small \"2\" tucked beside it, or perhaps the artwork looks slightly different from what you remember. You tap in expecting the same reel layout and bonus structure, only to find that the rules panel describes a completely different set of mechanics. This is a hypothetical reading exercise: similar words in a title are a reason to compare references, rather than evidence that the games share all their rules.</p><p>The subject of this guide is <strong>Mahjong Ways 2</strong> developed by <strong>PG Soft</strong>. Before you interpret any feature description, multiplier behaviour or symbol transformation rule, you need to confirm that the game in front of you is this specific edition — not a predecessor, not a different developer's mahjong slot, and not a version with altered rules.</p><figure><img src=\"/editorial/20261209-batch05/dilagslots/mahjong-ways-2.en-PH.archive-0.jpg\" alt=\"Mahjong Ways 2 — Archived source artwork\" width=\"1600\" height=\"1000\" loading=\"lazy\" decoding=\"async\"><figcaption>Mahjong Ways 2 · PG Soft</figcaption></figure><h2>Layout: A Five-Reel Grid with Expanded Centre Rows</h2><p>One of the first visual checks you can make is the reel structure. Mahjong Ways 2 uses five reels with a base of four rows. However, reels 2, 3 and 4 each carry an additional row, meaning the middle three columns display more symbol positions than the outer columns. This creates a distinctive silhouette — taller in the centre, shorter on the edges.</p><p>If the grid you are looking at shows a uniform row count across all five reels, or if the expanded rows appear on different columns, you may be viewing a different edition. The expanded centre layout is documented for this title; it is a comparison point, not proof that an operator or game instance is authentic.</p><h2>How the Golden Symbol Transformation Works</h2><p>The publisher describes golden Mahjong symbols and their transformation into Wilds. To read the free-spins description, distinguish two stated processes rather than treating the word golden as another word for Wild.</p><h3>Step one: golden conversion on reel 3</h3><p>During the Free Spins Feature, all symbols on reel 3 — except Wild symbols and Scatter symbols — turn into golden Mahjong symbols. This means the middle reel becomes a concentrated zone of potential transformations once the bonus round begins.</p><h3>Step two: golden symbols become Wilds</h3><p>When a golden Mahjong symbol appears as part of a winning combination, it converts into a Wild symbol. This is not a standalone multiplier or a separate bonus symbol — the golden Mahjong symbol is the symbol itself, and its transformation into a Wild is a property of that symbol within the winning spin.</p><p>Understanding the distinction helps explain a full rule description. A shorter summary that omits the golden-symbol detail is incomplete evidence; the omission alone does not prove that it describes a different game or mechanism.</p><h2>Free Spins and the Increasing Multiplier</h2><p>The Free Spins Feature in Mahjong Ways 2 includes a bonus multiplier that can increase up to 10 times. This multiplier operates alongside the symbol transformation described above — it is not a replacement for it. Both mechanics are active during the free-spin round.</p><p>A hypothetical example: suppose you trigger free spins and the multiplier begins at a lower value. As the feature progresses, the multiplier can climb. Meanwhile, golden symbols continue appearing on reel 3 and converting into Wilds when they participate in wins. The interaction between these two systems is what defines this game's bonus structure.</p><p>A listing that mentions multipliers but omits transformation details should be checked against the full rules. Missing detail in an advertisement does not establish that the game itself lacks that function.</p><h2>Practical Checklist for Confirming the Edition</h2><ul><li><strong>Verify the studio.</strong> PG Soft is the developer of Mahjong Ways 2. A game with a similar name from another studio is a separate product with its own rules.</li><li><strong>Check the reel silhouette.</strong> Five reels, four base rows, with extra rows on reels 2, 3 and 4. A uniform grid or different column expansion suggests a different edition.</li><li><strong>Read the rules panel for the exact version.</strong> The in-game rules will define how Wilds, Scatters, golden symbols and multipliers operate in that specific build. Base-game rules and free-spin rules may differ.</li><li><strong>Look for the two-step transformation.</strong> Compare the description with the publisher’s reference. Matching feature words help identify a subject but cannot authenticate a game instance.</li></ul><p>Feature descriptions explain how a mechanism works within the game's design. They do not predict the outcome of any individual spin. If an RTP figure is displayed for this title, it represents a long-term theoretical return across many spins, not a guaranteed result for any single session.</p><h2>Frequently Asked Questions</h2><h3>Is Mahjong Ways 2 the same as Mahjong Ways?</h3><p>No. Mahjong Ways 2 is a sequel by PG Soft with its own specific layout, transformation mechanics and multiplier structure. The original title may have different rules. Always check the full title and studio name.</p><h3>Does the golden symbol appear outside of free spins?</h3><p>The approved game description ties the golden Mahjong symbol conversion specifically to the Free Spins Feature. This guide has not verified whether golden symbols appear under different conditions outside that mode.</p><h3>Can the multiplier and Wild transformation happen independently?</h3><p>Both are active during the Free Spins Feature according to the game's official description. The multiplier increases up to 10 times, and golden symbols on reel 3 convert to Wilds when part of a winning combination. They operate as parallel systems within the same feature round.</p><h2>Official Reference</h2><p>For verified technical details about this title, consult the <a href=\"https://www.pgsoft.com/en/games/60/\">PG Soft official game page</a>.</p><h2>Continue Exploring</h2><ul><li><a href=\"/games/sweet-bonanza\">Sweet Bonanza</a></li><li><a href=\"/games/le-bandit\">Le Bandit</a></li><li><a href=\"/games/chaos-crew\">Chaos Crew</a></li><li><a href=\"/games/le-zeus\">Le Zeus</a></li></ul>"
+      },
+      "afterBodySha256": "89e2e7460a8fcd8d26771e074ba4664105122dcda94c3cbd53d55fa00d851424",
+      "sources": [
+        {
+          "url": "https://www.pgsoft.com/en/games/60/",
+          "role": "Official technical reference"
+        }
+      ],
+      "originalImages": [
+        "/regions/source/dilagslots/20fb90128b3aed3c6e2c.png"
+      ],
+      "images": {
+        "cover": "/editorial/20261209-batch05/dilagslots/mahjong-ways-2.en-PH.cover.jpg",
+        "illustration": "/editorial/20261209-batch05/dilagslots/mahjong-ways-2.en-PH.archive-0.jpg",
+        "all": [
+          "/editorial/20261209-batch05/dilagslots/mahjong-ways-2.en-PH.cover.jpg",
+          "/editorial/20261209-batch05/dilagslots/mahjong-ways-2.en-PH.archive-0.jpg"
+        ]
+      },
+      "review": {
+        "bodySha256": "52c5bdef90405c3a396279c1bee2080634d8edc50b7642104be7d764cbdc15c4",
+        "words": 899,
+        "minimumSourceWords": 253,
+        "reviewer": "Codex",
+        "modelDraftOnly": true
+      }
+    },
+    {
+      "id": "region_art_mahikaslots_28ff3cbdc048df",
+      "siteId": "region_mahikaslots",
+      "domain": "mahikaslots.com",
+      "path": "/games/super-ace",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "5fbb0351d695f2df8de63508edd7eea82d970150ec29f78fd3dccd929acfb989",
+      "before": {
+        "title": "Super Ace · Features and game guide",
+        "summary": "Explore Super Ace: game features, edition differences and the rules to check. An information guide for readers in the Philippines.",
+        "body": "<h2>A closer look at Super Ace</h2><p>Super Ace uses playing-card imagery, cascading combinations and a multiplier that progresses through consecutive wins.</p><p>Golden Card symbols can turn into Golden Joker symbols after elimination. The free-game feature has its own multiplier behaviour. This original title is separate from Super Ace Deluxe, Super Ace 2 and scratch editions.</p><figure><img src=\"/regions/source/mahikaslots/15be055c7b01b1e51452.png\" alt=\"Super Ace\" loading=\"lazy\"><figcaption>Super Ace · JILI Games</figcaption></figure><h2>How to read the features</h2><p>Open the rules for the exact game edition before interpreting a symbol, bonus or multiplier. The base game and a free-spin feature may use different rules. A feature description explains an outcome mechanism; it cannot predict the result of an individual spin.</p><h2>Details to compare</h2><ul><li>Check the full title and studio; similarly named editions can have different rules.</li><li>Read how Wilds, Scatters and feature triggers are defined in the game rules.</li><li>If RTP is displayed, identify the active version. RTP is a long-term theoretical figure, not a promised session return.</li></ul><h2>Studio reference</h2><p><a href=\"https://jiligames.com/PlusIntro/49?showGame=false\">JILI Games · game information</a></p><h2>Continue exploring</h2><ul><li><a href=\"/games/fortune-tiger\">Fortune Tiger</a></li><li><a href=\"/games/fortune-snake\">Fortune Snake</a></li><li><a href=\"/games/pinata-wins\">Pinata Wins</a></li><li><a href=\"/games/fortune-rabbit\">Fortune Rabbit</a></li></ul>"
+      },
+      "changes": {
+        "title": "Super Ace by JILI Games: Reading Cascades, Golden Cards and Multipliers Together",
+        "summary": "A guide to the documented cascade, Golden Card transformation and multiplier progression in Super Ace, separating those related mechanisms from assumptions about interface timing.",
+        "body": "<figure><img src=\"/editorial/20261209-batch05/mahikaslots/super-ace.en-PH.cover.jpg\" alt=\"Super Ace — Original edition artwork\" width=\"1600\" height=\"1000\" loading=\"lazy\" decoding=\"async\"><figcaption>Super Ace — Original edition artwork</figcaption></figure><h2>Why the evaluation order matters when you watch Super Ace</h2><p>Picture this: you are watching a spin in Super Ace and the screen lights up with several changes at once. Symbols vanish from the grid, new ones drop in from above, a Golden Card transforms into a different symbol, and a multiplier counter ticks upward. If you are not sure which event happens first, it becomes easy to misread what caused what — perhaps you assume that a transformation and a multiplier change are the same operation. The summary should be checked before drawing that conclusion. JILI Games describes several related mechanisms in Super Ace. Reading them separately helps distinguish what is documented from what a short animation or summary leaves unstated.</p><p>This guide separates the documented components, explains useful questions about their relationship and identifies why free-game multiplier behaviour needs its own rules. It does not claim access to the game’s internal evaluation engine.</p><h2>Three parts of the documented mechanic to read separately</h2><h3>1 · Combination detection on the grid</h3><p>Start with the qualifying combinations described in the rules and the game’s playing-card imagery. This is a reading order, not a verified statement about the interface’s internal processing order. When a combination is identified, the winning symbols are eliminated from the grid. This elimination is the core of the cascading mechanism — removing one set of symbols can allow new symbols to drop in, potentially forming additional combinations within the same spin cycle. The cascade continues as long as each new arrangement produces a qualifying combination.</p><h3>2 · Golden Card transformation after elimination</h3><p>Once the winning symbols have been removed, Golden Card symbols on the grid can turn into Golden Joker symbols. The official description places this transformation <em>after</em> elimination, meaning it is part of the same evaluation pass but occurs downstream of the initial combination detection. The phrase after elimination establishes the stated context for this transformation. It does not by itself establish every animation step, the order of all internal calculations or the conditions for every Golden Card on the grid. Those details belong in the full rules.</p><h3>3 · Multiplier progression through consecutive wins</h3><p>Super Ace carries a multiplier that progresses through consecutive wins. Read the consecutive-win progression alongside the full multiplier rules instead of assigning an unverified new value to every animation. The exact multiplier values and thresholds are defined in the game's own rules; this guide has not independently verified specific numeric parameters. What matters for reading the screen is that the multiplier advances as a <em>result</em> of consecutive cascading wins, not as an independent event that precedes them.</p><figure><img src=\"/editorial/20261209-batch05/mahikaslots/super-ace.en-PH.archive-0.jpg\" alt=\"Super Ace — Archived source artwork\" width=\"1600\" height=\"1000\" loading=\"lazy\" decoding=\"async\"><figcaption>Archived Super Ace thumbnail with a source-brand overlay covering part of the title. The separate cover uses a fully titled reference image from the captured source archive.</figcaption></figure><h2>The free-game feature follows its own multiplier behaviour</h2><p>When the free-game feature triggers, the multiplier logic changes. The free-game mode has its own multiplier behaviour that is separate from the base game's consecutive-win progression. This means a player cannot assume the base-game multiplier pattern will carry over into free spins. The supplied description does not establish a separate free-game Golden Card rule, so this guide does not invent one. Always open the in-game rules for the active mode before interpreting multiplier values on screen.</p><h2>How to apply this sequence when reading the display</h2><p>Armed with the evaluation order, you can now read a spin in Super Ace more deliberately. When symbols disappear, ask yourself: was this the initial combination detection, or a later cascade? When a Golden Card changes, recognise that the elimination has already occurred. When the multiplier ticks up, understand that it reflects a consecutive win within the current cascade chain. If you are in the free-game feature, remember that the multiplier rules you see may follow a different pattern entirely from the base game.</p><p>A hypothetical reading example: a summary mentions a cascade, a Golden Card changing into a Golden Joker and an increasing multiplier. Write these as three separate questions: what qualifies for elimination, when the Golden Card transformation applies, and which consecutive-win rule determines the multiplier. The publisher’s short description connects them but does not provide a complete event log. If a video displays several changes together, do not infer a causal relationship merely from their animation timing.</p><h2>Know which edition you are reading about</h2><p>Super Ace is the original title by JILI Games. It is distinct from Super Ace Deluxe, Super Ace 2 and scratch-card editions, each of which may carry different rules and feature sets. Always check the full title and studio name before applying any feature description to a specific game version. If you are comparing editions, open each game's rules page separately rather than assuming shared mechanics.</p><p>For official game information, visit <a href=\"https://jiligames.com/PlusIntro/49?showGame=false\">JILI Games' reference page for Super Ace</a>.</p><h2>Frequently asked questions</h2><h3>Does the Golden Card transformation happen before or after symbols are removed?</h3><p>According to the official description, Golden Card symbols can turn into Golden Joker symbols <em>after</em> elimination. The transformation is part of the same evaluation sequence but occurs downstream of the initial combination removal.</p><h3>Can I expect the same multiplier pattern in free spins as in the base game?</h3><p>No. The free-game feature has its own multiplier behaviour. The base game's consecutive-win progression does not automatically apply to the free-spin mode.</p><h3>Is Super Ace the same game as Super Ace Deluxe?</h3><p>No. Super Ace is the original title and is separate from Super Ace Deluxe, Super Ace 2 and scratch editions. Feature descriptions for one edition may not apply to another.</p><h3>What triggers the multiplier to advance?</h3><p>The multiplier progresses through consecutive wins within the cascading mechanism. Consult the full multiplier rule for its values, progression and any conditions; the brief description alone does not supply a value for every step. The specific values are defined in the game's own rules.</p><h2>Continue exploring</h2><ul><li><a href=\"/games/fortune-tiger\">Fortune Tiger</a></li><li><a href=\"/games/fortune-snake\">Fortune Snake</a></li><li><a href=\"/games/pinata-wins\">Pinata Wins</a></li><li><a href=\"/games/fortune-rabbit\">Fortune Rabbit</a></li></ul>"
+      },
+      "afterBodySha256": "de963ae89ee08b0b767f7a3562ccd3bbb9643dc981bbf09c710041c78600846b",
+      "sources": [
+        {
+          "url": "https://jiligames.com/PlusIntro/49?showGame=false",
+          "role": "Official technical reference"
+        }
+      ],
+      "originalImages": [
+        "/regions/source/mahikaslots/15be055c7b01b1e51452.png"
+      ],
+      "images": {
+        "cover": "/editorial/20261209-batch05/mahikaslots/super-ace.en-PH.cover.jpg",
+        "illustration": "/editorial/20261209-batch05/mahikaslots/super-ace.en-PH.archive-0.jpg",
+        "all": [
+          "/editorial/20261209-batch05/mahikaslots/super-ace.en-PH.cover.jpg",
+          "/editorial/20261209-batch05/mahikaslots/super-ace.en-PH.archive-0.jpg"
+        ]
+      },
+      "review": {
+        "bodySha256": "b966d839a7b106e1974cb21f0d764a866f4aa4a9e438a728f54d36685882fc29",
+        "words": 953,
+        "minimumSourceWords": 239,
+        "reviewer": "Codex",
+        "modelDraftOnly": true
+      }
+    },
+    {
+      "id": "region_art_chomokslots_394febeb796bb1",
+      "siteId": "region_chomokslots",
+      "domain": "chomokslots.com",
+      "path": "/games/fruit-party",
+      "language": "bn-BD",
+      "expectedPublishedBodySha256": "7bfd845d95a9a666d00872edde9a76c0e666241fdc4108bca0a936dd7dad660a",
+      "before": {
+        "title": "Fruit Party · গেমের বৈশিষ্ট্য ও নির্দেশিকা",
+        "summary": "Fruit Party-এর বৈশিষ্ট্য, সংস্করণের পার্থক্য ও যাচাই করার নিয়ম। বাংলাদেশের পাঠকদের জন্য তথ্যভিত্তিক নির্দেশিকা।",
+        "body": "<h2>Fruit Party সম্পর্কে জানুন</h2><p>Fruit Party-তে ৭×৭ ছক ও ক্লাস্টারভিত্তিক জয়ের নিয়ম রয়েছে। প্রচলিত পে-লাইনের পরিবর্তে সংযুক্ত ফলের প্রতীক দিয়ে সমন্বয় তৈরি হয়।</p><p>এতে র‌্যান্ডম গুণক ও ফ্রি স্পিন বৈশিষ্ট্য রয়েছে। সমন্বয় কীভাবে মূল্যায়ন হয় বুঝতে ক্লাস্টার ও গুণকের নিয়ম একসঙ্গে পড়ুন।</p><figure><img src=\"/regions/source/chomokslots/6d505305d4b0f6450241.png\" alt=\"Fruit Party\" loading=\"lazy\"><figcaption>Fruit Party · Pragmatic Play</figcaption></figure><h2>বৈশিষ্ট্য বোঝার উপায়</h2><p>প্রতীক, বোনাস বা গুণক বোঝার আগে নির্দিষ্ট সংস্করণের নিয়ম পড়ুন। মূল গেম ও ফ্রি স্পিনের নিয়ম আলাদা হতে পারে। বৈশিষ্ট্যের বিবরণ ফলাফলের প্রক্রিয়া বোঝায়; কোনো নির্দিষ্ট স্পিনের ফল অনুমান করে না।</p><h2>তুলনার সময় যা দেখবেন</h2><ul><li>সম্পূর্ণ নাম ও নির্মাতা দেখুন; কাছাকাছি নামের সংস্করণের নিয়ম ভিন্ন হতে পারে।</li><li>Wild, Scatter ও বৈশিষ্ট্য চালুর শর্ত গেমের নিয়মে কীভাবে সংজ্ঞায়িত হয়েছে পড়ুন।</li><li>RTP দেখানো হলে সক্রিয় সংস্করণ শনাক্ত করুন। RTP দীর্ঘমেয়াদি তাত্ত্বিক মান; কোনো সেশনের নিশ্চিত ফেরত নয়।</li></ul><h2>নির্মাতার সূত্র</h2><p><a href=\"https://www.pragmaticplay.com/en/games/fruit-party-slot/\">Pragmatic Play · গেমের তথ্য</a></p><h2>আরও জানুন</h2><ul><li><a href=\"/games/sweet-bonanza\">Sweet Bonanza</a></li><li><a href=\"/games/le-bandit\">Le Bandit</a></li><li><a href=\"/games/chaos-crew\">Chaos Crew</a></li><li><a href=\"/games/le-zeus\">Le Zeus</a></li></ul>"
+      },
+      "changes": {
+        "title": "Fruit Party: ক্লাস্টার গ্রিড, গুণক ও ফ্রি স্পিনের নিয়ম পড়ার গাইড",
+        "summary": "Pragmatic Play-এর অফিসিয়াল পাতায় Fruit Party-র যে নিয়ম বর্ণিত আছে — ৭×৭ ক্লাস্টার গ্রিড, র‌্যান্ডম গুণক ও ফ্রি স্পিন বৈশিষ্ট্য — তা এই গাইডে ধাপে ধাপে ব্যাখ্যা করা হয়েছে। কোনটি অফিসিয়াল সূত্রে বর্ণিত এবং কোনটি এই গাইডে যাচাই করা যায়নি, তা আলাদা করে দেখানো হয়েছে।",
+        "body": "<figure><img src=\"/editorial/20261209-batch05/chomokslots/fruit-party.bn-BD.cover.jpg\" alt=\"Fruit Party — মূল সংস্করণের চিত্র\" width=\"1600\" height=\"1000\" loading=\"lazy\" decoding=\"async\"><figcaption>Fruit Party — মূল সংস্করণের চিত্র</figcaption></figure><h2>তথ্যের উৎস মেলাতে গেলে যে সমস্যা হয়</h2><p>কাল্পনিক একটি পরিস্থিতি ধরা যাক: একজন পাঠক অনলাইনে Fruit Party স্লট নিয়ে তথ্য খুঁজছেন। একটি পাতায় লেখা \"৭×৭ গ্রিড, ক্লাস্টার জয়, র‌্যান্ডম গুণক\" — অন্যত্র দাবি করা হচ্ছে একটি নির্দিষ্ট সর্বোচ্চ জয়ের অঙ্ক বা একটি নির্দিষ্ট ফেরতের হার। কোথাও একই নামের একটি ছবি দেখছেন, কিন্তু সেটি আসলে ভিন্ন সংস্করণের। এতগুলো উৎস দেখলে বিভ্রান্ত হওয়া স্বাভাবিক। এই গাইডের উদ্দেশ্য হলো Pragmatic Play-এর অফিসিয়াল পাতায় যা বর্ণিত আছে তা ধাপে ধাপে দেখানো এবং আলাদা করা — কোনটি সেই সূত্রে বর্ণিত এবং কোনটি এই গাইডে যাচাই করা যায়নি।</p><p><a href=\"https://www.pragmaticplay.com/en/games/fruit-party-slot/\">Pragmatic Play-এর অফিসিয়াল পাতায়</a> Fruit Party সম্পর্কে যে তথ্য পাওয়া গেছে, তাই এই লেখার ভিত্তি।</p><figure><img src=\"/editorial/20261209-batch05/chomokslots/fruit-party.bn-BD.archive-0.jpg\" alt=\"Fruit Party 2 — আলাদা সংস্করণ: সম্পূর্ণ নাম মিলিয়ে দেখুন\" width=\"1600\" height=\"1000\" loading=\"lazy\" decoding=\"async\"><figcaption>ছবিতে যে গেমের শিরোনাম দেখা যাচ্ছে তা হলো \"FRUIT PARTY 2\" — এটি মূল Fruit Party থেকে ভিন্ন সংস্করণ। এই লেখার বিষয় মূল Fruit Party; ছবিতে থাকা সংস্করণের নিয়ম এখানে প্রযোজ্য নয়।</figcaption></figure><h2>৭×৭ ক্লাস্টার গ্রিড: প্রচলিত পে-লাইনের বদলে কীভাবে জয় গণনা হয়</h2><p>নির্দিষ্ট পে-লাইনের বর্ণনা পড়ার সময় রেখা ধরে প্রতীক মেলানোর কথা ভাবতে পারেন। Fruit Party-তে তার বদলে ৭×৭ আকারের একটি গ্রিড ব্যবহার হয়, যেখানে একই ধরনের ফলের প্রতীক পরস্পর সংযুক্ত হয়ে একটি ক্লাস্টার তৈরি করলে জয় হিসাব হয়। প্রচলিত নির্দিষ্ট পে-লাইন এই গেমে নেই।</p><p>এই পার্থক্যটি বোঝা জরুরি, কারণ জয়ের প্যাটার্ন খোঁজার ধরন সম্পূর্ণ ভিন্ন। ক্লাস্টার পদ্ধতিতে সংযুক্ত প্রতীকের সংখ্যা ও বিন্যাসই জয়ের ভিত্তি নির্ধারণ করে — কোনো নির্দিষ্ট লাইন অনুসরণ করতে হয় না। তবে ক্লাস্টার গঠনের জন্য ন্যূনতম কতটি প্রতীক প্রয়োজন, সেই নির্দিষ্ট সীমা গেমের নিয়মে সংজ্ঞায়িত; শুধু পাশাপাশি থাকাই যথেষ্ট নয়।</p><h2>র‌্যান্ডম গুণক: জেতা প্রতীকের সাথে কীভাবে যুক্ত হয়</h2><p>Fruit Party-এর একটি উল্লেখযোগ্য বৈশিষ্ট্য হলো র‌্যান্ডম গুণক। অফিসিয়াল তথ্য অনুসারে, জেতা প্রতীক র‌্যান্ডম গুণক বহন করতে পারে। গুণক প্রতীক হিসেবেই বর্ণিত হয়েছে, তবে এটি জেতা প্রতীকের সাথে যুক্ত থাকে — আলাদা কোনো স্বাধীন জয়ের উপাদান নয়।</p><h3>বেস গেমের গুণক</h3><p>সাধারণ খেলায় (বেস গেম) গুণক প্রতীকে ২x মান ব্যবহার হয়। এটি অফিসিয়াল তথ্যে উল্লেখিত।</p><h3>ফ্রি স্পিনে গুণক</h3><p>ফ্রি স্পিন বৈশিষ্ট্যে ২x বা ৪x গুণক ব্যবহার হতে পারে। অর্থাৎ ফ্রি স্পিনে গুণকের মান বেস গেমের তুলনায় ভিন্ন হতে পারে।</p><h3>সর্বোচ্চ গুণক সমন্বয়</h3><p>একাধিক গুণক একত্রে যুক্ত হয়ে সর্বোচ্চ ২৫৬x পর্যন্ত পৌঁছাতে পারে। এটি একটি গুণক সমন্বয়ের সীমা — কোনো নির্দিষ্ট স্পিনে এই সীমা অর্জনের নিশ্চয়তা নয়।</p><h2>স্ক্যাটার ও ফ্রি স্পিন বৈশিষ্ট্য</h2><p>তিন বা ততোধিক স্ক্যাটার প্রতীক ফ্রি স্পিন সক্রিয় করে, যার সময় ১০টি ফ্রি স্পিন প্রদান করা হয়। নথিভুক্ত ট্রিগার-শর্ত পূরণ হলে বর্ণিত ১০টি ফ্রি স্পিন সক্রিয় হয়। অনিশ্চয়তা হলো ভবিষ্যতের কোনো নির্দিষ্ট স্পিনে সেই শর্ত তৈরি হবে কি না; শর্ত পূরণ হওয়ার পরও ফিচার নাও আসতে পারে—এমন ব্যতিক্রম এখানে বলা হচ্ছে না।</p><h3>পুনরায় সক্রিয়করণ (রিট্রিগার)</h3><p>ফ্রি স্পিন চলাকালীন আরও ৩–৭টি স্ক্যাটার এলে বৈশিষ্ট্যটি পুনরায় সক্রিয় হতে পারে, ১০–১৪টি অতিরিক্ত ফ্রি স্পিনসহ। তবে অফিসিয়াল তথ্যে প্রতিটি স্ক্যাটার সংখ্যার জন্য আলাদা পুরস্কারের তালিকা দেওয়া নেই — শুধুমাত্র একটি পরিসর উল্লেখ আছে।</p><h3>ফ্রি স্পিনে গুণকের সম্ভাবনা</h3><p>অফিসিয়াল পাতায় বলা হয়েছে যে ফ্রি স্পিনে জেতা প্রতীকে গুণক আসার সম্ভাবনা বেস গেমের তুলনায় বেশি। তবে কোনো নির্দিষ্ট সম্ভাব্যতার হার (probability) দেওয়া হয়নি।</p><h2>যা যাচাই করা যায়নি — সতর্ক থাকার বিষয়</h2><p>এই গাইডে নিম্নলিখিত তথ্যগুলো যাচাই করা যায়নি এবং এখানে উল্লেখ করা হয়নি:</p><ul><li><strong>RTP (রিটার্ন টু প্লেয়ার) হার:</strong> অফিসিয়াল সূত্রে কোনো নির্দিষ্ট শতকরা হার এই গাইডে যাচাই করা যায়নি।</li><li><strong>ভোলাটিলিটি স্তর:</strong> কম, মাঝারি বা উচ্চ — এ সম্পর্কে এই গাইডে যাচাইকৃত তথ্য নেই।</li><li><strong>সর্বোচ্চ জয়ের সীমা:</strong> কোনো নির্দিষ্ট অঙ্কে সর্বোচ্চ জয় — এটি এই গাইডে যাচাই করা যায়নি।</li><li><strong>প্রকাশের তারিখ:</strong> গেমটি কবে প্রকাশিত হয় — এই গাইডে যাচাইকৃত তারিখ নেই।</li></ul><p>এই বিষয়গুলো অমীমাংসিত মানে নয় যে সেগুলো জানা নেই — এর মানে এই গাইডের উৎসে যা যাচাই করা সম্ভব হয়েছে তাই এখানে উপস্থাপন করা হয়েছে। অন্য সূত্রে দাবি থাকলে সেটি আলাদাভাবে যাচাই করুন।</p><h2>সংস্করণগত বিভ্রান্তি: Fruit Party ও Fruit Party 2</h2><p>এই লেখার সাথে সংযুক্ত ছবিতে \"FRUIT PARTY 2\" শিরোনাম দেখা যাচ্ছে — এটি মূল Fruit Party থেকে একটি ভিন্ন সংস্করণ। দুটি গেমের নাম কাছাকাছি হলেও নিয়ম, বৈশিষ্ট্য বা গ্রিড গঠন ভিন্ন হতে পারে। যখনই কোনো গেমের নিয়ম পড়বেন বা তুলনা করবেন, নিশ্চিত করুন যে আপনি সঠিক সংস্করণের তথ্য দেখছেন।</p><p>একইভাবে অনলাইনে Fruit Party নামে একাধিক পাতায় ভিন্ন ভিন্ন দাবি পাওয়া যেতে পারে। সবসময় <a href=\"https://www.pragmaticplay.com/en/games/fruit-party-slot/\">নির্মাতার অফিসিয়াল পাতা</a> প্রাথমিক যাচাইয়ের উৎস হিসেবে বিবেচনা করা উচিত।</p><h2>সাধারণ প্রশ্নোত্তর</h2><h3>Fruit Party-তে কি সাধারণ পে-লাইন আছে?</h3><p>না। মূল Fruit Party-তে ৭×৭ ক্লাস্টার গ্রিড ব্যবহার হয়; প্রচলিত নির্দিষ্ট পে-লাইন নেই। সংযুক্ত একই ধরনের প্রতীককে পেটেবলের যোগ্যতার শর্ত পূরণ করতে হয়।</p><h3>ফ্রি স্পিন কীভাবে পাওয়া যায়?</h3><p>তিন বা ততোধিক স্ক্যাটার প্রতীক গ্রিডে এলে ১০টি ফ্রি স্পিন সক্রিয় হয়। এটি ট্রিগার-শর্ত পূরণ হলে প্রযোজ্য নিয়ম; পরের স্পিনে শর্তটি ঘটবেই—এমন পূর্বাভাস নয়।</p><h3>গুণক কি সবসময় সর্বোচ্চ ২৫৬x হয়?</h3><p>না। ২৫৬x হলো সম্ভাব্য সর্বোচ্চ গুণক সমন্বয়। প্রতিটি স্পিনে গুণক র‌্যান্ডমভাবে নির্ধারিত হয় এবং সবসময় সর্বোচ্চ মান আসে না।</p><h3>Fruit Party 2 কি একই নিয়ম মানে?</h3><p>না বলা যায় না, কারণ এই গাইডের যাচাইকৃত তথ্য কেবল মূল Fruit Party সম্পর্কে। সংস্করণ দুটির নিয়ম তুলনা করতে হলে Fruit Party 2-এর নিজস্ব অফিসিয়াল তথ্য দেখুন।</p><h2>আরও পড়ুন</h2><ul><li><a href=\"/games/sweet-bonanza\">Sweet Bonanza</a></li><li><a href=\"/games/le-bandit\">Le Bandit</a></li><li><a href=\"/games/chaos-crew\">Chaos Crew</a></li><li><a href=\"/games/le-zeus\">Le Zeus</a></li></ul><p><em>সূত্র: <a href=\"https://www.pragmaticplay.com/en/games/fruit-party-slot/\">Pragmatic Play — Fruit Party অফিসিয়াল গেম পাতা</a>। কোনো সংশোধন বা প্রশ্ন থাকলে <a href=\"/contact\">যোগাযোগ পাতায়</a> জানান।</em></p>"
+      },
+      "afterBodySha256": "1fcbb5e51e81269d8fd98004c3dcf53df85d422350cf32a26961fead88146b36",
+      "sources": [
+        {
+          "url": "https://www.pragmaticplay.com/en/games/fruit-party-slot/",
+          "role": "Official technical reference"
+        }
+      ],
+      "originalImages": [
+        "/regions/source/chomokslots/6d505305d4b0f6450241.png"
+      ],
+      "images": {
+        "cover": "/editorial/20261209-batch05/chomokslots/fruit-party.bn-BD.cover.jpg",
+        "illustration": "/editorial/20261209-batch05/chomokslots/fruit-party.bn-BD.archive-0.jpg",
+        "all": [
+          "/editorial/20261209-batch05/chomokslots/fruit-party.bn-BD.cover.jpg",
+          "/editorial/20261209-batch05/chomokslots/fruit-party.bn-BD.archive-0.jpg"
+        ]
+      },
+      "review": {
+        "bodySha256": "c66473d5da392138641a77ae378c83afcd7a7620b23279c657ae4b272753106a",
+        "words": 768,
+        "minimumSourceWords": 242,
+        "reviewer": "Codex",
+        "modelDraftOnly": true
+      }
+    },
+    {
+      "id": "region_art_fagunslots_60ce423647b3b0",
+      "siteId": "region_fagunslots",
+      "domain": "fagunslots.com",
+      "path": "/games/fortune-tiger",
+      "language": "bn-BD",
+      "expectedPublishedBodySha256": "5c381054e51b210a987f0a25fde0a218e68db0eabf9d16e04812b180ca02d9b3",
+      "before": {
+        "title": "Fortune Tiger · গেমের বৈশিষ্ট্য ও নির্দেশিকা",
+        "summary": "Fortune Tiger-এর বৈশিষ্ট্য, সংস্করণের পার্থক্য ও যাচাই করার নিয়ম। বাংলাদেশের পাঠকদের জন্য তথ্যভিত্তিক নির্দেশিকা।",
+        "body": "<section><span>#১ · PG সফট</span><p>“ভাগ্যের বাঘ” (Fortune Tiger) বাংলাদেশে জনপ্রিয় লবির মূল আকর্ষণ। কমপ্যাক্ট ৩×৩ গ্রিড, Fortune Tiger ফিচারে রিস্পিন এবং সব সিম্বল পে করলে ১০ গুণ মাল্টিপ্লায়ার।</p><div><div><img src=\"/regions/source/fagunslots/f6ebcda89888b073b7a7.png\" loading=\"lazy\" alt=\"Fortune Tiger PG Soft\"></div><div><ul><li><b>96,81%</b><span>RTP</span></li><li><b>2,500x</b><span>সর্বোচ্চ</span></li><li><b>মাঝারি-উচ্চ</b><span>ভোলাটিলিটি</span></li></ul></div></div><span><span>Fortune Tiger খেলুন</span><small>সংশ্লিষ্ট প্রদানকারী অ্যাপে · পেমেন্ট মাধ্যম</small></span><p>গেম তথ্যপত্র · প্রোভাইডারের তথ্য · ২০২৬ সালে হালনাগাদ</p></section><details><summary>সূচি</summary><ol><li><a href=\"/games/fortune-tiger#src-dados\">প্রযুক্তিগত তথ্য</a></li><li><a href=\"/games/fortune-tiger#src-feature\">Fortune Tiger ফিচার কীভাবে কাজ করে</a></li><li><a href=\"/games/fortune-tiger#src-veredito\">রায়</a></li><li><a href=\"/games/fortune-tiger#src-faq\">সাধারণ জিজ্ঞাসা</a></li></ol></details><section id=\"src-dados\"><h2>প্রযুক্তিগত তথ্য</h2><div><table><caption>Fortune Tiger — প্রযুক্তিগত তথ্য</caption><tbody><tr><th>প্রোভাইডার</th><td>PG Soft</td></tr><tr><th>RTP</th><td>96,81%</td></tr><tr><th>ভোলাটিলিটি</th><td>মাঝারি-বেশি</td></tr><tr><th>সর্বোচ্চ</th><td>2,500x</td></tr><tr><th>গ্রিড</th><td>৩ রিল × ৩ লাইন</td></tr><tr><th>প্রকাশিত</th><td>2022</td></tr><tr><th>ফিচার</th><td>রিস্পিন + পূর্ণ স্ক্রিনে x10</td></tr><tr><th>থিম</th><td>চন্দ্র রাশি · সোনালী বাঘ</td></tr></tbody></table></div><div><div><b>2,500x</b><span>সর্বোচ্চ</span></div><div><b>96,81%</b><span>RTP</span></div><div><b>মাঝারি-উচ্চ</b><span>ভোলাটিলিটি</span></div><div><b>PG Soft</b><span>প্রোভাইডার</span></div></div></section><section id=\"src-feature\"><h2>Fortune Tiger ফিচার কীভাবে কাজ করে</h2><p>যেকোনো স্পিনে ফিচারটি এলোমেলোভাবে সক্রিয় হতে পারে। অতিরিক্ত সিম্বল (নির্বাচিত বা Wild) রিলে যুক্ত হয়ে ট্রিগার করে <strong>রিস্পিন</strong>। গ্রিডের সব প্রতীক যদি জয়ে অন্তর্ভুক্ত হয়, তবে পুরস্কার গুণিত হয় <strong>x10</strong>.</p><figure><img src=\"/regions/source/fagunslots/f6ebcda89888b073b7a7.png\" loading=\"lazy\" alt=\"ফরচুন টাইগার অফিসিয়াল আর্ট\"><figcaption>Fortune Tiger · PG Soft</figcaption></figure></section><section id=\"src-veredito\"><h2>রায়</h2><div><div><h3>সুবিধা</h3><ul><li>সহজে বোঝা যায় এমন মেকানিক্স</li><li>ঘন ঘন রেস্পিনসহ ফিচার</li><li>লবির জনপ্রিয় একটি শিরোনাম</li></ul></div><div><h3>অসুবিধা</h3><ul><li>২,৫০০x সর্বোচ্চ জয়সীমা অতি উচ্চ-অস্থিরতার স্লটের তুলনায় কম</li><li>সেশনের ফলাফল দ্রুত ওঠানামা করতে পারে</li></ul></div></div><span><span>Fortune Tiger খেলুন</span><small>সংশ্লিষ্ট প্রদানকারী-এ</small></span></section><section id=\"src-faq\"><h2>সাধারণ জিজ্ঞাসা</h2><details><summary>Fortune Tiger-এর RTP কত?</summary><div>PG Soft অনুযায়ী ৯৬.৮১%।</div></details><details><summary>x10 মাল্টিপ্লায়ার কীভাবে সক্রিয় হয়?</summary><div>ফিচার চলাকালীন গ্রিডের সব প্রতীক একসাথে জয়ী হলে।</div></details><details><summary>সর্বোচ্চ পুরস্কার কত?</summary><div>বাজির ২,৫০০ গুণ পর্যন্ত সর্বোচ্চ জয়ের সম্ভাবনা।</div></details><details><summary>নতুন শুরু করা খেলোয়াড়দের জন্য কি এটি উপযোগী?</summary><div>হ্যাঁ: ৩×৩ গ্রিড ও ছোট নিয়ম। সর্বনিম্ন বাজি দিয়ে শুরু করুন।</div></details></section>"
+      },
+      "changes": {
+        "title": "Fortune Tiger: বেস-গেম ও ফিচার বর্ণনার পার্থক্য বোঝার গাইড",
+        "summary": "PG Soft-এর Fortune Tiger-এর অফিসিয়াল গেম ইনফরমেশন ডকুমেন্টে বেস-গেম কাঠামো (গ্রিড ও পেলাইন) এবং ফিচার বর্ণনা (রিস্পিন ও x10 শর্ত) — এই দুই স্তর আলাদা করে পড়লে কী বোঝা যায় এবং কেন কোনো বর্ণনা থেকে ফলাফল অনুমান করা যায় না — তা এই গাইডে ব্যাখ্যা করা হয়েছে।",
+        "body": "<span id=\"src-faq\"></span><span id=\"src-veredito\"></span><span id=\"src-feature\"></span><span id=\"src-dados\"></span><figure><img src=\"/editorial/20261209-batch05/fagunslots/fortune-tiger.bn-BD.cover.jpg\" alt=\"Fortune Tiger — মূল সংস্করণের চিত্র\" width=\"1600\" height=\"1000\" loading=\"lazy\" decoding=\"async\"><figcaption>Fortune Tiger — মূল সংস্করণের চিত্র</figcaption></figure><h2>দুই স্তরের বর্ণনা — একটি কাল্পনিক পাঠ-সমস্যা</h2><p>কল্পনা করুন, আপনি একটি স্লট গেমের তথ্যপত্র পড়ছেন। একটি লাইনে আছে \"৩ রিল, ৩ সারি, ৫ পেলাইন\"। পাশের লাইনে \"রিস্পিন ফিচার\"। আরেক লাইনে \"x10 মাল্টিপ্লায়ার\"। এখন প্রশ্ন — এই তিনটি তথ্য কি একই ঘটনার বর্ণনা, নাকি ভিন্ন ভিন্ন পরিস্থিতির? PG Soft-এর <a href=\"/games/fortune-tiger\">Fortune Tiger</a>-এর ক্ষেত্রে এই বিভ্রান্তি হতে পারে, কারণ বেস-গেমের সাধারণ নিয়ম এবং ফিচার সক্রিয় হওয়ার শর্ত দুটোই এক পাতায় মিশে থাকতে পারে। এই গাইডে আমরা দুই ধরনের বর্ণনাকে আলাদা করে পড়ব — কোনো ফলাফল অনুমান না করে।</p><img src=\"/editorial/20261209-batch05/fagunslots/fortune-tiger.bn-BD.archive-0.jpg\" alt=\"Fortune Tiger — সংরক্ষিত উৎসচিত্র\" width=\"1600\" height=\"1000\" loading=\"lazy\" decoding=\"async\"><h2>বেস-গেম কাঠামো: গ্রিড, সারি ও পেলাইন</h2><p>PG Soft-এর অফিসিয়াল গেম ইনফরমেশন ডকুমেন্ট অনুসারে, Fortune Tiger-এ তিনটি রিল এবং তিনটি সারি রয়েছে, মোট পাঁচটি পেলাইনে জয় গণনা হয়। এটি গেমের স্থায়ী কাঠামো — প্রতিটি স্পিনে এই ৩×৩ গ্রিডই অপরিবর্তিত থাকে। পেলাইন সংখ্যা পাঁচ হওয়ায়, নির্দিষ্ট প্যাটার্নে সিম্বল মিললে জয় তৈরি হতে পারে। বেস-গেমের এই বর্ণনাটি গেমের \"স্বাভাবিক অবস্থা\" বোঝায় — অর্থাৎ যখন কোনো বিশেষ ফিচার সক্রিয় থাকে না। শুধু গ্রিড ও পেলাইন সংখ্যা দেখে আপনি জানতে পারবেন গেমের ভিত্তি কেমন, কিন্তু এটি বলে দেবে না যে কোনো নির্দিষ্ট স্পিনে কী হবে।</p><h3>পেলাইন বনাম সারি: পার্থক্যটি স্পষ্ট করা</h3><p>একটি কাল্পনিক পাঠ-সমস্যা হিসেবে \"৩ সারি\" এবং \"৫ পেলাইন\" কথাদুটি আলাদা করে দেখুন। এখানে \"৩ সারি\" (rows) হলো গ্রিডের অনুভূমিক সারি, আর \"৫ পেলাইন\" হলো সেই সারি ও কলামে সিম্বল মিলে যাওয়ার নির্দিষ্ট প্যাটার্ন। অর্থাৎ, গ্রিডে ৯টি স্থান থাকলেও একই স্পিনে সর্বোচ্চ ৫টি পেলাইনে জয় গণনা হতে পারে। এই পার্থক্যটি বেস-গেম বর্ণনার অংশ — ফিচারের সাথে এর সম্পর্ক নেই।</p><h2>ফিচার বর্ণনা: রিস্পিন এবং x10-এর শর্ত</h2><p>অফিসিয়াল ডকুমেন্টে রিস্পিন একটি ফিচার হিসেবে তালিকাভুক্ত। এই সংক্ষিপ্ত বিবরণ থেকে রিলে অতিরিক্ত প্রতীক যোগ হয়—এমন নিয়ম প্রতিষ্ঠিত হয় না; রিস্পিনের নির্দিষ্ট ট্রিগার ও কার্যপদ্ধতি পূর্ণ নিয়মে মিলিয়ে নিন। তবে সবচেয়ে গুরুত্বপূর্ণ পার্থক্যটি এখানে: <strong>x10 মাল্টিপ্লায়ার কেবল তখনই প্রযোজ্য যখন রিলের সব সিম্বল জয়ে অন্তর্ভুক্ত থাকে</strong>। অর্থাৎ, প্রতিটি স্পিনে বা প্রতিটি রিস্পিনে এই গুণিতক স্বয়ংক্রিয়ভাবে প্রযোজ্য নয়। এটি একটি শর্তসাপেক্ষ নিয়ম, যা পুরো গ্রিড জুড়ে জয় তৈরি হলে কার্যকর হয়।</p><img src=\"/editorial/20261209-batch05/fagunslots/fortune-tiger.bn-BD.archive-1.jpg\" alt=\"Fortune Tiger — সংরক্ষিত উৎসচিত্র\" width=\"1600\" height=\"1000\" loading=\"lazy\" decoding=\"async\"><h3>রিস্পিন ফিচার কী বোঝায়</h3><p>রিস্পিন কথাটি আবার স্পিনের একটি ফিচার বোঝায়। শব্দটি নিজে নতুন প্রতীক বা রিল যুক্ত হওয়ার নিয়ম প্রমাণ করে না। অফিসিয়াল বর্ণনায় এটি একটি ফিচার হিসেবে উল্লেখ আছে, কিন্তু প্রতিটি স্পিনে রিস্পিন হবে এমন কোনো নিশ্চয়তা ডকুমেন্টে নেই। ফিচারের বর্ণনা আপনাকে জানায় যে একটি বিশেষ পরিস্থিতি তৈরি হতে পারে — সেটি কখন হবে, তা বর্ণনা থেকে বলা যায় না।</p><h3>x10 মাল্টিপ্লায়ার: শর্তসাপেক্ষ নিয়ম</h3><p>অনেকে \"x10\" শুনতে শুনতে ভাবতে পারেন যে ফিচার চলাকালীন প্রতিবার ১০ গুণ পুরস্কার পাওয়া যায়। কিন্তু অফিসিয়াল বর্ণনা স্পষ্ট করছে না যে ফিচার কতবার সক্রিয় হবে বা সব সিম্বল কি সবসময় জয়ে অন্তর্ভুক্ত হবে। <strong>x10 গুণিতকটি একটি জয়ের সাথে যুক্ত মাল্টিপ্লায়ার</strong> — এটি আলাদা কোনো সিম্বল নয়। শর্ত পূরণ হলে জয় ১০ গুণ হয়; না হলে সাধারণ জয়ই গণনা হয়। এই পার্থক্যটি বেস-গেম বর্ণনা থেকে স্পষ্ট হয় না — এটি বোঝার জন্য ফিচার বর্ণনা আলাদা করে পড়তে হবে।</p><h2>কেন ফলাফল অনুমান করা এই তুলনা থেকে হয় না</h2><p>বেস-গেম বর্ণনা আপনাকে জানায় গেমের মাঠ কেমন — কয়টি রিল, কয়টি সারি, কয়টি পেলাইন। ফিচার বর্ণনা জানায় কী ধরনের বিশেষ পরিস্থিতি তৈরি হতে পারে। কিন্তু দুটোই মিলে কোনো নির্দিষ্ট স্পিনের ফলাফল আগে থেকে বলা সম্ভব নয়। উদাহরণস্বরূপ, কাল্পনিকভাবে ভাবুন: একজন পাঠক হয়তো ভাবছেন \"x10 মানে প্রতিবার ফিচারে ১০ গুণ পাবো\" — নথিভুক্ত শর্ত পূরণ হলে সেই জয়ে ১০ গুণ মাল্টিপ্লায়ার প্রযোজ্য। এই নিয়ম থেকে ভবিষ্যতের প্রতিটি স্পিনে শর্তটি ঘটবে—এমন পূর্বাভাস পাওয়া যায় না। একটি শর্তের ফল এবং সেই শর্ত ঘটার সম্ভাবনা আলাদা বিষয়।</p><h2>RTP সম্পর্কে সতর্কতা</h2><p>অফিসিয়াল গেম ইনফরমেশন ডকুমেন্টে একাধিক RTP কনফিগারেশনের উল্লেখ রয়েছে। এর অর্থ হলো, একটি নির্দিষ্ট RTP সংখ্যা বলা হলে সেটি কোন কনফিগারেশনের ভিত্তিতে তা স্পষ্ট হতে হবে। এই গাইডে কোনো নির্দিষ্ট RTP শতাংশ যাচাই করা হয়নি, কারণ একাধিক কনফিগারেশন থাকায় একটি সংখ্যাকে সর্বজনীনভাবে প্রযোজ্য বলা যাবে না।</p><h2>তুলনার সারসংক্ষেপ: বেস-গেম বনাম ফিচার</h2><p>নিচের তালিকায় দুই ধরনের বর্ণনার মূল পার্থক্য দেখা যাবে:</p><ul><li><strong>বেস-গেম বর্ণনা</strong>: গ্রিড মাপ (৩×৩), পেলাইন সংখ্যা (৫) — এটি প্রতিটি স্পিনে স্থায়ীভাবে প্রযোজ্য।</li><li><strong>ফিচার বর্ণনা</strong>: রিস্পিন এবং x10 শর্ত — এটি একটি বিশেষ পরিস্থিতি, প্রতিটি স্পিনে প্রযোজ্য নয়।</li><li><strong>যা আলাদা করে পড়বেন</strong>: কাঠামোর বর্ণনা, একটি নির্দিষ্ট শর্তের ফল এবং পরবর্তী স্পিনে সেই শর্ত ঘটবে কি না—এই তিনটি বিষয় আলাদা।</li></ul><p>এই পার্থক্যটি স্পষ্টভাবে বোঝা গেলে গেমের তথ্যপত্র পড়ার সময় কোন তথ্য কোন পরিস্থিতির জন্য — সেটি সহজে চিহ্নিত করা যায়।</p><h2>সম্পর্কিত গেমের তথ্য</h2><p>PG Soft-এর অন্যান্য গেম যেমন <a href=\"/games/fortune-ox\">Fortune Ox</a>, <a href=\"/games/fortune-dragon\">Fortune Dragon</a> বা <a href=\"/games/fortune-rabbit\">Fortune Rabbit</a>-তেও মিলতে-অমিল ফিচার কাঠামো থাকতে পারে। যেকোনো তুলনা করার আগে প্রতিটি গেমের আলাদা অফিসিয়াল বর্ণনা পড়া উচিত।</p><h2>সাধারণ জিজ্ঞাসা</h2><dl><dt>Fortune Tiger-এ কয়টি পেলাইন আছে?</dt><dd>অফিসিয়াল ডকুমেন্ট অনুসারে পাঁচটি পেলাইন।</dd><dt>x10 মাল্টিপ্লায়ার কি প্রতিটি স্পিনে পাবো?</dt><dd>না। এটি কেবল তখন প্রযোজ্য যখন রিলের সব সিম্বল জয়ে অন্তর্ভুক্ত থাকে।</dd><dt>রিস্পিন ফিচার কি সবসময় সক্রিয় থাকে?</dt><dd>অফিসিয়াল বর্ণনা অনুসারে এটি একটি ফিচার — প্রতিটি স্পিনে সক্রিয় হবে এমন কোনো নিশ্চয়তা ডকুমেন্টে নেই।</dd><dt>বেস-গেম আর ফিচার বর্ণনার মধ্যে মূল পার্থক্য কী?</dt><dd>বেস-গেম বর্ণনা গ্রিড ও পেলাইনের মতো স্থায়ী কাঠামো দেখায়; ফিচার বর্ণনা রিস্পিন ও মাল্টিপ্লায়ারের মতো শর্তসাপেক্ষ পরিস্থিতি দেখায়।</dd></dl><p><em>সূত্র: <a href=\"https://www.pgsoft.com/uploads/Games/Pdf/Fortune_Tiger_Gameinformation_EN.pdf\">PG Soft অফিসিয়াল গেম ইনফরমেশন ডকুমেন্ট</a>। সম্পাদকীয় সংশোধনের জন্য <a href=\"/contact\">যোগাযোগ</a> পাতা ব্যবহার করুন।</em></p>"
+      },
+      "afterBodySha256": "d86c244f79e2853c17f145dbd157315db43b8d3550b50e23aba30e65f47c8c3a",
+      "sources": [
+        {
+          "url": "https://www.pgsoft.com/uploads/Games/Pdf/Fortune_Tiger_Gameinformation_EN.pdf",
+          "role": "Official technical reference"
+        }
+      ],
+      "originalImages": [
+        "/regions/source/fagunslots/f6ebcda89888b073b7a7.png",
+        "/regions/source/fagunslots/f6ebcda89888b073b7a7.png"
+      ],
+      "images": {
+        "cover": "/editorial/20261209-batch05/fagunslots/fortune-tiger.bn-BD.cover.jpg",
+        "illustration": "/editorial/20261209-batch05/fagunslots/fortune-tiger.bn-BD.archive-0.jpg",
+        "all": [
+          "/editorial/20261209-batch05/fagunslots/fortune-tiger.bn-BD.cover.jpg",
+          "/editorial/20261209-batch05/fagunslots/fortune-tiger.bn-BD.archive-0.jpg",
+          "/editorial/20261209-batch05/fagunslots/fortune-tiger.bn-BD.archive-1.jpg"
+        ]
+      },
+      "review": {
+        "bodySha256": "8a0383bc741564c93de1eec7b2a21d742def8a8bb77b703834d53bce0319bde4",
+        "words": 775,
+        "minimumSourceWords": 271,
+        "reviewer": "Codex",
+        "modelDraftOnly": true
+      }
+    },
+    {
+      "id": "region_art_bongoslots_13d8ea9059929a",
+      "siteId": "region_bongoslots",
+      "domain": "bongoslots.com",
+      "path": "/games/mahjong-ways-2",
+      "language": "bn-BD",
+      "expectedPublishedBodySha256": "069b17e6e289a718e4c1c5db5acb5d6bf6921c5db351d69c99873e3b27a07ec4",
+      "before": {
+        "title": "Mahjong Ways 2 · গেমের বৈশিষ্ট্য ও নির্দেশিকা",
+        "summary": "Mahjong Ways 2-এর বৈশিষ্ট্য, সংস্করণের পার্থক্য ও যাচাই করার নিয়ম। বাংলাদেশের পাঠকদের জন্য তথ্যভিত্তিক নির্দেশিকা।",
+        "body": "<h2>Mahjong Ways 2 সম্পর্কে জানুন</h2><p>Mahjong Ways 2-তে মাহজং টাইলের ছবি ও পাঁচটি রিল রয়েছে। মাঝের রিলগুলোয় অতিরিক্ত প্রতীকের অবস্থান আছে; এটি সাধারণ ৩×৩ বিন্যাস নয়।</p><p>জয়ী সমন্বয়ের সোনালি মাহজং প্রতীক Wild-এ বদলে যেতে পারে। ফ্রি স্পিনে ক্রমবর্ধমান গুণক থাকে। প্রতীকের রূপান্তর ও গুণকের ধাপ একসঙ্গে বুঝে পড়ুন।</p><figure><img src=\"/regions/source/bongoslots/7975f983ca2374c1a6d4.png\" alt=\"Mahjong Ways 2\" loading=\"lazy\"><figcaption>Mahjong Ways 2 · PG Soft</figcaption></figure><h2>বৈশিষ্ট্য বোঝার উপায়</h2><p>প্রতীক, বোনাস বা গুণক বোঝার আগে নির্দিষ্ট সংস্করণের নিয়ম পড়ুন। মূল গেম ও ফ্রি স্পিনের নিয়ম আলাদা হতে পারে। বৈশিষ্ট্যের বিবরণ ফলাফলের প্রক্রিয়া বোঝায়; কোনো নির্দিষ্ট স্পিনের ফল অনুমান করে না।</p><h2>তুলনার সময় যা দেখবেন</h2><ul><li>সম্পূর্ণ নাম ও নির্মাতা দেখুন; কাছাকাছি নামের সংস্করণের নিয়ম ভিন্ন হতে পারে।</li><li>Wild, Scatter ও বৈশিষ্ট্য চালুর শর্ত গেমের নিয়মে কীভাবে সংজ্ঞায়িত হয়েছে পড়ুন।</li><li>RTP দেখানো হলে সক্রিয় সংস্করণ শনাক্ত করুন। RTP দীর্ঘমেয়াদি তাত্ত্বিক মান; কোনো সেশনের নিশ্চিত ফেরত নয়।</li></ul><h2>নির্মাতার সূত্র</h2><p><a href=\"https://www.pgsoft.com/en/games/60/\">PG Soft · গেমের তথ্য</a></p><h2>আরও জানুন</h2><ul><li><a href=\"/games/sweet-bonanza\">Sweet Bonanza</a></li><li><a href=\"/games/le-bandit\">Le Bandit</a></li><li><a href=\"/games/chaos-crew\">Chaos Crew</a></li><li><a href=\"/games/le-zeus\">Le Zeus</a></li></ul>"
+      },
+      "changes": {
+        "title": "Mahjong Ways 2: Wild রূপান্তর ও ফ্রি স্পিন গুণক — PG Soft-এর নিয়ম অনুযায়ী পরিভাষা বোঝা",
+        "summary": "PG Soft-এর Mahjong Ways 2-এর ৫-রিল বিন্যাস, Wild প্রতীক রূপান্তর এবং ফ্রি স্পিন গুণক — নির্মাতার তথ্যসূত্র থেকে যাচাই করা পরিভাষা ও কার্যপদ্ধতি ব্যাখ্যা।",
+        "body": "<figure><img src=\"/editorial/20261209-batch05/bongoslots/mahjong-ways-2.bn-BD.cover.jpg\" alt=\"Mahjong Ways 2 — মূল সংস্করণের চিত্র\" width=\"1600\" height=\"1000\" loading=\"lazy\" decoding=\"async\"><figcaption>Mahjong Ways 2 — মূল সংস্করণের চিত্র</figcaption></figure><h2>Mahjong Ways 2-এর পরিভাষা কেন আলাদা করে বোঝা দরকার</h2><p>ধরুন, আপনি একজন নতুন পাঠক — অনলাইন স্লট গেমের বর্ণনায় \"Wild রূপান্তর\" ও \"ক্রমবর্ধমান গুণক\" শুনছেন, কিন্তু ঠিক বুঝতে পারছেন না কোনটি সাধারণ Wild প্রতীক, আর কোনটি ফ্রি স্পিন মোডের বিশেষ বৈশিষ্ট্য। PG Soft-এর <strong>Mahjong Ways 2</strong> গেমটিতে এই দুটি ক্রিয়া একে অপরের সাথে যুক্তভাবে কাজ করে, তাই প্রতিটি শব্দকে আলাদাভাবে পড়লে ভুল বোঝাবুঝি হতে পারে। এই লেখায় নির্মাতার অফিসিয়াল তথ্যসূত্র ধরে ধরে গেমের প্রকৃত কার্যপদ্ধতি ও সংশ্লিষ্ট পরিভাষাগুলো ব্যাখ্যা করা হয়েছে।</p><figure><img src=\"/editorial/20261209-batch05/bongoslots/mahjong-ways-2.bn-BD.archive-0.jpg\" alt=\"Mahjong Ways 2 — সংরক্ষিত উৎসচিত্র\" width=\"1600\" height=\"1000\" loading=\"lazy\" decoding=\"async\"><figcaption>Mahjong Ways 2 · PG Soft</figcaption></figure><h2>গেমের মূল বিন্যাস: পাঁচ রিল ও মাঝের রিলগুলোর অতিরিক্ত সারি</h2><p>Mahjong Ways 2 একটি <strong>৫-রিল, ৪-সারি</strong> ভিডিও স্লট। তবে এখানে একটি গুরুত্বপূর্ণ পার্থক্য আছে: রিল ২, ৩ ও ৪-এ অতিরিক্ত একটি করে সারি যুক্ত আছে। অর্থাৎ মাঝের তিনটি রিলে সাধারণ চারের বদলে পাঁচটি প্রতীক অবস্থান করতে পারে। এই প্রসারিত বিন্যাস প্রতীক মিলিয়ে দেখার সম্ভাবনাগত পরিসরকে প্রভাবিত করে — এটি একটি কাঠামোগত বৈশিষ্ট্য, কোনো ফলাফলের গ্যারান্টি নয়।</p><p>অন্য কোনো গেমের গ্রিডের বিবরণ সরাসরি এই গেমের ওপর প্রয়োগ করবেন না। Mahjong Ways 2-এর এই অসম উচ্চতা (মাঝের রিলে বেশি সারি) গেমটিকে দৃশ্যত ও গাঠনিকভাবে আলাদা করে তোলে। প্রতীক রূপান্তরের নিয়ম বোঝার আগে এই বিন্যাসটি স্পষ্ট থাকা জরুরি, কারণ রূপান্তর কোন রিলে ঘটে তা গেমের ফলাফল পড়ার ক্ষেত্রে প্রাসঙ্গিক।</p><h2>Wild প্রতীক ও সোনালি মাহজং রূপান্তর: দুটি ভিন্ন ধাপ</h2><p>Mahjong Ways 2-এর কেন্দ্রীয় বৈশিষ্ট্যগুলোর একটি হলো <strong>Wild প্রতীক রূপান্তর</strong>। এটি সরাসরি বোঝার বিষয় নয় — এখানে দুটি ধাপ আছে:</p><ul><li><strong>প্রথম ধাপ:</strong> ফ্রি স্পিন ফিচার চলাকালীন, রিল ৩-এ Wild ও Scatter বাদে অন্য সব প্রতীক <strong>সোনালি মাহজং প্রতীকে</strong> রূপান্তরিত হয়।</li><li><strong>দ্বিতীয় ধাপ:</strong> জয়ী স্পিনে এই সোনালি মাহজং প্রতীকগুলো আবার <strong>Wild প্রতীকে</strong> রূপান্তরিত হয়।</li></ul><p>সোনালি প্রতীক এবং Wild হওয়া একই অবস্থা নয়। জয়ে অংশ নেওয়া সোনালি মাহজং প্রতীকের Wild-এ রূপান্তরকে আলাদা করে পড়ুন। রিল ৩-এর ফ্রি স্পিনের বর্ণনাটি অন্য রিলে বা অন্য পর্যায়ে রূপান্তর অসম্ভব—এমন প্রমাণ নয়। সংক্ষিপ্ত বিবরণে সব পরিস্থিতির সম্পূর্ণ নিয়ম দেওয়া নেই।</p><h2>ফ্রি স্পিনে ক্রমবর্ধমান গুণক: কী বোঝায়</h2><p>Mahjong Ways 2-এর ফ্রি স্পিন ফিচারে একটি <strong>ক্রমবর্ধমান বোনাস গুণক</strong> কাজ করে। নির্মাতার তথ্য অনুযায়ী, সর্বোচ্চ বোনাস গুণকের মান <strong>১০ গুণ</strong> পর্যন্ত বৃদ্ধি পায়। \"ক্রমবর্ধমান\" শব্দটির অর্থ হলো গুণকটি স্থির নয় — ফ্রি স্পিনের ধারাবাহিকতায় এর মান বাড়তে পারে।</p><p>এখানে দুটি পরিভাষার পার্থক্য আলাদা করে দেখা সহায়ক: এই গুণক কোনো নির্দিষ্ট প্রতীকের সাথে যুক্ত গুণক নয়। এটি ফ্রি স্পিন ফিচারের একটি সমগ্র-স্তরের বৈশিষ্ট্য। Wild রূপান্তর ও গুণক বৃদ্ধি — এই দুটি একই ফ্রি স্পিন সেশনে সমান্তরালভাবে কাজ করে, কিন্তু তাদের কার্যপদ্ধতি ভিন্ন।</p><h3>একটি কাল্পনিক উদাহরণে পার্থক্য বোঝা</h3><p>ধরা যাক, একজন কাল্পনিক পাঠক ফ্রি স্পিনের শুরুতে দেখছেন রিল ৩-এর প্রতীকগুলো সোনালি মাহজং-এ বদলাচ্ছে। তিনি ভাবতে পারেন এটিই Wild। কিন্তু নিয়ম বলছে, সোনালি মাহজং হলো মধ্যবর্তী রূপ — জয়ী স্পিনে সেটি Wild-এ পরিণত হয়। অর্থাৎ সোনালি মাহজং প্রতীক দেখলেই বোঝা যাবে না সে Wild হিসেবে কাজ করছে; সেটি নির্ভর করে স্পিনটি জয়ী কিনা তার উপর। এই পার্থক্যটি গেমের বর্ণনা পড়ার সময় পরিষ্কার করে নেওয়া গুরুত্বপূর্ণ।</p><h2>প্রতীক শ্রেণীবিভাগ: Wild, Scatter ও সোনালি মাহজং</h2><p>Mahjong Ways 2-এর প্রতীকগুলোকে তিন ভাগে ভাগ করে দেখা যায়:</p><table><caption>প্রতীকের ভূমিকা — ফ্রি স্পিন প্রেক্ষাপটে</caption><thead><tr><th>প্রতীক</th><th>ভূমিকা</th></tr></thead><tbody><tr><td>Wild</td><td>জয়ী সমন্বয় পূরণে সহায়ক; সোনালি মাহজং থেকে রূপান্তরের গন্তব্য</td></tr><tr><td>Scatter</td><td>ফ্রি স্পিন ফিচারের সাথে সম্পর্কিত; রিল ৩-এর রূপান্তরের বাইরে</td></tr><tr><td>সোনালি মাহজং</td><td>ফ্রি স্পিনে রিল ৩-এর মধ্যবর্তী রূপ; জয়ী স্পিনে Wild-এ পরিণত হয়</td></tr></tbody></table><p>লক্ষ্য করুন, Wild ও Scatter — এই দুটি প্রতীক ফ্রি স্পিনে রিল ৩-এর রূপান্তরের আওতায় পড়ে না। নির্মাতার তথ্যে স্পষ্টভাবে বলা আছে যে রিল ৩-এর Wild ও Scatter বাদে বাকি সব প্রতীকই সোনালি মাহজং-এ বদলায়।</p><h2>তুলনামূলক পড়ার সময় যা খেয়াল রাখবেন</h2><p>অনলাইন স্লট গেমের তথ্য পড়ার সময় কয়েকটি বিষয় মাথায় রাখা সহায়ক:</p><ul><li><strong>সংস্করণ শনাক্ত করুন:</strong> \"Mahjong Ways\" ও \"Mahjong Ways 2\" — দুটি ভিন্ন গেম। নিয়ম, বিন্যাস ও বৈশিষ্ট্য ভিন্ন হতে পারে।</li><li><strong>নির্মাতা যাচাই করুন:</strong> PG Soft-এর অফিসিয়াল তথ্যসূত্র থেকে গেমের বর্ণনা মিলিয়ে দেখুন। তৃতীয় পক্ষের বর্ণনায় ভুল বা অসম্পূর্ণ তথ্য থাকতে পারে।</li><li><strong>পরিভাষার প্রেক্ষাপট বুঝুন:</strong> \"Wild\" বা \"গুণক\" শব্দ দুটি গেমভেদে ভিন্ন অর্থে ব্যবহৃত হতে পারে। একটি গেমের নিয়ম অন্য গেমের প্রেক্ষাপটে প্রয়োগ করবেন না।</li></ul><p>এই লেখায় উল্লিখিত বৈশিষ্ট্যের বিবরণগুলো গেমের কার্যপদ্ধতি ব্যাখ্যা করে — কোনো নির্দিষ্ট স্পিন বা সেশনের ফলাফল সম্পর্কে ধারণা দেয় না।</p><h2>সাধারণ জিজ্ঞাসা</h2><h3>Mahjong Ways 2-এ ফ্রি স্পিন ছাড়া Wild রূপান্তর হয়?</h3><p>এখানে যাচাই করা বিবরণে ফ্রি স্পিনের সময় রিল ৩-এর সোনালি রূপান্তর এবং জয়ী সোনালি প্রতীকের Wild-এ বদলানোর কথা আছে। এর বাইরে সব পর্যায়ের নিয়ম এই নির্দেশিকা যাচাই করেনি; সংক্ষিপ্ত বর্ণনার বাইরে কোনো প্রক্রিয়া অসম্ভব বলা হচ্ছে না।</p><h3>রিল ৩-এর বাইরে অন্য রিলেও কি রূপান্তর হয়?</h3><p>নির্মাতার বর্ণনায় রিল ৩-এর প্রতীক রূপান্তরের কথা বলা হয়েছে। অন্য রিলে একই ধরনের রূপান্তরের কথা এই তথ্যসূত্রে যাচাই করা যায়নি।</p><h3>সর্বোচ্চ গুণক কি প্রতিটি ফ্রি স্পিন রাউন্ডে ১০ গুণ হয়?</h3><p>১০ গুণ বর্ণিত সর্বোচ্চ মান। কখন কোন মান প্রযোজ্য বা কোন শর্তে অগ্রগতি হয়, তা পূর্ণ গেম-নিয়মে দেখুন। এই সীমা প্রত্যেক ফ্রি স্পিন বা সেশনে সর্বোচ্চ গুণক পাওয়ার প্রতিশ্রুতি নয়।</p><h2>সূত্র</h2><p>এই লেখার গেম-নির্দিষ্ট তথ্য <a href=\"https://www.pgsoft.com/en/games/60/\">PG Soft-এর অফিসিয়াল গেম তথ্যপত্র</a> থেকে গৃহীত। আরও স্লট গেমের তথ্যের জন্য <a href=\"/games\">আমাদের গেম ডিরেক্টরি</a> দেখুন।</p><h2>সম্পর্কিত গেম</h2><ul><li><a href=\"/games/mahjong-ways\">Mahjong Ways</a></li><li><a href=\"/games/sweet-bonanza\">Sweet Bonanza</a></li><li><a href=\"/games/gates-of-olympus\">Gates of Olympus</a></li><li><a href=\"/games/starlight-princess\">Starlight Princess</a></li></ul>"
+      },
+      "afterBodySha256": "9997a5329a16184f751b1d27b867161caf4e3108cbaf6c66a32db9fd1fa5c623",
+      "sources": [
+        {
+          "url": "https://www.pgsoft.com/en/games/60/",
+          "role": "Official technical reference"
+        }
+      ],
+      "originalImages": [
+        "/regions/source/bongoslots/7975f983ca2374c1a6d4.png"
+      ],
+      "images": {
+        "cover": "/editorial/20261209-batch05/bongoslots/mahjong-ways-2.bn-BD.cover.jpg",
+        "illustration": "/editorial/20261209-batch05/bongoslots/mahjong-ways-2.bn-BD.archive-0.jpg",
+        "all": [
+          "/editorial/20261209-batch05/bongoslots/mahjong-ways-2.bn-BD.cover.jpg",
+          "/editorial/20261209-batch05/bongoslots/mahjong-ways-2.bn-BD.archive-0.jpg"
+        ]
+      },
+      "review": {
+        "bodySha256": "f16feef3de42ce389266accd7768de760b9afafc9f4a981f2013ecdde4fddcd4",
+        "words": 760,
+        "minimumSourceWords": 253,
+        "reviewer": "Codex",
+        "modelDraftOnly": true
+      }
+    }
+  ]
+}
