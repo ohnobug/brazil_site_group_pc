@@ -1,10 +1,12 @@
 const fs=require('fs'),crypto=require('crypto'),{load}=require('E:/brazil_site_group/competitor-mirrors/tools/node_modules/cheerio'),{root,read,save}=require('./local-editorial-client.cjs');
+const {makeTask}=require('./draft-local-editorial.cjs'),{groundingIssues}=require('./local-editorial-guards.cjs');
 const batch=process.argv.find(a=>a.startsWith('--batch='))?.slice(8)||'03';if(!/^\d{2}$/.test(batch))throw Error('Invalid batch');
 const folder=root+'/batches/'+batch,approvalFile=process.argv.find(a=>a.startsWith('--approvals='))?.slice(12)||root+'/codex-approvals.json';
 const approvals=read(approvalFile),assets=read(folder+'/image-manifest.json').assets,profiles=Object.values(require('../src/generated/region-portals.json')),snapshot=read(root+'/live-before.json');
 const sha=s=>crypto.createHash('sha256').update(s).digest('hex'),patches=[];
 for(const approval of approvals.records){const approved=read((approvals.approvedDirectory||root+'/codex-approved')+'/'+approval.id+'.json'),input=read(root+'/inputs/'+approval.id+'.json'),profile=profiles.find(p=>p.domain===input.domain),site=snapshot.data.find(s=>s.domain===input.domain),old=site.articles.find(a=>a.id===input.id);
  if(approved.checks.bodySha256!==approval.bodySha256||sha(approved.draft.bodyHtml)!==approval.bodySha256||sha(old.body)!==input.bodySha256)throw Error('Approval or source snapshot mismatch');
+ const task=makeTask(structuredClone(input)),issues=groundingIssues(input,approved.draft,task.payload);if(issues.length)throw Error('Final publication guard: '+JSON.stringify({id:input.id,issues}));
  const art=assets.filter(a=>a.articleId===input.id&&a.language===input.language),cover=art.find(a=>a.role==='cover');if(!cover)throw Error('Approved cover missing');
  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const image=a=>'<img src="'+a.jpg+'" alt="'+esc(a.alt)+'" width="1600" height="1000" loading="lazy" decoding="async">';

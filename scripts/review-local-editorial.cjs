@@ -17,11 +17,13 @@ async function nextJob(){
   if(claimed>=limit)return null;
   for(const file of fs.readdirSync(root+'/raw-drafts').filter(f=>f.endsWith('.json'))){
    if(attempted.has(file)||fs.existsSync(root+'/codex-approved/'+file))continue;
+   const quarantineFile=root+'/prepublication-quarantine/'+file;
+   const quarantined=fs.existsSync(quarantineFile)&&!read(quarantineFile).resolvedAt;
    const heldFile=root+'/held-drafts/'+file;
-   if(!process.argv.includes('--retry-held')&&fs.existsSync(heldFile)){const previous=read(heldFile);if(previous.policyVersion===policyVersion&&previous.writingPolicyVersion===writingPolicyVersion)continue;}
+   if(!quarantined&&!process.argv.includes('--retry-held')&&fs.existsSync(heldFile)){const previous=read(heldFile);if(previous.policyVersion===policyVersion&&previous.writingPolicyVersion===writingPolicyVersion)continue;}
    const raw=read(root+'/raw-drafts/'+file);if(raw.writingPolicyVersion!==writingPolicyVersion)continue;
    const existing=root+'/reviewed-drafts/'+file;
-   if(fs.existsSync(existing)){const d=read(existing);if(d.policyVersion===policyVersion&&d.writingPolicyVersion===writingPolicyVersion)continue;}
+   if(fs.existsSync(existing)){const d=read(existing);if(!quarantined&&d.policyVersion===policyVersion&&d.writingPolicyVersion===writingPolicyVersion)continue;}
    attempted.add(file);claimed++;return {file,raw};
   }
   if(!watch||!producerAlive())return null;
@@ -53,6 +55,7 @@ async function review(job){
  const finalChecks=validate(input,draft,task.payload);if(groundingIssues(input,draft,task.payload).length)throw Error('Final grounding guard did not pass');
  const previous=root+'/reviewed-drafts/'+file;if(fs.existsSync(previous)){const old=read(previous),history=root+'/review-history/'+id+'/v'+(old.policyVersion||1)+'.json';if(!fs.existsSync(history))save(history,old);}
  save(previous,{id,domain:input.domain,language:input.language,path:input.path,kind:input.kind,game:input.game,sourceSha256:input.bodySha256,draft,checks:finalChecks,approvedFacts:task.payload.approvedFacts,observedImages:task.payload.observedImages,model:raw.model,machineGroundingAudit:verdict,policyVersion,writingPolicyVersion,reviewStatus:'pending-Codex-review',reviewedAt:new Date().toISOString()});
+ const quarantineFile=root+'/prepublication-quarantine/'+file;if(fs.existsSync(quarantineFile)){const prior=read(quarantineFile);save(quarantineFile,{...prior,resolvedAt:new Date().toISOString(),resolvedBy:'machine-grounding-check',reviewStatus:'pending-Codex-review',publicationApproved:false});}
  completed++;console.log(JSON.stringify({machineReviewed:completed,id,words:finalChecks.words,policyVersion,supervisingReviewRequired:true}));
 }
 (async()=>{try{

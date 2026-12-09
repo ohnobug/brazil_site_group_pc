@@ -1,11 +1,16 @@
+param([switch]$RetryHeld)
 $ErrorActionPreference = 'Stop'
 $taskReportRoot = 'E:/brazil_site_group/reports/local-model-editorial-2026-12-09'
 $taskWorkspace = Split-Path -Parent $PSScriptRoot
 $taskNode = (Get-Command node.exe).Source
 $taskStamp = Get-Date -Format 'yyyyMMdd-HHmmss'
+$taskModelState = Invoke-RestMethod -Uri 'http://192.168.204.206:30000/v1/models' -TimeoutSec 10
+if (-not ($taskModelState.data | Where-Object { $_.id -eq 'Qwen4-35B-A3B' })) { throw 'Expected local model is not ready; existing queues were preserved' }
+$taskReviewArguments = @('--watch')
+if ($RetryHeld) { $taskReviewArguments += '--retry-held' }
 $taskWorkers = @(
     @{ Name = 'draft'; Script = 'draft-local-editorial.cjs'; Arguments = @(); Concurrency = 6 },
-    @{ Name = 'review'; Script = 'review-local-editorial.cjs'; Arguments = @('--watch'); Concurrency = 6 }
+    @{ Name = 'review'; Script = 'review-local-editorial.cjs'; Arguments = $taskReviewArguments; Concurrency = 6 }
 )
 $taskPrevious = @()
 $taskWorkersFile = Join-Path $taskReportRoot 'workers.json'

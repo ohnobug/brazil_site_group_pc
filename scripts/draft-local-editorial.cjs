@@ -6,6 +6,8 @@ cards['fortune-tiger']={provider:'PG Soft',url:'https://www.pgsoft.com/uploads/G
 // The current official catalogue supplements, and where necessary corrects,
 // the older source cards. Never infer technical rules from a game name.
 const primaryFile=root+'/approved-primary-facts.json';
+const bundledPrimaryFile=__dirname+'/ph-bd-primary-facts-20261209.json';
+if(fs.existsSync(bundledPrimaryFile))Object.assign(cards,read(bundledPrimaryFile));
 if(fs.existsSync(primaryFile))Object.assign(cards,read(primaryFile));
 cards['big-bass-bonanza']={...cards['big-bass-bonanza'],en:['Big Bass Bonanza is an original fishing-themed game with five reels and three rows, developed through the Pragmatic Play and Reel Kingdom partnership.','Three or more Scatter symbols trigger the bonus feature. In that feature the fisherman acts as a Wild and collects the displayed values on fish symbols.','Further fisherman symbols progress the bonus feature, adding spins and increasing collection multipliers under the game rules. This does not establish the absence of other functions in another mode.']};
 const writingPolicyVersion=3;
