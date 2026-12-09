@@ -1,0 +1,22 @@
+{
+  "action": "promote",
+  "completedAt": "2026-12-09T02:48:43.505510+00:00",
+  "before": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:53c7c802ee2ed0efa09044d33fe4a538e59d616f",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:bab225be41aa6d0f96d2e98b117244be5629c30a",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:7de1c302d07d0d97215bc4f99412e2d428aa5179"
+  },
+  "after": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:53c7c802ee2ed0efa09044d33fe4a538e59d616f",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:bab225be41aa6d0f96d2e98b117244be5629c30a",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:476287a5bc03ab3c9c773d25c6ca0949cf9cefaf"
+  },
+  "digests": {
+    "pc": [
+      "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:cd18ac5dab0cf106dba8c26fc55d2e9aa3d7cd8750a6774a00244eedd2595f6d"
+    ]
+  },
+  "checkpoint": "/opt/brazil-site-group/backups/sixty-distinct-design-20261209/release-20261209T024758Z",
+  "databaseRollback": false,
+  "databaseSchemaMutation": false
+}
