@@ -1,0 +1,8 @@
+const fs=require('fs'),path=require('path');const folder=path.resolve('reports/regional-editorial-2026-12-09').replaceAll('\\','/')+'/';
+let code=fs.readFileSync('scripts/release-distinct-regions.cjs','utf8').replaceAll('reports/sixty-distinct-design-2026-12-09/','reports/regional-editorial-2026-12-09/').replaceAll('sixty-distinct-candidate-20261209','regional-editorial-candidate-20261209').replaceAll('backups/sixty-distinct-design-20261209','backups/regional-editorial-20261209');
+code=code.replace("const uiFiles=[", "const editorialAssets=fs.readdirSync(root+'/public/editorial',{recursive:true}).filter(f=>/\\.(svg|jpg|ttf|txt)$/.test(f)).map(f=>'public/editorial/'+f.split(String.fromCharCode(92)).join('/'));\nconst uiFiles=[...editorialAssets,");
+code=code.replace("const qa=JSON.parse", "const editorialQa=JSON.parse(fs.readFileSync('E:/brazil_site_group/reports/regional-editorial-2026-12-09/batch-01/preview/validation.json','utf8'));if(!editorialQa.passed||editorialQa.scenes!==6)throw Error('Editorial preview incomplete');\nconst qa=JSON.parse");
+fs.writeFileSync('scripts/release-regional-editorial.cjs',code);
+fs.writeFileSync('scripts/release-regional-editorial-compat.cjs',code.replaceAll(folder,folder+'compat/').replaceAll('regional-editorial-candidate-20261209','regional-editorial-compat-candidate-20261209'));
+for(const name of ['promotion-expected.json','local-browser-validation.json']){const source=name==='local-browser-validation.json'?'reports/sixty-distinct-design-2026-12-09/'+name:folder+name;for(const target of [folder,folder+'compat/'])if(path.resolve(source)!==path.resolve(target+name))fs.copyFileSync(source,target+name);}
+console.log('Prepared PC-only publication and image-preserving compatibility validation');
