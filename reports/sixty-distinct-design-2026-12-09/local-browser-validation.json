@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T02:28:07.928Z",
+  "checkedAt": "2026-12-09T02:41:11.293Z",
   "results": [
     {
       "key": "sinagslots",
@@ -65,69 +65,6 @@
       "errors": []
     },
     {
-      "key": "perlasslots",
-      "domain": "perlasslots.com",
-      "design": "brand-rail",
-      "width": 1440,
-      "home": {
-        "overflow": false,
-        "h1": 1,
-        "language": "en-PH",
-        "design": "perlasslots",
-        "broken": []
-      },
-      "article": {
-        "overflow": false,
-        "paragraphs": 9,
-        "h1": 1
-      },
-      "search": 1,
-      "passed": true,
-      "errors": []
-    },
-    {
-      "key": "perlasslots",
-      "domain": "perlasslots.com",
-      "design": "brand-rail",
-      "width": 1024,
-      "home": {
-        "overflow": false,
-        "h1": 1,
-        "language": "en-PH",
-        "design": "perlasslots",
-        "broken": []
-      },
-      "article": {
-        "overflow": false,
-        "paragraphs": 9,
-        "h1": 1
-      },
-      "search": 1,
-      "passed": true,
-      "errors": []
-    },
-    {
-      "key": "perlasslots",
-      "domain": "perlasslots.com",
-      "design": "brand-rail",
-      "width": 768,
-      "home": {
-        "overflow": false,
-        "h1": 1,
-        "language": "en-PH",
-        "design": "perlasslots",
-        "broken": []
-      },
-      "article": {
-        "overflow": false,
-        "paragraphs": 9,
-        "h1": 1
-      },
-      "search": 1,
-      "passed": true,
-      "errors": []
-    },
-    {
       "key": "talaslots",
       "domain": "talaslots.com",
       "design": "bulletin-desk",
@@ -3145,69 +3082,6 @@
       "article": {
         "overflow": false,
         "paragraphs": 5,
-        "h1": 1
-      },
-      "search": 1,
-      "passed": true,
-      "errors": []
-    },
-    {
-      "key": "polashbet",
-      "domain": "polashbet.com",
-      "design": "red-spine-catalogue",
-      "width": 1440,
-      "home": {
-        "overflow": false,
-        "h1": 1,
-        "language": "bn-BD",
-        "design": "polashbet",
-        "broken": []
-      },
-      "article": {
-        "overflow": false,
-        "paragraphs": 3,
-        "h1": 1
-      },
-      "search": 1,
-      "passed": true,
-      "errors": []
-    },
-    {
-      "key": "polashbet",
-      "domain": "polashbet.com",
-      "design": "red-spine-catalogue",
-      "width": 1024,
-      "home": {
-        "overflow": false,
-        "h1": 1,
-        "language": "bn-BD",
-        "design": "polashbet",
-        "broken": []
-      },
-      "article": {
-        "overflow": false,
-        "paragraphs": 3,
-        "h1": 1
-      },
-      "search": 1,
-      "passed": true,
-      "errors": []
-    },
-    {
-      "key": "polashbet",
-      "domain": "polashbet.com",
-      "design": "red-spine-catalogue",
-      "width": 768,
-      "home": {
-        "overflow": false,
-        "h1": 1,
-        "language": "bn-BD",
-        "design": "polashbet",
-        "broken": []
-      },
-      "article": {
-        "overflow": false,
-        "paragraphs": 3,
         "h1": 1
       },
       "search": 1,
@@ -3803,27 +3677,6 @@
       "errors": []
     },
     {
-      "key": "perlasslots",
-      "domain": "perlasslots.com",
-      "design": "brand-rail",
-      "width": 390,
-      "home": {
-        "overflow": false,
-        "h1": 1,
-        "language": "en-PH",
-        "design": "perlasslots",
-        "broken": []
-      },
-      "article": {
-        "overflow": false,
-        "paragraphs": 9,
-        "h1": 1
-      },
-      "search": 1,
-      "passed": true,
-      "errors": []
-    },
-    {
       "key": "gintoslots",
       "domain": "gintoslots.com",
       "design": "cover-collage",
@@ -4853,27 +4706,6 @@
       "errors": []
     },
     {
-      "key": "polashbet",
-      "domain": "polashbet.com",
-      "design": "red-spine-catalogue",
-      "width": 390,
-      "home": {
-        "overflow": false,
-        "h1": 1,
-        "language": "bn-BD",
-        "design": "polashbet",
-        "broken": []
-      },
-      "article": {
-        "overflow": false,
-        "paragraphs": 3,
-        "h1": 1
-      },
-      "search": 1,
-      "passed": true,
-      "errors": []
-    },
-    {
       "key": "bokulbet",
       "domain": "bokulbet.com",
       "design": "annotated-gallery",
@@ -5038,6 +4870,174 @@
         "h1": 1
       },
       "search": 2,
+      "passed": true,
+      "errors": []
+    },
+    {
+      "key": "perlasslots",
+      "domain": "perlasslots.com",
+      "design": "brand-rail",
+      "width": 768,
+      "home": {
+        "overflow": false,
+        "h1": 1,
+        "language": "en-PH",
+        "design": "perlasslots",
+        "broken": []
+      },
+      "article": {
+        "overflow": false,
+        "paragraphs": 9,
+        "h1": 1
+      },
+      "search": 1,
+      "passed": true,
+      "errors": []
+    },
+    {
+      "key": "perlasslots",
+      "domain": "perlasslots.com",
+      "design": "brand-rail",
+      "width": 1024,
+      "home": {
+        "overflow": false,
+        "h1": 1,
+        "language": "en-PH",
+        "design": "perlasslots",
+        "broken": []
+      },
+      "article": {
+        "overflow": false,
+        "paragraphs": 9,
+        "h1": 1
+      },
+      "search": 1,
+      "passed": true,
+      "errors": []
+    },
+    {
+      "key": "perlasslots",
+      "domain": "perlasslots.com",
+      "design": "brand-rail",
+      "width": 1440,
+      "home": {
+        "overflow": false,
+        "h1": 1,
+        "language": "en-PH",
+        "design": "perlasslots",
+        "broken": []
+      },
+      "article": {
+        "overflow": false,
+        "paragraphs": 9,
+        "h1": 1
+      },
+      "search": 1,
+      "passed": true,
+      "errors": []
+    },
+    {
+      "key": "perlasslots",
+      "domain": "perlasslots.com",
+      "design": "brand-rail",
+      "width": 390,
+      "home": {
+        "overflow": false,
+        "h1": 1,
+        "language": "en-PH",
+        "design": "perlasslots",
+        "broken": []
+      },
+      "article": {
+        "overflow": false,
+        "paragraphs": 9,
+        "h1": 1
+      },
+      "search": 1,
+      "passed": true,
+      "errors": []
+    },
+    {
+      "key": "polashbet",
+      "domain": "polashbet.com",
+      "design": "red-spine-catalogue",
+      "width": 1440,
+      "home": {
+        "overflow": false,
+        "h1": 1,
+        "language": "bn-BD",
+        "design": "polashbet",
+        "broken": []
+      },
+      "article": {
+        "overflow": false,
+        "paragraphs": 3,
+        "h1": 1
+      },
+      "search": 1,
+      "passed": true,
+      "errors": []
+    },
+    {
+      "key": "polashbet",
+      "domain": "polashbet.com",
+      "design": "red-spine-catalogue",
+      "width": 1024,
+      "home": {
+        "overflow": false,
+        "h1": 1,
+        "language": "bn-BD",
+        "design": "polashbet",
+        "broken": []
+      },
+      "article": {
+        "overflow": false,
+        "paragraphs": 3,
+        "h1": 1
+      },
+      "search": 1,
+      "passed": true,
+      "errors": []
+    },
+    {
+      "key": "polashbet",
+      "domain": "polashbet.com",
+      "design": "red-spine-catalogue",
+      "width": 768,
+      "home": {
+        "overflow": false,
+        "h1": 1,
+        "language": "bn-BD",
+        "design": "polashbet",
+        "broken": []
+      },
+      "article": {
+        "overflow": false,
+        "paragraphs": 3,
+        "h1": 1
+      },
+      "search": 1,
+      "passed": true,
+      "errors": []
+    },
+    {
+      "key": "polashbet",
+      "domain": "polashbet.com",
+      "design": "red-spine-catalogue",
+      "width": 390,
+      "home": {
+        "overflow": false,
+        "h1": 1,
+        "language": "bn-BD",
+        "design": "polashbet",
+        "broken": []
+      },
+      "article": {
+        "overflow": false,
+        "paragraphs": 3,
+        "h1": 1
+      },
+      "search": 1,
       "passed": true,
       "errors": []
     }
