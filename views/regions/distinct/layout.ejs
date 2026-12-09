@@ -32,6 +32,6 @@
 <% } %>
 </main>
 <aside class="x-care"><strong><%= ui.safer %></strong><p><%= ui.care %></p></aside>
-<footer class="x-footer"><a href="/" class="x-footer-brand"><%= profile.name %></a><p><%= ui.scope %></p><nav><a href="/about"><%= ui.about %></a><a href="/privacy"><%= ui.privacy %></a><a href="/safer-play"><%= ui.safer %></a><a href="/directory"><%= ui.directory %></a></nav><small><%= ui.market %> · <%= profile.language %> · <%= profile.timezone %></small></footer>
+<footer class="x-footer"><a href="/" class="x-footer-brand"><%= profile.name %></a><p><%= ui.scope %></p><nav><a href="/about"><%= ui.about %></a><a href="/privacy"><%= ui.privacy %></a><a href="/safer-play"><%= ui.safer %></a><a href="/directory"><%= ui.directory %></a></nav><small><%= ui.audience %> · <%= profile.language %> · <%= profile.timezone %></small></footer>
 <% if(!preview&&page==='home'&&site.analyticsCode){ %><%- site.analyticsCode %><% } %>
 </body></html>
