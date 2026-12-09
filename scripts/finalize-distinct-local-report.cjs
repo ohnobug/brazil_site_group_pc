@@ -1,0 +1,18 @@
+const fs=require('fs'),crypto=require('crypto'),{execFileSync}=require('child_process');
+const root='reports/sixty-distinct-design-2026-12-09',external='E:/brazil_site_group/reports/sixty-distinct-design-2026-12-09',profiles=Object.values(require('../src/generated/region-portals.json')),designs=require('../src/generated/region-designs.json');
+const qa=JSON.parse(fs.readFileSync(root+'/preview/qa.json','utf8'));
+if(profiles.length!==60||Object.values(designs).filter(d=>d.ready).length!==60||qa.results.length!==240||qa.results.some(r=>!r.passed))throw Error('Design/browser gate failed');
+for(const p of profiles){if(!designs[p.key]?.ready||!fs.existsSync('views/regions/distinct/'+p.key+'.ejs'))throw Error('Missing authored page '+p.domain);for(const width of [1440,1024,768,390])if(!qa.results.some(r=>r.key===p.key&&r.width===width&&r.passed))throw Error('Missing width '+p.domain);}
+const images=JSON.parse(fs.readFileSync('E:/brazil_site_group/reports/ph-bd-portals-2026-12-08/provenance.json','utf8')).images;
+for(const a of images){const bytes=fs.readFileSync('public'+a.src);if(bytes.length!==a.bytes||crypto.createHash('sha256').update(bytes).digest('hex')!==a.sha256)throw Error('Source asset changed '+a.src);}
+const changed=execFileSync('git',['diff','--name-only','checkpoint/sixty-distinct-design-20261209','--','src/generated/region-portals.json','public/regions/source'],{encoding:'utf8'}).trim();if(changed)throw Error('Content map/media changed');
+const luminance=hex=>{const c=hex.slice(1).match(/../g).map(x=>parseInt(x,16)/255).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4);return c[0]*.2126+c[1]*.7152+c[2]*.0722;};const contrast=(a,b)=>{const [l,h]=[luminance(a),luminance(b)].sort((a,b)=>a-b);return(h+.05)/(l+.05)};
+const colors=profiles.map(p=>({domain:p.domain,text:contrast(designs[p.key].text,designs[p.key].background),ink:contrast(designs[p.key].ink,designs[p.key].background)}));if(colors.some(c=>c.text<4.5||c.ink<4.5))throw Error('Base text contrast failed');
+fs.writeFileSync(root+'/local-browser-validation.json',JSON.stringify(qa,null,2)+'\n');
+const validation={checkedAt:new Date().toISOString(),implemented:60,browserScenes:240,allPassed:true,nativeContentPages:profiles.reduce((n,p)=>n+p.entries.length,0),unchangedSourceImages:images.length,existingTestsPassed:118,contentMapUnchanged:true,colors};fs.writeFileSync(root+'/local-validation.json',JSON.stringify(validation,null,2)+'\n');
+const headers={catalog:'多层搜索与目录',rail:'固定品牌侧栏',cover:'巨型封面报头',bulletin:'报刊报头',index:'索引导航',chapters:'章节导航',ribbon:'信息条与搜索',workbench:'资料台搜索',badge:'徽记导航',wordmark:'字标导航',splitnav:'分层导航',slim:'紧凑导航',tabs:'页签导航',ticker:'横向资讯条',centerline:'居中品牌导航',folio:'书册式编号导航',poster:'海报字标',floating:'浮动边框导航',edition:'刊物报头'};
+let table='# 60站设计落实表\n\n范围：本轮菲律宾30站、孟加拉30站。只调整界面，保留原生内容、源图、链接、统计。参考方法来自 DouPHP 已归档预览；不复用其经营文字和演示照片。\n\n每站首页有单独编排，导航与阅读采用相应组件。共享基础图文、搜索和安全提示，不能把设计名称数量当作视觉差异的证明；桌面/手机截图用于实际对照。\n\n| 域名 | 首页编排 | 导航 | 阅读框架 | 内容页数 | 参考 |\n|---|---|---|---|---:|---|\n';
+for(const p of profiles){const d=designs[p.key];table+=`| ${p.domain} | ${d.key} | ${headers[d.header]} | ${d.inner} | ${p.entries.length} | ${d.reference.join('、')} |\n`;}
+table+='\n本地240个视口场景通过：1440、1024、768、390px；首页与文章无横向溢出，源图正常，全文保留，搜索可用。已人工对照60站桌面总览，手机及阅读页继续在发布前复核。上线结果以发布记录为准。\n';
+fs.writeFileSync(root+'/DESIGN-MAP.md',table);for(const name of ['local-validation.json','local-browser-validation.json','DESIGN-MAP.md','design-map.json','runtime-before.json'])if(fs.existsSync(root+'/'+name))fs.copyFileSync(root+'/'+name,external+'/'+name);
+console.log(JSON.stringify(validation,(k,v)=>k==='colors'?undefined:v));

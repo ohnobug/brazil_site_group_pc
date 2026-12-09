@@ -1,0 +1,897 @@
+{
+  "sinagslots": {
+    "ready": true,
+    "key": "catalog-market",
+    "header": "catalog",
+    "inner": "catalog",
+    "reference": [
+      "m148",
+      "m046"
+    ],
+    "background": "#f2f0e9",
+    "ink": "#173d32",
+    "accent": "#d9ed80",
+    "text": "#1d302b"
+  },
+  "perlasslots": {
+    "ready": true,
+    "key": "brand-rail",
+    "header": "rail",
+    "inner": "rail",
+    "reference": [
+      "m084",
+      "m109"
+    ],
+    "background": "#f5e9dc",
+    "ink": "#662d35",
+    "accent": "#e5a352",
+    "text": "#33272a"
+  },
+  "gintoslots": {
+    "ready": true,
+    "key": "cover-collage",
+    "header": "cover",
+    "inner": "cover",
+    "reference": [
+      "m135",
+      "m113"
+    ],
+    "background": "#f4f1e7",
+    "ink": "#181818",
+    "accent": "#f2b747",
+    "text": "#202020",
+    "offset": 7
+  },
+  "talaslots": {
+    "ready": true,
+    "key": "bulletin-desk",
+    "header": "bulletin",
+    "inner": "bulletin",
+    "reference": [
+      "m046",
+      "m138"
+    ],
+    "background": "#f4f5f8",
+    "ink": "#143b67",
+    "accent": "#e9b746",
+    "text": "#1c3047"
+  },
+  "alonslots": {
+    "ready": true,
+    "key": "image-index",
+    "header": "index",
+    "inner": "gallery",
+    "reference": [
+      "m094",
+      "m047"
+    ],
+    "background": "#e8eee9",
+    "ink": "#183f35",
+    "accent": "#da743e",
+    "text": "#22372f"
+  },
+  "ligayaslots": {
+    "ready": true,
+    "key": "chapter-journey",
+    "header": "chapters",
+    "inner": "chapters",
+    "reference": [
+      "m059",
+      "m150"
+    ],
+    "background": "#152321",
+    "ink": "#efdfb7",
+    "accent": "#e5a858",
+    "text": "#f4eee0"
+  },
+  "kislapslots": {
+    "ready": true,
+    "key": "opening-spread",
+    "header": "ribbon",
+    "inner": "spread",
+    "reference": [
+      "m143",
+      "m111"
+    ],
+    "background": "#f8f0df",
+    "ink": "#6b2c1f",
+    "accent": "#e7ad52",
+    "text": "#382b24",
+    "offset": 0
+  },
+  "saganaslots": {
+    "ready": true,
+    "key": "reference-counter",
+    "header": "workbench",
+    "inner": "reference",
+    "reference": [
+      "m046",
+      "m116"
+    ],
+    "background": "#edf0e8",
+    "ink": "#213d38",
+    "accent": "#d4ac4c",
+    "text": "#1e352f",
+    "offset": 0
+  },
+  "bituinslots": {
+    "ready": true,
+    "key": "window-panels",
+    "header": "badge",
+    "inner": "exhibit",
+    "reference": [
+      "m047",
+      "m150"
+    ],
+    "background": "#152539",
+    "ink": "#f3e5bc",
+    "accent": "#dc9a5d",
+    "text": "#f0ecdf",
+    "offset": 0
+  },
+  "mutyaslots": {
+    "ready": true,
+    "key": "reading-room",
+    "header": "wordmark",
+    "inner": "folio",
+    "reference": [
+      "m089",
+      "m109"
+    ],
+    "background": "#f1eee5",
+    "ink": "#333b43",
+    "accent": "#b99b62",
+    "text": "#252c33",
+    "offset": 0
+  },
+  "cebuslots": {
+    "ready": true,
+    "key": "port-directory",
+    "header": "splitnav",
+    "inner": "ledger",
+    "reference": [
+      "m148",
+      "m116"
+    ],
+    "background": "#f4f3eb",
+    "ink": "#164e61",
+    "accent": "#db923c",
+    "text": "#1d3843",
+    "offset": 0
+  },
+  "luzonslots": {
+    "ready": true,
+    "key": "feature-ribbon",
+    "header": "slim",
+    "inner": "reader",
+    "reference": [
+      "m072",
+      "m150"
+    ],
+    "background": "#efe7d9",
+    "ink": "#67292a",
+    "accent": "#e2a16b",
+    "text": "#3f2827",
+    "offset": 0
+  },
+  "davaoslots": {
+    "ready": true,
+    "key": "field-notebook",
+    "header": "tabs",
+    "inner": "notebook",
+    "reference": [
+      "m041",
+      "m089"
+    ],
+    "background": "#edeede",
+    "ink": "#274d39",
+    "accent": "#b7a046",
+    "text": "#27382c",
+    "offset": 0
+  },
+  "pinasslots": {
+    "ready": true,
+    "key": "arcade-wall",
+    "header": "ticker",
+    "inner": "panel",
+    "reference": [
+      "m094",
+      "m148"
+    ],
+    "background": "#191e24",
+    "ink": "#f4cc7c",
+    "accent": "#9fcec5",
+    "text": "#f1f2ea",
+    "offset": 12
+  },
+  "visayasslots": {
+    "ready": true,
+    "key": "island-spread",
+    "header": "centerline",
+    "inner": "spread",
+    "reference": [
+      "m113",
+      "m111"
+    ],
+    "background": "#e8eee8",
+    "ink": "#214e4a",
+    "accent": "#d19569",
+    "text": "#263c38",
+    "offset": 0
+  },
+  "mindanaoslots": {
+    "ready": true,
+    "key": "stacked-folios",
+    "header": "folio",
+    "inner": "folio",
+    "reference": [
+      "m109",
+      "m122"
+    ],
+    "background": "#f2e8d9",
+    "ink": "#493d66",
+    "accent": "#c8974b",
+    "text": "#352e42",
+    "offset": 0
+  },
+  "mahikaslots": {
+    "ready": true,
+    "key": "studio-atlas",
+    "header": "workbench",
+    "inner": "reference",
+    "reference": [
+      "m116",
+      "m046"
+    ],
+    "background": "#e5e7ee",
+    "ink": "#27364e",
+    "accent": "#ac733f",
+    "text": "#263143",
+    "offset": 9
+  },
+  "dilagslots": {
+    "ready": true,
+    "key": "poster-ledger",
+    "header": "poster",
+    "inner": "ledger",
+    "reference": [
+      "m135",
+      "m094"
+    ],
+    "background": "#f3ebda",
+    "ink": "#4d3225",
+    "accent": "#d6863d",
+    "text": "#3f3028",
+    "offset": 17
+  },
+  "hirayaslots": {
+    "ready": true,
+    "key": "story-terraces",
+    "header": "badge",
+    "inner": "split",
+    "reference": [
+      "m111",
+      "m113"
+    ],
+    "background": "#eff0e3",
+    "ink": "#3a4932",
+    "accent": "#c5a36b",
+    "text": "#303b2c",
+    "offset": 0
+  },
+  "hiyasslots": {
+    "ready": true,
+    "key": "jewel-case",
+    "header": "floating",
+    "inner": "exhibit",
+    "reference": [
+      "m047",
+      "m086"
+    ],
+    "background": "#1f232b",
+    "ink": "#e4c392",
+    "accent": "#8dc8c0",
+    "text": "#f1e9db",
+    "offset": 0
+  },
+  "harayabet": {
+    "ready": true,
+    "key": "question-desk",
+    "header": "splitnav",
+    "inner": "reference",
+    "reference": [
+      "m046",
+      "m089"
+    ],
+    "background": "#eef0f2",
+    "ink": "#224966",
+    "accent": "#c28c4a",
+    "text": "#223b4a",
+    "offset": 0
+  },
+  "hiwagabet": {
+    "ready": true,
+    "key": "visual-essay",
+    "header": "slim",
+    "inner": "reader",
+    "reference": [
+      "m094",
+      "m072"
+    ],
+    "background": "#eae6df",
+    "ink": "#2e3840",
+    "accent": "#bd774f",
+    "text": "#2c3337",
+    "offset": 0
+  },
+  "silahisbet": {
+    "ready": true,
+    "key": "game-observatory",
+    "header": "ticker",
+    "inner": "panel",
+    "reference": [
+      "m150",
+      "m094"
+    ],
+    "background": "#111f2a",
+    "ink": "#a4d9d4",
+    "accent": "#e6b87d",
+    "text": "#eaf1ee",
+    "offset": 23
+  },
+  "dalisaybet": {
+    "ready": true,
+    "key": "white-paper",
+    "header": "wordmark",
+    "inner": "folio",
+    "reference": [
+      "m089",
+      "m041"
+    ],
+    "background": "#f5f4ec",
+    "ink": "#345448",
+    "accent": "#ba8953",
+    "text": "#2f4036",
+    "offset": 0
+  },
+  "liwaywaybet": {
+    "ready": true,
+    "key": "sunrise-edition",
+    "header": "edition",
+    "inner": "broadsheet",
+    "reference": [
+      "m138",
+      "m111"
+    ],
+    "background": "#faeedc",
+    "ink": "#743d29",
+    "accent": "#d5a354",
+    "text": "#452d23",
+    "offset": 0
+  },
+  "silakbobet": {
+    "ready": true,
+    "key": "bold-cutouts",
+    "header": "poster",
+    "inner": "split",
+    "reference": [
+      "m135",
+      "m143"
+    ],
+    "background": "#ece9df",
+    "ink": "#3c2424",
+    "accent": "#c1784f",
+    "text": "#322827",
+    "offset": 0
+  },
+  "amihanbet": {
+    "ready": true,
+    "key": "guide-compass",
+    "header": "centerline",
+    "inner": "notebook",
+    "reference": [
+      "m116",
+      "m041"
+    ],
+    "background": "#e8eeed",
+    "ink": "#25565b",
+    "accent": "#bc8b57",
+    "text": "#244044",
+    "offset": 0
+  },
+  "habagatbet": {
+    "ready": true,
+    "key": "cover-register",
+    "header": "folio",
+    "inner": "ledger",
+    "reference": [
+      "m094",
+      "m148"
+    ],
+    "background": "#e4e8ed",
+    "ink": "#293d58",
+    "accent": "#c49251",
+    "text": "#23334a",
+    "offset": 28
+  },
+  "himigbet": {
+    "ready": true,
+    "key": "rhythm-columns",
+    "header": "floating",
+    "inner": "spread",
+    "reference": [
+      "m113",
+      "m072"
+    ],
+    "background": "#f3e8df",
+    "ink": "#653c50",
+    "accent": "#bd8951",
+    "text": "#452f3b",
+    "offset": 0
+  },
+  "hirangbet": {
+    "ready": true,
+    "key": "selection-board",
+    "header": "tabs",
+    "inner": "panel",
+    "reference": [
+      "m148",
+      "m046"
+    ],
+    "background": "#eceadb",
+    "ink": "#3c482b",
+    "accent": "#be8e42",
+    "text": "#303b26",
+    "offset": 0
+  },
+  "padmaslots": {
+    "ready": true,
+    "key": "river-catalogue",
+    "header": "splitnav",
+    "inner": "reference",
+    "reference": [
+      "m148",
+      "m116"
+    ],
+    "background": "#e7eee7",
+    "ink": "#214d40",
+    "accent": "#bf8e45",
+    "text": "#244035",
+    "offset": 3
+  },
+  "meghnaslots": {
+    "ready": true,
+    "key": "woven-reading",
+    "header": "wordmark",
+    "inner": "notebook",
+    "reference": [
+      "m089",
+      "m041"
+    ],
+    "background": "#f0eadf",
+    "ink": "#64452d",
+    "accent": "#ba874a",
+    "text": "#483729",
+    "offset": 0
+  },
+  "jamunaslots": {
+    "ready": true,
+    "key": "three-part-journal",
+    "header": "ribbon",
+    "inner": "spread",
+    "reference": [
+      "m111",
+      "m138"
+    ],
+    "background": "#e9ebed",
+    "ink": "#304e62",
+    "accent": "#bb905a",
+    "text": "#2a404d",
+    "offset": 0
+  },
+  "bongoslots": {
+    "ready": true,
+    "key": "broad-game-map",
+    "header": "workbench",
+    "inner": "panel",
+    "reference": [
+      "m094",
+      "m148"
+    ],
+    "background": "#191d25",
+    "ink": "#e3c7a2",
+    "accent": "#91b6b7",
+    "text": "#f3eee4",
+    "offset": 15
+  },
+  "dhakaslots": {
+    "ready": true,
+    "key": "city-information",
+    "header": "edition",
+    "inner": "broadsheet",
+    "reference": [
+      "m046",
+      "m138"
+    ],
+    "background": "#f5f1e4",
+    "ink": "#4f372d",
+    "accent": "#b4833f",
+    "text": "#3e3128",
+    "offset": 0
+  },
+  "sylhetslots": {
+    "ready": true,
+    "key": "leaf-album",
+    "header": "badge",
+    "inner": "exhibit",
+    "reference": [
+      "m086",
+      "m094"
+    ],
+    "background": "#e7eee1",
+    "ink": "#34513b",
+    "accent": "#b4884d",
+    "text": "#2b402d",
+    "offset": 0
+  },
+  "khulnaslots": {
+    "ready": true,
+    "key": "dock-manual",
+    "header": "tabs",
+    "inner": "ledger",
+    "reference": [
+      "m116",
+      "m041"
+    ],
+    "background": "#e8e8df",
+    "ink": "#3b4c4b",
+    "accent": "#c49250",
+    "text": "#2d3c3b",
+    "offset": 0
+  },
+  "akashslots": {
+    "ready": true,
+    "key": "sky-showcase",
+    "header": "floating",
+    "inner": "split",
+    "reference": [
+      "m150",
+      "m047"
+    ],
+    "background": "#172d3f",
+    "ink": "#b9d6df",
+    "accent": "#dfb372",
+    "text": "#ecf0ec",
+    "offset": 0
+  },
+  "nodislots": {
+    "ready": true,
+    "key": "flowing-sections",
+    "header": "slim",
+    "inner": "reader",
+    "reference": [
+      "m150",
+      "m072"
+    ],
+    "background": "#e8eee9",
+    "ink": "#245547",
+    "accent": "#bb8b51",
+    "text": "#284236",
+    "offset": 0
+  },
+  "meghslots": {
+    "ready": true,
+    "key": "cloud-index",
+    "header": "index",
+    "inner": "exhibit",
+    "reference": [
+      "m094",
+      "m135"
+    ],
+    "background": "#ede9e5",
+    "ink": "#4a465a",
+    "accent": "#b6874b",
+    "text": "#383441",
+    "offset": 5
+  },
+  "shonaslots": {
+    "ready": true,
+    "key": "brass-cabinet",
+    "header": "folio",
+    "inner": "reference",
+    "reference": [
+      "m148",
+      "m109"
+    ],
+    "background": "#eae2cd",
+    "ink": "#544427",
+    "accent": "#ad793b",
+    "text": "#3f3625",
+    "offset": 20
+  },
+  "rangpurslots": {
+    "ready": true,
+    "key": "game-register",
+    "header": "workbench",
+    "inner": "ledger",
+    "reference": [
+      "m046",
+      "m116"
+    ],
+    "background": "#e7ecee",
+    "ink": "#244959",
+    "accent": "#be8e4b",
+    "text": "#263e48",
+    "offset": 7
+  },
+  "kusumslots": {
+    "ready": true,
+    "key": "botanical-pages",
+    "header": "centerline",
+    "inner": "folio",
+    "reference": [
+      "m113",
+      "m086"
+    ],
+    "background": "#f0e8df",
+    "ink": "#68464b",
+    "accent": "#c28d55",
+    "text": "#493438",
+    "offset": 0
+  },
+  "fagunslots": {
+    "ready": true,
+    "key": "festival-covers",
+    "header": "poster",
+    "inner": "panel",
+    "reference": [
+      "m135",
+      "m122"
+    ],
+    "background": "#f0e4d6",
+    "ink": "#6c302c",
+    "accent": "#d39742",
+    "text": "#432b29",
+    "offset": 30
+  },
+  "notunslots": {
+    "ready": true,
+    "key": "new-reader-board",
+    "header": "tabs",
+    "inner": "notebook",
+    "reference": [
+      "m046",
+      "m041"
+    ],
+    "background": "#eef0e5",
+    "ink": "#3f532e",
+    "accent": "#b78b47",
+    "text": "#33432a",
+    "offset": 0
+  },
+  "sobujslots": {
+    "ready": true,
+    "key": "green-document",
+    "header": "wordmark",
+    "inner": "reader",
+    "reference": [
+      "m089",
+      "m111"
+    ],
+    "background": "#e7eee5",
+    "ink": "#2c4d38",
+    "accent": "#b79b4d",
+    "text": "#2b3e2e",
+    "offset": 0
+  },
+  "chomokslots": {
+    "ready": true,
+    "key": "contrast-mosaic",
+    "header": "floating",
+    "inner": "split",
+    "reference": [
+      "m135",
+      "m094"
+    ],
+    "background": "#222329",
+    "ink": "#edc4a6",
+    "accent": "#91bab3",
+    "text": "#f2ece2",
+    "offset": 24
+  },
+  "bijoyslots": {
+    "ready": true,
+    "key": "guide-frontispiece",
+    "header": "ribbon",
+    "inner": "spread",
+    "reference": [
+      "m109",
+      "m138"
+    ],
+    "background": "#f3ebdd",
+    "ink": "#63352e",
+    "accent": "#c69754",
+    "text": "#432f28",
+    "offset": 0
+  },
+  "shokalslots": {
+    "ready": true,
+    "key": "morning-library",
+    "header": "splitnav",
+    "inner": "reference",
+    "reference": [
+      "m148",
+      "m046"
+    ],
+    "background": "#eef0e4",
+    "ink": "#4c512f",
+    "accent": "#c18b47",
+    "text": "#343c27",
+    "offset": 10
+  },
+  "rupshaslots": {
+    "ready": true,
+    "key": "folded-pages",
+    "header": "folio",
+    "inner": "folio",
+    "reference": [
+      "m113",
+      "m111"
+    ],
+    "background": "#e6ecea",
+    "ink": "#355652",
+    "accent": "#ba9059",
+    "text": "#2b423e",
+    "offset": 0
+  },
+  "jhilikbet": {
+    "ready": true,
+    "key": "illuminated-index",
+    "header": "badge",
+    "inner": "exhibit",
+    "reference": [
+      "m047",
+      "m094"
+    ],
+    "background": "#242333",
+    "ink": "#dfc4a0",
+    "accent": "#90beb6",
+    "text": "#f1eae0",
+    "offset": 0
+  },
+  "jochhonabet": {
+    "ready": true,
+    "key": "night-reference",
+    "header": "ticker",
+    "inner": "panel",
+    "reference": [
+      "m116",
+      "m150"
+    ],
+    "background": "#142c34",
+    "ink": "#bedbce",
+    "accent": "#d8b277",
+    "text": "#edf1e7",
+    "offset": 0
+  },
+  "ronginbet": {
+    "ready": true,
+    "key": "colour-volumes",
+    "header": "poster",
+    "inner": "spread",
+    "reference": [
+      "m113",
+      "m122"
+    ],
+    "background": "#eee5da",
+    "ink": "#533b53",
+    "accent": "#bc8b4f",
+    "text": "#3e2e3d",
+    "offset": 0
+  },
+  "rupalibet": {
+    "ready": true,
+    "key": "silver-register",
+    "header": "wordmark",
+    "inner": "ledger",
+    "reference": [
+      "m046",
+      "m089"
+    ],
+    "background": "#e8ecee",
+    "ink": "#354b58",
+    "accent": "#b88b52",
+    "text": "#2c3e48",
+    "offset": 0
+  },
+  "shonarbet": {
+    "ready": true,
+    "key": "archway-library",
+    "header": "centerline",
+    "inner": "folio",
+    "reference": [
+      "m086",
+      "m109"
+    ],
+    "background": "#f2e7d0",
+    "ink": "#64502c",
+    "accent": "#ad783a",
+    "text": "#453925",
+    "offset": 0
+  },
+  "polashbet": {
+    "ready": true,
+    "key": "red-spine-catalogue",
+    "header": "rail",
+    "inner": "reference",
+    "reference": [
+      "m084",
+      "m148"
+    ],
+    "background": "#eee6dc",
+    "ink": "#71392f",
+    "accent": "#c59a58",
+    "text": "#492e28",
+    "offset": 16
+  },
+  "bokulbet": {
+    "ready": true,
+    "key": "annotated-gallery",
+    "header": "index",
+    "inner": "exhibit",
+    "reference": [
+      "m094",
+      "m041"
+    ],
+    "background": "#e8e9dd",
+    "ink": "#495038",
+    "accent": "#b58b53",
+    "text": "#343b2a",
+    "offset": 0
+  },
+  "shiulibet": {
+    "ready": true,
+    "key": "quiet-correspondence",
+    "header": "slim",
+    "inner": "reader",
+    "reference": [
+      "m089",
+      "m072"
+    ],
+    "background": "#f3eee1",
+    "ink": "#574532",
+    "accent": "#b88d57",
+    "text": "#3d3328",
+    "offset": 0
+  },
+  "jhinukbet": {
+    "ready": true,
+    "key": "collection-drawers",
+    "header": "splitnav",
+    "inner": "panel",
+    "reference": [
+      "m148",
+      "m116"
+    ],
+    "background": "#e4ece9",
+    "ink": "#2c5252",
+    "accent": "#ba8956",
+    "text": "#29423e",
+    "offset": 11
+  },
+  "mitalibet": {
+    "ready": true,
+    "key": "connected-readings",
+    "header": "ribbon",
+    "inner": "notebook",
+    "reference": [
+      "m111",
+      "m041"
+    ],
+    "background": "#eee6de",
+    "ink": "#5a3d4d",
+    "accent": "#bb8c52",
+    "text": "#422f3a",
+    "offset": 0
+  }
+}

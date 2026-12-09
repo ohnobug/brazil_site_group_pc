@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="<%= profile.language %>">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+ <title><%= title %></title><meta name="description" content="<%= metaDescription %>">
+ <meta name="robots" content="<%= noindex?'noindex, follow':'index, follow' %>"><link rel="canonical" href="<%= canonical %>">
+ <meta property="og:title" content="<%= title %>"><meta property="og:description" content="<%= description %>"><meta property="og:type" content="<%= page==='article'?'article':'website' %>"><meta property="og:url" content="<%= canonical %>"><meta property="og:locale" content="<%= profile.language.replace('-','_') %>">
+ <meta name="geo.region" content="<%= profile.country %>"><meta name="theme-color" content="<%= theme[0] %>">
+ <link rel="icon" type="image/svg+xml" href="/regions/brands/<%= profile.key %>.svg">
+ <link rel="stylesheet" href="/regions/distinct.css?v=20261209-2"><link rel="stylesheet" href="/regions/atoms.css?v=20261209-1"><link rel="stylesheet" href="/regions/compositions.css?v=20261209-1"><link rel="stylesheet" href="/regions/distinct-responsive.css?v=20261209-1"><script type="application/ld+json"><%- json(schema) %></script>
+ <% if(!preview && site.umami?.domain===profile.domain){ %><script defer src="<%= site.umami.scriptUrl %>" data-website-id="<%= site.umami.websiteId %>" data-domains="<%= profile.domain %>" data-do-not-track="true"></script><% } %>
+</head>
+<body class="x-page x-<%= design.key %> x-nav-<%= design.header %> x-inner-<%= design.inner %>" data-design="<%= profile.key %>" data-page="<%= page %>" style="--paper:<%= design.background %>;--ink:<%= design.ink %>;--accent:<%= design.accent %>;--text:<%= design.text %>">
+<a class="r-skip" href="#main"><%= ui.all %></a>
+<%- include('header') %>
+<main id="main" class="x-main">
+<% const covers=(games.length?games:articles).filter(e=>e.image); const offset=(design.offset||0)%Math.max(1,covers.length); const featured=[...covers.slice(offset),...covers.slice(0,offset)]; const guideEntries=articles.filter(e=>e.kind!=='game'); %>
+<% if(page==='home'){ %>
+ <%- include('../ads',{items:[...ads('home_hero'),...ads('home_top')],profile}) %>
+ <%- include(profile.key,{featured,guideEntries}) %>
+ <section class="x-faq"><h2><%= extra.faqTitle %></h2><div><% for(const faq of extra.faqs){ %><details><summary><%= faq[0] %></summary><p><%= faq[1] %></p></details><% } %></div></section>
+ <% if(selected){ %><section class="x-original"><details><summary><%= ui.full %> · <%= profile.name %></summary><div class="r-prose"><%- selected.body %></div></details></section><% } %>
+ <%- include('../ads',{items:ads('home_bottom'),profile}) %>
+<% }else if(page==='article'&&selected){ %>
+ <nav class="x-breadcrumb" aria-label="<%= ui.back %>"><a href="/"><%= ui.home %></a><span>/</span><a href="/directory"><%= ui.directory %></a></nav>
+ <%- include('reading') %>
+<% }else if(page==='info'||page==='error'){ %>
+ <section class="x-info"><small><%= ui.audience %></small><h1><%= heading %></h1><p><%= description %></p><p><%= ui.scope %></p><a href="/"><%= ui.home %> →</a></section>
+<% }else{ %>
+ <header class="x-list-head"><h1><%= heading %></h1><p><%= total %> · <%= ui.count %></p><form class="r-search" action="/search" role="search"><label class="r-sr" for="search"><%= ui.search %></label><input id="search" name="q" value="<%= q %>" placeholder="<%= ui.search %>"><button aria-label="<%= ui.search %>">⌕</button></form></header>
+ <div class="x-list-layout"><nav class="x-list-topics" aria-label="<%= ui.categories %>"><a href="/directory"><%= ui.all %></a><% for(const g of groups){ %><a href="<%= g.path %>"><%= g.name %> <span><%= g.count %></span></a><% } %></nav><div><% if(items.length){ %><div class="r-cards x-result-list"><% for(const e of items){ %><%- include('../story',{e,ui}) %><% } %></div><% }else{ %><p class="r-empty"><%= ui.empty %></p><% } %><% if(pages>1){ %><nav class="r-pagination" aria-label="<%= ui.all %>"><% if(number>1){ %><a href="<%= pageHref(number-1) %>">← <%= ui.previous %></a><% } %><span><%= number %> / <%= pages %></span><% if(number<pages){ %><a href="<%= pageHref(number+1) %>"><%= ui.next %> →</a><% } %></nav><% } %></div></div>
+<% } %>
+</main>
+<aside class="x-care"><strong><%= ui.safer %></strong><p><%= ui.care %></p></aside>
+<footer class="x-footer"><a href="/" class="x-footer-brand"><%= profile.name %></a><p><%= ui.scope %></p><nav><a href="/about"><%= ui.about %></a><a href="/privacy"><%= ui.privacy %></a><a href="/safer-play"><%= ui.safer %></a><a href="/directory"><%= ui.directory %></a></nav><small><%= ui.market %> · <%= profile.language %> · <%= profile.timezone %></small></footer>
+<% if(!preview&&page==='home'&&site.analyticsCode){ %><%- site.analyticsCode %><% } %>
+</body></html>

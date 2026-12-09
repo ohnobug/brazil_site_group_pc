@@ -1,0 +1,18 @@
+/* Adapt the existing verified PC-only release workflow; never mutate the original job. */
+const fs=require('fs'),path=require('path');
+const root=path.resolve('.').replaceAll('\\','/'),folder=root+'/reports/sixty-distinct-design-2026-12-09/',source='E:/brazil_site_group/reports/ph-bd-portals-2026-12-08/';
+let code=fs.readFileSync('E:/brazil_site_group/.codex-tmp/ph-bd-release-20261208.cjs','utf8');
+code=code.replace("const root='C:/Users/22815/.codex/worktrees/ph-bd-portals-20261208/pc',folder=root+'/reports/ph-bd-portals-2026-12-08/';",`const root=${JSON.stringify(root)},folder=${JSON.stringify(folder)},source=${JSON.stringify(source)};`)
+ .replace("folder+'regional-content-quality.json'","source+'regional-content-quality.json'")
+ .replace("folder+'provenance.json'","source+'provenance.json'")
+ .replace("folder+'runtime-before.json'","source+'runtime-before.json'")
+ .replaceAll('ph-bd-candidate-20261208','sixty-distinct-candidate-20261209')
+ .replaceAll('ph-bd-portals-20261208','sixty-distinct-design-20261209')
+ .replace("['PC_IMAGE','ADMIN_IMAGE']","['PC_IMAGE','ADMIN_IMAGE','API_IMAGE']")
+ .replace("'services':['pc','admin']","'services':['pc']")
+ .replace("runtime.promote({'pc':image,'admin':'46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:bab225be41aa6d0f96d2e98b117244be5629c30a'})","runtime.promote({'pc':image})")
+ .replace("for s in ['pc','admin']","for s in ['pc']");
+const gate=`\nconst qa=JSON.parse(fs.readFileSync(folder+'local-browser-validation.json','utf8'));if(qa.results.length!==240||qa.results.some(r=>!r.passed))throw Error('Four-width design checks incomplete');\n`;
+code=code.replace('const before=JSON.parse',gate+'const before=JSON.parse');
+fs.writeFileSync('scripts/release-distinct-regions.cjs',code);
+console.log('Prepared isolated PC release controller');

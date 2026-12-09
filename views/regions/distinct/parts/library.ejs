@@ -1,0 +1,1 @@
+<section class="d-library <%= mode %>"><header><h2><%= ui.games %></h2><a href="/games"><%= ui.all %> · <%= games.length %> ↗</a></header><div><% for(const e of chosen){ %><a href="<%= e.path %>"><img src="<%= e.image %>" alt="" loading="lazy"><span><strong><%= e.gameName||e.title %></strong><small><%= e.provider %></small></span></a><% } %></div></section>

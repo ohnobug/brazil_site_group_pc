@@ -1,0 +1,1 @@
+<section class="d-case"><header><p><%= ui.audience %></p><h1><%= profile.name %></h1><p><%= description %></p></header><%- include('parts/covers',{chosen:featured.slice(0,3),mode:'jewels',excerpt:true}) %></section><section class="d-case-reading"><%- include('parts/topics',{mode:'compact'}) %><%- include('parts/notes',{chosen:guideEntries.slice(0,10),mode:'columns'}) %></section>

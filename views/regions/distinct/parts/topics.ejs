@@ -1,0 +1,2 @@
+<nav class="d-topics <%= mode %>" aria-label="<%= ui.categories %>"><h2><%= ui.categories %></h2><% for(const [i,g] of groups.entries()){ %><a href="<%= g.path %>"><small><%= String(i+1).padStart(2,'0') %></small><strong><%= g.name %></strong><span><%= g.count %> ↗</span></a><% } %></nav>
+<details class="d-topics-mobile"><summary><%= ui.categories %> · <%= groups.length %></summary><nav aria-label="<%= ui.categories %>"><% for(const g of groups){ %><a href="<%= g.path %>"><strong><%= g.name %></strong><span><%= g.count %> ↗</span></a><% } %></nav></details>

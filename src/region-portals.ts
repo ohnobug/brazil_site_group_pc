@@ -1,10 +1,13 @@
 import type {Request,Response,NextFunction} from 'express';
 import type {PublicContent} from '../shared/types/content';
 import generated from './generated/region-portals.json';
+import visualDefinitions from './generated/region-designs.json';
 
 type Entry={id:string;path:string;sourcePath:string;sourceUrl:string;kind:string;group:string;title:string;gameName:string;provider:string;image:string;sourceWords:number};
 type Profile={id:string;key:string;name:string;domain:string;reference:string;marker:string;layout:number;palette:number;country:'PH'|'BD';language:string;timezone:string;entries:Entry[]};
 const profiles=generated as unknown as Record<string,Profile>;
+type RegionalDesign={ready:boolean;key:string;header:string;inner:string;reference:string[];background:string;ink:string;accent:string;text:string};
+const visualDesigns=visualDefinitions as Record<string,RegionalDesign>;
 const xml=(v:string)=>v.replace(/[<>&"']/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&apos;'}[c]!));
 const clean=(v:string)=>v.normalize('NFKC').toLocaleLowerCase();
 const copy={
@@ -66,8 +69,9 @@ export function regionPortalsMiddleware(content:{read(host:string):Promise<Publi
   const country={'@type':'Country',name:profile.country==='PH'?'Philippines':'Bangladesh'};
   const schema={'@context':'https://schema.org','@type':page==='article'?'Article':page==='home'?'WebSite':'WebPage',name:title,headline:page==='article'?heading:undefined,url:canonical,inLanguage:profile.language,description,audience:{'@type':'Audience',geographicArea:country},publisher:{'@type':'Organization',name:profile.name,url:'https://'+profile.domain+'/',areaServed:country},datePublished:page==='article'?selected?.publishedAt:undefined};
   const nocturne=profile.layout%3===0;
+  const design=visualDesigns[profile.key];
   const darkThemes=[['#bcf36b','#ffb657','#11191f','#edf3e8'],['#86d8da','#ffbd78','#101e27','#e5f1f4'],['#f2c36b','#bdc6f9','#211b23','#f3ece5'],['#b6d6ff','#ffab89','#141e36','#eef3ff'],['#b8e2cf','#e6b6b5','#152726','#e9f4ed']];
-  return res.status(status).render('regions/layout',{site:data.site,profile,ui,extra:regionalExtra[profile.country],studios:[...new Set(games.map(e=>e.provider).filter(Boolean))],nocturne,theme:nocturne?darkThemes[profile.palette%darkThemes.length]:themes[profile.palette%themes.length],pathname:route,page,heading,description,metaDescription,title,canonical,noindex,schema,q,selected,entries,articles,games,groups,items:items.slice((number-1)*18,number*18),pages,number,total:items.length,preview,
+  return res.status(status).render(design?.ready?'regions/distinct/layout':'regions/layout',{site:data.site,profile,design,ui,extra:regionalExtra[profile.country],studios:[...new Set(games.map(e=>e.provider).filter(Boolean))],nocturne,theme:design?.ready?[design.ink,design.accent,design.background,design.text]:nocturne?darkThemes[profile.palette%darkThemes.length]:themes[profile.palette%themes.length],pathname:route,page,heading,description,metaDescription,title,canonical,noindex,schema,q,selected,entries,articles,games,groups,items:items.slice((number-1)*18,number*18),pages,number,total:items.length,preview,
    related:articles.filter(e=>e.id!==selected?.id&&e.group===selected?.group).slice(0,4),
    ads:(placement:string)=>(data.ads||[]).filter(a=>a.placement===placement).sort((a,b)=>a.sortOrder-b.sortOrder),
    pageHref:(n:number)=>route+'?'+new URLSearchParams({...q?{q}:{},...n>1?{page:String(n)}:{}}),
