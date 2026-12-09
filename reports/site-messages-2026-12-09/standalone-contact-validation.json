@@ -1,0 +1,85 @@
+{
+  "checkedAt": "2026-12-09T06:22:39.332Z",
+  "passed": true,
+  "scenes": 4,
+  "publicVerifiedSites": 2,
+  "publicSites": [
+    {
+      "domain": "jogonova.com.br",
+      "status": 200,
+      "tls": true,
+      "analytics": true
+    },
+    {
+      "domain": "telamundo.com.br",
+      "status": 200,
+      "tls": true,
+      "analytics": true
+    }
+  ],
+  "results": [
+    {
+      "domain": "jogonova.com.br",
+      "width": 1440,
+      "language": "pt-BR",
+      "h1": "Fale com a equipe editorial",
+      "overflow": false,
+      "email": false,
+      "analytics": true,
+      "canonical": "https://jogonova.com.br/contact",
+      "styled": "1150px",
+      "tls": true
+    },
+    {
+      "domain": "jogonova.com.br",
+      "width": 390,
+      "language": "pt-BR",
+      "h1": "Fale com a equipe editorial",
+      "overflow": false,
+      "email": false,
+      "analytics": true,
+      "canonical": "https://jogonova.com.br/contact",
+      "styled": "1150px",
+      "tls": true
+    },
+    {
+      "domain": "telamundo.com.br",
+      "width": 1440,
+      "language": "pt-BR",
+      "h1": "Fale com a equipe editorial",
+      "overflow": false,
+      "email": false,
+      "analytics": true,
+      "canonical": "https://telamundo.com.br/contact",
+      "styled": "1150px",
+      "tls": true
+    },
+    {
+      "domain": "telamundo.com.br",
+      "width": 390,
+      "language": "pt-BR",
+      "h1": "Fale com a equipe editorial",
+      "overflow": false,
+      "email": false,
+      "analytics": true,
+      "canonical": "https://telamundo.com.br/contact",
+      "styled": "1150px",
+      "tls": true
+    }
+  ],
+  "native": {
+    "persistentMessages": 2,
+    "visibleInNativeInbox": true,
+    "testMessagesMarkedSpam": true
+  },
+  "submitted": [
+    {
+      "id": "bbdb988b-2f50-421b-ab67-5878af0034e0",
+      "domain": "jogonova.com.br"
+    },
+    {
+      "id": "be556ae8-a893-4708-8b67-8ec0a9473d6e",
+      "domain": "telamundo.com.br"
+    }
+  ]
+}

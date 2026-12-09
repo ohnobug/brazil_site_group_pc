@@ -1,0 +1,27 @@
+{
+  "action": "candidate",
+  "images": {
+    "api": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:56034e057a5546f8f3beda0007b012fb135f60bb",
+    "admin": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:167f2bab6db53e8594ce7b77e84264b3b71ff1dc",
+    "pc": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:e5a8bb968836683c723da7c4f96d98cec5ef9dff"
+  },
+  "validation": {
+    "native": {
+      "sites": 60,
+      "pages": 1598,
+      "sourceImages": 1420,
+      "uniqueAnalyticsIds": 60,
+      "existingSitesChecked": 55
+    },
+    "contact": {
+      "passed": true,
+      "sites": 115,
+      "privateInbox": true,
+      "noEmailRequired": true,
+      "testMessageId": "0dd36a50-3d06-4e5c-89c3-a757b5fa7b47",
+      "testSiteId": "region_sinagslots"
+    },
+    "admin": true
+  },
+  "checkpoint": "/opt/brazil-site-group/backups/site-messages-20261209"
+}

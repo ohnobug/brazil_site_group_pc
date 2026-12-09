@@ -1,0 +1,45 @@
+{
+  "action": "promote",
+  "completedAt": "2026-12-09T06:09:08.497068+00:00",
+  "images": {
+    "api": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:56034e057a5546f8f3beda0007b012fb135f60bb",
+    "admin": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:167f2bab6db53e8594ce7b77e84264b3b71ff1dc",
+    "pc": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:e5a8bb968836683c723da7c4f96d98cec5ef9dff"
+  },
+  "digests": {
+    "api": [
+      "46.250.237.49:8443/brazil-site-group/brazil-site-group-api@sha256:25b5ad87ad7278d61d0942e5c3e0ddc3671d79d6ad22f7aa4824ddd2b3fcbd3f"
+    ],
+    "admin": [
+      "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin@sha256:af363fe6f90e49e17297ee02badff0049a39735fb7fc812aaeefed6a40c2cbb9"
+    ],
+    "pc": [
+      "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:105d9e8297a8de5b589398ec08f5466c7b9d9fc334ea4350559f08ad0aa3cf1f"
+    ]
+  },
+  "previous": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:53c7c802ee2ed0efa09044d33fe4a538e59d616f",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:bab225be41aa6d0f96d2e98b117244be5629c30a",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:d960783c8c1064182d40a4e55bfeec72efa2486e"
+  },
+  "validation": {
+    "native": {
+      "sites": 60,
+      "pages": 1598,
+      "sourceImages": 1420,
+      "uniqueAnalyticsIds": 60,
+      "existingSitesChecked": 55
+    },
+    "contact": {
+      "passed": true,
+      "sites": 115,
+      "privateInbox": true,
+      "noEmailRequired": true,
+      "testMessageId": "036ee98b-a526-42fe-86a5-5bfdaffa1f23",
+      "testSiteId": "region_sinagslots"
+    },
+    "admin": true
+  },
+  "checkpoint": "/opt/brazil-site-group/backups/site-messages-20261209",
+  "dataRollback": false
+}

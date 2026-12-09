@@ -1,0 +1,18 @@
+{
+  "domains": [
+    "jogonova.com.br",
+    "telamundo.com.br"
+  ],
+  "changed": 1,
+  "routes": [
+    "/contact",
+    "/contact/send",
+    "/contact.css"
+  ],
+  "jogonovaEntry": "footer",
+  "telamundoEntry": "direct /contact page and admin link; editor UI unchanged",
+  "telamundoEditorInterfaceChanged": false,
+  "originalUpstreamsPreserved": true,
+  "articlesAndMessagesModified": false,
+  "checkpoint": "/opt/brazil-site-group/backups/site-messages-20261209/standalone-routing-before.json"
+}
