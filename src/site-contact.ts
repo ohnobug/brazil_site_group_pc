@@ -41,9 +41,10 @@ export function siteContactMiddleware(content: Pick<ContentService, 'read' | 'do
       const secure = process.env.NODE_ENV === 'production', cookie = secure ? '__Host-reader-form' : 'reader-form';
       const previous = cookieValue(req, cookie);
       const nonce = /^[a-f0-9]{64}$/.test(previous) ? previous : randomBytes(32).toString('hex');
-      res.set('Cache-Control', 'no-store').set('Content-Security-Policy', "default-src 'none'; style-src 'self'; img-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'");
+      const analytics = site.umami?.domain === site.domain && site.umami.scriptUrl === 'https://stats.brasilgiro.com/script.js' ? site.umami : null;
+      res.set('Cache-Control', 'no-store').set('Content-Security-Policy', "default-src 'none'; style-src 'self'; img-src 'self'; script-src https://stats.brasilgiro.com; connect-src https://stats.brasilgiro.com; form-action 'self'; frame-ancestors 'none'; base-uri 'none'");
       res.cookie(cookie, nonce, { httpOnly: true, secure, sameSite: 'lax', maxAge: 6 * 60 * 60 * 1000, path: '/' });
-      const render = (code = 200, error = '', fields: Record<string, string> = {}, sent = false) => res.status(code).render('contact', { site, copy, nonce, id: fields.id || randomUUID(), name: fields.name || '', message: fields.message || '', pagePath: localPath(fields.pagePath || req.query.from), error, sent, canonical: `https://${site.domain}/contact` });
+      const render = (code = 200, error = '', fields: Record<string, string> = {}, sent = false) => res.status(code).render('contact', { site, copy, analytics, nonce, id: fields.id || randomUUID(), name: fields.name || '', message: fields.message || '', pagePath: localPath(fields.pagePath || req.query.from), error, sent, canonical: `https://${site.domain}/contact` });
       if (req.method === 'GET') return render();
       parse(req, res, async (parseError?: unknown) => {
         if (parseError) return render(413, copy.invalid);

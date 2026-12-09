@@ -17,7 +17,7 @@ test('localized private contact form: CSRF, escaping, durable acknowledgement, r
   await new Promise(resolve => backend.listen(0, '127.0.0.1', resolve));
   const old = process.env.API_BASE; process.env.API_BASE = `http://127.0.0.1:${backend.address().port}`;
   const app = express(); app.set('views', 'views'); app.set('view engine', 'ejs');
-  app.use(siteContactMiddleware({ read: async () => ({ site: { id: 'a', name: 'Sinag Slots', domain: 'sinagslots.com', language } }), domain: () => 'sinagslots.com' }));
+  app.use(siteContactMiddleware({ read: async () => ({ site: { id: 'a', name: 'Sinag Slots', domain: 'sinagslots.com', language, umami: { domain: 'sinagslots.com', scriptUrl: 'https://stats.brasilgiro.com/script.js', websiteId: 'example-analytics-id' } } }), domain: () => 'sinagslots.com' }));
   app.get('/', (_, res) => res.send('<!doctype html><html lang="id"><body><footer>Original</footer></body></html>'));
   app.get('/json', (_, res) => res.json({ text: '</footer>' }));
   const server = app.listen(0, '127.0.0.1'); await new Promise(resolve => server.once('listening', resolve));
@@ -29,6 +29,8 @@ test('localized private contact form: CSRF, escaping, durable acknowledgement, r
       language = lang; const text = await (await fetch(base + '/contact')).text(); assert.ok(text.includes(title)); assert.ok(text.includes(`lang="${lang}"`));
     }
     const response = await fetch(base + '/contact?from=%2Fgames%2Fsweet-bonanza'); const html = await response.text();
+    assert.match(html, /data-website-id="example-analytics-id"/);
+    assert.match(html, /data-do-not-track="true"/);
     const cookie = response.headers.get('set-cookie').split(';')[0];
     assert.match(response.headers.get('content-security-policy'), /frame-ancestors 'none'/);
     const fields = Object.fromEntries(['nonce', 'id', 'pagePath'].map(name => [name, html.match(new RegExp(`name="${name}" value="([^"]+)"`))[1]]));
