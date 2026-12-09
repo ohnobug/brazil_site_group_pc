@@ -12,6 +12,7 @@ code=code.replace("const root='C:/Users/22815/.codex/worktrees/ph-bd-portals-202
  .replace("'services':['pc','admin']","'services':['pc']")
  .replace("runtime.promote({'pc':image,'admin':'46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:bab225be41aa6d0f96d2e98b117244be5629c30a'})","runtime.promote({'pc':image})")
  .replace("for s in ['pc','admin']","for s in ['pc']");
+code=code.replace("build.actions?.find(a=>a.lastBuiltRevision?.SHA1)?.lastBuiltRevision.SHA1","build.actions?.filter(a=>a.lastBuiltRevision?.SHA1).at(-1)?.lastBuiltRevision.SHA1");
 const gate=`\nconst qa=JSON.parse(fs.readFileSync(folder+'local-browser-validation.json','utf8'));if(qa.results.length!==240||qa.results.some(r=>!r.passed))throw Error('Four-width design checks incomplete');\n`;
 code=code.replace('const before=JSON.parse',gate+'const before=JSON.parse');
 fs.writeFileSync('scripts/release-distinct-regions.cjs',code);

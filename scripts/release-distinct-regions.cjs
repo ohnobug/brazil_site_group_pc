@@ -6,7 +6,7 @@ const audit=JSON.parse(fs.readFileSync(source+'regional-content-quality.json','u
 if(!audit.passed||audit.sites!==60||audit.pages!==1598)throw Error('Regional content is not ready');
 const build=JSON.parse(fs.readFileSync(folder+'build-pc.json','utf8'));
 if(build.result!=='SUCCESS'||build.building)throw Error('PC build incomplete');
-const builtRevision=build.actions?.find(a=>a.lastBuiltRevision?.SHA1)?.lastBuiltRevision.SHA1;
+const builtRevision=build.actions?.filter(a=>a.lastBuiltRevision?.SHA1).at(-1)?.lastBuiltRevision.SHA1;
 if(builtRevision!==revision)throw Error('CI revision does not match requested immutable image');
 
 const qa=JSON.parse(fs.readFileSync(folder+'local-browser-validation.json','utf8'));if(qa.results.length!==240||qa.results.some(r=>!r.passed))throw Error('Four-width design checks incomplete');
