@@ -12,7 +12,10 @@ if(builtRevision!==revision)throw Error('CI revision does not match requested im
 const qa=JSON.parse(fs.readFileSync(folder+'local-browser-validation.json','utf8'));if(qa.results.length!==240||qa.results.some(r=>!r.passed))throw Error('Four-width design checks incomplete');
 const before=JSON.parse(fs.readFileSync(folder+'promotion-expected.json','utf8'));
 const packet={profiles:Object.values(JSON.parse(fs.readFileSync(root+'/src/generated/region-portals.json','utf8'))),images:JSON.parse(fs.readFileSync(source+'provenance.json','utf8')).images,existingSites:JSON.parse(fs.readFileSync(source+'runtime-before.json','utf8')).native.sites};
-const verifier=fs.readFileSync(root+'/scripts/verify-ph-bd-runtime.cjs','utf8');
+const crypto=require('node:crypto');
+const uiFiles=[...fs.readdirSync(root+'/views/regions/distinct',{recursive:true}).filter(f=>f.endsWith('.ejs')).map(f=>'views/regions/distinct/'+f.split(String.fromCharCode(92)).join('/')),...['distinct.css','atoms.css','compositions.css','distinct-responsive.css'].map(f=>'public/regions/'+f)];
+packet.uiFiles=uiFiles.map(file=>({file,sha256:crypto.createHash('sha256').update(fs.readFileSync(root+'/'+file)).digest('hex')}));
+const verifier=fs.readFileSync(root+'/scripts/verify-ph-bd-runtime.cjs','utf8').replace(' for(const p of packet.profiles){'," for(const asset of packet.uiFiles){if(crypto.createHash('sha256').update(fs.readFileSync(asset.file)).digest('hex')!==asset.sha256)throw Error('UI artifact differs: '+asset.file);}\n for(const p of packet.profiles){").replace('   pages++;',"   if(e.kind==='home'&&!r.body.includes('data-design=\"'+p.key+'\"'))throw Error('New UI absent: '+p.domain);\n   pages++;");
 const remote=String.raw`
 import base64,contextlib,gzip,json,os,subprocess,sys,time
 from datetime import datetime,timezone

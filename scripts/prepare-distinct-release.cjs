@@ -15,5 +15,9 @@ code=code.replace("const root='C:/Users/22815/.codex/worktrees/ph-bd-portals-202
 code=code.replace("build.actions?.find(a=>a.lastBuiltRevision?.SHA1)?.lastBuiltRevision.SHA1","build.actions?.filter(a=>a.lastBuiltRevision?.SHA1).at(-1)?.lastBuiltRevision.SHA1");
 const gate=`\nconst qa=JSON.parse(fs.readFileSync(folder+'local-browser-validation.json','utf8'));if(qa.results.length!==240||qa.results.some(r=>!r.passed))throw Error('Four-width design checks incomplete');\n`;
 code=code.replace('const before=JSON.parse',gate+'const before=JSON.parse');
+code=code.replace("const verifier=fs.readFileSync(root+'/scripts/verify-ph-bd-runtime.cjs','utf8');",String.raw`const crypto=require('node:crypto');
+const uiFiles=[...fs.readdirSync(root+'/views/regions/distinct',{recursive:true}).filter(f=>f.endsWith('.ejs')).map(f=>'views/regions/distinct/'+f.split(String.fromCharCode(92)).join('/')),...['distinct.css','atoms.css','compositions.css','distinct-responsive.css'].map(f=>'public/regions/'+f)];
+packet.uiFiles=uiFiles.map(file=>({file,sha256:crypto.createHash('sha256').update(fs.readFileSync(root+'/'+file)).digest('hex')}));
+const verifier=fs.readFileSync(root+'/scripts/verify-ph-bd-runtime.cjs','utf8').replace(' for(const p of packet.profiles){'," for(const asset of packet.uiFiles){if(crypto.createHash('sha256').update(fs.readFileSync(asset.file)).digest('hex')!==asset.sha256)throw Error('UI artifact differs: '+asset.file);}\n for(const p of packet.profiles){").replace('   pages++;',"   if(e.kind==='home'&&!r.body.includes('data-design=\"'+p.key+'\"'))throw Error('New UI absent: '+p.domain);\n   pages++;");`);
 fs.writeFileSync('scripts/release-distinct-regions.cjs',code);
 console.log('Prepared isolated PC release controller');
