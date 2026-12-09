@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T02:22:00.589Z",
+  "checkedAt": "2026-12-09T02:25:29.402Z",
   "results": [
     {
       "key": "sinagslots",
@@ -4055,27 +4055,6 @@
       "errors": []
     },
     {
-      "key": "pinasslots",
-      "domain": "pinasslots.com",
-      "design": "arcade-wall",
-      "width": 390,
-      "home": {
-        "overflow": false,
-        "h1": 1,
-        "language": "en-PH",
-        "design": "pinasslots",
-        "broken": []
-      },
-      "article": {
-        "overflow": false,
-        "paragraphs": 3,
-        "h1": 1
-      },
-      "search": 2,
-      "passed": true,
-      "errors": []
-    },
-    {
       "key": "visayasslots",
       "domain": "visayasslots.com",
       "design": "island-spread",
@@ -4240,27 +4219,6 @@
         "h1": 1
       },
       "search": 1,
-      "passed": true,
-      "errors": []
-    },
-    {
-      "key": "silahisbet",
-      "domain": "silahisbet.com",
-      "design": "game-observatory",
-      "width": 390,
-      "home": {
-        "overflow": false,
-        "h1": 1,
-        "language": "en-PH",
-        "design": "silahisbet",
-        "broken": []
-      },
-      "article": {
-        "overflow": false,
-        "paragraphs": 3,
-        "h1": 1
-      },
-      "search": 2,
       "passed": true,
       "errors": []
     },
@@ -4601,27 +4559,6 @@
       "errors": []
     },
     {
-      "key": "meghslots",
-      "domain": "meghslots.com",
-      "design": "cloud-index",
-      "width": 390,
-      "home": {
-        "overflow": false,
-        "h1": 1,
-        "language": "bn-BD",
-        "design": "meghslots",
-        "broken": []
-      },
-      "article": {
-        "overflow": false,
-        "paragraphs": 3,
-        "h1": 1
-      },
-      "search": 2,
-      "passed": true,
-      "errors": []
-    },
-    {
       "key": "shonaslots",
       "domain": "shonaslots.com",
       "design": "brass-cabinet",
@@ -4681,27 +4618,6 @@
         "h1": 1
       },
       "search": 1,
-      "passed": true,
-      "errors": []
-    },
-    {
-      "key": "fagunslots",
-      "domain": "fagunslots.com",
-      "design": "festival-covers",
-      "width": 390,
-      "home": {
-        "overflow": false,
-        "h1": 1,
-        "language": "bn-BD",
-        "design": "fagunslots",
-        "broken": []
-      },
-      "article": {
-        "overflow": false,
-        "paragraphs": 3,
-        "h1": 1
-      },
-      "search": 2,
       "passed": true,
       "errors": []
     },
@@ -5038,6 +4954,90 @@
         "h1": 1
       },
       "search": 1,
+      "passed": true,
+      "errors": []
+    },
+    {
+      "key": "pinasslots",
+      "domain": "pinasslots.com",
+      "design": "arcade-wall",
+      "width": 390,
+      "home": {
+        "overflow": false,
+        "h1": 1,
+        "language": "en-PH",
+        "design": "pinasslots",
+        "broken": []
+      },
+      "article": {
+        "overflow": false,
+        "paragraphs": 3,
+        "h1": 1
+      },
+      "search": 2,
+      "passed": true,
+      "errors": []
+    },
+    {
+      "key": "silahisbet",
+      "domain": "silahisbet.com",
+      "design": "game-observatory",
+      "width": 390,
+      "home": {
+        "overflow": false,
+        "h1": 1,
+        "language": "en-PH",
+        "design": "silahisbet",
+        "broken": []
+      },
+      "article": {
+        "overflow": false,
+        "paragraphs": 3,
+        "h1": 1
+      },
+      "search": 2,
+      "passed": true,
+      "errors": []
+    },
+    {
+      "key": "meghslots",
+      "domain": "meghslots.com",
+      "design": "cloud-index",
+      "width": 390,
+      "home": {
+        "overflow": false,
+        "h1": 1,
+        "language": "bn-BD",
+        "design": "meghslots",
+        "broken": []
+      },
+      "article": {
+        "overflow": false,
+        "paragraphs": 3,
+        "h1": 1
+      },
+      "search": 2,
+      "passed": true,
+      "errors": []
+    },
+    {
+      "key": "fagunslots",
+      "domain": "fagunslots.com",
+      "design": "festival-covers",
+      "width": 390,
+      "home": {
+        "overflow": false,
+        "h1": 1,
+        "language": "bn-BD",
+        "design": "fagunslots",
+        "broken": []
+      },
+      "article": {
+        "overflow": false,
+        "paragraphs": 3,
+        "h1": 1
+      },
+      "search": 2,
       "passed": true,
       "errors": []
     }
