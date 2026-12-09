@@ -5,13 +5,13 @@ import { createServer } from 'node:http';
 import { siteContactMiddleware } from '../dist/src/site-contact.js';
 
 test('localized private contact form: CSRF, escaping, durable acknowledgement, retries and limits', async () => {
-  let language = 'en-PH', calls = 0, unavailable = false;
+  let language = 'en-PH', calls = 0, unavailable = false, conflict = false;
   const backend = createServer(async (req, res) => {
     let body = ''; for await (const chunk of req) body += chunk;
     const submission = JSON.parse(body); calls++;
     assert.equal(req.headers.origin, 'https://sinagslots.com');
     assert.equal(new URL(req.url, 'http://test').searchParams.get('domain'), 'sinagslots.com');
-    res.writeHead(unavailable ? 503 : 201, { 'Content-Type': 'application/json' });
+    res.writeHead(conflict ? 409 : unavailable ? 503 : 201, { 'Content-Type': 'application/json' });
     res.end(JSON.stringify(unavailable ? {} : { ok: true, id: submission.id }));
   });
   await new Promise(resolve => backend.listen(0, '127.0.0.1', resolve));
@@ -38,12 +38,17 @@ test('localized private contact form: CSRF, escaping, durable acknowledgement, r
     assert.equal((await submit({ nonce: '0'.repeat(64) })).status, 403);
     assert.equal((await submit({ message: '   ' })).status, 422);
     assert.equal(calls, 0);
+    conflict = true;
+    const changed = await submit(); assert.equal(changed.status, 409);
+    const changedHtml = await changed.text(); assert.match(changedHtml, /earlier version/);
+    assert.notEqual(changedHtml.match(/name="id" value="([^"]+)"/)[1], fields.id);
+    conflict = false;
     unavailable = true;
     const failed = await submit({ message: '<script>alert("reader")</script>' }); assert.equal(failed.status, 503);
     const failedHtml = await failed.text(); assert.match(failedHtml, /&lt;script&gt;/); assert.ok(!failedHtml.includes('<script>alert'));
     unavailable = false;
     const sent = await submit(); assert.equal(sent.status, 200); assert.match(await sent.text(), /Your message has been received/);
-    for (let i = 0; i < 3; i++) assert.equal((await submit()).status, 200);
+    for (let i = 0; i < 2; i++) assert.equal((await submit()).status, 200);
     assert.equal((await submit()).status, 429);
   } finally {
     if (old === undefined) delete process.env.API_BASE; else process.env.API_BASE = old;
