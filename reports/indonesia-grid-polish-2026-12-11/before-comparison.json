@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-11T09:14:59.155Z",
+  "results": [
+    {
+      "domain": "slotpurnama.com",
+      "cards": 2,
+      "display": "grid",
+      "columns": "408px 408px 408px",
+      "containerWidth": 1280,
+      "unusedRight": 436,
+      "images": [
+        {
+          "loaded": true
+        },
+        {
+          "loaded": true
+        }
+      ],
+      "cardWidths": [
+        408,
+        408
+      ]
+    },
+    {
+      "domain": "bayupg.com",
+      "cards": 2,
+      "display": "grid",
+      "columns": "299px 299px 299px 299px",
+      "containerWidth": 1280,
+      "unusedRight": 654,
+      "images": [
+        {
+          "loaded": true
+        },
+        {
+          "loaded": true
+        }
+      ],
+      "cardWidths": [
+        299,
+        299
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8204 @@
+{
+  "checkedAt": "2026-12-11T09:29:06.778Z",
+  "mode": "public",
+  "total": 240,
+  "passed": 240,
+  "results": [
+    {
+      "domain": "bayupg.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 2,
+          "tracks": "159.5px 159.5px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "betangin.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "157.5px 157.5px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "bayupg.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 2,
+          "tracks": "356px 356px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "betangin.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "354px 354px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "bayupg.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 2,
+          "tracks": "378px 378px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "betangin.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "137.812px 137.812px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "bayupg.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 2,
+          "tracks": "none",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "bayupg.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "betangin.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "185.312px 185.312px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "betangin.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list r-has-lead",
+          "items": 3,
+          "tracks": "166px 166px",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "bayupg.com",
+      "path": "/permainan/lucky-panda",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "betangin.com",
+      "path": "/permainan/mask-carnival",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "betangin.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list r-has-lead",
+          "items": 3,
+          "tracks": "626px 626px",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "bayupg.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "bayupg.com",
+      "path": "/permainan/lucky-panda",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "betangin.com",
+      "path": "/permainan/mask-carnival",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "betkencana.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 2,
+          "tracks": "159.5px 159.5px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "betkenanga.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 1,
+          "tracks": "335px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "damarspin.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "157.5px 157.5px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "betkencana.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 2,
+          "tracks": "356px 356px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "betkenanga.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 1,
+          "tracks": "728px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "damarspin.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "354px 354px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "betkenanga.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 1,
+          "tracks": "148.016px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "betkencana.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 2,
+          "tracks": "378px 378px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "betkenanga.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 1,
+          "tracks": "196.625px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "betkencana.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 2,
+          "tracks": "none",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "damarspin.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "137.812px 137.812px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "325.75px 325.75px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "betkenanga.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "betkencana.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "damarspin.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "185.312px 185.312px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "283.828px 283.828px 283.844px",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "betkenanga.com",
+      "path": "/permainan/lucky-tiger",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "damarspin.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list r-has-lead",
+          "items": 3,
+          "tracks": "166px 166px",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "betkencana.com",
+      "path": "/permainan/midas-fortune",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "betkenanga.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "damarspin.com",
+      "path": "/permainan/anubis-wrath",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "betkenanga.com",
+      "path": "/permainan/lucky-tiger",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "betkencana.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "damarspin.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list r-has-lead",
+          "items": 3,
+          "tracks": "626px 626px",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "betkencana.com",
+      "path": "/permainan/midas-fortune",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "danaupg.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 1,
+          "tracks": "335px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "damarspin.com",
+      "path": "/permainan/anubis-wrath",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "danaupg.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 1,
+          "tracks": "728px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "jatikasino.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "157.5px 157.5px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "danaupg.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 1,
+          "tracks": "459.031px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "jatikasino.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "354px 354px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "danaupg.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 1,
+          "tracks": "593.156px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "jatikasino.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "137.812px 137.812px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "danaupg.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "jatikasino.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "185.312px 185.312px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "danaupg.com",
+      "path": "/permainan/prosperity-lion",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "jatikasino.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list r-has-lead",
+          "items": 3,
+          "tracks": "166px 166px",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "jatikasino.com",
+      "path": "/permainan/cruise-royale",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "danaupg.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "danaupg.com",
+      "path": "/permainan/prosperity-lion",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "jatikasino.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list r-has-lead",
+          "items": 3,
+          "tracks": "626px 626px",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "jawapg.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 1,
+          "tracks": "335px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "jatikasino.com",
+      "path": "/permainan/cruise-royale",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "jawapg.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 1,
+          "tracks": "728px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "kasinorasi.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 2,
+          "tracks": "159.5px 159.5px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "jawapg.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 1,
+          "tracks": "459.031px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "jawapg.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 1,
+          "tracks": "593.156px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "kasinorasi.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 2,
+          "tracks": "356px 356px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "kasinorasi.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 2,
+          "tracks": "378px 378px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "jawapg.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "kasturibet.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "157.5px 157.5px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "kasinorasi.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 2,
+          "tracks": "none",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "jawapg.com",
+      "path": "/permainan/wild-coaster",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "kasturibet.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "354px 354px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "kasinorasi.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "jawapg.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "kasturibet.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "137.812px 137.812px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "kasinorasi.com",
+      "path": "/permainan/raider-jane-s-crypt-of-fortune",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "kasturibet.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "185.312px 185.312px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "kasinorasi.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "kasturibet.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list r-has-lead",
+          "items": 3,
+          "tracks": "166px 166px",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "jawapg.com",
+      "path": "/permainan/wild-coaster",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "kasinorasi.com",
+      "path": "/permainan/raider-jane-s-crypt-of-fortune",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "kasturibet.com",
+      "path": "/permainan/fortune-tiger",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "kasturibet.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list r-has-lead",
+          "items": 3,
+          "tracks": "626px 626px",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "koinmeranti.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 3,
+          "tracks": "159.5px 159.5px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "koinbanyu.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 2,
+          "tracks": "163.5px 163.5px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "kasturibet.com",
+      "path": "/permainan/fortune-tiger",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "koinbanyu.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 2,
+          "tracks": "358px 358px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "koinmeranti.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 3,
+          "tracks": "356px 356px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "koinrasi.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "157.5px 157.5px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "koinbanyu.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 2,
+          "tracks": "223.516px 223.516px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "koinmeranti.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 3,
+          "tracks": "246.656px 246.672px 246.672px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "koinrasi.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "354px 354px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "koinbanyu.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 2,
+          "tracks": "290.578px 290.578px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "koinmeranti.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 3,
+          "tracks": "none",
+          "rows": 3,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "koinbanyu.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "koinrasi.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "137.812px 137.812px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "koinmeranti.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 3,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "koinbanyu.com",
+      "path": "/permainan/medusa",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "koinrasi.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "185.312px 185.312px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "koinmeranti.com",
+      "path": "/permainan/wisdom-of-athena-1000",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "koinbanyu.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "koinrasi.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list r-has-lead",
+          "items": 3,
+          "tracks": "166px 166px",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "koinmeranti.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "koinbanyu.com",
+      "path": "/permainan/medusa",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "koinrasi.com",
+      "path": "/permainan/big-bass-splash",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "koinmeranti.com",
+      "path": "/permainan/wisdom-of-athena-1000",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "merakreel.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 1,
+          "tracks": "335px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "koinrasi.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list r-has-lead",
+          "items": 3,
+          "tracks": "626px 626px",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "koinrasi.com",
+      "path": "/permainan/big-bass-splash",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "mustikareel.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 3,
+          "tracks": "159.5px 159.5px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "merakreel.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 1,
+          "tracks": "728px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "padireel.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 2,
+          "tracks": "335px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "merakreel.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 1,
+          "tracks": "148.016px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "mustikareel.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 3,
+          "tracks": "356px 356px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "mustikareel.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 3,
+          "tracks": "246.656px 246.672px 246.672px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "padireel.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 2,
+          "tracks": "728px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "merakreel.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 1,
+          "tracks": "196.625px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "mustikareel.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 3,
+          "tracks": "none",
+          "rows": 3,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "padireel.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 2,
+          "tracks": "295.625px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "325.75px 325.75px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "merakreel.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "mustikareel.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 3,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "padireel.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 2,
+          "tracks": "390.625px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "283.828px 283.828px 283.844px",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "mustikareel.com",
+      "path": "/permainan/phoenix-rises",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "merakreel.com",
+      "path": "/permainan/speed-winner",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "padireel.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "padireel.com",
+      "path": "/permainan/release-the-kraken-slot",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "merakreel.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "mustikareel.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "merakreel.com",
+      "path": "/permainan/speed-winner",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "padireel.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "mustikareel.com",
+      "path": "/permainan/phoenix-rises",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "padireel.com",
+      "path": "/permainan/release-the-kraken-slot",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "pgcempaka.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 2,
+          "tracks": "163.5px 163.5px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "pgcempaka.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 2,
+          "tracks": "358px 358px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "pinangspin.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 6,
+      "declaredCount": "6",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 3,
+          "tracks": "159.5px 159.5px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 6,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 3,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "rasiwin.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 6,
+      "declaredCount": "6",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "157.5px 157.5px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 6,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 3,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "pgcempaka.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 2,
+          "tracks": "223.516px 223.516px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "pinangspin.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 6,
+      "declaredCount": "6",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 3,
+          "tracks": "356px 356px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 6,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 3,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "pgcempaka.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 2,
+          "tracks": "290.578px 290.578px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "rasiwin.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 6,
+      "declaredCount": "6",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "354px 354px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 6,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 3,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "pinangspin.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 6,
+      "declaredCount": "6",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 3,
+          "tracks": "246.656px 246.672px 246.672px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 6,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "pgcempaka.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "rasiwin.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 6,
+      "declaredCount": "6",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "137.812px 137.812px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 6,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "pgcempaka.com",
+      "path": "/permainan/big-bass-bonanza-1000",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "pinangspin.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 6,
+      "declaredCount": "6",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 3,
+          "tracks": "none",
+          "rows": 3,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 6,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "pgcempaka.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "rasiwin.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 6,
+      "declaredCount": "6",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "185.312px 185.312px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 6,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "pinangspin.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "pgcempaka.com",
+      "path": "/permainan/big-bass-bonanza-1000",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "rasiwin.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "pinangspin.com",
+      "path": "/koleksi/pustaka-permainan",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "reelcendana.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 2,
+          "tracks": "163.5px 163.5px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "rasiwin.com",
+      "path": "/ponsel/memeriksa-keamanan-unduhan",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "pinangspin.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "rasiwin.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "reelcendana.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 2,
+          "tracks": "358px 358px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "pinangspin.com",
+      "path": "/koleksi/pustaka-permainan",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "rasiwin.com",
+      "path": "/ponsel/memeriksa-keamanan-unduhan",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "reelcendana.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 2,
+          "tracks": "223.516px 223.516px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "reelsagara.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 3,
+          "tracks": "159.5px 159.5px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "reelcendana.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 2,
+          "tracks": "290.578px 290.578px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "reelsalak.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "157.5px 157.5px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "reelsagara.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 3,
+          "tracks": "356px 356px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "reelcendana.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "reelsalak.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "354px 354px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "reelcendana.com",
+      "path": "/permainan/flirting-scholar",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "reelsagara.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 3,
+          "tracks": "246.656px 246.672px 246.672px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "reelsalak.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "137.812px 137.812px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "reelcendana.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "reelsagara.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 3,
+          "tracks": "none",
+          "rows": 3,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "reelsalak.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 3,
+          "tracks": "185.312px 185.312px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "reelcendana.com",
+      "path": "/permainan/flirting-scholar",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "reelsagara.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 3,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "reelsalak.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list r-has-lead",
+          "items": 3,
+          "tracks": "166px 166px",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "reelsagara.com",
+      "path": "/permainan/piggy-gold",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "rotanspin.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 1,
+          "tracks": "335px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "reelsalak.com",
+      "path": "/permainan/fortune-gods",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "reelsagara.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "rotanspin.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 1,
+          "tracks": "728px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "reelsalak.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list r-has-lead",
+          "items": 3,
+          "tracks": "626px 626px",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "rotanspin.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 1,
+          "tracks": "459.031px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "reelsagara.com",
+      "path": "/permainan/piggy-gold",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "reelsalak.com",
+      "path": "/permainan/fortune-gods",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "rotanspin.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 1,
+          "tracks": "593.156px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "slotpurnama.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 2,
+          "tracks": "335px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "slotkenari.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 2,
+          "tracks": "159.5px 159.5px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "rotanspin.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "slotpurnama.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 2,
+          "tracks": "728px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "slotkenari.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 2,
+          "tracks": "356px 356px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "rotanspin.com",
+      "path": "/permainan/safari-wilds",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "slotkenari.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 2,
+          "tracks": "378px 378px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "slotpurnama.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 2,
+          "tracks": "295.625px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "rotanspin.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "rotanspin.com",
+      "path": "/permainan/safari-wilds",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "slotkenari.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 2,
+          "tracks": "none",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "slotpurnama.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 2,
+          "tracks": "390.625px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "slotpurnama.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "slotkenari.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "spinkemuning.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 2,
+          "tracks": "163.5px 163.5px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "slotpurnama.com",
+      "path": "/permainan/the-great-icescape",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "slotkenari.com",
+      "path": "/permainan/bali-vacation",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "spinkemuning.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 2,
+          "tracks": "358px 358px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "slotkenari.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "slotpurnama.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "spinkemuning.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 2,
+          "tracks": "148.016px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "slotpurnama.com",
+      "path": "/permainan/the-great-icescape",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "slotkenari.com",
+      "path": "/permainan/bali-vacation",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "spinkemuning.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 2,
+          "tracks": "196.625px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "spinmatoa.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 3,
+          "tracks": "159.5px 159.5px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "spinkemuning.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "tanahspin.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 2,
+          "tracks": "335px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "spinmatoa.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 3,
+          "tracks": "356px 356px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "spinkemuning.com",
+      "path": "/permainan/dragon-tiger-luck",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "tanahspin.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 2,
+          "tracks": "728px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "spinmatoa.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 3,
+          "tracks": "246.656px 246.672px 246.672px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "spinkemuning.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "tanahspin.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 2,
+          "tracks": "295.625px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "325.75px 325.75px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "spinmatoa.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 3,
+          "tracks": "none",
+          "rows": 3,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "spinkemuning.com",
+      "path": "/permainan/dragon-tiger-luck",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "tanahspin.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 2,
+      "declaredCount": "2",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-journal-rail",
+          "items": 2,
+          "tracks": "390.625px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "283.828px 283.828px 283.844px",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "spinmatoa.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 3,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "tanahspin.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "spinmatoa.com",
+      "path": "/permainan/azteca-legacy",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "tanahspin.com",
+      "path": "/permainan/captain-s-bounty",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "spinmatoa.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "spinmatoa.com",
+      "path": "/permainan/azteca-legacy",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "tanahspin.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "tanahspin.com",
+      "path": "/permainan/captain-s-bounty",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "arenjackpot.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 2,
+          "tracks": "163.5px 163.5px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "intanspin.com",
+      "path": "/",
+      "width": 375,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 6,
+      "declaredCount": "6",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 3,
+          "tracks": "159.5px 159.5px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 6,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 3,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "335px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "arenjackpot.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 2,
+          "tracks": "358px 358px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "arenjackpot.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 2,
+          "tracks": "223.516px 223.516px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "intanspin.com",
+      "path": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 6,
+      "declaredCount": "6",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 3,
+          "tracks": "356px 356px",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 6,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 3,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "728px",
+          "rows": 6,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "arenjackpot.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 3,
+      "declaredCount": "3",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-hero-picks",
+          "items": 2,
+          "tracks": "290.578px 290.578px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-studio-links",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "arenjackpot.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 3,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "intanspin.com",
+      "path": "/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 6,
+      "declaredCount": "6",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 3,
+          "tracks": "246.656px 246.672px 246.672px",
+          "rows": 1,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 6,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "288px 288px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "arenjackpot.com",
+      "path": "/permainan/muay-thai-champion",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "arenjackpot.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 3,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "intanspin.com",
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "featuredCount": 6,
+      "declaredCount": "6",
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-catalog-picks",
+          "items": 3,
+          "tracks": "none",
+          "rows": 3,
+          "unfilledRows": 0
+        },
+        {
+          "className": "r-cards r-featured",
+          "items": 6,
+          "tracks": "repeat(3, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        },
+        {
+          "className": "",
+          "items": 6,
+          "tracks": "389.328px 389.344px",
+          "rows": 3,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "arenjackpot.com",
+      "path": "/permainan/muay-thai-champion",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "intanspin.com",
+      "path": "/games",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 2,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "intanspin.com",
+      "path": "/ponsel/memeriksa-keamanan-unduhan",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "intanspin.com",
+      "path": "/games",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards r-list",
+          "items": 2,
+          "tracks": "repeat(2, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "domain": "intanspin.com",
+      "path": "/ponsel/memeriksa-keamanan-unduhan",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "id-ID",
+      "version": true,
+      "brokenVisible": 0,
+      "grids": [
+        {
+          "className": "r-cards",
+          "items": 1,
+          "tracks": "repeat(1, minmax(0px, 1fr))",
+          "rows": 1,
+          "unfilledRows": 0
+        }
+      ],
+      "unfilledRows": [],
+      "errors": [],
+      "passed": true
+    }
+  ]
+}

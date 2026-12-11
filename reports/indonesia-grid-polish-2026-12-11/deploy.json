@@ -1,0 +1,19 @@
+[
+  {
+    "event": "group-ready",
+    "count": 10
+  },
+  {
+    "event": "group-ready",
+    "count": 20
+  },
+  {
+    "event": "group-ready",
+    "count": 30
+  },
+  {
+    "event": "deployed",
+    "sites": 30,
+    "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:dfd7a1bb6fee22290b66540facc2824551184266"
+  }
+]
