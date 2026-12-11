@@ -24,3 +24,54 @@ body img[src^="/nusantara2/source/pinangspin/"]{clip-path:polygon(0 0,80% 0,80% 
 @media(max-width:1150px){.r-catalog-hero{grid-template-columns:180px minmax(0,1fr)}.r-catalog-picks{grid-column:2;display:grid;grid-template-columns:1fr 1fr 1fr}.r-catalog-picks>a:not(.r-catalog-guides){display:block}.r-catalog-picks img{height:100px}.r-catalog-topics{grid-row:1/3}.r-catalog-masthead{gap:24px}.r-catalog-masthead .r-search{max-width:500px}.r-journal-cover{grid-template-columns:1fr}.r-journal-cover img{height:280px}.r-journal-cover>span{display:flex;align-items:baseline;justify-content:space-between;gap:20px}.r-journal-cover strong{font-size:26px;margin:0}.r-journal-cover small{display:none}.r-journal-rail img{height:180px}.r-family-journal .r-article-layout{gap:35px}.r-family-catalog .r-list .r-card{grid-template-columns:100px 1fr;gap:18px}.r-family-catalog .r-list .r-card-image img{height:110px}}
 @media(max-width:768px){.r-catalog-header{padding:20px 20px 0}.r-catalog-masthead{flex-wrap:wrap;gap:18px;padding-bottom:18px}.r-catalog-masthead .r-search{margin-left:auto;max-width:180px;flex:1;padding:0 8px}.r-header-directory{display:none}.r-catalog-navigation{display:block}.r-browse-label{display:none}.r-catalog-navigation nav{width:100%;gap:16px;justify-content:space-between;padding:8px 0;margin:0}.r-catalog-hero{display:flex;flex-direction:column;padding-top:24px;gap:18px}.r-catalog-lead{grid-template-columns:1fr 1fr;padding:28px;gap:24px}.r-catalog-lead h1{font-size:35px;max-width:none}.r-catalog-art img{height:260px}.r-catalog-picks{display:grid;grid-template-columns:1fr 1fr 1fr;order:2}.r-catalog-picks>a:not(.r-catalog-guides){padding:15px}.r-catalog-picks strong{font-size:13px}.r-catalog-topics{order:3;display:grid;grid-template-columns:1fr 1fr;gap:0 20px;padding:18px}.r-catalog-topics .r-eyebrow{grid-column:1/-1}.r-catalog-topics .r-catalog-all{margin-top:0}.r-family-catalog .r-list{grid-template-columns:1fr;gap:0}.r-family-catalog .r-list .r-card{grid-template-columns:125px 1fr}.r-family-catalog .r-article-layout{display:flex;flex-direction:column;gap:32px}.r-family-catalog .r-side{width:100%}.r-family-catalog .r-journey{padding:25px}.r-journal-header{padding:20px}.r-journal-masthead{grid-template-columns:1fr auto;gap:18px;padding-bottom:15px}.r-edition{display:none}.r-journal-header .r-brand{font-size:27px}.r-journal-header .r-brand-symbol{width:40px;height:40px}.r-journal-masthead .r-search{width:150px;margin:0}.r-journal-header nav{gap:16px;justify-content:space-between;padding-top:8px;font-size:13px}.r-journal-intro{grid-template-columns:1fr;gap:24px;margin-bottom:28px}.r-journal-intro h1{font-size:42px;max-width:none}.r-journal-note{font-size:12px;max-width:55ch}.r-journal-hero{padding:30px 0}.r-journal-covers{grid-template-columns:1fr;gap:22px}.r-journal-cover{padding:24px;gap:20px}.r-journal-cover img{height:300px}.r-journal-cover>span{display:block}.r-journal-cover strong{font-size:28px}.r-journal-rail{grid-template-columns:1fr 1fr}.r-journal-rail img{height:180px}.r-journal-rail .r-journal-directory{font-size:24px}.r-family-journal .r-list{grid-template-columns:1fr 1fr;gap:30px 22px}.r-family-journal .r-list .r-card:first-child{display:block}.r-family-journal .r-list .r-card:first-child h3{font-size:28px}.r-family-journal .r-card h3{font-size:19px}.r-family-journal .r-list .r-card-image img{height:180px}.r-family-journal .r-list .r-card:first-child .r-card-image img{height:280px}.r-family-journal .r-studios{padding:25px}.r-family-journal .r-article-layout{display:block;margin:30px 0 50px}.r-family-journal .r-side{margin-top:40px}.r-journal-article-title{padding:32px 0 25px}.r-journal-article-title h1{font-size:38px}.r-journal-article-title>p:last-child{font-size:16px}}
 @media(max-width:430px){.r-catalog-masthead .r-search{max-width:125px;background:none;border:0;border-bottom:1px solid var(--ink);padding:0}.r-catalog-lead{grid-template-columns:1fr;padding:24px}.r-catalog-lead h1{font-size:34px}.r-catalog-art img{height:230px}.r-catalog-picks{grid-template-columns:1fr 1fr}.r-catalog-guides{grid-column:1/-1}.r-journal-masthead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px}.r-journal-header .r-brand{font-size:23px;gap:8px}.r-journal-header .r-brand-symbol{width:36px;height:36px}.r-journal-masthead .r-search{width:115px}.r-journal-intro h1{font-size:37px}.r-journal-intro .r-hero-copy>p:not(.r-eyebrow){font-size:16px}.r-journal-cover img{height:240px}.r-journal-cover strong{font-size:25px}.r-journal-rail img{height:150px}.r-family-journal .r-card h3{font-size:18px}.r-family-journal .r-list{gap:30px 18px}.r-family-journal .r-list .r-card:first-child h3{font-size:26px}.r-family-catalog .r-list .r-card{grid-template-columns:100px 1fr;gap:18px}.r-family-catalog .r-list .r-card h3{font-size:18px}}
+
+/* Size tracks from the visible content, so short collections fill their row. */
+.r-main .r-cards,
+.r-main .r-hero-picks,
+.r-main .r-studio-links,
+.r-main .r-journal-rail,
+.r-main .r-editorial ol {grid-template-columns:repeat(var(--cols,1),minmax(0,1fr))}
+.r-main .r-cards {--active-cols:var(--cols,1);--card-gap:28px;display:flex;flex-wrap:wrap;align-items:stretch;column-gap:var(--card-gap);row-gap:36px}
+.r-main .r-cards>.r-card {flex:1 1 calc((100% - (var(--active-cols) - 1)*var(--card-gap))/var(--active-cols));min-width:0}
+.r-main .r-studio-links {--studio-cols:var(--cols,1);display:flex;flex-wrap:wrap;gap:15px}
+.r-main .r-studio-links>a {flex:1 1 calc((100% - (var(--studio-cols) - 1)*15px)/var(--studio-cols));min-width:0}
+.r-family-journal .r-main .r-list.r-has-lead {display:grid;grid-template-columns:repeat(var(--active-cols),minmax(0,1fr))}
+.r-main .r-cards:not(.r-list) .r-card {display:flex;flex-direction:column}
+.r-layout-6 .r-main .r-cards:not(.r-list) .r-card {display:grid;grid-template-columns:40% minmax(0,1fr)}
+.r-card-copy {display:flex;flex-direction:column;align-items:flex-start}
+.r-main .r-cards:not(.r-list) .r-card-copy {flex:1}
+.r-card-copy .r-read {margin-top:auto}
+.r-featured[data-count="2"] .r-card-image img {height:260px}
+.r-layout-6 .r-featured[data-count="2"] .r-card-image img {height:180px}
+.r-main .r-cards[data-count="1"]:not(.r-list) .r-card {display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px}
+.r-cards[data-count="1"]:not(.r-list) .r-card-image img {height:280px}
+.r-family-journal .r-list:not(.r-has-lead) .r-card:first-child {grid-column:auto;display:block}
+.r-family-journal .r-list:not(.r-has-lead) .r-card:first-child h3 {font-size:23px}
+.r-family-journal .r-list:not(.r-has-lead) .r-card:first-child .r-card-image img {height:280px}
+@media(max-width:1150px) and (min-width:769px){
+ .r-main .r-catalog-picks {grid-template-columns:repeat(var(--cols,1),minmax(0,1fr))}
+}
+@media(max-width:1100px){
+ .r-main .r-cards {--active-cols:var(--tablet-cols,1)}
+ .r-main .r-studio-links {--studio-cols:var(--tablet-cols,1)}
+ .r-main .r-cards,.r-main .r-hero-picks,.r-main .r-studio-links,
+ .r-main .r-journal-rail,.r-main .r-editorial ol {grid-template-columns:repeat(var(--tablet-cols,1),minmax(0,1fr))}
+}
+@media(max-width:768px){
+ .r-main .r-cards {--active-cols:var(--mobile-cols,1);--card-gap:18px}
+ .r-main .r-studio-links {--studio-cols:var(--mobile-cols,1)}
+ .r-main .r-cards,.r-main .r-hero-picks,.r-main .r-studio-links,
+ .r-main .r-journal-rail,.r-main .r-editorial ol,.r-main .r-catalog-picks {grid-template-columns:repeat(var(--mobile-cols,1),minmax(0,1fr))}
+ .r-main .r-cards {row-gap:28px}
+ .r-catalog-picks[data-count="3"] .r-catalog-guides {grid-column:1/-1}
+ .r-featured[data-count="2"] .r-card-image img,.r-layout-6 .r-featured[data-count="2"] .r-card-image img {height:160px}
+ .r-main .r-cards[data-count="1"]:not(.r-list) .r-card {display:block}
+ .r-cards[data-count="1"]:not(.r-list) .r-card-image img {height:220px}
+ .r-layout-6 .r-main .r-cards:not(.r-list) .r-card {display:flex}
+ .r-family-journal .r-list:not(.r-has-lead) .r-card:first-child h3 {font-size:19px}
+ .r-family-journal .r-list:not(.r-has-lead) .r-card:first-child .r-card-image img {height:180px}
+}
+@media(max-width:430px){
+ .r-catalog-picks[data-count="2"] .r-catalog-guides {grid-column:auto}
+ .r-family-journal .r-list:not(.r-has-lead) .r-card:first-child h3 {font-size:18px}
+}
