@@ -7,21 +7,21 @@
  <meta property="og:title" content="<%= title %>"><meta property="og:description" content="<%= description %>"><meta property="og:type" content="<%= page==='article'?'article':'website' %>"><meta property="og:url" content="<%= canonical %>"><meta property="og:locale" content="<%= profile.language.replace('-','_') %>">
  <meta name="geo.region" content="<%= profile.country %>"><meta name="theme-color" content="<%= theme[0] %>">
  <link rel="icon" type="image/svg+xml" href="/nusantara2/brands/<%= profile.key %>.svg">
- <link rel="stylesheet" href="/nusantara2/site.css?v=20261211-1"><script type="application/ld+json"><%- json(schema) %></script>
+ <link rel="stylesheet" href="/nusantara2/site.css?v=20261211-2"><script type="application/ld+json"><%- json(schema) %></script>
  <% if(!preview && site.umami?.domain===profile.domain){ %><script defer src="<%= site.umami.scriptUrl %>" data-website-id="<%= site.umami.websiteId %>" data-domains="<%= profile.domain %>" data-do-not-track="true"></script><% } %>
 </head>
 <body class="r-layout-<%= profile.layout %> r-<%= profile.country.toLowerCase() %><%= nocturne?' r-nocturne':'' %>" style="--ink:<%= theme[0] %>;--accent:<%= theme[1] %>;--paper:<%= theme[2] %>;--text:<%= theme[3] %>;--on-primary:<%= nocturne?theme[2]:'#ffffff' %>">
 <a class="r-skip" href="#main"><%= ui.all %></a>
 <div class="r-market"><span><%= ui.audience %></span><span><%= 'Bahasa Indonesia · Indonesia' %></span></div>
 <header class="r-header">
- <a class="r-brand" href="/" aria-label="<%= profile.name %>"><span class="r-mark" aria-hidden="true"><%= profile.name.charAt(0) %></span><span><%= profile.name %><small><%= ui.market %></small></span></a>
+ <a class="r-brand" href="/" aria-label="<%= profile.name %>"><img class="r-brand-symbol" src="/nusantara2/brands/<%= profile.key %>.svg" alt="" width="44" height="44"><span><%= profile.name %><small><%= ui.market %></small></span></a>
  <nav aria-label="<%= ui.all %>"><a href="/" <%- pathname==='/'?'aria-current="page"':'' %>><%= ui.home %></a><a href="/games" <%- pathname==='/games'?'aria-current="page"':'' %>><%= ui.games %></a><a href="/guides" <%- pathname==='/guides'?'aria-current="page"':'' %>><%= ui.guides %></a><a href="/about" <%- pathname==='/about'?'aria-current="page"':'' %>><%= ui.about %></a></nav>
- <form class="r-search" action="/search" role="search"><label class="r-sr" for="search"><%= ui.search %></label><input id="search" name="q" value="<%= q %>" placeholder="<%= ui.search %>" maxlength="200"><button type="submit" aria-label="<%= ui.search %>">⌕</button></form>
+ <form class="r-search" action="/search" role="search"><label class="r-sr" for="search"><%= ui.search %></label><input id="search" name="q" value="<%= q %>" placeholder="<%= ui.search %>" maxlength="200"><button type="submit" aria-label="<%= ui.search %>"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></button></form>
 </header>
 <main id="main" class="r-main">
 <% if(page==='home'){ const leading=games.find(e=>e.image)||articles.find(e=>e.image); %>
  <section class="r-hero">
-  <div class="r-hero-copy"><p class="r-eyebrow"><%= ui.audience %></p><h1><%= heading %></h1><p><%= description %></p><a class="r-button" href="/games"><%= ui.featured %> <span aria-hidden="true">↗</span></a><div class="r-tally"><strong><%= entries.length %></strong><span><%= ui.count %> · <%= 'Permainan, fitur, dan panduan' %></span></div></div>
+  <div class="r-hero-copy"><p class="r-eyebrow"><%= ui.audience %></p><h1><%= heading %></h1><p><%= ui.summary %></p><div class="r-hero-actions"><a class="r-button" href="/games"><%= ui.featured %> <span aria-hidden="true">↗</span></a><a class="r-secondary-link" href="/guides"><%= ui.latest %> <span aria-hidden="true">→</span></a></div><div class="r-tally"><strong><%= entries.length %></strong><span><%= ui.count %> · <%= 'Permainan, fitur, dan panduan' %></span></div></div>
   <% if(leading){ %><div class="r-hero-media"><a class="r-hero-image" href="<%= leading.path %>"><img src="<%= leading.image %>" alt="<%= leading.title %>" fetchpriority="high"><span><%= leading.gameName||leading.title %> <b aria-hidden="true">↗</b></span></a><div class="r-hero-picks"><% for(const e of (games.length?games:articles).filter(e=>e.id!==leading.id&&e.image).slice(0,3)){ %><a href="<%= e.path %>"><img src="<%= e.image %>" alt="" loading="eager"><span><%= e.gameName||e.title %></span></a><% } %></div></div><% } %>
  </section>
  <%- include('ads',{items:[...ads('home_hero'),...ads('home_top')],profile}) %>
