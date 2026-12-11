@@ -1,0 +1,310 @@
+{
+  "completedAt": "2026-12-11T05:19:13.764Z",
+  "batch": "09",
+  "baseline": {
+    "tag": "checkpoint/editorial-batch09-20261211",
+    "commit": "bd70dd1999163ce062337e1efad3ac913302714d"
+  },
+  "releaseTag": "release/editorial-games-08-09-20261211",
+  "newUniqueGameArticles": 6,
+  "cumulativeUniquePublished": 42,
+  "articleIds": [
+    "region_art_alonslots_7fa01303fcbeb3",
+    "region_art_amihanbet_9acdc2c381cb78",
+    "region_art_bituinslots_3f25104b6f94b4",
+    "region_art_dalisaybet_6c962d0e121ff2",
+    "region_art_dilagslots_ad9219f4a3917a",
+    "region_art_davaoslots_4b423773c5f77d"
+  ],
+  "articleWords": [
+    {
+      "id": "region_art_alonslots_7fa01303fcbeb3",
+      "domain": "alonslots.com",
+      "path": "/games/dragon-legend",
+      "words": 1020,
+      "minimumSourceWords": 326
+    },
+    {
+      "id": "region_art_amihanbet_9acdc2c381cb78",
+      "domain": "amihanbet.com",
+      "path": "/games/jungle-delight",
+      "words": 945,
+      "minimumSourceWords": 296
+    },
+    {
+      "id": "region_art_bituinslots_3f25104b6f94b4",
+      "domain": "bituinslots.com",
+      "path": "/games/wild-bandito",
+      "words": 884,
+      "minimumSourceWords": 182
+    },
+    {
+      "id": "region_art_dalisaybet_6c962d0e121ff2",
+      "domain": "dalisaybet.com",
+      "path": "/games/piggy-gold",
+      "words": 969,
+      "minimumSourceWords": 240
+    },
+    {
+      "id": "region_art_dilagslots_ad9219f4a3917a",
+      "domain": "dilagslots.com",
+      "path": "/games/ganesha-gold",
+      "words": 832,
+      "minimumSourceWords": 256
+    },
+    {
+      "id": "region_art_davaoslots_4b423773c5f77d",
+      "domain": "davaoslots.com",
+      "path": "/games/mr-treasure-s-fortune",
+      "words": 910,
+      "minimumSourceWords": 316
+    }
+  ],
+  "svgJpgPairs": 52,
+  "sourceImagesPreserved": true,
+  "originalUrlsPreserved": true,
+  "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-09/managed-before.json",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-11T05:04:08.341Z",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:56034e057a5546f8f3beda0007b012fb135f60bb",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:167f2bab6db53e8594ce7b77e84264b3b71ff1dc",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:bd70dd1999163ce062337e1efad3ac913302714d"
+    },
+    "containers": {
+      "pc": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:bd70dd1999163ce062337e1efad3ac913302714d",
+        "id": "sha256:2f92c3c8ba5a111f58eef12c2cc8cd4225b5749ed6dda6fcca9a747146676251",
+        "status": "running"
+      },
+      "admin": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:167f2bab6db53e8594ce7b77e84264b3b71ff1dc",
+        "id": "sha256:af363fe6f90e49e17297ee02badff0049a39735fb7fc812aaeefed6a40c2cbb9",
+        "status": "running"
+      },
+      "api": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:56034e057a5546f8f3beda0007b012fb135f60bb",
+        "id": "sha256:25b5ad87ad7278d61d0942e5c3e0ddc3671d79d6ad22f7aa4824ddd2b3fcbd3f",
+        "status": "running"
+      }
+    }
+  },
+  "production": {
+    "action": "promote",
+    "completedAt": "2026-12-11T05:14:46.216830+00:00",
+    "before": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:56034e057a5546f8f3beda0007b012fb135f60bb",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:167f2bab6db53e8594ce7b77e84264b3b71ff1dc",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:bd70dd1999163ce062337e1efad3ac913302714d"
+    },
+    "after": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:56034e057a5546f8f3beda0007b012fb135f60bb",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:167f2bab6db53e8594ce7b77e84264b3b71ff1dc",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:af2f019ba9220670eae0dc18ba5cb1c245763d3b"
+    },
+    "digests": {
+      "pc": [
+        "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:1ccab42e28d2849edb8238a0a323f9deb3f4e8d28d17b5326b7bc29b6cc3af53"
+      ]
+    },
+    "checkpoint": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-09/release-20261211T051402Z",
+    "databaseRollback": false,
+    "databaseSchemaMutation": false
+  },
+  "ci": {
+    "number": 7,
+    "result": "SUCCESS",
+    "revision": "af2f019ba9220670eae0dc18ba5cb1c245763d3b"
+  },
+  "candidateChecks": {
+    "sites": 60,
+    "pages": 1598,
+    "existingSites": 55,
+    "uniqueAnalyticsIds": 60
+  },
+  "nativeVerification": {
+    "event": "verified",
+    "articles": 6,
+    "totals": {
+      "sites": 115,
+      "articles": 16417,
+      "published": 16417,
+      "analytics_sites": 115
+    },
+    "sourceImagesUnchanged": true,
+    "urlsPreserved": true
+  },
+  "publicValidation": {
+    "checkedAt": "2026-12-11T05:18:10.019Z",
+    "passed": true,
+    "scenes": 12,
+    "results": [
+      {
+        "domain": "alonslots.com",
+        "path": "/games/dragon-legend",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Dragon Legend: Koi Pairs, Doubled Free-Spin Wins and the Bonus Trigger",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "alonslots.com",
+        "path": "/games/dragon-legend",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Dragon Legend: Koi Pairs, Doubled Free-Spin Wins and the Bonus Trigger",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "amihanbet.com",
+        "path": "/games/jungle-delight",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Jungle Delight: Reading Scatter Conditions and the Wooden Frame Feature",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "amihanbet.com",
+        "path": "/games/jungle-delight",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Jungle Delight: Reading Scatter Conditions and the Wooden Frame Feature",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bituinslots.com",
+        "path": "/games/wild-bandito",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Wild Bandito: Gold Framed Symbols, Reel 3 and the Increasing Multiplier",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bituinslots.com",
+        "path": "/games/wild-bandito",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Wild Bandito: Gold Framed Symbols, Reel 3 and the Increasing Multiplier",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dalisaybet.com",
+        "path": "/games/piggy-gold",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Piggy Gold: The Single Row and the Conditional Multiplier Wild",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dalisaybet.com",
+        "path": "/games/piggy-gold",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Piggy Gold: The Single Row and the Conditional Multiplier Wild",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/ganesha-gold",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Ganesha Gold: Wild Collection Resets and the Multiplier Increase",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/ganesha-gold",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Ganesha Gold: Wild Collection Resets and the Multiplier Increase",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "davaoslots.com",
+        "path": "/games/mr-treasure-s-fortune",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Mr. Treasure’s Fortune: Symbol Multipliers and Accumulation During Free Spins",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "davaoslots.com",
+        "path": "/games/mr-treasure-s-fortune",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Mr. Treasure’s Fortune: Symbol Multipliers and Accumulation During Free Spins",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "previewScenes": 12,
+  "sourceReview": "Current official catalogue rechecked; Jungle Delight layout and Mystery Box/sticky features added, and the full current Mr. Treasure’s Fortune name corrected. Only exact previous task-owned staged fields could be amended.",
+  "recovery": {
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:af2f019ba9220670eae0dc18ba5cb1c245763d3b",
+    "databaseRollbackAuthorized": false,
+    "originalMediaRollback": false,
+    "appCodeOrStyleChanged": false,
+    "reportingCommitRevert": "git revert --no-edit release/editorial-games-08-09-20261211",
+    "scope": "The revert command applies only to the final reporting/release-record commit. It does not restore articles or remove required media. For runtime recovery, reuse the verified image containing both batches. Preserve Native articles, messages, databases, images and capture records; do not deploy a pre-asset image after articles reference these JPGs. Check for later unrelated releases before any recovery."
+  }
+}

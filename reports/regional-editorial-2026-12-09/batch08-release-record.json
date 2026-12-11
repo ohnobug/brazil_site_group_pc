@@ -1,0 +1,310 @@
+{
+  "completedAt": "2026-12-11T05:19:13.742Z",
+  "batch": "08",
+  "baseline": {
+    "tag": "checkpoint/editorial-batch08-20261211",
+    "commit": "3c957ee54738b8f5575aac5e3850c91dc46aae4c"
+  },
+  "releaseTag": "release/editorial-games-08-09-20261211",
+  "newUniqueGameArticles": 6,
+  "cumulativeUniquePublished": 36,
+  "articleIds": [
+    "region_art_dilagslots_394febeb796bb1",
+    "region_art_gintoslots_a0fef19b55ed08",
+    "region_art_habagatbet_48db2b4638d795",
+    "region_art_luzonslots_c8b988954426af",
+    "region_art_mahikaslots_7e12f2d2b2eb58",
+    "region_art_silahisbet_60ce423647b3b0"
+  ],
+  "articleWords": [
+    {
+      "id": "region_art_dilagslots_394febeb796bb1",
+      "domain": "dilagslots.com",
+      "path": "/games/fruit-party",
+      "words": 889,
+      "minimumSourceWords": 242
+    },
+    {
+      "id": "region_art_gintoslots_a0fef19b55ed08",
+      "domain": "gintoslots.com",
+      "path": "/games/big-bass-bonanza",
+      "words": 1007,
+      "minimumSourceWords": 251
+    },
+    {
+      "id": "region_art_habagatbet_48db2b4638d795",
+      "domain": "habagatbet.com",
+      "path": "/games/sweet-bonanza",
+      "words": 888,
+      "minimumSourceWords": 194
+    },
+    {
+      "id": "region_art_luzonslots_c8b988954426af",
+      "domain": "luzonslots.com",
+      "path": "/games/mahjong-ways-2",
+      "words": 885,
+      "minimumSourceWords": 289
+    },
+    {
+      "id": "region_art_mahikaslots_7e12f2d2b2eb58",
+      "domain": "mahikaslots.com",
+      "path": "/games/dragon-hatch",
+      "words": 908,
+      "minimumSourceWords": 244
+    },
+    {
+      "id": "region_art_silahisbet_60ce423647b3b0",
+      "domain": "silahisbet.com",
+      "path": "/games/fortune-tiger",
+      "words": 786,
+      "minimumSourceWords": 271
+    }
+  ],
+  "svgJpgPairs": 56,
+  "sourceImagesPreserved": true,
+  "originalUrlsPreserved": true,
+  "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-08/managed-before.json",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-11T04:48:34.250Z",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:56034e057a5546f8f3beda0007b012fb135f60bb",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:167f2bab6db53e8594ce7b77e84264b3b71ff1dc",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:cc01e86a713f97ad7c78e348cf3ce9aefc5a5f67"
+    },
+    "containers": {
+      "pc": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:cc01e86a713f97ad7c78e348cf3ce9aefc5a5f67",
+        "id": "sha256:62fedf944afc89118a3f6e652c2d35af8d04d13ec0e1f7725d150707ee12fd5c",
+        "status": "running"
+      },
+      "admin": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:167f2bab6db53e8594ce7b77e84264b3b71ff1dc",
+        "id": "sha256:af363fe6f90e49e17297ee02badff0049a39735fb7fc812aaeefed6a40c2cbb9",
+        "status": "running"
+      },
+      "api": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:56034e057a5546f8f3beda0007b012fb135f60bb",
+        "id": "sha256:25b5ad87ad7278d61d0942e5c3e0ddc3671d79d6ad22f7aa4824ddd2b3fcbd3f",
+        "status": "running"
+      }
+    }
+  },
+  "production": {
+    "action": "promote",
+    "completedAt": "2026-12-11T05:03:08.689543+00:00",
+    "before": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:56034e057a5546f8f3beda0007b012fb135f60bb",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:167f2bab6db53e8594ce7b77e84264b3b71ff1dc",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:cc01e86a713f97ad7c78e348cf3ce9aefc5a5f67"
+    },
+    "after": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:56034e057a5546f8f3beda0007b012fb135f60bb",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:167f2bab6db53e8594ce7b77e84264b3b71ff1dc",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:bd70dd1999163ce062337e1efad3ac913302714d"
+    },
+    "digests": {
+      "pc": [
+        "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:2f92c3c8ba5a111f58eef12c2cc8cd4225b5749ed6dda6fcca9a747146676251"
+      ]
+    },
+    "checkpoint": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-08/release-20261211T050220Z",
+    "databaseRollback": false,
+    "databaseSchemaMutation": false
+  },
+  "ci": {
+    "number": 6,
+    "result": "SUCCESS",
+    "revision": "bd70dd1999163ce062337e1efad3ac913302714d"
+  },
+  "candidateChecks": {
+    "sites": 60,
+    "pages": 1598,
+    "existingSites": 55,
+    "uniqueAnalyticsIds": 60
+  },
+  "nativeVerification": {
+    "event": "verified",
+    "articles": 6,
+    "totals": {
+      "sites": 115,
+      "articles": 16409,
+      "published": 16409,
+      "analytics_sites": 115
+    },
+    "sourceImagesUnchanged": true,
+    "urlsPreserved": true
+  },
+  "publicValidation": {
+    "checkedAt": "2026-12-11T05:06:27.545Z",
+    "passed": true,
+    "scenes": 12,
+    "results": [
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/fruit-party",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Fruit Party by Pragmatic Play: What Cluster Pays, Multipliers and Free Spins Actually Mean",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/fruit-party",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Fruit Party by Pragmatic Play: What Cluster Pays, Multipliers and Free Spins Actually Mean",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/big-bass-bonanza",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Big Bass Bonanza: Grid, Fish Values and Fisherman Collection Explained",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/big-bass-bonanza",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Big Bass Bonanza: Grid, Fish Values and Fisherman Collection Explained",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "habagatbet.com",
+        "path": "/games/sweet-bonanza",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Sweet Bonanza: Counting Matches, Following Tumbles and Reading Feature Multipliers",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "habagatbet.com",
+        "path": "/games/sweet-bonanza",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Sweet Bonanza: Counting Matches, Following Tumbles and Reading Feature Multipliers",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "luzonslots.com",
+        "path": "/games/mahjong-ways-2",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Mahjong Ways 2: Reading the Expanded Reels, Golden Symbols and Wild Transformation",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "luzonslots.com",
+        "path": "/games/mahjong-ways-2",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Mahjong Ways 2: Reading the Expanded Reels, Golden Symbols and Wild Transformation",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mahikaslots.com",
+        "path": "/games/dragon-hatch",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Dragon Hatch: Connecting the 5×5 Grid, Cascades and Four Dragon Features",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mahikaslots.com",
+        "path": "/games/dragon-hatch",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Dragon Hatch: Connecting the 5×5 Grid, Cascades and Four Dragon Features",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "silahisbet.com",
+        "path": "/games/fortune-tiger",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Fortune Tiger: The All-Symbol Win Condition Behind the 10× Multiplier",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "silahisbet.com",
+        "path": "/games/fortune-tiger",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Fortune Tiger: The All-Symbol Win Condition Behind the 10× Multiplier",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "previewScenes": 12,
+  "sourceReview": "All six complete bodies and original image pixels reviewed; Fruit Party 2 illustration retained as archive context and an original-edition cover added.",
+  "recovery": {
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:af2f019ba9220670eae0dc18ba5cb1c245763d3b",
+    "databaseRollbackAuthorized": false,
+    "originalMediaRollback": false,
+    "appCodeOrStyleChanged": false,
+    "reportingCommitRevert": "git revert --no-edit release/editorial-games-08-09-20261211",
+    "scope": "The revert command applies only to the final reporting/release-record commit. It does not restore articles or remove required media. For runtime recovery, reuse the verified image containing both batches. Preserve Native articles, messages, databases, images and capture records; do not deploy a pre-asset image after articles reference these JPGs. Check for later unrelated releases before any recovery."
+  }
+}
