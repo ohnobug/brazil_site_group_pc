@@ -1,0 +1,553 @@
+{
+  "completedAt": "2026-12-11T07:01:50.541Z",
+  "batch": "10",
+  "baseline": {
+    "tag": "checkpoint/editorial-batch10-20261211",
+    "commit": "8afc2b05262556f236ee83b95f7be0ee89133ef4"
+  },
+  "releaseTag": "release/editorial-game-batch10-20261211",
+  "newUniqueGameArticles": 12,
+  "cumulativeUniquePublished": 54,
+  "languages": {
+    "bn-BD": 6,
+    "en-PH": 6
+  },
+  "articles": [
+    {
+      "id": "region_art_bongoslots_48db2b4638d795",
+      "domain": "bongoslots.com",
+      "path": "/games/sweet-bonanza",
+      "language": "bn-BD",
+      "words": 808,
+      "minimumSourceWords": 194
+    },
+    {
+      "id": "region_art_chomokslots_13d8ea9059929a",
+      "domain": "chomokslots.com",
+      "path": "/games/mahjong-ways-2",
+      "language": "bn-BD",
+      "words": 776,
+      "minimumSourceWords": 253
+    },
+    {
+      "id": "region_art_fagunslots_b100725402221c",
+      "domain": "fagunslots.com",
+      "path": "/games/the-dog-house",
+      "language": "bn-BD",
+      "words": 861,
+      "minimumSourceWords": 253
+    },
+    {
+      "id": "region_art_jhinukbet_7e12f2d2b2eb58",
+      "domain": "jhinukbet.com",
+      "path": "/games/dragon-hatch",
+      "language": "bn-BD",
+      "words": 791,
+      "minimumSourceWords": 244
+    },
+    {
+      "id": "region_art_polashbet_394febeb796bb1",
+      "domain": "polashbet.com",
+      "path": "/games/fruit-party",
+      "language": "bn-BD",
+      "words": 909,
+      "minimumSourceWords": 241
+    },
+    {
+      "id": "region_art_meghslots_a0fef19b55ed08",
+      "domain": "meghslots.com",
+      "path": "/games/big-bass-bonanza",
+      "language": "bn-BD",
+      "words": 823,
+      "minimumSourceWords": 251
+    },
+    {
+      "id": "region_art_bituinslots_297efb96d349ce",
+      "domain": "bituinslots.com",
+      "path": "/games/ganesha-gold",
+      "language": "en-PH",
+      "words": 786,
+      "minimumSourceWords": 193
+    },
+    {
+      "id": "region_art_habagatbet_13d8ea9059929a",
+      "domain": "habagatbet.com",
+      "path": "/games/mahjong-ways-2",
+      "language": "en-PH",
+      "words": 829,
+      "minimumSourceWords": 253
+    },
+    {
+      "id": "region_art_himigbet_9acdc2c381cb78",
+      "domain": "himigbet.com",
+      "path": "/games/jungle-delight",
+      "language": "en-PH",
+      "words": 1151,
+      "minimumSourceWords": 247
+    },
+    {
+      "id": "region_art_mutyaslots_6c962d0e121ff2",
+      "domain": "mutyaslots.com",
+      "path": "/games/piggy-gold",
+      "language": "en-PH",
+      "words": 841,
+      "minimumSourceWords": 241
+    },
+    {
+      "id": "region_art_mindanaoslots_7fa01303fcbeb3",
+      "domain": "mindanaoslots.com",
+      "path": "/games/dragon-legend",
+      "language": "en-PH",
+      "words": 977,
+      "minimumSourceWords": 79
+    },
+    {
+      "id": "region_art_silahisbet_394febeb796bb1",
+      "domain": "silahisbet.com",
+      "path": "/games/fruit-party",
+      "language": "en-PH",
+      "words": 1083,
+      "minimumSourceWords": 242
+    }
+  ],
+  "svgJpgPairs": 100,
+  "sourceImagesPreserved": true,
+  "originalUrlsPreserved": true,
+  "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-10/managed-before.json",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-11T06:30:55.479Z",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:56034e057a5546f8f3beda0007b012fb135f60bb",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:167f2bab6db53e8594ce7b77e84264b3b71ff1dc",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:af2f019ba9220670eae0dc18ba5cb1c245763d3b"
+    },
+    "containers": {
+      "pc": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:af2f019ba9220670eae0dc18ba5cb1c245763d3b",
+        "id": "sha256:1ccab42e28d2849edb8238a0a323f9deb3f4e8d28d17b5326b7bc29b6cc3af53",
+        "status": "running"
+      },
+      "admin": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:167f2bab6db53e8594ce7b77e84264b3b71ff1dc",
+        "id": "sha256:af363fe6f90e49e17297ee02badff0049a39735fb7fc812aaeefed6a40c2cbb9",
+        "status": "running"
+      },
+      "api": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:56034e057a5546f8f3beda0007b012fb135f60bb",
+        "id": "sha256:25b5ad87ad7278d61d0942e5c3e0ddc3671d79d6ad22f7aa4824ddd2b3fcbd3f",
+        "status": "running"
+      }
+    }
+  },
+  "production": {
+    "action": "promote",
+    "completedAt": "2026-12-11T06:52:31.279340+00:00",
+    "before": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:56034e057a5546f8f3beda0007b012fb135f60bb",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:167f2bab6db53e8594ce7b77e84264b3b71ff1dc",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:af2f019ba9220670eae0dc18ba5cb1c245763d3b"
+    },
+    "after": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:56034e057a5546f8f3beda0007b012fb135f60bb",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:167f2bab6db53e8594ce7b77e84264b3b71ff1dc",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:ba0d1d46c0fe9285f2d5ca5bd664d9287e8bc431"
+    },
+    "digests": {
+      "pc": [
+        "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:26136f4c774728818d53d390328667fdda4b788477158e72dc2dde2e7e7425f7"
+      ]
+    },
+    "checkpoint": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-10/release-20261211T065151Z",
+    "databaseRollback": false,
+    "databaseSchemaMutation": false
+  },
+  "ci": {
+    "number": 8,
+    "result": "SUCCESS",
+    "revision": "ba0d1d46c0fe9285f2d5ca5bd664d9287e8bc431"
+  },
+  "candidateChecks": {
+    "sites": 60,
+    "pages": 1598,
+    "existingSites": 55,
+    "uniqueAnalyticsIds": 60
+  },
+  "nativeVerification": {
+    "event": "verified",
+    "articles": 12,
+    "totals": {
+      "sites": 115,
+      "articles": 16462,
+      "published": 16462,
+      "analytics_sites": 115
+    },
+    "sourceImagesUnchanged": true,
+    "urlsPreserved": true
+  },
+  "publicValidation": {
+    "checkedAt": "2026-12-11T07:00:21.993Z",
+    "passed": true,
+    "scenes": 24,
+    "results": [
+      {
+        "domain": "bongoslots.com",
+        "path": "/games/sweet-bonanza",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "Sweet Bonanza: বেস-গেম ও ফ্রি স্পিন বর্ণনার পার্থক্য বোঝার গাইড",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bongoslots.com",
+        "path": "/games/sweet-bonanza",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "Sweet Bonanza: বেস-গেম ও ফ্রি স্পিন বর্ণনার পার্থক্য বোঝার গাইড",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "chomokslots.com",
+        "path": "/games/mahjong-ways-2",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "Mahjong Ways 2: সাধারণ প্রতীক, Wild ও সোনালি মাহজং — কোন প্রতীক কীভাবে কাজ করে, PG Soft গেমের কার্য-বিশ্লেষণ",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "chomokslots.com",
+        "path": "/games/mahjong-ways-2",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "Mahjong Ways 2: সাধারণ প্রতীক, Wild ও সোনালি মাহজং — কোন প্রতীক কীভাবে কাজ করে, PG Soft গেমের কার্য-বিশ্লেষণ",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "fagunslots.com",
+        "path": "/games/the-dog-house",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "the Dog House: Wild প্রতীকের গুণক নিয়ে একটি সম্ভাব্য ভুল পাঠ ও তার সঠিক ব্যাখ্যা",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "fagunslots.com",
+        "path": "/games/the-dog-house",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "the Dog House: Wild প্রতীকের গুণক নিয়ে একটি সম্ভাব্য ভুল পাঠ ও তার সঠিক ব্যাখ্যা",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "jhinukbet.com",
+        "path": "/games/dragon-hatch",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "Dragon Hatch: PG Soft-এর ৫×৫ বিন্যাস, ক্যাসকেড ও ড্রাগন বৈশিষ্ট্যের ইন্টারফেস-সূত্র সংযোগ",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "jhinukbet.com",
+        "path": "/games/dragon-hatch",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "Dragon Hatch: PG Soft-এর ৫×৫ বিন্যাস, ক্যাসকেড ও ড্রাগন বৈশিষ্ট্যের ইন্টারফেস-সূত্র সংযোগ",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "polashbet.com",
+        "path": "/games/fruit-party",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "Fruit Party: ক্লাস্টার, গুণক ও স্ক্যাটার-শর্ত আলাদা করে পড়া",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "polashbet.com",
+        "path": "/games/fruit-party",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "Fruit Party: ক্লাস্টার, গুণক ও স্ক্যাটার-শর্ত আলাদা করে পড়া",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "meghslots.com",
+        "path": "/games/big-bass-bonanza",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "Big Bass Bonanza: বেস গেম ও বোনাস বৈশিষ্ট্যের বিবরণ তুলনা — ফলাফল নয়, নিয়ম বোঝার পদ্ধতি",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "meghslots.com",
+        "path": "/games/big-bass-bonanza",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "Big Bass Bonanza: বেস গেম ও বোনাস বৈশিষ্ট্যের বিবরণ তুলনা — ফলাফল নয়, নিয়ম বোঝার পদ্ধতি",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bituinslots.com",
+        "path": "/games/ganesha-gold",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Ganesha Gold by PG Soft: Verifiable Questions About Its Free Spins and Multipliers",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bituinslots.com",
+        "path": "/games/ganesha-gold",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Ganesha Gold by PG Soft: Verifiable Questions About Its Free Spins and Multipliers",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "habagatbet.com",
+        "path": "/games/mahjong-ways-2",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Mahjong Ways 2 by PG Soft: Spotting the Right Edition Before You Read Its Rules",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "habagatbet.com",
+        "path": "/games/mahjong-ways-2",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Mahjong Ways 2 by PG Soft: Spotting the Right Edition Before You Read Its Rules",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "himigbet.com",
+        "path": "/games/jungle-delight",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Jungle Delight: Layout, Sticky Symbols and the Wooden Frame Description",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "himigbet.com",
+        "path": "/games/jungle-delight",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Jungle Delight: Layout, Sticky Symbols and the Wooden Frame Description",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mutyaslots.com",
+        "path": "/games/piggy-gold",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Piggy Gold by PG Soft: A Documented-Rules Checklist for Informed Reading",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mutyaslots.com",
+        "path": "/games/piggy-gold",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Piggy Gold by PG Soft: A Documented-Rules Checklist for Informed Reading",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mindanaoslots.com",
+        "path": "/games/dragon-legend",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Dragon Legend by PG Soft: A Verified-Rules Checklist Before You Read",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mindanaoslots.com",
+        "path": "/games/dragon-legend",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Dragon Legend by PG Soft: A Verified-Rules Checklist Before You Read",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "silahisbet.com",
+        "path": "/games/fruit-party",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Fruit Party or Fruit Party 2? How to Identify the Right Edition Before Reading Feature Rules",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "silahisbet.com",
+        "path": "/games/fruit-party",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Fruit Party or Fruit Party 2? How to Identify the Right Edition Before Reading Feature Rules",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "previewScenes": 24,
+  "imageAuditCorrection": {
+    "reviewer": "Codex",
+    "checkedAt": "2026-12-11T06:50:38.409Z",
+    "sourceImage": "/regions/source/silahisbet/e24949fddacfe6a6da4f.png",
+    "sourceSha256": "e24949fddacfe6a6da4ffda6e76f476bc8c0f6467f4bf639eff9ea86803ea6bb",
+    "method": "Inspected original pixels, not file name or surrounding article text",
+    "originalMachineAuditPreserved": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/image-audit-history/e24949fddacfe6a6da4ffda6e76f476bc8c0f6467f4bf639eff9ea86803ea6bb/before-supervisor-20261211.json",
+    "auditId": "e24949fddacfe6a6da4ffda6e76f476bc8c0f6467f4bf639eff9ea86803ea6bb",
+    "previousVisibleTitles": [
+      "Fruit Party 2"
+    ],
+    "correctedVisibleTitles": [
+      "FRUIT PARTY"
+    ],
+    "sourcePixelsChanged": false
+  },
+  "modelSnapshot": {
+    "updatedAt": "2026-12-11T07:00:44.725Z",
+    "scope": 1598,
+    "model": "Qwen4-35B-A3B",
+    "modelEndpoint": "http://192.168.204.206:30000",
+    "reviewWorkerRunning": true,
+    "reviewConcurrency": 6,
+    "reviewLastLogAt": "2026-12-11T07:00:44.274Z",
+    "resumeMachineReviewed": 127,
+    "resumeHeld": 310,
+    "resumeErrors": 2,
+    "rawDrafts": 1598,
+    "longFormRawDrafts": 1594,
+    "longFormStructurallyChecked": 870,
+    "longFormMachineReviewed": 1168,
+    "pendingAdditionalNumericChecks": 4,
+    "imageGroupsAudited": 1261,
+    "imageGroupsTotal": 1261,
+    "localSvgJpgPairs": 328,
+    "publishedExpandedBatchArticles": 50,
+    "publishedGameLongFormArticles": 38,
+    "totalPublished": 54
+  },
+  "recovery": {
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:ba0d1d46c0fe9285f2d5ca5bd664d9287e8bc431",
+    "databaseRollbackAuthorized": false,
+    "appCodeOrStyleChanged": false,
+    "reportingCommitRevert": "git revert --no-edit release/editorial-game-batch10-20261211",
+    "scope": "The tag identifies the final reporting/release-record commit. Reverting it does not restore Native articles or remove required images. Runtime recovery must retain all referenced editorial assets and check for later unrelated releases. Preserve articles, messages, database, original/derived media and capture records. Never restore the Native backup without an explicit request for data rollback."
+  }
+}
