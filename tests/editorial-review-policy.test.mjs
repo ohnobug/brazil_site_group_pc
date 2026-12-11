@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url);
-const {reviewModeFromArgs,applyReviewMode,reviewIssues,validateEvidenceLedger}=require('../scripts/editorial-review-policy.cjs');
+const {reviewModeFromArgs,applyReviewMode,reviewIssues,validateEvidenceLedger,minimumCoverageWords}=require('../scripts/editorial-review-policy.cjs');
 test('review mode is explicit and unknown modes fail closed',()=>{
  assert.equal(reviewModeFromArgs([]),'grounded');
  assert.equal(reviewModeFromArgs(['--review-mode=description']),'description');
@@ -27,4 +27,11 @@ test('only description review permits an empty evidence ledger',()=>{
  assert.throws(()=>validateEvidenceLedger({claims:[]},{reviewMode:'grounded'}),/No reviewable claim evidence/);
  assert.throws(()=>validateEvidenceLedger({claims:[]},{}),/No reviewable claim evidence/);
  assert.doesNotThrow(()=>validateEvidenceLedger({claims:[{sentence:'Existing evidence'}]},{}));
+});
+test('description coverage follows the actual source while legacy review keeps its existing floor',()=>{
+ assert.equal(minimumCoverageWords(186,850,'description'),186);
+ assert.equal(minimumCoverageWords(186,850,'grounded'),680);
+ assert.equal(minimumCoverageWords(1200,850,'description'),1200);
+ assert.equal(minimumCoverageWords(1200,850,'grounded'),1200);
+ assert.throws(()=>minimumCoverageWords(NaN,850,'description'),/Invalid source/);
 });

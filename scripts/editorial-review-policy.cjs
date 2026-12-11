@@ -23,4 +23,9 @@ function reviewIssues(input,draft,payload,mode='grounded'){
 function validateEvidenceLedger(data,payload){
  if(payload.reviewMode!=='description'&&!data.claims.length)throw Error('No reviewable claim evidence');
 }
-module.exports={reviewModeFromArgs,applyReviewMode,reviewIssues,descriptionCritic,validateEvidenceLedger};
+function minimumCoverageWords(sourceWords,base,mode='grounded'){
+ if(!['grounded','description'].includes(mode))throw Error('Unknown editorial review mode');
+ if(!Number.isFinite(sourceWords)||sourceWords<0)throw Error('Invalid source word count');
+ return mode==='description'?sourceWords:Math.max(sourceWords,Math.floor(base*.8));
+}
+module.exports={reviewModeFromArgs,applyReviewMode,reviewIssues,descriptionCritic,validateEvidenceLedger,minimumCoverageWords};

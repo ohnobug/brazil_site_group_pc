@@ -7,7 +7,7 @@ const {reviewModeFromArgs,applyReviewMode,reviewIssues,descriptionCritic}=requir
 const {targetIds,recheckExisting,refreshSources}=parseReviewSelection(process.argv.slice(2),read);
 const reviewMode=reviewModeFromArgs(process.argv.slice(2));
 if(reviewMode==='description'&&refreshSources)throw Error('Description review does not require a source refresh');
-const concurrency=Number(process.env.LOCAL_REVIEW_CONCURRENCY||2),reviewPromptVersion=6;
+const concurrency=Number(process.env.LOCAL_REVIEW_CONCURRENCY||2),reviewPromptVersion=7;
 const limit=Number(process.argv.find(a=>/^\d+$/.test(a))||1598),watch=process.argv.includes('--watch');
 const lock=root+'/review.lock',attempted=new Set();let completed=0,held=0,claimed=0;
 if(fs.existsSync(lock))throw Error('A reviewer may already be running');
@@ -42,13 +42,13 @@ async function nextJob(){
  }
 }
 async function review(job){
- const {file,raw}=job,id=file.slice(0,-5),input=read(root+'/inputs/'+file),task=applyReviewMode(makeTask(input),input,reviewMode);
+ const {file,raw}=job,id=file.slice(0,-5),input=read(root+'/inputs/'+file),task=applyReviewMode(makeTask(input,{reviewMode}),input,reviewMode);
  if(raw.sourceSha256!==input.bodySha256)throw Error('Draft and input source hashes differ');
  let draft=raw.data,checks=null,verdict=null;
  // A held draft already has costly repairs. Reuse the latest structurally valid
  // repair for this source instead of starting again from the rejected raw text.
  if(process.argv.includes('--retry-held')&&fs.existsSync(root+'/held-drafts/'+file)){
-  const candidates=[...new Set([reviewPromptVersion,5,4])].flatMap(version=>[1,0].map(round=>root+'/repairs/'+id+'-v'+policyVersion+'-p'+version+'-'+round+'.json')).concat([1,0].map(round=>root+'/repairs/'+id+'-v'+policyVersion+'-'+round+'.json'));
+  const candidates=[...new Set([reviewPromptVersion,6,5,4])].flatMap(version=>[1,0].map(round=>root+'/repairs/'+id+'-v'+policyVersion+'-p'+version+'-'+round+'.json')).concat([1,0].map(round=>root+'/repairs/'+id+'-v'+policyVersion+'-'+round+'.json'));
   for(const candidate of candidates){if(!fs.existsSync(candidate))continue;const prior=read(candidate).data;try{validate(input,prior,task.payload);draft=prior;break;}catch{}}
  }
  if(refreshSources&&task.payload.approvedFacts.length){

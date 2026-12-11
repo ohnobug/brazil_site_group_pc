@@ -1,6 +1,6 @@
 const fs=require('fs'),crypto=require('crypto'),{load}=require('E:/brazil_site_group/competitor-mirrors/tools/node_modules/cheerio'),{root,read,save,complete}=require('./local-editorial-client.cjs');
 const cards=require('./ph-bd-verified-games.json');
-const {validateEvidenceLedger}=require('./editorial-review-policy.cjs');
+const {validateEvidenceLedger,minimumCoverageWords}=require('./editorial-review-policy.cjs');
 cards['fruit-party']={provider:'Pragmatic Play',url:'https://www.pragmaticplay.com/en/games/fruit-party-slot/',en:['The original Fruit Party uses a 7×7 cluster-pays grid; it does not use conventional fixed paylines.','Winning symbols can carry random multipliers. Base-game multiplier symbols use 2x; the free-spins feature can use 2x or 4x.','Multiplier symbols can combine up to 256x. Three or more scatters trigger 10 free spins. These are feature rules, not guaranteed outcomes.']};
 cards['fruit-party'].en.push('The official page describes a higher chance of multipliers on winning symbols in free spins, without giving an exact probability. During that feature, another 3–7 Scatters can retrigger it with 10–14 free spins; the supplied range does not establish a separate award table for every Scatter count.');
 cards['fortune-tiger']={provider:'PG Soft',url:'https://www.pgsoft.com/uploads/Games/Pdf/Fortune_Tiger_Gameinformation_EN.pdf',en:['Fortune Tiger uses a 3×3 symbol layout with five paylines.','The Fortune Respin feature can apply a 10x multiplier to wins. Consult the exact qualifying conditions rather than assuming every spin triggers the feature.','The game information document describes multiple RTP configurations. No single RTP or profit figure can be assigned to every instance without verifying that instance.']};
@@ -21,10 +21,10 @@ let selected=queue.filter(j=>!supervisingApprovals.has(j.id)&&(!fs.existsSync(ro
 if(pilot){const used=new Set(),counts={'en-PH':0,'bn-BD':0};selected=selected.filter(j=>{if(j.kind!=='game'||!cards[j.path.split('/').pop()]||used.has(j.domain)||counts[j.language]>=6)return false;used.add(j.domain);counts[j.language]++;return true;}).slice(0,12);}else selected=selected.slice(0,limit);
 if(require.main===module)save(lock,{pid:process.pid,startedAt:new Date().toISOString(),jobs:selected.length});let cursor=0,completed=0,errors=0;
 const inventory=read(root+'/image-inventory.json').images,imageMap=new Map(inventory.flatMap(i=>i.aliases.map(src=>[src,i])));
-function makeTask(input){
+function makeTask(input,options={}){
  const base=input.kind==='policy'?450:input.kind==='game'?850:input.kind==='home'?1100:950;
  input.targetWords=Math.max(input.targetWords,base,Math.ceil(input.minWords*1.18));
- input.minWords=Math.max(input.minWords,Math.floor(base*.8));
+ input.minWords=minimumCoverageWords(input.minWords,base,options.reviewMode||'grounded');
  const slug=input.path.split('/').pop(),card=cards[slug],visual=[];
  for(const image of input.images){const inv=imageMap.get(image.src),file=inv&&root+'/image-audit/'+inv.id+'.json';if(file&&fs.existsSync(file)){const audit=read(file);visual.push({index:image.index,visibleGameTitles:audit.output.visibleGameTitles,uncertain:audit.output.uncertain,observation:audit.output.observation});}}
  const approvedFacts=(card?.en||[]).map((text,i)=>({id:'official-'+(i+1),text,url:card.url}));

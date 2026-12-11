@@ -1,0 +1,21 @@
+{
+  "createdAt": "2026-12-11T10:27:29.547Z",
+  "reviewMode": "description",
+  "reviewPromptVersion": 7,
+  "baselineTag": "checkpoint/editorial-source-coverage-20261211",
+  "change": "Description review compares minimum coverage against the captured source word count, rather than an artificial 680/760-word rejection floor. Existing substantial drafting targets remain; useful explanation, coherent translation, source fidelity and no filler are still required.",
+  "example": {
+    "actualSourceWords": 186,
+    "oldArtificialMinimum": 680,
+    "newDescriptionMinimum": 186,
+    "draftingTarget": 850
+  },
+  "scope": "Unfinished drafts only; no existing article, media or database edits in this tooling change.",
+  "validation": {
+    "targetedTestsPassed": 13
+  },
+  "recovery": {
+    "toolingRevert": "git revert --no-edit release/editorial-source-coverage-20261211",
+    "scope": "Stop the dependent reviewer before tooling rollback. Preserve articles, database, messages, originals, derivatives, source captures and review history; no data rollback."
+  }
+}
