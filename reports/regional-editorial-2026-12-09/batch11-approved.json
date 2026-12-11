@@ -1,0 +1,76 @@
+{
+  "reviewedAt": "2026-12-11T10:17:36.392Z",
+  "reviewer": "Codex",
+  "automatedModelApproval": false,
+  "approvedDirectory": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/11/approved",
+  "records": [
+    {
+      "id": "region_art_dilagslots_2c51271e0b5f45",
+      "domain": "dilagslots.com",
+      "path": "/games/sugar-rush",
+      "language": "en-PH",
+      "bodySha256": "2c33d6ce4c93881b79438f1da594fc4d7839490b988b4205d0d4890da06644e4",
+      "words": 970,
+      "minimumSourceWords": 186
+    },
+    {
+      "id": "region_art_gintoslots_42009b86bd0082",
+      "domain": "gintoslots.com",
+      "path": "/games/lucky-neko",
+      "language": "en-PH",
+      "bodySha256": "e145e4857118e61687a5bd0ae41a17b65c505c98bc29c0476a672a82d30fe032",
+      "words": 1082,
+      "minimumSourceWords": 190
+    },
+    {
+      "id": "region_art_habagatbet_71e041dbd9e6aa",
+      "domain": "habagatbet.com",
+      "path": "/games/ways-of-the-qilin",
+      "language": "en-PH",
+      "bodySha256": "ac84c461bb05f91391bf8f3a90d477bc82d3922ba2bfd423025b17be50b87dd9",
+      "words": 1113,
+      "minimumSourceWords": 84
+    },
+    {
+      "id": "region_art_himigbet_3a566fe51a0dd4",
+      "domain": "himigbet.com",
+      "path": "/games/gates-of-olympus",
+      "language": "en-PH",
+      "bodySha256": "f3a7531c4222e30a447bb3a01fc16811d41e326ab4c7ec45e724526ee3730ef3",
+      "words": 789,
+      "minimumSourceWords": 184
+    },
+    {
+      "id": "region_art_mahikaslots_a8db4539b37b96",
+      "domain": "mahikaslots.com",
+      "path": "/games/starlight-princess",
+      "language": "en-PH",
+      "bodySha256": "280c426db3c5c3a08a87b17a5f7716ccf2f41f19c2f57454ecf5429b2dd16d1b",
+      "words": 977,
+      "minimumSourceWords": 186
+    },
+    {
+      "id": "region_art_pinasslots_801a34cc7e7550",
+      "domain": "pinasslots.com",
+      "path": "/games/cocktail-nights",
+      "language": "en-PH",
+      "bodySha256": "d119b80df476a12ca4063cf71d7491449d467701ab26bcbcc3948955ddba03ee",
+      "words": 1117,
+      "minimumSourceWords": 62
+    }
+  ],
+  "reviewMode": "description",
+  "formalFactCardsRequired": false,
+  "baselineTag": "checkpoint/editorial-batch11-20261211",
+  "mediaPairs": 60,
+  "desktopAndMobilePreviewChecks": 12,
+  "regressionTests": 132,
+  "corrections": [
+    "Position multipliers distinguished from symbols",
+    "Archived listing layout distinguished from current article",
+    "Qilin increment initialization separated from win multiplier",
+    "Original Olympus cover distinguished from archived POP illustration",
+    "Starlight editorial advice no longer attributed as studio quotation",
+    "Cocktail multiplier changes limited to one ordinary spin, with next-spin reset"
+  ]
+}
