@@ -43,7 +43,7 @@ function validate(input,data,payload){
  for(const marker of payload.requiredImageMarkers)if(data.bodyHtml.split(marker).length!==2)throw Error('Missing or duplicate image marker');
  const text=$.root().text().replace(/\[\[IMAGE:\d+\]\]/g,'').replace(/\s+/g,' ').trim(),words=text.split(/\s+/).length;if(words<input.minWords)throw Error('Draft is shorter than source: '+words+' < '+input.minWords);
  if(input.language==='bn-BD'&&(text.match(/[\u0980-\u09ff]/g)||[]).length<text.length*.35)throw Error('Insufficient Bengali prose');if(input.language==='en-PH'&&/[\u0980-\u09ff]/.test(text))throw Error('Wrong language in English draft');
- if($.root().find('h2').length<3)throw Error('Insufficient substantive sections');if(!data.claims.length)throw Error('No reviewable claim evidence');
+ if($.root().find('h2').length<3)throw Error('Insufficient substantive sections');if(payload.reviewMode!=='description'&&!data.claims.length)throw Error('No reviewable claim evidence');
  return {words,characters:text.length,headings:$('h2,h3').length,images:payload.requiredImageMarkers.length,bodySha256:crypto.createHash('sha256').update(data.bodyHtml).digest('hex'),normalizations};
 }
 if(require.main===module)(async()=>{try{await Promise.all(Array.from({length:concurrency},async()=>{for(;;){const job=selected[cursor++];if(!job)return;try{const input=read(root+'/inputs/'+job.id+'.json'),task=makeTask(input),maxTokens=Math.min(48000,Math.max(input.language==='bn-BD'?24000:12000,Math.ceil(input.targetWords*(input.language==='bn-BD'?12:5)+3000))),file=root+'/raw-drafts/'+job.id+'.json';

@@ -1,0 +1,35 @@
+{
+  "createdAt": "2026-12-11T09:27:28.821Z",
+  "requestedBy": "User",
+  "instruction": "No formal fact mechanism required; review whether the description is sound.",
+  "reviewMode": "description",
+  "reviewPromptVersion": 6,
+  "checks": [
+    "Source-faithful descriptions, translation and coherence",
+    "Correct game, edition and image association",
+    "No invented rules, experiences, service promises or keyword padding",
+    "Source-sized useful coverage and expected language",
+    "Preserve image markers, routes, safe markup and permitted links",
+    "Final editorial and desktop/mobile page checks before publication"
+  ],
+  "notRequired": [
+    "New official fact cards",
+    "External research for every ordinary description",
+    "Sentence-by-sentence evidence ledger"
+  ],
+  "existingReferences": "Preserved and used to identify known contradictions; missing notes alone are not a reason to reject a source description.",
+  "baseline": {
+    "tag": "checkpoint/editorial-description-review-20261211",
+    "commit": "f6ed0ce1c451271f2bff9098a350f610d818caa3"
+  },
+  "runtimeChanges": false,
+  "recovery": {
+    "toolingRevert": "git revert --no-edit release/editorial-description-review-20261211",
+    "scope": "Revert this task tooling/policy commit only, after stopping its reviewer. Preserve articles, messages, database, sources, captures, original/derived images and review history. No data rollback is authorized."
+  },
+  "dependencyRelocation": {
+    "from": "C:/Users/22815/.codex/worktrees/sixty-distinct-design-20261209/pc/node_modules",
+    "to": "E:/brazil_site_group/workspace-cache/sixty-distinct-design-20261209/node_modules",
+    "originalPath": "Preserved through a Windows directory junction; ignored dependencies only, no tracked content moved."
+  }
+}
