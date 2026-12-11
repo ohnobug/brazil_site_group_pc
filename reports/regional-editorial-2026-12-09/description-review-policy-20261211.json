@@ -24,12 +24,57 @@
   },
   "runtimeChanges": false,
   "recovery": {
-    "toolingRevert": "git revert --no-edit release/editorial-description-review-20261211",
+    "toolingRevert": "git revert --no-edit release/editorial-description-review-portable-20261211 release/editorial-description-review-20261211",
     "scope": "Revert this task tooling/policy commit only, after stopping its reviewer. Preserve articles, messages, database, sources, captures, original/derived images and review history. No data rollback is authorized."
   },
   "dependencyRelocation": {
     "from": "C:/Users/22815/.codex/worktrees/sixty-distinct-design-20261209/pc/node_modules",
     "to": "E:/brazil_site_group/workspace-cache/sixty-distinct-design-20261209/node_modules",
     "originalPath": "Preserved through a Windows directory junction; ignored dependencies only, no tracked content moved."
+  },
+  "userInstruction": "复核不需要建立事实机制；只要描述得没问题就行。",
+  "activatedAt": "2026-12-11T09:30:22.745Z",
+  "activeWorker": {
+    "checkedAt": "2026-12-11T09:29:35.598Z",
+    "lock": {
+      "pid": 60428,
+      "startedAt": "2026-12-11T09:28:26.674Z",
+      "concurrency": 6,
+      "writingPolicyVersion": 3,
+      "reviewPromptVersion": 6,
+      "reviewMode": "description",
+      "scopedIds": 386,
+      "refreshSources": false
+    },
+    "metric": "vllm:num_requests_running{engine=\"0\",model_name=\"Qwen4-35B-A3B\"} 6.0",
+    "passed": 0,
+    "held": 0,
+    "errors": 0,
+    "scope": 386,
+    "launch": {
+      "pid": 60428,
+      "concurrency": 6,
+      "reviewPromptVersion": 6,
+      "reviewMode": "description",
+      "phase": "source-description-review-p6",
+      "startedAt": "2026-12-11T09:28:26.1044723Z",
+      "stdout": "E:\\brazil_site_group\\reports\\local-model-editorial-2026-12-09\\review-description-20261211T172826.log",
+      "stderr": "E:\\brazil_site_group\\reports\\local-model-editorial-2026-12-09\\review-description-20261211T172826.err.log",
+      "targets": 386,
+      "scope": "Source-description and expression review. No new official fact cards or formal evidence ledger required. Final editorial/page checks before publication."
+    }
+  },
+  "priorPassPreserved": {
+    "capturedAt": "2026-12-11T09:28:08.456Z",
+    "pid": 11520,
+    "passed": 13,
+    "held": 21,
+    "errors": 0,
+    "reason": "User changed the review standard. Preserve all completed outputs and resume unfinished work under description review."
+  },
+  "validation": {
+    "checksPassed": 12,
+    "testsPortable": true,
+    "livePublicationCountUnchanged": 54
   }
 }

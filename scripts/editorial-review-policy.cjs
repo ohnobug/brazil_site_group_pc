@@ -20,4 +20,7 @@ function reviewIssues(input,draft,payload,mode='grounded'){
  if(!['grounded','description'].includes(mode))throw Error('Unknown editorial review mode');
  return groundingIssues(input,draft,payload).filter(issue=>mode!=='description'||issue.type!=='unverified-game-parameter');
 }
-module.exports={reviewModeFromArgs,applyReviewMode,reviewIssues,descriptionCritic};
+function validateEvidenceLedger(data,payload){
+ if(payload.reviewMode!=='description'&&!data.claims.length)throw Error('No reviewable claim evidence');
+}
+module.exports={reviewModeFromArgs,applyReviewMode,reviewIssues,descriptionCritic,validateEvidenceLedger};

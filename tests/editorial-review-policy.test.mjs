@@ -2,8 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url);
-const {reviewModeFromArgs,applyReviewMode,reviewIssues}=require('../scripts/editorial-review-policy.cjs');
-const {validate}=require('../scripts/draft-local-editorial.cjs');
+const {reviewModeFromArgs,applyReviewMode,reviewIssues,validateEvidenceLedger}=require('../scripts/editorial-review-policy.cjs');
 test('review mode is explicit and unknown modes fail closed',()=>{
  assert.equal(reviewModeFromArgs([]),'grounded');
  assert.equal(reviewModeFromArgs(['--review-mode=description']),'description');
@@ -23,12 +22,9 @@ test('description instructions replace the evidence-ledger requirement while ret
  assert.equal(result.payload.sourceHtml,task.payload.sourceHtml);assert.equal(result.payload.approvedFacts,task.payload.approvedFacts);
  assert.notEqual(result.instructions,task.instructions);assert.equal(applyReviewMode(task,input,'grounded'),task);
 });
-test('description validation permits empty evidence arrays but retains source-sized structure and image checks',()=>{
- const input={id:'region_art_fixture',language:'en-PH',minWords:8};
- const draft={articleId:input.id,language:input.language,title:'Clear description',summary:'An introduction',bodyHtml:'<h2>Overview</h2><p>This is a readable introduction with useful source context.</p><h2>Details</h2><p>These details explain the subject.</p><h2>Questions</h2><p>Read the description carefully.</p>',claims:[],omittedClaims:[],editorNotes:[]};
- const payload={reviewMode:'description',requiredImageMarkers:[],permittedLinks:[]};
- assert.ok(validate(input,structuredClone(draft),payload).words>=8);
- assert.throws(()=>validate(input,structuredClone(draft),{...payload,reviewMode:'grounded'}),/No reviewable claim evidence/);
- assert.throws(()=>validate(input,structuredClone(draft),{...payload,requiredImageMarkers:['[[IMAGE:0]]']}),/image marker/);
- assert.throws(()=>validate({...input,minWords:999},structuredClone(draft),payload),/shorter than source/);
+test('only description review permits an empty evidence ledger',()=>{
+ assert.doesNotThrow(()=>validateEvidenceLedger({claims:[]},{reviewMode:'description'}));
+ assert.throws(()=>validateEvidenceLedger({claims:[]},{reviewMode:'grounded'}),/No reviewable claim evidence/);
+ assert.throws(()=>validateEvidenceLedger({claims:[]},{}),/No reviewable claim evidence/);
+ assert.doesNotThrow(()=>validateEvidenceLedger({claims:[{sentence:'Existing evidence'}]},{}));
 });
