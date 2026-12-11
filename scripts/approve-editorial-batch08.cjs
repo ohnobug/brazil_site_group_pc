@@ -75,7 +75,7 @@ for(const id of read(folder+'/candidates.json').ids){
  }
  const task=makeTask(input),checks=validate(input,draft,task.payload),issues=groundingIssues(input,draft,task.payload);if(issues.length)throw Error(JSON.stringify({id,issues}));
  const cover=slug==='fruit-party'?'/regions/source/mahikaslots/8a39c2588c52adb3ca44.png':input.images[0].src;
- const artwork=[{role:'cover',index:null,src:cover,visibleTitle:slug==='mahjong-ways-2'?'Mahjong-themed illustration':input.game,labelKey:slug==='mahjong-ways-2'?'archive':'original'},...input.images.map(im=>({role:'archive',index:im.index,src:im.src,visibleTitle:slug==='fruit-party'?'Fruit Party 2':slug==='mahjong-ways-2'?'Mahjong-themed illustration':input.game,labelKey:slug==='fruit-party'?'comparison':'archive'}))];
+ const artwork=[{role:'cover',index:null,src:cover,visibleTitle:slug==='mahjong-ways-2'?'Mahjong illustration':input.game,labelKey:slug==='mahjong-ways-2'?'archive':'original'},...input.images.map(im=>({role:'archive',index:im.index,src:im.src,visibleTitle:slug==='fruit-party'?'Fruit Party 2':slug==='mahjong-ways-2'?'Mahjong illustration':input.game,labelKey:slug==='fruit-party'?'comparison':'archive'}))];
  save(approvedDirectory+'/'+id+'.json',{...original,draft,checks,artwork,reviewStatus:'Codex-approved-text',reviewedAt:new Date().toISOString(),reviewNotes:'Complete body and source artwork inspected. Removed invented UI details, conditional inversions, unsupported empirical claims and edition assumptions. Source marks preserved.'});
  records.push({id,domain:input.domain,path:input.path,bodySha256:checks.bodySha256,words:checks.words,minimumSourceWords:read(root+'/inputs/'+id+'.json').minWords});
 }
