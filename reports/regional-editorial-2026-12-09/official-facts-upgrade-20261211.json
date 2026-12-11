@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-11T07:13:02.919Z",
+  "cards": [
+    "gates-of-olympus",
+    "sugar-rush",
+    "starlight-princess",
+    "wolf-gold",
+    "lucky-neko",
+    "ways-of-the-qilin",
+    "caishen-wins",
+    "cocktail-nights"
+  ],
+  "targetArticles": 130,
+  "cardSha256": "8f9e017c14ad997485704ea3fb67109c40d45e883957b5d05a5e9101672c610f",
+  "sources": [
+    {
+      "key": "gates-of-olympus",
+      "url": "https://www.pragmaticplay.com/en/games/gates-of-olympus/",
+      "sourceKind": "official public product page read through web reader and manually checked 2026-12-11",
+      "documentSha256": null,
+      "reviewedPages": null
+    },
+    {
+      "key": "sugar-rush",
+      "url": "https://www.pragmaticplay.com/en/games/sugar-rush/",
+      "sourceKind": "official public product page read through web reader and manually checked 2026-12-11",
+      "documentSha256": null,
+      "reviewedPages": null
+    },
+    {
+      "key": "starlight-princess",
+      "url": "https://www.pragmaticplay.com/en/games/starlight-princess/",
+      "sourceKind": "official public product page read through web reader and manually checked 2026-12-11",
+      "documentSha256": null,
+      "reviewedPages": null
+    },
+    {
+      "key": "wolf-gold",
+      "url": "https://www.pragmaticplay.com/en/games/wolf-gold-slot/",
+      "sourceKind": "official public product page read through web reader and manually checked 2026-12-11",
+      "documentSha256": null,
+      "reviewedPages": null
+    },
+    {
+      "key": "lucky-neko",
+      "url": "https://www.pgsoft.com/uploads/Games/Pdf/Lucky_Neko_Gameinformation_EN.pdf#page=3",
+      "sourceKind": "official game-information PDF version 1.0 r945, complete rendered page 3 manually checked",
+      "documentSha256": "d4b7c87f40063198e76e56a7ccbe75c4aa3c8eae0f1b5120dc5eec80e2060e91",
+      "reviewedPages": [
+        3
+      ]
+    },
+    {
+      "key": "ways-of-the-qilin",
+      "url": "https://www.pgsoft.com/uploads/Games/Pdf/Ways_of_the_Qilin_Gameinformation_EN.pdf#page=3",
+      "sourceKind": "official game-information PDF version 1.0 r937b, complete rendered page 3 manually checked",
+      "documentSha256": "db89830f78082841d7e409265a5516723df22a2f2336c7e990cac8bf80379866",
+      "reviewedPages": [
+        3
+      ]
+    },
+    {
+      "key": "caishen-wins",
+      "url": "https://www.pgsoft.com/uploads/Games/Pdf/CaishenWins_Gameinformation_EN.pdf#page=3",
+      "sourceKind": "official game-information PDF version 1.0 r776, complete rendered page 3 manually checked",
+      "documentSha256": "9c57f18e4e044913c4a6804fbcdf7aea318b3130d7b0a2b3bd944d77fea95c16",
+      "reviewedPages": [
+        3
+      ]
+    },
+    {
+      "key": "cocktail-nights",
+      "url": "https://www.pgsoft.com/uploads/Games/Pdf/Cocktail_Nights_Gameinformation_EN.pdf#page=3",
+      "sourceKind": "official game-information PDF version 1.0 r939d, complete rendered page 3 manually checked",
+      "documentSha256": "81b708d53a41f07fa535e1555009bc3751f1339af604f0439d28d523e00f44b0",
+      "reviewedPages": [
+        3
+      ]
+    }
+  ],
+  "priorPrimaryFactsPreserved": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/official-source-upgrade-20261211/approved-primary-facts-before.json",
+  "scope": "Approved mechanics only. No universal RTP, total maximum-win, release-year or operator-availability claims. No automatic publishing.",
+  "reviewedWith": "Official product-page text plus complete rendered PDF feature pages; only the listed facts are approved"
+}

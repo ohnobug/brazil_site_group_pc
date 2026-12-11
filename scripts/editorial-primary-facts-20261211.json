@@ -1,0 +1,160 @@
+{
+  "gates-of-olympus": {
+    "provider": "Pragmatic Play",
+    "url": "https://www.pragmaticplay.com/en/games/gates-of-olympus/",
+    "sourceKind": "official public product page read through web reader and manually checked 2026-12-11",
+    "fetchedAt": null,
+    "en": [
+      "The original Gates of Olympus counts 8–30 matching symbols anywhere across six tumbling reels.",
+      "Multiplier symbols worth up to 500x may occur in ordinary play and free spins. This is a symbol-value limit, not a promised spin result.",
+      "At least 4 Scatter symbols start a feature containing 15 free spins.",
+      "In the feature, a multiplier symbol on a winning spin is added to a running multiplier total, which is applied to that respective win."
+    ],
+    "excludedClaims": [
+      "No row count, RTP configuration, volatility, release date or total maximum-win figure is approved by this card.",
+      "Do not transfer rules from Gates of Olympus 1000, 2500, POP or Roulette."
+    ],
+    "checkedAt": "2026-12-11T07:13:02.919Z",
+    "retrievalNote": "Web-reader text checked; direct local HTTP archive returned 503 and is not represented as a successful capture."
+  },
+  "sugar-rush": {
+    "provider": "Pragmatic Play",
+    "url": "https://www.pragmaticplay.com/en/games/sugar-rush/",
+    "sourceKind": "official public product page read through web reader and manually checked 2026-12-11",
+    "fetchedAt": null,
+    "en": [
+      "The original Sugar Rush describes tumbling play and qualifying clusters of 5–15 or more matching symbols.",
+      "Winning symbols mark their grid positions. A later winning symbol on a marked position during the same ordinary-game spin adds a multiplier beginning at 2x; subsequent qualifying hits double it up to 128x.",
+      "The Scatter counts 3, 4, 5, 6 and 7 award 10, 12, 15, 20 and 30 free spins respectively.",
+      "Marked positions and their multipliers persist throughout the free-spins feature, rather than resetting between its spins."
+    ],
+    "excludedClaims": [
+      "No grid dimensions, RTP configuration, volatility, release date or total maximum-win figure is approved by this card.",
+      "The position multiplier and the cluster's underlying payout are different quantities. Do not make the 128x position limit a total-win cap.",
+      "These are original Sugar Rush rules, not verified Sugar Rush 1000 rules."
+    ],
+    "checkedAt": "2026-12-11T07:13:02.919Z",
+    "retrievalNote": "Web-reader text checked; direct local HTTP archive returned 503 and is not represented as a successful capture."
+  },
+  "starlight-princess": {
+    "provider": "Pragmatic Play",
+    "url": "https://www.pragmaticplay.com/en/games/starlight-princess/",
+    "sourceKind": "official public product page read through web reader and manually checked 2026-12-11",
+    "fetchedAt": null,
+    "en": [
+      "The original Starlight Princess counts 8–30 matching symbols anywhere on its tumbling arrangement.",
+      "Multiplier symbols with values from 2x to 500x may appear in both ordinary play and the bonus. Their values are summed after a tumble sequence and applied to that sequence's total win.",
+      "At least 4 Scatter symbols award 15 free spins.",
+      "Within free spins, a multiplier symbol on a winning tumble contributes to an accumulated multiplier for the remaining feature. Read the qualifying winning-tumble condition rather than assuming a multiplier on every spin."
+    ],
+    "excludedClaims": [
+      "No grid dimensions, RTP configuration, volatility, release date or total maximum-win figure is approved by this card.",
+      "Do not transfer Starlight Princess 1000 or Starlight Princess Pachi rules into this title."
+    ],
+    "checkedAt": "2026-12-11T07:13:02.919Z",
+    "retrievalNote": "Web-reader text checked; direct local HTTP archive returned 503 and is not represented as a successful capture."
+  },
+  "wolf-gold": {
+    "provider": "Pragmatic Play",
+    "url": "https://www.pragmaticplay.com/en/games/wolf-gold-slot/",
+    "sourceKind": "official public product page read through web reader and manually checked 2026-12-11",
+    "fetchedAt": null,
+    "en": [
+      "Three Scatters start 5 free spins, during which reels 2–4 form a combined giant symbol. A further three Scatters add 3 spins; the page states no limit on retriggers.",
+      "At least 6 money symbols in ordinary play start Money Respin with 3 respins. Money symbols remain in place, and another landing money symbol resets the respin counter to 3.",
+      "After respins finish, the displayed money-symbol values are awarded. Filling all 15 positions additionally awards the stated 1000x Mega Jackpot; this is a particular jackpot condition, not an overall maximum-win cap.",
+      "The Money Respin feature may also be triggered within free spins."
+    ],
+    "excludedClaims": [
+      "No universal RTP, volatility, release date, full grid dimensions or total maximum-win cap is approved by this card.",
+      "Do not infer that the respin counter and collected money values have identical reset rules."
+    ],
+    "checkedAt": "2026-12-11T07:13:02.919Z",
+    "retrievalNote": "Web-reader text checked; direct local HTTP archive returned 503 and is not represented as a successful capture."
+  },
+  "lucky-neko": {
+    "provider": "PG Soft",
+    "url": "https://www.pgsoft.com/uploads/Games/Pdf/Lucky_Neko_Gameinformation_EN.pdf#page=3",
+    "sourceKind": "official game-information PDF version 1.0 r945, complete rendered page 3 manually checked",
+    "fetchedAt": "2026-12-11T07:03:13.331351Z",
+    "en": [
+      "In the documented Lucky Neko free-spins feature, 4 Scatters appearing anywhere start 10 free spins. Each additional triggering Scatter adds 2 free spins.",
+      "During a free spin, each appearing Cat symbol increases the win multiplier by 2 before the win is paid.",
+      "The reference permits retriggering free spins."
+    ],
+    "excludedClaims": [
+      "This limited card does not approve a numeric reel/row layout, RTP configuration, volatility, release date or total maximum win.",
+      "A documented free-spin Cat rule does not prove Cats have no function in ordinary play.",
+      "Describe the referenced PDF rules; do not claim to have verified a particular operator's installed version."
+    ],
+    "checkedAt": "2026-12-11T07:13:02.919Z",
+    "sourceDocumentSha256": "d4b7c87f40063198e76e56a7ccbe75c4aa3c8eae0f1b5120dc5eec80e2060e91",
+    "reviewedPages": [
+      3
+    ]
+  },
+  "ways-of-the-qilin": {
+    "provider": "PG Soft",
+    "url": "https://www.pgsoft.com/uploads/Games/Pdf/Ways_of_the_Qilin_Gameinformation_EN.pdf#page=3",
+    "sourceKind": "official game-information PDF version 1.0 r937b, complete rendered page 3 manually checked",
+    "fetchedAt": "2026-12-11T07:03:13.136628Z",
+    "en": [
+      "The documented Ways of the Qilin feature starts with at least 4 Scatters. Before it begins, each triggering Scatter reveals an extra-spin value of 1, 2 or 3, or a multiplier-increment value of 1x.",
+      "The initial free-spin count is 5 before the revealed extra spins are added. The multiplier-increment value starts at 1 and increases by 1 for each corresponding revealed increment symbol.",
+      "The feature's win multiplier starts at 1x. For a qualifying winning-symbol outcome during a free spin, the multiplier increases by the increment value after the payout and arrival of replacement cascading symbols.",
+      "At a free spin's end, each +1 Spin symbol on the reels adds 1 free spin. The increment value and the current win multiplier are separate variables."
+    ],
+    "excludedClaims": [
+      "No numeric reel/row layout, RTP configuration, volatility, release date or total maximum win is approved by this limited card.",
+      "Do not invent a multiplier cap or claim that every spin increases it. Keep the qualifying winning-symbol condition.",
+      "Do not equate an increment symbol, the increment value and the current win multiplier."
+    ],
+    "checkedAt": "2026-12-11T07:13:02.919Z",
+    "sourceDocumentSha256": "db89830f78082841d7e409265a5516723df22a2f2336c7e990cac8bf80379866",
+    "reviewedPages": [
+      3
+    ]
+  },
+  "caishen-wins": {
+    "provider": "PG Soft",
+    "url": "https://www.pgsoft.com/uploads/Games/Pdf/CaishenWins_Gameinformation_EN.pdf#page=3",
+    "sourceKind": "official game-information PDF version 1.0 r776, complete rendered page 3 manually checked",
+    "fetchedAt": "2026-12-11T07:03:13.192684Z",
+    "en": [
+      "In the described Caishen Wins feature, at least 4 Scatters start the free-spin offer: 8 free spins plus 2 for each additional triggering Scatter, with an 8x multiplier on wins, or the documented optional gamble choice.",
+      "A successful gamble for more spins adds 2 spins; a successful multiplier gamble increases the multiplier by 2. Either kind of unsuccessful gamble ends the Free Spins Feature, rather than merely losing a possible increment.",
+      "During free spins, 4 Scatters award 8 additional spins, with 2 more for each additional Scatter."
+    ],
+    "excludedClaims": [
+      "This card describes a reference feature, not a recommendation to choose its gamble option or a service offered by this information website.",
+      "No numeric reel/row layout, RTP configuration, volatility, release date or total maximum win is approved by this limited card.",
+      "Do not infer that a particular operator offers this version or its options."
+    ],
+    "checkedAt": "2026-12-11T07:13:02.919Z",
+    "sourceDocumentSha256": "9c57f18e4e044913c4a6804fbcdf7aea318b3130d7b0a2b3bd944d77fea95c16",
+    "reviewedPages": [
+      3
+    ]
+  },
+  "cocktail-nights": {
+    "provider": "PG Soft",
+    "url": "https://www.pgsoft.com/uploads/Games/Pdf/Cocktail_Nights_Gameinformation_EN.pdf#page=3",
+    "sourceKind": "official game-information PDF version 1.0 r939d, complete rendered page 3 manually checked",
+    "fetchedAt": "2026-12-11T07:03:13.821842Z",
+    "en": [
+      "At the beginning of an ordinary Cocktail Nights spin, the four multiplier values beneath the reels are set to 2x.",
+      "When Wild symbols participate in a win during that spin, the multiplier values beneath those Wilds are added together, and the win is multiplied by that sum before payment.",
+      "After payment, the used multipliers are removed and higher multiplier values enter from the right. This statement describes the referenced ordinary-play multiplier reel."
+    ],
+    "excludedClaims": [
+      "Do not sum every multiplier regardless of Wild participation in a winning combination.",
+      "Do not transfer the stated ordinary-spin reset into every free-spin situation.",
+      "No numeric reel/row layout, RTP configuration, volatility, release date, free-spin trigger count or total maximum win is approved by this limited card."
+    ],
+    "checkedAt": "2026-12-11T07:13:02.919Z",
+    "sourceDocumentSha256": "81b708d53a41f07fa535e1555009bc3751f1339af604f0439d28d523e00f44b0",
+    "reviewedPages": [
+      3
+    ]
+  }
+}
