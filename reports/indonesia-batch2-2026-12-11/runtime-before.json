@@ -1,0 +1,115 @@
+{
+  "images": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:ca2b8dad53a9b7d078c79420504de43dd5359e1a",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:1411eb2c13c96a49120617c9eca23720e4368044",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:1cf3576d8e40aad841244830c2bf79f201e0e0f2"
+  },
+  "native": {
+    "sites": [
+      {
+        "id": "0f094558-7097-5bcf-8c0d-4be48a9ba847",
+        "domain": "cinejogora.com",
+        "referenceUrl": "https://www.afhgrj.com/",
+        "enabled": true
+      },
+      {
+        "id": "30aca267-e8f3-5c5d-ba70-fdec05f647b0",
+        "domain": "exploraslots.com",
+        "referenceUrl": "https://wifflegif.com/",
+        "enabled": true
+      },
+      {
+        "id": "4aec39e6-f0a2-571e-bd8a-59b2c539c2af",
+        "domain": "telamundo.com.br",
+        "referenceUrl": "https://github.com/viliusle/miniPaint",
+        "enabled": false
+      },
+      {
+        "id": "5051e21c-c403-583a-a20f-6fb2b1c084d7",
+        "domain": "centraldogiro.com",
+        "referenceUrl": "https://myanimelist.net/",
+        "enabled": true
+      },
+      {
+        "id": "8556e6d9-a99e-5369-9939-0b485b5608d2",
+        "domain": "pixeltelabr.com",
+        "referenceUrl": "https://poki.com/zh",
+        "enabled": true
+      },
+      {
+        "id": "997c5fcc-36cf-57b8-8db3-f2425f48d1cb",
+        "domain": "brasilgiro.com",
+        "referenceUrl": "https://www.pcauto.com.cn/",
+        "enabled": true
+      },
+      {
+        "id": "ac8ffd25-6d3a-5806-bf05-e1942ab8fe26",
+        "domain": "faroldoslots.com.br",
+        "referenceUrl": "https://zamsino.com/br/brazil/",
+        "enabled": true
+      },
+      {
+        "id": "b39f512f-4fdc-5d06-81f9-a8481e1e9bf7",
+        "domain": "telaflixbrasil.com.br",
+        "referenceUrl": "https://www.behance.net/search/projects/slot%20brazil%20design?locale=zh_CN",
+        "enabled": true
+      },
+      {
+        "id": "bb1472d9-8ba5-5663-b6ba-5d5fa07ea35f",
+        "domain": "jogopixelbr.com.br",
+        "referenceUrl": "https://slotcatalog.com/en/slot-themes/brazil",
+        "enabled": true
+      },
+      {
+        "id": "bb60be7c-ac91-50dc-97c7-e57096a05724",
+        "domain": "universogiro.com.br",
+        "referenceUrl": "https://china.nba.cn/index",
+        "enabled": true
+      },
+      {
+        "id": "c085ed7c-3ef2-5b8f-bfe5-6c51631a74e6",
+        "domain": "cinetelaviva.com.br",
+        "referenceUrl": "https://www.bbc.com/news/topics/cmj34zmw77wt",
+        "enabled": true
+      },
+      {
+        "id": "c0e10e92-5a4a-5eeb-b000-8e23b2e83449",
+        "domain": "jogosradar.com",
+        "referenceUrl": "https://www.qimao.com/",
+        "enabled": true
+      },
+      {
+        "id": "c22c09d4-8353-5ac9-9a5d-c04a643d39c6",
+        "domain": "rotadosjogos.com.br",
+        "referenceUrl": "https://www.infomoney.com.br/",
+        "enabled": true
+      },
+      {
+        "id": "d915164b-f930-52ca-bc4f-c018807ca57c",
+        "domain": "mapadosslots.com.br",
+        "referenceUrl": "https://www.ali213.net/",
+        "enabled": true
+      }
+    ],
+    "counts": {
+      "sites": 14,
+      "articles": 15,
+      "published": 15,
+      "analytics_sites": 14
+    }
+  },
+  "nginxMounts": [
+    {
+      "source": "/var/lib/docker/volumes/brazil-site-group_acme-webroot/_data",
+      "destination": "/var/www/certbot"
+    },
+    {
+      "source": "/opt/brazil-site-group/nginx",
+      "destination": "/etc/nginx/conf.d"
+    },
+    {
+      "source": "/opt/brazil-cicd/certs",
+      "destination": "/etc/letsencrypt"
+    }
+  ]
+}

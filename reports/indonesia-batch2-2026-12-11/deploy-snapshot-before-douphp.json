@@ -1,0 +1,1632 @@
+[
+  {
+    "checkedAt": "2026-12-11T08:02:37.643644+00:00",
+    "managementImages": {
+      "pc": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:1cf3576d8e40aad841244830c2bf79f201e0e0f2",
+      "api": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:ca2b8dad53a9b7d078c79420504de43dd5359e1a",
+      "admin": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:93d54aa9b9d8bb6c09efbfed9cd155043fb09fcf"
+    },
+    "containers": [
+      {
+        "domain": "arenjackpot.com",
+        "name": "brazil-indo2-indo2-arenjackpot-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1151323,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.784659101Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:27.245094677+01:00",
+                "End": "2026-12-11T09:00:28.009696812+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:58.014026739+01:00",
+                "End": "2026-12-11T09:00:59.066251472+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:29.068141644+01:00",
+                "End": "2026-12-11T09:01:29.508480061+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:59.50990841+01:00",
+                "End": "2026-12-11T09:01:59.898667095+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:29.900480832+01:00",
+                "End": "2026-12-11T09:02:30.850414687+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "bayupg.com",
+        "name": "brazil-indo2-indo2-bayupg-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1151008,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.620591206Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:25.177569674+01:00",
+                "End": "2026-12-11T09:00:26.831903259+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:56.833845572+01:00",
+                "End": "2026-12-11T09:00:57.803212175+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:27.805415211+01:00",
+                "End": "2026-12-11T09:01:28.394890275+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:58.397738451+01:00",
+                "End": "2026-12-11T09:01:58.854112337+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:28.871697375+01:00",
+                "End": "2026-12-11T09:02:29.454649691+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "betangin.com",
+        "name": "brazil-indo2-indo2-betangin-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1151254,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.777625985Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:27.829727651+01:00",
+                "End": "2026-12-11T09:00:28.45006133+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:58.461957994+01:00",
+                "End": "2026-12-11T09:00:59.588269472+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:29.591124602+01:00",
+                "End": "2026-12-11T09:01:29.982278012+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:59.983712691+01:00",
+                "End": "2026-12-11T09:02:00.440482203+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:30.442942585+01:00",
+                "End": "2026-12-11T09:02:31.219738718+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "betkenanga.com",
+        "name": "brazil-indo2-indo2-betkenanga-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1150909,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.684770842Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:25.983766976+01:00",
+                "End": "2026-12-11T09:00:27.523282873+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:57.527245146+01:00",
+                "End": "2026-12-11T09:00:58.602744354+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:28.629177324+01:00",
+                "End": "2026-12-11T09:01:29.084849972+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:59.087012941+01:00",
+                "End": "2026-12-11T09:01:59.509676751+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:29.510689046+01:00",
+                "End": "2026-12-11T09:02:30.103947638+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "betkencana.com",
+        "name": "brazil-indo2-indo2-betkencana-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1149991,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.108839518Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:21.594496687+01:00",
+                "End": "2026-12-11T09:00:23.354410746+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:53.364672851+01:00",
+                "End": "2026-12-11T09:00:54.051531146+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:24.052881602+01:00",
+                "End": "2026-12-11T09:01:24.533883869+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:54.536176106+01:00",
+                "End": "2026-12-11T09:01:54.914029382+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:24.915527111+01:00",
+                "End": "2026-12-11T09:02:25.394837649+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "damarspin.com",
+        "name": "brazil-indo2-indo2-damarspin-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1151215,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.791413127Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:26.184801797+01:00",
+                "End": "2026-12-11T09:00:27.676867876+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:57.685968721+01:00",
+                "End": "2026-12-11T09:00:59.010219128+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:29.015296625+01:00",
+                "End": "2026-12-11T09:01:29.462229451+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:59.46545126+01:00",
+                "End": "2026-12-11T09:01:59.908016163+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:29.910232776+01:00",
+                "End": "2026-12-11T09:02:30.63165992+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "danaupg.com",
+        "name": "brazil-indo2-indo2-danaupg-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1150905,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.563794071Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:23.134197182+01:00",
+                "End": "2026-12-11T09:00:25.386964954+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:55.394131284+01:00",
+                "End": "2026-12-11T09:00:56.209453834+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:26.210893553+01:00",
+                "End": "2026-12-11T09:01:26.589131185+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:56.591528735+01:00",
+                "End": "2026-12-11T09:01:57.104243258+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:27.107505623+01:00",
+                "End": "2026-12-11T09:02:27.535880278+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "intanspin.com",
+        "name": "brazil-indo2-indo2-intanspin-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1151108,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.826510818Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:28.691081044+01:00",
+                "End": "2026-12-11T09:00:29.23713714+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:59.251357265+01:00",
+                "End": "2026-12-11T09:01:00.262791412+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:30.264265847+01:00",
+                "End": "2026-12-11T09:01:30.674539761+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:00.675317663+01:00",
+                "End": "2026-12-11T09:02:01.418470663+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:31.422928432+01:00",
+                "End": "2026-12-11T09:02:31.991783533+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "jatikasino.com",
+        "name": "brazil-indo2-indo2-jatikasino-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1151372,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.81689506Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:28.104736942+01:00",
+                "End": "2026-12-11T09:00:28.538783361+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:58.541233024+01:00",
+                "End": "2026-12-11T09:00:59.789617224+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:29.790597+01:00",
+                "End": "2026-12-11T09:01:30.16087697+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:00.166685901+01:00",
+                "End": "2026-12-11T09:02:00.61932275+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:30.620676108+01:00",
+                "End": "2026-12-11T09:02:31.417621663+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "jawapg.com",
+        "name": "brazil-indo2-indo2-jawapg-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1151197,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.774360696Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:26.504017947+01:00",
+                "End": "2026-12-11T09:00:27.602159027+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:57.604139182+01:00",
+                "End": "2026-12-11T09:00:58.601937262+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:28.603672409+01:00",
+                "End": "2026-12-11T09:01:29.110679539+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:59.115292823+01:00",
+                "End": "2026-12-11T09:01:59.582199984+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:29.584970579+01:00",
+                "End": "2026-12-11T09:02:30.33810897+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "kasinorasi.com",
+        "name": "brazil-indo2-indo2-kasinorasi-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1151198,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.748281Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:28.898180222+01:00",
+                "End": "2026-12-11T09:00:29.43920227+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:59.440655593+01:00",
+                "End": "2026-12-11T09:01:00.241201073+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:30.242378257+01:00",
+                "End": "2026-12-11T09:01:30.657133865+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:00.658791263+01:00",
+                "End": "2026-12-11T09:02:01.491382612+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:31.499405152+01:00",
+                "End": "2026-12-11T09:02:32.030464776+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "kasturibet.com",
+        "name": "brazil-indo2-indo2-kasturibet-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1151293,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.78614862Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:27.910502089+01:00",
+                "End": "2026-12-11T09:00:28.460080714+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:58.461278138+01:00",
+                "End": "2026-12-11T09:00:59.672365241+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:29.676195529+01:00",
+                "End": "2026-12-11T09:01:30.084284136+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:00.085547358+01:00",
+                "End": "2026-12-11T09:02:00.566438109+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:30.569747015+01:00",
+                "End": "2026-12-11T09:02:31.468322589+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "koinbanyu.com",
+        "name": "brazil-indo2-indo2-koinbanyu-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1150894,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.655596923Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:23.763336307+01:00",
+                "End": "2026-12-11T09:00:26.230458053+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:56.232178259+01:00",
+                "End": "2026-12-11T09:00:56.866891433+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:26.870007256+01:00",
+                "End": "2026-12-11T09:01:27.2261719+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:57.228135852+01:00",
+                "End": "2026-12-11T09:01:57.623241888+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:27.62387533+01:00",
+                "End": "2026-12-11T09:02:28.026997221+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "koinmeranti.com",
+        "name": "brazil-indo2-indo2-koinmeranti-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1151109,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.774851535Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:26.243600651+01:00",
+                "End": "2026-12-11T09:00:27.745217055+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:57.745969432+01:00",
+                "End": "2026-12-11T09:00:59.237151626+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:29.25584955+01:00",
+                "End": "2026-12-11T09:01:29.671518815+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:59.673132091+01:00",
+                "End": "2026-12-11T09:02:00.113676995+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:30.114841936+01:00",
+                "End": "2026-12-11T09:02:31.059750004+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "koinrasi.com",
+        "name": "brazil-indo2-indo2-koinrasi-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1150986,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.776396396Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:26.3058543+01:00",
+                "End": "2026-12-11T09:00:27.88562345+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:57.887644287+01:00",
+                "End": "2026-12-11T09:00:58.914186228+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:28.915439816+01:00",
+                "End": "2026-12-11T09:01:29.415351146+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:59.417414651+01:00",
+                "End": "2026-12-11T09:01:59.83751491+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:29.8389013+01:00",
+                "End": "2026-12-11T09:02:30.701884043+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "merakreel.com",
+        "name": "brazil-indo2-indo2-merakreel-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1151202,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.519158574Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:25.685788971+01:00",
+                "End": "2026-12-11T09:00:27.425211394+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:57.432992727+01:00",
+                "End": "2026-12-11T09:00:58.293493796+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:28.334438546+01:00",
+                "End": "2026-12-11T09:01:28.831240824+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:58.835170562+01:00",
+                "End": "2026-12-11T09:01:59.236994962+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:29.240903772+01:00",
+                "End": "2026-12-11T09:02:29.914864148+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "mustikareel.com",
+        "name": "brazil-indo2-indo2-mustikareel-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1151079,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.770573187Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:24.566047483+01:00",
+                "End": "2026-12-11T09:00:26.575643056+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:56.57861843+01:00",
+                "End": "2026-12-11T09:00:57.620504105+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:27.625269383+01:00",
+                "End": "2026-12-11T09:01:28.131407808+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:58.137386878+01:00",
+                "End": "2026-12-11T09:01:58.628688777+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:28.630901981+01:00",
+                "End": "2026-12-11T09:02:29.27899239+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "padireel.com",
+        "name": "brazil-indo2-indo2-padireel-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1150882,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.605866426Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:23.979131098+01:00",
+                "End": "2026-12-11T09:00:25.660014508+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:55.662893159+01:00",
+                "End": "2026-12-11T09:00:56.28684066+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:26.288104461+01:00",
+                "End": "2026-12-11T09:01:26.685876811+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:56.687056314+01:00",
+                "End": "2026-12-11T09:01:57.135991606+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:27.138090477+01:00",
+                "End": "2026-12-11T09:02:27.605129603+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "pgcempaka.com",
+        "name": "brazil-indo2-indo2-pgcempaka-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1151208,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.777851333Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:24.334130467+01:00",
+                "End": "2026-12-11T09:00:26.605255561+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:56.606648383+01:00",
+                "End": "2026-12-11T09:00:57.801243417+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:27.811587035+01:00",
+                "End": "2026-12-11T09:01:28.426498409+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:58.429904276+01:00",
+                "End": "2026-12-11T09:01:58.808003403+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:28.810690845+01:00",
+                "End": "2026-12-11T09:02:29.50291074+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "pinangspin.com",
+        "name": "brazil-indo2-indo2-pinangspin-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1151209,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.750107151Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:27.760449445+01:00",
+                "End": "2026-12-11T09:00:28.407159242+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:58.410675187+01:00",
+                "End": "2026-12-11T09:01:00.112185307+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:30.117038204+01:00",
+                "End": "2026-12-11T09:01:30.501378257+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:00.503605418+01:00",
+                "End": "2026-12-11T09:02:01.096192133+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:31.101349341+01:00",
+                "End": "2026-12-11T09:02:31.661664926+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "rasiwin.com",
+        "name": "brazil-indo2-indo2-rasiwin-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1151256,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.747631424Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:27.115936605+01:00",
+                "End": "2026-12-11T09:00:27.753388827+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:57.754495298+01:00",
+                "End": "2026-12-11T09:00:59.198801327+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:29.211629361+01:00",
+                "End": "2026-12-11T09:01:29.633045092+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:59.635251581+01:00",
+                "End": "2026-12-11T09:02:00.046428119+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:30.04962637+01:00",
+                "End": "2026-12-11T09:02:30.943166587+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "reelcendana.com",
+        "name": "brazil-indo2-indo2-reelcendana-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1150162,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.385067758Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:22.030786125+01:00",
+                "End": "2026-12-11T09:00:25.012749699+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:55.013857562+01:00",
+                "End": "2026-12-11T09:00:55.672400553+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:25.679430161+01:00",
+                "End": "2026-12-11T09:01:26.102800999+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:56.105021022+01:00",
+                "End": "2026-12-11T09:01:56.618879271+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:26.621122907+01:00",
+                "End": "2026-12-11T09:02:27.104307918+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "reelsagara.com",
+        "name": "brazil-indo2-indo2-reelsagara-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1151114,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.778859113Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:23.894506568+01:00",
+                "End": "2026-12-11T09:00:25.946591354+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:55.948628412+01:00",
+                "End": "2026-12-11T09:00:56.455980785+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:26.457174232+01:00",
+                "End": "2026-12-11T09:01:26.824260136+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:56.825658737+01:00",
+                "End": "2026-12-11T09:01:57.253923357+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:27.255750066+01:00",
+                "End": "2026-12-11T09:02:27.77968206+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "reelsalak.com",
+        "name": "brazil-indo2-indo2-reelsalak-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1150008,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.045606401Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:21.615069877+01:00",
+                "End": "2026-12-11T09:00:23.583640116+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:53.585139965+01:00",
+                "End": "2026-12-11T09:00:54.209061525+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:24.210964383+01:00",
+                "End": "2026-12-11T09:01:24.690517212+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:54.69236233+01:00",
+                "End": "2026-12-11T09:01:55.085877973+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:25.087998336+01:00",
+                "End": "2026-12-11T09:02:25.52601956+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "rotanspin.com",
+        "name": "brazil-indo2-indo2-rotanspin-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1150344,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.411670355Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:22.217303404+01:00",
+                "End": "2026-12-11T09:00:24.666504675+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:54.695979304+01:00",
+                "End": "2026-12-11T09:00:55.350531879+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:25.351623414+01:00",
+                "End": "2026-12-11T09:01:25.820468331+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:55.821410553+01:00",
+                "End": "2026-12-11T09:01:56.299988153+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:26.301682669+01:00",
+                "End": "2026-12-11T09:02:26.771576546+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "slotkenari.com",
+        "name": "brazil-indo2-indo2-slotkenari-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1150332,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.493395111Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:22.727193497+01:00",
+                "End": "2026-12-11T09:00:24.667900019+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:54.671666587+01:00",
+                "End": "2026-12-11T09:00:55.384606769+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:25.386012296+01:00",
+                "End": "2026-12-11T09:01:25.893258445+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:55.897479787+01:00",
+                "End": "2026-12-11T09:01:56.382131616+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:26.384607391+01:00",
+                "End": "2026-12-11T09:02:26.844226925+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "slotpurnama.com",
+        "name": "brazil-indo2-indo2-slotpurnama-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1150046,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.274032999Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:21.924302465+01:00",
+                "End": "2026-12-11T09:00:24.836010874+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:54.838548723+01:00",
+                "End": "2026-12-11T09:00:55.487117573+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:25.488219228+01:00",
+                "End": "2026-12-11T09:01:25.899615874+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:55.900853179+01:00",
+                "End": "2026-12-11T09:01:56.384341593+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:26.386868629+01:00",
+                "End": "2026-12-11T09:02:26.838893105+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "spinkemuning.com",
+        "name": "brazil-indo2-indo2-spinkemuning-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1150232,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.535415354Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:23.164004384+01:00",
+                "End": "2026-12-11T09:00:25.404023735+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:55.406617515+01:00",
+                "End": "2026-12-11T09:00:55.990221909+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:25.992055671+01:00",
+                "End": "2026-12-11T09:01:26.405467578+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:56.410685249+01:00",
+                "End": "2026-12-11T09:01:56.93783537+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:26.939467272+01:00",
+                "End": "2026-12-11T09:02:27.372732019+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "spinmatoa.com",
+        "name": "brazil-indo2-indo2-spinmatoa-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1151130,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.74625646Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:24.351057533+01:00",
+                "End": "2026-12-11T09:00:26.386901019+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:56.391606272+01:00",
+                "End": "2026-12-11T09:00:57.342868961+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:27.346359469+01:00",
+                "End": "2026-12-11T09:01:27.80891872+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:57.81088241+01:00",
+                "End": "2026-12-11T09:01:58.306414977+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:28.309461575+01:00",
+                "End": "2026-12-11T09:02:28.793354163+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      },
+      {
+        "domain": "tanahspin.com",
+        "name": "brazil-indo2-indo2-tanahspin-1",
+        "state": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 1151235,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-12-11T08:00:15.745725599Z",
+          "FinishedAt": "0001-01-01T00:00:00Z",
+          "Health": {
+            "Status": "healthy",
+            "FailingStreak": 0,
+            "Log": [
+              {
+                "Start": "2026-12-11T09:00:29.059085614+01:00",
+                "End": "2026-12-11T09:00:29.536133944+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:00:59.560148785+01:00",
+                "End": "2026-12-11T09:01:00.442271435+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:01:30.443611555+01:00",
+                "End": "2026-12-11T09:01:30.800416293+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:00.80155321+01:00",
+                "End": "2026-12-11T09:02:01.524279336+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              },
+              {
+                "Start": "2026-12-11T09:02:31.525701596+01:00",
+                "End": "2026-12-11T09:02:32.089967207+01:00",
+                "ExitCode": 0,
+                "Output": ""
+              }
+            ]
+          }
+        },
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25"
+      }
+    ]
+  }
+]

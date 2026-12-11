@@ -1,0 +1,2888 @@
+{
+  "checkedAt": "2026-12-11T08:20:28.506Z",
+  "sites": 30,
+  "pairs": 270,
+  "passed": true,
+  "results": [
+    {
+      "domain": "arenjackpot.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#11191f",
+          "background": "#bcf36b",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 13.673118445041313,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#11191f",
+          "background": "#bcf36b",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 13.673118445041313,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#bcf36b",
+          "background": "#11191f",
+          "fontSize": 12,
+          "fontWeight": 750,
+          "ratio": 13.673118445041313,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#edf3e8",
+          "background": "#11191f",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 15.715580756811029,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#edf3e8",
+          "background": "#11191f",
+          "fontSize": 59.04,
+          "fontWeight": 700,
+          "ratio": 15.715580756811029,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#bcf36b",
+          "background": "#11191f",
+          "fontSize": 24,
+          "fontWeight": 850,
+          "ratio": 13.673118445041313,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#edf3e8",
+          "background": "#11191f",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 15.715580756811029,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#11191f",
+          "background": "#bcf36b",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 13.673118445041313,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#edf3e8",
+          "background": "#11191f",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 15.715580756811029,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "bayupg.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#ffffff",
+          "background": "#163c63",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 11.286508295066193,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#ffffff",
+          "background": "#163c63",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 11.286508295066193,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#163c63",
+          "background": "#eaf0f5",
+          "fontSize": 10,
+          "fontWeight": 750,
+          "ratio": 9.825192875824358,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#12263a",
+          "background": "#e4ecf1",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 12.878552493895791,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#12263a",
+          "background": "#e4ecf1",
+          "fontSize": 43.2,
+          "fontWeight": 700,
+          "ratio": 12.878552493895791,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#12263a",
+          "background": "#f1f6fa",
+          "fontSize": 24,
+          "fontWeight": 850,
+          "ratio": 14.151027042193315,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#12263a",
+          "background": "#f1f6fa",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 14.151027042193315,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#ffffff",
+          "background": "#163c63",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 11.286508295066193,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#12263a",
+          "background": "#f1f6fa",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 14.151027042193315,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "betangin.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#ffffff",
+          "background": "#6b2435",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 10.886928217790024,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#ffffff",
+          "background": "#6b2435",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 10.886928217790024,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#6b2435",
+          "background": "#fcf5ed",
+          "fontSize": 12,
+          "fontWeight": 750,
+          "ratio": 10.069339316567737,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#39232b",
+          "background": "#fcf5ed",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 13.40189730523383,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#39232b",
+          "background": "#fcf5ed",
+          "fontSize": 67.68,
+          "fontWeight": 500,
+          "ratio": 13.40189730523383,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#39232b",
+          "background": "#fcf5ed",
+          "fontSize": 38,
+          "fontWeight": 700,
+          "ratio": 13.40189730523383,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#39232b",
+          "background": "#fcf5ed",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 13.40189730523383,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#ffffff",
+          "background": "#6b2435",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 10.886928217790024,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#39232b",
+          "background": "#fcf5ed",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 13.40189730523383,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "betkenanga.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#141e36",
+          "background": "#b6d6ff",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 11.07543024472553,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#141e36",
+          "background": "#b6d6ff",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 11.07543024472553,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#b6d6ff",
+          "background": "#141e36",
+          "fontSize": 12,
+          "fontWeight": 750,
+          "ratio": 11.07543024472553,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#eef3ff",
+          "background": "#141e36",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 14.896615049352418,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#eef3ff",
+          "background": "#141e36",
+          "fontSize": 59.04,
+          "fontWeight": 700,
+          "ratio": 14.896615049352418,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#b6d6ff",
+          "background": "#141e36",
+          "fontSize": 24,
+          "fontWeight": 850,
+          "ratio": 11.07543024472553,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#eef3ff",
+          "background": "#141e36",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 14.896615049352418,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#141e36",
+          "background": "#b6d6ff",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 11.07543024472553,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#eef3ff",
+          "background": "#141e36",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 14.896615049352418,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "betkencana.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#ffffff",
+          "background": "#205d70",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 7.3397677521439535,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#ffffff",
+          "background": "#205d70",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 7.3397677521439535,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#205d70",
+          "background": "#edece6",
+          "fontSize": 10,
+          "fontWeight": 750,
+          "ratio": 6.200957443165592,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#1e3035",
+          "background": "#e8e8e2",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 11.162599951670723,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#1e3035",
+          "background": "#e8e8e2",
+          "fontSize": 43.2,
+          "fontWeight": 700,
+          "ratio": 11.162599951670723,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#1e3035",
+          "background": "#f4f1e9",
+          "fontSize": 24,
+          "fontWeight": 850,
+          "ratio": 12.165202251095849,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#1e3035",
+          "background": "#f4f1e9",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 12.165202251095849,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#ffffff",
+          "background": "#205d70",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 7.3397677521439535,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#1e3035",
+          "background": "#f4f1e9",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 12.165202251095849,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "damarspin.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#ffffff",
+          "background": "#65451c",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 8.672822247428856,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#ffffff",
+          "background": "#65451c",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 8.672822247428856,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#65451c",
+          "background": "#faf5df",
+          "fontSize": 12,
+          "fontWeight": 750,
+          "ratio": 7.925846292146986,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#3c3423",
+          "background": "#faf5df",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 11.238770675593983,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#3c3423",
+          "background": "#faf5df",
+          "fontSize": 67.68,
+          "fontWeight": 500,
+          "ratio": 11.238770675593983,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#3c3423",
+          "background": "#faf5df",
+          "fontSize": 38,
+          "fontWeight": 700,
+          "ratio": 11.238770675593983,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#3c3423",
+          "background": "#faf5df",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 11.238770675593983,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#ffffff",
+          "background": "#65451c",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 8.672822247428856,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#3c3423",
+          "background": "#faf5df",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 11.238770675593983,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "danaupg.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#101e27",
+          "background": "#86d8da",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 10.386428322803496,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#101e27",
+          "background": "#86d8da",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 10.386428322803496,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#86d8da",
+          "background": "#101e27",
+          "fontSize": 12,
+          "fontWeight": 750,
+          "ratio": 10.386428322803496,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#e5f1f4",
+          "background": "#101e27",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 14.728775755266785,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#e5f1f4",
+          "background": "#101e27",
+          "fontSize": 59.04,
+          "fontWeight": 700,
+          "ratio": 14.728775755266785,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#86d8da",
+          "background": "#101e27",
+          "fontSize": 24,
+          "fontWeight": 850,
+          "ratio": 10.386428322803496,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#e5f1f4",
+          "background": "#101e27",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 14.728775755266785,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#101e27",
+          "background": "#86d8da",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 10.386428322803496,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#e5f1f4",
+          "background": "#101e27",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 14.728775755266785,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "intanspin.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#ffffff",
+          "background": "#254d41",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 9.4742059654619,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#ffffff",
+          "background": "#254d41",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 9.4742059654619,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#254d41",
+          "background": "#ebebe3",
+          "fontSize": 10,
+          "fontWeight": 750,
+          "ratio": 7.906439667475461,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#263b32",
+          "background": "#e6e8de",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 9.67016700643099,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#263b32",
+          "background": "#e6e8de",
+          "fontSize": 43.2,
+          "fontWeight": 700,
+          "ratio": 9.67016700643099,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#263b32",
+          "background": "#f2f1e8",
+          "fontSize": 24,
+          "fontWeight": 850,
+          "ratio": 10.55997686264603,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#263b32",
+          "background": "#f2f1e8",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 10.55997686264603,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#ffffff",
+          "background": "#254d41",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 9.4742059654619,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#263b32",
+          "background": "#f2f1e8",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 10.55997686264603,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "jatikasino.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#ffffff",
+          "background": "#253b78",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 10.630424735939306,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#ffffff",
+          "background": "#253b78",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 10.630424735939306,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#253b78",
+          "background": "#f0f3fa",
+          "fontSize": 12,
+          "fontWeight": 750,
+          "ratio": 9.570275430434975,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#192b45",
+          "background": "#f0f3fa",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 12.836409229048348,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#192b45",
+          "background": "#f0f3fa",
+          "fontSize": 67.68,
+          "fontWeight": 500,
+          "ratio": 12.836409229048348,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#192b45",
+          "background": "#f0f3fa",
+          "fontSize": 38,
+          "fontWeight": 700,
+          "ratio": 12.836409229048348,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#192b45",
+          "background": "#f0f3fa",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 12.836409229048348,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#ffffff",
+          "background": "#253b78",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 10.630424735939306,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#192b45",
+          "background": "#f0f3fa",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 12.836409229048348,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "jawapg.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#152726",
+          "background": "#b8e2cf",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 10.975344398239603,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#152726",
+          "background": "#b8e2cf",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 10.975344398239603,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#b8e2cf",
+          "background": "#152726",
+          "fontSize": 12,
+          "fontWeight": 750,
+          "ratio": 10.975344398239603,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#e9f4ed",
+          "background": "#152726",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 13.797599894509764,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#e9f4ed",
+          "background": "#152726",
+          "fontSize": 59.04,
+          "fontWeight": 700,
+          "ratio": 13.797599894509764,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#b8e2cf",
+          "background": "#152726",
+          "fontSize": 24,
+          "fontWeight": 850,
+          "ratio": 10.975344398239603,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#e9f4ed",
+          "background": "#152726",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 13.797599894509764,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#152726",
+          "background": "#b8e2cf",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 10.975344398239603,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#e9f4ed",
+          "background": "#152726",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 13.797599894509764,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "kasinorasi.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#ffffff",
+          "background": "#8b3b24",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 7.639546323045153,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#ffffff",
+          "background": "#8b3b24",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 7.639546323045153,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#8b3b24",
+          "background": "#f7ebe0",
+          "fontSize": 10,
+          "fontWeight": 750,
+          "ratio": 6.517088650775477,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#452b24",
+          "background": "#f4e6da",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 10.576983866189565,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#452b24",
+          "background": "#f4e6da",
+          "fontSize": 43.2,
+          "fontWeight": 700,
+          "ratio": 10.576983866189565,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#452b24",
+          "background": "#fbf1e6",
+          "fontSize": 24,
+          "fontWeight": 850,
+          "ratio": 11.592251206286985,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#452b24",
+          "background": "#fbf1e6",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 11.592251206286985,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#ffffff",
+          "background": "#8b3b24",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 7.639546323045153,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#452b24",
+          "background": "#fbf1e6",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 11.592251206286985,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "kasturibet.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#ffffff",
+          "background": "#1a5155",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 8.928306915120327,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#ffffff",
+          "background": "#1a5155",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 8.928306915120327,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#1a5155",
+          "background": "#eef6f2",
+          "fontSize": 12,
+          "fontWeight": 750,
+          "ratio": 8.120463681994096,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#1d3433",
+          "background": "#eef6f2",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 12.003137227340714,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#1d3433",
+          "background": "#eef6f2",
+          "fontSize": 67.68,
+          "fontWeight": 500,
+          "ratio": 12.003137227340714,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#1d3433",
+          "background": "#eef6f2",
+          "fontSize": 38,
+          "fontWeight": 700,
+          "ratio": 12.003137227340714,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#1d3433",
+          "background": "#eef6f2",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 12.003137227340714,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#ffffff",
+          "background": "#1a5155",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 8.928306915120327,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#1d3433",
+          "background": "#eef6f2",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 12.003137227340714,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "koinbanyu.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#211b23",
+          "background": "#f2c36b",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 10.270289936952716,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#211b23",
+          "background": "#f2c36b",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 10.270289936952716,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#f2c36b",
+          "background": "#211b23",
+          "fontSize": 12,
+          "fontWeight": 750,
+          "ratio": 10.270289936952716,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#f3ece5",
+          "background": "#211b23",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 14.401868918562506,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#f3ece5",
+          "background": "#211b23",
+          "fontSize": 59.04,
+          "fontWeight": 700,
+          "ratio": 14.401868918562506,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#f2c36b",
+          "background": "#211b23",
+          "fontSize": 24,
+          "fontWeight": 850,
+          "ratio": 10.270289936952716,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#f3ece5",
+          "background": "#211b23",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 14.401868918562506,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#211b23",
+          "background": "#f2c36b",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 10.270289936952716,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#f3ece5",
+          "background": "#211b23",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 14.401868918562506,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "koinmeranti.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#ffffff",
+          "background": "#48502a",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 8.548952640363654,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#ffffff",
+          "background": "#48502a",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 8.548952640363654,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#48502a",
+          "background": "#f0efe1",
+          "fontSize": 10,
+          "fontWeight": 750,
+          "ratio": 7.384219856852383,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#363825",
+          "background": "#ecebdb",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 9.988808974774772,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#363825",
+          "background": "#ecebdb",
+          "fontSize": 43.2,
+          "fontWeight": 700,
+          "ratio": 9.988808974774772,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#363825",
+          "background": "#f6f4e7",
+          "fontSize": 24,
+          "fontWeight": 850,
+          "ratio": 10.869160217211139,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#363825",
+          "background": "#f6f4e7",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 10.869160217211139,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#ffffff",
+          "background": "#48502a",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 8.548952640363654,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#363825",
+          "background": "#f6f4e7",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 10.869160217211139,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "koinrasi.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#ffffff",
+          "background": "#254657",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 10.036559470089296,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#ffffff",
+          "background": "#254657",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 10.036559470089296,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#254657",
+          "background": "#edf1f3",
+          "fontSize": 12,
+          "fontWeight": 750,
+          "ratio": 8.830851661882065,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#1b303c",
+          "background": "#edf1f3",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 12.040173006687942,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#1b303c",
+          "background": "#edf1f3",
+          "fontSize": 67.68,
+          "fontWeight": 500,
+          "ratio": 12.040173006687942,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#1b303c",
+          "background": "#edf1f3",
+          "fontSize": 38,
+          "fontWeight": 700,
+          "ratio": 12.040173006687942,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#1b303c",
+          "background": "#edf1f3",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 12.040173006687942,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#ffffff",
+          "background": "#254657",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 10.036559470089296,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#1b303c",
+          "background": "#edf1f3",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 12.040173006687942,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "merakreel.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#11191f",
+          "background": "#bcf36b",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 13.673118445041313,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#11191f",
+          "background": "#bcf36b",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 13.673118445041313,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#bcf36b",
+          "background": "#11191f",
+          "fontSize": 12,
+          "fontWeight": 750,
+          "ratio": 13.673118445041313,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#edf3e8",
+          "background": "#11191f",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 15.715580756811029,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#edf3e8",
+          "background": "#11191f",
+          "fontSize": 59.04,
+          "fontWeight": 700,
+          "ratio": 15.715580756811029,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#bcf36b",
+          "background": "#11191f",
+          "fontSize": 24,
+          "fontWeight": 850,
+          "ratio": 13.673118445041313,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#edf3e8",
+          "background": "#11191f",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 15.715580756811029,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#11191f",
+          "background": "#bcf36b",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 13.673118445041313,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#edf3e8",
+          "background": "#11191f",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 15.715580756811029,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "mustikareel.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#ffffff",
+          "background": "#163c63",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 11.286508295066193,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#ffffff",
+          "background": "#163c63",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 11.286508295066193,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#163c63",
+          "background": "#eaf0f5",
+          "fontSize": 10,
+          "fontWeight": 750,
+          "ratio": 9.825192875824358,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#12263a",
+          "background": "#e4ecf1",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 12.878552493895791,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#12263a",
+          "background": "#e4ecf1",
+          "fontSize": 43.2,
+          "fontWeight": 700,
+          "ratio": 12.878552493895791,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#12263a",
+          "background": "#f1f6fa",
+          "fontSize": 24,
+          "fontWeight": 850,
+          "ratio": 14.151027042193315,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#12263a",
+          "background": "#f1f6fa",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 14.151027042193315,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#ffffff",
+          "background": "#163c63",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 11.286508295066193,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#12263a",
+          "background": "#f1f6fa",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 14.151027042193315,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "padireel.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#ffffff",
+          "background": "#6b2435",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 10.886928217790024,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#ffffff",
+          "background": "#6b2435",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 10.886928217790024,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#6b2435",
+          "background": "#fcf5ed",
+          "fontSize": 12,
+          "fontWeight": 750,
+          "ratio": 10.069339316567737,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#39232b",
+          "background": "#fcf5ed",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 13.40189730523383,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#39232b",
+          "background": "#fcf5ed",
+          "fontSize": 67.68,
+          "fontWeight": 500,
+          "ratio": 13.40189730523383,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#39232b",
+          "background": "#fcf5ed",
+          "fontSize": 38,
+          "fontWeight": 700,
+          "ratio": 13.40189730523383,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#39232b",
+          "background": "#fcf5ed",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 13.40189730523383,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#ffffff",
+          "background": "#6b2435",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 10.886928217790024,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#39232b",
+          "background": "#fcf5ed",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 13.40189730523383,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "pgcempaka.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#141e36",
+          "background": "#b6d6ff",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 11.07543024472553,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#141e36",
+          "background": "#b6d6ff",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 11.07543024472553,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#b6d6ff",
+          "background": "#141e36",
+          "fontSize": 12,
+          "fontWeight": 750,
+          "ratio": 11.07543024472553,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#eef3ff",
+          "background": "#141e36",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 14.896615049352418,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#eef3ff",
+          "background": "#141e36",
+          "fontSize": 59.04,
+          "fontWeight": 700,
+          "ratio": 14.896615049352418,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#b6d6ff",
+          "background": "#141e36",
+          "fontSize": 24,
+          "fontWeight": 850,
+          "ratio": 11.07543024472553,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#eef3ff",
+          "background": "#141e36",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 14.896615049352418,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#141e36",
+          "background": "#b6d6ff",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 11.07543024472553,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#eef3ff",
+          "background": "#141e36",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 14.896615049352418,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "pinangspin.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#ffffff",
+          "background": "#205d70",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 7.3397677521439535,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#ffffff",
+          "background": "#205d70",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 7.3397677521439535,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#205d70",
+          "background": "#edece6",
+          "fontSize": 10,
+          "fontWeight": 750,
+          "ratio": 6.200957443165592,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#1e3035",
+          "background": "#e8e8e2",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 11.162599951670723,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#1e3035",
+          "background": "#e8e8e2",
+          "fontSize": 43.2,
+          "fontWeight": 700,
+          "ratio": 11.162599951670723,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#1e3035",
+          "background": "#f4f1e9",
+          "fontSize": 24,
+          "fontWeight": 850,
+          "ratio": 12.165202251095849,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#1e3035",
+          "background": "#f4f1e9",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 12.165202251095849,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#ffffff",
+          "background": "#205d70",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 7.3397677521439535,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#1e3035",
+          "background": "#f4f1e9",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 12.165202251095849,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "rasiwin.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#ffffff",
+          "background": "#65451c",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 8.672822247428856,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#ffffff",
+          "background": "#65451c",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 8.672822247428856,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#65451c",
+          "background": "#faf5df",
+          "fontSize": 12,
+          "fontWeight": 750,
+          "ratio": 7.925846292146986,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#3c3423",
+          "background": "#faf5df",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 11.238770675593983,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#3c3423",
+          "background": "#faf5df",
+          "fontSize": 67.68,
+          "fontWeight": 500,
+          "ratio": 11.238770675593983,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#3c3423",
+          "background": "#faf5df",
+          "fontSize": 38,
+          "fontWeight": 700,
+          "ratio": 11.238770675593983,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#3c3423",
+          "background": "#faf5df",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 11.238770675593983,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#ffffff",
+          "background": "#65451c",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 8.672822247428856,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#3c3423",
+          "background": "#faf5df",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 11.238770675593983,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "reelcendana.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#101e27",
+          "background": "#86d8da",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 10.386428322803496,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#101e27",
+          "background": "#86d8da",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 10.386428322803496,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#86d8da",
+          "background": "#101e27",
+          "fontSize": 12,
+          "fontWeight": 750,
+          "ratio": 10.386428322803496,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#e5f1f4",
+          "background": "#101e27",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 14.728775755266785,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#e5f1f4",
+          "background": "#101e27",
+          "fontSize": 59.04,
+          "fontWeight": 700,
+          "ratio": 14.728775755266785,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#86d8da",
+          "background": "#101e27",
+          "fontSize": 24,
+          "fontWeight": 850,
+          "ratio": 10.386428322803496,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#e5f1f4",
+          "background": "#101e27",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 14.728775755266785,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#101e27",
+          "background": "#86d8da",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 10.386428322803496,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#e5f1f4",
+          "background": "#101e27",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 14.728775755266785,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "reelsagara.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#ffffff",
+          "background": "#254d41",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 9.4742059654619,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#ffffff",
+          "background": "#254d41",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 9.4742059654619,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#254d41",
+          "background": "#ebebe3",
+          "fontSize": 10,
+          "fontWeight": 750,
+          "ratio": 7.906439667475461,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#263b32",
+          "background": "#e6e8de",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 9.67016700643099,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#263b32",
+          "background": "#e6e8de",
+          "fontSize": 43.2,
+          "fontWeight": 700,
+          "ratio": 9.67016700643099,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#263b32",
+          "background": "#f2f1e8",
+          "fontSize": 24,
+          "fontWeight": 850,
+          "ratio": 10.55997686264603,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#263b32",
+          "background": "#f2f1e8",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 10.55997686264603,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#ffffff",
+          "background": "#254d41",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 9.4742059654619,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#263b32",
+          "background": "#f2f1e8",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 10.55997686264603,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "reelsalak.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#ffffff",
+          "background": "#253b78",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 10.630424735939306,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#ffffff",
+          "background": "#253b78",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 10.630424735939306,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#253b78",
+          "background": "#f0f3fa",
+          "fontSize": 12,
+          "fontWeight": 750,
+          "ratio": 9.570275430434975,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#192b45",
+          "background": "#f0f3fa",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 12.836409229048348,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#192b45",
+          "background": "#f0f3fa",
+          "fontSize": 67.68,
+          "fontWeight": 500,
+          "ratio": 12.836409229048348,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#192b45",
+          "background": "#f0f3fa",
+          "fontSize": 38,
+          "fontWeight": 700,
+          "ratio": 12.836409229048348,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#192b45",
+          "background": "#f0f3fa",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 12.836409229048348,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#ffffff",
+          "background": "#253b78",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 10.630424735939306,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#192b45",
+          "background": "#f0f3fa",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 12.836409229048348,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "rotanspin.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#152726",
+          "background": "#b8e2cf",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 10.975344398239603,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#152726",
+          "background": "#b8e2cf",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 10.975344398239603,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#b8e2cf",
+          "background": "#152726",
+          "fontSize": 12,
+          "fontWeight": 750,
+          "ratio": 10.975344398239603,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#e9f4ed",
+          "background": "#152726",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 13.797599894509764,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#e9f4ed",
+          "background": "#152726",
+          "fontSize": 59.04,
+          "fontWeight": 700,
+          "ratio": 13.797599894509764,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#b8e2cf",
+          "background": "#152726",
+          "fontSize": 24,
+          "fontWeight": 850,
+          "ratio": 10.975344398239603,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#e9f4ed",
+          "background": "#152726",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 13.797599894509764,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#152726",
+          "background": "#b8e2cf",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 10.975344398239603,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#e9f4ed",
+          "background": "#152726",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 13.797599894509764,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "slotkenari.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#ffffff",
+          "background": "#8b3b24",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 7.639546323045153,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#ffffff",
+          "background": "#8b3b24",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 7.639546323045153,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#8b3b24",
+          "background": "#f7ebe0",
+          "fontSize": 10,
+          "fontWeight": 750,
+          "ratio": 6.517088650775477,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#452b24",
+          "background": "#f4e6da",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 10.576983866189565,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#452b24",
+          "background": "#f4e6da",
+          "fontSize": 43.2,
+          "fontWeight": 700,
+          "ratio": 10.576983866189565,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#452b24",
+          "background": "#fbf1e6",
+          "fontSize": 24,
+          "fontWeight": 850,
+          "ratio": 11.592251206286985,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#452b24",
+          "background": "#fbf1e6",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 11.592251206286985,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#ffffff",
+          "background": "#8b3b24",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 7.639546323045153,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#452b24",
+          "background": "#fbf1e6",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 11.592251206286985,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "slotpurnama.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#ffffff",
+          "background": "#1a5155",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 8.928306915120327,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#ffffff",
+          "background": "#1a5155",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 8.928306915120327,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#1a5155",
+          "background": "#eef6f2",
+          "fontSize": 12,
+          "fontWeight": 750,
+          "ratio": 8.120463681994096,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#1d3433",
+          "background": "#eef6f2",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 12.003137227340714,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#1d3433",
+          "background": "#eef6f2",
+          "fontSize": 67.68,
+          "fontWeight": 500,
+          "ratio": 12.003137227340714,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#1d3433",
+          "background": "#eef6f2",
+          "fontSize": 38,
+          "fontWeight": 700,
+          "ratio": 12.003137227340714,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#1d3433",
+          "background": "#eef6f2",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 12.003137227340714,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#ffffff",
+          "background": "#1a5155",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 8.928306915120327,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#1d3433",
+          "background": "#eef6f2",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 12.003137227340714,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "spinkemuning.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#211b23",
+          "background": "#f2c36b",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 10.270289936952716,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#211b23",
+          "background": "#f2c36b",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 10.270289936952716,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#f2c36b",
+          "background": "#211b23",
+          "fontSize": 12,
+          "fontWeight": 750,
+          "ratio": 10.270289936952716,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#f3ece5",
+          "background": "#211b23",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 14.401868918562506,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#f3ece5",
+          "background": "#211b23",
+          "fontSize": 59.04,
+          "fontWeight": 700,
+          "ratio": 14.401868918562506,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#f2c36b",
+          "background": "#211b23",
+          "fontSize": 24,
+          "fontWeight": 850,
+          "ratio": 10.270289936952716,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#f3ece5",
+          "background": "#211b23",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 14.401868918562506,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#211b23",
+          "background": "#f2c36b",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 10.270289936952716,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#f3ece5",
+          "background": "#211b23",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 14.401868918562506,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "spinmatoa.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#ffffff",
+          "background": "#48502a",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 8.548952640363654,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#ffffff",
+          "background": "#48502a",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 8.548952640363654,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#48502a",
+          "background": "#f0efe1",
+          "fontSize": 10,
+          "fontWeight": 750,
+          "ratio": 7.384219856852383,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#363825",
+          "background": "#ecebdb",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 9.988808974774772,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#363825",
+          "background": "#ecebdb",
+          "fontSize": 43.2,
+          "fontWeight": 700,
+          "ratio": 9.988808974774772,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#363825",
+          "background": "#f6f4e7",
+          "fontSize": 24,
+          "fontWeight": 850,
+          "ratio": 10.869160217211139,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#363825",
+          "background": "#f6f4e7",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 10.869160217211139,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#ffffff",
+          "background": "#48502a",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 8.548952640363654,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#363825",
+          "background": "#f6f4e7",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 10.869160217211139,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "domain": "tanahspin.com",
+      "pairs": [
+        {
+          "selector": ".r-market",
+          "color": "#ffffff",
+          "background": "#254657",
+          "fontSize": 12,
+          "fontWeight": 650,
+          "ratio": 10.036559470089296,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-button",
+          "color": "#ffffff",
+          "background": "#254657",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 10.036559470089296,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-eyebrow",
+          "color": "#254657",
+          "background": "#edf1f3",
+          "fontSize": 12,
+          "fontWeight": 750,
+          "ratio": 8.830851661882065,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-hero-copy",
+          "color": "#1b303c",
+          "background": "#edf1f3",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 12.040173006687942,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": "h1",
+          "color": "#1b303c",
+          "background": "#edf1f3",
+          "fontSize": 67.68,
+          "fontWeight": 500,
+          "ratio": 12.040173006687942,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-brand",
+          "color": "#1b303c",
+          "background": "#edf1f3",
+          "fontSize": 38,
+          "fontWeight": 700,
+          "ratio": 12.040173006687942,
+          "required": 3,
+          "passed": true
+        },
+        {
+          "selector": ".r-header nav",
+          "color": "#1b303c",
+          "background": "#edf1f3",
+          "fontSize": 14,
+          "fontWeight": 650,
+          "ratio": 12.040173006687942,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-closing",
+          "color": "#ffffff",
+          "background": "#254657",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 10.036559470089296,
+          "required": 4.5,
+          "passed": true
+        },
+        {
+          "selector": ".r-footer",
+          "color": "#1b303c",
+          "background": "#edf1f3",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "ratio": 12.040173006687942,
+          "required": 4.5,
+          "passed": true
+        }
+      ],
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "event": "image-ready",
+    "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:81eecc8bdd8cc5094523f32aad205f5359114f25",
+    "id": "sha256:6988efe9b1c4596a98647615fc7128ebae1c72f697ddea72f0247f8b7c3efdf9",
+    "digests": [
+      "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:6988efe9b1c4596a98647615fc7128ebae1c72f697ddea72f0247f8b7c3efdf9"
+    ]
+  },
+  {
+    "event": "image-ready",
+    "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:93d54aa9b9d8bb6c09efbfed9cd155043fb09fcf",
+    "id": "sha256:d3000859ebf1824d6cbc668d89e676441746848c3994f0088162f38687f5ea9f",
+    "digests": [
+      "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin@sha256:d3000859ebf1824d6cbc668d89e676441746848c3994f0088162f38687f5ea9f"
+    ]
+  },
+  {
+    "event": "image-ready",
+    "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:69d6b0fcc27883ec25a84994c2d29d86406f2b3c",
+    "id": "sha256:ce47f9d9902c989f59c1c95a9293f0d99102f5f3838e0489a918f60e9af31f6a",
+    "digests": [
+      "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:ce47f9d9902c989f59c1c95a9293f0d99102f5f3838e0489a918f60e9af31f6a"
+    ]
+  },
+  {
+    "event": "containers-started",
+    "count": 30
+  }
+]

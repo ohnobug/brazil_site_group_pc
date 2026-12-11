@@ -1,0 +1,17 @@
+[
+  {
+    "event": "backed-up",
+    "backup": "/opt/brazil-site-group/backups/indonesia-batch2-20261211/20261211T074729Z",
+    "savedAt": "2026-12-11T07:47:33.959637+00:00",
+    "targetSites": 0,
+    "totals": {
+      "sites": 14,
+      "categories": 9,
+      "articles": 15,
+      "tasks": 15,
+      "published": 15,
+      "analytics_sites": 14
+    },
+    "scope": "thirty new Indonesian sites; originals and existing sites are retained"
+  }
+]

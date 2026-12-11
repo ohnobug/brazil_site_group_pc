@@ -1,0 +1,22 @@
+[
+  {
+    "event": "existing-system-preserved",
+    "existingNativeSites": 14,
+    "originalIdentityAndEnablementPreserved": true,
+    "counts": {
+      "sites": 14,
+      "categories": 9,
+      "articles": 15,
+      "tasks": 15,
+      "published": 15,
+      "analytics_sites": 14
+    },
+    "passed": true,
+    "originalGatewayConfigPreserved": true,
+    "managementImages": {
+      "pc": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:1cf3576d8e40aad841244830c2bf79f201e0e0f2",
+      "api": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:ca2b8dad53a9b7d078c79420504de43dd5359e1a",
+      "admin": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:93d54aa9b9d8bb6c09efbfed9cd155043fb09fcf"
+    }
+  }
+]
