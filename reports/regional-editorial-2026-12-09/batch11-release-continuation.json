@@ -1,0 +1,46 @@
+{
+  "createdAt": "2026-12-11T10:33:33.891Z",
+  "batch": "11",
+  "reviewedArticles": 6,
+  "reviewedAssetsRevision": "36138c57482516f61c636f0ffa8c36cdcf005194",
+  "ciJob": "brazil-site-group-pc-editorial-20261209",
+  "ciBuild": 9,
+  "preconditions": {
+    "checkedAt": "2026-12-11T10:31:03.099Z",
+    "reviewedArticles": 6,
+    "frozenFiles": {
+      "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/11/approvals.json": "72472ee47038516a5290e05b37340d815a3feff84c57c015f1d1aac50d9cbfe4",
+      "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/11/patches.json": "28d96d94be303e347c81789ba7828b66c1a4dfe82a34bc2298c7e5578732e20d",
+      "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/11/image-manifest.json": "a81e3ef94bea5869db3c22cc2c29ca7be2db289c6d2d964d9b2111805a96d1e4",
+      "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/11/approved/region_art_dilagslots_2c51271e0b5f45.json": "1cc61fc39195d1d68ff4280e82cd3f1280cd5817c6fe76e98969d96fa3922d30",
+      "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/11/approved/region_art_gintoslots_42009b86bd0082.json": "068ed9efbd24d9b83aef5d3e0d5fae3ec58d0dded47f50b237ce9499f8be7570",
+      "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/11/approved/region_art_habagatbet_71e041dbd9e6aa.json": "8ad4662884ca49c96ecaebd669655b05c2501311583e182ffea37cfa8d7bce0e",
+      "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/11/approved/region_art_himigbet_3a566fe51a0dd4.json": "318653f42135d90db9d0d9e207138224aaa288099615d9ffe503efb249546cda",
+      "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/11/approved/region_art_mahikaslots_a8db4539b37b96.json": "f60550bafa52439cd1933bf5e9eefef2985ed5269c5e86c7c25c979f6cc74c60",
+      "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/11/approved/region_art_pinasslots_801a34cc7e7550.json": "3307a89618054d9203ee0429f1176897de8b318601576b566b3d67a4fa7d0fa5"
+    },
+    "ciBuild": 9,
+    "ciBuilding": true,
+    "currentRuntime": {
+      "images": {
+        "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:56034e057a5546f8f3beda0007b012fb135f60bb",
+        "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:167f2bab6db53e8594ce7b77e84264b3b71ff1dc",
+        "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:ba0d1d46c0fe9285f2d5ca5bd664d9287e8bc431"
+      }
+    },
+    "productionMutations": false
+  },
+  "flow": [
+    "Wait for CI success and validate built revision",
+    "Recheck frozen editorial approvals and article preconditions",
+    "Preserve the current API/admin images; stop if another task changes PC",
+    "Validate candidate and promote PC",
+    "Publish the six already reviewed bodies",
+    "Verify Native records, complete runtime and 12 live browser scenes"
+  ],
+  "scope": "No unreviewed draft can be approved or published by this worker. No data rollback or other service deployment.",
+  "recovery": {
+    "toolingRevert": "git revert --no-edit release/editorial-batch11-continuation-20261211",
+    "scope": "Stop only this batch release worker before reverting its controller. Preserve articles, messages, database, captures and all source/derived media. No data rollback."
+  }
+}
