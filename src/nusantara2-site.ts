@@ -26,8 +26,8 @@ export function createSiteApp(domain:string,options:{content?:Reader;rich?:boole
   next();
  });
  app.use('/nusantara2/source/'+profile.key,express.static(join(process.cwd(),'public/nusantara2/source',profile.key),{index:false,dotfiles:'deny',maxAge:'1h',fallthrough:false}));
- app.get('/nusantara2/site.css',(_req,res)=>res.sendFile(join(process.cwd(),'public/nusantara2/site.css')));
- app.get('/nusantara2/brands/'+profile.key+'.svg',(_req,res)=>res.sendFile(join(process.cwd(),'public/nusantara2/brands',profile.key+'.svg')));
+ app.get('/nusantara2/site.css',(_req,res)=>res.sendFile('site.css',{root:join(process.cwd(),'public/nusantara2')}));
+ app.get('/nusantara2/brands/'+profile.key+'.svg',(_req,res)=>res.sendFile(profile.key+'.svg',{root:join(process.cwd(),'public/nusantara2/brands')}));
  if(options.rich!==false&&process.env.SITE_VIEW!=='basic'){
   try{const rich=require('./nusantara2') as {nusantara2Middleware:(r:Reader)=>express.RequestHandler};app.use(rich.nusantara2Middleware(content));}
   catch(error){if((error as NodeJS.ErrnoException).code!=='MODULE_NOT_FOUND')throw error;}
