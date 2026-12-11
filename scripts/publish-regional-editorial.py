@@ -12,6 +12,11 @@ changes=plan['patches']; ids={p['id'] for p in changes}; assert len(ids)==len(ch
 assert all(p['siteId'] in allowed and set(p['changes'])=={'title','summary','body'} for p in changes)
 db=Database(os.environ['DATABASE_URL']); digest=lambda s:hashlib.sha256(s.encode()).hexdigest()
 emit=lambda v:print(json.dumps(v,ensure_ascii=False),flush=True)
+
+def matches_previous_prepared_changes(article,patch):
+ previous=patch.get('previousPreparedChanges')
+ return (isinstance(previous,dict) and set(previous)=={'title','summary','body'}
+         and all(article.get(k)==v for k,v in previous.items()))
 tid=lambda p:'regional_edit_'+digest(plan['batchId']+p['id']+p['afterBodySha256'])[:40]
 if action=='backup':
  with db.connect() as c:
@@ -33,7 +38,9 @@ if action in ['check','prepare']:
   assert a['siteId']==p['siteId'] and a['language']==p['language'],'Scope mismatch'
   if a['title']==p['changes']['title'] and a['body']==p['changes']['body']:continue
   assert digest(b['body'])==p['expectedPublishedBodySha256'],'Live content changed since snapshot: '+p['id']
-  assert not publication_has_changes(a,b),'Unpublished managed edit must be preserved: '+p['id']
+  # An amended approval may replace this task's own exact staged fields.
+  # Any different body, title or summary remains protected as a managed edit.
+  assert not publication_has_changes(a,b) or matches_previous_prepared_changes(a,p),'Unpublished managed edit must be preserved: '+p['id']
  if action=='check':emit({'event':'preflight','articles':len(changes),'totals':before_totals});sys.exit(0)
  now=datetime.now(timezone.utc).isoformat()
  with db.connect() as c:
