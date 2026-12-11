@@ -1,0 +1,440 @@
+{
+  "batchId": "regional-editorial-20261211-06",
+  "createdAt": "2026-12-11T02:04:36.593Z",
+  "siteIds": [
+    "region_sinagslots",
+    "region_perlasslots",
+    "region_gintoslots",
+    "region_talaslots",
+    "region_alonslots",
+    "region_ligayaslots",
+    "region_kislapslots",
+    "region_saganaslots",
+    "region_bituinslots",
+    "region_mutyaslots",
+    "region_cebuslots",
+    "region_luzonslots",
+    "region_davaoslots",
+    "region_pinasslots",
+    "region_visayasslots",
+    "region_mindanaoslots",
+    "region_mahikaslots",
+    "region_dilagslots",
+    "region_hirayaslots",
+    "region_hiyasslots",
+    "region_harayabet",
+    "region_hiwagabet",
+    "region_silahisbet",
+    "region_dalisaybet",
+    "region_liwaywaybet",
+    "region_silakbobet",
+    "region_amihanbet",
+    "region_habagatbet",
+    "region_himigbet",
+    "region_hirangbet",
+    "region_padmaslots",
+    "region_meghnaslots",
+    "region_jamunaslots",
+    "region_bongoslots",
+    "region_dhakaslots",
+    "region_sylhetslots",
+    "region_khulnaslots",
+    "region_akashslots",
+    "region_nodislots",
+    "region_meghslots",
+    "region_shonaslots",
+    "region_rangpurslots",
+    "region_kusumslots",
+    "region_fagunslots",
+    "region_notunslots",
+    "region_sobujslots",
+    "region_chomokslots",
+    "region_bijoyslots",
+    "region_shokalslots",
+    "region_rupshaslots",
+    "region_jhilikbet",
+    "region_jochhonabet",
+    "region_ronginbet",
+    "region_rupalibet",
+    "region_shonarbet",
+    "region_polashbet",
+    "region_bokulbet",
+    "region_shiulibet",
+    "region_jhinukbet",
+    "region_mitalibet"
+  ],
+  "patches": [
+    {
+      "id": "region_art_alonslots_02bbd4dfbeadbb",
+      "siteId": "region_alonslots",
+      "domain": "alonslots.com",
+      "path": "/policies/using-this-information-website",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "534a5f1c941dd9f8dc3e2ce7f2ecad7268053403ded47483ed938582600d442d",
+      "before": {
+        "title": "Using this information website · Alon Slots",
+        "summary": "Information for readers in the Philippines about this guide website and its scope.",
+        "body": "<h2>Purpose and audience</h2><p>This independent information website serves readers in the Philippines in Philippine English. It publishes game introductions and practical guides.</p><h2>Website scope</h2><p>This website does not operate games, provide player accounts, take deposits or wagers, or process withdrawals. References to game or studio names identify the subject of an editorial page; they do not establish a partnership or local availability.</p><h2>Using reference information</h2><p>Reference material is edited for the intended audience. A source website’s promotions, payments, identity requirements and operating terms do not apply to this information website. Verify time-sensitive details directly with the relevant provider.</p><h2>Editorial updates</h2><p>Content is managed as individual articles and may be corrected or updated. A game description is information for reading, rather than a guarantee about a future result.</p>"
+      },
+      "changes": {
+        "title": "Using This Information Website: A Practical Reader Checklist for Alon Slots",
+        "summary": "A step-by-step orientation for Philippine readers on what Alon Slots covers, what falls outside its scope, and how to approach each article with the right expectations.",
+        "body": "<h2>Why a Reader Checklist Matters</h2><p>Imagine you are browsing game articles in the evening, curious about how a particular title works. You open a page, read a detailed description of its mechanics, and then wonder: can I sign up through this site? Is the bonus mentioned here still valid? These are reasonable questions, and the answers depend on understanding what this kind of website actually does.</p><p>Alon Slots is an independent information website written in Philippine English for readers in the Philippines. Its pages introduce games and explain how they work. The site does not operate games, create player accounts, accept deposits or wagers, or process withdrawals. When a game name or studio name appears in an article, it identifies the subject of that editorial piece — it does not establish a partnership or local availability.</p><h2>Checklist Item 1: Separate Editorial Content from Operator Promotions</h2><p>Every article here is edited for clarity within the scope of publicly available information. A game description is information for reading, not a guarantee about a future result. If you encounter a promotion, payment method, identity requirement, or operating term on a game provider's own website, those details belong to that provider alone. They do not carry over to this site.</p><h2>Checklist Item 2: Verify Time-Sensitive Details Elsewhere</h2><p>Availability windows, promotional terms, and regulatory details change frequently. A reference article does not confirm that an operator’s current offer or conditions still apply. Before acting on any time-sensitive claim you read in an article — whether it concerns a bonus window, a platform rule, or a jurisdictional restriction — confirm it directly with the relevant provider.</p><h2>Checklist Item 3: Use the Right Channel for the Right Need</h2><p>Because this site handles no money and no accounts, it cannot assist with account problems, payment disputes, or operator support. If you notice something that looks incorrect or outdated in an article, you can reach the editorial team through the <a href=\"/contact\">contact page</a>. Corrections are reviewed on a best-effort basis.</p><h2>Checklist Item 4: Treat Every Description as Educational</h2><p>Content is managed article by article and may be corrected or updated over time. No article here predicts results or guarantees outcomes. Understanding this boundary helps you read each piece as a learning resource rather than an instruction manual for action.</p><h2>Frequently Asked Questions</h2><h3>Can I deposit or register through Alon Slots?</h3><p>No. The site does not operate games, provide player accounts, take deposits or wagers, or process withdrawals. For guidance on how account registration works at operators, see the <a href=\"/accounts/account-registration-checklist\">account registration checklist</a>.</p><h3>Does mentioning a game here mean it is available in the Philippines?</h3><p>Not necessarily. A game or studio name in an article identifies the subject of that editorial page. It does not confirm local availability or a partnership.</p><h3>How do I report an error?</h3><p>Use the <a href=\"/contact\">contact page</a> to send editorial feedback. This site cannot help with operator-side issues.</p><p>Keeping these four checklist items in mind helps you get the most from every article without confusing editorial content with an operator's promises. For more on how visit data is handled, read the <a href=\"/policies/privacy-and-visit-statistics\">privacy and visit statistics</a> page.</p>"
+      },
+      "afterBodySha256": "14f5ddc7ba6484e389870086baaff8108c17c7d8373c9285fff13caefd590cd3",
+      "sources": [],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-11T02:04:36.549Z",
+        "words": 500,
+        "minimumSourceWords": 317,
+        "scope": "Full body read; site functions checked against verified implementation. Unsupported partnership claims, universal edition assumptions and empirical claims corrected.",
+        "noImagesInSource": true
+      }
+    },
+    {
+      "id": "region_art_amihanbet_02bbd4dfbeadbb",
+      "siteId": "region_amihanbet",
+      "domain": "amihanbet.com",
+      "path": "/policies/using-this-information-website",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "534a5f1c941dd9f8dc3e2ce7f2ecad7268053403ded47483ed938582600d442d",
+      "before": {
+        "title": "Using this information website · Amihan Bet",
+        "summary": "Information for readers in the Philippines about this guide website and its scope.",
+        "body": "<h2>Purpose and audience</h2><p>This independent information website serves readers in the Philippines in Philippine English. It publishes game introductions and practical guides.</p><h2>Website scope</h2><p>This website does not operate games, provide player accounts, take deposits or wagers, or process withdrawals. References to game or studio names identify the subject of an editorial page; they do not establish a partnership or local availability.</p><h2>Using reference information</h2><p>Reference material is edited for the intended audience. A source website’s promotions, payments, identity requirements and operating terms do not apply to this information website. Verify time-sensitive details directly with the relevant provider.</p><h2>Editorial updates</h2><p>Content is managed as individual articles and may be corrected or updated. A game description is information for reading, rather than a guarantee about a future result.</p>"
+      },
+      "changes": {
+        "title": "Using This Information Website: A Reader's Checklist for Amihan Bet",
+        "summary": "Amihan Bet is an independent information site that publishes game introductions and practical guides for readers in the Philippines. This checklist explains what the site does, what it does not do, and how to read its reference material responsibly.",
+        "body": "<p>Imagine you are browsing game introductions on Amihan Bet, trying to understand how a particular slot works before you decide where to play. You open an article, see a game name, and wonder: <em>Is this site the game operator? Can I sign up here? Are the rules described here official?</em> These are fair questions, and this checklist walks through each one so you can use the site's reference material with a clear understanding of what it is and is not.</p><h2>What Amihan Bet actually is</h2><p>Amihan Bet is an <strong>independent information website</strong> serving readers in the Philippines. It publishes game introductions and practical guides written in Philippine English. When a game or studio name appears on a page, it identifies the subject of that editorial article. It does not mean the site has a partnership with the studio, nor does it confirm that the game is available in any particular market.</p><h2>What the site does not do</h2><p>This is the part that matters most for new readers. Amihan Bet <strong>does not operate games</strong>, <strong>provide player accounts</strong>, <strong>accept deposits or wagers</strong>, or <strong>process withdrawals</strong>. It also does not distribute an independent app. If you land on a page that mentions a specific game, the description is there for reading and reference, not as a gateway to play or register.</p><h2>How to read reference material on the site</h2><p>Every article is edited for the intended audience. However, a source website's promotions, payment methods, identity requirements, and operating terms do not carry over to this information website. If an article references a detail that feels time-sensitive — such as a bonus condition or a platform rule — verify that detail directly with the relevant provider before acting on it.</p><h3>A practical reading habit</h3><p>Think of each article as a starting point, not a final answer. Here is a simple way to approach any game page:</p><ul><li>Read the article to understand the game's structure and features.</li><li>Separate what the article describes from what you still need to confirm elsewhere.</li><li>Check the provider's own official channels for current rules, availability, and terms.</li></ul><h2>Editorial updates and corrections</h2><p>Content on Amihan Bet is managed as individual articles and may be corrected or updated over time. A game description is information for reading — it is not a guarantee about a future result. If you notice something that seems inaccurate, you can reach the editorial team through the <a href=\"/contact\">contact page</a>.</p><h2>Where to go next</h2><p>Once you understand the scope of this site, you can explore further with confidence. The <a href=\"/guides/questions-and-answers\">questions and answers guide</a> covers common reader concerns, and the <a href=\"/policies/privacy-and-visit-statistics\">privacy and visit statistics page</a> explains how the site handles data. For broader context on how to approach online gaming safely, the <a href=\"/policies/safer-play-and-informed-reading\">safer play and informed reading</a> policy is worth a read.</p><h3>Frequently asked questions</h3><dl><dt>Can I create an account on Amihan Bet?</dt><dd>No. The site does not create gaming accounts or handle any player transactions.</dd><dt>Does Amihan Bet guarantee game outcomes?</dt><dd>No. Articles describe game mechanics for informational purposes. No result is guaranteed.</dd><dt>How do I report an error?</dt><dd>Use the <a href=\"/contact\">contact page</a> to send editorial feedback.</dd></dl>"
+      },
+      "afterBodySha256": "a8fc74a91faa23974a7f2f724f2960317270614a561b8a1cc96b6739235dd1f3",
+      "sources": [],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-11T02:04:36.555Z",
+        "words": 497,
+        "minimumSourceWords": 314,
+        "scope": "Full body read; site functions checked against verified implementation. Unsupported partnership claims, universal edition assumptions and empirical claims corrected.",
+        "noImagesInSource": true
+      }
+    },
+    {
+      "id": "region_art_bituinslots_02bbd4dfbeadbb",
+      "siteId": "region_bituinslots",
+      "domain": "bituinslots.com",
+      "path": "/policies/using-this-information-website",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "534a5f1c941dd9f8dc3e2ce7f2ecad7268053403ded47483ed938582600d442d",
+      "before": {
+        "title": "Using this information website · Bituin Slots",
+        "summary": "Information for readers in the Philippines about this guide website and its scope.",
+        "body": "<h2>Purpose and audience</h2><p>This independent information website serves readers in the Philippines in Philippine English. It publishes game introductions and practical guides.</p><h2>Website scope</h2><p>This website does not operate games, provide player accounts, take deposits or wagers, or process withdrawals. References to game or studio names identify the subject of an editorial page; they do not establish a partnership or local availability.</p><h2>Using reference information</h2><p>Reference material is edited for the intended audience. A source website’s promotions, payments, identity requirements and operating terms do not apply to this information website. Verify time-sensitive details directly with the relevant provider.</p><h2>Editorial updates</h2><p>Content is managed as individual articles and may be corrected or updated. A game description is information for reading, rather than a guarantee about a future result.</p>"
+      },
+      "changes": {
+        "title": "Using This Information Website: Why Edition Matters Before You Read Feature Rules",
+        "summary": "A guide to how Bituin Slots works as an editorial resource, why identifying the correct game edition is essential before applying feature rules, and what readers should and should not expect from reference material.",
+        "body": "<h2>What This Website Is — and What It Is Not</h2><p>Bituin Slots is an independent information website for readers in the Philippines. It publishes game introductions and practical guides written in Philippine English. The site does not operate games, provide player accounts, accept deposits or wagers, or process withdrawals. When an article names a game or studio, that reference identifies the editorial subject only; it does not indicate a partnership, sponsorship, or confirm that a title is available at any particular operator.</p><h2>Identify the Edition Before Applying Feature Rules</h2><p>Many slot titles exist in multiple editions — different reel configurations, bonus structures, or themed variants released for different markets or regulatory environments. A feature described for one edition may not apply to another. Before reading any feature rule on this site, check the edition named in the article heading and on any accompanying artwork. Compare any edition label printed in an image with the article subject. An image of a different edition does not establish the rules of the title discussed in the text.</p><p>For example, suppose a reader encounters a guide for a five-reel edition but the artwork in the article shows a three-reel variant. The reader should check the exact title and its rules, rather than treating the illustration as evidence that both editions share a layout. This practice exists because applying rules from the wrong edition can lead to confusion about how a game actually behaves.</p><h2>How Reference Material Is Edited</h2><p>Content is managed as individual articles and may be corrected or updated over time. A source operator's promotions, payment methods, identity requirements, or operating terms are not carried over to this site. Time-sensitive details — such as availability windows or promotional periods — should be verified directly with the relevant provider rather than assumed from an article's publication date.</p><h2>Submitting an Editorial Correction</h2><p>If you spot an inaccuracy or believe a feature description needs updating, you can reach the editorial team through the <a href=\"/contact\">contact page</a>. Messages are accepted without requiring an email address, and a name is optional. This channel is for editorial feedback only; it is not a support line for any game operator or account-related issue.</p><h2>What a Game Description Guarantees</h2><p>A game description on this site is information for reading. It is not a guarantee about any future result, nor a prediction of outcomes. Readers should treat every article as reference material edited for a Filipino audience, not as operational advice.</p>"
+      },
+      "afterBodySha256": "70af6375d8d4ae0bb58ccdb24adbfa85ab97f0f4ec972f5cf6fac595bed1379a",
+      "sources": [],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-11T02:04:36.560Z",
+        "words": 398,
+        "minimumSourceWords": 159,
+        "scope": "Full body read; site functions checked against verified implementation. Unsupported partnership claims, universal edition assumptions and empirical claims corrected.",
+        "noImagesInSource": true
+      }
+    },
+    {
+      "id": "region_art_cebuslots_02bbd4dfbeadbb",
+      "siteId": "region_cebuslots",
+      "domain": "cebuslots.com",
+      "path": "/policies/using-this-information-website",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "534a5f1c941dd9f8dc3e2ce7f2ecad7268053403ded47483ed938582600d442d",
+      "before": {
+        "title": "Using this information website · Cebu Slots",
+        "summary": "Information for readers in the Philippines about this guide website and its scope.",
+        "body": "<h2>Purpose and audience</h2><p>This independent information website serves readers in the Philippines in Philippine English. It publishes game introductions and practical guides.</p><h2>Website scope</h2><p>This website does not operate games, provide player accounts, take deposits or wagers, or process withdrawals. References to game or studio names identify the subject of an editorial page; they do not establish a partnership or local availability.</p><h2>Using reference information</h2><p>Reference material is edited for the intended audience. A source website’s promotions, payments, identity requirements and operating terms do not apply to this information website. Verify time-sensitive details directly with the relevant provider.</p><h2>Editorial updates</h2><p>Content is managed as individual articles and may be corrected or updated. A game description is information for reading, rather than a guarantee about a future result.</p>"
+      },
+      "changes": {
+        "title": "Using This Information Website · Cebu Slots",
+        "summary": "What Cebu Slots publishes, how its editorial pages differ from operator sites, and how to read game and studio references without confusing them with a partnership or availability claim.",
+        "body": "<h2>What This Website Is — and What It Is Not</h2><p>Cebu Slots is an independent information website for readers in the Philippines. It publishes game introductions and practical guides written in Philippine English. The site does not operate games, provide player accounts, accept deposits or wagers, or process withdrawals. When the site mentions a game or studio name, that reference identifies the subject of an editorial page — it does not establish a partnership, endorsement, or local availability of any product.</p><h2>How to Read the Content</h2><p>Every article on this site is edited for the intended audience. Promotions, payment methods, identity requirements, and operating terms you may see on a source website belong to that operator and do not apply here. If you need time-sensitive details — such as current promotions or account procedures — verify them directly with the relevant provider rather than relying on any editorial page.</p><h2>Editorial Updates and Corrections</h2><p>Content is managed as individual articles. Each piece may be corrected or updated as information changes. A game description published here is information for reading; it is not a guarantee about a future result. The directory lists currently published articles and their topics. Use that listing when looking for another page or checking whether a topic is covered.</p><h2>Contacting the Editorial Team</h2><p>If you notice an error or have a correction to suggest, you can reach the editorial team through the <a href=\"/contact\">contact page</a>. The site accepts messages between five and four thousand characters, and you may optionally include a name. This channel is for editorial feedback only — it is not operator support, and the team cannot assist with accounts, deposits, or withdrawals on any gaming platform.</p><h2>Privacy and Tracking</h2><p>The site uses Umami for visit statistics. Message text you submit is not included in tracking events. A security cookie is set for six hours during messaging sessions.</p><h2>What This Site Does Not Do</h2><p>To be direct about the boundaries: Cebu Slots does not distribute an independent app, does not create gaming accounts, and does not handle any financial transactions related to gaming. The site exists to provide readable, edited information. Any operator's business practices, bonuses, or promotional promises are outside its scope and should be attributed only to the operator that makes them.</p><h2>Where to Find More</h2><p>You can browse the <a href=\"/directory\">directory</a> for a full list of published articles, use the <a href=\"/search\">search</a> function to locate a specific topic, or visit the <a href=\"/guides\">guides</a> section for practical reference material. For details on how visit data is handled, see the <a href=\"/policies/privacy-and-visit-statistics\">privacy and visit statistics</a> page.</p>"
+      },
+      "afterBodySha256": "89b817ec26d621807599e94e9d52180c5f5d51041145ab4d9c17beb874514937",
+      "sources": [],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-11T02:04:36.568Z",
+        "words": 413,
+        "minimumSourceWords": 129,
+        "scope": "Full body read; site functions checked against verified implementation. Unsupported partnership claims, universal edition assumptions and empirical claims corrected.",
+        "noImagesInSource": true
+      }
+    },
+    {
+      "id": "region_art_dalisaybet_02bbd4dfbeadbb",
+      "siteId": "region_dalisaybet",
+      "domain": "dalisaybet.com",
+      "path": "/policies/using-this-information-website",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "534a5f1c941dd9f8dc3e2ce7f2ecad7268053403ded47483ed938582600d442d",
+      "before": {
+        "title": "Using this information website · Dalisay Bet",
+        "summary": "Information for readers in the Philippines about this guide website and its scope.",
+        "body": "<h2>Purpose and audience</h2><p>This independent information website serves readers in the Philippines in Philippine English. It publishes game introductions and practical guides.</p><h2>Website scope</h2><p>This website does not operate games, provide player accounts, take deposits or wagers, or process withdrawals. References to game or studio names identify the subject of an editorial page; they do not establish a partnership or local availability.</p><h2>Using reference information</h2><p>Reference material is edited for the intended audience. A source website’s promotions, payments, identity requirements and operating terms do not apply to this information website. Verify time-sensitive details directly with the relevant provider.</p><h2>Editorial updates</h2><p>Content is managed as individual articles and may be corrected or updated. A game description is information for reading, rather than a guarantee about a future result.</p>"
+      },
+      "changes": {
+        "title": "Using This Information Website: Key Terms and What They Mean on Dalisay Bet",
+        "summary": "A plain-language guide to the terminology used on Dalisay Bet — an independent information site for readers in the Philippines — explaining what each term covers, what it does not cover, and how to read the site's reference material responsibly.",
+        "body": "<h2>Why Terminology Matters Before You Read</h2><p>Picture a reader in the Philippines who opens an article on Dalisay Bet about a slot game. The article mentions a studio name, a feature called a \"scatter,\" and a term like \"volatility.\" The reader pauses and wonders: does this site let me play? Is the studio connected to Dalisay Bet? Can I trust the description? These are fair questions, and the answers depend on understanding what each piece of terminology actually means <em>on this particular site</em>.</p><p>Dalisay Bet is an <strong>independent information website</strong>. It publishes game introductions and practical guides for readers in the Philippines. It does not operate games, provide player accounts, take deposits or wagers, or process withdrawals. Every term used in its articles carries a specific editorial meaning that differs from how the same words might be used on a gaming platform.</p><h2>\"Independent\" — What It Covers and What It Does Not</h2><p>When Dalisay Bet describes itself as independent, it means the site has no operational role in gaming. It does not create accounts, handle money, or run any game. The word does not imply any certification, audit, or regulatory endorsement. It simply distinguishes the site's editorial function from an operator's commercial function.</p><p>References to game or studio names on Dalisay Bet identify the subject of an editorial page. They do not establish a partnership, a sponsorship, or confirm that a game is available in a particular country or region.</p><h2>\"Reference Material\" — Reading It as Information, Not Instruction</h2><p>Articles on this site are edited for the intended audience. A game description is information for reading, rather than a guarantee about a future result. Content is managed as individual articles and may be corrected or updated over time. If a description seems outdated or unclear, the <a href=\"/contact\">contact page</a> is available for editorial feedback about this site's content — not for operator support or account issues.</p><p>For readers who want to understand how to evaluate game descriptions critically, the <a href=\"/guides/questions-and-answers\">questions and answers</a> guide covers general topics. To learn how to locate a provider's own support channels, see <a href=\"/guides/finding-provider-support\">finding provider support</a>.</p><h2>\"Guide\" — A Practical Explanation, Not a Tutorial for This Site</h2><p>Guides on Dalisay Bet explain concepts such as how offer conditions work, what to check in a mobile download, or how payment records are typically organised. These guides help readers assess information they encounter elsewhere. They do not describe services that Dalisay Bet itself offers. For example, the <a href=\"/payments/payment-checks-and-transaction-records\">payment checks and transaction records</a> guide explains what transaction records generally contain — it does not mean Dalisay Bet processes any payment.</p><p>Similarly, the <a href=\"/accounts/account-registration-checklist\">account registration checklist</a> walks through what a typical registration process involves at a provider. Dalisay Bet does not create or manage gaming accounts.</p><h2>\"Directory\" and \"Search\" — Finding Articles</h2><p>The <a href=\"/directory\">directory</a> lists published articles so readers can browse by topic. The <a href=\"/search\">search</a> function lets readers look for specific terms or game names. Both tools help locate editorial content; neither connects a reader to a game or a provider's platform.</p><h2>Privacy and Visit Statistics</h2><p>Dalisay Bet uses Umami for visit statistics. Message text submitted through the contact form is not included in tracking events. For a full explanation of how data is handled, read the <a href=\"/policies/privacy-and-visit-statistics\">privacy and visit statistics</a> policy.</p><h2>Frequently Asked Questions</h2><h3>Does Dalisay Bet accept deposits or wagers?</h3><p>No. The site does not operate games, accept deposits or wagers, or process withdrawals. It publishes information only.</p><h3>Can I get help with a gaming account through this site?</h3><p>No. Account issues must be directed to the relevant provider. This site can explain general concepts through guides like <a href=\"/accounts/account-access-and-security\">account access and security</a>, but it cannot resolve account-specific problems.</p><h3>What should I do if an article seems wrong?</h3><p>Use the <a href=\"/contact\">contact page</a> to flag it for editorial review. Content may be corrected or updated.</p>"
+      },
+      "afterBodySha256": "9d91038380c22aabacbdd5c93581b88cbfcd49daa2caf50d8068091b513ad45c",
+      "sources": [],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-11T02:04:36.572Z",
+        "words": 612,
+        "minimumSourceWords": 268,
+        "scope": "Full body read; site functions checked against verified implementation. Unsupported partnership claims, universal edition assumptions and empirical claims corrected.",
+        "noImagesInSource": true
+      }
+    },
+    {
+      "id": "region_art_davaoslots_02bbd4dfbeadbb",
+      "siteId": "region_davaoslots",
+      "domain": "davaoslots.com",
+      "path": "/policies/using-this-information-website",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "534a5f1c941dd9f8dc3e2ce7f2ecad7268053403ded47483ed938582600d442d",
+      "before": {
+        "title": "Using this information website · Davao Slots",
+        "summary": "Information for readers in the Philippines about this guide website and its scope.",
+        "body": "<h2>Purpose and audience</h2><p>This independent information website serves readers in the Philippines in Philippine English. It publishes game introductions and practical guides.</p><h2>Website scope</h2><p>This website does not operate games, provide player accounts, take deposits or wagers, or process withdrawals. References to game or studio names identify the subject of an editorial page; they do not establish a partnership or local availability.</p><h2>Using reference information</h2><p>Reference material is edited for the intended audience. A source website’s promotions, payments, identity requirements and operating terms do not apply to this information website. Verify time-sensitive details directly with the relevant provider.</p><h2>Editorial updates</h2><p>Content is managed as individual articles and may be corrected or updated. A game description is information for reading, rather than a guarantee about a future result.</p>"
+      },
+      "changes": {
+        "title": "How to Read Game Pages on Davao Slots: What the Terminology Means Here",
+        "summary": "An explanation of the editorial terms used across Davao Slots game pages — what a game description covers, what a provider reference signals, and how to distinguish informational content from operator-specific conditions.",
+        "body": "<h2>Why Terminology on an Information Site Needs Its Own Explanation</h2><p>Imagine you open a game page on Davao Slots and see words like \"provider,\" \"reference material\" and \"editorial article.\" If you have visited operator websites before, some of those terms might carry assumptions that do not apply here. This page clarifies what each piece of vocabulary actually means within this site's scope, so you can read every article with the right expectations.</p><h2>\"Independent Information Website\" — What That Phrase Covers</h2><p>Davao Slots is an independent information website written in Philippine English for readers in the Philippines. Here the word <em>independent</em> distinguishes this website’s informational role from a game operator’s services. Naming a studio or title in an article does not itself establish a partnership or endorsement. The word <em>information</em> means every page exists to explain concepts, describe game mechanics in editorial terms, and help readers understand terminology before they encounter it elsewhere. The site does not run, host or operate any game, does not create or manage gaming accounts, does not accept deposits or wagers, does not process withdrawals, and does not distribute a standalone application or APK.</p><h2>\"Game Title\" and \"Provider\" as Editorial References</h2><p>When a game name or studio name appears on a Davao Slots page, it identifies the subject of that editorial article. It does not indicate a partnership, sponsorship, or confirmed availability in any particular market. A provider reference tells you who developed or published the game being described — nothing more. If you need to know whether a specific game is available in your region or through a particular platform, that information must come from the provider or operator directly, not from an editorial description.</p><h2>\"Reference Material\" and Time-Sensitive Details</h2><p>Each article on this site is edited for clarity within its editorial scope. However, promotions, payment methods, identity-verification requirements and operating terms that appear on a provider's own website belong to that provider alone. They do not transfer to this information site. A hypothetical example: if you read about a bonus condition on a game page and want to know whether that bonus is currently active, the editorial summary here is not the place to confirm it. Time-sensitive details should be verified directly with the relevant provider.</p><h2>\"Editorial Article\" — What a Description Is and Is Not</h2><p>A game description published here is information for reading; it is not a guarantee about any future outcome. Content is maintained as individual articles and may be corrected or updated when errors are identified. If you notice something that needs clarification, you can reach the editorial team through the <a href=\"/contact\">contact page</a>. A name is optional, and no email address is required to send a message.</p><h2>Privacy and Visit Statistics</h2><p>Visit statistics are collected through Umami analytics. Message text you submit through the contact form is not included in tracking events. For a fuller explanation, see the <a href=\"/policies/privacy-and-visit-statistics\">privacy and visit statistics policy</a>.</p><h2>Frequently Asked Questions</h2><h3>Does Davao Slots have its own app?</h3><p>No. The site does not distribute a standalone application or APK.</p><h3>Can I create an account or deposit money here?</h3><p>No. The site does not create gaming accounts, accept deposits, handle wagers or process withdrawals. For guidance on understanding account and payment concepts, see <a href=\"/accounts/account-access-and-security\">account access and security</a> and <a href=\"/payments/payment-checks-and-transaction-records\">payment checks and transaction records</a>.</p><h3>Is a game listed here available in the Philippines?</h3><p>A listing here does not confirm availability. It identifies the subject of an editorial article only.</p>"
+      },
+      "afterBodySha256": "841af6532c3643e69b984c27283344c3fc64ff884de24857e5af6c300064925a",
+      "sources": [],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-11T02:04:36.575Z",
+        "words": 554,
+        "minimumSourceWords": 389,
+        "scope": "Full body read; site functions checked against verified implementation. Unsupported partnership claims, universal edition assumptions and empirical claims corrected.",
+        "noImagesInSource": true
+      }
+    },
+    {
+      "id": "region_art_harayabet_02bbd4dfbeadbb",
+      "siteId": "region_harayabet",
+      "domain": "harayabet.com",
+      "path": "/policies/using-this-information-website",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "534a5f1c941dd9f8dc3e2ce7f2ecad7268053403ded47483ed938582600d442d",
+      "before": {
+        "title": "Using this information website · Haraya Bet",
+        "summary": "Information for readers in the Philippines about this guide website and its scope.",
+        "body": "<h2>Purpose and audience</h2><p>This independent information website serves readers in the Philippines in Philippine English. It publishes game introductions and practical guides.</p><h2>Website scope</h2><p>This website does not operate games, provide player accounts, take deposits or wagers, or process withdrawals. References to game or studio names identify the subject of an editorial page; they do not establish a partnership or local availability.</p><h2>Using reference information</h2><p>Reference material is edited for the intended audience. A source website’s promotions, payments, identity requirements and operating terms do not apply to this information website. Verify time-sensitive details directly with the relevant provider.</p><h2>Editorial updates</h2><p>Content is managed as individual articles and may be corrected or updated. A game description is information for reading, rather than a guarantee about a future result.</p>"
+      },
+      "changes": {
+        "title": "Using Haraya Bet: How to Tell Information Pages from Operator Services",
+        "summary": "Haraya Bet is an independent reference site for readers in the Philippines. This guide explains what the site publishes, what it does not handle, and how to read its content without confusing editorial information with operator services.",
+        "body": "<h2>Why the Distinction Matters</h2><p>Imagine you are reading an article about a slot game on Haraya Bet and you see a studio name mentioned. You might wonder whether the site can set up an account for you, accept a deposit, or guarantee that the game is available in your area. It cannot. Understanding the boundary between what this site publishes and what an operator provides is essential before you use any information found here.</p><h2>What Haraya Bet Publishes</h2><p>Haraya Bet is an independent information website serving readers in the Philippines. Every article is written in Philippine English and covers game introductions, practical guides, and reference material about game mechanics and terminology. The site currently maintains a collection of informational articles that readers can browse through the <a href=\"/directory\">directory</a> or locate using the <a href=\"/search\">search</a> function.</p><h2>What Haraya Bet Does Not Handle</h2><p>The site does not operate games, create player accounts, accept deposits or wagers, or process withdrawals. It does not distribute any independent application or APK. When a game name or studio name appears in an article, that reference identifies the subject of the editorial page — it does not indicate a partnership, endorsement, or confirm availability in any particular market. If you need to understand how account registration or payment verification works in general terms, the <a href=\"/accounts/account-registration-checklist\">account registration checklist</a> and <a href=\"/payments/payment-checks-and-transaction-records\">payment checks guide</a> explain relevant concepts without directing you to any specific operator.</p><h2>Source Material vs. This Site</h2><p>Reference material published here is edited for the intended audience. Promotions, payment methods, identity requirements, and operating terms that appear on a source website belong to that source and do not apply to Haraya Bet. Time-sensitive details — such as current bonus conditions or regional availability — should be verified directly with the relevant provider. A game description on this site is information for reading; it is not a guarantee about any future result.</p><h2>Editorial Practices and Corrections</h2><p>Content is managed as individual articles and may be corrected or updated. If you notice an error, you can reach the editorial team through the <a href=\"/contact\">contact page</a>. The site accepts messages with an optional name field and a message body between five and four thousand characters. No email address is required to send a message.</p><h2>Privacy and Visit Statistics</h2><p>The website uses Umami for visit statistics. Message text submitted through the contact form is not included in tracking events. A security cookie is set for a limited session window to help protect the messaging function. For full details, see the <a href=\"/policies/privacy-and-visit-statistics\">privacy and visit statistics</a> page.</p><h2>Frequently Asked Questions</h2><h3>Can I play games or deposit money through Haraya Bet?</h3><p>No. The site does not operate games, handle accounts, or process any financial transactions.</p><h3>Does mentioning a game title mean Haraya Bet partners with that studio?</h3><p>No. A game or studio name identifies the subject of an editorial page. It does not establish a partnership or confirm local availability.</p><h3>How do I report an error in an article?</h3><p>Use the <a href=\"/contact\">contact page</a> to submit a correction. Messages are reviewed by the editorial team.</p>"
+      },
+      "afterBodySha256": "e4a5b9daa1f0d743d37c82ff6bfe13d9d0fcf68bfc575162321049487aba8c75",
+      "sources": [],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-11T02:04:36.578Z",
+        "words": 488,
+        "minimumSourceWords": 297,
+        "scope": "Full body read; site functions checked against verified implementation. Unsupported partnership claims, universal edition assumptions and empirical claims corrected.",
+        "noImagesInSource": true
+      }
+    },
+    {
+      "id": "region_art_hirayaslots_02bbd4dfbeadbb",
+      "siteId": "region_hirayaslots",
+      "domain": "hirayaslots.com",
+      "path": "/policies/using-this-information-website",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "534a5f1c941dd9f8dc3e2ce7f2ecad7268053403ded47483ed938582600d442d",
+      "before": {
+        "title": "Using this information website · Hiraya Slots",
+        "summary": "Information for readers in the Philippines about this guide website and its scope.",
+        "body": "<h2>Purpose and audience</h2><p>This independent information website serves readers in the Philippines in Philippine English. It publishes game introductions and practical guides.</p><h2>Website scope</h2><p>This website does not operate games, provide player accounts, take deposits or wagers, or process withdrawals. References to game or studio names identify the subject of an editorial page; they do not establish a partnership or local availability.</p><h2>Using reference information</h2><p>Reference material is edited for the intended audience. A source website’s promotions, payments, identity requirements and operating terms do not apply to this information website. Verify time-sensitive details directly with the relevant provider.</p><h2>Editorial updates</h2><p>Content is managed as individual articles and may be corrected or updated. A game description is information for reading, rather than a guarantee about a future result.</p>"
+      },
+      "changes": {
+        "title": "Using This Information Website: Confirm the Edition Before You Read Feature Rules",
+        "summary": "Hiraya Slots publishes game introductions and guides for readers in the Philippines without operating games, handling accounts, or processing financial transactions. This page explains how to use the site's reference material responsibly, including why confirming the exact edition of a game matters before applying any described feature rule.",
+        "body": "<h2>What This Website Is — and What It Is Not</h2><p>Hiraya Slots is an independent information website serving readers in the Philippines. It publishes game introductions and practical guides written in Philippine English. The site does not operate games, provide player accounts, accept deposits or wagers, or process withdrawals. When a game or studio name appears on an editorial page, it identifies the subject of that article — it does not signal a partnership, sponsorship, or confirm that a title is available in any particular market.</p><h2>Why Edition Matters Before You Read Feature Rules</h2><p>Many slot titles are released in multiple editions — different versions that may carry distinct reel configurations, bonus mechanics, or payline structures. A feature description written for one edition may not apply to another. Before acting on any rule or mechanic described in an article, check the edition name or version label carefully. If an article or image references a specific edition, that edition is the only one the described rules cover. Applying those rules to a different edition without verification can lead to misunderstandings about how a game actually works.</p><p>Consider a hypothetical scenario: a reader finds an article describing a five-reel slot with a cascading-tumble bonus feature. The reader then encounters a different version of the same title — perhaps one with an extra reel row or a modified jackpot system — and assumes the tumble mechanic carries over unchanged. Without confirming the edition label, the reader might expect a feature that simply does not exist in the version they are looking at. Always match the edition name in the article heading or image caption to the version you are reading about before drawing conclusions.</p><h2>How to Use Reference Material on This Site</h2><p>Every article is edited for the intended audience and managed as an individual piece. Content may be corrected or updated over time. A game description here is information for reading — it is not a guarantee about any future result, nor a substitute for checking current details with the relevant provider. Time-sensitive details such as availability, promotions, or operator terms should always be verified directly with the source provider, because those details fall outside this site's scope.</p><p>When you encounter a game article, look for edition identifiers in the title, subheadings, or image descriptions. If an image visibly names a different edition from the article subject, compare the caption and the publisher’s reference before applying any rule. The described rules apply only to the edition covered by the text, not to any other version that may share a similar name.</p><h2>Editorial Contact and Corrections</h2><p>If you notice something that needs clarification or correction, you can reach the editorial team through the <a href=\"/contact\">contact page</a>. The site accepts messages for editorial purposes. You may include a name if you wish, but it is optional. Message text is not included in analytics tracking.</p><h2>Quick FAQ</h2><h3>Does Hiraya Slots let me play or deposit?</h3><p>No. The site publishes information only. It does not handle wagers, deposits, withdrawals, or gaming accounts.</p><h3>Can I rely on an article as a permanent record?</h3><p>Articles may be updated or corrected. For time-sensitive or edition-specific details, always cross-check with the relevant provider.</p><h3>How do I know which edition an article covers?</h3><p>Check the article title, any edition labels in the body text, and image captions. If an edition is not specified, do not assume it is the original or a particular variant. Check the source reference or send an editorial correction identifying the unclear passage.</p>"
+      },
+      "afterBodySha256": "0e7198b292c5a6079e65173a05f04861d4bc82fe1ebeddcebc7860b726b3198b",
+      "sources": [],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-11T02:04:36.582Z",
+        "words": 569,
+        "minimumSourceWords": 399,
+        "scope": "Full body read; site functions checked against verified implementation. Unsupported partnership claims, universal edition assumptions and empirical claims corrected.",
+        "noImagesInSource": true
+      }
+    },
+    {
+      "id": "region_art_hiwagabet_02bbd4dfbeadbb",
+      "siteId": "region_hiwagabet",
+      "domain": "hiwagabet.com",
+      "path": "/policies/using-this-information-website",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "534a5f1c941dd9f8dc3e2ce7f2ecad7268053403ded47483ed938582600d442d",
+      "before": {
+        "title": "Using this information website · Hiwaga Bet",
+        "summary": "Information for readers in the Philippines about this guide website and its scope.",
+        "body": "<h2>Purpose and audience</h2><p>This independent information website serves readers in the Philippines in Philippine English. It publishes game introductions and practical guides.</p><h2>Website scope</h2><p>This website does not operate games, provide player accounts, take deposits or wagers, or process withdrawals. References to game or studio names identify the subject of an editorial page; they do not establish a partnership or local availability.</p><h2>Using reference information</h2><p>Reference material is edited for the intended audience. A source website’s promotions, payments, identity requirements and operating terms do not apply to this information website. Verify time-sensitive details directly with the relevant provider.</p><h2>Editorial updates</h2><p>Content is managed as individual articles and may be corrected or updated. A game description is information for reading, rather than a guarantee about a future result.</p>"
+      },
+      "changes": {
+        "title": "Using This Information Website · Hiwaga Bet",
+        "summary": "A clear guide to what Hiwaga Bet does and does not offer, how to distinguish this site from similarly named platforms, and how to use its reference articles responsibly.",
+        "body": "<h2>What This Website Actually Is</h2><p>Imagine you are browsing for game information in the Philippines and you land on a site called Hiwaga Bet. The name might suggest a gaming platform where you can register, deposit, or play. It is not. Hiwaga Bet is an independent information website. It publishes game introductions and practical guides written in Philippine English for readers here. It does not operate games, provide player accounts, accept deposits or wagers, or process withdrawals.</p><h2>Telling This Site Apart From Similar Names</h2><p>Because the name Hiwaga Bet sounds like it could belong to a gaming operator, a hypothetical reader might mistake an information page for an operator’s service. This page does not establish that any similarly named platform exists or is licensed. A few practical distinctions help:</p><ul><li><strong>No account creation.</strong> This site does not create gaming accounts. If a page asks you to register, deposit, or verify identity for gameplay, you are not on this information website.</li><li><strong>No financial transactions.</strong> Hiwaga Bet does not handle gaming deposits, wagers or withdrawals. References to payments or bonuses on this site explain concepts; they are not offers from this website.</li><li><strong>No independent app distribution.</strong> This site does not distribute a verified independent APK or application.</li><li><strong>Editorial purpose only.</strong> Every article here exists to inform reading. A game description is information, not a guarantee about a future result.</li></ul><p>If you encounter a platform that shares a name or close variation with Hiwaga Bet but offers wagering services, that platform is a separate entity. Mentioning a studio or game name on an editorial page does not establish availability, a partnership or affiliation.</p><h2>How Reference Information Is Managed</h2><p>Content is organised as individual articles that may be corrected or updated over time. Promotions, payment methods, identity requirements, and operating terms you may find on a source operator's website do not apply here. For time-sensitive details such as current promotions or account policies, verify directly with the relevant provider.</p><h2>Getting In Touch for Corrections</h2><p>If you notice an error or have feedback about an article, you can reach the editorial team through the <a href=\"/contact\">contact page</a>. This channel is for editorial corrections and questions about this information website, not for operator support or account issues.</p><h2>Where to Explore Further</h2><p>For guides on understanding account security concepts, payment checks, or safer-play practices, browse the <a href=\"/guides\">guides section</a> or the <a href=\"/directory\">directory</a> of available articles. Each piece is written to help you read game information critically and independently.</p>"
+      },
+      "afterBodySha256": "da1d2ce9c63f1b0d74272b1bc5502daf69d4877bc68a0b357b9768fa5995bbc8",
+      "sources": [],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-11T02:04:36.584Z",
+        "words": 394,
+        "minimumSourceWords": 192,
+        "scope": "Full body read; site functions checked against verified implementation. Unsupported partnership claims, universal edition assumptions and empirical claims corrected.",
+        "noImagesInSource": true
+      }
+    },
+    {
+      "id": "region_art_hiyasslots_02bbd4dfbeadbb",
+      "siteId": "region_hiyasslots",
+      "domain": "hiyasslots.com",
+      "path": "/policies/using-this-information-website",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "534a5f1c941dd9f8dc3e2ce7f2ecad7268053403ded47483ed938582600d442d",
+      "before": {
+        "title": "Using this information website · Hiyas Slots",
+        "summary": "Information for readers in the Philippines about this guide website and its scope.",
+        "body": "<h2>Purpose and audience</h2><p>This independent information website serves readers in the Philippines in Philippine English. It publishes game introductions and practical guides.</p><h2>Website scope</h2><p>This website does not operate games, provide player accounts, take deposits or wagers, or process withdrawals. References to game or studio names identify the subject of an editorial page; they do not establish a partnership or local availability.</p><h2>Using reference information</h2><p>Reference material is edited for the intended audience. A source website’s promotions, payments, identity requirements and operating terms do not apply to this information website. Verify time-sensitive details directly with the relevant provider.</p><h2>Editorial updates</h2><p>Content is managed as individual articles and may be corrected or updated. A game description is information for reading, rather than a guarantee about a future result.</p>"
+      },
+      "changes": {
+        "title": "Using This Information Website · Hiyas Slots",
+        "summary": "What Hiyas Slots covers, what it never handles, and why a game name on an editorial page does not mean partnership or local availability.",
+        "body": "<h2>A Hypothetical Reading Question</h2><p>Imagine a reader in Manila opens an article about a slot title, finishes the page, and then searches for the studio's name expecting to find a link to play. When no such link appears, the reader assumes the site is incomplete or hiding something. That assumption — that an editorial mention signals a working relationship or confirms where a game can be played — is the hypothetical reading problem explored on this page.</p><h2>What Hiyas Slots Actually Is</h2><p>Hiyas Slots is an independent information website serving readers in the Philippines. It publishes game introductions and practical guides written in Philippine English. The purpose is editorial: to help readers understand slot mechanics, terminology, and related topics through written content.</p><h2>What the Site Does Not Handle</h2><p>This website does not operate games, provide player accounts, take deposits or wagers, or process withdrawals. It does not distribute any independent application or APK. These boundaries are absolute — no article, guide, or page on this site creates a pathway to wagering or account creation.</p><h2>Why a Game Name Is Only a Topic Label</h2><p>When a game title or studio name appears on an editorial page here, that reference identifies the subject of the article. It does not establish a partnership, sponsorship, or confirm availability in any particular country. A reader who sees a game discussed might reasonably wonder whether the site facilitates access. It does not. The mention exists solely because the article is about that game.</p><h2>How to Read Reference Material Here</h2><p>Content is edited for the intended Filipino audience. A game description is information for reading, rather than a guarantee about a future result. Promotions, payment methods, identity requirements, and operating terms that may appear on a source operator's website do not apply to this information site. If a detail is time-sensitive — such as a bonus condition or a regulatory change — verify it directly with the relevant provider rather than relying solely on an editorial page here.</p><h2>Corrections and Updates</h2><p>Content is managed as individual articles and may be corrected or updated over time. If something on a page needs clarification, you can reach the editorial team through the <a href=\"/contact\">contact page</a>. Messages sent there are for editorial purposes only; this site does not handle game accounts or transactions.</p><h2>FAQ</h2><dl><dt>Can I deposit money or play games through Hiyas Slots?</dt><dd>No. This website accepts no wagers, deposits, or withdrawals. It is purely informational.</dd><dt>Does mentioning a game mean it is available in the Philippines?</dt><dd>No. A game reference identifies the article subject. It does not confirm availability, licensing, or a partnership.</dd><dt>How do I report an error on an article?</dt><dd>Use the <a href=\"/contact\">contact page</a> to send an editorial correction.</dd></dl>"
+      },
+      "afterBodySha256": "6a735bd94d433a1f15a42da29926cceb03d3336909db3ae24822c112c0dcf175",
+      "sources": [],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-11T02:04:36.587Z",
+        "words": 434,
+        "minimumSourceWords": 389,
+        "scope": "Full body read; site functions checked against verified implementation. Unsupported partnership claims, universal edition assumptions and empirical claims corrected.",
+        "noImagesInSource": true
+      }
+    },
+    {
+      "id": "region_art_kislapslots_02bbd4dfbeadbb",
+      "siteId": "region_kislapslots",
+      "domain": "kislapslots.com",
+      "path": "/policies/using-this-information-website",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "534a5f1c941dd9f8dc3e2ce7f2ecad7268053403ded47483ed938582600d442d",
+      "before": {
+        "title": "Using this information website · Kislap Slots",
+        "summary": "Information for readers in the Philippines about this guide website and its scope.",
+        "body": "<h2>Purpose and audience</h2><p>This independent information website serves readers in the Philippines in Philippine English. It publishes game introductions and practical guides.</p><h2>Website scope</h2><p>This website does not operate games, provide player accounts, take deposits or wagers, or process withdrawals. References to game or studio names identify the subject of an editorial page; they do not establish a partnership or local availability.</p><h2>Using reference information</h2><p>Reference material is edited for the intended audience. A source website’s promotions, payments, identity requirements and operating terms do not apply to this information website. Verify time-sensitive details directly with the relevant provider.</p><h2>Editorial updates</h2><p>Content is managed as individual articles and may be corrected or updated. A game description is information for reading, rather than a guarantee about a future result.</p>"
+      },
+      "changes": {
+        "title": "Reading Base-Game and Feature Sections on Kislap Slots: What Each Part Tells You — and What It Does Not",
+        "summary": "How to distinguish a description of a game’s ordinary layout from a description of its features when reading Kislap Slots, without treating either as a prediction of a future result.",
+        "body": "<h2>Why the Two Sections Exist Separately</h2><p>Imagine you are reading an article about a slot game and you come across a paragraph describing the reel layout and symbol set, followed immediately by a paragraph about a bonus round. When an article separates these topics, read the <strong>base-game description</strong> and the <strong>feature description</strong> as answers to different questions. This is a reading method, rather than a claim that every page follows one fixed section layout. Mixing the two descriptions can create an expectation the reference does not support.</p><p>Kislap Slots is an independent information website for readers in the Philippines. It does not operate games, create player accounts, accept deposits or wagers, or process withdrawals. Every article here exists so you can understand a game's structure and mechanics through description alone. When a studio or title name appears, it identifies the subject of that editorial page — it does not establish a partnership or local availability.</p><h2>What a Base-Game Description Covers</h2><p>The base-game section describes the default state of a slot: the reel structure, the symbol categories, and the general flow of a standard spin. Check the exact game rules to see which layout or conditions apply in each mode. It tells you what the game looks like in its ordinary configuration, not what any particular spin will produce.</p><p>A base-game description might explain that a game uses a grid of a certain size or that certain symbols carry higher value tiers than others. None of those details constitute a prediction. They are structural facts about how the game is designed, edited for clarity and presented for reading purposes.</p><h2>What a Feature Description Covers</h2><p>The feature section addresses bonus rounds, free-spin modes, or any mechanic that activates under specific conditions described in the game's rules. It explains <em>how a feature is described to trigger</em> and <em>what happens once the feature is active</em>, based on available reference material.</p><p>Crucially, a feature description does not estimate how often a feature will appear or how much any round might pay. If an article describes a feature as activating when certain symbols land on specific reels, that tells you the mechanic's design — not the probability of that arrangement appearing on any given spin.</p><h2>Neither Section Is a Forecast</h2><p>Both description types share one editorial purpose: helping you understand a game's design before you encounter it elsewhere. A well-written base-game description does not guarantee that any spin will produce a particular result. A feature description does not promise that the feature will activate during any session. Game descriptions on this site are information for reading, not guarantees about a future result.</p><h3>A hypothetical way to think about the distinction</h3><p>Suppose you read that a game includes a free-spins feature triggered by a scatter symbol. That sentence describes a mechanic. It does not tell you how many free spins you would receive, how often the scatter would appear, or what any resulting round might pay. The description is a reference point, not a roadmap.</p><h2>Practical Steps When Reading Any Article Here</h2><ul><li>Treat base-game and feature sections as separate reference points, each answering its own question.</li><li>Remember that every description is editorial information, not a guarantee about outcomes.</li><li>Verify time-sensitive details — such as availability or provider terms — directly with the relevant provider, since those details may change.</li><li>Use the <a href=\"/guides/questions-and-answers\">questions and answers guide</a> if you need help distinguishing description types across different articles.</li></ul><h2>Corrections and Editorial Contact</h2><p>Articles are managed individually and may be updated or corrected. If you notice an error or have an editorial concern, you can reach this site through the <a href=\"/contact\">contact page</a>. That link is for editorial corrections only; it is not a channel for operator support, account issues, or wagering questions.</p>"
+      },
+      "afterBodySha256": "4a7e4dc5528b2117833584411773f11c1239eadf181a16c6eb1d6c56aa1437e5",
+      "sources": [],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-11T02:04:36.590Z",
+        "words": 602,
+        "minimumSourceWords": 399,
+        "scope": "Full body read; site functions checked against verified implementation. Unsupported partnership claims, universal edition assumptions and empirical claims corrected.",
+        "noImagesInSource": true
+      }
+    },
+    {
+      "id": "region_art_ligayaslots_02bbd4dfbeadbb",
+      "siteId": "region_ligayaslots",
+      "domain": "ligayaslots.com",
+      "path": "/policies/using-this-information-website",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "534a5f1c941dd9f8dc3e2ce7f2ecad7268053403ded47483ed938582600d442d",
+      "before": {
+        "title": "Using this information website · Ligaya Slots",
+        "summary": "Information for readers in the Philippines about this guide website and its scope.",
+        "body": "<h2>Purpose and audience</h2><p>This independent information website serves readers in the Philippines in Philippine English. It publishes game introductions and practical guides.</p><h2>Website scope</h2><p>This website does not operate games, provide player accounts, take deposits or wagers, or process withdrawals. References to game or studio names identify the subject of an editorial page; they do not establish a partnership or local availability.</p><h2>Using reference information</h2><p>Reference material is edited for the intended audience. A source website’s promotions, payments, identity requirements and operating terms do not apply to this information website. Verify time-sensitive details directly with the relevant provider.</p><h2>Editorial updates</h2><p>Content is managed as individual articles and may be corrected or updated. A game description is information for reading, rather than a guarantee about a future result.</p>"
+      },
+      "changes": {
+        "title": "Using Ligaya Slots: How to Read Game Articles Without Confusing Them with Operator Services",
+        "summary": "A practical guide to distinguishing editorial game descriptions on Ligaya Slots from the promotions, account services, and terms found on third-party operator websites.",
+        "body": "<h2>A Hypothetical Reading Mix-Up</h2><p>Imagine you open a game article on Ligaya Slots, finish reading the description, and then notice a link to a source website that mentions welcome bonuses, deposit methods, and identity verification steps. It is easy to assume those offers are connected to what you just read — or even available through this site. They are not. This guide explains why, and how to read each type of page on Ligaya Slots without mixing up editorial information with operator services.</p><h2>What Ligaya Slots Actually Publishes</h2><p>Ligaya Slots is an independent information website written in Philippine English for readers in the Philippines. Every article here — whether a game introduction or a practical guide — exists for one purpose: to give you readable, edited information. The site does not operate games, create player accounts, accept deposits or wagers, or process withdrawals. When a game name or studio appears in an article, it identifies the subject of that editorial piece. It does not signal a partnership, an endorsement, or confirmation that a product is available in your region.</p><h2>Why Source-Website Details Don't Transfer Here</h2><p>Some articles reference material from third-party websites. That reference material is edited and rewritten for this audience. However, the promotions, payment options, identity requirements, and operating terms you might find on those source pages belong to those operators — not to Ligaya Slots. A bonus condition or a minimum deposit mentioned on a source site tells you nothing about what this information website offers, because this website offers no wagering or financial services at all.</p><p>Time-sensitive details such as regional availability or promotional windows can change quickly. If you encounter a specific claim on a source page and need to confirm it, verify directly with the relevant provider rather than relying on any cached or edited reference.</p><h2>How Articles Are Managed and Corrected</h2><p>Each article on Ligaya Slots is maintained as a standalone piece. Content may be corrected or updated when new information becomes available or when an error is identified. A game description published here is information for reading — it is not a guarantee about any future outcome, and it should not be treated as a prediction or a promise.</p><p>If you spot something that looks inaccurate, you can send an editorial correction through the <a href=\"/contact\">contact page</a>. That channel is for feedback about this website's content only. It is not connected to any game operator, and it cannot help with account issues, payment problems, or gambling-related inquiries.</p><h2>Where to Find Related Information</h2><p>For readers who want to understand how account registration works on operator platforms, see the <a href=\"/accounts/account-registration-checklist\">account registration checklist</a>. If you have questions about payment methods or transaction records, the <a href=\"/payments/payment-checks-and-transaction-records\">payment checks guide</a> explains what to look for. For general questions about how this site works, the <a href=\"/guides/questions-and-answers\">questions and answers page</a> covers common topics.</p><h2>Quick FAQ</h2><dl><dt>Can I play games or deposit money through Ligaya Slots?</dt><dd>No. This site accepts no wagers, deposits, or withdrawals and creates no gaming accounts.</dd><dt>Does naming a game or studio mean Ligaya Slots partners with them?</dt><dd>No. Naming a game or studio identifies the editorial subject of the article only.</dd><dt>How do I report an error in an article?</dt><dd>Use the <a href=\"/contact\">contact page</a> to submit an editorial correction.</dd></dl>"
+      },
+      "afterBodySha256": "4c7969fb0b1e60d0c828ed001d9741b17707a62ec392aa866ed2b0b0dc5f86be",
+      "sources": [],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-11T02:04:36.592Z",
+        "words": 524,
+        "minimumSourceWords": 177,
+        "scope": "Full body read; site functions checked against verified implementation. Unsupported partnership claims, universal edition assumptions and empirical claims corrected.",
+        "noImagesInSource": true
+      }
+    }
+  ]
+}
