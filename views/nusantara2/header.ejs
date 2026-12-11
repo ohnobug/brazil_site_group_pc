@@ -1,0 +1,7 @@
+<% if(designFamily==='catalog'){ %>
+<header class="r-header r-catalog-header"><div class="r-catalog-masthead"><%- include('brand') %><%- include('search') %><a class="r-header-directory" href="/directory"><%= ui.directory %> <span aria-hidden="true">↗</span></a></div><div class="r-catalog-navigation"><a class="r-browse-label" href="/directory"><%= ui.categories %> <span aria-hidden="true">☷</span></a><%- include('nav') %></div></header>
+<% }else if(designFamily==='journal'){ %>
+<header class="r-header r-journal-header"><div class="r-journal-masthead"><span class="r-edition">Bahasa Indonesia<br>Asia/Jakarta</span><%- include('brand') %><%- include('search') %></div><%- include('nav') %></header>
+<% }else{ %>
+<header class="r-header"><%- include('brand') %><%- include('nav') %><%- include('search') %></header>
+<% } %>
