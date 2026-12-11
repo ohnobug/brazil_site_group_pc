@@ -1,0 +1,97 @@
+{
+  "checkedAt": "2026-12-11T07:30:19.775Z",
+  "baseline": {
+    "tag": "checkpoint/editorial-facts-20261211",
+    "commit": "933361a6d03943cb9d661a35e67747ca6b095991"
+  },
+  "toolingCommit": "aed4b5a95a19cdc46af6623c7ce53088619dd771",
+  "model": {
+    "endpoint": "http://192.168.204.206:30000",
+    "id": "Qwen4-35B-A3B",
+    "health": 200,
+    "runningRequestsMetric": "vllm:num_requests_running{engine=\"0\",model_name=\"Qwen4-35B-A3B\"} 6.0"
+  },
+  "previousPass": {
+    "completed": 159,
+    "held": 396,
+    "claimed": 555,
+    "concurrency": 6,
+    "policyVersion": 3,
+    "writingPolicyVersion": 3,
+    "reviewPromptVersion": 4,
+    "finishedAt": "2026-12-11T07:29:12.029Z",
+    "published": 0,
+    "supervisingReviewRequired": true,
+    "errors": 3
+  },
+  "activeWorker": {
+    "pid": 92668,
+    "startedAt": "2026-12-11T07:29:04.465Z",
+    "upstreamPid": 25828,
+    "sourceCards": [
+      "gates-of-olympus",
+      "sugar-rush",
+      "starlight-princess",
+      "wolf-gold",
+      "lucky-neko",
+      "ways-of-the-qilin",
+      "caishen-wins",
+      "cocktail-nights"
+    ],
+    "plannedTargets": 130,
+    "concurrency": 6,
+    "publicationEnabled": false,
+    "status": "running",
+    "updatedAt": "2026-12-11T07:29:19.560Z",
+    "childPid": 29236,
+    "targetCount": 133,
+    "stdout": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/review-source-refresh-20261211T072919549Z.log",
+    "stderr": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/review-source-refresh-20261211T072919549Z.err.log"
+  },
+  "reviewLock": {
+    "pid": 29236,
+    "startedAt": "2026-12-11T07:29:19.939Z",
+    "concurrency": 6,
+    "writingPolicyVersion": 3,
+    "reviewPromptVersion": 5,
+    "scopedIds": 133,
+    "refreshSources": true
+  },
+  "scope": {
+    "newOfficialCards": 8,
+    "relatedArticleTargets": 130,
+    "retries": 3,
+    "totalTargets": 133,
+    "supervisingReviewRequired": true,
+    "publicationEnabled": false
+  },
+  "publication": {
+    "uniquePublished": 54,
+    "total": 1598,
+    "gameLongForm": 38,
+    "batch10New": 12,
+    "liveChecksPassed": 24
+  },
+  "runtime": {
+    "containers": [
+      {
+        "container": "brazil-site-group-production-pc-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:ba0d1d46c0fe9285f2d5ca5bd664d9287e8bc431"
+      },
+      {
+        "container": "brazil-site-group-production-api-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:56034e057a5546f8f3beda0007b012fb135f60bb"
+      },
+      {
+        "container": "brazil-site-group-production-admin-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:167f2bab6db53e8594ce7b77e84264b3b71ff1dc"
+      }
+    ]
+  },
+  "recovery": {
+    "toolingRevert": "git revert --no-edit aed4b5a95a19cdc46af6623c7ce53088619dd771",
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:ba0d1d46c0fe9285f2d5ca5bd664d9287e8bc431",
+    "noRuntimeDeploymentInFactPhase": true,
+    "scope": "Revert only the tooling commit. Stop its worker gracefully before any tooling rollback. Preserve all existing articles, messages, database, image pairs, captures, fact archives and review history; no data rollback is authorized."
+  }
+}
