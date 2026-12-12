@@ -1,0 +1,363 @@
+{
+  "completedAt": "2026-12-12T19:18:36.323Z",
+  "batch": "32",
+  "newUniqueArticles": 6,
+  "cumulativePublished": 240,
+  "remaining": 1358,
+  "baseline": {
+    "tag": "checkpoint/editorial-batch32-20261213",
+    "commit": "48f1730791b4e54e2ec7f8dad6faa32882b99ea1"
+  },
+  "contentCommit": "f4b19015d549cc1c99398b10ac55301990686ab8",
+  "repositoryHeadAtAcceptance": "b69d15d4a8718cbb17b888b1d02930c60b254b1a",
+  "articles": [
+    {
+      "id": "region_art_mutyaslots_5ea496afdccf97",
+      "domain": "mutyaslots.com",
+      "path": "/accounts/account-registration-checklist",
+      "kind": "account",
+      "words": 672,
+      "minimumSourceWords": 254,
+      "afterBodySha256": "081ee1b2dcc7968ed58dcbe6aaf4c9da762c9fa2712a09550482b95cfbf14128"
+    },
+    {
+      "id": "region_art_mutyaslots_fa0068e38cf957",
+      "domain": "mutyaslots.com",
+      "path": "/guides/betting-terms-and-personal-limits",
+      "kind": "guide",
+      "words": 883,
+      "minimumSourceWords": 265,
+      "afterBodySha256": "be7e86a720b26ec332b87c254370392b58d2351ce1862be298bc4ead5ab3ceaa"
+    },
+    {
+      "id": "region_art_mutyaslots_348afb898dadb4",
+      "domain": "mutyaslots.com",
+      "path": "/mobile/checking-mobile-download-safety",
+      "kind": "mobile",
+      "words": 649,
+      "minimumSourceWords": 265,
+      "afterBodySha256": "327285d3f240209460152dbdb31ffe81b30bc9e00a452e0f1f2439287c568cfc"
+    },
+    {
+      "id": "region_art_mutyaslots_ec0c20057cc1eb",
+      "domain": "mutyaslots.com",
+      "path": "/guides/questions-and-answers",
+      "kind": "guide",
+      "words": 588,
+      "minimumSourceWords": 264,
+      "afterBodySha256": "a741bdf84564fc0b027bb9dd394c6febddf5cbda0efc72a8f0cb09ab8d43a00a"
+    },
+    {
+      "id": "region_art_mutyaslots_23f4b789500390",
+      "domain": "mutyaslots.com",
+      "path": "/guides/finding-provider-support",
+      "kind": "guide",
+      "words": 495,
+      "minimumSourceWords": 204,
+      "afterBodySha256": "790ea04c47c536ece2446b8f5f2f06aa461e8c30c699b93bba11d260fcf763fe"
+    },
+    {
+      "id": "region_art_mutyaslots_dc1574656051ba",
+      "domain": "mutyaslots.com",
+      "path": "/guides/preparing-useful-feedback",
+      "kind": "guide",
+      "words": 722,
+      "minimumSourceWords": 93,
+      "afterBodySha256": "8f4383b5fcc24c8def94d919a365bc8ff0ba96cf49e47d9d4b43528de37ed5f7"
+    }
+  ],
+  "publicationMode": "Native data-only; no runtime deployment, image changes or schema changes",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-12T19:15:33.389Z",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:0d02e06bc1d8fab6f2e0b3068b02fb06804ae9c6"
+    },
+    "containers": {
+      "pc": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:0d02e06bc1d8fab6f2e0b3068b02fb06804ae9c6",
+        "id": "sha256:d269fd79442695440c8bd832d169f9b9ae631452b9c9e68117d65186f38f5450",
+        "status": "running"
+      },
+      "admin": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+        "id": "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
+        "status": "running"
+      },
+      "api": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+        "id": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
+        "status": "running"
+      }
+    }
+  },
+  "runtimeAfter": {
+    "checkedAt": "2026-12-12T19:18:37.155322+00:00",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:0d02e06bc1d8fab6f2e0b3068b02fb06804ae9c6"
+    },
+    "disk": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/vda2       469G  457G  4.8G  99% /\n"
+  },
+  "runtimeValidation": {
+    "sites": 60,
+    "pages": 1598,
+    "existingSitesChecked": 55,
+    "uniqueAnalyticsIds": 60
+  },
+  "liveValidation": {
+    "checkedAt": "2026-12-12T19:18:27.814Z",
+    "passed": true,
+    "scenes": 12,
+    "results": [
+      {
+        "domain": "mutyaslots.com",
+        "path": "/accounts/account-registration-checklist",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Account Registration Checklist · Mutya Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mutyaslots.com",
+        "path": "/accounts/account-registration-checklist",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Account Registration Checklist · Mutya Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mutyaslots.com",
+        "path": "/guides/betting-terms-and-personal-limits",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Betting Terms and Personal Limits: How a Gaming Session Unfolds",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mutyaslots.com",
+        "path": "/guides/betting-terms-and-personal-limits",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Betting Terms and Personal Limits: How a Gaming Session Unfolds",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mutyaslots.com",
+        "path": "/mobile/checking-mobile-download-safety",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Checking Mobile Download Safety · Mutya Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mutyaslots.com",
+        "path": "/mobile/checking-mobile-download-safety",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Checking Mobile Download Safety · Mutya Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mutyaslots.com",
+        "path": "/guides/questions-and-answers",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Reading the Archived 518bet FAQ in Before, During and After Stages",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mutyaslots.com",
+        "path": "/guides/questions-and-answers",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Reading the Archived 518bet FAQ in Before, During and After Stages",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mutyaslots.com",
+        "path": "/guides/finding-provider-support",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Finding Provider Support: How to Document and Report Issues Effectively",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mutyaslots.com",
+        "path": "/guides/finding-provider-support",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Finding Provider Support: How to Document and Report Issues Effectively",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mutyaslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Preparing Useful Feedback for the 518bet Timeline Page",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mutyaslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Preparing Useful Feedback for the 518bet Timeline Page",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "previewChecksPassed": 12,
+  "mediaChanged": 0,
+  "nativeVerification": [
+    {
+      "event": "verified",
+      "articles": 6,
+      "totals": {
+        "sites": 115,
+        "articles": 17339,
+        "published": 17339,
+        "analytics_sites": 115
+      },
+      "sourceImagesUnchanged": true,
+      "urlsPreserved": true
+    }
+  ],
+  "modelContinuation": {
+    "coverageWorkerRunning": false,
+    "coverageWorkerPid": 64548,
+    "coveragePhase": "completed",
+    "coverageQueueTotal": 1135,
+    "coverageCurrentRunCompleted": 997,
+    "coverageActiveRequests": 0,
+    "coverageRemainingThisRun": 0,
+    "coverageLastUpdated": "2026-12-12T18:03:49.817Z",
+    "coverageDraftsSaved": 1300,
+    "coverageHeldUnresolved": 70,
+    "qualityWorkerRunning": false,
+    "qualityPhase": "completed",
+    "qualityCurrentPhaseTotal": 1312,
+    "qualityCurrentPhaseCompleted": 1312,
+    "qualityCurrentPhaseHeld": 0,
+    "qualityActiveRequests": 0,
+    "qualityLastUpdated": "2026-12-12T19:04:03.816Z",
+    "qualityRepairDraftsSaved": 392,
+    "qualityAdvisoryReviewsSaved": 1312,
+    "revisionWorkerRunning": true,
+    "revisionPhase": "revising-source-descriptions",
+    "revisionQueueTotal": 388,
+    "revisionDraftsCompleted": 104,
+    "revisionHeld": 5,
+    "revisionActiveRequests": 6,
+    "revisionLastUpdated": "2026-12-12T19:18:25.730Z",
+    "updatedAt": "2026-12-12T19:18:28.614Z",
+    "scope": 1598,
+    "model": "Qwen4-35B-A3B",
+    "modelEndpoint": "http://192.168.204.206:30000",
+    "reviewPassPhase": "complete-description-repair-remaining-five",
+    "reviewFollowupState": "completed",
+    "reviewFollowupTargets": 133,
+    "reviewWorkerRunning": false,
+    "reviewConcurrency": 0,
+    "reviewLastLogAt": "2026-12-12T13:39:16.413Z",
+    "resumeMachineReviewed": 0,
+    "resumeHeld": 5,
+    "resumeErrors": 0,
+    "reviewMode": "description",
+    "reviewCoverageFollowupState": "completed",
+    "reviewCoverageFollowupTargets": 102,
+    "rawDrafts": 1598,
+    "longFormRawDrafts": 1594,
+    "longFormStructurallyChecked": 870,
+    "longFormMachineReviewed": 1587,
+    "pendingAdditionalNumericChecks": 0,
+    "imageGroupsAudited": 1261,
+    "imageGroupsTotal": 1261,
+    "localSvgJpgPairs": 732,
+    "publishedExpandedBatchArticles": 237,
+    "publishedGameLongFormArticles": 62,
+    "totalPublished": 240
+  },
+  "recovery": {
+    "reportingCommitRevert": "git revert --no-edit release/editorial-text-batch32-20261213",
+    "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-32/managed-before.json",
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:0d02e06bc1d8fab6f2e0b3068b02fb06804ae9c6",
+    "databaseRollbackAuthorized": false,
+    "scope": "The release tag reverts only its reporting/controller commit. Preserve articles, images, messages, database, captures and review history. No data rollback is authorized."
+  }
+}
