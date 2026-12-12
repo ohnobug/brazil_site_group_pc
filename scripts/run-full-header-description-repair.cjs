@@ -1,0 +1,11 @@
+// Finite six-lane continuation after the complete-source critic drains.
+// Preserve all previous versions; neither approval nor publication is possible here.
+const fs=require('fs'),path=require('path'),Module=require('module');
+const source=path.join(__dirname,'run-continuous-source-revision.cjs');let code=fs.readFileSync(source,'utf8');
+function replaceOnce(before,after){if(!code.includes(before))throw Error('Worker changed; inspect adapter');code=code.replace(before,after)}
+replaceOnce("const parent=root+'/continuous-source-quality',folder=root+'/continuous-source-revision'","const parent=root+'/full-header-source-revision-review',folder=root+'/full-header-description-repair'");
+replaceOnce("const errors=parent+'/errors/repairing-source-drafts'","const errors=root+'/full-header-source-revision/errors'");
+replaceOnce("for(const dir of [parent+'/drafts',root+'/continuous-source-coverage/drafts'])","for(const dir of [root+'/full-header-source-revision/drafts',root+'/description-repair-v2/drafts',root+'/continuous-source-revision/drafts',root+'/continuous-source-quality/drafts',root+'/continuous-source-coverage/drafts'])");
+replaceOnce('Use the actual full captured subject and retain useful coverage.',`Use the actual full captured subject and retain useful coverage. This finite pass addresses the newly restored content header and concrete semantic defects. Do not remove useful explanations just because they are not a literal translation. Check every critic assertion against fullArchive and already supplied manufacturer facts. Keep attributed source card values, ranking, verdict and FAQ detail while resolving obvious mixed-game Tiger3x3 errors using supplied facts. Do not invent exact symbol effects, reset conditions, payout frequencies or new source-image scene descriptions. A permitted internal route is a valid translated information article; retain it. A readable original-source attribution link is allowed. Avoid unsupported absolute statements about app installation, version switching, privacy, current features or automatic editorial updates. Retain source-specific coverage and rich useful explanation without keyword repetition or fictional events.`);
+replaceOnce('sourceFocusVersion:5','sourceFocusVersion:7');
+const worker=new Module(source,module);worker.filename=source;worker.paths=module.paths;worker._compile(code,source);
