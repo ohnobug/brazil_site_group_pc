@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-12T18:53:28.803Z",
+  "changes": [
+    {
+      "id": "region_art_talaslots_5ea496afdccf97",
+      "domain": "talaslots.com",
+      "path": "/accounts/account-registration-checklist",
+      "before": "/regions/source/talaslots/8e10a1c469d843327a04.webp",
+      "after": "/editorial/20261209-batch29/talaslots/account-registration-checklist.en-PH.cover.jpg",
+      "sourceSha256": "637e95a9c11e0cb285cfecd49ee9aaf97070045f3a8e3f75950f3409e1ebd190"
+    },
+    {
+      "id": "region_art_talaslots_fa0068e38cf957",
+      "domain": "talaslots.com",
+      "path": "/guides/betting-terms-and-personal-limits",
+      "before": "/regions/source/talaslots/8e10a1c469d843327a04.webp",
+      "after": "/editorial/20261209-batch29/talaslots/betting-terms-and-personal-limits.en-PH.cover.jpg",
+      "sourceSha256": "8e10a1c469d843327a04fbe6b50cc62963830e3aa87e59020c6eda50e6595b85"
+    },
+    {
+      "id": "region_art_talaslots_a906b81eea6321",
+      "domain": "talaslots.com",
+      "path": "/offers/understanding-offer-conditions",
+      "before": "/regions/source/talaslots/8e10a1c469d843327a04.webp",
+      "after": "/editorial/20261209-batch29/talaslots/understanding-offer-conditions.en-PH.cover.jpg",
+      "sourceSha256": "2ad1932f31172cc6ae2a9cccf4d248548640f5d3ad7a77ffd6c18d45df49a121"
+    },
+    {
+      "id": "region_art_ligayaslots_5ea496afdccf97",
+      "domain": "ligayaslots.com",
+      "path": "/accounts/account-registration-checklist",
+      "before": "/regions/source/ligayaslots/2640024a509cb89ee1b9.webp",
+      "after": "/editorial/20261209-batch29/ligayaslots/account-registration-checklist.en-PH.cover.jpg",
+      "sourceSha256": "acce7a84429894082cfe0fcec12b187c88c5a424e9fc0c989f96075c808ddf0d"
+    },
+    {
+      "id": "region_art_ligayaslots_348afb898dadb4",
+      "domain": "ligayaslots.com",
+      "path": "/mobile/checking-mobile-download-safety",
+      "before": "/regions/source/ligayaslots/2640024a509cb89ee1b9.webp",
+      "after": "/editorial/20261209-batch29/ligayaslots/checking-mobile-download-safety.en-PH.cover.jpg",
+      "sourceSha256": "8870b9c3d5c5921be682043fdc242f5d9ebdeccd1dbd5a269dc9e2d04d4fd65b"
+    }
+  ],
+  "scope": "Only five exact-source JPG cover fields; no other profile field changed."
+}
