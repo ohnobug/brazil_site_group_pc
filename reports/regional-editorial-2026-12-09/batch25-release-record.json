@@ -1,0 +1,819 @@
+{
+  "completedAt": "2026-12-12T18:07:17.204Z",
+  "batch": "25",
+  "newUniqueArticles": 2,
+  "updatedPreviouslyAccepted": 3,
+  "cumulativePublished": 192,
+  "revision": "296b692112de92918fa97e5eb8ee3c2a9356acc6",
+  "reviewedAssetsRevision": "296b692112de92918fa97e5eb8ee3c2a9356acc6",
+  "approval": {
+    "reviewedAt": "2026-12-12T17:54:06.882Z",
+    "reviewer": "Codex",
+    "automatedModelApproval": false,
+    "approvedDirectory": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/25/approved",
+    "records": [
+      {
+        "id": "region_art_amihanbet_348afb898dadb4",
+        "domain": "amihanbet.com",
+        "path": "/mobile/checking-mobile-download-safety",
+        "language": "en-PH",
+        "bodySha256": "9cb8c124367c29a117699b6ce11b889bcc8d5899413177e64b6b31486d91039f",
+        "words": 698,
+        "newText": true
+      },
+      {
+        "id": "region_art_dalisaybet_a906b81eea6321",
+        "domain": "dalisaybet.com",
+        "path": "/offers/understanding-offer-conditions",
+        "language": "en-PH",
+        "bodySha256": "9f2f14420d5b8ddeff2662486437dda0d31938384d6144a16f26530733bc3494",
+        "words": 701,
+        "newText": true
+      },
+      {
+        "id": "region_art_alonslots_5ea496afdccf97",
+        "domain": "alonslots.com",
+        "path": "/accounts/account-registration-checklist",
+        "language": "en-PH",
+        "bodySha256": "ba1b98701dc5686ea3a9d80cbae1dac8b382d540f7f565a6d3af061bb5419a91",
+        "words": 823,
+        "newText": false
+      },
+      {
+        "id": "region_art_alonslots_846b3460b625ad",
+        "domain": "alonslots.com",
+        "path": "/accounts/account-access-and-security",
+        "language": "en-PH",
+        "bodySha256": "8416e94076000f8d1b33871ac5de2f6ff601201e1f2103a08e76cc561e7bc522",
+        "words": 879,
+        "newText": false
+      },
+      {
+        "id": "region_art_alonslots_a906b81eea6321",
+        "domain": "alonslots.com",
+        "path": "/offers/understanding-offer-conditions",
+        "language": "en-PH",
+        "bodySha256": "d98718b3a1ef65a817529f3f621c2db2ae4326ec8861e58b4e78c4ba0466063d",
+        "words": 826,
+        "newText": false
+      }
+    ]
+  },
+  "sourceCoverMetadataRecovery": {
+    "commit": "3b617649d19f61fee7453c0fc185814fbd73ffd6",
+    "revert": "git revert --no-edit 3b617649d19f61fee7453c0fc185814fbd73ffd6",
+    "scope": "Only five source-cover fields and their audit report; preserve article bodies, original and derived images, database, messages and captures."
+  },
+  "sourceCoverPreviewChecks": {
+    "checkedAt": "2026-12-12T17:55:01.037Z",
+    "results": [
+      {
+        "key": "alonslots",
+        "domain": "alonslots.com",
+        "design": "image-index",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "alonslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 14,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "alonslots",
+        "domain": "alonslots.com",
+        "design": "image-index",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "alonslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 14,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "alonslots",
+        "domain": "alonslots.com",
+        "design": "image-index",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "alonslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 14,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "alonslots",
+        "domain": "alonslots.com",
+        "design": "image-index",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "alonslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 14,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dalisaybet",
+        "domain": "dalisaybet.com",
+        "design": "white-paper",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dalisaybet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 14,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dalisaybet",
+        "domain": "dalisaybet.com",
+        "design": "white-paper",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dalisaybet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 14,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dalisaybet",
+        "domain": "dalisaybet.com",
+        "design": "white-paper",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dalisaybet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 14,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "amihanbet",
+        "domain": "amihanbet.com",
+        "design": "guide-compass",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "amihanbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dalisaybet",
+        "domain": "dalisaybet.com",
+        "design": "white-paper",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dalisaybet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 14,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "amihanbet",
+        "domain": "amihanbet.com",
+        "design": "guide-compass",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "amihanbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "amihanbet",
+        "domain": "amihanbet.com",
+        "design": "guide-compass",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "amihanbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "amihanbet",
+        "domain": "amihanbet.com",
+        "design": "guide-compass",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "amihanbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      }
+    ]
+  },
+  "sourceCoverLiveChecks": {
+    "checkedAt": "2026-12-12T18:07:16.138Z",
+    "results": [
+      {
+        "key": "alonslots",
+        "domain": "alonslots.com",
+        "design": "image-index",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "alonslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 14,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "alonslots",
+        "domain": "alonslots.com",
+        "design": "image-index",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "alonslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 14,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "alonslots",
+        "domain": "alonslots.com",
+        "design": "image-index",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "alonslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 14,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "alonslots",
+        "domain": "alonslots.com",
+        "design": "image-index",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "alonslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 14,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dalisaybet",
+        "domain": "dalisaybet.com",
+        "design": "white-paper",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dalisaybet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 14,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dalisaybet",
+        "domain": "dalisaybet.com",
+        "design": "white-paper",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dalisaybet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 14,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dalisaybet",
+        "domain": "dalisaybet.com",
+        "design": "white-paper",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dalisaybet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 14,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dalisaybet",
+        "domain": "dalisaybet.com",
+        "design": "white-paper",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dalisaybet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 14,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "amihanbet",
+        "domain": "amihanbet.com",
+        "design": "guide-compass",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "amihanbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "amihanbet",
+        "domain": "amihanbet.com",
+        "design": "guide-compass",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "amihanbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "amihanbet",
+        "domain": "amihanbet.com",
+        "design": "guide-compass",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "amihanbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "amihanbet",
+        "domain": "amihanbet.com",
+        "design": "guide-compass",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "amihanbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      }
+    ]
+  },
+  "production": {
+    "action": "promote",
+    "completedAt": "2026-12-12T18:03:43.922428+00:00",
+    "before": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:5f07f95cfbb4ee97b6f92f1119492a6777c20f1f"
+    },
+    "after": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:296b692112de92918fa97e5eb8ee3c2a9356acc6"
+    },
+    "digests": {
+      "pc": [
+        "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:001ae7f93227a371d89081114b64f083f9313c249f3bb2fb7d362355a0f94e8e"
+      ]
+    },
+    "checkpoint": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-25/release-20261212T180257Z",
+    "databaseRollback": false,
+    "databaseSchemaMutation": false
+  },
+  "nativeVerification": [
+    {
+      "event": "verified",
+      "articles": 5,
+      "totals": {
+        "sites": 115,
+        "articles": 17276,
+        "published": 17276,
+        "analytics_sites": 115
+      },
+      "sourceImagesUnchanged": true,
+      "urlsPreserved": true
+    }
+  ],
+  "liveChecks": {
+    "checkedAt": "2026-12-12T18:06:20.346Z",
+    "passed": true,
+    "scenes": 10,
+    "results": [
+      {
+        "domain": "amihanbet.com",
+        "path": "/mobile/checking-mobile-download-safety",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Mobile Browser Access: Home-Screen Entries, Safety Checks and Source Highlights",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "amihanbet.com",
+        "path": "/mobile/checking-mobile-download-safety",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Mobile Browser Access: Home-Screen Entries, Safety Checks and Source Highlights",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dalisaybet.com",
+        "path": "/offers/understanding-offer-conditions",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Offer Conditions: Activation, Qualifying Play and the Deadline",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dalisaybet.com",
+        "path": "/offers/understanding-offer-conditions",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Offer Conditions: Activation, Qualifying Play and the Deadline",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "alonslots.com",
+        "path": "/accounts/account-registration-checklist",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Registration Terms: Confirmation Codes, ID Review and Payment Ownership",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "alonslots.com",
+        "path": "/accounts/account-registration-checklist",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Registration Terms: Confirmation Codes, ID Review and Payment Ownership",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "alonslots.com",
+        "path": "/accounts/account-access-and-security",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "The Padlock Misconception: Why HTTPS Alone Doesn't Confirm You're on the Right Login Page",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "alonslots.com",
+        "path": "/accounts/account-access-and-security",
+        "width": 390,
+        "language": "en-PH",
+        "title": "The Padlock Misconception: Why HTTPS Alone Doesn't Confirm You're on the Right Login Page",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "alonslots.com",
+        "path": "/offers/understanding-offer-conditions",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Reading Bonus Conditions Before You Commit: What the Interface Tells You",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "alonslots.com",
+        "path": "/offers/understanding-offer-conditions",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Reading Bonus Conditions Before You Commit: What the Interface Tells You",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "mediaPairs": 24,
+  "reviewMode": "description",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-12T17:54:50.779Z",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:5f07f95cfbb4ee97b6f92f1119492a6777c20f1f"
+    },
+    "containers": {
+      "pc": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:5f07f95cfbb4ee97b6f92f1119492a6777c20f1f",
+        "id": "sha256:d408199e76b0c163faa41f41fc94934989dc67653058a0300519ec19d25f34d0",
+        "status": "running"
+      },
+      "admin": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+        "id": "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
+        "status": "running"
+      },
+      "api": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+        "id": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
+        "status": "running"
+      }
+    }
+  },
+  "runtimeAtRelease": {
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:5f07f95cfbb4ee97b6f92f1119492a6777c20f1f"
+    }
+  },
+  "scope": "PC artifact and five reviewed article bodies (two new rewrites and three source-image/context supplements) and five source-cover metadata fields only. API/admin images retained from the current runtime. No schema change, data rollback, source-image replacement or other site redesign.",
+  "recovery": {
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:296b692112de92918fa97e5eb8ee3c2a9356acc6",
+    "databaseRollbackAuthorized": false,
+    "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-25/managed-before.json",
+    "scope": "Preserve articles, messages, database, captures and original/derived media. Reuse a verified runtime containing all referenced JPG assets; do not roll back data without an explicit request."
+  }
+}
