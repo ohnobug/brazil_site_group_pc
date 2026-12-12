@@ -1,0 +1,11 @@
+{
+  "revision": "988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+  "baselineCommit": "4db2871ce9600a3739a5ac2ee186ce84776e3089",
+  "baselineTag": "checkpoint/indonesia-batch3-redesign-20261212",
+  "previousImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+  "previousImageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+  "codeRevert": "git revert 988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+  "runtimeRollbackPerDomain": "python3 /opt/brazil-site-group/deploy/rollback-indonesia-polish-20261212.py DOMAIN",
+  "dataRollback": false,
+  "scope": "Thirty indonesia-batch3 frontend containers on 46.250.237.49 only"
+}

@@ -1,0 +1,377 @@
+[
+  {
+    "event": "verified",
+    "sites": 30,
+    "pages": 368,
+    "sourceImages": 837,
+    "otherContainersUnchanged": 57,
+    "protected": {
+      "gateway": "16b176d9823627abfd37352be72f266e528ba1501e9913b8478d5cd63f67ae7c",
+      "compose": "e762e57477f369168bd4f57e04a7936f8f5f27070376a814423f0855b4bd6b4e",
+      "mainImages": "f3835d256e7bbf2d8734ed6de281cadfab4e4d90a84865066fa271950bff2fca",
+      "database": {
+        "sites": {
+          "count": 74,
+          "sha256": "4a90251934a5e5890c3a5cbcd545965403865338c9c8add87c84623d92fa96e7"
+        },
+        "categories": {
+          "count": 369,
+          "sha256": "db49479c4faf1bbf025000bb77b1b699d80da8c4c860e1bec81cfcfee25eb3f7"
+        },
+        "articles": {
+          "count": 896,
+          "sha256": "8d4dbbe5f5db97078bc5ca5f25f4aa6375b61a7c1de79cc0b0f44c3fe1a2d5d5"
+        },
+        "tasks": {
+          "count": 896,
+          "sha256": "cc1941388cc35a6b25c9ed7dd45319b18e16e1b7d55084069c8daa75897a5bb7"
+        },
+        "published": {
+          "count": 896,
+          "sha256": "629cbb8ff12b817cdf83df4efa37c7c185d7c736b271df3f8ee0ea79002ab0d5"
+        },
+        "ads": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "analytics_sites": {
+          "count": 74,
+          "sha256": "8d7fd75153da45bc14b297cf841a28d20757efec8d816f8e11b5d6cb6bf83d2a"
+        }
+      }
+    },
+    "results": [
+      {
+        "domain": "reelkemuning.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 12,
+        "sourceImages": 26,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "reelseroja.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 11,
+        "sourceImages": 23,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "reeltambora.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 12,
+        "sourceImages": 26,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "reelsamirana.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 11,
+        "sourceImages": 44,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "reelsuralaya.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 11,
+        "sourceImages": 44,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "reelmahitala.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 11,
+        "sourceImages": 23,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "spinsamirana.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 12,
+        "sourceImages": 26,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "putarkemuning.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 11,
+        "sourceImages": 23,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "putartambora.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 12,
+        "sourceImages": 26,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "kasinoaksara.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 12,
+        "sourceImages": 26,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "kasinosembada.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 12,
+        "sourceImages": 26,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "slotwirama.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 11,
+        "sourceImages": 23,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "slotprabaswara.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 17,
+        "sourceImages": 35,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "slotsembada.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 11,
+        "sourceImages": 23,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "koincempaka.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 11,
+        "sourceImages": 23,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "koinseroja.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 17,
+        "sourceImages": 35,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "jackpotkenari.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 11,
+        "sourceImages": 23,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "jackpottambora.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 11,
+        "sourceImages": 23,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "betkemuning.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 11,
+        "sourceImages": 23,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "betseroja.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 11,
+        "sourceImages": 23,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "nirmalaspin.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 12,
+        "sourceImages": 26,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "merantireel.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 11,
+        "sourceImages": 23,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "serojareel.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 11,
+        "sourceImages": 23,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "tarunareel.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 17,
+        "sourceImages": 35,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "nayakaspin.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 11,
+        "sourceImages": 23,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "pradanareel.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 17,
+        "sourceImages": 35,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "embunreel.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 12,
+        "sourceImages": 26,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "slotgemintang.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 11,
+        "sourceImages": 44,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "kasinosemarak.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 11,
+        "sourceImages": 23,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      },
+      {
+        "domain": "harimaureel.com",
+        "healthy": true,
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:988659406efaa017f717b0e7dc3ce6bdb98d4c2a",
+        "pages": 17,
+        "sourceImages": 35,
+        "hostIsolation": true,
+        "privateApiBlocked": true,
+        "readOnlyOwnMedia": true,
+        "analyticsPreserved": true
+      }
+    ],
+    "passed": true
+  }
+]
