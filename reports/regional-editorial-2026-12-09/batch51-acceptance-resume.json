@@ -1,0 +1,9 @@
+{
+  "fixedAt": "2026-12-12T23:47:54.639Z",
+  "cause": "Batch-size replacement changed independent60-site240-scene guard to160; no remote runtime check had executed in this failed attempt.",
+  "fixCommit": "f8cd63a",
+  "correctGuard": "60*4",
+  "nativePublicationRepeated": false,
+  "databaseRollback": false,
+  "acceptanceOnlyResume": true
+}
