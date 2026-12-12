@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-12-12T18:56:18.124Z",
+  "checkedAt": "2026-12-12T19:07:53.015Z",
   "images": {
     "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
     "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
-    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:1cd45be37e0435373ecd7d17362f40e0bd3f12ec"
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:0d02e06bc1d8fab6f2e0b3068b02fb06804ae9c6"
   },
   "containers": {
     "pc": {
-      "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:1cd45be37e0435373ecd7d17362f40e0bd3f12ec",
-      "id": "sha256:98fb8fcf9126706e3eaa3f87ac57b65b36b18fc6d27ce2cee51be0178eeb24df",
+      "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:0d02e06bc1d8fab6f2e0b3068b02fb06804ae9c6",
+      "id": "sha256:d269fd79442695440c8bd832d169f9b9ae631452b9c9e68117d65186f38f5450",
       "status": "running"
     },
     "admin": {
