@@ -1,0 +1,317 @@
+{
+  "completedAt": "2026-12-12T15:06:42.894Z",
+  "batch": "17",
+  "newUniqueArticles": 6,
+  "cumulativePublished": 118,
+  "revision": "03d6c61fc8b8d795a434bafa3f1436673c63b142",
+  "reviewedAssetsRevision": "03d6c61fc8b8d795a434bafa3f1436673c63b142",
+  "approval": {
+    "reviewedAt": "2026-12-12T14:53:26.485Z",
+    "reviewer": "Codex",
+    "automatedModelApproval": false,
+    "approvedDirectory": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/17/approved",
+    "records": [
+      {
+        "id": "region_art_dilagslots_6f0689b12c47f0",
+        "domain": "dilagslots.com",
+        "path": "/games/le-bandit",
+        "language": "en-PH",
+        "bodySha256": "095be188b2cd136507706f11f235eaf1890f0eea8360bc24d1924efcce9a85c7",
+        "words": 630,
+        "minimumSourceWords": 105
+      },
+      {
+        "id": "region_art_gintoslots_2eccc028d3ad53",
+        "domain": "gintoslots.com",
+        "path": "/games/chaos-crew",
+        "language": "en-PH",
+        "bodySha256": "abe02f875645411c87b1ae6ca894d1822e693a4f7803a9a6c82c673b476bc179",
+        "words": 671,
+        "minimumSourceWords": 80
+      },
+      {
+        "id": "region_art_habagatbet_ee7b518a9097ca",
+        "domain": "habagatbet.com",
+        "path": "/games/wild-bounty-showdown",
+        "language": "en-PH",
+        "bodySha256": "75bab1b60dc1da23583c038e7ae93b3b0fb58b4b0d5bb7b08165842a41db9950",
+        "words": 786,
+        "minimumSourceWords": 74
+      },
+      {
+        "id": "region_art_gintoslots_2c51271e0b5f45",
+        "domain": "gintoslots.com",
+        "path": "/games/sugar-rush",
+        "language": "en-PH",
+        "bodySha256": "b0dae7ba9cd8d71250e5b57b06a6f6facc4ccf5da3c7af8ff0a44a42a57a9bde",
+        "words": 665,
+        "minimumSourceWords": 186
+      },
+      {
+        "id": "region_art_dilagslots_95cfaf49dc09cf",
+        "domain": "dilagslots.com",
+        "path": "/games/gates-of-olympus",
+        "language": "en-PH",
+        "bodySha256": "3357f6865545f60f2f559cb0284ba44dc9b2567c2db2d083870d03f6f3dae173",
+        "words": 970,
+        "minimumSourceWords": 200
+      },
+      {
+        "id": "region_art_dilagslots_a8db4539b37b96",
+        "domain": "dilagslots.com",
+        "path": "/games/starlight-princess",
+        "language": "en-PH",
+        "bodySha256": "c2911d2be8f951e18a20652600ba9e7dbf65ccde9c80e1215d0b72397b4cc99b",
+        "words": 576,
+        "minimumSourceWords": 186
+      }
+    ]
+  },
+  "production": {
+    "action": "promote",
+    "completedAt": "2026-12-12T15:02:23.027067+00:00",
+    "before": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:47872fe7485368be3797ffabccfcf34149162f50"
+    },
+    "after": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:03d6c61fc8b8d795a434bafa3f1436673c63b142"
+    },
+    "digests": {
+      "pc": [
+        "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:7809c7523d84c9fd2020ce9a89b13816858dd59343045873140b1ee9af277ddf"
+      ]
+    },
+    "checkpoint": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-17/release-20261212T150135Z",
+    "databaseRollback": false,
+    "databaseSchemaMutation": false
+  },
+  "nativeVerification": [
+    {
+      "event": "verified",
+      "articles": 6,
+      "totals": {
+        "sites": 115,
+        "articles": 17171,
+        "published": 17171,
+        "analytics_sites": 115
+      },
+      "sourceImagesUnchanged": true,
+      "urlsPreserved": true
+    }
+  ],
+  "liveChecks": {
+    "checkedAt": "2026-12-12T15:06:41.717Z",
+    "passed": true,
+    "scenes": 12,
+    "results": [
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/le-bandit",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Le Bandit: Reading the Artwork, Feature Labels and Archived Listing",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/le-bandit",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Le Bandit: Reading the Artwork, Feature Labels and Archived Listing",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/chaos-crew",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Chaos Crew: Multiplier Symbols and the Limits of a Short Feature List",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/chaos-crew",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Chaos Crew: Multiplier Symbols and the Limits of a Short Feature List",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "habagatbet.com",
+        "path": "/games/wild-bounty-showdown",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Wild Bounty Showdown: Each Free Spin Starts at x8",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "habagatbet.com",
+        "path": "/games/wild-bounty-showdown",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Wild Bounty Showdown: Each Free Spin Starts at x8",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/sugar-rush",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Sugar Rush by Pragmatic Play: Reading the Grid, Multipliers, and Free Spins from the Official Rules",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/sugar-rush",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Sugar Rush by Pragmatic Play: Reading the Grid, Multipliers, and Free Spins from the Official Rules",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/gates-of-olympus",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Gates of Olympus by Pragmatic Play: A Rules-Based Checklist for Reading Tumbles, Multipliers, and Free Spins",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/gates-of-olympus",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Gates of Olympus by Pragmatic Play: A Rules-Based Checklist for Reading Tumbles, Multipliers, and Free Spins",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/starlight-princess",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Starlight Princess: Matching Symbols, Multiplier Sums and Free Spins",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/starlight-princess",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Starlight Princess: Matching Symbols, Multiplier Sums and Free Spins",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "mediaPairs": 60,
+  "reviewMode": "description",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-12T14:54:24.155Z",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:47872fe7485368be3797ffabccfcf34149162f50"
+    },
+    "containers": {
+      "pc": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:47872fe7485368be3797ffabccfcf34149162f50",
+        "id": "sha256:658cef3aabb7f95cb238bf9b8bcac74913835546db86869eff6470d9dd975051",
+        "status": "running"
+      },
+      "admin": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+        "id": "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
+        "status": "running"
+      },
+      "api": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+        "id": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
+        "status": "running"
+      }
+    }
+  },
+  "runtimeAtRelease": {
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:47872fe7485368be3797ffabccfcf34149162f50"
+    }
+  },
+  "scope": "PC artifact and six reviewed article bodies only. API/admin images retained from the current runtime. No schema change, data rollback, source-image replacement or other site redesign.",
+  "recovery": {
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:03d6c61fc8b8d795a434bafa3f1436673c63b142",
+    "databaseRollbackAuthorized": false,
+    "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-17/managed-before.json",
+    "scope": "Preserve articles, messages, database, captures and original/derived media. Reuse a verified runtime containing all referenced JPG assets; do not roll back data without an explicit request.",
+    "reportingCommitRevert": "git revert --no-edit release/editorial-source-batch17-20261212",
+    "warning": "Do not revert the asset commit while published articles reference its JPGs. The reporting tag reverts reporting only; preserve all articles, images, messages, database and captures."
+  },
+  "baseline": {
+    "tag": "checkpoint/editorial-batch17-20261212",
+    "commit": "fa504be44790328d484c4eb7598495b3f8b19c1c"
+  },
+  "reviewedAssetsCommit": "03d6c61fc8b8d795a434bafa3f1436673c63b142"
+}
