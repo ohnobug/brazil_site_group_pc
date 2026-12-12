@@ -1,0 +1,70 @@
+{
+  "at": "2026-12-12T22:00:39.908Z",
+  "changes": [
+    {
+      "id": "region_art_dilagslots_79aaff11e64b1a",
+      "domain": "dilagslots.com",
+      "path": "/games/caishen-wins",
+      "before": "/regions/source/dilagslots/69365c0f627071dfc11a.png",
+      "after": "/editorial/20261209-batch42/dilagslots/caishen-wins.en-PH.cover.jpg",
+      "sourceSha256": "69365c0f627071dfc11a49d6b29e123f50ff17ff8f591a02e24f5d3036dcf27f"
+    },
+    {
+      "id": "region_art_dilagslots_801a34cc7e7550",
+      "domain": "dilagslots.com",
+      "path": "/games/cocktail-nights",
+      "before": "/regions/source/dilagslots/d71b6f5a4c758128c2f6.png",
+      "after": "/editorial/20261209-batch42/dilagslots/cocktail-nights.en-PH.cover.jpg",
+      "sourceSha256": "d71b6f5a4c758128c2f64586809d40a5ab5c2143d1b472ce195e88b1be23f151"
+    },
+    {
+      "id": "region_art_dilagslots_8d2e24a468f65c",
+      "domain": "dilagslots.com",
+      "path": "/games/fire-joker",
+      "before": "/regions/source/dilagslots/e72dd7f506bd7bab1a1c.png",
+      "after": "/editorial/20261209-batch42/dilagslots/fire-joker.en-PH.cover.jpg",
+      "sourceSha256": "e72dd7f506bd7bab1a1c98113073feb3fe58081f3c6355753bc0d224527909c0"
+    },
+    {
+      "id": "region_art_dilagslots_94d352a79e9365",
+      "domain": "dilagslots.com",
+      "path": "/games/book-of-dead",
+      "before": "/regions/source/dilagslots/ee08c5bb9d8feff976bc.png",
+      "after": "/editorial/20261209-batch42/dilagslots/book-of-dead.en-PH.cover.jpg",
+      "sourceSha256": "ee08c5bb9d8feff976bc501b4a428a1c7b87344b6f3edafe45c9dc3ab1000201"
+    },
+    {
+      "id": "region_art_dilagslots_aa4d18a9d1eb50",
+      "domain": "dilagslots.com",
+      "path": "/games/aztec-gems",
+      "before": "/regions/source/dilagslots/1c9c06f0004f4a8b6cce.png",
+      "after": "/editorial/20261209-batch42/dilagslots/aztec-gems.en-PH.cover.jpg",
+      "sourceSha256": "1c9c06f0004f4a8b6cced701423e09695349b3cd3dbca54c2bedfdc6de75a92a"
+    },
+    {
+      "id": "region_art_dilagslots_c9cf4d9776afd8",
+      "domain": "dilagslots.com",
+      "path": "/games/gemstones-gold",
+      "before": "/regions/source/dilagslots/551f85f3f249996e0653.png",
+      "after": "/editorial/20261209-batch42/dilagslots/gemstones-gold.en-PH.cover.jpg",
+      "sourceSha256": "551f85f3f249996e065376a3e7c8c5cdf0eb8d3640f114b9a0c59ee54af30826"
+    },
+    {
+      "id": "region_art_dilagslots_ee7b518a9097ca",
+      "domain": "dilagslots.com",
+      "path": "/games/wild-bounty-showdown",
+      "before": "/regions/source/dilagslots/880fc64fd368d84c4552.png",
+      "after": "/editorial/20261209-batch42/dilagslots/wild-bounty-showdown.en-PH.cover.jpg",
+      "sourceSha256": "880fc64fd368d84c4552c4fde5e604a7e87b4f0b1931fafef9955a8ab506db19"
+    },
+    {
+      "id": "region_art_dilagslots_ed158243566e07",
+      "domain": "dilagslots.com",
+      "path": "/games/fortune-rabbit",
+      "before": "/regions/source/dilagslots/a1485923c934c85fc0b5.png",
+      "after": "/editorial/20261209-batch42/dilagslots/fortune-rabbit.en-PH.cover.jpg",
+      "sourceSha256": "a1485923c934c85fc0b5848d7dae77eecababe0ddc8a2cfc2f076c43667df0ba"
+    }
+  ],
+  "scope": "Exactly eight reviewed source JPG cover fields. No other profile field changed."
+}
