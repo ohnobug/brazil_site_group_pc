@@ -1,0 +1,74 @@
+{
+  "reviewedAt": "2026-12-12T19:27:41.791Z",
+  "reviewer": "Codex",
+  "automatedModelApproval": false,
+  "approvedDirectory": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/33/approved",
+  "records": [
+    {
+      "id": "region_art_sinagslots_6f0689b12c47f0",
+      "domain": "sinagslots.com",
+      "path": "/games/le-bandit",
+      "language": "en-PH",
+      "bodySha256": "e22c40c99b6a82c2f6c68307764665aa92452586d3754151015873d51bfb8be7",
+      "words": 492,
+      "minimumSourceWords": 105,
+      "oldInputMinimum": 105,
+      "sourceExtractionVersion": 2
+    },
+    {
+      "id": "region_art_sinagslots_2eccc028d3ad53",
+      "domain": "sinagslots.com",
+      "path": "/games/chaos-crew",
+      "language": "en-PH",
+      "bodySha256": "e67a69c395c6521ca4e53a3ff61365645e55cb5f102d0da9fb1248802a51309e",
+      "words": 472,
+      "minimumSourceWords": 80,
+      "oldInputMinimum": 80,
+      "sourceExtractionVersion": 2
+    },
+    {
+      "id": "region_art_sinagslots_ed7faea56c5e1b",
+      "domain": "sinagslots.com",
+      "path": "/games/le-zeus",
+      "language": "en-PH",
+      "bodySha256": "76d813848d1abd6d6263a4a60aba7732519126ebe9dc2ae5f534a54082847312",
+      "words": 487,
+      "minimumSourceWords": 79,
+      "oldInputMinimum": 79,
+      "sourceExtractionVersion": 2
+    },
+    {
+      "id": "region_art_padmaslots_94d352a79e9365",
+      "domain": "padmaslots.com",
+      "path": "/games/book-of-dead",
+      "language": "bn-BD",
+      "bodySha256": "078c3a3904cc55c0746d20f398187562c17d7e470ab73bca0a7c63b432f4ca9e",
+      "words": 539,
+      "minimumSourceWords": 85,
+      "oldInputMinimum": 85,
+      "sourceExtractionVersion": 2
+    },
+    {
+      "id": "region_art_padmaslots_8d2e24a468f65c",
+      "domain": "padmaslots.com",
+      "path": "/games/fire-joker",
+      "language": "bn-BD",
+      "bodySha256": "37b7e0e01fac788532151a51f2e0ea1f7d5aece31c0d509d5bbd19d8f0c66cfe",
+      "words": 411,
+      "minimumSourceWords": 75,
+      "oldInputMinimum": 75,
+      "sourceExtractionVersion": 2
+    },
+    {
+      "id": "region_art_padmaslots_5090475304c8c1",
+      "domain": "padmaslots.com",
+      "path": "/games/wolf-gold",
+      "language": "bn-BD",
+      "bodySha256": "c0104fbde0d8189a5efa9e728e128446db3b652cb05e6cb8d90fd343ff828a08",
+      "words": 612,
+      "minimumSourceWords": 77,
+      "oldInputMinimum": 77,
+      "sourceExtractionVersion": 2
+    }
+  ]
+}
