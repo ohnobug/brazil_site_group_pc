@@ -1,0 +1,34 @@
+<%
+ const reading=articles.filter(e=>!['policy','bonus','payment'].includes(e.kind));
+ const mainStory=reading.find(e=>e.kind==='collection')||reading.find(e=>e.kind==='guide')||reading[0];
+ const suggestions=reading.filter(e=>e.id!==mainStory?.id).slice(0,3);
+ const focus=reading.find(e=>e.group===(designFamily==='dispatch'?'account':'mobile'))||reading[0];
+ const picks=reading.filter(e=>e.id!==focus?.id).slice(0,4);
+ const topicGroups=groups.filter(g=>reading.some(e=>e.categoryId===g.id)).slice(0,4);
+ const heroArt=visual({group:designFamily==='observatory'?'guide':designFamily==='botanical'?'account':'mobile'});
+ const heroText=designFamily==='observatory'?'Pahami permainan sebelum melangkah.':designFamily==='botanical'?'Bacaan yang membuat fitur lebih jelas.':'Temukan panduan yang Anda perlukan.';
+%>
+<section class="p-hero p-hero-<%= designFamily %>">
+ <div class="p-hero-copy"><p class="p-intro">Panduan permainan untuk pembaca Indonesia</p><h1><%= heroText %></h1><p>Kenali fitur, akses melalui ponsel, dan pahami ketentuan penyedia melalui bacaan di <%= site.name %>.</p><a class="r-button" href="<%= mainStory?.path||'/directory' %>">Mulai membaca</a><a class="p-secondary" href="/directory">Lihat seluruh panduan</a></div>
+ <figure class="p-hero-art"><img src="<%= heroArt.src %>" srcset="<%= heroArt.small %> 600w, <%= heroArt.src %> 1200w" sizes="(max-width: 600px) 100vw, 58vw" alt="<%= heroArt.alt %>" width="1200" height="800" fetchpriority="high"><figcaption>Ilustrasi topik panduan</figcaption></figure>
+ <% if(designFamily==='dispatch'){ %><div class="p-hero-index"><% for(const e of suggestions){ %><a href="<%= e.path %>"><small><%= topicName(e) %></small><strong><%= e.title.split(' · ')[0] %></strong></a><% } %></div><% } %>
+</section>
+<%- include('ads',{items:[...ads('home_hero'),...ads('home_top')],profile}) %>
+<nav class="p-topic-nav" aria-label="Topik bacaan"><% for(const g of topicGroups){ %><a href="<%= g.path %>"><span><%= g.name %></span><small><%= g.count %> bacaan</small></a><% } %><a href="/directory">Semua topik</a></nav>
+<% if(focus){ const art=visual(focus); %>
+<section class="p-picks">
+ <div class="p-section-heading"><h2>Pilihan bacaan</h2><p>Mulai dari penjelasan yang paling dekat dengan kebutuhan Anda.</p></div>
+ <div class="p-picks-layout"><article class="p-feature"><a class="p-feature-art" href="<%= focus.path %>" tabindex="-1" aria-hidden="true"><img src="<%= art.src %>" srcset="<%= art.small %> 600w, <%= art.src %> 1200w" sizes="(max-width: 600px) 100vw, 52vw" alt="" width="1200" height="800" loading="lazy"></a><div><span class="p-topic-label"><%= topicName(focus) %></span><h3><a href="<%= focus.path %>"><%= focus.title.split(' · ')[0] %></a></h3><p><%= excerpt(focus,210) %></p><a class="r-read" href="<%= focus.path %>">Baca panduan</a></div></article>
+ <div class="p-reading-list"><% for(const e of picks){ %><article><span class="p-topic-label"><%= topicName(e) %></span><h3><a href="<%= e.path %>"><%= e.title.split(' · ')[0] %></a></h3><p><%= excerpt(e,125) %></p></article><% } %></div></div>
+</section><% } %>
+<section class="p-topics">
+ <div class="p-section-heading"><h2>Jelajahi berdasarkan topik</h2><a href="/directory">Buka direktori</a></div>
+ <div class="p-topic-columns" style="--topic-cols:<%= Math.min(4,topicGroups.length)||1 %>"><% for(const g of topicGroups){ %><div><h3><a href="<%= g.path %>"><%= g.name %></a></h3><p><%= g.count %> bacaan dalam pustaka ini</p><ul><% for(const e of reading.filter(e=>e.categoryId===g.id).slice(0,3)){ %><li><a href="<%= e.path %>"><%= e.title.split(' · ')[0] %></a></li><% } %></ul></div><% } %></div>
+</section>
+<section class="p-library">
+ <div class="p-section-heading"><h2>Pustaka <%= site.name %></h2><a href="/guides">Jelajahi panduan</a></div>
+ <div class="p-library-layout"><div><% for(const e of reading.slice(0,6)){ %><a class="p-library-row" href="<%= e.path %>"><strong><%= e.title.split(' · ')[0] %></strong><span><%= topicName(e) %></span></a><% } %></div><aside><h3>Baca dengan konteks yang jelas</h3><p>Artikel ini membantu menjelaskan fitur dan hal yang perlu diperiksa. Ketersediaan, akun, dan ketentuan layanan tetap dikelola oleh penyedia masing-masing.</p><a href="/about">Tentang pustaka ini</a></aside></div>
+</section>
+<section class="p-help"><div><h2>Sebelum melanjutkan</h2><p>Beberapa hal untuk membantu Anda menggunakan pustaka ini.</p></div><div><details><summary>Apakah saya perlu membuat akun?</summary><p>Tidak. Artikel di <%= site.name %> dapat dibaca tanpa akun pemain atau rincian pembayaran.</p></details><details><summary>Apakah situs ini menjalankan permainan?</summary><p>Kami menyediakan bacaan dan panduan. Pencantuman permainan atau penyedia adalah informasi editorial, bukan layanan akun, setoran, atau taruhan.</p></details></div></section>
+<%- include('ads',{items:ads('home_bottom'),profile}) %>
+<% if(selected){ %><section class="r-source-home"><details><summary>Catatan redaksi <%= site.name %></summary><div class="r-prose"><%- selected.body %></div></details></section><% } %>

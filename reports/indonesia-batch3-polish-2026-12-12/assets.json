@@ -1,0 +1,65 @@
+{
+  "mode": "built-in image_gen",
+  "assets": [
+    {
+      "path": "public/nusantara3/editorial/reading-v2.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 51494,
+      "sha256": "203b8e1b9633ee42d1c39a0580f40b90f154d2b6a0d51e26c31deae2baf92110",
+      "generatedOriginal": "reports/indonesia-batch3-polish-2026-12-12/image-originals/reading-v2.png"
+    },
+    {
+      "path": "public/nusantara3/editorial/reading-v2-small.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 16208,
+      "sha256": "05e47ba0fc4e274bf351df90554c2c5e4851ded6d88ebf6b56195f374a7cd34e",
+      "generatedOriginal": "reports/indonesia-batch3-polish-2026-12-12/image-originals/reading-v2.png"
+    },
+    {
+      "path": "public/nusantara3/editorial/mobile-v2.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 57204,
+      "sha256": "1673a4912db4901bfbeb01508c2f58b73643c27a9d0136dde916cd0423db10e8",
+      "generatedOriginal": "reports/indonesia-batch3-polish-2026-12-12/image-originals/mobile-v2.png"
+    },
+    {
+      "path": "public/nusantara3/editorial/mobile-v2-small.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 20398,
+      "sha256": "fefd1f868fd21b5d90937c991f76af70dac8c2c5ba91d449dcd063332a16b904",
+      "generatedOriginal": "reports/indonesia-batch3-polish-2026-12-12/image-originals/mobile-v2.png"
+    },
+    {
+      "path": "public/nusantara3/editorial/account-v2.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 51596,
+      "sha256": "fb39829767f6393031ee9f40f7e21e0154d05c8943d3db9cd94b2e9a843d78da",
+      "generatedOriginal": "reports/indonesia-batch3-polish-2026-12-12/image-originals/account-v2.png"
+    },
+    {
+      "path": "public/nusantara3/editorial/account-v2-small.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 10446,
+      "sha256": "d314d8904410a62735c0ebac6f077ed6e58cf08715459b05fc30d7bb870cbc13",
+      "generatedOriginal": "reports/indonesia-batch3-polish-2026-12-12/image-originals/account-v2.png"
+    }
+  ],
+  "skills": {
+    "huashu-design": {
+      "path": "C:\\Users\\22815\\.codex\\skills\\huashu-design\\SKILL.md",
+      "sha256": "b7cbdeccff28c339673457bcab7cc5a8961b45cef65f1dda32e3f8b27b370bde",
+      "installed": true
+    },
+    "design-slop": {
+      "path": "C:\\Users\\22815\\.codex\\skills\\design-slop\\SKILL.md",
+      "sha256": "88cd96aa556962dbe7c071d3c8bc89b2d887088cc0bc2acbbc8ced89cf1a362c",
+      "installed": true
+    }
+  }
+}

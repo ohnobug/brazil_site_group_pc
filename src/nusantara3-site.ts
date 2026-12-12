@@ -26,7 +26,8 @@ export function createSiteApp(domain:string,options:{content?:Reader;rich?:boole
   next();
  });
  app.use('/nusantara3/source/'+profile.key,express.static(join(process.cwd(),'public/nusantara3/source',profile.key),{index:false,dotfiles:'deny',maxAge:'1h',fallthrough:false}));
- app.get('/nusantara3/site.css',(_req,res)=>res.sendFile('site.css',{root:join(process.cwd(),'public/nusantara3')}));
+ app.use('/nusantara3/editorial',express.static(join(process.cwd(),'public/nusantara3/editorial'),{index:false,dotfiles:'deny',maxAge:'1d',fallthrough:false}));
+ app.get('/nusantara3/site.css',(_req,res)=>res.sendFile('site-v2.css',{root:join(process.cwd(),'public/nusantara3')}));
  app.get('/nusantara3/brands/'+profile.key+'.svg',(_req,res)=>res.sendFile(profile.key+'.svg',{root:join(process.cwd(),'public/nusantara3/brands')}));
  if(options.rich!==false&&process.env.SITE_VIEW!=='basic'){
   try{const rich=require('./nusantara3') as {nusantara3Middleware:(r:Reader)=>express.RequestHandler};app.use(rich.nusantara3Middleware(content));}

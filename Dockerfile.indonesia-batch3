@@ -13,7 +13,9 @@ COPY --from=build --chown=node:node /app/node_modules ./node_modules
 COPY --from=build --chown=node:node /app/dist ./dist
 COPY --chown=node:node views/nusantara3 ./views/nusantara3
 COPY --chown=node:node public/nusantara3/brands ./public/nusantara3/brands
+COPY --chown=node:node public/nusantara3/editorial ./public/nusantara3/editorial
 COPY --chown=node:node public/nusantara3/site.css ./public/nusantara3/site.css
+COPY --chown=node:node public/nusantara3/site-v2.css ./public/nusantara3/site-v2.css
 COPY --chown=node:node package.json ./
 USER node
 EXPOSE 3000

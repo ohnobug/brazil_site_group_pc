@@ -1,0 +1,17 @@
+{
+  "mode": "built-in image_gen",
+  "prompts": [
+    {
+      "key": "reading",
+      "prompt": "Use case: photorealistic-natural. Asset type: wide editorial website feature image for an Indonesian independent gaming-information reading portal. Create a premium, photorealistic still life of an unbranded dark game controller resting beside an open field guide with blank off-white pages, on a deep forest-green table. A small fresh branch of white kemuning blossoms provides a restrained botanical detail. Directional late-afternoon light, tactile paper and matte plastic, sophisticated magazine photography, calm rather than promotional. Wide horizontal landscape 3:2 composition with the actual objects occupying the middle and right, generous quiet dark-green negative space at left for an HTML headline. No visible words, logos, numbers, money, casino chips, user interfaces, people, hands, watermark or decorative 3D blobs. This is an editorial illustration of reading about games, not an advertisement for a gaming service."
+    },
+    {
+      "key": "mobile",
+      "prompt": "Use case: photorealistic-natural. Asset type: wide editorial illustration for a Bahasa Indonesia guide to using websites on a phone. An unbranded modern smartphone propped at a slight angle beside a folded paper reading guide and a pencil, on a pale blue tabletop. On the screen only simple quiet abstract horizontal lines suggest an article, with no legible text, buttons, logos, app branding or invented financial information. Natural side light, crisp considered shadows, soft cobalt and sky-blue accents, premium magazine still-life photography, believable real materials, beautifully composed. Horizontal landscape 3:2, visual subject on right with useful open blue space at left for an HTML headline. No people, hands, promotional badges, money, watermark, or overdecorated background. The image should feel useful and editorial, not a generic SaaS mockup."
+    },
+    {
+      "key": "account",
+      "prompt": "Use case: photorealistic-natural. Asset type: wide editorial image for an Indonesian article library about understanding account security. A small real brushed-metal padlock and a simple unbranded black smartphone lie beside an open notebook on a warm neutral gray studio surface, with a single restrained orange paper tab. Phone display is dark and inactive, notebook pages blank. Premium contemporary magazine product still-life, natural hard side light with soft-edged shadow, tactile brushed metal and paper, careful asymmetrical composition. Wide horizontal landscape 3:2, subject group on right and empty gray space at left for real HTML typography. No text, logos, badges, shields, fake app controls, people, hands, money, watermark, or claims that the website provides a security service. It is an illustration accompanying practical reading."
+    }
+  ]
+}

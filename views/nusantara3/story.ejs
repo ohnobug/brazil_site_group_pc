@@ -1,4 +1,2 @@
-<article class="r-card">
- <a class="r-card-art" href="<%= e.path %>" tabindex="-1" aria-hidden="true" data-group="<%= e.group %>"><div class="r-card-shape"></div><img src="/nusantara3/brands/<%= profile.key %>.svg" width="64" height="64" alt="" loading="lazy"><span><%= e.group==='mobile'?'AKSES / PONSEL':e.group==='collection'?'PUSTAKA / FITUR':e.group==='account'?'AKUN / KEAMANAN':'PANDUAN / WAWASAN' %></span><b>↗</b></a>
- <div class="r-card-copy"><small><%= e.provider||profile.groups?.[e.group]?.name||'Panduan Indonesia' %></small><h3><a href="<%= e.path %>"><%= e.gameName||e.title.split(' · ')[0] %></a></h3><p><%= e.summary.split(' Bacaan praktis')[0].slice(0,155) %></p><a class="r-read" href="<%= e.path %>">Baca panduan <span aria-hidden="true">↗</span></a></div>
-</article>
+<% const art=visual(e); %>
+<article class="r-card"><a class="r-card-image" href="<%= e.path %>" tabindex="-1" aria-hidden="true"><img src="<%= art.small %>" alt="" width="600" height="400" loading="lazy"></a><div class="r-card-copy"><span class="p-topic-label"><%= topicName(e) %></span><h3><a href="<%= e.path %>"><%= e.gameName||e.title.split(' · ')[0] %></a></h3><p><%= excerpt(e) %></p><a class="r-read" href="<%= e.path %>">Baca panduan</a></div></article>

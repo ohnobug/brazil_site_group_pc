@@ -18,11 +18,13 @@ export function nusantara3Middleware(content:{read(host:string):Promise<PublicCo
  return async(req:Request,res:Response,next:NextFunction)=>{
   if(!['GET','HEAD'].includes(req.method)||req.path==='/healthz'||req.path.startsWith('/api/'))return next();
   const host=(req.headers.host||'').replace(/:\d+$/,'').toLowerCase();
-  const profile=Object.values(profiles).find(p=>[p.domain,'www.'+p.domain,p.key+'.nusantara3.test'].includes(host));
-  if(!profile)return next();
+  const configured=Object.values(profiles).find(p=>[p.domain,'www.'+p.domain,p.key+'.nusantara3.test'].includes(host));
+  if(!configured)return next();
+  const profile={...configured};
   if(host==='www.'+profile.domain)return res.redirect(301,'https://'+profile.domain+req.originalUrl);
   const ui=copy[profile.country],preview=host.endsWith('.test');
   let data:PublicContent;try{data=await content.read(req.headers.host||'');}catch(e){return next(e);}
+  profile.name=data.site.name||profile.name;
   if(data.site.id!==profile.id)return res.status(503).set('Retry-After','60').send('Content is being prepared');
   const published=new Map(data.articles.map(a=>[a.id,a]));
   if(!published.has(profile.marker))return res.status(503).set('Retry-After','60').set('X-Robots-Tag','noindex').send('Content is being prepared');
@@ -62,10 +64,23 @@ export function nusantara3Middleware(content:{read(host:string):Promise<PublicCo
   const metaDescription=Array.from(description).slice(0,155).join('');
   const country={'@type':'Country',name:'Indonesia'};
   const schema={'@context':'https://schema.org','@type':page==='article'?'Article':page==='home'?'WebSite':'WebPage',name:title,headline:page==='article'?heading:undefined,url:canonical,inLanguage:profile.language,description,audience:{'@type':'Audience',geographicArea:country},publisher:{'@type':'Organization',name:profile.name,url:'https://'+profile.domain+'/',areaServed:country},datePublished:page==='article'?selected?.publishedAt:undefined};
-  const warmThemes=[['#71452f','#c29661','#fbf4e8','#30251d'],['#70433e','#bf956c','#f9f0ea','#382623'],['#5e4e27','#be864c','#f9f5e7','#302c1e'],['#5e3349','#c69388','#fbf1f3','#36242c'],['#3c5945','#c09255','#f4f5e9','#273127']];
+  const warmThemes=[['#254e7c','#b8c9dd','#fcfcfa','#1b2835'],['#305948','#b6cbbb','#fafbf7','#23312a'],['#704d38','#cebba9','#fdfbf7','#322a24'],['#4c476d','#c5c0d6','#fcfbfe','#292637'],['#37596b','#bdcdd4','#fafcfc','#243039']];
   const nocturne=profile.layout%3===0;
-  const darkThemes=[['#bcf36b','#ffb657','#11191f','#edf3e8'],['#86d8da','#ffbd78','#101e27','#e5f1f4'],['#f2c36b','#bdc6f9','#211b23','#f3ece5'],['#b6d6ff','#ffab89','#141e36','#eef3ff'],['#b8e2cf','#e6b6b5','#152726','#e9f4ed']];
-  return res.status(status).render('nusantara3/layout',{site:data.site,profile,ui,assetVersion:'20261212-batch3-1',gridStyle:(count:number,desktop=3,tablet=Math.min(3,desktop),mobile=2)=>{const tracks=(cap:number)=>count?Math.ceil(count/Math.ceil(count/cap)):1;return '--cols:'+tracks(desktop)+';--tablet-cols:'+tracks(tablet)+';--mobile-cols:'+tracks(mobile);},designFamily:['observatory','botanical','dispatch'][profile.layout%3],extra:regionalExtra[profile.country],studios:[...new Set(games.map(e=>e.provider).filter(Boolean))],nocturne,theme:nocturne?darkThemes[profile.palette%darkThemes.length]:profile.layout%3===1?warmThemes[profile.palette%warmThemes.length]:themes[profile.palette%themes.length],pathname:route,page,heading,description,metaDescription,title,canonical,noindex,schema,q,selected,entries,articles,games,groups,items:items.slice((number-1)*18,number*18),pages,number,total:items.length,preview,
+  const darkThemes=[['#c1dfcf','#d8b777','#101b19','#f1f5ef'],['#bbd8e0','#deb784','#111d23','#eef4f5'],['#dfd1ac','#bcceb8','#211f18','#f5f2e8'],['#c4d1ef','#d3bd9a','#171f30','#f1f3f9'],['#c8d9cc','#d7b4a0','#17241d','#f0f4ed']];
+
+  const visual=(entry:{group?:string})=>{
+   const key=entry.group==='mobile'?'mobile':entry.group==='account'||entry.group==='policy'?'account':'reading';
+   const alt={reading:'Controller permainan dan buku panduan',mobile:'Ponsel dan bahan bacaan',account:'Ponsel, buku catatan, dan gembok'}[key];
+   return {key,alt,src:'/nusantara3/editorial/'+key+'-v2.webp',small:'/nusantara3/editorial/'+key+'-v2-small.webp'};
+  };
+  const excerpt=(entry:{body?:string;summary:string},limit=155)=>{
+   const paragraphs=[...(entry.body||'').matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)].map(m=>m[1].replace(/<[^>]*>/g,' ').replace(/&nbsp;|&#160;/gi,' ').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/\s+/g,' ').trim());
+   const text=paragraphs.find(p=>p.length>55)||entry.summary;
+   return text.length>limit?text.slice(0,limit).replace(/\s+\S*$/,'')+'…':text;
+  };
+  const topicName=(entry:{categoryId:string})=>groups.find(g=>g.id===entry.categoryId)?.name||'Panduan';
+
+  return res.status(status).render('nusantara3/layout',{visual,excerpt,topicName,site:data.site,profile,ui,assetVersion:'20261212-polish1',gridStyle:(count:number,desktop=3,tablet=Math.min(3,desktop),mobile=2)=>{const tracks=(cap:number)=>count?Math.ceil(count/Math.ceil(count/cap)):1;return '--cols:'+tracks(desktop)+';--tablet-cols:'+tracks(tablet)+';--mobile-cols:'+tracks(mobile);},designFamily:['observatory','botanical','dispatch'][profile.layout%3],extra:regionalExtra[profile.country],studios:[...new Set(games.map(e=>e.provider).filter(Boolean))],nocturne,theme:nocturne?darkThemes[profile.palette%darkThemes.length]:profile.layout%3===1?warmThemes[profile.palette%warmThemes.length]:themes[profile.palette%themes.length],pathname:route,page,heading,description,metaDescription,title,canonical,noindex,schema,q,selected,entries,articles,games,groups,items:items.slice((number-1)*18,number*18),pages,number,total:items.length,preview,
    related:articles.filter(e=>e.id!==selected?.id&&e.group===selected?.group).slice(0,4),
    ads:(placement:string)=>(data.ads||[]).filter(a=>a.placement===placement).sort((a,b)=>a.sortOrder-b.sortOrder),
    pageHref:(n:number)=>route+'?'+new URLSearchParams({...q?{q}:{},...n>1?{page:String(n)}:{}}),
