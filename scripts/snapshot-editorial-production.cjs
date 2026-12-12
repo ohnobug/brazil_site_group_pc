@@ -8,6 +8,6 @@ for name in ['pc','admin','api']:
  containers[name]={'image':c['Config']['Image'],'id':c['Image'],'status':c['State']['Status']}
 print(json.dumps({'images':images,'containers':containers}))
 `;
-const r=spawnSync('ssh.exe',['-i','C:/Users/22815/.ssh/gitee','-o','BatchMode=yes','-o','StrictHostKeyChecking=yes','root@216.128.173.106','python3','-'],{input:script,encoding:'utf8',windowsHide:true,timeout:45000});if(r.status!==0)throw Error(r.stderr||r.stdout);
+const r=spawnSync('ssh.exe',[...require('./editorial-ssh-options.cjs')(),'-i','C:/Users/22815/.ssh/gitee','-o','BatchMode=yes','-o','StrictHostKeyChecking=yes','root@216.128.173.106','python3','-'],{input:script,encoding:'utf8',windowsHide:true,timeout:45000});if(r.status!==0)throw Error(r.stderr||r.stdout);
 const data={checkedAt:new Date().toISOString(),...JSON.parse(r.stdout)};
 const out='reports/regional-editorial-2026-12-09';fs.writeFileSync(out+'/runtime-before.json',JSON.stringify(data,null,2)+'\n');fs.writeFileSync(out+'/promotion-expected.json',JSON.stringify(data.images,null,2)+'\n');console.log(JSON.stringify(data));

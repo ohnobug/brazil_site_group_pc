@@ -10,7 +10,7 @@ p=Path('/opt/brazil-site-group/images.env')
 images=dict(line.split('=',1) for line in p.read_text().splitlines() if line.startswith(('PC_IMAGE=','API_IMAGE=','ADMIN_IMAGE=')))
 print(json.dumps({'checkedAt':datetime.now(timezone.utc).isoformat(),'images':images,'disk':subprocess.check_output(['df','-h','/'],text=True)}))
 `;
-const audit=spawnSync('ssh.exe',['-i','C:/Users/22815/.ssh/gitee','-o','BatchMode=yes','-o','StrictHostKeyChecking=yes','root@216.128.173.106','python3','-'],{input:command,encoding:'utf8',windowsHide:true,timeout:45000});if(audit.status)throw Error(audit.stderr||audit.stdout);
+const audit=spawnSync('ssh.exe',[...require('./editorial-ssh-options.cjs')(),'-i','C:/Users/22815/.ssh/gitee','-o','BatchMode=yes','-o','StrictHostKeyChecking=yes','root@216.128.173.106','python3','-'],{input:command,encoding:'utf8',windowsHide:true,timeout:45000});if(audit.status)throw Error(audit.stderr||audit.stdout);
 const after=JSON.parse(audit.stdout),before=read(folder+'/runtime-before.json');if(after.images.PC_IMAGE!==runtime.image||Object.entries(before.images).some(([key,value])=>after.images[key]!==value))throw Error('Runtime changed; inspect before recording text-only release');
 const git=(...args)=>{const p=spawnSync('git',args,{encoding:'utf8',windowsHide:true});if(p.status)throw Error(p.stderr);return p.stdout.trim()};
 const baseline='checkpoint/editorial-batch'+batch+'-20261212',release='release/editorial-text-batch'+batch+'-20261212',tracking=read('E:/brazil_site_group/reports/regional-editorial-2026-12-09/tracking.json');

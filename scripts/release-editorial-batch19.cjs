@@ -84,6 +84,6 @@ else:
  print('ACTION_JSON='+json.dumps({'action':action,'completedAt':datetime.now(timezone.utc).isoformat(),'before':previous,'after':after,'digests':digests,'checkpoint':str(checkpoint),'databaseRollback':False,'databaseSchemaMutation':False}),flush=True)
 `;
 const syntax=spawnSync('C:/ProgramData/miniconda3/python.exe',['-c','import ast,sys;ast.parse(sys.stdin.read())'],{input:remote,encoding:'utf8',windowsHide:true});if(syntax.status)throw Error('Invalid release program: '+syntax.stderr);
-const child=spawn('ssh.exe',['-i','C:/Users/22815/.ssh/gitee','-o','BatchMode=yes','-o','StrictHostKeyChecking=yes','root@216.128.173.106','python3','-u','-'],{windowsHide:true,stdio:['pipe','pipe','pipe']});let out='',err='';
+const child=spawn('ssh.exe',[...require('./editorial-ssh-options.cjs')(),'-i','C:/Users/22815/.ssh/gitee','-o','BatchMode=yes','-o','StrictHostKeyChecking=yes','root@216.128.173.106','python3','-u','-'],{windowsHide:true,stdio:['pipe','pipe','pipe']});let out='',err='';
 child.stdout.on('data',d=>{out+=d;process.stdout.write(d)});child.stderr.on('data',d=>{err+=d;process.stderr.write(d)});child.stdin.end(remote);
 child.on('close',status=>{fs.writeFileSync(folder+action+'.log',out+err);const result=out.split('\n').find(s=>s.startsWith('ACTION_JSON='));if(result)fs.writeFileSync(folder+(action==='promote'?'production':action)+'.json',JSON.stringify(JSON.parse(result.slice(12)),null,2)+'\n');process.exitCode=status||0;});
