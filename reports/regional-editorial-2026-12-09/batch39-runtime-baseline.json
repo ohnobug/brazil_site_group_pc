@@ -1,0 +1,15 @@
+{
+  "tag": "checkpoint/editorial-batch39-20261213",
+  "commit": "8f18b916c7fdea1a32fcd5e863fa69589c3cd583",
+  "pushed": true,
+  "runtime": {
+    "checkedAt": "2026-12-12T21:24:19.216274+00:00",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:bba6bf34f0f45ac93cd89c088627c4f5028db7d0"
+    },
+    "disk": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/vda2       469G  456G  6.2G  99% /\n"
+  },
+  "preserveArticlesImagesDatabaseMessagesCaptures": true
+}
