@@ -1,0 +1,1142 @@
+{
+  "completedAt": "2026-12-12T20:53:21.832Z",
+  "batch": "37",
+  "newUniqueArticles": 7,
+  "cumulativePublished": 276,
+  "revision": "bba6bf34f0f45ac93cd89c088627c4f5028db7d0",
+  "reviewedAssetsRevision": "bba6bf34f0f45ac93cd89c088627c4f5028db7d0",
+  "gitBaseline": {
+    "tag": "checkpoint/editorial-batch37-20261213",
+    "commit": "1f5591050d9e8f3b73816b290a37a8216533de06"
+  },
+  "approval": {
+    "reviewedAt": "2026-12-12T20:31:28.380Z",
+    "reviewer": "Codex",
+    "automatedModelApproval": false,
+    "approvedDirectory": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/37/approved",
+    "records": [
+      {
+        "id": "region_art_dilagslots_e9b337155d2512",
+        "domain": "dilagslots.com",
+        "path": "/games/speed-winner",
+        "language": "en-PH",
+        "bodySha256": "f68abe22038b300bff26bf97b6236d188b7dcd4bdb4a330e6d737a7ee6683ee4",
+        "words": 690,
+        "minimumSourceWords": 58,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_gintoslots_c2995b2af992d3",
+        "domain": "gintoslots.com",
+        "path": "/games/fortune-snake",
+        "language": "en-PH",
+        "bodySha256": "ec0933b300ebdf8f0c51b9d3b17e8e101cbc9a2b9383f752aeaca080662a86ba",
+        "words": 1071,
+        "minimumSourceWords": 210,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_hirangbet_082afa4320ae08",
+        "domain": "hirangbet.com",
+        "path": "/games/prosperity-lion",
+        "language": "en-PH",
+        "bodySha256": "cd0a640ab048f35275e8118d4a9652e7b4de80027f76c27a1bb702c88ccf8651",
+        "words": 718,
+        "minimumSourceWords": 213,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_mindanaoslots_85216e51a25b72",
+        "domain": "mindanaoslots.com",
+        "path": "/games/chocolate-deluxe",
+        "language": "en-PH",
+        "bodySha256": "1da8b943ee2b46398649a9d0553c5575fd8092a18e3ea9dc50f8070f765f0d26",
+        "words": 602,
+        "minimumSourceWords": 79,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_pinasslots_5090475304c8c1",
+        "domain": "pinasslots.com",
+        "path": "/games/wolf-gold",
+        "language": "en-PH",
+        "bodySha256": "4591abbc35270084568e27832025a4f91a8f30d7e6ecb62fec9b39af4ae83e78",
+        "words": 625,
+        "minimumSourceWords": 77,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_pinasslots_794999512d04ab",
+        "domain": "pinasslots.com",
+        "path": "/games/sweet-bonanza-xmas",
+        "language": "en-PH",
+        "bodySha256": "45042b5a29753bc1d35339ffb3ffafcc85292717df7835eb238f62711ce71186",
+        "words": 566,
+        "minimumSourceWords": 82,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_pinasslots_a6696779715e87",
+        "domain": "pinasslots.com",
+        "path": "/games/captain-s-bounty",
+        "language": "en-PH",
+        "bodySha256": "08b636b7a5c86fa78a5faa60797f67ccb682339cf6a149813b7202958315548f",
+        "words": 517,
+        "minimumSourceWords": 68,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      }
+    ]
+  },
+  "sourceCoverMetadataRecovery": {
+    "commit": "8efd45dc28bf850408d6c5d175add3a061f9cec6",
+    "command": "git revert --no-edit 8efd45dc28bf850408d6c5d175add3a061f9cec6",
+    "scope": "Exactly seven cover-image metadata fields. Retain all article bodies, original and derived images, messages, database and source captures.",
+    "baselineTag": "checkpoint/editorial-batch37-20261213",
+    "beforeImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:f4fa1d4e93ae3dd739ac74da4cf153d67f6a4449"
+  },
+  "baseline": {
+    "checkedAt": "2026-12-12T20:36:41.599Z",
+    "passed": true,
+    "scenes": 14,
+    "scope": "Actual public pages before batch37; full current body text matched frozen published snapshot, no batch37 images present.",
+    "results": [
+      {
+        "id": "region_art_dilagslots_e9b337155d2512",
+        "domain": "dilagslots.com",
+        "path": "/games/speed-winner",
+        "width": 390,
+        "title": "Speed Winner · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "dilagslots.com-speed-winner-390.png"
+      },
+      {
+        "id": "region_art_dilagslots_e9b337155d2512",
+        "domain": "dilagslots.com",
+        "path": "/games/speed-winner",
+        "width": 1440,
+        "title": "Speed Winner · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "dilagslots.com-speed-winner-1440.png"
+      },
+      {
+        "id": "region_art_gintoslots_c2995b2af992d3",
+        "domain": "gintoslots.com",
+        "path": "/games/fortune-snake",
+        "width": 1440,
+        "title": "Fortune Snake · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "gintoslots.com-fortune-snake-1440.png"
+      },
+      {
+        "id": "region_art_gintoslots_c2995b2af992d3",
+        "domain": "gintoslots.com",
+        "path": "/games/fortune-snake",
+        "width": 390,
+        "title": "Fortune Snake · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "gintoslots.com-fortune-snake-390.png"
+      },
+      {
+        "id": "region_art_hirangbet_082afa4320ae08",
+        "domain": "hirangbet.com",
+        "path": "/games/prosperity-lion",
+        "width": 390,
+        "title": "Prosperity Lion · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "hirangbet.com-prosperity-lion-390.png"
+      },
+      {
+        "id": "region_art_hirangbet_082afa4320ae08",
+        "domain": "hirangbet.com",
+        "path": "/games/prosperity-lion",
+        "width": 1440,
+        "title": "Prosperity Lion · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "hirangbet.com-prosperity-lion-1440.png"
+      },
+      {
+        "id": "region_art_mindanaoslots_85216e51a25b72",
+        "domain": "mindanaoslots.com",
+        "path": "/games/chocolate-deluxe",
+        "width": 1440,
+        "title": "Chocolate Deluxe · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "mindanaoslots.com-chocolate-deluxe-1440.png"
+      },
+      {
+        "id": "region_art_mindanaoslots_85216e51a25b72",
+        "domain": "mindanaoslots.com",
+        "path": "/games/chocolate-deluxe",
+        "width": 390,
+        "title": "Chocolate Deluxe · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "mindanaoslots.com-chocolate-deluxe-390.png"
+      },
+      {
+        "id": "region_art_pinasslots_5090475304c8c1",
+        "domain": "pinasslots.com",
+        "path": "/games/wolf-gold",
+        "width": 390,
+        "title": "Wolf Gold · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "pinasslots.com-wolf-gold-390.png"
+      },
+      {
+        "id": "region_art_pinasslots_5090475304c8c1",
+        "domain": "pinasslots.com",
+        "path": "/games/wolf-gold",
+        "width": 1440,
+        "title": "Wolf Gold · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "pinasslots.com-wolf-gold-1440.png"
+      },
+      {
+        "id": "region_art_pinasslots_794999512d04ab",
+        "domain": "pinasslots.com",
+        "path": "/games/sweet-bonanza-xmas",
+        "width": 1440,
+        "title": "Sweet Bonanza Xmas · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "pinasslots.com-sweet-bonanza-xmas-1440.png"
+      },
+      {
+        "id": "region_art_pinasslots_794999512d04ab",
+        "domain": "pinasslots.com",
+        "path": "/games/sweet-bonanza-xmas",
+        "width": 390,
+        "title": "Sweet Bonanza Xmas · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "pinasslots.com-sweet-bonanza-xmas-390.png"
+      },
+      {
+        "id": "region_art_pinasslots_a6696779715e87",
+        "domain": "pinasslots.com",
+        "path": "/games/captain-s-bounty",
+        "width": 390,
+        "title": "Captain's Bounty · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "pinasslots.com-captain-s-bounty-390.png"
+      },
+      {
+        "id": "region_art_pinasslots_a6696779715e87",
+        "domain": "pinasslots.com",
+        "path": "/games/captain-s-bounty",
+        "width": 1440,
+        "title": "Captain's Bounty · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "pinasslots.com-captain-s-bounty-1440.png"
+      }
+    ]
+  },
+  "sourceCoverLiveChecks": {
+    "checkedAt": "2026-12-12T20:53:20.675Z",
+    "results": [
+      {
+        "key": "gintoslots",
+        "domain": "gintoslots.com",
+        "design": "cover-collage",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "gintoslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 17,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "gintoslots",
+        "domain": "gintoslots.com",
+        "design": "cover-collage",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "gintoslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 17,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "gintoslots",
+        "domain": "gintoslots.com",
+        "design": "cover-collage",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "gintoslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 17,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "gintoslots",
+        "domain": "gintoslots.com",
+        "design": "cover-collage",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "gintoslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 17,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "pinasslots",
+        "domain": "pinasslots.com",
+        "design": "arcade-wall",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "pinasslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "pinasslots",
+        "domain": "pinasslots.com",
+        "design": "arcade-wall",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "pinasslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "pinasslots",
+        "domain": "pinasslots.com",
+        "design": "arcade-wall",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "pinasslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "pinasslots",
+        "domain": "pinasslots.com",
+        "design": "arcade-wall",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "pinasslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "mindanaoslots",
+        "domain": "mindanaoslots.com",
+        "design": "stacked-folios",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "mindanaoslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 11,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "mindanaoslots",
+        "domain": "mindanaoslots.com",
+        "design": "stacked-folios",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "mindanaoslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 11,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "mindanaoslots",
+        "domain": "mindanaoslots.com",
+        "design": "stacked-folios",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "mindanaoslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 11,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "mindanaoslots",
+        "domain": "mindanaoslots.com",
+        "design": "stacked-folios",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "mindanaoslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 11,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dilagslots",
+        "domain": "dilagslots.com",
+        "design": "poster-ledger",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dilagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dilagslots",
+        "domain": "dilagslots.com",
+        "design": "poster-ledger",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dilagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dilagslots",
+        "domain": "dilagslots.com",
+        "design": "poster-ledger",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dilagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dilagslots",
+        "domain": "dilagslots.com",
+        "design": "poster-ledger",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dilagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "hirangbet",
+        "domain": "hirangbet.com",
+        "design": "selection-board",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "hirangbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 15,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "hirangbet",
+        "domain": "hirangbet.com",
+        "design": "selection-board",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "hirangbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 15,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "hirangbet",
+        "domain": "hirangbet.com",
+        "design": "selection-board",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "hirangbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 15,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "hirangbet",
+        "domain": "hirangbet.com",
+        "design": "selection-board",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "hirangbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 15,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      }
+    ]
+  },
+  "publicSourcePixels": {
+    "checkedAt": "2026-12-12T20:51:32.999Z",
+    "passed": true,
+    "inspectedRecoveredArticles": 7,
+    "articlesWithMissingSourceImages": 0,
+    "uniqueMissingSourceImages": 0,
+    "scope": "The seven new source-based game pages in batch37. Actual full public article text, decoded images and HTTP-served JPG bytes matched reviewed plans and full-capture source hashes. Does not claim all60 homepages or all unreviewed articles are complete.",
+    "results": [
+      {
+        "id": "region_art_dilagslots_e9b337155d2512",
+        "domain": "dilagslots.com",
+        "path": "/games/speed-winner",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://dilagslots.com/editorial/20261209-batch37/dilagslots/speed-winner.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "04a283a236ed52f66bd6b21ebd710b36aeea4d950303e992fdf26586c745e92e",
+            "sourceSha256": "f706f63b202981eb33daa1169cb1f556da603dd6225a6fcd4351aa1bc9743535"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_gintoslots_c2995b2af992d3",
+        "domain": "gintoslots.com",
+        "path": "/games/fortune-snake",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 4,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://gintoslots.com/editorial/20261209-batch37/gintoslots/fortune-snake.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "133c68758ee0fa70edee3d26aae3a3cc1ab69b64330b6b7442447792d737d7f5",
+            "sourceSha256": "cdafc85a3a5863859057f7ad4377a6fc3b42809b8daf2fac25b1f1a36f8978aa"
+          },
+          {
+            "url": "https://gintoslots.com/editorial/20261209-batch37/gintoslots/fortune-snake.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "133c68758ee0fa70edee3d26aae3a3cc1ab69b64330b6b7442447792d737d7f5",
+            "sourceSha256": "cdafc85a3a5863859057f7ad4377a6fc3b42809b8daf2fac25b1f1a36f8978aa"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_hirangbet_082afa4320ae08",
+        "domain": "hirangbet.com",
+        "path": "/games/prosperity-lion",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 0,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://hirangbet.com/editorial/20261209-batch37/hirangbet/prosperity-lion.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1256,
+            "servedSha256": "d80848719049dfa98effbd7fed571896504cf48fd421f1232c85550c831b2b52",
+            "sourceSha256": "08686ee6a04685d76e7564e08d0296c290c6357a1f59e550567a051f5102cc9c"
+          },
+          {
+            "url": "https://hirangbet.com/editorial/20261209-batch37/hirangbet/prosperity-lion.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 1256,
+            "servedSha256": "55434c4fad1f5f9bc74a0990f6be4efec5e6fc9024ad31908a8f29854edf5d95",
+            "sourceSha256": "89c4d8343e21662acc18020562aaaa966d04d8e1e64e33e3f9576aefaaf5f22e"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_mindanaoslots_85216e51a25b72",
+        "domain": "mindanaoslots.com",
+        "path": "/games/chocolate-deluxe",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 4,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://mindanaoslots.com/editorial/20261209-batch37/mindanaoslots/chocolate-deluxe.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1256,
+            "servedSha256": "76e86d43f819cce039cf7960e6ad3e43a39d885f7f5d74ca72f1d783e5c3473f",
+            "sourceSha256": "5b5bb847f9f8fd62c2b072faf0ddfb7f7f9acea8730ad74167d0b0a8bc088669"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_pinasslots_5090475304c8c1",
+        "domain": "pinasslots.com",
+        "path": "/games/wolf-gold",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://pinasslots.com/editorial/20261209-batch37/pinasslots/wolf-gold.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "96c3ad8c6cc9040c323a4abc0e0f84ec782b8b827e5cec420c2da580706a2fbb",
+            "sourceSha256": "1c22baaba3de59f38390039a96c28a75e924c744f3b3789a0105d2bd404a590c"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_pinasslots_794999512d04ab",
+        "domain": "pinasslots.com",
+        "path": "/games/sweet-bonanza-xmas",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://pinasslots.com/editorial/20261209-batch37/pinasslots/sweet-bonanza-xmas.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "66994025f714541282b0610068a214171e19be4fa460a2df70455b474c711745",
+            "sourceSha256": "446191bc395dbdd24b4a0a9bd14223d4be2585eb400f28ccc1754172ee1ee92f"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_pinasslots_a6696779715e87",
+        "domain": "pinasslots.com",
+        "path": "/games/captain-s-bounty",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://pinasslots.com/editorial/20261209-batch37/pinasslots/captain-s-bounty.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "a4cd5078856760b486ce557c4b345c7f894f7ec4dd3460050b00c1215fa9d600",
+            "sourceSha256": "e7019f6553d637a4202872c9f5e33a3c0b40dd1f8db7b1470afefee46cd3abc0"
+          }
+        ],
+        "missingUniqueHashes": []
+      }
+    ]
+  },
+  "production": {
+    "action": "promote",
+    "completedAt": "2026-12-12T20:48:20.563836+00:00",
+    "before": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:f4fa1d4e93ae3dd739ac74da4cf153d67f6a4449"
+    },
+    "after": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:bba6bf34f0f45ac93cd89c088627c4f5028db7d0"
+    },
+    "digests": {
+      "pc": [
+        "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:e8590ce0d7aaf3ae477f3451a22e98a1b27ddc24bae68ec266c1441ec813a641"
+      ]
+    },
+    "checkpoint": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-37/release-20261212T204736Z",
+    "databaseRollback": false,
+    "databaseSchemaMutation": false
+  },
+  "nativeVerification": [
+    {
+      "event": "verified",
+      "articles": 7,
+      "totals": {
+        "sites": 115,
+        "articles": 17470,
+        "published": 17470,
+        "analytics_sites": 115
+      },
+      "sourceImagesUnchanged": true,
+      "urlsPreserved": true
+    }
+  ],
+  "liveChecks": {
+    "checkedAt": "2026-12-12T20:51:18.125Z",
+    "passed": true,
+    "scenes": 14,
+    "results": [
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/speed-winner",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Speed Winner by PG Soft: Technical Overview and Game Features",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/speed-winner",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Speed Winner by PG Soft: Technical Overview and Game Features",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/fortune-snake",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Fortune Snake by PG Soft: Game Mechanics, Features, and Key Terms Explained",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/fortune-snake",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Fortune Snake by PG Soft: Game Mechanics, Features, and Key Terms Explained",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hirangbet.com",
+        "path": "/games/prosperity-lion",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Prosperity Lion by PG Soft: Game Information Guide",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hirangbet.com",
+        "path": "/games/prosperity-lion",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Prosperity Lion by PG Soft: Game Information Guide",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mindanaoslots.com",
+        "path": "/games/chocolate-deluxe",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Chocolate Deluxe by PG Soft: A Guide to the Captured Page and Its Sections",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mindanaoslots.com",
+        "path": "/games/chocolate-deluxe",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Chocolate Deluxe by PG Soft: A Guide to the Captured Page and Its Sections",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "pinasslots.com",
+        "path": "/games/wolf-gold",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Wolf Gold: A Pragmatic Play Slot Explained Feature by Feature",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "pinasslots.com",
+        "path": "/games/wolf-gold",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Wolf Gold: A Pragmatic Play Slot Explained Feature by Feature",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "pinasslots.com",
+        "path": "/games/sweet-bonanza-xmas",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Sweet Bonanza Xmas: A Look at the Captured Page and Its Game Details",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "pinasslots.com",
+        "path": "/games/sweet-bonanza-xmas",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Sweet Bonanza Xmas: A Look at the Captured Page and Its Game Details",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "pinasslots.com",
+        "path": "/games/captain-s-bounty",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Captain's Bounty by PG Soft: Technical Overview and Source Context",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "pinasslots.com",
+        "path": "/games/captain-s-bounty",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Captain's Bounty by PG Soft: Technical Overview and Source Context",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "mediaPairs": 36,
+  "reviewMode": "description",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-12T20:37:11.045Z",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:f4fa1d4e93ae3dd739ac74da4cf153d67f6a4449"
+    },
+    "containers": {
+      "pc": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:f4fa1d4e93ae3dd739ac74da4cf153d67f6a4449",
+        "id": "sha256:0558d759427737870ed648a4a0040e94f0d914ed266e5385a73e7e30082c2943",
+        "status": "running"
+      },
+      "admin": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+        "id": "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
+        "status": "running"
+      },
+      "api": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+        "id": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
+        "status": "running"
+      }
+    }
+  },
+  "runtimeAtRelease": {
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:f4fa1d4e93ae3dd739ac74da4cf153d67f6a4449"
+    }
+  },
+  "scope": "PC artifact, seven reviewed game article bodies, nine original image positions (eight distinct source files) in36 four-language SVG/JPG pairs, and seven source JPG cover fields only. API/admin images retained from the current runtime. No schema change, data rollback, source-image replacement or other site redesign.",
+  "recovery": {
+    "reportingCommitRevert": "git revert --no-edit release/editorial-source-batch37-20261213",
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:bba6bf34f0f45ac93cd89c088627c4f5028db7d0",
+    "databaseRollbackAuthorized": false,
+    "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-37/managed-before.json",
+    "scope": "Preserve articles, messages, database, captures and original/derived media. Reuse a verified runtime containing all referenced JPG assets; do not roll back data without an explicit request."
+  }
+}

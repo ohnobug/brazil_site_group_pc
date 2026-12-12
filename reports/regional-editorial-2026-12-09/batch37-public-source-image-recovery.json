@@ -1,0 +1,150 @@
+{
+  "checkedAt": "2026-12-12T20:51:32.999Z",
+  "passed": true,
+  "inspectedRecoveredArticles": 7,
+  "articlesWithMissingSourceImages": 0,
+  "uniqueMissingSourceImages": 0,
+  "scope": "The seven new source-based game pages in batch37. Actual full public article text, decoded images and HTTP-served JPG bytes matched reviewed plans and full-capture source hashes. Does not claim all60 homepages or all unreviewed articles are complete.",
+  "results": [
+    {
+      "id": "region_art_dilagslots_e9b337155d2512",
+      "domain": "dilagslots.com",
+      "path": "/games/speed-winner",
+      "fullPublishedTextMatched": true,
+      "preservedSourceAnchors": 2,
+      "capturedImages": 1,
+      "displayed": [
+        {
+          "url": "https://dilagslots.com/editorial/20261209-batch37/dilagslots/speed-winner.en-PH.cover.jpg",
+          "width": 1200,
+          "height": 1405,
+          "servedSha256": "04a283a236ed52f66bd6b21ebd710b36aeea4d950303e992fdf26586c745e92e",
+          "sourceSha256": "f706f63b202981eb33daa1169cb1f556da603dd6225a6fcd4351aa1bc9743535"
+        }
+      ],
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_gintoslots_c2995b2af992d3",
+      "domain": "gintoslots.com",
+      "path": "/games/fortune-snake",
+      "fullPublishedTextMatched": true,
+      "preservedSourceAnchors": 4,
+      "capturedImages": 2,
+      "displayed": [
+        {
+          "url": "https://gintoslots.com/editorial/20261209-batch37/gintoslots/fortune-snake.en-PH.cover.jpg",
+          "width": 1200,
+          "height": 1405,
+          "servedSha256": "133c68758ee0fa70edee3d26aae3a3cc1ab69b64330b6b7442447792d737d7f5",
+          "sourceSha256": "cdafc85a3a5863859057f7ad4377a6fc3b42809b8daf2fac25b1f1a36f8978aa"
+        },
+        {
+          "url": "https://gintoslots.com/editorial/20261209-batch37/gintoslots/fortune-snake.en-PH.archive-1.jpg",
+          "width": 1200,
+          "height": 1405,
+          "servedSha256": "133c68758ee0fa70edee3d26aae3a3cc1ab69b64330b6b7442447792d737d7f5",
+          "sourceSha256": "cdafc85a3a5863859057f7ad4377a6fc3b42809b8daf2fac25b1f1a36f8978aa"
+        }
+      ],
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_hirangbet_082afa4320ae08",
+      "domain": "hirangbet.com",
+      "path": "/games/prosperity-lion",
+      "fullPublishedTextMatched": true,
+      "preservedSourceAnchors": 0,
+      "capturedImages": 2,
+      "displayed": [
+        {
+          "url": "https://hirangbet.com/editorial/20261209-batch37/hirangbet/prosperity-lion.en-PH.cover.jpg",
+          "width": 1200,
+          "height": 1256,
+          "servedSha256": "d80848719049dfa98effbd7fed571896504cf48fd421f1232c85550c831b2b52",
+          "sourceSha256": "08686ee6a04685d76e7564e08d0296c290c6357a1f59e550567a051f5102cc9c"
+        },
+        {
+          "url": "https://hirangbet.com/editorial/20261209-batch37/hirangbet/prosperity-lion.en-PH.archive-1.jpg",
+          "width": 1200,
+          "height": 1256,
+          "servedSha256": "55434c4fad1f5f9bc74a0990f6be4efec5e6fc9024ad31908a8f29854edf5d95",
+          "sourceSha256": "89c4d8343e21662acc18020562aaaa966d04d8e1e64e33e3f9576aefaaf5f22e"
+        }
+      ],
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_mindanaoslots_85216e51a25b72",
+      "domain": "mindanaoslots.com",
+      "path": "/games/chocolate-deluxe",
+      "fullPublishedTextMatched": true,
+      "preservedSourceAnchors": 4,
+      "capturedImages": 1,
+      "displayed": [
+        {
+          "url": "https://mindanaoslots.com/editorial/20261209-batch37/mindanaoslots/chocolate-deluxe.en-PH.cover.jpg",
+          "width": 1200,
+          "height": 1256,
+          "servedSha256": "76e86d43f819cce039cf7960e6ad3e43a39d885f7f5d74ca72f1d783e5c3473f",
+          "sourceSha256": "5b5bb847f9f8fd62c2b072faf0ddfb7f7f9acea8730ad74167d0b0a8bc088669"
+        }
+      ],
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_pinasslots_5090475304c8c1",
+      "domain": "pinasslots.com",
+      "path": "/games/wolf-gold",
+      "fullPublishedTextMatched": true,
+      "preservedSourceAnchors": 2,
+      "capturedImages": 1,
+      "displayed": [
+        {
+          "url": "https://pinasslots.com/editorial/20261209-batch37/pinasslots/wolf-gold.en-PH.cover.jpg",
+          "width": 1200,
+          "height": 1405,
+          "servedSha256": "96c3ad8c6cc9040c323a4abc0e0f84ec782b8b827e5cec420c2da580706a2fbb",
+          "sourceSha256": "1c22baaba3de59f38390039a96c28a75e924c744f3b3789a0105d2bd404a590c"
+        }
+      ],
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_pinasslots_794999512d04ab",
+      "domain": "pinasslots.com",
+      "path": "/games/sweet-bonanza-xmas",
+      "fullPublishedTextMatched": true,
+      "preservedSourceAnchors": 2,
+      "capturedImages": 1,
+      "displayed": [
+        {
+          "url": "https://pinasslots.com/editorial/20261209-batch37/pinasslots/sweet-bonanza-xmas.en-PH.cover.jpg",
+          "width": 1200,
+          "height": 1405,
+          "servedSha256": "66994025f714541282b0610068a214171e19be4fa460a2df70455b474c711745",
+          "sourceSha256": "446191bc395dbdd24b4a0a9bd14223d4be2585eb400f28ccc1754172ee1ee92f"
+        }
+      ],
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_pinasslots_a6696779715e87",
+      "domain": "pinasslots.com",
+      "path": "/games/captain-s-bounty",
+      "fullPublishedTextMatched": true,
+      "preservedSourceAnchors": 2,
+      "capturedImages": 1,
+      "displayed": [
+        {
+          "url": "https://pinasslots.com/editorial/20261209-batch37/pinasslots/captain-s-bounty.en-PH.cover.jpg",
+          "width": 1200,
+          "height": 1405,
+          "servedSha256": "a4cd5078856760b486ce557c4b345c7f894f7ec4dd3460050b00c1215fa9d600",
+          "sourceSha256": "e7019f6553d637a4202872c9f5e33a3c0b40dd1f8db7b1470afefee46cd3abc0"
+        }
+      ],
+      "missingUniqueHashes": []
+    }
+  ]
+}
