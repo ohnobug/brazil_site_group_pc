@@ -1,0 +1,38 @@
+{
+  "at": "2026-12-12T21:35:00.513Z",
+  "changes": [
+    {
+      "id": "region_art_dilagslots_42009b86bd0082",
+      "domain": "dilagslots.com",
+      "path": "/games/lucky-neko",
+      "before": "/regions/source/dilagslots/6e6a0485509a9d548dfc.png",
+      "after": "/editorial/20261209-batch40/dilagslots/lucky-neko.en-PH.cover.jpg",
+      "sourceSha256": "6e6a0485509a9d548dfc324cbc097ff5189f4d200ea06e8047de60ffe2fb7325"
+    },
+    {
+      "id": "region_art_dilagslots_48db2b4638d795",
+      "domain": "dilagslots.com",
+      "path": "/games/sweet-bonanza",
+      "before": "/regions/source/dilagslots/95e5750b4261f03ee4be.png",
+      "after": "/editorial/20261209-batch40/dilagslots/sweet-bonanza.en-PH.cover.jpg",
+      "sourceSha256": "95e5750b4261f03ee4be15b0aa5cf323d7b2413de49422f93f6c7071ab0802fa"
+    },
+    {
+      "id": "region_art_dilagslots_60ce423647b3b0",
+      "domain": "dilagslots.com",
+      "path": "/games/fortune-tiger",
+      "before": "/regions/source/dilagslots/df5fc038643d0be5bd83.png",
+      "after": "/editorial/20261209-batch40/dilagslots/fortune-tiger.en-PH.cover.jpg",
+      "sourceSha256": "df5fc038643d0be5bd834ed1a8fa7f6b6a17d2066a8310fb4f734cf68936422a"
+    },
+    {
+      "id": "region_art_dilagslots_71e041dbd9e6aa",
+      "domain": "dilagslots.com",
+      "path": "/games/ways-of-the-qilin",
+      "before": "/regions/source/dilagslots/50e9b7bb8d3f154b51c3.png",
+      "after": "/editorial/20261209-batch40/dilagslots/ways-of-the-qilin.en-PH.cover.jpg",
+      "sourceSha256": "50e9b7bb8d3f154b51c3cb1da3fb6f504eb35eb2111df5fd5561737e757cf33b"
+    }
+  ],
+  "scope": "Exactly four reviewed source JPG cover fields. No other profile field changed."
+}
