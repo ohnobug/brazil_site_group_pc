@@ -1,0 +1,346 @@
+{
+  "checkedAt": "2026-12-12T19:35:05.656Z",
+  "pages": 48,
+  "passed": true,
+  "pagesWithMissingImages": 0,
+  "failures": 0,
+  "scope": "Actual public article DOM and served image hashes for accepted pages whose content headers had been removed by the previous extractor. All complete captured hero/main image hashes compared. This is visual provenance evidence; unique source-header wording still requires editorial comparison, and false/mixed-game source claims must not be copied.",
+  "results": [
+    {
+      "id": "region_art_sinagslots_394febeb796bb1",
+      "domain": "sinagslots.com",
+      "path": "/games/fruit-party",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_sinagslots_79aaff11e64b1a",
+      "domain": "sinagslots.com",
+      "path": "/games/caishen-wins",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_sinagslots_48db2b4638d795",
+      "domain": "sinagslots.com",
+      "path": "/games/sweet-bonanza",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_sinagslots_801a34cc7e7550",
+      "domain": "sinagslots.com",
+      "path": "/games/cocktail-nights",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_sinagslots_5cea937255faf3",
+      "domain": "sinagslots.com",
+      "path": "/games/fortune-ox",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_gintoslots_2eccc028d3ad53",
+      "domain": "gintoslots.com",
+      "path": "/games/chaos-crew",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_gintoslots_94d352a79e9365",
+      "domain": "gintoslots.com",
+      "path": "/games/book-of-dead",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_gintoslots_394febeb796bb1",
+      "domain": "gintoslots.com",
+      "path": "/games/fruit-party",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_gintoslots_2c51271e0b5f45",
+      "domain": "gintoslots.com",
+      "path": "/games/sugar-rush",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_gintoslots_b100725402221c",
+      "domain": "gintoslots.com",
+      "path": "/games/the-dog-house",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_gintoslots_a0fef19b55ed08",
+      "domain": "gintoslots.com",
+      "path": "/games/big-bass-bonanza",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_gintoslots_c7771400accd8b",
+      "domain": "gintoslots.com",
+      "path": "/games/wild-west-gold",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_gintoslots_aa4d18a9d1eb50",
+      "domain": "gintoslots.com",
+      "path": "/games/aztec-gems",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_pinasslots_801a34cc7e7550",
+      "domain": "pinasslots.com",
+      "path": "/games/cocktail-nights",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_gintoslots_42009b86bd0082",
+      "domain": "gintoslots.com",
+      "path": "/games/lucky-neko",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_mahikaslots_7e12f2d2b2eb58",
+      "domain": "mahikaslots.com",
+      "path": "/games/dragon-hatch",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_mahikaslots_28ff3cbdc048df",
+      "domain": "mahikaslots.com",
+      "path": "/games/super-ace",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_mahikaslots_a8db4539b37b96",
+      "domain": "mahikaslots.com",
+      "path": "/games/starlight-princess",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_dilagslots_6f0689b12c47f0",
+      "domain": "dilagslots.com",
+      "path": "/games/le-bandit",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_dilagslots_a8db4539b37b96",
+      "domain": "dilagslots.com",
+      "path": "/games/starlight-princess",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_dilagslots_2c51271e0b5f45",
+      "domain": "dilagslots.com",
+      "path": "/games/sugar-rush",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_dilagslots_95cfaf49dc09cf",
+      "domain": "dilagslots.com",
+      "path": "/games/gates-of-olympus",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_dilagslots_13d8ea9059929a",
+      "domain": "dilagslots.com",
+      "path": "/games/mahjong-ways-2",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_dilagslots_394febeb796bb1",
+      "domain": "dilagslots.com",
+      "path": "/games/fruit-party",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_dilagslots_ad9219f4a3917a",
+      "domain": "dilagslots.com",
+      "path": "/games/ganesha-gold",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_silahisbet_394febeb796bb1",
+      "domain": "silahisbet.com",
+      "path": "/games/fruit-party",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_silahisbet_60ce423647b3b0",
+      "domain": "silahisbet.com",
+      "path": "/games/fortune-tiger",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_habagatbet_48db2b4638d795",
+      "domain": "habagatbet.com",
+      "path": "/games/sweet-bonanza",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_habagatbet_71e041dbd9e6aa",
+      "domain": "habagatbet.com",
+      "path": "/games/ways-of-the-qilin",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_habagatbet_ee7b518a9097ca",
+      "domain": "habagatbet.com",
+      "path": "/games/wild-bounty-showdown",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_habagatbet_13d8ea9059929a",
+      "domain": "habagatbet.com",
+      "path": "/games/mahjong-ways-2",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_bongoslots_48db2b4638d795",
+      "domain": "bongoslots.com",
+      "path": "/games/sweet-bonanza",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_padmaslots_48db2b4638d795",
+      "domain": "padmaslots.com",
+      "path": "/games/sweet-bonanza",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_bongoslots_2c51271e0b5f45",
+      "domain": "bongoslots.com",
+      "path": "/games/sugar-rush",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_bongoslots_95cfaf49dc09cf",
+      "domain": "bongoslots.com",
+      "path": "/games/gates-of-olympus",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_bongoslots_a8db4539b37b96",
+      "domain": "bongoslots.com",
+      "path": "/games/starlight-princess",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_bongoslots_394febeb796bb1",
+      "domain": "bongoslots.com",
+      "path": "/games/fruit-party",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_bongoslots_71e041dbd9e6aa",
+      "domain": "bongoslots.com",
+      "path": "/games/ways-of-the-qilin",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_bongoslots_ee7b518a9097ca",
+      "domain": "bongoslots.com",
+      "path": "/games/wild-bounty-showdown",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_bongoslots_801a34cc7e7550",
+      "domain": "bongoslots.com",
+      "path": "/games/cocktail-nights",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_bongoslots_13d8ea9059929a",
+      "domain": "bongoslots.com",
+      "path": "/games/mahjong-ways-2",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_meghslots_a0fef19b55ed08",
+      "domain": "meghslots.com",
+      "path": "/games/big-bass-bonanza",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_fagunslots_b100725402221c",
+      "domain": "fagunslots.com",
+      "path": "/games/the-dog-house",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_fagunslots_60ce423647b3b0",
+      "domain": "fagunslots.com",
+      "path": "/games/fortune-tiger",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_chomokslots_394febeb796bb1",
+      "domain": "chomokslots.com",
+      "path": "/games/fruit-party",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_chomokslots_13d8ea9059929a",
+      "domain": "chomokslots.com",
+      "path": "/games/mahjong-ways-2",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_polashbet_394febeb796bb1",
+      "domain": "polashbet.com",
+      "path": "/games/fruit-party",
+      "passed": true,
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_jhinukbet_7e12f2d2b2eb58",
+      "domain": "jhinukbet.com",
+      "path": "/games/dragon-hatch",
+      "passed": true,
+      "missingUniqueHashes": []
+    }
+  ]
+}

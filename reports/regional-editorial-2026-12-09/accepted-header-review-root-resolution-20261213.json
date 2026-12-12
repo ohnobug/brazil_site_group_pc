@@ -1,0 +1,20 @@
+{
+  "reviewedAt": "2026-12-12T19:46:28.294Z",
+  "scope": "Resolution of the48 accepted-page content-header extraction comparison; no broad new game-data certification",
+  "actualPublicImageChecks": true,
+  "modelAdvisoryPasses": 47,
+  "modelAdvisoryFlags": 1,
+  "rootDisposition": [
+    {
+      "id": "region_art_gintoslots_2eccc028d3ad53",
+      "decision": "reject-critic-false-wrong-game-objection",
+      "reason": "The manufacturer Chaos Crew page explicitly identifies Cranky Cat and Sketchy Skull as symbols/features within Chaos Crew. The published description matches that reference; these names are not evidence that another game was substituted. The page also has inconsistent payline figures, and the published article appropriately avoids selecting a payline count or universal RTP from them.",
+      "checkedSource": "https://www.hacksawgaming.com/games/chaos-crew",
+      "action": "Retain accepted text and source illustration. No new publication from this advisory flag."
+    }
+  ],
+  "newArticleAcceptance": 0,
+  "publishedTextChanged": false,
+  "photosOrDataDeleted": false,
+  "notes": "All48 public pages retain every hero/main source image, with decoded image dimensions and served JPG/PNG hashes checked. Header source text may contain copied/mixed-game claims and is not automatically transferred. The six staged game pages use extractionVersion2; future workers preserve content headers. This does not claim the remaining1358 pages or all60 homepages are complete."
+}
