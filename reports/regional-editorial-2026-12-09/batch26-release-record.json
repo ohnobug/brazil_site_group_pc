@@ -1,0 +1,553 @@
+{
+  "completedAt": "2026-12-12T18:11:02.845Z",
+  "batch": "26",
+  "newUniqueArticles": 12,
+  "cumulativePublished": 204,
+  "remaining": 1394,
+  "baseline": {
+    "tag": "checkpoint/editorial-batch26-20261213",
+    "commit": "61e3411a5dbb19252b8d60cc9e59c297e3ba0fa1"
+  },
+  "contentCommit": "92b921aed3be4fea259cc235e23bb2ce0e5b21fc",
+  "articles": [
+    {
+      "id": "region_art_hirayaslots_a906b81eea6321",
+      "domain": "hirayaslots.com",
+      "path": "/offers/understanding-offer-conditions",
+      "kind": "bonus",
+      "words": 624,
+      "minimumSourceWords": 303,
+      "afterBodySha256": "efb5ee3e1b3b4b39683d5774fe2bb6465d41d3c4636c993ea5202fdd394d34bf"
+    },
+    {
+      "id": "region_art_hirayaslots_9b296c7ddf9ce3",
+      "domain": "hirayaslots.com",
+      "path": "/payments/payment-checks-and-transaction-records",
+      "kind": "payment",
+      "words": 693,
+      "minimumSourceWords": 359,
+      "afterBodySha256": "cfa31f3200c5aadefbe1c7ac4125b24c3fc1be3adf28221c8d92e28992664b19"
+    },
+    {
+      "id": "region_art_hirayaslots_23f4b789500390",
+      "domain": "hirayaslots.com",
+      "path": "/guides/finding-provider-support",
+      "kind": "guide",
+      "words": 614,
+      "minimumSourceWords": 284,
+      "afterBodySha256": "ebcd7c759cb376c606f723e72341977f5bd06ef3e68737f64e14bb77366bb0b9"
+    },
+    {
+      "id": "region_art_hirayaslots_dc1574656051ba",
+      "domain": "hirayaslots.com",
+      "path": "/guides/preparing-useful-feedback",
+      "kind": "guide",
+      "words": 840,
+      "minimumSourceWords": 255,
+      "afterBodySha256": "64e6522a62b63097acc6a094fee832baec8180da02ca4542c79318f09b1f7011"
+    },
+    {
+      "id": "region_art_hirayaslots_b82952b97ac953",
+      "domain": "hirayaslots.com",
+      "path": "/policies/privacy-and-visit-statistics",
+      "kind": "policy",
+      "words": 822,
+      "minimumSourceWords": 448,
+      "afterBodySha256": "03a66289b5aa70e4b3245da179ae0b88aa4ec518daa6f6e21f043b8df907b6d0"
+    },
+    {
+      "id": "region_art_hirayaslots_ddc81b1225922f",
+      "domain": "hirayaslots.com",
+      "path": "/guides/about-this-information-guide",
+      "kind": "guide",
+      "words": 626,
+      "minimumSourceWords": 259,
+      "afterBodySha256": "bad72d9e759dab36b3c33d1be4e2c04c0aad5fe630db57ea19fe3196bef0f0fe"
+    },
+    {
+      "id": "region_art_meghnaslots_5ea496afdccf97",
+      "domain": "meghnaslots.com",
+      "path": "/accounts/account-registration-guide",
+      "kind": "account",
+      "words": 530,
+      "minimumSourceWords": 355,
+      "afterBodySha256": "39997586bb635f8e956f0dec35a7d2962d35254fa6dbdf36db159973afbc9c73"
+    },
+    {
+      "id": "region_art_meghnaslots_fa0068e38cf957",
+      "domain": "meghnaslots.com",
+      "path": "/guides/betting-information",
+      "kind": "guide",
+      "words": 458,
+      "minimumSourceWords": 261,
+      "afterBodySha256": "e84b4ddb7f7f70b443ff78774af9a01d98a4467f68b8669ebb954f0f7ffaa7bf"
+    },
+    {
+      "id": "region_art_meghnaslots_9b296c7ddf9ce3",
+      "domain": "meghnaslots.com",
+      "path": "/payments/payment-methods",
+      "kind": "payment",
+      "words": 545,
+      "minimumSourceWords": 384,
+      "afterBodySha256": "53d96f07f6e890f2a60b2c8f569be857b831bcff35b96252882b34d004a15841"
+    },
+    {
+      "id": "region_art_meghnaslots_dc1574656051ba",
+      "domain": "meghnaslots.com",
+      "path": "/guides/reader-feedback-guide",
+      "kind": "guide",
+      "words": 449,
+      "minimumSourceWords": 173,
+      "afterBodySha256": "b41e7431958e3ce3d0b2b68ad0b0f5cd86163446ee00606d84c6ef6f05bb6ebb"
+    },
+    {
+      "id": "region_art_meghnaslots_02bbd4dfbeadbb",
+      "domain": "meghnaslots.com",
+      "path": "/policies/terms-of-use",
+      "kind": "policy",
+      "words": 440,
+      "minimumSourceWords": 232,
+      "afterBodySha256": "e638f9f213a98cfbf96c8ef842c7be7dc55cbcb7eaf18512c6c60d1e4e9f7d4f"
+    },
+    {
+      "id": "region_art_meghnaslots_ddc81b1225922f",
+      "domain": "meghnaslots.com",
+      "path": "/guides/about-the-guide",
+      "kind": "guide",
+      "words": 565,
+      "minimumSourceWords": 224,
+      "afterBodySha256": "763e7dce5d4bb512d034659ddbfcd5cba8a9e08926dbd1e62111751c1c9c245c"
+    }
+  ],
+  "publicationMode": "Native data-only; no runtime deployment, image changes or schema changes",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-12T18:07:28.406Z",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:296b692112de92918fa97e5eb8ee3c2a9356acc6"
+    },
+    "containers": {
+      "pc": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:296b692112de92918fa97e5eb8ee3c2a9356acc6",
+        "id": "sha256:001ae7f93227a371d89081114b64f083f9313c249f3bb2fb7d362355a0f94e8e",
+        "status": "running"
+      },
+      "admin": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+        "id": "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
+        "status": "running"
+      },
+      "api": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+        "id": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
+        "status": "running"
+      }
+    }
+  },
+  "runtimeAfter": {
+    "checkedAt": "2026-12-12T18:11:03.505146+00:00",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:296b692112de92918fa97e5eb8ee3c2a9356acc6"
+    },
+    "disk": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/vda2       469G  459G  2.7G 100% /\n"
+  },
+  "runtimeValidation": {
+    "sites": 60,
+    "pages": 1598,
+    "existingSitesChecked": 55,
+    "uniqueAnalyticsIds": 60
+  },
+  "liveValidation": {
+    "checkedAt": "2026-12-12T18:10:52.917Z",
+    "passed": true,
+    "scenes": 24,
+    "results": [
+      {
+        "domain": "hirayaslots.com",
+        "path": "/offers/understanding-offer-conditions",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Offer Conditions: The Bonus Wallet, Rollover and Campaign Labels",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hirayaslots.com",
+        "path": "/offers/understanding-offer-conditions",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Offer Conditions: The Bonus Wallet, Rollover and Campaign Labels",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hirayaslots.com",
+        "path": "/payments/payment-checks-and-transaction-records",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "PIX Payment Records: The Captured 5678k Cashier Instructions",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hirayaslots.com",
+        "path": "/payments/payment-checks-and-transaction-records",
+        "width": 390,
+        "language": "en-PH",
+        "title": "PIX Payment Records: The Captured 5678k Cashier Instructions",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hirayaslots.com",
+        "path": "/guides/finding-provider-support",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Finding Provider Support: How to Reach the Right Help Channel",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hirayaslots.com",
+        "path": "/guides/finding-provider-support",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Finding Provider Support: How to Reach the Right Help Channel",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hirayaslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Preparing Useful Feedback for Hiraya Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hirayaslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Preparing Useful Feedback for Hiraya Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hirayaslots.com",
+        "path": "/policies/privacy-and-visit-statistics",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Privacy and Visit Statistics · Hiraya Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hirayaslots.com",
+        "path": "/policies/privacy-and-visit-statistics",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Privacy and Visit Statistics · Hiraya Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hirayaslots.com",
+        "path": "/guides/about-this-information-guide",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "About This Information Guide · Hiraya Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hirayaslots.com",
+        "path": "/guides/about-this-information-guide",
+        "width": 390,
+        "language": "en-PH",
+        "title": "About This Information Guide · Hiraya Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "meghnaslots.com",
+        "path": "/accounts/account-registration-guide",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "অ্যাকাউন্ট নিবন্ধনের যাচাই তালিকা · Meghna Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "meghnaslots.com",
+        "path": "/accounts/account-registration-guide",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "অ্যাকাউন্ট নিবন্ধনের যাচাই তালিকা · Meghna Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "meghnaslots.com",
+        "path": "/guides/betting-information",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "দশমিক অডস: অন্তর্নিহিত হার ও ওভাররাউন্ডের হিসাব",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "meghnaslots.com",
+        "path": "/guides/betting-information",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "দশমিক অডস: অন্তর্নিহিত হার ও ওভাররাউন্ডের হিসাব",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "meghnaslots.com",
+        "path": "/payments/payment-methods",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "পেমেন্ট যাচাই ও লেনদেনের রেকর্ড · Meghna Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "meghnaslots.com",
+        "path": "/payments/payment-methods",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "পেমেন্ট যাচাই ও লেনদেনের রেকর্ড · Meghna Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "meghnaslots.com",
+        "path": "/guides/reader-feedback-guide",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "কার্যকর মতামত তৈরির উপায়",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "meghnaslots.com",
+        "path": "/guides/reader-feedback-guide",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "কার্যকর মতামত তৈরির উপায়",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "meghnaslots.com",
+        "path": "/policies/terms-of-use",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "এই তথ্যভিত্তিক ওয়েবসাইটের ব্যবহার · Meghna Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "meghnaslots.com",
+        "path": "/policies/terms-of-use",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "এই তথ্যভিত্তিক ওয়েবসাইটের ব্যবহার · Meghna Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "meghnaslots.com",
+        "path": "/guides/about-the-guide",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "এই তথ্যভিত্তিক নির্দেশিকা সম্পর্কে · Meghna Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "meghnaslots.com",
+        "path": "/guides/about-the-guide",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "এই তথ্যভিত্তিক নির্দেশিকা সম্পর্কে · Meghna Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "previewChecksPassed": 24,
+  "mediaChanged": 0,
+  "nativeVerification": [
+    {
+      "event": "verified",
+      "articles": 12,
+      "totals": {
+        "sites": 115,
+        "articles": 17279,
+        "published": 17279,
+        "analytics_sites": 115
+      },
+      "sourceImagesUnchanged": true,
+      "urlsPreserved": true
+    }
+  ],
+  "modelContinuation": {
+    "coverageWorkerRunning": false,
+    "coverageWorkerPid": 64548,
+    "coveragePhase": "completed",
+    "coverageQueueTotal": 1135,
+    "coverageCurrentRunCompleted": 997,
+    "coverageActiveRequests": 0,
+    "coverageRemainingThisRun": 0,
+    "coverageLastUpdated": "2026-12-12T18:03:49.817Z",
+    "coverageDraftsSaved": 1300,
+    "coverageHeldUnresolved": 137,
+    "qualityWorkerRunning": true,
+    "qualityPhase": "repairing-source-drafts",
+    "qualityCurrentPhaseTotal": 463,
+    "qualityCurrentPhaseCompleted": 110,
+    "qualityCurrentPhaseHeld": 0,
+    "qualityActiveRequests": 6,
+    "qualityLastUpdated": "2026-12-12T18:10:53.342Z",
+    "qualityRepairDraftsSaved": 110,
+    "qualityAdvisoryReviewsSaved": 0,
+    "updatedAt": "2026-12-12T18:10:53.671Z",
+    "scope": 1598,
+    "model": "Qwen4-35B-A3B",
+    "modelEndpoint": "http://192.168.204.206:30000",
+    "reviewPassPhase": "complete-description-repair-remaining-five",
+    "reviewFollowupState": "completed",
+    "reviewFollowupTargets": 133,
+    "reviewWorkerRunning": false,
+    "reviewConcurrency": 0,
+    "reviewLastLogAt": "2026-12-12T13:39:16.413Z",
+    "resumeMachineReviewed": 0,
+    "resumeHeld": 5,
+    "resumeErrors": 0,
+    "reviewMode": "description",
+    "reviewCoverageFollowupState": "completed",
+    "reviewCoverageFollowupTargets": 102,
+    "rawDrafts": 1598,
+    "longFormRawDrafts": 1594,
+    "longFormStructurallyChecked": 870,
+    "longFormMachineReviewed": 1587,
+    "pendingAdditionalNumericChecks": 0,
+    "imageGroupsAudited": 1261,
+    "imageGroupsTotal": 1261,
+    "localSvgJpgPairs": 592,
+    "publishedExpandedBatchArticles": 200,
+    "publishedGameLongFormArticles": 62,
+    "totalPublished": 204
+  },
+  "recovery": {
+    "reportingCommitRevert": "git revert --no-edit release/editorial-text-batch26-20261213",
+    "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-26/managed-before.json",
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:296b692112de92918fa97e5eb8ee3c2a9356acc6",
+    "databaseRollbackAuthorized": false,
+    "scope": "The release tag reverts only its reporting/controller commit. Preserve articles, images, messages, database, captures and review history. No data rollback is authorized."
+  }
+}
