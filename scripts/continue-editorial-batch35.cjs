@@ -3,6 +3,7 @@ const fs=require('fs'),path=require('path'),crypto=require('crypto'),{spawn}=req
 const repo=path.resolve(__dirname,'..'),folder=root+'/batches/35',lock=folder+'/release-worker.lock';
 if(fs.existsSync(lock)||fs.existsSync(folder+'/native-verify.json')||fs.existsSync(folder+'/published-at.json'))throw Error('Inspect existing publication evidence/process; never repeat blindly');
 const plan=read(folder+'/patches.json'),preview=read(folder+'/preview/validation.json');if(plan.patches.length!==7||!preview.passed||preview.scenes!==14||read(folder+'/image-manifest.json').assets.length)throw Error('Reviewed text packet incomplete');
+const baseline=read(folder+'/baseline/validation.json');if(!baseline.passed||baseline.scenes!==14)throw Error('Actual before screenshots incomplete');
 const approved=read('reports/regional-editorial-2026-12-09/batch35-approved.json');if(JSON.stringify(approved.patches)!==JSON.stringify(plan.patches))throw Error('Committed approval differs');
 const hash=f=>crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex'),frozen=Object.fromEntries([folder+'/patches.json',folder+'/image-manifest.json',...plan.patches.map(p=>folder+'/approved/'+p.id+'.json')].map(f=>[f,hash(f)]));
 fs.writeFileSync(lock,JSON.stringify({pid:process.pid,startedAt:new Date().toISOString()}),{flag:'wx'});
