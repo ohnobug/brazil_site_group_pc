@@ -1,0 +1,392 @@
+{
+  "completedAt": "2026-12-12T18:52:38.486Z",
+  "batch": "28",
+  "newUniqueArticles": 7,
+  "cumulativePublished": 211,
+  "remaining": 1387,
+  "baseline": {
+    "tag": "checkpoint/editorial-batch28-20261213",
+    "commit": "e5e875a3a7928c812c565fa07a49685be71fdef0"
+  },
+  "contentCommit": "d442ddfd50b99890e5b3c7c14e35f3d858d895d6",
+  "articles": [
+    {
+      "id": "region_art_ligayaslots_9b296c7ddf9ce3",
+      "domain": "ligayaslots.com",
+      "path": "/payments/payment-checks-and-transaction-records",
+      "kind": "payment",
+      "words": 626,
+      "minimumSourceWords": 58,
+      "afterBodySha256": "5ae31c13559e410fee6ede45c4d4f9f84c59438b6fad2159ab5c95e847785dfc"
+    },
+    {
+      "id": "region_art_ligayaslots_ec0c20057cc1eb",
+      "domain": "ligayaslots.com",
+      "path": "/guides/questions-and-answers",
+      "kind": "guide",
+      "words": 622,
+      "minimumSourceWords": 108,
+      "afterBodySha256": "83a4c021ed634b9212f62045dfd1296eb19e528fe491c22adcf00d7c37b41d24"
+    },
+    {
+      "id": "region_art_ligayaslots_23f4b789500390",
+      "domain": "ligayaslots.com",
+      "path": "/guides/finding-provider-support",
+      "kind": "guide",
+      "words": 690,
+      "minimumSourceWords": 41,
+      "afterBodySha256": "1982cd835c39a9dc80e7e1cd1a45cfb577a56481fbfcf195ca38928faaf22908"
+    },
+    {
+      "id": "region_art_ligayaslots_dc1574656051ba",
+      "domain": "ligayaslots.com",
+      "path": "/guides/preparing-useful-feedback",
+      "kind": "guide",
+      "words": 801,
+      "minimumSourceWords": 23,
+      "afterBodySha256": "b4d97aaa9c7b5f9237abcdf30cc3c6cf24f94eb20fafd4de966ba617bfd7ae5e"
+    },
+    {
+      "id": "region_art_ligayaslots_ddc81b1225922f",
+      "domain": "ligayaslots.com",
+      "path": "/guides/about-this-information-guide",
+      "kind": "guide",
+      "words": 602,
+      "minimumSourceWords": 228,
+      "afterBodySha256": "06b8a5643894d624bfd4fb82d56330713057881c1e1593dcf1e181073e505a5b"
+    },
+    {
+      "id": "region_art_ligayaslots_98d957036cca36",
+      "domain": "ligayaslots.com",
+      "path": "/accounts/contact-and-help-information",
+      "kind": "account",
+      "words": 425,
+      "minimumSourceWords": 234,
+      "afterBodySha256": "0ad41fb385b037ffeb7a9bc3f0cce2218f461f69bbbdc16753336b904afabd5c"
+    },
+    {
+      "id": "region_art_kislapslots_846b3460b625ad",
+      "domain": "kislapslots.com",
+      "path": "/accounts/account-access-and-security",
+      "kind": "account",
+      "words": 710,
+      "minimumSourceWords": 341,
+      "afterBodySha256": "6f852e566e170eb85e76870be92cfc04f1b886d158ce5dcd78d83f46225f62c8"
+    }
+  ],
+  "publicationMode": "Native data-only; no runtime deployment, image changes or schema changes",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-12T18:49:45.748Z",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:1cd45be37e0435373ecd7d17362f40e0bd3f12ec"
+    },
+    "containers": {
+      "pc": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:1cd45be37e0435373ecd7d17362f40e0bd3f12ec",
+        "id": "sha256:98fb8fcf9126706e3eaa3f87ac57b65b36b18fc6d27ce2cee51be0178eeb24df",
+        "status": "running"
+      },
+      "admin": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+        "id": "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
+        "status": "running"
+      },
+      "api": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+        "id": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
+        "status": "running"
+      }
+    }
+  },
+  "runtimeAfter": {
+    "checkedAt": "2026-12-12T18:52:39.226269+00:00",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:1cd45be37e0435373ecd7d17362f40e0bd3f12ec"
+    },
+    "disk": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/vda2       469G  455G  6.4G  99% /\n"
+  },
+  "runtimeValidation": {
+    "sites": 60,
+    "pages": 1598,
+    "existingSitesChecked": 55,
+    "uniqueAnalyticsIds": 60
+  },
+  "liveValidation": {
+    "checkedAt": "2026-12-12T18:52:29.785Z",
+    "passed": true,
+    "scenes": 14,
+    "results": [
+      {
+        "domain": "ligayaslots.com",
+        "path": "/payments/payment-checks-and-transaction-records",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Payment Checks and Transaction Records · Ligaya Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "ligayaslots.com",
+        "path": "/payments/payment-checks-and-transaction-records",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Payment Checks and Transaction Records · Ligaya Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "ligayaslots.com",
+        "path": "/guides/questions-and-answers",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Questions and Answers About Bankroll, Strategies, and Limits",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "ligayaslots.com",
+        "path": "/guides/questions-and-answers",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Questions and Answers About Bankroll, Strategies, and Limits",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "ligayaslots.com",
+        "path": "/guides/finding-provider-support",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Finding Provider Support: A Step-by-Step Guide to Resolving Balance Discrepancies",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "ligayaslots.com",
+        "path": "/guides/finding-provider-support",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Finding Provider Support: A Step-by-Step Guide to Resolving Balance Discrepancies",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "ligayaslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Preparing Useful Feedback · Ligaya Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "ligayaslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Preparing Useful Feedback · Ligaya Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "ligayaslots.com",
+        "path": "/guides/about-this-information-guide",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "About This Information Guide · Ligaya Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "ligayaslots.com",
+        "path": "/guides/about-this-information-guide",
+        "width": 390,
+        "language": "en-PH",
+        "title": "About This Information Guide · Ligaya Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "ligayaslots.com",
+        "path": "/accounts/contact-and-help-information",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Contact and Help Information for Ligaya Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "ligayaslots.com",
+        "path": "/accounts/contact-and-help-information",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Contact and Help Information for Ligaya Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "kislapslots.com",
+        "path": "/accounts/account-access-and-security",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Account Access and Security · Kislap Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "kislapslots.com",
+        "path": "/accounts/account-access-and-security",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Account Access and Security · Kislap Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "previewChecksPassed": 14,
+  "mediaChanged": 0,
+  "nativeVerification": [
+    {
+      "event": "verified",
+      "articles": 7,
+      "totals": {
+        "sites": 115,
+        "articles": 17306,
+        "published": 17306,
+        "analytics_sites": 115
+      },
+      "sourceImagesUnchanged": true,
+      "urlsPreserved": true
+    }
+  ],
+  "modelContinuation": {
+    "coverageWorkerRunning": false,
+    "coverageWorkerPid": 64548,
+    "coveragePhase": "completed",
+    "coverageQueueTotal": 1135,
+    "coverageCurrentRunCompleted": 997,
+    "coverageActiveRequests": 0,
+    "coverageRemainingThisRun": 0,
+    "coverageLastUpdated": "2026-12-12T18:03:49.817Z",
+    "coverageDraftsSaved": 1300,
+    "coverageHeldUnresolved": 70,
+    "qualityWorkerRunning": true,
+    "qualityPhase": "reviewing-source-descriptions",
+    "qualityCurrentPhaseTotal": 1312,
+    "qualityCurrentPhaseCompleted": 744,
+    "qualityCurrentPhaseHeld": 0,
+    "qualityActiveRequests": 6,
+    "qualityLastUpdated": "2026-12-12T18:52:29.860Z",
+    "qualityRepairDraftsSaved": 392,
+    "qualityAdvisoryReviewsSaved": 744,
+    "updatedAt": "2026-12-12T18:52:30.569Z",
+    "scope": 1598,
+    "model": "Qwen4-35B-A3B",
+    "modelEndpoint": "http://192.168.204.206:30000",
+    "reviewPassPhase": "complete-description-repair-remaining-five",
+    "reviewFollowupState": "completed",
+    "reviewFollowupTargets": 133,
+    "reviewWorkerRunning": false,
+    "reviewConcurrency": 0,
+    "reviewLastLogAt": "2026-12-12T13:39:16.413Z",
+    "resumeMachineReviewed": 0,
+    "resumeHeld": 5,
+    "resumeErrors": 0,
+    "reviewMode": "description",
+    "reviewCoverageFollowupState": "completed",
+    "reviewCoverageFollowupTargets": 102,
+    "rawDrafts": 1598,
+    "longFormRawDrafts": 1594,
+    "longFormStructurallyChecked": 870,
+    "longFormMachineReviewed": 1587,
+    "pendingAdditionalNumericChecks": 0,
+    "imageGroupsAudited": 1261,
+    "imageGroupsTotal": 1261,
+    "localSvgJpgPairs": 708,
+    "publishedExpandedBatchArticles": 208,
+    "publishedGameLongFormArticles": 62,
+    "totalPublished": 211
+  },
+  "recovery": {
+    "reportingCommitRevert": "git revert --no-edit release/editorial-text-batch28-20261213",
+    "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-28/managed-before.json",
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:1cd45be37e0435373ecd7d17362f40e0bd3f12ec",
+    "databaseRollbackAuthorized": false,
+    "scope": "The release tag reverts only its reporting/controller commit. Preserve articles, images, messages, database, captures and review history. No data rollback is authorized."
+  }
+}
