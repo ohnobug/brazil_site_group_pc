@@ -1,0 +1,534 @@
+{
+  "completedAt": "2026-12-12T16:16:58.851Z",
+  "batch": "20",
+  "newUniqueArticles": 12,
+  "cumulativePublished": 148,
+  "remaining": 1450,
+  "baseline": {
+    "tag": "checkpoint/editorial-batch20-20261212",
+    "commit": "ae832e79d332cabd33f5633271c672f997a4a22e"
+  },
+  "contentCommit": "878dc4c82d8be8e80dcc4222a41c67829e921327",
+  "articles": [
+    {
+      "id": "region_art_perlasslots_02bbd4dfbeadbb",
+      "domain": "perlasslots.com",
+      "path": "/policies/using-this-information-website",
+      "kind": "policy",
+      "words": 701,
+      "minimumSourceWords": 308,
+      "afterBodySha256": "cef049d625eef67cc4673febdf56912f42f18a206a88943413b64dda45c3104c"
+    },
+    {
+      "id": "region_art_perlasslots_b82952b97ac953",
+      "domain": "perlasslots.com",
+      "path": "/policies/privacy-and-visit-statistics",
+      "kind": "policy",
+      "words": 724,
+      "minimumSourceWords": 339,
+      "afterBodySha256": "550be6213cdbe9ddf7d0890738c0c9d9e633e95a85c274e11556e96648100195"
+    },
+    {
+      "id": "region_art_talaslots_02bbd4dfbeadbb",
+      "domain": "talaslots.com",
+      "path": "/policies/using-this-information-website",
+      "kind": "policy",
+      "words": 759,
+      "minimumSourceWords": 137,
+      "afterBodySha256": "4c5bddab37a980acb16339cfd98e53d7e22802fe359eb70054690d0a943cfa7d"
+    },
+    {
+      "id": "region_art_talaslots_ab2b99c67823e4",
+      "domain": "talaslots.com",
+      "path": "/policies/safer-play-and-informed-reading",
+      "kind": "policy",
+      "words": 677,
+      "minimumSourceWords": 255,
+      "afterBodySha256": "0c504b5c01e3c9524702bc257b663afc53902ec4dfce05abe0893041fc9b2396"
+    },
+    {
+      "id": "region_art_alonslots_b82952b97ac953",
+      "domain": "alonslots.com",
+      "path": "/policies/privacy-and-visit-statistics",
+      "kind": "policy",
+      "words": 689,
+      "minimumSourceWords": 288,
+      "afterBodySha256": "e5be6da70c362b76806633e64d2bd55bf932f2078c8d60e2a7adcf7972944b12"
+    },
+    {
+      "id": "region_art_alonslots_ab2b99c67823e4",
+      "domain": "alonslots.com",
+      "path": "/policies/safer-play-and-informed-reading",
+      "kind": "policy",
+      "words": 896,
+      "minimumSourceWords": 244,
+      "afterBodySha256": "532b1513ade36ab0b3136b7b5725625bb035c7d5805e0bd51c074bff109579eb"
+    },
+    {
+      "id": "region_art_ligayaslots_ab2b99c67823e4",
+      "domain": "ligayaslots.com",
+      "path": "/policies/safer-play-and-informed-reading",
+      "kind": "policy",
+      "words": 661,
+      "minimumSourceWords": 235,
+      "afterBodySha256": "403b91db21342a83c9971667563a075d1a406c7a2928daf002cf91bd9a0c2bd4"
+    },
+    {
+      "id": "region_art_kislapslots_b82952b97ac953",
+      "domain": "kislapslots.com",
+      "path": "/policies/privacy-and-visit-statistics",
+      "kind": "policy",
+      "words": 579,
+      "minimumSourceWords": 329,
+      "afterBodySha256": "88d5231c4878c8e2440fd07a27833afe01089011a03b8a0db3102851c4add287"
+    },
+    {
+      "id": "region_art_kislapslots_ab2b99c67823e4",
+      "domain": "kislapslots.com",
+      "path": "/policies/safer-play-and-informed-reading",
+      "kind": "policy",
+      "words": 663,
+      "minimumSourceWords": 246,
+      "afterBodySha256": "a784bd0e58b1f50575e82853e01fcfc4e6ca16260f7cf067fba60552e1fa2ab3"
+    },
+    {
+      "id": "region_art_saganaslots_cf0465b7d14e2e",
+      "domain": "saganaslots.com",
+      "path": "/policies/using-this-information-website",
+      "kind": "policy",
+      "words": 810,
+      "minimumSourceWords": 368,
+      "afterBodySha256": "5db963a6c79fe253ac3e142e1ace62ba06c7e5fda972d3fe4d6f008b0020e8b0"
+    },
+    {
+      "id": "region_art_bituinslots_b82952b97ac953",
+      "domain": "bituinslots.com",
+      "path": "/policies/privacy-and-visit-statistics",
+      "kind": "policy",
+      "words": 782,
+      "minimumSourceWords": 318,
+      "afterBodySha256": "a11c2eb91c73d2e1bd8fc04a0301fb06d69ba7e1757ee4860aa60c08ff6c4e3f"
+    },
+    {
+      "id": "region_art_mutyaslots_02bbd4dfbeadbb",
+      "domain": "mutyaslots.com",
+      "path": "/policies/using-this-information-website",
+      "kind": "policy",
+      "words": 735,
+      "minimumSourceWords": 267,
+      "afterBodySha256": "f427700b9fd90726b0b56ef6b2b4fc7ed1709cd283a151c7a6c99e609747ebe0"
+    }
+  ],
+  "publicationMode": "Native data-only; no runtime deployment, image changes or schema changes",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-12T16:08:26.582Z",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:ae832e79d332cabd33f5633271c672f997a4a22e"
+    },
+    "containers": {
+      "pc": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:ae832e79d332cabd33f5633271c672f997a4a22e",
+        "id": "sha256:b4ed244b8395f7f84fb533f9a56fd01aeeedc4fea1d1de725a73d3f87fee5763",
+        "status": "running"
+      },
+      "admin": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+        "id": "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
+        "status": "running"
+      },
+      "api": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+        "id": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
+        "status": "running"
+      }
+    }
+  },
+  "runtimeAfter": {
+    "checkedAt": "2026-12-12T16:16:59.396884+00:00",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:ae832e79d332cabd33f5633271c672f997a4a22e"
+    },
+    "disk": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/vda2       469G  458G  945M 100% /\n"
+  },
+  "runtimeValidation": {
+    "sites": 60,
+    "pages": 1598,
+    "existingSitesChecked": 55,
+    "uniqueAnalyticsIds": 60
+  },
+  "liveValidation": {
+    "checkedAt": "2026-12-12T16:16:44.131Z",
+    "passed": true,
+    "scenes": 24,
+    "results": [
+      {
+        "domain": "perlasslots.com",
+        "path": "/policies/using-this-information-website",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Using This Information Website · Perlas Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/policies/using-this-information-website",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Using This Information Website · Perlas Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/policies/privacy-and-visit-statistics",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Privacy and Visit Statistics · Perlas Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/policies/privacy-and-visit-statistics",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Privacy and Visit Statistics · Perlas Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "talaslots.com",
+        "path": "/policies/using-this-information-website",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Using This Information Website · Tala Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "talaslots.com",
+        "path": "/policies/using-this-information-website",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Using This Information Website · Tala Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "talaslots.com",
+        "path": "/policies/safer-play-and-informed-reading",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Safer Play and Informed Reading · Tala Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "talaslots.com",
+        "path": "/policies/safer-play-and-informed-reading",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Safer Play and Informed Reading · Tala Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "alonslots.com",
+        "path": "/policies/privacy-and-visit-statistics",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Privacy and Visit Statistics on Alon Slots: What This Site and the Archived Source Page Each Cover",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "alonslots.com",
+        "path": "/policies/privacy-and-visit-statistics",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Privacy and Visit Statistics on Alon Slots: What This Site and the Archived Source Page Each Cover",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "alonslots.com",
+        "path": "/policies/safer-play-and-informed-reading",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Safer Play and Informed Reading: How Game Descriptions Can Be Misread as Outcome Promises",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "alonslots.com",
+        "path": "/policies/safer-play-and-informed-reading",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Safer Play and Informed Reading: How Game Descriptions Can Be Misread as Outcome Promises",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "ligayaslots.com",
+        "path": "/policies/safer-play-and-informed-reading",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Safer Play and Informed Reading · Ligaya Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "ligayaslots.com",
+        "path": "/policies/safer-play-and-informed-reading",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Safer Play and Informed Reading · Ligaya Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "kislapslots.com",
+        "path": "/policies/privacy-and-visit-statistics",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Privacy and Visit Statistics at Kislap Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "kislapslots.com",
+        "path": "/policies/privacy-and-visit-statistics",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Privacy and Visit Statistics at Kislap Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "kislapslots.com",
+        "path": "/policies/safer-play-and-informed-reading",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Safer Play and Informed Reading · Kislap Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "kislapslots.com",
+        "path": "/policies/safer-play-and-informed-reading",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Safer Play and Informed Reading · Kislap Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "saganaslots.com",
+        "path": "/policies/using-this-information-website",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Using This Information Website · Sagana Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "saganaslots.com",
+        "path": "/policies/using-this-information-website",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Using This Information Website · Sagana Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bituinslots.com",
+        "path": "/policies/privacy-and-visit-statistics",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Privacy and Visit Statistics on Bituin Slots: What Happens During Your Visit",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bituinslots.com",
+        "path": "/policies/privacy-and-visit-statistics",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Privacy and Visit Statistics on Bituin Slots: What Happens During Your Visit",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mutyaslots.com",
+        "path": "/policies/using-this-information-website",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Using This Information Website — What Mutya Slots Does and Does Not Offer",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mutyaslots.com",
+        "path": "/policies/using-this-information-website",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Using This Information Website — What Mutya Slots Does and Does Not Offer",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "previewChecksPassed": 24,
+  "mediaChanged": 0,
+  "nativeVerification": [
+    {
+      "event": "verified",
+      "articles": 12,
+      "totals": {
+        "sites": 115,
+        "articles": 17201,
+        "published": 17201,
+        "analytics_sites": 115
+      },
+      "sourceImagesUnchanged": true,
+      "urlsPreserved": true
+    }
+  ],
+  "modelContinuation": {
+    "updatedAt": "2026-12-12T16:16:45.593Z",
+    "scope": 1598,
+    "model": "Qwen4-35B-A3B",
+    "modelEndpoint": "http://192.168.204.206:30000",
+    "reviewPassPhase": "complete-description-repair-remaining-five",
+    "reviewFollowupState": "completed",
+    "reviewFollowupTargets": 133,
+    "reviewWorkerRunning": false,
+    "reviewConcurrency": 0,
+    "reviewLastLogAt": "2026-12-12T13:39:16.413Z",
+    "resumeMachineReviewed": 0,
+    "resumeHeld": 5,
+    "resumeErrors": 0,
+    "reviewMode": "description",
+    "reviewCoverageFollowupState": "completed",
+    "reviewCoverageFollowupTargets": 102,
+    "rawDrafts": 1598,
+    "longFormRawDrafts": 1594,
+    "longFormStructurallyChecked": 870,
+    "longFormMachineReviewed": 1587,
+    "pendingAdditionalNumericChecks": 0,
+    "imageGroupsAudited": 1261,
+    "imageGroupsTotal": 1261,
+    "localSvgJpgPairs": 508,
+    "publishedExpandedBatchArticles": 144,
+    "publishedGameLongFormArticles": 56,
+    "totalPublished": 148
+  },
+  "recovery": {
+    "reportingCommitRevert": "git revert --no-edit release/editorial-text-batch20-20261212",
+    "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-20/managed-before.json",
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:ae832e79d332cabd33f5633271c672f997a4a22e",
+    "databaseRollbackAuthorized": false,
+    "scope": "The release tag reverts only its reporting/controller commit. Preserve articles, images, messages, database, captures and review history. No data rollback is authorized."
+  }
+}
