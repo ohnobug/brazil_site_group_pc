@@ -1,0 +1,62 @@
+{
+  "reviewedAt": "2026-12-12T17:31:31.438Z",
+  "reviewer": "Codex",
+  "automatedModelApproval": false,
+  "approvedDirectory": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/23/approved",
+  "records": [
+    {
+      "id": "region_art_sinagslots_79aaff11e64b1a",
+      "domain": "sinagslots.com",
+      "path": "/games/caishen-wins",
+      "language": "en-PH",
+      "bodySha256": "2c32cd2fc918724c6ec34e0e19a9ffced0e1d7b8257afe31868f6c010eaf2c5e",
+      "words": 514,
+      "minimumSourceWords": 67
+    },
+    {
+      "id": "region_art_sinagslots_801a34cc7e7550",
+      "domain": "sinagslots.com",
+      "path": "/games/cocktail-nights",
+      "language": "en-PH",
+      "bodySha256": "d36d86a2021f8219749e55a56a562b7a53cbddb19600eb9b69ce3c7de395eb46",
+      "words": 658,
+      "minimumSourceWords": 62
+    },
+    {
+      "id": "region_art_sinagslots_5cea937255faf3",
+      "domain": "sinagslots.com",
+      "path": "/games/fortune-ox",
+      "language": "en-PH",
+      "bodySha256": "5d8ccc0594cec94725f01dd1cb5d2dd00b8f1a96348025a8d2ad8f1887354d98",
+      "words": 677,
+      "minimumSourceWords": 259
+    },
+    {
+      "id": "region_art_gintoslots_94d352a79e9365",
+      "domain": "gintoslots.com",
+      "path": "/games/book-of-dead",
+      "language": "en-PH",
+      "bodySha256": "6a0372cc039ffa8aa229a1c4e0370727885ea77ccbe3fe424dc634f0eeb8889a",
+      "words": 475,
+      "minimumSourceWords": 85
+    },
+    {
+      "id": "region_art_gintoslots_c7771400accd8b",
+      "domain": "gintoslots.com",
+      "path": "/games/wild-west-gold",
+      "language": "en-PH",
+      "bodySha256": "ef55673e2635fead5245cfd0a85d1ed70462ed2699ab02197596cebdfc1e87f8",
+      "words": 717,
+      "minimumSourceWords": 252
+    },
+    {
+      "id": "region_art_gintoslots_aa4d18a9d1eb50",
+      "domain": "gintoslots.com",
+      "path": "/games/aztec-gems",
+      "language": "en-PH",
+      "bodySha256": "00386068373c6a226d6f64033b00abc32c50e4191495d411264816031a0774c9",
+      "words": 554,
+      "minimumSourceWords": 70
+    }
+  ]
+}
