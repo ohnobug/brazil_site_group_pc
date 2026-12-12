@@ -1,7 +1,7 @@
 """Scoped edits through the native article and publication models; preserve unrelated rows."""
 import hashlib,json,os,sys
 from datetime import datetime,timezone
-from sqlalchemy import select,update,insert,func
+from sqlalchemy import select,update,insert,func,create_engine,event
 from app.storage import Database,sites,categories,articles,tasks,published,ads,analytics_sites,state
 from app.schemas import Article,Task
 from app.article_publication_state import publication_has_changes
@@ -10,7 +10,21 @@ packet=json.load(sys.stdin); action=packet['action']; plan=packet['plan']; allow
 assert len(allowed)==60 and all(i.startswith('region_') for i in allowed)
 changes=plan['patches']; ids={p['id'] for p in changes}; assert len(ids)==len(changes)>0
 assert all(p['siteId'] in allowed and set(p['changes'])=={'title','summary','body'} for p in changes)
-db=Database(os.environ['DATABASE_URL']); digest=lambda s:hashlib.sha256(s.encode()).hexdigest()
+def bind_existing_database(self,url):
+ # This task runs against an already initialized production schema. Do not run
+ # startup DDL/default backfills or take a write lock merely to verify rows.
+ self.engine=create_engine(url,pool_pre_ping=True,pool_recycle=1800)
+ assert self.engine.dialect.name=='mysql','Scoped publisher expects existing production MySQL'
+ @event.listens_for(self.engine,'connect')
+ def bounded_lock_wait(connection,_):
+  cursor=connection.cursor()
+  try:cursor.execute('SET SESSION innodb_lock_wait_timeout = 180')
+  finally:cursor.close()
+
+db=Database.__new__(Database);bind_existing_database(db,os.environ['DATABASE_URL'])
+with db.connect() as connection:
+ assert connection.execute(select(state.c.revision).where(state.c.id==1)).first() is not None,'Production schema is not initialized'
+digest=lambda s:hashlib.sha256(s.encode()).hexdigest()
 emit=lambda v:print(json.dumps(v,ensure_ascii=False),flush=True)
 
 def matches_previous_prepared_changes(article,patch):
@@ -60,8 +74,21 @@ if action in ['check','prepare']:
   c.execute(update(state).where(state.c.id==1).values(revision=revision+1))
  emit({'event':'prepared','articles':len(changes),'scope':'title summary body only','urlsPreserved':True})
 elif action=='publish':
- from app.main import create_app
- app=create_app();endpoint=next(r.endpoint for r in app.routes if getattr(r,'path','')=='/v1/admin/tasks/{task_id}/publish')
+ from unittest.mock import patch
+ # The monkeypatch is local to this short-lived helper process, never the API
+ # service. Native task/module/status/slug/sanitization/locking logic remains.
+ with patch.object(Database,'__init__',bind_existing_database):
+  from app.main import create_app
+  app=create_app()
+ endpoint=next(r.endpoint for r in app.routes if getattr(r,'path','')=='/v1/admin/tasks/{task_id}/publish')
+ closure=dict(zip(endpoint.__code__.co_freevars,[cell.cell_contents for cell in endpoint.__closure__ or []]))
+ native_db=closure.get('db');assert isinstance(native_db,Database),'Inspect changed native publication closure'
+ def publication_ack(connection=None):
+  # The endpoint's whole-workspace return value is unused by this caller.
+  # A small acknowledgement still lets its transaction commit normally.
+  assert connection is not None
+  return {'revision':connection.execute(select(state.c.revision).where(state.c.id==1)).scalar_one()}
+ native_db.read=publication_ack
  for p in changes:
   a=editable[p['id']]
   assert all(a[k]==v for k,v in p['changes'].items()),'Native editable patch not prepared'
