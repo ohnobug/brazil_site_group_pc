@@ -1,0 +1,58 @@
+{
+  "reviewedAt": "2026-12-12T18:44:58.948Z",
+  "reviewer": "Codex",
+  "automatedModelApproval": false,
+  "approvedDirectory": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/29/approved",
+  "records": [
+    {
+      "id": "region_art_talaslots_5ea496afdccf97",
+      "domain": "talaslots.com",
+      "path": "/accounts/account-registration-checklist",
+      "language": "en-PH",
+      "bodySha256": "a43a71aabed66528d545fe53352657612d1c126bd4d49e00695caabc118c394d",
+      "words": 797,
+      "minimumSourceWords": 296,
+      "sourceImageOccurrences": 1
+    },
+    {
+      "id": "region_art_talaslots_fa0068e38cf957",
+      "domain": "talaslots.com",
+      "path": "/guides/betting-terms-and-personal-limits",
+      "language": "en-PH",
+      "bodySha256": "5571bc281bd896ac6dfab3221726db396f378a52682bdd941519f84809d1a09a",
+      "words": 687,
+      "minimumSourceWords": 286,
+      "sourceImageOccurrences": 1
+    },
+    {
+      "id": "region_art_talaslots_a906b81eea6321",
+      "domain": "talaslots.com",
+      "path": "/offers/understanding-offer-conditions",
+      "language": "en-PH",
+      "bodySha256": "1e3101aa88340bf5a0e45d862061b0e97f973cf023acfe5b90d8426003b61706",
+      "words": 609,
+      "minimumSourceWords": 250,
+      "sourceImageOccurrences": 2
+    },
+    {
+      "id": "region_art_ligayaslots_5ea496afdccf97",
+      "domain": "ligayaslots.com",
+      "path": "/accounts/account-registration-checklist",
+      "language": "en-PH",
+      "bodySha256": "9c3618fe65a6ca6a119a3924d0d7b4012781ce7d4b1dacc156f8d5e5d386fe83",
+      "words": 689,
+      "minimumSourceWords": 85,
+      "sourceImageOccurrences": 1
+    },
+    {
+      "id": "region_art_ligayaslots_348afb898dadb4",
+      "domain": "ligayaslots.com",
+      "path": "/mobile/checking-mobile-download-safety",
+      "language": "en-PH",
+      "bodySha256": "c2b24d723314c4da3ed90b83ad20e39f476a84b26869116591c0613844403477",
+      "words": 638,
+      "minimumSourceWords": 309,
+      "sourceImageOccurrences": 1
+    }
+  ]
+}
