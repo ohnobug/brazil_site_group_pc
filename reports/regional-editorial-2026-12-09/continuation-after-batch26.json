@@ -1,0 +1,45 @@
+{
+  "recordedAt": "2026-12-12T18:13:55.488Z",
+  "acceptedText": 204,
+  "total": 1598,
+  "remainingText": 1394,
+  "currentPc": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:296b692112de92918fa97e5eb8ee3c2a9356acc6",
+  "currentApi": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+  "currentAdmin": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+  "lastRelease": "release/editorial-text-batch26-20261213",
+  "nextBatch": "27",
+  "nextScope": {
+    "frozenAt": "2026-12-12T18:12:54.437Z",
+    "startingAcceptedText": 204,
+    "rootReviewed": 0,
+    "sourceImages": 24,
+    "newUniqueTextExpected": 0,
+    "baseline": "checkpoint/editorial-batch27-20261213",
+    "publicArtifactsChanged": false,
+    "nativeSnapshotOrigin": "Managed batch25 backup; selected19 IDs unchanged by batches25/26. Native preflight must compare exact published-body hashes before any write.",
+    "next": "Inspect each of24 original images and adjacent source context, retain all source marks, prepare localized SVG/JPG variants and exact cover changes where needed. Do not add these19 previously accepted articles to unique text totals again. Preserve existing body content and stored data; source-image recovery only.",
+    "finalCoverageStillRequired": "Remaining unreviewed detail captures and all60 original homepage/card inventories still require coverage checks. Rendered-baseline equality alone is not evidence of complete original-source coverage."
+  },
+  "qualityWorker": {
+    "pid": 46560,
+    "startedAt": "2026-12-12T18:02:15.750Z",
+    "updatedAt": "2026-12-12T18:13:52.512Z",
+    "phase": "repairing-source-drafts",
+    "concurrency": 6,
+    "total": 463,
+    "done": 160,
+    "held": 0,
+    "active": 6,
+    "remaining": 303,
+    "runningIds": [
+      "region_home_cebuslots",
+      "region_art_cebuslots_a906b81eea6321",
+      "region_art_cebuslots_73c80b7cf92393",
+      "region_art_cebuslots_e385c09f43d4dd",
+      "region_art_cebuslots_4fa06bc19453e0",
+      "region_art_cebuslots_3d1af91ea798c1"
+    ],
+    "publicationAuthorized": false
+  },
+  "noDataRollbackAuthorized": true
+}
