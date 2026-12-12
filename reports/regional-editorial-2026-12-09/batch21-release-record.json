@@ -1,0 +1,546 @@
+{
+  "completedAt": "2026-12-12T16:46:25.832Z",
+  "batch": "21",
+  "newUniqueArticles": 12,
+  "cumulativePublished": 160,
+  "revision": "9587e94cce4117ff5aefb1c27a1adb46276a13e7",
+  "reviewedAssetsRevision": "9587e94cce4117ff5aefb1c27a1adb46276a13e7",
+  "approval": {
+    "approvedDirectory": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/21/approved",
+    "records": [
+      {
+        "id": "region_home_sinagslots",
+        "bodySha256": "ec41000b16aedb8180e1a6e92465111e760ff77df51d8cbb2195844c14ddbd78",
+        "words": 577
+      },
+      {
+        "id": "region_art_perlasslots_5ea496afdccf97",
+        "bodySha256": "34ce8cdbbe9154e51b79eab513875bf117d501312810cc145083468ffc794ff6",
+        "words": 894
+      },
+      {
+        "id": "region_art_perlasslots_846b3460b625ad",
+        "bodySha256": "5dcbe58c7d81067c05371cc46f63a4db6ad43bb608ef57a228e62a03247d8cdd",
+        "words": 556
+      },
+      {
+        "id": "region_art_perlasslots_fa0068e38cf957",
+        "bodySha256": "8b323b5cfde91508c243b9f797bac693be1da4ca45a8ea3e8171bbcc52b13009",
+        "words": 699
+      },
+      {
+        "id": "region_art_perlasslots_348afb898dadb4",
+        "bodySha256": "86543a5d371fa0cd383aa4ae34a240c21f7278f27c8e7e5c19f7c4f3c766f329",
+        "words": 526
+      },
+      {
+        "id": "region_art_perlasslots_9b296c7ddf9ce3",
+        "bodySha256": "b04de2f5c91d4507d86d4da7add2174f338e13f57e414cf6668253ec86e6d9ae",
+        "words": 702
+      },
+      {
+        "id": "region_art_perlasslots_ec0c20057cc1eb",
+        "bodySha256": "7c3bdad79c6047b7d40fa0b4d7df5e88c870e488f3c4598a325dd72a2228b23f",
+        "words": 562
+      },
+      {
+        "id": "region_art_perlasslots_23f4b789500390",
+        "bodySha256": "6d8272a345949fc2f38088283ce79422cba0a1ca4f3240a15ef51eddbff8ee55",
+        "words": 665
+      },
+      {
+        "id": "region_art_perlasslots_dc1574656051ba",
+        "bodySha256": "27f92837df1900839cd057ac0fc422cd283a2284f301732f804db2ce71536a56",
+        "words": 838
+      },
+      {
+        "id": "region_art_perlasslots_ddc81b1225922f",
+        "bodySha256": "4778936aae00e40629918bdc620c22b09094868b65ebc7fa252d0f8b41e66aa2",
+        "words": 619
+      },
+      {
+        "id": "region_art_perlasslots_98d957036cca36",
+        "bodySha256": "19a91bb220a4615f5705be9ee65425a9ced349887ce36070bc7f7a0337315272",
+        "words": 704
+      },
+      {
+        "id": "region_home_gintoslots",
+        "bodySha256": "55fc14cef48f800a9972cc500a1965314702274f341f0c20f42c88133df9e22d",
+        "words": 536
+      }
+    ]
+  },
+  "production": {
+    "action": "promote",
+    "completedAt": "2026-12-12T16:40:51.857753+00:00",
+    "before": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:ae832e79d332cabd33f5633271c672f997a4a22e"
+    },
+    "after": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:9587e94cce4117ff5aefb1c27a1adb46276a13e7"
+    },
+    "digests": {
+      "pc": [
+        "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:5e9443738d319b5a45eab7b2f9fc9c3fcc1f4ed29543e16ffddb9541ced98a81"
+      ]
+    },
+    "checkpoint": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-21/release-20261212T164006Z",
+    "databaseRollback": false,
+    "databaseSchemaMutation": false
+  },
+  "nativeVerification": [
+    {
+      "event": "verified",
+      "articles": 12,
+      "totals": {
+        "sites": 115,
+        "articles": 17217,
+        "published": 17217,
+        "analytics_sites": 115
+      },
+      "sourceImagesUnchanged": true,
+      "urlsPreserved": true
+    }
+  ],
+  "liveChecks": {
+    "checkedAt": "2026-12-12T16:46:24.832Z",
+    "passed": true,
+    "scenes": 24,
+    "results": [
+      {
+        "domain": "sinagslots.com",
+        "path": "/",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Sinag Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "sinagslots.com",
+        "path": "/",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Sinag Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/accounts/account-registration-checklist",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Account Registration Checklist · Perlas Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/accounts/account-registration-checklist",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Account Registration Checklist · Perlas Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/accounts/account-access-and-security",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Account Access and Security at 35c: What the Archived Login Guide Covers",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/accounts/account-access-and-security",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Account Access and Security at 35c: What the Archived Login Guide Covers",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/guides/betting-terms-and-personal-limits",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Betting Terms and Personal Limits — What the 35c Sports Archive Describes",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/guides/betting-terms-and-personal-limits",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Betting Terms and Personal Limits — What the 35c Sports Archive Describes",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/mobile/checking-mobile-download-safety",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Checking Mobile Download Safety · Perlas Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/mobile/checking-mobile-download-safety",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Checking Mobile Download Safety · Perlas Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/payments/payment-checks-and-transaction-records",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Payment Records and PIX: Reading the Captured 35c Guide",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/payments/payment-checks-and-transaction-records",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Payment Records and PIX: Reading the Captured 35c Guide",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/guides/questions-and-answers",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Account, Payment and Offer Questions in the Captured 35c FAQ",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/guides/questions-and-answers",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Account, Payment and Offer Questions in the Captured 35c FAQ",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/guides/finding-provider-support",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Finding Provider Support: How to Reach the Right Help Channel",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/guides/finding-provider-support",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Finding Provider Support: How to Reach the Right Help Channel",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Preparing Useful Feedback: Source Guidance and Our Private Message Form",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Preparing Useful Feedback: Source Guidance and Our Private Message Form",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/guides/about-this-information-guide",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "About This Information Guide · Perlas Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/guides/about-this-information-guide",
+        "width": 390,
+        "language": "en-PH",
+        "title": "About This Information Guide · Perlas Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/accounts/contact-and-help-information",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Contact and Help Information for Perlas Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/accounts/contact-and-help-information",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Contact and Help Information for Perlas Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Games& Guides",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Games& Guides",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "mediaPairs": 8,
+  "reviewMode": "description",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-12T16:28:23.281Z",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:ae832e79d332cabd33f5633271c672f997a4a22e"
+    },
+    "containers": {
+      "pc": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:ae832e79d332cabd33f5633271c672f997a4a22e",
+        "id": "sha256:b4ed244b8395f7f84fb533f9a56fd01aeeedc4fea1d1de725a73d3f87fee5763",
+        "status": "running"
+      },
+      "admin": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+        "id": "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
+        "status": "running"
+      },
+      "api": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+        "id": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
+        "status": "running"
+      }
+    }
+  },
+  "runtimeAtRelease": {
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:ae832e79d332cabd33f5633271c672f997a4a22e"
+    }
+  },
+  "scope": "PC artifact and twelve reviewed article bodies and ten source-cover metadata fields only. API/admin images retained from the current runtime. No schema change, data rollback, source-image replacement or other site redesign.",
+  "recovery": {
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:9587e94cce4117ff5aefb1c27a1adb46276a13e7",
+    "databaseRollbackAuthorized": false,
+    "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-21/managed-before.json",
+    "scope": "Preserve articles, messages, database, captures and original/derived media. Reuse a verified runtime containing all referenced JPG assets; do not roll back data without an explicit request.",
+    "reportingCommitRevert": "git revert --no-edit release/editorial-source-batch21-20261213"
+  },
+  "baseline": "checkpoint/editorial-batch21-20261213",
+  "capacityAdjustment": {
+    "checkedAt": "2026-12-12T16:31:12.270570+00:00",
+    "device": "/dev/vda2",
+    "before": {
+      "total": 502865162240,
+      "used": 491309821952,
+      "free": 811905024
+    },
+    "after": {
+      "total": 502865162240,
+      "used": 491309821952,
+      "free": 2117763072
+    },
+    "oldReservedBlocks": 2618813,
+    "newReservedBlocks": 2300000,
+    "reservedBytesRetained": 9420800000,
+    "restoreCommand": "tune2fs -r 2618813 /dev/vda2",
+    "restoreCondition": "Only restore after verifying sufficient ordinary free space; never automatic during constrained publication",
+    "filesDeleted": 0
+  },
+  "profileChangeAudit": {
+    "changes": [
+      {
+        "id": "region_art_perlasslots_5ea496afdccf97",
+        "oldImage": "/regions/source/perlasslots/707d4f7a00773b1d9169.webp",
+        "newImage": "/regions/source/perlasslots/1d83f80c1d8125f3c386.webp"
+      },
+      {
+        "id": "region_art_perlasslots_846b3460b625ad",
+        "oldImage": "/regions/source/perlasslots/707d4f7a00773b1d9169.webp",
+        "newImage": ""
+      },
+      {
+        "id": "region_art_perlasslots_fa0068e38cf957",
+        "oldImage": "/regions/source/perlasslots/707d4f7a00773b1d9169.webp",
+        "newImage": ""
+      },
+      {
+        "id": "region_art_perlasslots_348afb898dadb4",
+        "oldImage": "/regions/source/perlasslots/707d4f7a00773b1d9169.webp",
+        "newImage": ""
+      },
+      {
+        "id": "region_art_perlasslots_9b296c7ddf9ce3",
+        "oldImage": "/regions/source/perlasslots/707d4f7a00773b1d9169.webp",
+        "newImage": "/regions/source/perlasslots/8870b9c3d5c5921be682.webp"
+      },
+      {
+        "id": "region_art_perlasslots_ec0c20057cc1eb",
+        "oldImage": "/regions/source/perlasslots/707d4f7a00773b1d9169.webp",
+        "newImage": ""
+      },
+      {
+        "id": "region_art_perlasslots_23f4b789500390",
+        "oldImage": "/regions/source/perlasslots/707d4f7a00773b1d9169.webp",
+        "newImage": ""
+      },
+      {
+        "id": "region_art_perlasslots_dc1574656051ba",
+        "oldImage": "/regions/source/perlasslots/707d4f7a00773b1d9169.webp",
+        "newImage": ""
+      },
+      {
+        "id": "region_art_perlasslots_ddc81b1225922f",
+        "oldImage": "/regions/source/perlasslots/707d4f7a00773b1d9169.webp",
+        "newImage": ""
+      },
+      {
+        "id": "region_art_perlasslots_98d957036cca36",
+        "oldImage": "/regions/source/perlasslots/707d4f7a00773b1d9169.webp",
+        "newImage": ""
+      }
+    ],
+    "onlyTenPerlasImageFieldsChanged": true
+  }
+}
