@@ -1,0 +1,334 @@
+{
+  "batchId": "regional-editorial-20261213-28",
+  "createdAt": "2026-12-12T18:40:18.642Z",
+  "siteIds": [
+    "region_sinagslots",
+    "region_perlasslots",
+    "region_gintoslots",
+    "region_talaslots",
+    "region_alonslots",
+    "region_ligayaslots",
+    "region_kislapslots",
+    "region_saganaslots",
+    "region_bituinslots",
+    "region_mutyaslots",
+    "region_cebuslots",
+    "region_luzonslots",
+    "region_davaoslots",
+    "region_pinasslots",
+    "region_visayasslots",
+    "region_mindanaoslots",
+    "region_mahikaslots",
+    "region_dilagslots",
+    "region_hirayaslots",
+    "region_hiyasslots",
+    "region_harayabet",
+    "region_hiwagabet",
+    "region_silahisbet",
+    "region_dalisaybet",
+    "region_liwaywaybet",
+    "region_silakbobet",
+    "region_amihanbet",
+    "region_habagatbet",
+    "region_himigbet",
+    "region_hirangbet",
+    "region_padmaslots",
+    "region_meghnaslots",
+    "region_jamunaslots",
+    "region_bongoslots",
+    "region_dhakaslots",
+    "region_sylhetslots",
+    "region_khulnaslots",
+    "region_akashslots",
+    "region_nodislots",
+    "region_meghslots",
+    "region_shonaslots",
+    "region_rangpurslots",
+    "region_kusumslots",
+    "region_fagunslots",
+    "region_notunslots",
+    "region_sobujslots",
+    "region_chomokslots",
+    "region_bijoyslots",
+    "region_shokalslots",
+    "region_rupshaslots",
+    "region_jhilikbet",
+    "region_jochhonabet",
+    "region_ronginbet",
+    "region_rupalibet",
+    "region_shonarbet",
+    "region_polashbet",
+    "region_bokulbet",
+    "region_shiulibet",
+    "region_jhinukbet",
+    "region_mitalibet"
+  ],
+  "patches": [
+    {
+      "id": "region_art_ligayaslots_9b296c7ddf9ce3",
+      "siteId": "region_ligayaslots",
+      "domain": "ligayaslots.com",
+      "path": "/payments/payment-checks-and-transaction-records",
+      "kind": "payment",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "b5bfd2ccf38fcfe6060e7a235b7068caefa61dfb760bfae73dc4a09c82eb21dc",
+      "before": {
+        "title": "Payment checks and transaction records · Ligaya Slots",
+        "summary": "Payment checks and transaction records. Practical information for readers in the Philippines. Check current details directly with the relevant provider.",
+        "body": "<section id=\"src-topo\"><span>Payment methods: deposits and withdrawals</span><p>Set your deposit to match your budget exactly — not a peso more.</p></section><section id=\"src-deposito\"><h2>Deposit</h2><ol><li>Set an exact session bankroll amount.</li><li>Cashier QR code</li><li>Beneficiary checked.</li><li>Receipt saved.</li></ol></section><section id=\"src-saque\"><h2>Withdrawal</h2><p>If your session ends above your starting budget, consider withdrawing the difference to an account in your own name.</p><div>A fee to release a withdrawal doesn't exist on a legitimate platform; it's a scam.</div></section>"
+      },
+      "changes": {
+        "title": "Payment Checks and Transaction Records · Ligaya Slots",
+        "summary": "An explanation of the deposit routine, withdrawal tip, and scam warning found on the archived 34bet PIX page, with terminology clarified for Philippine readers.",
+        "body": "<span id=\"src-saque\"></span><span id=\"src-deposito\"></span><span id=\"src-topo\"></span><h2>What the Archived Source Page Covers</h2><p>The <a href=\"https://34bet.com.br/pix/\">archived 34bet PIX page</a> is a Brazilian-facing guide written in Portuguese. It centres on PIX, Brazil's instant payment system, and presents a short deposit routine, one withdrawal suggestion, and a fraud warning. The page belongs to the 34bet platform; this website does not process deposits, handle withdrawals, create gaming accounts, or distribute any application. Every payment term described below is attributed to the archived source and should not be read as a current verified service or a Philippine legal requirement.</p><h2>Deposit Steps from the Source</h2><p>The archived page lists four deposit steps in sequence. Understanding each term helps readers recognise similar language elsewhere, even though the procedures belong to the source operator.</p><ol><li><strong>Exact session bankroll amount</strong> — the source advises setting a deposit equal to the session budget, described in Portuguese as <em>valor exato da banca da sessão</em>. The idea is to fix a spending limit before starting and not exceed it.</li><li><strong>Cashier QR code</strong> — referred to as <em>QR Code do caixa</em>, this is a scannable code presented by the platform's cashier section to initiate a PIX transfer.</li><li><strong>Beneficiary checked</strong> — the source instructs users to verify the <em>favorecido</em>, or the receiving account name and details, before confirming the transfer.</li><li><strong>Receipt saved</strong> — <em>comprovante guardado</em> means keeping the transaction receipt or confirmation as a personal record.</li></ol><p>These four steps form a simple checklist that the source operator presents as standard practice. Readers in the Philippines may encounter similar terminology on different platforms, but the specific mechanics, available payment methods, and regulatory context vary by country and operator.</p><h2>Withdrawal Guidance and Scam Warning</h2><p>The archived page offers one withdrawal suggestion: if a session ends with a balance above the starting bankroll, the user should consider withdrawing the difference. The source specifies that the PIX key should be linked to the user's own CPF (Brazilian tax identification), meaning the destination account must be in the user's own name.</p><p>A notable warning appears on the page. In Portuguese, the source states: <em>Taxa para liberar saque não existe em plataforma séria; é golpe.</em> In English, this means that a fee charged to release a withdrawal does not exist on a legitimate platform and is a sign of a scam. This is the source operator's own claim, not an independently verified rule, but it reflects a widely recognised red flag: a demand to send additional money to “unlock” a balance is a serious warning sign. It does not follow that every deducted fee is legitimate or every service has the same fee rules. Do not pay an unfamiliar recipient to test the claim; retain the request and check the intended service through an independently established channel.</p><h2>Keeping Your Own Transaction Records</h2><p>Regardless of which platform or payment method is involved, maintaining personal records of every transaction is a practical habit. Useful details to note include:</p><ul><li>Date and time of each deposit or withdrawal</li><li>Amount sent or received</li><li>Reference or confirmation number provided by the payment system</li><li>Account name and identifier of the beneficiary or sender</li><li>Any fees deducted, if applicable</li></ul><p>These records help explain a discrepancy but do not guarantee its resolution. Keep originals privately; redact unrelated account numbers and personal details before sharing a necessary excerpt with a verified recipient. The source page's emphasis on saving the receipt (<em>comprovante</em>) aligns with this practice.</p><h2>Important Distinctions</h2><p>This guide exists to explain terminology found on the archived source. It is not affiliated with 34bet, does not endorse any operator, and does not offer payment, registration, or account services. For broader context on personal limits and betting vocabulary, see our page on <a href=\"/guides/betting-terms-and-personal-limits\">betting terms and personal limits</a>. If you need help finding official support channels for a specific platform, our guide on <a href=\"/guides/finding-provider-support\">finding provider support</a> may be useful.</p><p>Always verify payment details through official channels, and treat any request for advance payment to release funds with caution.</p>"
+      },
+      "afterBodySha256": "5ae31c13559e410fee6ede45c4d4f9f84c59438b6fad2159ab5c95e847785dfc",
+      "sources": [
+        {
+          "url": "https://34bet.com.br/pix/",
+          "role": "Archived source context"
+        }
+      ],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-12T18:40:18.599Z",
+        "words": 626,
+        "minimumSourceWords": 58,
+        "reviewMode": "description",
+        "noImagesInSource": true,
+        "scope": "All seven complete captures and English drafts read. Corrected unsupported backend processing, false artwork inspection, source attribution, offer turnover assumptions, safety guarantees, CPF/PIX, local help and authority substitutions, arithmetic terminology and privately stored messages. All captured main bodies have zero images."
+      }
+    },
+    {
+      "id": "region_art_ligayaslots_ec0c20057cc1eb",
+      "siteId": "region_ligayaslots",
+      "domain": "ligayaslots.com",
+      "path": "/guides/questions-and-answers",
+      "kind": "guide",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "481e424039f6dcaf77fb9aa5371299d51168521ba53d2dfe31590ce7dc9d65da",
+      "before": {
+        "title": "Questions and answers · Ligaya Slots",
+        "summary": "Questions and answers. Practical information for readers in the Philippines. Check current details directly with the relevant provider.",
+        "body": "<section id=\"src-topo\"><span>Common questions</span><p>Calculation questions that come up often.</p></section><section id=\"src-atalhos\"><h2>Topics</h2><div><a href=\"/guides/questions-and-answers#src-banca\">Bankroll</a><a href=\"/guides/questions-and-answers#src-estrategias\">Strategies</a><a href=\"/guides/questions-and-answers#src-limites\">Limits</a></div></section><section id=\"src-banca\"><h2>Bankroll</h2><div><details><summary>Should I top up my bankroll mid-session?</summary><p>No; the session bankroll is the limit.</p></details><details><summary>What if bankroll remains at the end?</summary><p>Withdraw it or set it aside for your next session, without increasing the amount.</p></details></div></section><section id=\"src-estrategias\"><h2>Strategies</h2><div><details><summary>Does Martingale work?</summary><p>No; the losing streak grows too quickly.</p></details><details><summary>Is there a safe progression?</summary><p>No betting progression changes the odds.</p></details></div></section><section id=\"src-limites\"><h2>Limits</h2><div><details><summary>How do I know if I went over my limit?</summary><p>Topping up your bankroll several times in one day is a warning sign.</p></details><details><summary>Where to ask for help?</summary><p>Pause your account and contact a gambling support helpline in your area.</p></details></div></section><section id=\"src-sem-resposta\"><h2>Missing an answer?</h2><p>Balance doesn't match your records? The <a href=\"/guides/finding-provider-support\">support</a> shows what to send to the referenced provider support.</p></section>"
+      },
+      "changes": {
+        "title": "Questions and Answers About Bankroll, Strategies, and Limits",
+        "summary": "A guide addressing common questions about bankroll management, betting strategies, and personal limits, based on archived FAQ content from a referenced operator site.",
+        "body": "<span id=\"src-sem-resposta\"></span><span id=\"src-limites\"></span><span id=\"src-estrategias\"></span><span id=\"src-banca\"></span><span id=\"src-atalhos\"></span><span id=\"src-topo\"></span><h2>Bankroll Management</h2><p>One of the most frequent questions players ask is whether they should top up their bankroll mid-session. The archived FAQ from the referenced source is clear: <strong>no</strong>. Your session bankroll is the limit. Once it is gone, the session ends.</p><p>This is a discipline rule, not a mathematical one. The idea is to prevent a single bad run from turning into a much larger loss. If you still have funds remaining at the end of a session, the source advises withdrawing them or setting them aside for your next session — without increasing the amount.</p><p>A common misreading here is that \"session bankroll is the limit\" means you must lose everything before stopping. That is not what it says. It means you set a fixed amount before you begin, and you do not add to it during that session, regardless of wins or losses.</p><h2>Betting Strategies and Progressions</h2><p>The Martingale system — doubling your bet after each loss — is one of the most well-known progression strategies. The archived source addresses this directly: <strong>Martingale does not work</strong>, because doubling stakes after losses can quickly exceed a finite budget or a stake limit. It is not a guarantee of recovery.</p><p>More broadly, the source states that no betting progression changes the underlying odds. For otherwise unchanged game rules and a particular wager, altering the sequence of stake sizes does not make the underlying outcome more favourable. It changes the amounts exposed to loss. This is not a claim that every game feature, bet option or round state has identical rules.</p><p>Some players misread this as meaning all strategies are equally useless. The source does not say that. It says no progression <em>changes the odds</em>. That distinguishes the game's probabilities from the amounts a person chooses to risk. Treating a progression as a recovery plan can instead encourage larger stakes; the source does not validate any profitable system.</p><h2>Recognising When You Have Crossed a Line</h2><p>The archived FAQ offers a practical warning sign: <strong>topping up your bankroll several times in one day</strong>. If you find yourself adding funds repeatedly within a single day, that pattern suggests you have already exceeded the limit you set for yourself.</p><p>The Portuguese source recommends a pause and names a Brazilian support contact. That contact has not been converted into a Philippine service or copied as a locally applicable referral. If gambling is causing distress, stop adding funds and seek support whose location and scope you can establish. This publication is not an emergency or counselling service.</p><p>Another misreading worth addressing: some players think that if they are still within their original bankroll amount but have been playing for many hours, they are fine. The source's framing is about the money, not the time. But extended sessions can lead to fatigue-based decisions, which is why many responsible-play frameworks also recommend time limits alongside spending limits.</p><h2>When the Balance Doesn't Match</h2><p>If your balance does not match your own records, the archived source points players toward the operator's support page for guidance on what information to send. This guide does not operate any gaming accounts, process payments, or handle withdrawals. For help understanding what details to prepare when contacting a provider's support team, see our page on <a href=\"/guides/finding-provider-support\">finding provider support</a>.</p><h2>Key Takeaways</h2><ul><li>Set your session bankroll before you start and do not add to it mid-session.</li><li>No betting progression alters the odds of any individual outcome.</li><li>Repeatedly topping up in one day is a warning sign, not a neutral event.</li><li>If you need help, pause and use a support service appropriate to your circumstances; this article does not verify a local referral.</li></ul><p>This article is based on archived FAQ content from <a href=\"https://34bet.com.br/faq/\">34bet.com.br</a> and is provided for informational purposes. It does not constitute gambling advice, and this website does not accept wagers, process deposits, or operate gaming accounts.</p>"
+      },
+      "afterBodySha256": "83a4c021ed634b9212f62045dfd1296eb19e528fe491c22adcf00d7c37b41d24",
+      "sources": [
+        {
+          "url": "https://34bet.com.br/faq/",
+          "role": "Archived source context"
+        }
+      ],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-12T18:40:18.608Z",
+        "words": 622,
+        "minimumSourceWords": 108,
+        "reviewMode": "description",
+        "noImagesInSource": true,
+        "scope": "All seven complete captures and English drafts read. Corrected unsupported backend processing, false artwork inspection, source attribution, offer turnover assumptions, safety guarantees, CPF/PIX, local help and authority substitutions, arithmetic terminology and privately stored messages. All captured main bodies have zero images."
+      }
+    },
+    {
+      "id": "region_art_ligayaslots_23f4b789500390",
+      "siteId": "region_ligayaslots",
+      "domain": "ligayaslots.com",
+      "path": "/guides/finding-provider-support",
+      "kind": "guide",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "da19d1d40ebf626e656f8d80f562982da0861b459b67366799b2990a3c1891a0",
+      "before": {
+        "title": "Finding provider support · Ligaya Slots",
+        "summary": "Finding provider support. Practical information for readers in the Philippines. Check current details directly with the relevant provider.",
+        "body": "<section id=\"src-topo\"><span>Player support</span><p>Balance doesn't match your account?</p></section><section id=\"src-conferir\"><h2>Check</h2><p>Add up deposits, subtract withdrawals, and compare with your betting history.</p></section><section id=\"src-enviar\"><h2>Submit</h2><p>Receipts, a screenshot of your history, and a completed account statement. Never your password or codes.</p></section><section id=\"src-canal\"><h2>Channel</h2><p>Support contacts are listed on the official the referenced provider site.</p></section>"
+      },
+      "changes": {
+        "title": "Finding Provider Support: A Step-by-Step Guide to Resolving Balance Discrepancies",
+        "summary": "An archived Portuguese-language support page outlines a three-step approach — check your records, submit documentation, and locate the right channel — for players whose gaming balance doesn't match expectations.",
+        "body": "<span id=\"src-canal\"></span><span id=\"src-enviar\"></span><span id=\"src-conferir\"></span><span id=\"src-topo\"></span><p>When a gaming balance doesn't match what you expect, the first instinct is often to reach out immediately. But preparation matters more than speed. The archived support page at <a href=\"https://34bet.com.br/suporte/\">34bet.com.br/suporte</a> outlines a three-step approach — check, submit, and locate the right channel. Below, each step is explained in practical detail so you can act with confidence before and during any interaction with a provider's support team.</p><h2>Step 1: Check Your Own Records First</h2><p>Before contacting anyone, sit down and do the arithmetic yourself. The archived page frames this as a straightforward reconciliation exercise:</p><ul><li><strong>Add up all deposits</strong> you have made over the relevant period.</li><li><strong>Subtract all withdrawals</strong> that have been processed.</li><li><strong>Compare the result</strong> against your betting history — wins, losses, and any bonus adjustments.</li></ul><p>Use the same start and end time for each record. Where an opening balance exists, include it; deposits minus withdrawals alone is not a complete balance calculation. Distinguish net game results from returned stakes so a payout is not counted twice. Pending entries, separate bonus balances and adjustments need their own labels. These are reconciliation checks, not a diagnosis of the operator's records.</p><p>For readers who want a deeper walkthrough of how to organize transaction records, our guide on <a href=\"/payments/payment-checks-and-transaction-records\">payment checks and transaction records</a> covers additional documentation habits that make reconciliation easier.</p><h2>Step 2: Submit the Right Documentation</h2><p>The archived source lists three categories of material to have ready:</p><ol><li><strong>Receipts</strong> — proof of each deposit or withdrawal, including dates, amounts, and payment method references.</li><li><strong>A screenshot of your betting history</strong> — the in-account record showing individual wagers and outcomes.</li><li><strong>Your calculation</strong> — the Portuguese phrase “a conta feita” means the arithmetic you worked out here, not a demand for a formal account statement. Show the period, inputs and expected result.</li></ol><p>Critically, the source also states what you should <em>never</em> share: <strong>your password or verification codes</strong>. No legitimate support process requires these. If a representative asks for them, treat the request as a red flag regardless of how the channel appears to be branded.</p><p>Organizing these materials before you reach out saves time and reduces the chance of back-and-forth delays. Think of it as building a case file — clearer records can reduce ambiguity, but no response time or resolution is guaranteed.</p><h2>Step 3: Locate the Correct Support Channel</h2><p>The archived page directs readers to the <strong>official site of the referenced provider</strong> for support contact details. This is an important distinction: the support channel is not always obvious from a third-party review site or an aggregator page. Always navigate to the provider's own domain to find their listed contact methods.</p><p>Some practical questions to ask yourself before reaching out:</p><ul><li>Am I on the provider's actual website, or on a mirror or affiliate page?</li><li>Did I establish the intended destination independently, rather than relying on a social profile, copied logo or unsolicited message?</li><li>Is there a ticket or reference number system, or is it live chat only?</li></ul><p>Keeping track of which channel you used, when you contacted them, and what reference number (if any) was issued helps you follow up without starting from scratch.</p><h2>How This Website Fits In</h2><p>This publication is an <strong>information resource only</strong>. We do not create gaming accounts, accept deposits, process withdrawals, or operate any wagering service. We also do not distribute independent application packages. Our role is to help readers understand the landscape — including how provider support processes are typically structured — so you can navigate them with more confidence.</p><p>If you have feedback about this guide or want to ask a question about the information presented here, you can reach us through our <a href=\"/contact\">contact page</a>. Messages are stored privately for editorial review. For more context on how we handle visitor data, see our <a href=\"/policies/privacy-and-visit-statistics\">privacy and visit statistics</a> policy.</p><h2>Key Takeaways</h2><p>Resolving a balance discrepancy starts with your own records, not with a support ticket. Verify the math first. Gather receipts, a necessary history excerpt, and your calculation. Keep originals private and redact unrelated personal details. Never share passwords or codes. And always locate support contacts from the provider's official site rather than from secondary sources. These steps, drawn from the archived guidance at <a href=\"https://34bet.com.br/suporte/\">34bet.com.br/suporte</a>, offer a way to prepare a clear request; they do not prove that a service will accept it or remedy the issue.</p>"
+      },
+      "afterBodySha256": "1982cd835c39a9dc80e7e1cd1a45cfb577a56481fbfcf195ca38928faaf22908",
+      "sources": [
+        {
+          "url": "https://34bet.com.br/suporte/",
+          "role": "Archived source context"
+        }
+      ],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-12T18:40:18.613Z",
+        "words": 690,
+        "minimumSourceWords": 41,
+        "reviewMode": "description",
+        "noImagesInSource": true,
+        "scope": "All seven complete captures and English drafts read. Corrected unsupported backend processing, false artwork inspection, source attribution, offer turnover assumptions, safety guarantees, CPF/PIX, local help and authority substitutions, arithmetic terminology and privately stored messages. All captured main bodies have zero images."
+      }
+    },
+    {
+      "id": "region_art_ligayaslots_dc1574656051ba",
+      "siteId": "region_ligayaslots",
+      "domain": "ligayaslots.com",
+      "path": "/guides/preparing-useful-feedback",
+      "kind": "guide",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "e0883d3621bd8c41524371d207a134290e5e11bb68c06ce4949547416e0735ef",
+      "before": {
+        "title": "Preparing useful feedback · Ligaya Slots",
+        "summary": "Preparing useful feedback. Practical information for readers in the Philippines. Check current details directly with the relevant provider.",
+        "body": "<section id=\"src-topo\"><span>Contact us</span><p>Found a calculation error?</p></section><section id=\"src-enviar\"><h2>Send</h2><ul><li>Which account.</li><li>The amount you found</li><li>No personal data.</li></ul></section><section id=\"src-revisao\"><h2>Review</h2><p>The account is recalculated and corrected if needed.</p></section>"
+      },
+      "changes": {
+        "title": "Preparing Useful Feedback · Ligaya Slots",
+        "summary": "A practical guide on structuring clear, actionable feedback about gaming-site content, based on the captured feedback page at 34bet.com.br, with tips on identifying the correct source and what to expect after submission.",
+        "body": "<span id=\"src-revisao\"></span><span id=\"src-enviar\"></span><span id=\"src-topo\"></span><h2>Why Clear Feedback Matters</h2>\n<p>Whether you spot a calculation error, a broken link, or an outdated description on a gaming information site, clear feedback makes an issue easier to understand, though it cannot guarantee editorial action. Vague complaints like \"something is wrong\" give editors nothing to work with. Structured, specific feedback — identifying exactly what you found, where, and what you believe the correct information should be — gives the editorial team a clear path to review and, if needed, correct the content.</p>\n<p>This guide walks through how to prepare feedback that is useful, how to make sure you are referencing the right version of a site or title, and what to expect after you submit.</p>\n\n<h2>Identifying the Correct Title and Version</h2>\n<p>Many gaming platforms operate under similar names or share branding across different domains and regions. Before you write feedback, confirm which specific site or page you are referring to. A few practical steps:</p>\n<ul>\n  <li><strong>Check the URL.</strong> Copy the full web address from your browser's address bar. Different domains — even if the site name looks identical — may be operated by different entities.</li>\n  <li><strong>Note the language and region.</strong> A site in Portuguese targeting Brazil is not the same as an English-language site targeting the Philippines, even if the brand name overlaps.</li>\n  <li><strong>Look for distinguishing details.</strong> Record the displayed title and relevant wording. Footer or ownership claims are identifying clues, not independent proof of an entity or its licence.</li>\n  <li><strong>Avoid assuming equivalence.</strong> Just because two sites share a name does not mean they share ownership, licensing, or content accuracy. Treat each domain as a separate source.</li>\n</ul>\n<p>For example, the source material for this guide comes from a feedback page at <a href=\"https://34bet.com.br/feedback/\">34bet.com.br</a>, a Brazilian domain. That is distinct from any other site that might use a similar name in a different market. When you reference a site in your feedback, include the exact URL so there is no confusion about which page you mean.</p>\n\n<h2>What to Include in Your Feedback</h2>\n<p>The archived feedback text asks which calculation is wrong, which value the reader obtained, and that personal data be omitted. In this context the Portuguese word “conta” means a calculation, not a gaming account. The captured text does not establish a working submission form on the original site. That structure is a good model for any feedback submission. Here is how to apply it:</p>\n<ol>\n  <li><strong>Identify the page or section.</strong> Provide the URL or describe the exact page where you found the issue. If the site has a navigation menu, note which section it falls under.</li>\n  <li><strong>State the problem clearly.</strong> If a calculation is wrong, show the numbers you see and explain what you believe the correct figure should be. If a description is misleading, quote the text and explain why it seems inaccurate.</li>\n  <li><strong>Omit personal data.</strong> Do not include account passwords, financial details, identification numbers, or any other sensitive information in a feedback message. Legitimate editorial feedback about content accuracy does not require your personal details.</li>\n</ol>\n<p>You can also add context such as the date and time you viewed the page, your device or browser if the issue might be display-related. More context helps the review team reproduce and verify the problem faster.</p>\n\n<h2>What Happens After You Submit</h2>\n<p>Based on the source site's described process, submitted feedback undergoes a review stage. The editorial team recalculates or re-examines the flagged content and makes corrections if an error is confirmed. There is no guarantee of a specific timeline or a personal reply, and the original text does not prove what happened to any actual submission.</p>\n<p>If you are submitting feedback through this website's own <a href=\"/contact\">contact page</a>, note that the message field accepts between 5 and 4,000 characters, and you may optionally include a name of up to 80 characters. No email field is provided, and no attachments can be sent. Your message text is stored privately for editorial review and is not included in analytics tracking events.</p>\n\n<h2>Common Pitfalls to Avoid</h2>\n<ul>\n  <li><strong>Submitting feedback to the wrong site.</strong> Always verify the domain before sending. Feedback sent to one operator's form will not reach a different site, even if the names look similar.</li>\n  <li><strong>Bundling unrelated issues.</strong> If you find multiple errors, submit separate feedback for each one. A single message covering several unrelated problems is harder to track and resolve.</li>\n  <li><strong>Expecting account or payment support.</strong> Editorial feedback forms are for content corrections, not for resolving account access, deposit, or withdrawal issues. For those topics, consult the relevant <a href=\"/guides/finding-provider-support\">provider support guide</a> instead.</li>\n</ul>\n<p>A useful hypothetical report might say: “On the named guide, the table shows 12 + 8 = 22; I obtain 20.” Include the page and operands without account details. This illustrates the source's calculation-focused request; it is not a report of an actual error or a promise that a message will receive a reply.</p>"
+      },
+      "afterBodySha256": "b4d97aaa9c7b5f9237abcdf30cc3c6cf24f94eb20fafd4de966ba617bfd7ae5e",
+      "sources": [
+        {
+          "url": "https://34bet.com.br/feedback/",
+          "role": "Archived source context"
+        }
+      ],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-12T18:40:18.618Z",
+        "words": 801,
+        "minimumSourceWords": 23,
+        "reviewMode": "description",
+        "noImagesInSource": true,
+        "scope": "All seven complete captures and English drafts read. Corrected unsupported backend processing, false artwork inspection, source attribution, offer turnover assumptions, safety guarantees, CPF/PIX, local help and authority substitutions, arithmetic terminology and privately stored messages. All captured main bodies have zero images."
+      }
+    },
+    {
+      "id": "region_art_ligayaslots_ddc81b1225922f",
+      "siteId": "region_ligayaslots",
+      "domain": "ligayaslots.com",
+      "path": "/guides/about-this-information-guide",
+      "kind": "guide",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "ec125370727fffcd7f7ddf85a79f6d8b591c27a930905a776f370f65ab465a06",
+      "before": {
+        "title": "About this information guide · Ligaya Slots",
+        "summary": "About this information guide. Practical information for readers in the Philippines. Check current details directly with the relevant provider.",
+        "body": "<section id=\"src-topo\"><span>About the site</span><p>This guide describes the the referenced provider for beginners. Registration, login, payment methods, and bonus rules are among the topics. Technical game data follows the studio's source. Reading is for those 18 and over.</p></section><section id=\"src-o-que-e\"><h2>What this guide is for</h2><p>The pages at this address explain, in plain language, how the the referenced provider works. Each page answers a common question: how to sign in, how to pay, how to read the rules, or how a game works. There is no account, wallet, or gaming area here. A good starting point is the page that answers your current question, then follow the related links.</p></section><section id=\"src-como-e-feito\"><h2>Sources and criteria</h2><p>Each game profile uses only what the studio itself publishes: theoretical return, volatility, maximum prize, and release date. Timeframes, limits, and offers change over time, so these pages avoid any numbers that are not officially published. Anonymous reviews are not included in the content, to avoid unsourced information. In case of any discrepancy, the rules displayed on the platform are the ones that apply.</p></section><section id=\"src-publico\"><h2>Content for readers 18 and over</h2><p>This site is intended for adults only: betting is prohibited for anyone under 18. Betting is paid entertainment, and the outcome of each round cannot be predicted. Responsible gaming limit tools and information on where to seek support are gathered <a href=\"/policies/safer-play-and-informed-reading\">responsible gaming</a>. The CVV hotline is free by phone; check the local number for your area.</p></section>"
+      },
+      "changes": {
+        "title": "About This Information Guide · Ligaya Slots",
+        "summary": "An overview of what the Ligaya Slots information site covers, how its content is sourced, and how readers can navigate the guides, game profiles, and responsible-play resources available here.",
+        "body": "<span id=\"src-publico\"></span><span id=\"src-como-e-feito\"></span><span id=\"src-o-que-e\"></span><span id=\"src-topo\"></span><h2>What This Guide Covers</h2>\n<p>The pages at this address explain, in plain language, how the referenced online gaming provider operates. Each page answers a common question readers bring: how to sign in, how to make a payment, how to read a set of rules, or how a particular game works. There is no account, wallet, or gaming area hosted here. This site is an <strong>information resource only</strong> — it does not create gaming accounts, accept deposits, process withdrawals, or distribute any independent application.</p>\n<p>A good starting point is the page that answers your current question, then follow the related links. You can browse the full <a href=\"/guides\">guides</a> section, explore <a href=\"/games\">game profiles</a>, or use <a href=\"/search\">search</a> to find a specific topic.</p>\n\n<h2>Sources and Editorial Criteria</h2>\n<p>The archived 34bet about page says its game profiles use studio-published theoretical return, volatility, maximum prize and release dates. It also says it avoids unpublished timeframes, limits and offer figures. Those are the source author's editorial claims, not proof that every figure on Ligaya Slots has been independently checked or is current. Here, read each figure with its cited source and exact edition in view.</p>\n<p>The original page says it excludes anonymous reviews and directs readers to the platform's displayed rules if descriptions differ. That does not authenticate a platform, resolve a dispute or make a third-party page a binding explanation of its terms. Do not treat a translated source description as confirmation of a live service. The archived source for this guide's background information is available at <a href=\"https://34bet.com.br/sobre/\">34bet.com.br/sobre</a>.</p>\n<p>For readers who want to understand how to verify provider support channels or prepare useful feedback, those topics are covered in dedicated pages: <a href=\"/guides/finding-provider-support\">finding provider support</a> and <a href=\"/guides/preparing-useful-feedback\">preparing useful feedback</a>.</p>\n\n<h2>Adult Readers and the Source's Regional Context</h2>\n<p>This information site addresses adults. The Portuguese original states an 18-year threshold and names a Brazilian support contact; those regional statements have not been turned into Philippine eligibility rules or local referrals. Gambling is not a predictable income source, and a past result is not a promise about the next wager. If you or someone you know needs help, tools for setting limits and information on where to seek support are gathered on the <a href=\"/policies/safer-play-and-informed-reading\">responsible gaming</a> page.</p>\n<p>Understanding the terms before you play matters. Pages like <a href=\"/guides/betting-terms-and-personal-limits\">betting terms and personal limits</a> and <a href=\"/offers/understanding-offer-conditions\">understanding offer conditions</a> explain what to look for in promotional material and how to set boundaries that work for you.</p>\n\n<h2>How to Navigate This Site</h2>\n<p>The site is organised into several sections so you can find information quickly:</p>\n<ul>\n<li><strong><a href=\"/\">Home</a></strong> — overview and featured reading</li>\n<li><strong><a href=\"/guides\">Guides</a></strong> — step-by-step explanations on accounts, payments, mobile safety, and more</li>\n<li><strong><a href=\"/games\">Games</a></strong> — individual game profiles and their source context</li>\n<li><strong><a href=\"/directory\">Directory</a></strong> — a browsable list of all available content</li>\n<li><strong><a href=\"/search\">Search</a></strong> — find a specific topic by keyword</li>\n<li><strong><a href=\"/contact\">Contact</a></strong> — send a private message to the editorial team</li>\n</ul>\n<p>Each guide page links to related topics so you can build a fuller picture without hunting across the site. If you have a question that is not answered here, the <a href=\"/guides/questions-and-answers\">questions and answers</a> page may help, or you can reach out through the <a href=\"/contact\">contact page</a>.</p>\n\n<h2>Privacy and Visit Statistics</h2>\n<p>This site uses Umami for visit statistics. The private contact form stores messages for administrators even though the message text is excluded from analytics events. It accepts a message of 5–4,000 characters and an optional name up to 80 characters, with no email field, attachments, public thread or guaranteed response. Do not submit passwords, payment records or identity documents. For full details on how data is handled, see the <a href=\"/policies/privacy-and-visit-statistics\">privacy and visit statistics</a> policy and the <a href=\"/policies/using-this-information-website\">terms of using this information website</a>.</p>"
+      },
+      "afterBodySha256": "06b8a5643894d624bfd4fb82d56330713057881c1e1593dcf1e181073e505a5b",
+      "sources": [
+        {
+          "url": "https://34bet.com.br/sobre/",
+          "role": "Archived source context"
+        }
+      ],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-12T18:40:18.625Z",
+        "words": 602,
+        "minimumSourceWords": 228,
+        "reviewMode": "description",
+        "noImagesInSource": true,
+        "scope": "All seven complete captures and English drafts read. Corrected unsupported backend processing, false artwork inspection, source attribution, offer turnover assumptions, safety guarantees, CPF/PIX, local help and authority substitutions, arithmetic terminology and privately stored messages. All captured main bodies have zero images."
+      }
+    },
+    {
+      "id": "region_art_ligayaslots_98d957036cca36",
+      "siteId": "region_ligayaslots",
+      "domain": "ligayaslots.com",
+      "path": "/accounts/contact-and-help-information",
+      "kind": "account",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "6196775bc4cbdddd6b057f5f196cdf3b9351e0c884733b3b393fcf40df2a0401",
+      "before": {
+        "title": "Contact and help information · Ligaya Slots",
+        "summary": "Contact and help information. Practical information for readers in the Philippines. Check current details directly with the relevant provider.",
+        "body": "<section id=\"src-topo\"><span>Contact</span><p>Account issues on the referenced provider are not resolved by this site. Below you can see where to address each concern. Payments and access are handled by the platform's own support team. There are also tips on how to avoid fake-agent scams.</p></section><section id=\"src-canais\"><h2>Where to handle each concern</h2><p>This guide does not provide direct support, by email or phone. Questions about balance, deposits, or withdrawals must go to the platform's support team, which has access to your account history. The page on <a href=\"/guides/finding-provider-support\">support</a> explains how to organize your request to be served faster. Be wary of social media profiles posing as support that ask for your password or payments.</p></section><section id=\"src-dados-pessoais\"><h2>Data and privacy</h2><p>This website does not ask for documents, phone numbers, or email on any page. Only technical connection data is handled, which is necessary to keep the site online. Documents and banking details submitted to the the referenced provider are covered by the privacy policy it publishes. If you are not properly assisted, you may raise the matter with the appropriate data protection authority.</p></section><section id=\"src-relatar\"><h2>To be served faster</h2><p>Write your request in order: what you did, what you expected, and what happened. Take note of any case or ticket number the support agent gives you so you can follow up. Never send a photo of your card or banking password in any conversation. If the response doesn't resolve the issue, Philippine consumer protection agencies can advise you on next steps.</p></section>"
+      },
+      "changes": {
+        "title": "Contact and Help Information for Ligaya Slots",
+        "summary": "Distinguish private editorial messages from gaming-account support, prepare a clear request and protect sensitive details, with the archived 34bet contact page kept in its Brazilian context.",
+        "body": "<span id=\"src-relatar\"></span><span id=\"src-dados-pessoais\"></span><span id=\"src-canais\"></span><span id=\"src-topo\"></span><h2>What This Information Site Does and Does Not Do</h2>\n<p>Ligaya Slots is an independent information guide. It does not operate a gaming platform, process payments, create accounts, or provide direct customer support by email or phone. Any questions about your balance, deposits, or withdrawals must go to the platform's own support team, which has access to your account history and transaction records.</p>\n<p>The site does not ask for documents, phone numbers, or email addresses on any page. This does not mean no personal data is handled: Umami records visit statistics, and messages sent through our <a href=\"/contact\">private editorial form</a> are stored for administrators. The form accepts 5–4,000 characters and an optional name up to 80 characters, with no email field, attachments or public discussion. Message content is excluded from analytics events, but is still stored. There is no guaranteed reply. Documents and banking details you submit directly to the referenced platform are governed by the privacy policy that platform publishes.</p>\n<p>If you need guidance on how to organise your support request to reduce ambiguity, the page on <a href=\"/guides/finding-provider-support\">finding provider support</a> walks through the process step by step.</p>\n\n<h2>How to Prepare a Clear and Effective Request</h2>\n<p>Write your request in a logical order: what you did, what you expected to happen, and what actually happened. Include specific details such as dates, amounts, and any error messages displayed on screen. Note the case or ticket number the support agent gives you so you can follow up if needed.</p>\n<p>Never send a photo of your card, banking password, or any sensitive credential in any conversation — whether through social media, chat, or email. Legitimate support teams do not ask for these details.</p>\n<p>The <a href=\"https://34bet.com.br/contato/\">archived Portuguese source</a> names ANPD and Procon in its Brazilian context. This translation does not replace them with Philippine agencies or claim that a particular authority will accept a gaming dispute. Scope, jurisdiction and procedures need checking before any external complaint. Keep a record of all communications, including dates, the name of the agent you spoke with, and any reference numbers provided.</p>\n\n<h2>Recognising and Avoiding Fake-Agent Scams</h2>\n<p>Be wary of social media profiles that pose as platform support and ask for your password, PIN, or payment through transfer apps. These are common scams targeting gaming platform users. Do not disclose passwords or verification codes, or pay an unfamiliar recipient to “unlock” an account. A familiar brand or apparent support title is not evidence of identity.</p>\n<p>For additional guidance on protecting your account and personal information, see <a href=\"/accounts/account-access-and-security\">account access and security</a> and <a href=\"/payments/payment-checks-and-transaction-records\">payment checks and transaction records</a>.</p>"
+      },
+      "afterBodySha256": "0ad41fb385b037ffeb7a9bc3f0cce2218f461f69bbbdc16753336b904afabd5c",
+      "sources": [
+        {
+          "url": "https://34bet.com.br/contato/",
+          "role": "Archived source context"
+        }
+      ],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-12T18:40:18.629Z",
+        "words": 425,
+        "minimumSourceWords": 234,
+        "reviewMode": "description",
+        "noImagesInSource": true,
+        "scope": "All seven complete captures and English drafts read. Corrected unsupported backend processing, false artwork inspection, source attribution, offer turnover assumptions, safety guarantees, CPF/PIX, local help and authority substitutions, arithmetic terminology and privately stored messages. All captured main bodies have zero images."
+      }
+    },
+    {
+      "id": "region_art_kislapslots_846b3460b625ad",
+      "siteId": "region_kislapslots",
+      "domain": "kislapslots.com",
+      "path": "/accounts/account-access-and-security",
+      "kind": "account",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "b24d9827ce30cde928f91085aaaa992ec061923a03a88fd2e02b23026fa1c932",
+      "before": {
+        "title": "Account access and security · Kislap Slots",
+        "summary": "Account access and security. Practical information for readers in the Philippines. Check current details directly with the relevant provider.",
+        "body": "<section id=\"src-topo\"><span>Access and password</span><p>With your registered contact details and password, you can open your 7700bet account on a phone or PC; see the details of the process. The same guidance applies to any device, since there is a single account per user.</p></section><details><summary>Sections</summary><ol><li><a href=\"/accounts/account-access-and-security#src-metodos-144\">Ways to access your account</a></li><li><a href=\"/accounts/account-access-and-security#src-passos-144\">Login flow</a></li><li><a href=\"/accounts/account-access-and-security#src-dupla-144\">Protecting your account with two-factor authentication</a></li><li><a href=\"/accounts/account-access-and-security#src-problemas-144\">When login fails</a></li><li><a href=\"/accounts/account-access-and-security#src-alerta-144\">Signs of unauthorized access</a></li><li><a href=\"/accounts/account-access-and-security#src-aparelhos-144\">Signing in on a shared phone</a></li><li><a href=\"/accounts/account-access-and-security#src-faq\">Frequently asked questions</a></li></ol></details><section id=\"src-metodos-144\"><h2>Ways to access your account</h2><p>Create a shortcut on your first visit; after that, sign in through it.</p></section><section id=\"src-passos-144\"><h2>Login flow</h2><ol><li>Access the official 7700bet address</li><li>Choose Login</li><li>Enter your login details</li><li>Enter the code whenever extra confirmation is required</li><li>When you're done, log out on any shared device</li></ol><p>After several wrong attempts, login may be temporarily blocked; rather than persisting, request a password reset.</p></section><section id=\"src-dupla-144\"><h2>Protecting your account with two-factor authentication</h2><p>Two-factor verification requires a second proof beyond your password: even if someone else gets your password, the account stays locked. Only you receive the code: no legitimate agent will ever ask for it, and sharing that number means handing over access.</p></section><section id=\"src-problemas-144\"><h2>When login fails</h2><div><table><thead><tr><th>Issue</th><th>Solution</th></tr></thead><tbody><tr><td>Too many attempts</td><td>Wait and reset your password</td></tr><tr><td>Slow login</td><td>Update the app or clear the cache</td></tr><tr><td>Unusual access</td><td>Change your password and notify support</td></tr><tr><td>Different address</td><td>Close it and use the official bookmark</td></tr></tbody></table></div><p>An account-blocked message arriving by SMS or social media deserves suspicion; verify by logging in yourself.</p></section><section id=\"src-alerta-144\"><h2>Signs of unauthorized access</h2><p>An alert about access from an unknown device may indicate unauthorized access. Also review your email security: whoever controls your email address can reset your account password.</p></section><section id=\"src-aparelhos-144\"><h2>Signing in on a shared phone</h2><p>Avoid public Wi-Fi when accessing the referenced provider; mobile data is safer for these sessions.</p></section><section id=\"src-faq\"><h2>Frequently asked questions</h2><div><details><summary>I forgot my password. How do I recover it?</summary><p>Use recovery on the login screen. If you've lost access to your registered contact, support can help.</p></details><details><summary>Can I sign in through both the app and the site?</summary><p>Yes. Access is identical on mobile and desktop.</p></details><details><summary>Account locked after several attempts: what now?</summary><p>Wait a little while after entering a wrong password before requesting a password reset. If the problem persists, contact the provider's support team.</p></details></div></section><section><h2>See also</h2><div><a href=\"/accounts/account-registration-checklist\"><b>Opening an account</b><span>How to sign up on 7700bet</span></a><a href=\"/mobile/checking-mobile-download-safety\"><b>On mobile</b><span>7700bet on mobile, through the browser</span></a><a href=\"/guides/finding-provider-support\"><b>Help</b><span>7700bet customer support</span></a></div></section>"
+      },
+      "changes": {
+        "title": "Account Access and Security · Kislap Slots",
+        "summary": "Read the archived 7700bet login sequence, troubleshooting table and account-security warnings, with bookmarks, second-factor codes and mobile access explained without guarantees.",
+        "body": "<span id=\"src-faq\"></span><span id=\"src-aparelhos-144\"></span><span id=\"src-alerta-144\"></span><span id=\"src-problemas-144\"></span><span id=\"src-dupla-144\"></span><span id=\"src-passos-144\"></span><span id=\"src-metodos-144\"></span><span id=\"src-topo\"></span><p>The <a href=\"https://7700betbet.com.br/login/\">archived 7700bet login guide</a> describes access on phone and computer. These are source statements, not a working login service offered by Kislap Slots. This publication does not create gaming accounts or reset operator credentials.</p><h2>Ways to Access Your Account</h2>\n<p>Once you have registered with your contact details and password, you can open your account on a phone or a PC. The same guidance applies regardless of the device you use, because the source describes the same registered account being used across devices. That is not evidence of a universal one-account policy. On your first visit, it is worth creating a shortcut or bookmark to reduce repeated typing after independently establishing the intended destination. Saving an address does not verify it.</p>\n<p>Because several platforms may share similar names or branding, always confirm that the URL in your browser matches the address you bookmarked. A title, logo, or even an HTTPS padlock does not by itself prove that a site is the one you intend to use. If the address looks different from your saved bookmark, close the tab and return to your bookmarked version instead.</p>\n\n<h2>Login Flow</h2>\n<p>The sign-in sequence described by the source platform follows these steps:</p>\n<ol>\n<li>Open the official address you have bookmarked.</li>\n<li>Select <strong>Login</strong>.</li>\n<li>Enter your registered credentials.</li>\n<li>If extra confirmation is required, enter the verification code sent to you.</li>\n<li>When you are done, log out — especially on any shared device.</li>\n</ol>\n<p>After several incorrect attempts, the login may be temporarily blocked. Rather than continuing to try, request a password reset instead.</p>\n\n<h2>Protecting Your Account with Two-Factor Authentication</h2>\n<p>Two-factor verification adds a second proof beyond your password. Where it is available and correctly enabled, a second factor can reduce the risk from a stolen password. It is not a guarantee against phishing, a compromised device or an already-stolen session. Do not pass login codes to a person claiming to be support; use a code only in the authentication flow you intended to open. The capture does not prove that every account has this feature enabled.</p>\n\n<h2>When Login Fails</h2>\n<p>The table below summarises common issues and suggested solutions as described in the archived source:</p>\n<table>\n<thead><tr><th>Issue</th><th>Suggested Solution</th></tr></thead>\n<tbody>\n<tr><td>Too many failed attempts</td><td>Wait, then reset your password</td></tr>\n<tr><td>Slow login</td><td>The source suggests an app update or cache clearing; confirm what actually exists before installing anything, and retain necessary records before removing browser data</td></tr>\n<tr><td>Unusual access detected</td><td>Change your password and notify support</td></tr>\n<tr><td>Different or unfamiliar address</td><td>Close the page and use your official bookmark</td></tr>\n</tbody>\n</table>\n<p>An account-blocked message arriving by SMS or social media deserves suspicion. Verify the situation by logging in yourself through your bookmarked address rather than clicking any link in the message.</p>\n\n<h2>Signs of Unauthorised Access</h2>\n<p>An alert about access from an unknown device may indicate that someone else has reached your account. It is also important to review the security of your email address: whoever controls your email can typically reset your account password. Enable two-factor authentication on your email as well, and review any unfamiliar forwarding rules or connected apps.</p>\n\n<h2>Signing In on a Shared Phone</h2>\n<p>Avoid using public Wi-Fi when accessing the platform. The source prefers mobile data, but changing networks does not establish the site's authenticity or protect a compromised device. Avoid treating a network choice as a security guarantee. If you must sign in on a shared or borrowed device, make sure to log out completely when you are finished and avoid saving your password in the browser.</p>\n\n<h2>Frequently Asked Questions</h2>\n<p><strong>I forgot my password. How do I recover it?</strong><br>Use the recovery option on the login screen. If the registered contact method is unavailable, the source points to its support team, without establishing a recovery outcome or timetable.</p>\n<p><strong>Can I sign in through both the app and the site?</strong><br>The source says access is identical on mobile and desktop and refers to both app and site. This does not independently confirm a standalone app, identical features or the safety of a download offered elsewhere.</p>\n<p><strong>My account is locked after several attempts. What now?</strong><br>Wait a short while after entering a wrong password, then request a password reset. If the problem persists, contact the provider's support team.</p>\n\n<h2>Related Guides</h2>\n<ul>\n<li><a href=\"/accounts/account-registration-checklist\">Registration checklist</a> — reading the source's stated requirements</li>\n<li><a href=\"/mobile/checking-mobile-download-safety\">On mobile</a> — using the platform through the browser</li>\n<li><a href=\"/guides/finding-provider-support\">Help</a> — finding customer support</li>\n</ul>"
+      },
+      "afterBodySha256": "6f852e566e170eb85e76870be92cfc04f1b886d158ce5dcd78d83f46225f62c8",
+      "sources": [
+        {
+          "url": "https://7700betbet.com.br/login/",
+          "role": "Archived source context"
+        }
+      ],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-12T18:40:18.641Z",
+        "words": 710,
+        "minimumSourceWords": 341,
+        "reviewMode": "description",
+        "noImagesInSource": true,
+        "scope": "All seven complete captures and English drafts read. Corrected unsupported backend processing, false artwork inspection, source attribution, offer turnover assumptions, safety guarantees, CPF/PIX, local help and authority substitutions, arithmetic terminology and privately stored messages. All captured main bodies have zero images."
+      }
+    }
+  ]
+}
