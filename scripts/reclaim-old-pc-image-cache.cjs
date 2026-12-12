@@ -1,6 +1,8 @@
 // Reclaim only old, unused PC artifacts verified retrievable from the registry.
 // Never removes containers, volumes, source/media files or database backups.
 const {spawn}=require('child_process'),{root,save}=require('./local-editorial-client.cjs');
+const auditFile=process.argv.find(x=>x.startsWith('--audit='))?.slice(8)||root+'/batches/22/pc-cache-reclaim-index-audit.json';
+if(require('fs').existsSync(auditFile))throw Error('Preserve the existing cache audit; choose a new task-specific --audit path');
 const remote=String.raw`import json,subprocess,shutil,time,re
 from datetime import datetime,timezone
 prefix='46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:'
@@ -40,4 +42,4 @@ for d in rows:
  print(json.dumps({'event':'old-pc-cache-reclaimed',**entry}),flush=True)
 print('CACHE_AUDIT='+json.dumps({'completedAt':datetime.now(timezone.utc).isoformat(),'before':before,'after':shutil.disk_usage('/')._asdict(),'protectedImageIds':sorted(keep),'removed':removed,'skipped':skipped,'scope':'Unused PC image tags older than2026-12-12 with matching registry digests; current containers and latest8 PC artifacts protected','restore':'docker pull <one of the recorded exact immutable tags>','containersRemoved':0,'volumesRemoved':0,'articleOrMediaFilesDeleted':0,'databaseRollback':False}),flush=True)
 `;
-const child=spawn('ssh.exe',[...require('./editorial-ssh-options.cjs')(),'-i','C:/Users/22815/.ssh/gitee','-o','BatchMode=yes','-o','StrictHostKeyChecking=yes','root@216.128.173.106','python3','-u','-'],{windowsHide:true,stdio:['pipe','pipe','pipe']});let out='',err='';child.stdout.on('data',x=>{out+=x;process.stdout.write(x)});child.stderr.on('data',x=>{err+=x;process.stderr.write(x)});child.stdin.end(remote);child.once('close',code=>{const line=out.split('\n').find(x=>x.startsWith('CACHE_AUDIT='));if(line)save(root+'/batches/22/pc-cache-reclaim-index-audit.json',JSON.parse(line.slice(12)));if(code)process.exitCode=code;});
+const child=spawn('ssh.exe',[...require('./editorial-ssh-options.cjs')(),'-i','C:/Users/22815/.ssh/gitee','-o','BatchMode=yes','-o','StrictHostKeyChecking=yes','root@216.128.173.106','python3','-u','-'],{windowsHide:true,stdio:['pipe','pipe','pipe']});let out='',err='';child.stdout.on('data',x=>{out+=x;process.stdout.write(x)});child.stderr.on('data',x=>{err+=x;process.stderr.write(x)});child.stdin.end(remote);child.once('close',code=>{const line=out.split('\n').find(x=>x.startsWith('CACHE_AUDIT='));if(line)save(auditFile,JSON.parse(line.slice(12)));if(code)process.exitCode=code;});
