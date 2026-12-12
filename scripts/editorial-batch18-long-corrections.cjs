@@ -1,6 +1,6 @@
 const {load}=require('E:/brazil_site_group/competitor-mirrors/tools/node_modules/cheerio');
 module.exports=({input,draft})=>{
- if(input.domain!=='bongoslots.com')throw Error('Long draft has not received supervising text review: '+input.domain);
+ if(input.domain!=='bongoslots.com')return require('./editorial-batch18-remaining-corrections.cjs')({input,draft});
  const paragraph=(needle,value)=>{const $=load(draft.bodyHtml),p=$('p').filter((_i,e)=>$(e).text().includes(needle));if(p.length!==1)throw Error('Expected one Bongo paragraph '+needle);p.replaceWith('<p>'+value+'</p>');draft.bodyHtml=$('body').html();};
  const section=(a,b,value)=>{const start=draft.bodyHtml.indexOf(a),end=draft.bodyHtml.indexOf(b,start+a.length);if(start<0||end<0)throw Error('Bongo section missing');draft.bodyHtml=draft.bodyHtml.slice(0,start)+value+draft.bodyHtml.slice(end);};
  draft.title='Bongo Slots: তথ্যপ্রকাশের পরিধি ও সংরক্ষিত অপারেটর শর্ত পাঠ';
