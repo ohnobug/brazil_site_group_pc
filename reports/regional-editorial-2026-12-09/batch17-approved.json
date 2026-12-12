@@ -1,0 +1,62 @@
+{
+  "reviewedAt": "2026-12-12T14:53:26.485Z",
+  "reviewer": "Codex",
+  "automatedModelApproval": false,
+  "approvedDirectory": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/17/approved",
+  "records": [
+    {
+      "id": "region_art_dilagslots_6f0689b12c47f0",
+      "domain": "dilagslots.com",
+      "path": "/games/le-bandit",
+      "language": "en-PH",
+      "bodySha256": "095be188b2cd136507706f11f235eaf1890f0eea8360bc24d1924efcce9a85c7",
+      "words": 630,
+      "minimumSourceWords": 105
+    },
+    {
+      "id": "region_art_gintoslots_2eccc028d3ad53",
+      "domain": "gintoslots.com",
+      "path": "/games/chaos-crew",
+      "language": "en-PH",
+      "bodySha256": "abe02f875645411c87b1ae6ca894d1822e693a4f7803a9a6c82c673b476bc179",
+      "words": 671,
+      "minimumSourceWords": 80
+    },
+    {
+      "id": "region_art_habagatbet_ee7b518a9097ca",
+      "domain": "habagatbet.com",
+      "path": "/games/wild-bounty-showdown",
+      "language": "en-PH",
+      "bodySha256": "75bab1b60dc1da23583c038e7ae93b3b0fb58b4b0d5bb7b08165842a41db9950",
+      "words": 786,
+      "minimumSourceWords": 74
+    },
+    {
+      "id": "region_art_gintoslots_2c51271e0b5f45",
+      "domain": "gintoslots.com",
+      "path": "/games/sugar-rush",
+      "language": "en-PH",
+      "bodySha256": "b0dae7ba9cd8d71250e5b57b06a6f6facc4ccf5da3c7af8ff0a44a42a57a9bde",
+      "words": 665,
+      "minimumSourceWords": 186
+    },
+    {
+      "id": "region_art_dilagslots_95cfaf49dc09cf",
+      "domain": "dilagslots.com",
+      "path": "/games/gates-of-olympus",
+      "language": "en-PH",
+      "bodySha256": "3357f6865545f60f2f559cb0284ba44dc9b2567c2db2d083870d03f6f3dae173",
+      "words": 970,
+      "minimumSourceWords": 200
+    },
+    {
+      "id": "region_art_dilagslots_a8db4539b37b96",
+      "domain": "dilagslots.com",
+      "path": "/games/starlight-princess",
+      "language": "en-PH",
+      "bodySha256": "c2911d2be8f951e18a20652600ba9e7dbf65ccde9c80e1215d0b72397b4cc99b",
+      "words": 576,
+      "minimumSourceWords": 186
+    }
+  ]
+}
