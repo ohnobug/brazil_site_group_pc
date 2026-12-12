@@ -1,0 +1,223 @@
+{
+  "completedAt": "2026-12-12T16:12:03.198Z",
+  "batch": "19",
+  "newUniqueArticles": 6,
+  "cumulativeAccepted": 136,
+  "remaining": 1462,
+  "revision": "ae832e79d332cabd33f5633271c672f997a4a22e",
+  "baseline": "checkpoint/editorial-batch19-20261212",
+  "production": {
+    "action": "promote",
+    "recordRecoveredAt": "2026-12-12T16:09:43.256Z",
+    "recoveredAfterConnectionLoss": true,
+    "before": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:03d6c61fc8b8d795a434bafa3f1436673c63b142"
+    },
+    "after": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:ae832e79d332cabd33f5633271c672f997a4a22e"
+    },
+    "checkpoints": [
+      "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-19/release-20261212T155041Z"
+    ],
+    "disk": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/vda2       469G  458G  925M 100% /\n",
+    "verificationAfterReconnect": "2026-12-12T16:07:26.696Z",
+    "verifiedImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:ae832e79d332cabd33f5633271c672f997a4a22e",
+    "databaseRollback": false,
+    "databaseSchemaMutation": false
+  },
+  "nativeVerification": [
+    {
+      "event": "verified",
+      "articles": 6,
+      "totals": {
+        "sites": 115,
+        "articles": 17198,
+        "published": 17198,
+        "analytics_sites": 115
+      },
+      "sourceImagesUnchanged": true,
+      "urlsPreserved": true
+    }
+  ],
+  "liveChecks": {
+    "checkedAt": "2026-12-12T16:11:24.464Z",
+    "passed": true,
+    "scenes": 12,
+    "results": [
+      {
+        "domain": "bongoslots.com",
+        "path": "/games/sugar-rush",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "Sugar Rush: ক্লাস্টার, চিহ্নিত অবস্থান ও ফ্রি স্পিনের ধারাবাহিকতা",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bongoslots.com",
+        "path": "/games/sugar-rush",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "Sugar Rush: ক্লাস্টার, চিহ্নিত অবস্থান ও ফ্রি স্পিনের ধারাবাহিকতা",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bongoslots.com",
+        "path": "/games/gates-of-olympus",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "Gates of Olympus: টাম্বল, স্ক্যাটার ও ফ্রি স্পিনের গুণক",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bongoslots.com",
+        "path": "/games/gates-of-olympus",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "Gates of Olympus: টাম্বল, স্ক্যাটার ও ফ্রি স্পিনের গুণক",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bongoslots.com",
+        "path": "/games/starlight-princess",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "Starlight Princess: টাম্বল থেকে মাল্টিপ্লায়ার যোগের ধাপ",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bongoslots.com",
+        "path": "/games/starlight-princess",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "Starlight Princess: টাম্বল থেকে মাল্টিপ্লায়ার যোগের ধাপ",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bongoslots.com",
+        "path": "/games/wild-bounty-showdown",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "Wild Bounty Showdown: রিলের বিন্যাস ও ফ্রি স্পিনের ৮x শুরু",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bongoslots.com",
+        "path": "/games/wild-bounty-showdown",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "Wild Bounty Showdown: রিলের বিন্যাস ও ফ্রি স্পিনের ৮x শুরু",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bongoslots.com",
+        "path": "/games/ways-of-the-qilin",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "Ways of the Qilin: ফ্রি স্পিন, ইনক্রিমেন্ট ও গুণকের তিনটি হিসাব",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bongoslots.com",
+        "path": "/games/ways-of-the-qilin",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "Ways of the Qilin: ফ্রি স্পিন, ইনক্রিমেন্ট ও গুণকের তিনটি হিসাব",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bongoslots.com",
+        "path": "/games/cocktail-nights",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "Cocktail Nights: Wild-এর নিচের গুণক ও একই স্পিনের পরিবর্তন",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bongoslots.com",
+        "path": "/games/cocktail-nights",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "Cocktail Nights: Wild-এর নিচের গুণক ও একই স্পিনের পরিবর্তন",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "runtimeValidation": {
+    "sites": 60,
+    "pages": 1598,
+    "existingSitesChecked": 55,
+    "uniqueAnalyticsIds": 60
+  },
+  "mediaPairs": 60,
+  "recovery": {
+    "reportOnlyRevert": "git revert --no-edit release/editorial-source-batch19-20261213",
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:ae832e79d332cabd33f5633271c672f997a4a22e",
+    "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-19/managed-before.json",
+    "databaseRollbackAuthorized": false,
+    "scope": "Preserve article, message, database, capture and media data. This report-only revert does not revert the asset commit referenced by live articles."
+  }
+}
