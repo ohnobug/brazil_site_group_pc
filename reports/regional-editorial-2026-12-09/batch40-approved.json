@@ -1,0 +1,52 @@
+{
+  "reviewedAt": "2026-12-12T21:34:05.358Z",
+  "reviewer": "Codex",
+  "automatedModelApproval": false,
+  "approvedDirectory": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/40/approved",
+  "records": [
+    {
+      "id": "region_art_dilagslots_42009b86bd0082",
+      "domain": "dilagslots.com",
+      "path": "/games/lucky-neko",
+      "language": "en-PH",
+      "bodySha256": "29cd35a55904a7f4e62cdc35560c26bf990d5b05658e42af380f50099c4253f8",
+      "words": 844,
+      "minimumSourceWords": 190,
+      "sourceExtractionVersion": 2,
+      "sourceImagePositions": 2
+    },
+    {
+      "id": "region_art_dilagslots_48db2b4638d795",
+      "domain": "dilagslots.com",
+      "path": "/games/sweet-bonanza",
+      "language": "en-PH",
+      "bodySha256": "0612775b332acfbc9f842944d380d8fffab5c3f0d61a7605970aec080ea6d467",
+      "words": 718,
+      "minimumSourceWords": 194,
+      "sourceExtractionVersion": 2,
+      "sourceImagePositions": 2
+    },
+    {
+      "id": "region_art_dilagslots_60ce423647b3b0",
+      "domain": "dilagslots.com",
+      "path": "/games/fortune-tiger",
+      "language": "en-PH",
+      "bodySha256": "14bd0e348561bf4958da15ae53ed1198a12f4e444dd743b6c49efa347730cbfa",
+      "words": 828,
+      "minimumSourceWords": 271,
+      "sourceExtractionVersion": 2,
+      "sourceImagePositions": 2
+    },
+    {
+      "id": "region_art_dilagslots_71e041dbd9e6aa",
+      "domain": "dilagslots.com",
+      "path": "/games/ways-of-the-qilin",
+      "language": "en-PH",
+      "bodySha256": "82c915947a25d38fce127fe3d37ff0420decc777eb94848f522ffd9956709236",
+      "words": 739,
+      "minimumSourceWords": 84,
+      "sourceExtractionVersion": 2,
+      "sourceImagePositions": 1
+    }
+  ]
+}
