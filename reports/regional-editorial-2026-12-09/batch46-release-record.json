@@ -1,0 +1,1287 @@
+{
+  "completedAt": "2026-12-12T23:03:44.337Z",
+  "batch": "46",
+  "newUniqueArticles": 8,
+  "cumulativePublished": 360,
+  "revision": "f6dad83fbaa95f5aa8c6a5127dcef30349e7500c",
+  "reviewedAssetsRevision": "f6dad83fbaa95f5aa8c6a5127dcef30349e7500c",
+  "gitBaseline": {
+    "tag": "checkpoint/editorial-batch46-20261213",
+    "commit": "9de4f393cf6fbaa9113b06c3b42f63bd28ee77f9"
+  },
+  "approval": {
+    "reviewedAt": "2026-12-12T22:48:59.239Z",
+    "reviewer": "Codex",
+    "automatedModelApproval": false,
+    "approvedDirectory": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/46/approved",
+    "records": [
+      {
+        "id": "region_art_amihanbet_5098c7d135b3ef",
+        "domain": "amihanbet.com",
+        "path": "/games/azteca-legacy",
+        "language": "en-PH",
+        "bodySha256": "9ac9d0cf7c93cb26017a7686dce2aedb7c6c632abdffc56aeb3d99fc5650dff8",
+        "words": 827,
+        "minimumSourceWords": 288,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_cebuslots_2e4348bcc586e0",
+        "domain": "cebuslots.com",
+        "path": "/games/prosperity-fortune-tree",
+        "language": "en-PH",
+        "bodySha256": "cb0d6b94a424aa3aa1ccce39bc3a4f787e89bbeabe70d059f36f596f7c6c1c8a",
+        "words": 660,
+        "minimumSourceWords": 231,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_cebuslots_79bb05d6937330",
+        "domain": "cebuslots.com",
+        "path": "/games/muay-thai-champion",
+        "language": "en-PH",
+        "bodySha256": "1ca2bc3e917cf9188ea0f057c8316c62e2d30b72ecedb3ee183f345bbe65c57e",
+        "words": 743,
+        "minimumSourceWords": 214,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_dilagslots_d7bd7c74224453",
+        "domain": "dilagslots.com",
+        "path": "/games/songkran-splash",
+        "language": "en-PH",
+        "bodySha256": "c9a715f3723d6bc3d5c0c74fc2d863be6ece6e359fa16593ae6851b646119405",
+        "words": 524,
+        "minimumSourceWords": 67,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_gintoslots_d7bd7c74224453",
+        "domain": "gintoslots.com",
+        "path": "/games/songkran-splash",
+        "language": "en-PH",
+        "bodySha256": "be2740500402f23c81d4c2b933903f12ba2eaea9d4b86b681d30bae581fdcae7",
+        "words": 646,
+        "minimumSourceWords": 67,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_gintoslots_ed7faea56c5e1b",
+        "domain": "gintoslots.com",
+        "path": "/games/le-zeus",
+        "language": "en-PH",
+        "bodySha256": "7e6930a254da6f0a5b02267e38086e4fecf99d5364d7822488fcae677a0b77b2",
+        "words": 543,
+        "minimumSourceWords": 79,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_gintoslots_ee7b518a9097ca",
+        "domain": "gintoslots.com",
+        "path": "/games/wild-bounty-showdown",
+        "language": "en-PH",
+        "bodySha256": "b46e3ecf921a1f7c9b6a52b4429e9a2af928785c43be4fcd4b63299bf1a9628f",
+        "words": 688,
+        "minimumSourceWords": 74,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_habagatbet_794999512d04ab",
+        "domain": "habagatbet.com",
+        "path": "/games/sweet-bonanza-xmas",
+        "language": "en-PH",
+        "bodySha256": "617f8ed1a63a33545b1de462019a912f41b9837c1bbb0820c8c5c6f8e282d0ca",
+        "words": 601,
+        "minimumSourceWords": 82,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      }
+    ]
+  },
+  "sourceCoverMetadataRecovery": {
+    "at": "2026-12-12T22:50:07.552Z",
+    "commit": "f238eb5b19764f95d80f8dddb87574fc1e95e868",
+    "exactRevert": "git revert --no-edit f238eb5b19764f95d80f8dddb87574fc1e95e868",
+    "scope": "Exactly eight game cover image metadata fields; preserve article bodies, all original/derived images, messages, database and capture/review history",
+    "changes": [
+      {
+        "id": "region_art_amihanbet_5098c7d135b3ef",
+        "domain": "amihanbet.com",
+        "path": "/games/azteca-legacy",
+        "before": "/regions/source/amihanbet/0c05694433cc1a4ea5d6.webp",
+        "after": "/editorial/20261209-batch46/amihanbet/azteca-legacy.en-PH.cover.jpg",
+        "sourceSha256": "0c05694433cc1a4ea5d640b6bcef7e1ea57d99dafb8e232436d4d29200b5914e"
+      },
+      {
+        "id": "region_art_cebuslots_2e4348bcc586e0",
+        "domain": "cebuslots.com",
+        "path": "/games/prosperity-fortune-tree",
+        "before": "/regions/source/cebuslots/2f5f16e1fa8687355710.webp",
+        "after": "/editorial/20261209-batch46/cebuslots/prosperity-fortune-tree.en-PH.cover.jpg",
+        "sourceSha256": "2f5f16e1fa868735571030857065173ed017301d6d111720d140234e451939c5"
+      },
+      {
+        "id": "region_art_cebuslots_79bb05d6937330",
+        "domain": "cebuslots.com",
+        "path": "/games/muay-thai-champion",
+        "before": "/regions/source/cebuslots/9609dd7fafb13b3c8e58.webp",
+        "after": "/editorial/20261209-batch46/cebuslots/muay-thai-champion.en-PH.cover.jpg",
+        "sourceSha256": "9609dd7fafb13b3c8e587bddaf1abc733d5d3b1b2b20efea6511299f7db0ae2b"
+      },
+      {
+        "id": "region_art_dilagslots_d7bd7c74224453",
+        "domain": "dilagslots.com",
+        "path": "/games/songkran-splash",
+        "before": "/regions/source/dilagslots/9d3fae2ba55ea2bf2d47.png",
+        "after": "/editorial/20261209-batch46/dilagslots/songkran-splash.en-PH.cover.jpg",
+        "sourceSha256": "9d3fae2ba55ea2bf2d477ebf7d4df5b516a85ed20454d127b7d0c9586dc2535b"
+      },
+      {
+        "id": "region_art_gintoslots_d7bd7c74224453",
+        "domain": "gintoslots.com",
+        "path": "/games/songkran-splash",
+        "before": "/regions/source/gintoslots/cd9640e964377dc1cd83.png",
+        "after": "/editorial/20261209-batch46/gintoslots/songkran-splash.en-PH.cover.jpg",
+        "sourceSha256": "cd9640e964377dc1cd83a4bfa0b8f45d4c4a9f27dde8b075d1d41fd9816f12e8"
+      },
+      {
+        "id": "region_art_gintoslots_ed7faea56c5e1b",
+        "domain": "gintoslots.com",
+        "path": "/games/le-zeus",
+        "before": "/regions/source/gintoslots/c5fb080adc38e857d2c0.png",
+        "after": "/editorial/20261209-batch46/gintoslots/le-zeus.en-PH.cover.jpg",
+        "sourceSha256": "c5fb080adc38e857d2c0301cc11c3058c5b83970aaee02548b2f3c63e8f097c2"
+      },
+      {
+        "id": "region_art_gintoslots_ee7b518a9097ca",
+        "domain": "gintoslots.com",
+        "path": "/games/wild-bounty-showdown",
+        "before": "/regions/source/gintoslots/f3c938d048d3a059bde6.png",
+        "after": "/editorial/20261209-batch46/gintoslots/wild-bounty-showdown.en-PH.cover.jpg",
+        "sourceSha256": "f3c938d048d3a059bde649dd8b2db269f9820db431d3db86210a8d7bdccd3dcb"
+      },
+      {
+        "id": "region_art_habagatbet_794999512d04ab",
+        "domain": "habagatbet.com",
+        "path": "/games/sweet-bonanza-xmas",
+        "before": "/regions/source/habagatbet/aa67034c9f0ee1a757ca.png",
+        "after": "/editorial/20261209-batch46/habagatbet/sweet-bonanza-xmas.en-PH.cover.jpg",
+        "sourceSha256": "aa67034c9f0ee1a757ca5c151ed2afedcaeaa631a5285bd23dbf7e66edc3bbac"
+      }
+    ],
+    "dataRollbackAuthorized": false
+  },
+  "baseline": {
+    "checkedAt": "2026-12-12T22:48:52.281Z",
+    "passed": true,
+    "scenes": 16,
+    "scope": "Actual public pages before batch46; full current body text matched frozen published snapshot, no batch46 images present.",
+    "results": [
+      {
+        "id": "region_art_cebuslots_2e4348bcc586e0",
+        "domain": "cebuslots.com",
+        "path": "/games/prosperity-fortune-tree",
+        "width": 1440,
+        "title": "Prosperity Fortune Tree · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "cebuslots.com-prosperity-fortune-tree-1440.png"
+      },
+      {
+        "id": "region_art_amihanbet_5098c7d135b3ef",
+        "domain": "amihanbet.com",
+        "path": "/games/azteca-legacy",
+        "width": 390,
+        "title": "Azteca Legacy · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "amihanbet.com-azteca-legacy-390.png"
+      },
+      {
+        "id": "region_art_amihanbet_5098c7d135b3ef",
+        "domain": "amihanbet.com",
+        "path": "/games/azteca-legacy",
+        "width": 1440,
+        "title": "Azteca Legacy · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "amihanbet.com-azteca-legacy-1440.png"
+      },
+      {
+        "id": "region_art_cebuslots_2e4348bcc586e0",
+        "domain": "cebuslots.com",
+        "path": "/games/prosperity-fortune-tree",
+        "width": 390,
+        "title": "Prosperity Fortune Tree · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "cebuslots.com-prosperity-fortune-tree-390.png"
+      },
+      {
+        "id": "region_art_cebuslots_79bb05d6937330",
+        "domain": "cebuslots.com",
+        "path": "/games/muay-thai-champion",
+        "width": 390,
+        "title": "Muay Thai Champion · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "cebuslots.com-muay-thai-champion-390.png"
+      },
+      {
+        "id": "region_art_cebuslots_79bb05d6937330",
+        "domain": "cebuslots.com",
+        "path": "/games/muay-thai-champion",
+        "width": 1440,
+        "title": "Muay Thai Champion · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "cebuslots.com-muay-thai-champion-1440.png"
+      },
+      {
+        "id": "region_art_dilagslots_d7bd7c74224453",
+        "domain": "dilagslots.com",
+        "path": "/games/songkran-splash",
+        "width": 390,
+        "title": "Songkran Splash · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "dilagslots.com-songkran-splash-390.png"
+      },
+      {
+        "id": "region_art_dilagslots_d7bd7c74224453",
+        "domain": "dilagslots.com",
+        "path": "/games/songkran-splash",
+        "width": 1440,
+        "title": "Songkran Splash · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "dilagslots.com-songkran-splash-1440.png"
+      },
+      {
+        "id": "region_art_gintoslots_d7bd7c74224453",
+        "domain": "gintoslots.com",
+        "path": "/games/songkran-splash",
+        "width": 1440,
+        "title": "Songkran Splash · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "gintoslots.com-songkran-splash-1440.png"
+      },
+      {
+        "id": "region_art_gintoslots_d7bd7c74224453",
+        "domain": "gintoslots.com",
+        "path": "/games/songkran-splash",
+        "width": 390,
+        "title": "Songkran Splash · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "gintoslots.com-songkran-splash-390.png"
+      },
+      {
+        "id": "region_art_gintoslots_ed7faea56c5e1b",
+        "domain": "gintoslots.com",
+        "path": "/games/le-zeus",
+        "width": 1440,
+        "title": "Le Zeus · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "gintoslots.com-le-zeus-1440.png"
+      },
+      {
+        "id": "region_art_gintoslots_ed7faea56c5e1b",
+        "domain": "gintoslots.com",
+        "path": "/games/le-zeus",
+        "width": 390,
+        "title": "Le Zeus · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "gintoslots.com-le-zeus-390.png"
+      },
+      {
+        "id": "region_art_gintoslots_ee7b518a9097ca",
+        "domain": "gintoslots.com",
+        "path": "/games/wild-bounty-showdown",
+        "width": 390,
+        "title": "Wild Bounty Showdown · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "gintoslots.com-wild-bounty-showdown-390.png"
+      },
+      {
+        "id": "region_art_gintoslots_ee7b518a9097ca",
+        "domain": "gintoslots.com",
+        "path": "/games/wild-bounty-showdown",
+        "width": 1440,
+        "title": "Wild Bounty Showdown · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "gintoslots.com-wild-bounty-showdown-1440.png"
+      },
+      {
+        "id": "region_art_habagatbet_794999512d04ab",
+        "domain": "habagatbet.com",
+        "path": "/games/sweet-bonanza-xmas",
+        "width": 1440,
+        "title": "Sweet Bonanza Xmas · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "habagatbet.com-sweet-bonanza-xmas-1440.png"
+      },
+      {
+        "id": "region_art_habagatbet_794999512d04ab",
+        "domain": "habagatbet.com",
+        "path": "/games/sweet-bonanza-xmas",
+        "width": 390,
+        "title": "Sweet Bonanza Xmas · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "habagatbet.com-sweet-bonanza-xmas-390.png"
+      }
+    ]
+  },
+  "sourceCoverLiveChecks": {
+    "checkedAt": "2026-12-12T23:03:43.172Z",
+    "results": [
+      {
+        "key": "gintoslots",
+        "domain": "gintoslots.com",
+        "design": "cover-collage",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "gintoslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 9,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "gintoslots",
+        "domain": "gintoslots.com",
+        "design": "cover-collage",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "gintoslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 9,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "gintoslots",
+        "domain": "gintoslots.com",
+        "design": "cover-collage",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "gintoslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 9,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "gintoslots",
+        "domain": "gintoslots.com",
+        "design": "cover-collage",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "gintoslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 9,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "cebuslots",
+        "domain": "cebuslots.com",
+        "design": "port-directory",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "cebuslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 15,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "cebuslots",
+        "domain": "cebuslots.com",
+        "design": "port-directory",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "cebuslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 15,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "cebuslots",
+        "domain": "cebuslots.com",
+        "design": "port-directory",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "cebuslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 15,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "cebuslots",
+        "domain": "cebuslots.com",
+        "design": "port-directory",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "cebuslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 15,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dilagslots",
+        "domain": "dilagslots.com",
+        "design": "poster-ledger",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dilagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 11,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dilagslots",
+        "domain": "dilagslots.com",
+        "design": "poster-ledger",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dilagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 11,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dilagslots",
+        "domain": "dilagslots.com",
+        "design": "poster-ledger",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dilagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 11,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dilagslots",
+        "domain": "dilagslots.com",
+        "design": "poster-ledger",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dilagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 11,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "amihanbet",
+        "domain": "amihanbet.com",
+        "design": "guide-compass",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "amihanbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "amihanbet",
+        "domain": "amihanbet.com",
+        "design": "guide-compass",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "amihanbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "amihanbet",
+        "domain": "amihanbet.com",
+        "design": "guide-compass",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "amihanbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "amihanbet",
+        "domain": "amihanbet.com",
+        "design": "guide-compass",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "amihanbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "habagatbet",
+        "domain": "habagatbet.com",
+        "design": "cover-register",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "habagatbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "habagatbet",
+        "domain": "habagatbet.com",
+        "design": "cover-register",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "habagatbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "habagatbet",
+        "domain": "habagatbet.com",
+        "design": "cover-register",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "habagatbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "habagatbet",
+        "domain": "habagatbet.com",
+        "design": "cover-register",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "habagatbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      }
+    ]
+  },
+  "publicSourcePixels": {
+    "checkedAt": "2026-12-12T23:01:58.722Z",
+    "passed": true,
+    "inspectedRecoveredArticles": 8,
+    "articlesWithMissingSourceImages": 0,
+    "uniqueMissingSourceImages": 0,
+    "scope": "The eight new source-based game pages in batch46. Actual full public article text, decoded images and HTTP-served JPG bytes matched reviewed plans and full-capture source hashes. Does not claim all60 homepages or all unreviewed articles are complete.",
+    "results": [
+      {
+        "id": "region_art_cebuslots_2e4348bcc586e0",
+        "domain": "cebuslots.com",
+        "path": "/games/prosperity-fortune-tree",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 0,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://cebuslots.com/editorial/20261209-batch46/cebuslots/prosperity-fortune-tree.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1256,
+            "servedSha256": "a547e0aee8535fc3c74901b5191b3f9db5c44513126ee3e2e96f2547710aec05",
+            "sourceSha256": "2f5f16e1fa868735571030857065173ed017301d6d111720d140234e451939c5"
+          },
+          {
+            "url": "https://cebuslots.com/editorial/20261209-batch46/cebuslots/prosperity-fortune-tree.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 1256,
+            "servedSha256": "a1f6b469317846703803e358686d438c75a3ca8a7e451b0a998ed6ca10a89d87",
+            "sourceSha256": "f0a1c7e874be49e4a8142c19d356ae5a958fa9f736c3eae91c908ec2ff60e8a4"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_amihanbet_5098c7d135b3ef",
+        "domain": "amihanbet.com",
+        "path": "/games/azteca-legacy",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 6,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://amihanbet.com/editorial/20261209-batch46/amihanbet/azteca-legacy.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1256,
+            "servedSha256": "d0f73f44e7aaa75d08a04a6598a5a0ff6e6db32eb2a85cd22799d2fab0774de2",
+            "sourceSha256": "0c05694433cc1a4ea5d640b6bcef7e1ea57d99dafb8e232436d4d29200b5914e"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_cebuslots_79bb05d6937330",
+        "domain": "cebuslots.com",
+        "path": "/games/muay-thai-champion",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 0,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://cebuslots.com/editorial/20261209-batch46/cebuslots/muay-thai-champion.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1256,
+            "servedSha256": "520b72db754e1797ccdffaac959a58db66e968661d1a3b1afd3e6f20993ce9ca",
+            "sourceSha256": "9609dd7fafb13b3c8e587bddaf1abc733d5d3b1b2b20efea6511299f7db0ae2b"
+          },
+          {
+            "url": "https://cebuslots.com/editorial/20261209-batch46/cebuslots/muay-thai-champion.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 1256,
+            "servedSha256": "f8db8fa4fc48eafc915ef494e233a4fd798ad46d276d9529c3c4d4d244c211e2",
+            "sourceSha256": "08686ee6a04685d76e7564e08d0296c290c6357a1f59e550567a051f5102cc9c"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_gintoslots_d7bd7c74224453",
+        "domain": "gintoslots.com",
+        "path": "/games/songkran-splash",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://gintoslots.com/editorial/20261209-batch46/gintoslots/songkran-splash.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "bcc9dd47f974bb3ea272a9a2cb5cf0ea54716cac67991678544d063406ebc2d2",
+            "sourceSha256": "cd9640e964377dc1cd83a4bfa0b8f45d4c4a9f27dde8b075d1d41fd9816f12e8"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_gintoslots_ed7faea56c5e1b",
+        "domain": "gintoslots.com",
+        "path": "/games/le-zeus",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://gintoslots.com/editorial/20261209-batch46/gintoslots/le-zeus.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "a042cac62f1e506992e0f58405619282f2021af3f0d4cc2bd314f2952dd7ac1d",
+            "sourceSha256": "c5fb080adc38e857d2c0301cc11c3058c5b83970aaee02548b2f3c63e8f097c2"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_dilagslots_d7bd7c74224453",
+        "domain": "dilagslots.com",
+        "path": "/games/songkran-splash",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://dilagslots.com/editorial/20261209-batch46/dilagslots/songkran-splash.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "dae0502bdffc3648c0f5ecb53b452999f279d8c1cdc6dca2822f98cb3b08403b",
+            "sourceSha256": "9d3fae2ba55ea2bf2d477ebf7d4df5b516a85ed20454d127b7d0c9586dc2535b"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_gintoslots_ee7b518a9097ca",
+        "domain": "gintoslots.com",
+        "path": "/games/wild-bounty-showdown",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://gintoslots.com/editorial/20261209-batch46/gintoslots/wild-bounty-showdown.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "6acca8da12ff5815f352e21dcd42e9f64ca896a7fb640d557294f10562aeed40",
+            "sourceSha256": "f3c938d048d3a059bde649dd8b2db269f9820db431d3db86210a8d7bdccd3dcb"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_habagatbet_794999512d04ab",
+        "domain": "habagatbet.com",
+        "path": "/games/sweet-bonanza-xmas",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://habagatbet.com/editorial/20261209-batch46/habagatbet/sweet-bonanza-xmas.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "cf58cacbcfc58fc3d8b6c0315774534aabe08edf2fc17c3c358e76cb25579df2",
+            "sourceSha256": "aa67034c9f0ee1a757ca5c151ed2afedcaeaa631a5285bd23dbf7e66edc3bbac"
+          }
+        ],
+        "missingUniqueHashes": []
+      }
+    ]
+  },
+  "production": {
+    "action": "promote",
+    "completedAt": "2026-12-12T22:58:36.890362+00:00",
+    "before": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:789cb44372b749ef54ba4e1d28805104bd8f97ab"
+    },
+    "after": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:f6dad83fbaa95f5aa8c6a5127dcef30349e7500c"
+    },
+    "digests": {
+      "pc": [
+        "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:4f7b3088dcc90aee8330b8713a3f4fb52056df3d62a6b074001a94b4e2e54874"
+      ]
+    },
+    "checkpoint": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-46/release-20261212T225754Z",
+    "databaseRollback": false,
+    "databaseSchemaMutation": false
+  },
+  "nativeVerification": [
+    {
+      "event": "verified",
+      "articles": 8,
+      "totals": {
+        "sites": 115,
+        "articles": 17567,
+        "published": 17567,
+        "analytics_sites": 115
+      },
+      "sourceImagesUnchanged": true,
+      "urlsPreserved": true
+    }
+  ],
+  "liveChecks": {
+    "checkedAt": "2026-12-12T23:01:43.725Z",
+    "passed": true,
+    "scenes": 16,
+    "results": [
+      {
+        "domain": "amihanbet.com",
+        "path": "/games/azteca-legacy",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Azteca Legacy by PG Soft: Published Specifications and What They Mean",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "amihanbet.com",
+        "path": "/games/azteca-legacy",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Azteca Legacy by PG Soft: Published Specifications and What They Mean",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "cebuslots.com",
+        "path": "/games/prosperity-fortune-tree",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Prosperity Fortune Tree: Page Sections, Game Mechanics, and Key Details",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "cebuslots.com",
+        "path": "/games/prosperity-fortune-tree",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Prosperity Fortune Tree: Page Sections, Game Mechanics, and Key Details",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "cebuslots.com",
+        "path": "/games/muay-thai-champion",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Muay Thai Champion by PG Soft — Game Information Guide",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "cebuslots.com",
+        "path": "/games/muay-thai-champion",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Muay Thai Champion by PG Soft — Game Information Guide",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/songkran-splash",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Songkran Splash by PG Soft: What the Archived Page Covers",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/songkran-splash",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Songkran Splash by PG Soft: What the Archived Page Covers",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/songkran-splash",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Songkran Splash: PG Soft's Water-Festival Slot Explained",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/songkran-splash",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Songkran Splash: PG Soft's Water-Festival Slot Explained",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/le-zeus",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Le Zeus: What the Captured Hacksaw Gaming Page Actually Shows",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/le-zeus",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Le Zeus: What the Captured Hacksaw Gaming Page Actually Shows",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/wild-bounty-showdown",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Wild Bounty Showdown by PG Soft: Features, Layout and Technical Profile",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/wild-bounty-showdown",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Wild Bounty Showdown by PG Soft: Features, Layout and Technical Profile",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "habagatbet.com",
+        "path": "/games/sweet-bonanza-xmas",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Sweet Bonanza Xmas: A Christmas Edition of the Bonanza Series",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "habagatbet.com",
+        "path": "/games/sweet-bonanza-xmas",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Sweet Bonanza Xmas: A Christmas Edition of the Bonanza Series",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "mediaPairs": 40,
+  "reviewMode": "description",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-12T22:47:49.302Z",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:789cb44372b749ef54ba4e1d28805104bd8f97ab"
+    },
+    "containers": {
+      "pc": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:789cb44372b749ef54ba4e1d28805104bd8f97ab",
+        "id": "sha256:fb1dd02517d0b35b2ab2909d1f4ae80dae501bcbaeba02c01325cf2ca9e1e632",
+        "status": "running"
+      },
+      "admin": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+        "id": "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
+        "status": "running"
+      },
+      "api": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+        "id": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
+        "status": "running"
+      }
+    }
+  },
+  "runtimeAtRelease": {
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:789cb44372b749ef54ba4e1d28805104bd8f97ab"
+    }
+  },
+  "scope": "PC artifact, eight reviewed game article bodies, ten original image positions (ten distinct source files) in40 four-language SVG/JPG pairs, and eight source JPG cover fields only. API/admin images retained from the current runtime. No schema change, data rollback, source-image replacement or other site redesign.",
+  "recovery": {
+    "reportingCommitRevert": "git revert --no-edit release/editorial-source-batch46-20261213",
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:f6dad83fbaa95f5aa8c6a5127dcef30349e7500c",
+    "databaseRollbackAuthorized": false,
+    "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-46/managed-before.json",
+    "scope": "Preserve articles, messages, database, captures and original/derived media. Reuse a verified runtime containing all referenced JPG assets; do not roll back data without an explicit request."
+  }
+}
