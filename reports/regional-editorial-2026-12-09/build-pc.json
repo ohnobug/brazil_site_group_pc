@@ -18,7 +18,7 @@
     {
       "_class": "hudson.plugins.git.util.BuildData",
       "lastBuiltRevision": {
-        "SHA1": "36138c57482516f61c636f0ffa8c36cdcf005194"
+        "SHA1": "03d6c61fc8b8d795a434bafa3f1436673c63b142"
       }
     },
     {},
@@ -26,12 +26,6 @@
       "_class": "org.jenkinsci.plugins.workflow.libs.LibrariesAction"
     },
     {},
-    {
-      "_class": "hudson.plugins.git.util.BuildData",
-      "lastBuiltRevision": {
-        "SHA1": "47872fe7485368be3797ffabccfcf34149162f50"
-      }
-    },
     {},
     {},
     {},
@@ -50,8 +44,8 @@
     {}
   ],
   "building": false,
-  "duration": 1325783,
-  "number": 9,
+  "duration": 199168,
+  "number": 10,
   "result": "SUCCESS",
-  "url": "https://46.250.237.49/jenkins/job/brazil-site-group-pc-editorial-20261209/9/"
+  "url": "https://46.250.237.49/jenkins/job/brazil-site-group-pc-editorial-20261209/10/"
 }
