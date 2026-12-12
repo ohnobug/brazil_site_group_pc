@@ -1,0 +1,479 @@
+{
+  "completedAt": "2026-12-12T17:34:06.546283+00:00",
+  "before": {
+    "total": 502865162240,
+    "used": 494268067840,
+    "free": 1002717184
+  },
+  "after": {
+    "total": 502865162240,
+    "used": 490370547712,
+    "free": 4900237312
+  },
+  "protectedImageIds": [
+    "sha256:19c67ee3fbfb6f0416c76ced534da4b4b9c055f610fbf7d0aa275a25d4827b84",
+    "sha256:1ccab42e28d2849edb8238a0a323f9deb3f4e8d28d17b5326b7bc29b6cc3af53",
+    "sha256:1f57fafbb8ead932023cf14f796787868515eff2437fd90ae47833f3ddc4597e",
+    "sha256:25b5ad87ad7278d61d0942e5c3e0ddc3671d79d6ad22f7aa4824ddd2b3fcbd3f",
+    "sha256:26136f4c774728818d53d390328667fdda4b788477158e72dc2dde2e7e7425f7",
+    "sha256:2711066c855659b5af8b1dbb84494ed3eff69b42ece439c60b4fe09a2db829d4",
+    "sha256:2f92c3c8ba5a111f58eef12c2cc8cd4225b5749ed6dda6fcca9a747146676251",
+    "sha256:3d905b6f67b6ca4c011cf8de13a7a037f7021ccbddca2605109d3508fd32e726",
+    "sha256:4bfe6beae31f04ea03907c44b4dd5e40f732cc7fe52adc9c7680c4a9bd43a7a3",
+    "sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483",
+    "sha256:5e9443738d319b5a45eab7b2f9fc9c3fcc1f4ed29543e16ffddb9541ced98a81",
+    "sha256:658cef3aabb7f95cb238bf9b8bcac74913835546db86869eff6470d9dd975051",
+    "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
+    "sha256:7809c7523d84c9fd2020ce9a89b13816858dd59343045873140b1ee9af277ddf",
+    "sha256:7c91ae201317a4e73b4ab8d5478d447af72f1830f3d86d4bc9aa3cb5cdbeb28e",
+    "sha256:8c233bad33d520a7aae1c1e619c3a9775f4a1ba2d463d692fada04ec7f40be00",
+    "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
+    "sha256:a8b39bd9cf0f83869a2162827a0caf6137ddf759d50a171451b335cecc87d236",
+    "sha256:b4ed244b8395f7f84fb533f9a56fd01aeeedc4fea1d1de725a73d3f87fee5763",
+    "sha256:b64f40400d77bcadd39cf5c62a1e368c99524ca442024f96e1133355a19a5dbc",
+    "sha256:c6b12b56731ace76f35de778ca93b12a1fb9c2ad0925f2b14e8423c056a9b62c",
+    "sha256:e65f02835cd4c3d2160e5b983e2212be11432b1b4b59602f466e07cec5431e94",
+    "sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d"
+  ],
+  "removed": [
+    {
+      "id": "sha256:59bff8602394072f0f1bf798aa80cd36cf2afa4641fc4e6880704a5c936af605",
+      "created": "2026-11-30T05:26:11.966373586+01:00",
+      "registryProofs": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:179d10c5ec3325299ba3df1a5446c346ad0a33d9",
+          "verifiedIndexDigest": "sha256:59bff8602394072f0f1bf798aa80cd36cf2afa4641fc4e6880704a5c936af605",
+          "restoreImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:59bff8602394072f0f1bf798aa80cd36cf2afa4641fc4e6880704a5c936af605"
+        }
+      ],
+      "removals": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:179d10c5ec3325299ba3df1a5446c346ad0a33d9",
+          "exitCode": 0
+        }
+      ],
+      "freeBytesAfter": 1130291200
+    },
+    {
+      "id": "sha256:05313560b228495dfaae7caca31d540f4d260d29a52bba91aa8525046b1df82e",
+      "created": "2026-11-30T08:56:14.794256171+01:00",
+      "registryProofs": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:bcdad9f45cefeb520532770738cad89b54e5d0db",
+          "verifiedIndexDigest": "sha256:05313560b228495dfaae7caca31d540f4d260d29a52bba91aa8525046b1df82e",
+          "restoreImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:05313560b228495dfaae7caca31d540f4d260d29a52bba91aa8525046b1df82e"
+        }
+      ],
+      "removals": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:bcdad9f45cefeb520532770738cad89b54e5d0db",
+          "exitCode": 0
+        }
+      ],
+      "freeBytesAfter": 1132830720
+    },
+    {
+      "id": "sha256:33bf626332c184c6bebf555f16b69df257d738c4237145a59e6166db7e1b5143",
+      "created": "2026-11-30T11:29:54.536933861+01:00",
+      "registryProofs": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:5ffc01b2675921a45dd5b1aa5aafd5dd3be708fe",
+          "verifiedIndexDigest": "sha256:33bf626332c184c6bebf555f16b69df257d738c4237145a59e6166db7e1b5143",
+          "restoreImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:33bf626332c184c6bebf555f16b69df257d738c4237145a59e6166db7e1b5143"
+        }
+      ],
+      "removals": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:5ffc01b2675921a45dd5b1aa5aafd5dd3be708fe",
+          "exitCode": 0
+        }
+      ],
+      "freeBytesAfter": 1163776000
+    },
+    {
+      "id": "sha256:e3b3429a755cf8ed494553452d1910df1f0c542304437d019929197886fe6929",
+      "created": "2026-11-30T11:55:29.497520582+01:00",
+      "registryProofs": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:67cc916add924e604f1967da740d90685523edba",
+          "verifiedIndexDigest": "sha256:e3b3429a755cf8ed494553452d1910df1f0c542304437d019929197886fe6929",
+          "restoreImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:e3b3429a755cf8ed494553452d1910df1f0c542304437d019929197886fe6929"
+        }
+      ],
+      "removals": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:67cc916add924e604f1967da740d90685523edba",
+          "exitCode": 0
+        }
+      ],
+      "freeBytesAfter": 1198239744
+    },
+    {
+      "id": "sha256:c00c8b6b3a3edfad75570afe793fa90a2c65fb19e1afaa77103daac29fbf2896",
+      "created": "2026-11-30T12:09:50.895169525+01:00",
+      "registryProofs": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:5f5bd8d666444d8e669339b98ac056bd5e257817",
+          "verifiedIndexDigest": "sha256:c00c8b6b3a3edfad75570afe793fa90a2c65fb19e1afaa77103daac29fbf2896",
+          "restoreImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:c00c8b6b3a3edfad75570afe793fa90a2c65fb19e1afaa77103daac29fbf2896"
+        }
+      ],
+      "removals": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:5f5bd8d666444d8e669339b98ac056bd5e257817",
+          "exitCode": 0
+        }
+      ],
+      "freeBytesAfter": 1224617984
+    },
+    {
+      "id": "sha256:0c130fc59a9aab12810e39f19420983d0f9816673a9a622144ffa118ba05de16",
+      "created": "2026-11-30T12:15:37.056993028+01:00",
+      "registryProofs": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:494336fab32ff721ef9f546eb6e94c5956340e9d",
+          "verifiedIndexDigest": "sha256:0c130fc59a9aab12810e39f19420983d0f9816673a9a622144ffa118ba05de16",
+          "restoreImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:0c130fc59a9aab12810e39f19420983d0f9816673a9a622144ffa118ba05de16"
+        }
+      ],
+      "removals": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:494336fab32ff721ef9f546eb6e94c5956340e9d",
+          "exitCode": 0
+        }
+      ],
+      "freeBytesAfter": 1270435840
+    },
+    {
+      "id": "sha256:ba159838ff831be155444ec66edf8b01cde148f536c03aa1467f7d1ab3d53ef7",
+      "created": "2026-11-30T12:35:22.841332222+01:00",
+      "registryProofs": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:dbdea284d375340c8323865515e6e52466a91b40",
+          "verifiedIndexDigest": "sha256:ba159838ff831be155444ec66edf8b01cde148f536c03aa1467f7d1ab3d53ef7",
+          "restoreImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:ba159838ff831be155444ec66edf8b01cde148f536c03aa1467f7d1ab3d53ef7"
+        }
+      ],
+      "removals": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:dbdea284d375340c8323865515e6e52466a91b40",
+          "exitCode": 0
+        }
+      ],
+      "freeBytesAfter": 1406283776
+    },
+    {
+      "id": "sha256:8649a96e6a27a482a42a1a9dc5ffb8518cce1d9a231e7f51b991f570dea9d74d",
+      "created": "2026-12-01T03:20:33.336282638+01:00",
+      "registryProofs": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:6ea82300dd768933bd7262655b783467ea10cccd",
+          "verifiedIndexDigest": "sha256:8649a96e6a27a482a42a1a9dc5ffb8518cce1d9a231e7f51b991f570dea9d74d",
+          "restoreImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:8649a96e6a27a482a42a1a9dc5ffb8518cce1d9a231e7f51b991f570dea9d74d"
+        }
+      ],
+      "removals": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:6ea82300dd768933bd7262655b783467ea10cccd",
+          "exitCode": 0
+        }
+      ],
+      "freeBytesAfter": 1605017600
+    },
+    {
+      "id": "sha256:ee26e937e7b88339ab8d1ea466504942145d8c177104415dd8c3418d1b7635fe",
+      "created": "2026-12-01T04:27:30.632031104+01:00",
+      "registryProofs": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:338185c6668f41bc5b01d8d34b07942ef7e41422",
+          "verifiedIndexDigest": "sha256:ee26e937e7b88339ab8d1ea466504942145d8c177104415dd8c3418d1b7635fe",
+          "restoreImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:ee26e937e7b88339ab8d1ea466504942145d8c177104415dd8c3418d1b7635fe"
+        }
+      ],
+      "removals": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:338185c6668f41bc5b01d8d34b07942ef7e41422",
+          "exitCode": 0
+        }
+      ],
+      "freeBytesAfter": 1808617472
+    },
+    {
+      "id": "sha256:7cf520c4a5ca175cca58c022fdc78cab79dea826418cc085e1d41fe53cde2392",
+      "created": "2026-12-01T05:01:43.759894759+01:00",
+      "registryProofs": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:29c4762d94673b654302aff208b095651acf74e8",
+          "verifiedIndexDigest": "sha256:7cf520c4a5ca175cca58c022fdc78cab79dea826418cc085e1d41fe53cde2392",
+          "restoreImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:7cf520c4a5ca175cca58c022fdc78cab79dea826418cc085e1d41fe53cde2392"
+        }
+      ],
+      "removals": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:29c4762d94673b654302aff208b095651acf74e8",
+          "exitCode": 0
+        }
+      ],
+      "freeBytesAfter": 2011996160
+    },
+    {
+      "id": "sha256:e2ad4320492a0215fddeadddf95c3c30db1b43629a355b35630b5f929be5fa22",
+      "created": "2026-12-01T07:29:58.053205963+01:00",
+      "registryProofs": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:63c13fc3d4dbc8f724daf2899cf05971fabf624d",
+          "verifiedIndexDigest": "sha256:e2ad4320492a0215fddeadddf95c3c30db1b43629a355b35630b5f929be5fa22",
+          "restoreImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:e2ad4320492a0215fddeadddf95c3c30db1b43629a355b35630b5f929be5fa22"
+        }
+      ],
+      "removals": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:63c13fc3d4dbc8f724daf2899cf05971fabf624d",
+          "exitCode": 0
+        }
+      ],
+      "freeBytesAfter": 1949642752
+    },
+    {
+      "id": "sha256:fda15ed3726d0e4c4a1b96aff62c8c255ba123bdf4581f200b5ad697f7e20b49",
+      "created": "2026-12-01T07:53:42.203175948+01:00",
+      "registryProofs": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:56fecd78c6cf3bd0bacda5a068f6c4e4e445e8db",
+          "verifiedIndexDigest": "sha256:fda15ed3726d0e4c4a1b96aff62c8c255ba123bdf4581f200b5ad697f7e20b49",
+          "restoreImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:fda15ed3726d0e4c4a1b96aff62c8c255ba123bdf4581f200b5ad697f7e20b49"
+        }
+      ],
+      "removals": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:56fecd78c6cf3bd0bacda5a068f6c4e4e445e8db",
+          "exitCode": 0
+        }
+      ],
+      "freeBytesAfter": 2402803712
+    },
+    {
+      "id": "sha256:3b023aa6f52d35bbf615ee39835f1313fea7ec240d358501bbba6c3d100f8d8d",
+      "created": "2026-12-01T08:01:34.464718148+01:00",
+      "registryProofs": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:b8a3f95c707f2d30903264591cad012e052ff9ba",
+          "verifiedIndexDigest": "sha256:3b023aa6f52d35bbf615ee39835f1313fea7ec240d358501bbba6c3d100f8d8d",
+          "restoreImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:3b023aa6f52d35bbf615ee39835f1313fea7ec240d358501bbba6c3d100f8d8d"
+        }
+      ],
+      "removals": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:b8a3f95c707f2d30903264591cad012e052ff9ba",
+          "exitCode": 0
+        }
+      ],
+      "freeBytesAfter": 2635120640
+    },
+    {
+      "id": "sha256:b5be58d5d0b97762da59e15a6a62f12d786466090a5ef634505f4e3ae243404c",
+      "created": "2026-12-01T08:14:34.3505854+01:00",
+      "registryProofs": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:3df88f90eaa2747e22b36c2e5681828231b44368",
+          "verifiedIndexDigest": "sha256:b5be58d5d0b97762da59e15a6a62f12d786466090a5ef634505f4e3ae243404c",
+          "restoreImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:b5be58d5d0b97762da59e15a6a62f12d786466090a5ef634505f4e3ae243404c"
+        }
+      ],
+      "removals": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:3df88f90eaa2747e22b36c2e5681828231b44368",
+          "exitCode": 0
+        }
+      ],
+      "freeBytesAfter": 2839527424
+    },
+    {
+      "id": "sha256:7ef9ad7ba0ae304a7cd3eda0f945197447b55e710cc24b8b497cef0ecd8e7a6d",
+      "created": "2026-12-01T08:37:16.468272806+01:00",
+      "registryProofs": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:448efc4ecab1de8407599dc1a5297074ae7fac58",
+          "verifiedIndexDigest": "sha256:7ef9ad7ba0ae304a7cd3eda0f945197447b55e710cc24b8b497cef0ecd8e7a6d",
+          "restoreImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:7ef9ad7ba0ae304a7cd3eda0f945197447b55e710cc24b8b497cef0ecd8e7a6d"
+        }
+      ],
+      "removals": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:448efc4ecab1de8407599dc1a5297074ae7fac58",
+          "exitCode": 0
+        }
+      ],
+      "freeBytesAfter": 3044208640
+    },
+    {
+      "id": "sha256:b9db19cc361b16a27d92b0ad73022a4e4ec8ac28fc50311f0aed1cc883ace233",
+      "created": "2026-12-01T08:55:33.643036921+01:00",
+      "registryProofs": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:e2b20dada36fe79f2e0d9a4109d6dcf04a1fab75",
+          "verifiedIndexDigest": "sha256:b9db19cc361b16a27d92b0ad73022a4e4ec8ac28fc50311f0aed1cc883ace233",
+          "restoreImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:b9db19cc361b16a27d92b0ad73022a4e4ec8ac28fc50311f0aed1cc883ace233"
+        }
+      ],
+      "removals": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:e2b20dada36fe79f2e0d9a4109d6dcf04a1fab75",
+          "exitCode": 0
+        }
+      ],
+      "freeBytesAfter": 3250470912
+    },
+    {
+      "id": "sha256:564276694bcd8d29182e4baa62bfde1e135ab31723913d6a2ba5fcd6cba77456",
+      "created": "2026-12-01T09:03:31.516693071+01:00",
+      "registryProofs": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:0b5d2ee6ed803a06d07beb17f2a83dc64f0cb5ae",
+          "verifiedIndexDigest": "sha256:564276694bcd8d29182e4baa62bfde1e135ab31723913d6a2ba5fcd6cba77456",
+          "restoreImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:564276694bcd8d29182e4baa62bfde1e135ab31723913d6a2ba5fcd6cba77456"
+        }
+      ],
+      "removals": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:0b5d2ee6ed803a06d07beb17f2a83dc64f0cb5ae",
+          "exitCode": 0
+        }
+      ],
+      "freeBytesAfter": 3456778240
+    },
+    {
+      "id": "sha256:108dbdc544b303e118a8131e817bbeb4b945def6181506ac68533d770472ca22",
+      "created": "2026-12-01T09:33:39.61173705+01:00",
+      "registryProofs": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:eb1497449d9bccf23141a17c527511936c8e0cd6",
+          "verifiedIndexDigest": "sha256:108dbdc544b303e118a8131e817bbeb4b945def6181506ac68533d770472ca22",
+          "restoreImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:108dbdc544b303e118a8131e817bbeb4b945def6181506ac68533d770472ca22"
+        }
+      ],
+      "removals": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:eb1497449d9bccf23141a17c527511936c8e0cd6",
+          "exitCode": 0
+        }
+      ],
+      "freeBytesAfter": 3662467072
+    },
+    {
+      "id": "sha256:743b75a7572d17a84b7f1e802c58a0178105f32f91139957e85f8e1a4885b04d",
+      "created": "2026-12-01T09:50:42.836415436+01:00",
+      "registryProofs": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:0c631abea9a914eda3c14ba8246ff157421ef687",
+          "verifiedIndexDigest": "sha256:743b75a7572d17a84b7f1e802c58a0178105f32f91139957e85f8e1a4885b04d",
+          "restoreImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:743b75a7572d17a84b7f1e802c58a0178105f32f91139957e85f8e1a4885b04d"
+        }
+      ],
+      "removals": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:0c631abea9a914eda3c14ba8246ff157421ef687",
+          "exitCode": 0
+        }
+      ],
+      "freeBytesAfter": 3687542784
+    },
+    {
+      "id": "sha256:ee43bd856fa87a0491e1ebe0ab85d03036ac0234ce0ba847f153cd0a38ccbaaa",
+      "created": "2026-12-01T10:11:53.421678838+01:00",
+      "registryProofs": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:352840b459f86fabeb682f05940a958406ee65ae",
+          "verifiedIndexDigest": "sha256:ee43bd856fa87a0491e1ebe0ab85d03036ac0234ce0ba847f153cd0a38ccbaaa",
+          "restoreImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:ee43bd856fa87a0491e1ebe0ab85d03036ac0234ce0ba847f153cd0a38ccbaaa"
+        }
+      ],
+      "removals": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:352840b459f86fabeb682f05940a958406ee65ae",
+          "exitCode": 0
+        }
+      ],
+      "freeBytesAfter": 4075479040
+    },
+    {
+      "id": "sha256:74b045f5957d06940f27ca46eda46cba7ba62e5377d1bfa2dadbe41d19993ec5",
+      "created": "2026-12-01T11:00:09.577003075+01:00",
+      "registryProofs": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:379862a26f52e91ad8eab4b1c2e90ab4fd3d0752",
+          "verifiedIndexDigest": "sha256:74b045f5957d06940f27ca46eda46cba7ba62e5377d1bfa2dadbe41d19993ec5",
+          "restoreImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:74b045f5957d06940f27ca46eda46cba7ba62e5377d1bfa2dadbe41d19993ec5"
+        }
+      ],
+      "removals": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:379862a26f52e91ad8eab4b1c2e90ab4fd3d0752",
+          "exitCode": 0
+        }
+      ],
+      "freeBytesAfter": 4281151488
+    },
+    {
+      "id": "sha256:7e879b79b5402c633f2f106c7f35330e120837f461ac4873a05778014426d6bf",
+      "created": "2026-12-01T11:25:54.305495234+01:00",
+      "registryProofs": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:b94a09d9bbd6db1e64aad6d62da542c2b5af18f1",
+          "verifiedIndexDigest": "sha256:7e879b79b5402c633f2f106c7f35330e120837f461ac4873a05778014426d6bf",
+          "restoreImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:7e879b79b5402c633f2f106c7f35330e120837f461ac4873a05778014426d6bf"
+        }
+      ],
+      "removals": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:b94a09d9bbd6db1e64aad6d62da542c2b5af18f1",
+          "exitCode": 0
+        }
+      ],
+      "freeBytesAfter": 4487581696
+    },
+    {
+      "id": "sha256:83d53f06872413084929b0fb2807e9a03a1cb12eef3392f0131f7590109ceacc",
+      "created": "2026-12-01T11:49:40.379159536+01:00",
+      "registryProofs": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:f4a2acb405abecdf3dc1da927afbe8e2e5ab5254",
+          "verifiedIndexDigest": "sha256:83d53f06872413084929b0fb2807e9a03a1cb12eef3392f0131f7590109ceacc",
+          "restoreImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:83d53f06872413084929b0fb2807e9a03a1cb12eef3392f0131f7590109ceacc"
+        }
+      ],
+      "removals": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:f4a2acb405abecdf3dc1da927afbe8e2e5ab5254",
+          "exitCode": 0
+        }
+      ],
+      "freeBytesAfter": 4693827584
+    },
+    {
+      "id": "sha256:19ba08dcceff6aea039117183ea6c50dc7e4c94fca6116a724e923ca7e02d00a",
+      "created": "2026-12-01T12:11:13.295598836+01:00",
+      "registryProofs": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:30dfaf3a0bddf171c0d3c26696a2ff2635ff1eb9",
+          "verifiedIndexDigest": "sha256:19ba08dcceff6aea039117183ea6c50dc7e4c94fca6116a724e923ca7e02d00a",
+          "restoreImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:19ba08dcceff6aea039117183ea6c50dc7e4c94fca6116a724e923ca7e02d00a"
+        }
+      ],
+      "removals": [
+        {
+          "tag": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:30dfaf3a0bddf171c0d3c26696a2ff2635ff1eb9",
+          "exitCode": 0
+        }
+      ],
+      "freeBytesAfter": 4900237312
+    }
+  ],
+  "skipped": [],
+  "scope": "Unused PC image tags older than2026-12-12 with matching registry digests; current containers and latest8 PC artifacts protected",
+  "restore": "docker pull <one of the recorded exact immutable tags>",
+  "containersRemoved": 0,
+  "volumesRemoved": 0,
+  "articleOrMediaFilesDeleted": 0,
+  "databaseRollback": false
+}
