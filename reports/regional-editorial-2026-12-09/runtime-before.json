@@ -1,24 +1,24 @@
 {
-  "checkedAt": "2026-12-11T10:18:39.187Z",
+  "checkedAt": "2026-12-12T11:05:27.293Z",
   "images": {
-    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:56034e057a5546f8f3beda0007b012fb135f60bb",
-    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:167f2bab6db53e8594ce7b77e84264b3b71ff1dc",
-    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:ba0d1d46c0fe9285f2d5ca5bd664d9287e8bc431"
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:47872fe7485368be3797ffabccfcf34149162f50"
   },
   "containers": {
     "pc": {
-      "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:ba0d1d46c0fe9285f2d5ca5bd664d9287e8bc431",
-      "id": "sha256:26136f4c774728818d53d390328667fdda4b788477158e72dc2dde2e7e7425f7",
+      "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:47872fe7485368be3797ffabccfcf34149162f50",
+      "id": "sha256:658cef3aabb7f95cb238bf9b8bcac74913835546db86869eff6470d9dd975051",
       "status": "running"
     },
     "admin": {
-      "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:167f2bab6db53e8594ce7b77e84264b3b71ff1dc",
-      "id": "sha256:af363fe6f90e49e17297ee02badff0049a39735fb7fc812aaeefed6a40c2cbb9",
+      "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "id": "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
       "status": "running"
     },
     "api": {
-      "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:56034e057a5546f8f3beda0007b012fb135f60bb",
-      "id": "sha256:25b5ad87ad7278d61d0942e5c3e0ddc3671d79d6ad22f7aa4824ddd2b3fcbd3f",
+      "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "id": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
       "status": "running"
     }
   }
