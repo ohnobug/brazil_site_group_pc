@@ -1,0 +1,533 @@
+{
+  "completedAt": "2026-12-12T12:04:10.880Z",
+  "batch": "13",
+  "newUniqueArticles": 12,
+  "cumulativePublished": 80,
+  "remaining": 1518,
+  "baseline": {
+    "tag": "checkpoint/editorial-batch13-20261212",
+    "commit": "3cf6fb58007d6c23aaf600e0849ac967b1468450"
+  },
+  "articles": [
+    {
+      "id": "region_art_alonslots_ec0c20057cc1eb",
+      "domain": "alonslots.com",
+      "path": "/guides/questions-and-answers",
+      "kind": "guide",
+      "words": 904,
+      "minimumSourceWords": 307,
+      "afterBodySha256": "ff6581537bf6b3911c1801cf6e331f6d1bd0e265d0d1c22593e8900549627b86"
+    },
+    {
+      "id": "region_art_davaoslots_a906b81eea6321",
+      "domain": "davaoslots.com",
+      "path": "/offers/understanding-offer-conditions",
+      "kind": "bonus",
+      "words": 764,
+      "minimumSourceWords": 352,
+      "afterBodySha256": "3c0f71c63686515c0cb1da101c5c64e8fcee3a1a7164e85e80cb439804cdad71"
+    },
+    {
+      "id": "region_art_bituinslots_5ea496afdccf97",
+      "domain": "bituinslots.com",
+      "path": "/accounts/account-registration-checklist",
+      "kind": "account",
+      "words": 838,
+      "minimumSourceWords": 217,
+      "afterBodySha256": "7df6cd57b1a960c650498d9809b30b772a2a690d6936f013f3b5ff83b1e6e177"
+    },
+    {
+      "id": "region_art_dalisaybet_9b296c7ddf9ce3",
+      "domain": "dalisaybet.com",
+      "path": "/payments/payment-checks-and-transaction-records",
+      "kind": "payment",
+      "words": 956,
+      "minimumSourceWords": 285,
+      "afterBodySha256": "cfa3708944c9f0a64148eb0f1225a3b070f29744fc22688f78126e791a6730db"
+    },
+    {
+      "id": "region_art_harayabet_348afb898dadb4",
+      "domain": "harayabet.com",
+      "path": "/mobile/checking-mobile-download-safety",
+      "kind": "mobile",
+      "words": 885,
+      "minimumSourceWords": 302,
+      "afterBodySha256": "a812360d84096a83f2b4affeb2fe157568cd2586a2e8aa1875a443d1481b8c4a"
+    },
+    {
+      "id": "region_art_amihanbet_fa0068e38cf957",
+      "domain": "amihanbet.com",
+      "path": "/guides/betting-terms-and-personal-limits",
+      "kind": "guide",
+      "words": 916,
+      "minimumSourceWords": 356,
+      "afterBodySha256": "ca1653b613db4eca781862c34666d001696b333725dfa205ee0773a165e8913c"
+    },
+    {
+      "id": "region_art_cebuslots_98d957036cca36",
+      "domain": "cebuslots.com",
+      "path": "/accounts/contact-and-help-information",
+      "kind": "account",
+      "words": 811,
+      "minimumSourceWords": 88,
+      "afterBodySha256": "7b54e1ba7808c02a48131e2444450d597faee2f53ff06774b71db768377f25f5"
+    },
+    {
+      "id": "region_art_hirayaslots_ec0c20057cc1eb",
+      "domain": "hirayaslots.com",
+      "path": "/guides/questions-and-answers",
+      "kind": "guide",
+      "words": 853,
+      "minimumSourceWords": 335,
+      "afterBodySha256": "63142951cef38fff51aa1ac9f44debe7251df8254d790dbe767efa00b142a3d0"
+    },
+    {
+      "id": "region_art_hiwagabet_a906b81eea6321",
+      "domain": "hiwagabet.com",
+      "path": "/offers/understanding-offer-conditions",
+      "kind": "bonus",
+      "words": 949,
+      "minimumSourceWords": 63,
+      "afterBodySha256": "bc1697b799f230ee292495ff7bca4e84fe68b7f3a07b724a9b0286e3356023b0"
+    },
+    {
+      "id": "region_art_liwaywaybet_9b296c7ddf9ce3",
+      "domain": "liwaywaybet.com",
+      "path": "/payments/payment-checks-and-transaction-records",
+      "kind": "payment",
+      "words": 993,
+      "minimumSourceWords": 368,
+      "afterBodySha256": "f182d36cf55f36427d6ebd4e33716e73932a4a1996c2e5f11fb3463f06d44bee"
+    },
+    {
+      "id": "region_art_hiyasslots_348afb898dadb4",
+      "domain": "hiyasslots.com",
+      "path": "/mobile/checking-mobile-download-safety",
+      "kind": "mobile",
+      "words": 830,
+      "minimumSourceWords": 299,
+      "afterBodySha256": "3b0ad96d7787eba12d155c1c068e103a8d21fe1d31698cbeb8d702596e4156df"
+    },
+    {
+      "id": "region_art_kislapslots_dc1574656051ba",
+      "domain": "kislapslots.com",
+      "path": "/guides/preparing-useful-feedback",
+      "kind": "guide",
+      "words": 954,
+      "minimumSourceWords": 241,
+      "afterBodySha256": "72ff0c23f775b90995a8a0312d8d0dc9b4f02e295e973fd467372f4c71099724"
+    }
+  ],
+  "publicationMode": "Native data-only; no runtime deployment, image changes or schema changes",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-12T11:53:56.335Z",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:47872fe7485368be3797ffabccfcf34149162f50"
+    },
+    "containers": {
+      "pc": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:47872fe7485368be3797ffabccfcf34149162f50",
+        "id": "sha256:658cef3aabb7f95cb238bf9b8bcac74913835546db86869eff6470d9dd975051",
+        "status": "running"
+      },
+      "admin": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+        "id": "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
+        "status": "running"
+      },
+      "api": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+        "id": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
+        "status": "running"
+      }
+    }
+  },
+  "runtimeAfter": {
+    "checkedAt": "2026-12-12T12:04:10.429320+00:00",
+    "images": {
+      "pc": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:47872fe7485368be3797ffabccfcf34149162f50",
+      "api": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "admin": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb"
+    },
+    "disk": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/vda2       469G  452G  7.3G  99% /\n"
+  },
+  "runtimeValidation": {
+    "sites": 60,
+    "pages": 1598,
+    "existingSitesChecked": 55,
+    "uniqueAnalyticsIds": 60
+  },
+  "liveValidation": {
+    "checkedAt": "2026-12-12T12:02:07.911Z",
+    "passed": true,
+    "scenes": 24,
+    "results": [
+      {
+        "domain": "alonslots.com",
+        "path": "/guides/questions-and-answers",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Questions and Answers: Accounts, Payments and Game Editions",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "alonslots.com",
+        "path": "/guides/questions-and-answers",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Questions and Answers: Accounts, Payments and Game Editions",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "davaoslots.com",
+        "path": "/offers/understanding-offer-conditions",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Reading Bonus Conditions: Five Checks Before Accepting an Offer",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "davaoslots.com",
+        "path": "/offers/understanding-offer-conditions",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Reading Bonus Conditions: Five Checks Before Accepting an Offer",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bituinslots.com",
+        "path": "/accounts/account-registration-checklist",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Account Registration Checklist for Bituin Slots — A Step-by-Step Guide from the Source Material",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bituinslots.com",
+        "path": "/accounts/account-registration-checklist",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Account Registration Checklist for Bituin Slots — A Step-by-Step Guide from the Source Material",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dalisaybet.com",
+        "path": "/payments/payment-checks-and-transaction-records",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Payment Checks and Transaction Records: Separating Each Stage of the Money Clock",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dalisaybet.com",
+        "path": "/payments/payment-checks-and-transaction-records",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Payment Checks and Transaction Records: Separating Each Stage of the Money Clock",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "harayabet.com",
+        "path": "/mobile/checking-mobile-download-safety",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Checking Mobile Download Safety: Key Questions Before You Access a Gaming Platform on Your Phone",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "harayabet.com",
+        "path": "/mobile/checking-mobile-download-safety",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Checking Mobile Download Safety: Key Questions Before You Access a Gaming Platform on Your Phone",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "amihanbet.com",
+        "path": "/guides/betting-terms-and-personal-limits",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Betting Terms and Personal Limits: Questions a Careful Reader Can Verify",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "amihanbet.com",
+        "path": "/guides/betting-terms-and-personal-limits",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Betting Terms and Personal Limits: Questions a Careful Reader Can Verify",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "cebuslots.com",
+        "path": "/accounts/contact-and-help-information",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Contact and Help Information: Sending a Useful Editorial Message",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "cebuslots.com",
+        "path": "/accounts/contact-and-help-information",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Contact and Help Information: Sending a Useful Editorial Message",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hirayaslots.com",
+        "path": "/guides/questions-and-answers",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Questions and Answers: How to Tell the Right Platform from Look-Alikes",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hirayaslots.com",
+        "path": "/guides/questions-and-answers",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Questions and Answers: How to Tell the Right Platform from Look-Alikes",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hiwagabet.com",
+        "path": "/offers/understanding-offer-conditions",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Understanding Offer Conditions: What a Short Listing Leaves Open",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hiwagabet.com",
+        "path": "/offers/understanding-offer-conditions",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Understanding Offer Conditions: What a Short Listing Leaves Open",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "liwaywaybet.com",
+        "path": "/payments/payment-checks-and-transaction-records",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Payment Checks and Transaction Records: Reading the Source Guide Correctly",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "liwaywaybet.com",
+        "path": "/payments/payment-checks-and-transaction-records",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Payment Checks and Transaction Records: Reading the Source Guide Correctly",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hiyasslots.com",
+        "path": "/mobile/checking-mobile-download-safety",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Mobile Access Safety: Check the Address, Prompt and Home-Screen Entry",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hiyasslots.com",
+        "path": "/mobile/checking-mobile-download-safety",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Mobile Access Safety: Check the Address, Prompt and Home-Screen Entry",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "kislapslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Reading Source Artwork Before You Send Feedback: What Screenshots Prove and What They Leave Out",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "kislapslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Reading Source Artwork Before You Send Feedback: What Screenshots Prove and What They Leave Out",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "previewChecksPassed": 24,
+  "mediaChanged": 0,
+  "nativeVerification": [
+    {
+      "event": "verified",
+      "articles": 12,
+      "totals": {
+        "sites": 115,
+        "articles": 17051,
+        "published": 17051,
+        "analytics_sites": 115
+      },
+      "sourceImagesUnchanged": true,
+      "urlsPreserved": true
+    }
+  ],
+  "modelContinuation": {
+    "updatedAt": "2026-12-12T12:04:10.515Z",
+    "scope": 1598,
+    "model": "Qwen4-35B-A3B",
+    "modelEndpoint": "http://192.168.204.206:30000",
+    "reviewPassPhase": "targeted-description-patches-p8",
+    "reviewFollowupState": "completed",
+    "reviewFollowupTargets": 133,
+    "reviewWorkerRunning": false,
+    "reviewConcurrency": 0,
+    "reviewLastLogAt": "2026-12-12T12:03:02.728Z",
+    "resumeMachineReviewed": 11,
+    "resumeHeld": 14,
+    "resumeErrors": 4,
+    "reviewMode": "description",
+    "reviewCoverageFollowupState": "completed",
+    "reviewCoverageFollowupTargets": 102,
+    "rawDrafts": 1598,
+    "longFormRawDrafts": 1594,
+    "longFormStructurallyChecked": 870,
+    "longFormMachineReviewed": 1574,
+    "pendingAdditionalNumericChecks": 0,
+    "imageGroupsAudited": 1261,
+    "imageGroupsTotal": 1261,
+    "localSvgJpgPairs": 388,
+    "publishedExpandedBatchArticles": 76,
+    "publishedGameLongFormArticles": 44,
+    "totalPublished": 80
+  },
+  "recovery": {
+    "reportingCommitRevert": "git revert --no-edit release/editorial-text-batch13-20261212",
+    "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-13/managed-before.json",
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:47872fe7485368be3797ffabccfcf34149162f50",
+    "databaseRollbackAuthorized": false,
+    "scope": "Revert only this reporting commit if needed. Preserve articles, messages, database, original/derived images, captured source and review history. No data rollback is authorized."
+  }
+}
