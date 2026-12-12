@@ -1,0 +1,32 @@
+{
+  "tag": "checkpoint/editorial-batch38-20261213",
+  "commit": "fcf0af7fcc6071030446d7e9509ac8ca464d896c",
+  "pushed": true,
+  "productionAtBaseline": {
+    "checkedAt": "2026-12-12T20:57:31.156Z",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:bba6bf34f0f45ac93cd89c088627c4f5028db7d0"
+    },
+    "containers": {
+      "pc": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:bba6bf34f0f45ac93cd89c088627c4f5028db7d0",
+        "id": "sha256:e8590ce0d7aaf3ae477f3451a22e98a1b27ddc24bae68ec266c1441ec813a641",
+        "status": "running"
+      },
+      "admin": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+        "id": "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
+        "status": "running"
+      },
+      "api": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+        "id": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
+        "status": "running"
+      }
+    }
+  },
+  "registryPcDigest": "sha256:e8590ce0d7aaf3ae477f3451a22e98a1b27ddc24bae68ec266c1441ec813a641",
+  "scope": "Twelve frozen held text drafts only; no text edits approved yet. Preserve all articles, media, messages, original captures and other sites. No data rollback."
+}
