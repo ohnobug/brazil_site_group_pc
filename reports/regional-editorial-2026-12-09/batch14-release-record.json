@@ -1,0 +1,394 @@
+{
+  "completedAt": "2026-12-12T13:31:52.763Z",
+  "batch": "14",
+  "newUniqueArticles": 8,
+  "cumulativePublished": 88,
+  "remaining": 1510,
+  "baseline": {
+    "tag": "checkpoint/editorial-batch14-20261212",
+    "commit": "505b848f6663dea7c9dab5e7de7de99174463f0a"
+  },
+  "contentCommit": "57a246f55c1e083034d7a2532d4e56e297fda1ae",
+  "articles": [
+    {
+      "id": "region_art_davaoslots_dc1574656051ba",
+      "domain": "davaoslots.com",
+      "path": "/guides/preparing-useful-feedback",
+      "kind": "guide",
+      "words": 928,
+      "minimumSourceWords": 267,
+      "afterBodySha256": "b442650b0aa85b0402556f5b14abbb5f8e9cd8ba1723d37d7eba7c6daae9ea3e"
+    },
+    {
+      "id": "region_art_alonslots_a906b81eea6321",
+      "domain": "alonslots.com",
+      "path": "/offers/understanding-offer-conditions",
+      "kind": "bonus",
+      "words": 775,
+      "minimumSourceWords": 340,
+      "afterBodySha256": "7d30373cc533c291b249994467e5cba670eac8087614255d704309e2c6324fcb"
+    },
+    {
+      "id": "region_art_bituinslots_98d957036cca36",
+      "domain": "bituinslots.com",
+      "path": "/accounts/contact-and-help-information",
+      "kind": "account",
+      "words": 827,
+      "minimumSourceWords": 212,
+      "afterBodySha256": "7f2c908450913a32db1b7db3d894058ed2e271318281478b2a8561533a8ece01"
+    },
+    {
+      "id": "region_art_talaslots_348afb898dadb4",
+      "domain": "talaslots.com",
+      "path": "/mobile/checking-mobile-download-safety",
+      "kind": "mobile",
+      "words": 797,
+      "minimumSourceWords": 265,
+      "afterBodySha256": "525d2e9ee84437d7d0ec6bc3481f2e047142120bb774334c69edc22fa6d6832d"
+    },
+    {
+      "id": "region_art_harayabet_9b296c7ddf9ce3",
+      "domain": "harayabet.com",
+      "path": "/payments/payment-checks-and-transaction-records",
+      "kind": "payment",
+      "words": 795,
+      "minimumSourceWords": 357,
+      "afterBodySha256": "b81377fd19b8028a9233891cc91076f103535c0c89c196046315cafbf12db240"
+    },
+    {
+      "id": "region_art_hiyasslots_23f4b789500390",
+      "domain": "hiyasslots.com",
+      "path": "/guides/finding-provider-support",
+      "kind": "guide",
+      "words": 951,
+      "minimumSourceWords": 233,
+      "afterBodySha256": "6b6f8432e4aedb9e5cd400c0804a7b0e3e129ada05dcc9dc168b005c046719de"
+    },
+    {
+      "id": "region_art_hirayaslots_5ea496afdccf97",
+      "domain": "hirayaslots.com",
+      "path": "/accounts/account-registration-checklist",
+      "kind": "account",
+      "words": 822,
+      "minimumSourceWords": 558,
+      "afterBodySha256": "fb0871b3abb253c2eb9a06f7637645e285490fb36bec88c6976a33a383e450f0"
+    },
+    {
+      "id": "region_art_kislapslots_a906b81eea6321",
+      "domain": "kislapslots.com",
+      "path": "/offers/understanding-offer-conditions",
+      "kind": "bonus",
+      "words": 870,
+      "minimumSourceWords": 377,
+      "afterBodySha256": "c0d0f0b3f8994ba4d8582157d3b1fe3d20de7a70241dc63dc7a4a146b62ff54d"
+    }
+  ],
+  "publicationMode": "Native data-only; no runtime deployment, image changes or schema changes",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-12T13:23:44.992Z",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:47872fe7485368be3797ffabccfcf34149162f50"
+    },
+    "containers": {
+      "pc": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:47872fe7485368be3797ffabccfcf34149162f50",
+        "id": "sha256:658cef3aabb7f95cb238bf9b8bcac74913835546db86869eff6470d9dd975051",
+        "status": "running"
+      },
+      "admin": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+        "id": "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
+        "status": "running"
+      },
+      "api": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+        "id": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
+        "status": "running"
+      }
+    }
+  },
+  "runtimeAfter": {
+    "checkedAt": "2026-12-12T13:31:52.954883+00:00",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:47872fe7485368be3797ffabccfcf34149162f50"
+    },
+    "disk": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/vda2       469G  457G  1.9G 100% /\n"
+  },
+  "runtimeValidation": {
+    "sites": 60,
+    "pages": 1598,
+    "existingSitesChecked": 55,
+    "uniqueAnalyticsIds": 60
+  },
+  "liveValidation": {
+    "checkedAt": "2026-12-12T13:29:50.986Z",
+    "passed": true,
+    "scenes": 16,
+    "results": [
+      {
+        "domain": "davaoslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "How to Compare Base-Game and Feature Descriptions When Writing Game Feedback",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "davaoslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 390,
+        "language": "en-PH",
+        "title": "How to Compare Base-Game and Feature Descriptions When Writing Game Feedback",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "alonslots.com",
+        "path": "/offers/understanding-offer-conditions",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Reading Bonus Conditions Before You Commit: What the Interface Tells You",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "alonslots.com",
+        "path": "/offers/understanding-offer-conditions",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Reading Bonus Conditions Before You Commit: What the Interface Tells You",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bituinslots.com",
+        "path": "/accounts/contact-and-help-information",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Contact and Help Information for Bituin Slots Readers — A Step-by-Step Checklist Before You Reach Out",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bituinslots.com",
+        "path": "/accounts/contact-and-help-information",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Contact and Help Information for Bituin Slots Readers — A Step-by-Step Checklist Before You Reach Out",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "talaslots.com",
+        "path": "/mobile/checking-mobile-download-safety",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Mobile Access Safety: Checking the Destination and the Browser Prompt",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "talaslots.com",
+        "path": "/mobile/checking-mobile-download-safety",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Mobile Access Safety: Checking the Destination and the Browser Prompt",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "harayabet.com",
+        "path": "/payments/payment-checks-and-transaction-records",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Payment Records: Reading an Archived Cashier Walkthrough",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "harayabet.com",
+        "path": "/payments/payment-checks-and-transaction-records",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Payment Records: Reading an Archived Cashier Walkthrough",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hiyasslots.com",
+        "path": "/guides/finding-provider-support",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Comparing Base-Game and Feature Descriptions Before You Contact Provider Support",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hiyasslots.com",
+        "path": "/guides/finding-provider-support",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Comparing Base-Game and Feature Descriptions Before You Contact Provider Support",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hirayaslots.com",
+        "path": "/accounts/account-registration-checklist",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Account Registration Checklist: What to Prepare Before Signing Up on an Online Gaming Platform",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hirayaslots.com",
+        "path": "/accounts/account-registration-checklist",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Account Registration Checklist: What to Prepare Before Signing Up on an Online Gaming Platform",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "kislapslots.com",
+        "path": "/offers/understanding-offer-conditions",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Offer Eligibility: Check the Game Title, Version and Calculation Base",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "kislapslots.com",
+        "path": "/offers/understanding-offer-conditions",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Offer Eligibility: Check the Game Title, Version and Calculation Base",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "previewChecksPassed": 16,
+  "mediaChanged": 0,
+  "nativeVerification": [
+    {
+      "event": "verified",
+      "articles": 8,
+      "totals": {
+        "sites": 115,
+        "articles": 17101,
+        "published": 17101,
+        "analytics_sites": 115
+      },
+      "sourceImagesUnchanged": true,
+      "urlsPreserved": true
+    }
+  ],
+  "modelContinuation": {
+    "updatedAt": "2026-12-12T13:28:58.165Z",
+    "scope": 1598,
+    "model": "Qwen4-35B-A3B",
+    "modelEndpoint": "http://192.168.204.206:30000",
+    "reviewPassPhase": "targeted-description-patches-p8-pass3",
+    "reviewFollowupState": "completed",
+    "reviewFollowupTargets": 133,
+    "reviewWorkerRunning": false,
+    "reviewConcurrency": 0,
+    "reviewLastLogAt": "2026-12-12T13:27:36.806Z",
+    "resumeMachineReviewed": 2,
+    "resumeHeld": 10,
+    "resumeErrors": 1,
+    "reviewMode": "description",
+    "reviewCoverageFollowupState": "completed",
+    "reviewCoverageFollowupTargets": 102,
+    "rawDrafts": 1598,
+    "longFormRawDrafts": 1594,
+    "longFormStructurallyChecked": 870,
+    "longFormMachineReviewed": 1581,
+    "pendingAdditionalNumericChecks": 0,
+    "imageGroupsAudited": 1261,
+    "imageGroupsTotal": 1261,
+    "localSvgJpgPairs": 388,
+    "publishedExpandedBatchArticles": 84,
+    "publishedGameLongFormArticles": 44,
+    "totalPublished": 88
+  },
+  "recovery": {
+    "reportingCommitRevert": "git revert --no-edit release/editorial-text-batch14-20261212",
+    "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-14/managed-before.json",
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:47872fe7485368be3797ffabccfcf34149162f50",
+    "databaseRollbackAuthorized": false,
+    "scope": "The release tag reverts only its reporting/controller commit. Preserve articles, images, messages, database, captures and review history. No data rollback is authorized."
+  }
+}
