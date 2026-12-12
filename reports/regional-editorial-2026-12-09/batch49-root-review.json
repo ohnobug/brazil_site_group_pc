@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-12-12T23:25:38.990Z",
+  "reviewedBy": "Codex",
+  "fullSourceAndDraftRead": 24,
+  "sourceAnchors": 81,
+  "sourceWords": 5202,
+  "revisedWords": 15252,
+  "sourceMediaAbsent": 24,
+  "allMetadataRead": true,
+  "sourceSpecificCorrectionModule": "scripts/editorial-batch49-corrections.cjs",
+  "language": "en-PH",
+  "publicationPending": true,
+  "previewPassed": 48,
+  "actualBeforePassed": 48,
+  "actualSectionAnchorsPassed": 81,
+  "visualInspection": {
+    "reviewer": "Codex",
+    "screens": [
+      "preview/harayabet.com-privacy-and-visit-statistics-1440.png",
+      "preview/hiwagabet.com-questions-and-answers-390.png"
+    ],
+    "findings": "Source-specific purpose table and sections readable; phone headings/body fit without overflow. Existing layouts preserved."
+  }
+}
