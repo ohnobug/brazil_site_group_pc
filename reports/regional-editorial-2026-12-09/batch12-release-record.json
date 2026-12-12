@@ -1,0 +1,375 @@
+{
+  "completedAt": "2026-12-12T11:16:22.755Z",
+  "batch": "12",
+  "newUniqueArticles": 8,
+  "cumulativePublished": 68,
+  "baseline": {
+    "tag": "checkpoint/editorial-batch12-20261212",
+    "commit": "d292b3a36ec5dba0471e2fc8964f3f8067fb0cc3"
+  },
+  "articles": [
+    {
+      "id": "region_art_alonslots_dc1574656051ba",
+      "domain": "alonslots.com",
+      "path": "/guides/preparing-useful-feedback",
+      "words": 824,
+      "minimumSourceWords": 244,
+      "afterBodySha256": "f0e8be95768fb0a93e916528ef233b0c9288f464742812ed9cbd1794cfa154a6"
+    },
+    {
+      "id": "region_art_amihanbet_846b3460b625ad",
+      "domain": "amihanbet.com",
+      "path": "/accounts/account-access-and-security",
+      "words": 1187,
+      "minimumSourceWords": 313,
+      "afterBodySha256": "667024ae9d666963380a321d80d26f057614802b0b2a3ec2309de815aeaefdd4"
+    },
+    {
+      "id": "region_art_bituinslots_348afb898dadb4",
+      "domain": "bituinslots.com",
+      "path": "/mobile/checking-mobile-download-safety",
+      "words": 737,
+      "minimumSourceWords": 258,
+      "afterBodySha256": "c1af36407fb206df8f725175ea82b4a4cf45509e6a3d2e03673f7eebfd754bfc"
+    },
+    {
+      "id": "region_art_perlasslots_a906b81eea6321",
+      "domain": "perlasslots.com",
+      "path": "/offers/understanding-offer-conditions",
+      "words": 936,
+      "minimumSourceWords": 305,
+      "afterBodySha256": "4b14c20cbb44f9fe0930e3e38de24ae96ea19f7732df4372c889a8000ce76e1e"
+    },
+    {
+      "id": "region_art_talaslots_9b296c7ddf9ce3",
+      "domain": "talaslots.com",
+      "path": "/payments/payment-checks-and-transaction-records",
+      "words": 1028,
+      "minimumSourceWords": 258,
+      "afterBodySha256": "3f3bde9dd87b45bbcec6e15594e6369bf2facd0eca5de38b5dfadcec3c3aa0cc"
+    },
+    {
+      "id": "region_art_ligayaslots_fa0068e38cf957",
+      "domain": "ligayaslots.com",
+      "path": "/guides/betting-terms-and-personal-limits",
+      "words": 905,
+      "minimumSourceWords": 105,
+      "afterBodySha256": "83d330561b353b2665e4b0531c730d3243ac9066835791f197da7f21c6c3293d"
+    },
+    {
+      "id": "region_art_kislapslots_ec0c20057cc1eb",
+      "domain": "kislapslots.com",
+      "path": "/guides/questions-and-answers",
+      "words": 887,
+      "minimumSourceWords": 322,
+      "afterBodySha256": "1fa89cf63e7f4f6b4b611e098f12fcb57369f5176b714ddf1fe24cfd333ad0d8"
+    },
+    {
+      "id": "region_art_himigbet_5ea496afdccf97",
+      "domain": "himigbet.com",
+      "path": "/accounts/account-registration-checklist",
+      "words": 1212,
+      "minimumSourceWords": 272,
+      "afterBodySha256": "76a904a0828d37af4a5f21afb7e25d9803a0893239c8568ae38450f092ce07fa"
+    }
+  ],
+  "publicationMode": "Native data-only; no image build or runtime deployment",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-12T11:05:27.293Z",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:47872fe7485368be3797ffabccfcf34149162f50"
+    },
+    "containers": {
+      "pc": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:47872fe7485368be3797ffabccfcf34149162f50",
+        "id": "sha256:658cef3aabb7f95cb238bf9b8bcac74913835546db86869eff6470d9dd975051",
+        "status": "running"
+      },
+      "admin": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+        "id": "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
+        "status": "running"
+      },
+      "api": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+        "id": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
+        "status": "running"
+      }
+    }
+  },
+  "runtimeValidation": {
+    "sites": 60,
+    "pages": 1598,
+    "existingSitesChecked": 55,
+    "uniqueAnalyticsIds": 60
+  },
+  "liveValidation": {
+    "checkedAt": "2026-12-12T11:15:22.646Z",
+    "passed": true,
+    "scenes": 16,
+    "results": [
+      {
+        "domain": "alonslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "How to Separate Symbol Issues from Feature Issues When Writing Game Feedback",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "alonslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 390,
+        "language": "en-PH",
+        "title": "How to Separate Symbol Issues from Feature Issues When Writing Game Feedback",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "amihanbet.com",
+        "path": "/accounts/account-access-and-security",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "HTTPS, Two-Step Codes, and Shared Phones: Reading Account Security Guidance Correctly",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "amihanbet.com",
+        "path": "/accounts/account-access-and-security",
+        "width": 390,
+        "language": "en-PH",
+        "title": "HTTPS, Two-Step Codes, and Shared Phones: Reading Account Security Guidance Correctly",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bituinslots.com",
+        "path": "/mobile/checking-mobile-download-safety",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Mobile Download Safety: Browser Pages, Home-Screen Shortcuts and Web Apps",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bituinslots.com",
+        "path": "/mobile/checking-mobile-download-safety",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Mobile Download Safety: Browser Pages, Home-Screen Shortcuts and Web Apps",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/offers/understanding-offer-conditions",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Decoding Bonus Conditions: A Practical Guide to Rollover, Eligible Games, and Validity Periods",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/offers/understanding-offer-conditions",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Decoding Bonus Conditions: A Practical Guide to Rollover, Eligible Games, and Validity Periods",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "talaslots.com",
+        "path": "/payments/payment-checks-and-transaction-records",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Payment Checks and Transaction Records: A Practical Checklist for Tala Slots Readers",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "talaslots.com",
+        "path": "/payments/payment-checks-and-transaction-records",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Payment Checks and Transaction Records: A Practical Checklist for Tala Slots Readers",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "ligayaslots.com",
+        "path": "/guides/betting-terms-and-personal-limits",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Betting Terms and Personal Limits: Reading Odds, RTP and Catalog Figures",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "ligayaslots.com",
+        "path": "/guides/betting-terms-and-personal-limits",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Betting Terms and Personal Limits: Reading Odds, RTP and Catalog Figures",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "kislapslots.com",
+        "path": "/guides/questions-and-answers",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Questions and Answers About Online Casino Platforms — Separating Account Queries from Game Symbol Functions",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "kislapslots.com",
+        "path": "/guides/questions-and-answers",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Questions and Answers About Online Casino Platforms — Separating Account Queries from Game Symbol Functions",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "himigbet.com",
+        "path": "/accounts/account-registration-checklist",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Account Registration Checklist: Contact Details, Identity Requests and Privacy",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "himigbet.com",
+        "path": "/accounts/account-registration-checklist",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Account Registration Checklist: Contact Details, Identity Requests and Privacy",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "mediaChanged": 0,
+  "previewChecks": 16,
+  "nativeVerification": [
+    {
+      "event": "verified",
+      "articles": 8,
+      "totals": {
+        "sites": 115,
+        "articles": 17033,
+        "published": 17033,
+        "analytics_sites": 115
+      },
+      "sourceImagesUnchanged": true,
+      "urlsPreserved": true
+    }
+  ],
+  "storageRepair": {
+    "checkedAt": "2026-12-12T11:10:12.114888+00:00",
+    "device": "/dev/vda2",
+    "filesystem": "ext4",
+    "before": {
+      "Block count": "130940667",
+      "Reserved block count": "5253672",
+      "Free blocks": "4669108",
+      "Block size": "4096"
+    },
+    "scope": "Expose existing free blocks by reducing reserved-block allocation to 2 percent. No file deletion, transaction cancellation or database rollback.",
+    "restoreReservationCommand": "tune2fs -r 5253672 /dev/vda2",
+    "restoreCondition": "Only restore after ensuring ordinary writable space remains sufficient; automatic reversal would recreate the full-disk condition.",
+    "after": {
+      "Block count": "130940667",
+      "Reserved block count": "2618813",
+      "Free blocks": "4669108",
+      "Block size": "4096"
+    },
+    "dfAfter": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/vda2       469G  451G  7.9G  99% /\n"
+  },
+  "storageDiagnosis": {
+    "observedAt": "2026-12-12T11:12:17.751Z",
+    "freeWritableBytesBefore": 0,
+    "commitWaitObservedSeconds": 26416,
+    "mysqlError": "Disk is full writing './binlog.000118' (OS errno 28 - No space left on device)",
+    "remediation": "Reduced ext4 reserved allocation to 2%, retaining approximately 10 GB reserved. No file removal, transaction cancellation, process restart or database rollback.",
+    "result": "Writable capacity about 7.9 GB and the waiting transaction resumed; native article preflight, backup and preparation succeeded."
+  },
+  "recovery": {
+    "reportingCommitRevert": "git revert --no-edit release/editorial-text-batch12-20261212",
+    "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-12/managed-before.json",
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:47872fe7485368be3797ffabccfcf34149162f50",
+    "databaseRollbackAuthorized": false,
+    "scope": "Revert only this reporting commit if necessary. Preserve all articles, messages, databases, images and captures. The filesystem reservation adjustment is separate and must not be automatically reversed while capacity remains constrained."
+  }
+}
