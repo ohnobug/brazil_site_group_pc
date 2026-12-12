@@ -1,0 +1,15 @@
+module.exports={
+ silakbobet_23f4b789500390:{topo:'Why Preparation Matters Before Contacting Support',separar:'What to Set Aside Before You Reach Out',onde:'Where to Find Official Contact Channels','nao-envie':'What You Should Never Send'},
+ silakbobet_846b3460b625ad:{topo:'Reading the Archived Login Checklist',antes:'Before Entering Your Password',falhou:'If the Login Failed',depois:'After Logging In: Review Your Account Settings'},
+ silakbobet_a906b81eea6321:{topo:'What the Archived Bonus Page Covers',leitura:'Reading the Terms and Conditions',calculo:'Performing the Calculation',decisao:'Making a Decision'},
+ silakbobet_dc1574656051ba:{topo:'What the Archived Feedback Page Covers',sugestao:'How to Prepare a Clear Suggestion'},
+ silakbobet_ddc81b1225922f:{topo:'What This Guide Covers','o-que-e':'What This Guide Covers','como-e-feito':'How the Pages Are Written',publico:'Who the Content Is For'},
+ silakbobet_ec0c20057cc1eb:{topo:'Overview of the Captured FAQ Page',atalhos:'Source Topic Shortcuts',conta:'Account Questions',pix:'Payment Method Questions',jogo:'Game-Related Questions','sem-resposta':'If the Answer Is Not Listed'},
+ visayasslots_23f4b789500390:{topo:'Reading the Archived Support Page',onde:'Where to Request Assistance',dizer:'What to Include in Your Request',nao:'What You Should Never Share',fim:'What If the Issue Is Not Resolved?',faq:'Frequently Asked Questions'},
+ visayasslots_846b3460b625ad:{topo:'Choosing the Right Login Address',end:'Choosing the Right Login Address',senha:'Password Selection and the Risk of Reuse',cod:'SMS Verification Codes: Who May Ask for Them?',falha:'Troubleshooting Login Failures',sair:'Logout Practices',faq:'Suspected Account Compromise'},
+ visayasslots_98d957036cca36:{topo:'What This Site Does and Does Not Handle',canais:'What This Site Does and Does Not Handle','dados-pessoais':'Data Privacy and Your Information',relatar:'How to Prepare a Useful Support Request'},
+ visayasslots_9b296c7ddf9ce3:{topo:'What the Captured Page Covers',dep:'Five Deposit Steps in the Source',saq:'Four Withdrawal Steps in the Source',tempo:'Timing in the Archived Source',golpe:'Scam Signals Identified on the Page',recibo:'Why Keeping Receipts Matters',faq:'Quick Answers from the Source FAQ'},
+ visayasslots_a906b81eea6321:{topo:'What Is Rollover and Why It Matters',rollover:'What Is Rollover and Why It Matters',exemplo:'A Worked Example',compensa:'Is the Bonus Worth It?',onde:'Where to Find the Rules',cancel:'Can a Bonus Be Cancelled?',faq:'Frequently Asked Questions'},
+ visayasslots_dc1574656051ba:{topo:'Reading the Archived Feedback Instructions',como:'How to Write Clear Feedback',limite:'What the Feedback Channel Does Not Cover',dados:'What You Should Never Send'},
+ visayasslots_fa0068e38cf957:{topo:'Reading the Archived Sports-Odds Guide',odd:'What Is an Odd and How Does It Work?',ganhar:'Potential Profit and Loss',mult:'Are Accumulator Bets Worth the Risk?',vivo:'What Is Live Betting and What Are Its Risks?',fim:'Can You Cash Out Before the Event Ends?',faq:'Other Questions Worth Checking'}
+};
