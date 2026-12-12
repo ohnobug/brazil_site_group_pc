@@ -1,0 +1,112 @@
+{
+  "checkedAt": "2026-12-12T19:46:41.807Z",
+  "passed": true,
+  "inspectedRecoveredArticles": 6,
+  "articlesWithMissingSourceImages": 0,
+  "uniqueMissingSourceImages": 0,
+  "scope": "The six new source-based game pages in batch33. Actual full public article text, decoded images and HTTP-served JPG bytes matched reviewed plans and full-capture source hashes. Does not claim all60 homepages or all unreviewed articles are complete.",
+  "results": [
+    {
+      "id": "region_art_sinagslots_2eccc028d3ad53",
+      "domain": "sinagslots.com",
+      "path": "/games/chaos-crew",
+      "fullPublishedTextMatched": true,
+      "capturedImages": 1,
+      "displayed": [
+        {
+          "url": "https://sinagslots.com/editorial/20261209-batch33/sinagslots/chaos-crew.en-PH.cover.jpg",
+          "width": 1200,
+          "height": 1405,
+          "servedSha256": "4005e1ff59cc3bd8e7e93a218210f0c15d03b1c86b61b2078c4b9e44d8d51bc2",
+          "sourceSha256": "469e8c70fd5c7e3bae3ca677685177f83a9c9cacb0da03030856b0a33af4d16f"
+        }
+      ],
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_sinagslots_ed7faea56c5e1b",
+      "domain": "sinagslots.com",
+      "path": "/games/le-zeus",
+      "fullPublishedTextMatched": true,
+      "capturedImages": 1,
+      "displayed": [
+        {
+          "url": "https://sinagslots.com/editorial/20261209-batch33/sinagslots/le-zeus.en-PH.cover.jpg",
+          "width": 1200,
+          "height": 1405,
+          "servedSha256": "49ef6d8cc8a9acf101be3d586120393fdea2761421aca9ceaaabcfb4e990f94b",
+          "sourceSha256": "080840cd8dcd7453afb2d08e87c133d970ec4e9165e5137f014c2a44a4fe33a9"
+        }
+      ],
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_sinagslots_6f0689b12c47f0",
+      "domain": "sinagslots.com",
+      "path": "/games/le-bandit",
+      "fullPublishedTextMatched": true,
+      "capturedImages": 1,
+      "displayed": [
+        {
+          "url": "https://sinagslots.com/editorial/20261209-batch33/sinagslots/le-bandit.en-PH.cover.jpg",
+          "width": 1200,
+          "height": 1405,
+          "servedSha256": "9259d50dfd1c79d538e2c855b33f6e40555cf82bf6ea521c9c408c57f51cc031",
+          "sourceSha256": "3ed79d4d7501b6a6eaa6c141bc6ff3c38eda7b7c0d9f1851c941d54c4c2d0f45"
+        }
+      ],
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_padmaslots_8d2e24a468f65c",
+      "domain": "padmaslots.com",
+      "path": "/games/fire-joker",
+      "fullPublishedTextMatched": true,
+      "capturedImages": 1,
+      "displayed": [
+        {
+          "url": "https://padmaslots.com/editorial/20261209-batch33/padmaslots/fire-joker.bn-BD.cover.jpg",
+          "width": 1200,
+          "height": 1405,
+          "servedSha256": "3f62744808b1fd706fea0e07d527830b815990d3002f3cbfa1ae87369baffcd1",
+          "sourceSha256": "da88cef65f0ffc82a998b9b7f5b227aed51bdc846f15afc273590b4bb52f66aa"
+        }
+      ],
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_padmaslots_94d352a79e9365",
+      "domain": "padmaslots.com",
+      "path": "/games/book-of-dead",
+      "fullPublishedTextMatched": true,
+      "capturedImages": 1,
+      "displayed": [
+        {
+          "url": "https://padmaslots.com/editorial/20261209-batch33/padmaslots/book-of-dead.bn-BD.cover.jpg",
+          "width": 1200,
+          "height": 1405,
+          "servedSha256": "c03a0253c821934cb739250ecca875384b33e8db23bcc341cdb1cf5cd737282c",
+          "sourceSha256": "84e8a57c06c1d1f983db3638356ea4206d537e66cf1a65940f22709fc24f9edb"
+        }
+      ],
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_padmaslots_5090475304c8c1",
+      "domain": "padmaslots.com",
+      "path": "/games/wolf-gold",
+      "fullPublishedTextMatched": true,
+      "capturedImages": 1,
+      "displayed": [
+        {
+          "url": "https://padmaslots.com/editorial/20261209-batch33/padmaslots/wolf-gold.bn-BD.cover.jpg",
+          "width": 1200,
+          "height": 1405,
+          "servedSha256": "e2cd1e3ec90108f597faf61a1cdcce8c90d3e5b23557b57b518ca5397632bcb8",
+          "sourceSha256": "8b8480adf265d29499a4498915599e3551aef97e5a5fc9ecbedc72aeddbef27f"
+        }
+      ],
+      "missingUniqueHashes": []
+    }
+  ]
+}

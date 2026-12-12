@@ -1,0 +1,777 @@
+{
+  "completedAt": "2026-12-12T19:47:26.532Z",
+  "batch": "33",
+  "newUniqueArticles": 6,
+  "cumulativePublished": 246,
+  "revision": "f4fa1d4e93ae3dd739ac74da4cf153d67f6a4449",
+  "reviewedAssetsRevision": "f4fa1d4e93ae3dd739ac74da4cf153d67f6a4449",
+  "gitBaseline": {
+    "tag": "checkpoint/editorial-batch33-20261213",
+    "commit": "1dc3506be9eb80273b5fc5b4164e4cc2dcbd9010"
+  },
+  "approval": {
+    "reviewedAt": "2026-12-12T19:27:41.791Z",
+    "reviewer": "Codex",
+    "automatedModelApproval": false,
+    "approvedDirectory": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/33/approved",
+    "records": [
+      {
+        "id": "region_art_sinagslots_6f0689b12c47f0",
+        "domain": "sinagslots.com",
+        "path": "/games/le-bandit",
+        "language": "en-PH",
+        "bodySha256": "e22c40c99b6a82c2f6c68307764665aa92452586d3754151015873d51bfb8be7",
+        "words": 492,
+        "minimumSourceWords": 105,
+        "oldInputMinimum": 105,
+        "sourceExtractionVersion": 2
+      },
+      {
+        "id": "region_art_sinagslots_2eccc028d3ad53",
+        "domain": "sinagslots.com",
+        "path": "/games/chaos-crew",
+        "language": "en-PH",
+        "bodySha256": "e67a69c395c6521ca4e53a3ff61365645e55cb5f102d0da9fb1248802a51309e",
+        "words": 472,
+        "minimumSourceWords": 80,
+        "oldInputMinimum": 80,
+        "sourceExtractionVersion": 2
+      },
+      {
+        "id": "region_art_sinagslots_ed7faea56c5e1b",
+        "domain": "sinagslots.com",
+        "path": "/games/le-zeus",
+        "language": "en-PH",
+        "bodySha256": "76d813848d1abd6d6263a4a60aba7732519126ebe9dc2ae5f534a54082847312",
+        "words": 487,
+        "minimumSourceWords": 79,
+        "oldInputMinimum": 79,
+        "sourceExtractionVersion": 2
+      },
+      {
+        "id": "region_art_padmaslots_94d352a79e9365",
+        "domain": "padmaslots.com",
+        "path": "/games/book-of-dead",
+        "language": "bn-BD",
+        "bodySha256": "078c3a3904cc55c0746d20f398187562c17d7e470ab73bca0a7c63b432f4ca9e",
+        "words": 539,
+        "minimumSourceWords": 85,
+        "oldInputMinimum": 85,
+        "sourceExtractionVersion": 2
+      },
+      {
+        "id": "region_art_padmaslots_8d2e24a468f65c",
+        "domain": "padmaslots.com",
+        "path": "/games/fire-joker",
+        "language": "bn-BD",
+        "bodySha256": "37b7e0e01fac788532151a51f2e0ea1f7d5aece31c0d509d5bbd19d8f0c66cfe",
+        "words": 411,
+        "minimumSourceWords": 75,
+        "oldInputMinimum": 75,
+        "sourceExtractionVersion": 2
+      },
+      {
+        "id": "region_art_padmaslots_5090475304c8c1",
+        "domain": "padmaslots.com",
+        "path": "/games/wolf-gold",
+        "language": "bn-BD",
+        "bodySha256": "c0104fbde0d8189a5efa9e728e128446db3b652cb05e6cb8d90fd343ff828a08",
+        "words": 612,
+        "minimumSourceWords": 77,
+        "oldInputMinimum": 77,
+        "sourceExtractionVersion": 2
+      }
+    ]
+  },
+  "sourceCoverMetadataRecovery": {
+    "commit": "29c484aa043bb2d7fe42934cbf96a3714d047611",
+    "revert": "git revert --no-edit 29c484aa043bb2d7fe42934cbf96a3714d047611",
+    "scope": "Only six source JPG cover fields and their metadata audit. Preserve all article text, database, messages, captures and original/derived images. Data rollback is not authorized."
+  },
+  "baseline": {
+    "checkedAt": "2026-12-12T19:35:14.053Z",
+    "passed": true,
+    "scenes": 12,
+    "scope": "Actual public pages before batch33; full current body text matched frozen published snapshot, no batch33 images present.",
+    "results": [
+      {
+        "id": "region_art_sinagslots_6f0689b12c47f0",
+        "domain": "sinagslots.com",
+        "path": "/games/le-bandit",
+        "width": 390,
+        "title": "Le Bandit · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "sinagslots.com-le-bandit-390.png"
+      },
+      {
+        "id": "region_art_sinagslots_6f0689b12c47f0",
+        "domain": "sinagslots.com",
+        "path": "/games/le-bandit",
+        "width": 1440,
+        "title": "Le Bandit · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "sinagslots.com-le-bandit-1440.png"
+      },
+      {
+        "id": "region_art_sinagslots_2eccc028d3ad53",
+        "domain": "sinagslots.com",
+        "path": "/games/chaos-crew",
+        "width": 1440,
+        "title": "Chaos Crew · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "sinagslots.com-chaos-crew-1440.png"
+      },
+      {
+        "id": "region_art_sinagslots_2eccc028d3ad53",
+        "domain": "sinagslots.com",
+        "path": "/games/chaos-crew",
+        "width": 390,
+        "title": "Chaos Crew · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "sinagslots.com-chaos-crew-390.png"
+      },
+      {
+        "id": "region_art_sinagslots_ed7faea56c5e1b",
+        "domain": "sinagslots.com",
+        "path": "/games/le-zeus",
+        "width": 390,
+        "title": "Le Zeus · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "sinagslots.com-le-zeus-390.png"
+      },
+      {
+        "id": "region_art_sinagslots_ed7faea56c5e1b",
+        "domain": "sinagslots.com",
+        "path": "/games/le-zeus",
+        "width": 1440,
+        "title": "Le Zeus · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "sinagslots.com-le-zeus-1440.png"
+      },
+      {
+        "id": "region_art_padmaslots_94d352a79e9365",
+        "domain": "padmaslots.com",
+        "path": "/games/book-of-dead",
+        "width": 390,
+        "title": "Book of Dead · গেমের বৈশিষ্ট্য ও নির্দেশিকা",
+        "language": "bn-BD",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "padmaslots.com-book-of-dead-390.png"
+      },
+      {
+        "id": "region_art_padmaslots_94d352a79e9365",
+        "domain": "padmaslots.com",
+        "path": "/games/book-of-dead",
+        "width": 1440,
+        "title": "Book of Dead · গেমের বৈশিষ্ট্য ও নির্দেশিকা",
+        "language": "bn-BD",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "padmaslots.com-book-of-dead-1440.png"
+      },
+      {
+        "id": "region_art_padmaslots_8d2e24a468f65c",
+        "domain": "padmaslots.com",
+        "path": "/games/fire-joker",
+        "width": 1440,
+        "title": "Fire Joker · গেমের বৈশিষ্ট্য ও নির্দেশিকা",
+        "language": "bn-BD",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "padmaslots.com-fire-joker-1440.png"
+      },
+      {
+        "id": "region_art_padmaslots_8d2e24a468f65c",
+        "domain": "padmaslots.com",
+        "path": "/games/fire-joker",
+        "width": 390,
+        "title": "Fire Joker · গেমের বৈশিষ্ট্য ও নির্দেশিকা",
+        "language": "bn-BD",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "padmaslots.com-fire-joker-390.png"
+      },
+      {
+        "id": "region_art_padmaslots_5090475304c8c1",
+        "domain": "padmaslots.com",
+        "path": "/games/wolf-gold",
+        "width": 1440,
+        "title": "Wolf Gold · গেমের বৈশিষ্ট্য ও নির্দেশিকা",
+        "language": "bn-BD",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "padmaslots.com-wolf-gold-1440.png"
+      },
+      {
+        "id": "region_art_padmaslots_5090475304c8c1",
+        "domain": "padmaslots.com",
+        "path": "/games/wolf-gold",
+        "width": 390,
+        "title": "Wolf Gold · গেমের বৈশিষ্ট্য ও নির্দেশিকা",
+        "language": "bn-BD",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "padmaslots.com-wolf-gold-390.png"
+      }
+    ]
+  },
+  "sourceCoverLiveChecks": {
+    "checkedAt": "2026-12-12T19:47:25.434Z",
+    "results": [
+      {
+        "key": "sinagslots",
+        "domain": "sinagslots.com",
+        "design": "catalog-market",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "sinagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 10,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "sinagslots",
+        "domain": "sinagslots.com",
+        "design": "catalog-market",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "sinagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 10,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "sinagslots",
+        "domain": "sinagslots.com",
+        "design": "catalog-market",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "sinagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 10,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "sinagslots",
+        "domain": "sinagslots.com",
+        "design": "catalog-market",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "sinagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 10,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "padmaslots",
+        "domain": "padmaslots.com",
+        "design": "river-catalogue",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "bn-BD",
+          "design": "padmaslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 11,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "padmaslots",
+        "domain": "padmaslots.com",
+        "design": "river-catalogue",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "bn-BD",
+          "design": "padmaslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 11,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "padmaslots",
+        "domain": "padmaslots.com",
+        "design": "river-catalogue",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "bn-BD",
+          "design": "padmaslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 11,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "padmaslots",
+        "domain": "padmaslots.com",
+        "design": "river-catalogue",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "bn-BD",
+          "design": "padmaslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 11,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      }
+    ]
+  },
+  "publicSourcePixels": {
+    "checkedAt": "2026-12-12T19:46:41.807Z",
+    "passed": true,
+    "inspectedRecoveredArticles": 6,
+    "articlesWithMissingSourceImages": 0,
+    "uniqueMissingSourceImages": 0,
+    "scope": "The six new source-based game pages in batch33. Actual full public article text, decoded images and HTTP-served JPG bytes matched reviewed plans and full-capture source hashes. Does not claim all60 homepages or all unreviewed articles are complete.",
+    "results": [
+      {
+        "id": "region_art_sinagslots_2eccc028d3ad53",
+        "domain": "sinagslots.com",
+        "path": "/games/chaos-crew",
+        "fullPublishedTextMatched": true,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://sinagslots.com/editorial/20261209-batch33/sinagslots/chaos-crew.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "4005e1ff59cc3bd8e7e93a218210f0c15d03b1c86b61b2078c4b9e44d8d51bc2",
+            "sourceSha256": "469e8c70fd5c7e3bae3ca677685177f83a9c9cacb0da03030856b0a33af4d16f"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_sinagslots_ed7faea56c5e1b",
+        "domain": "sinagslots.com",
+        "path": "/games/le-zeus",
+        "fullPublishedTextMatched": true,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://sinagslots.com/editorial/20261209-batch33/sinagslots/le-zeus.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "49ef6d8cc8a9acf101be3d586120393fdea2761421aca9ceaaabcfb4e990f94b",
+            "sourceSha256": "080840cd8dcd7453afb2d08e87c133d970ec4e9165e5137f014c2a44a4fe33a9"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_sinagslots_6f0689b12c47f0",
+        "domain": "sinagslots.com",
+        "path": "/games/le-bandit",
+        "fullPublishedTextMatched": true,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://sinagslots.com/editorial/20261209-batch33/sinagslots/le-bandit.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "9259d50dfd1c79d538e2c855b33f6e40555cf82bf6ea521c9c408c57f51cc031",
+            "sourceSha256": "3ed79d4d7501b6a6eaa6c141bc6ff3c38eda7b7c0d9f1851c941d54c4c2d0f45"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_padmaslots_8d2e24a468f65c",
+        "domain": "padmaslots.com",
+        "path": "/games/fire-joker",
+        "fullPublishedTextMatched": true,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://padmaslots.com/editorial/20261209-batch33/padmaslots/fire-joker.bn-BD.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "3f62744808b1fd706fea0e07d527830b815990d3002f3cbfa1ae87369baffcd1",
+            "sourceSha256": "da88cef65f0ffc82a998b9b7f5b227aed51bdc846f15afc273590b4bb52f66aa"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_padmaslots_94d352a79e9365",
+        "domain": "padmaslots.com",
+        "path": "/games/book-of-dead",
+        "fullPublishedTextMatched": true,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://padmaslots.com/editorial/20261209-batch33/padmaslots/book-of-dead.bn-BD.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "c03a0253c821934cb739250ecca875384b33e8db23bcc341cdb1cf5cd737282c",
+            "sourceSha256": "84e8a57c06c1d1f983db3638356ea4206d537e66cf1a65940f22709fc24f9edb"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_padmaslots_5090475304c8c1",
+        "domain": "padmaslots.com",
+        "path": "/games/wolf-gold",
+        "fullPublishedTextMatched": true,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://padmaslots.com/editorial/20261209-batch33/padmaslots/wolf-gold.bn-BD.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "e2cd1e3ec90108f597faf61a1cdcce8c90d3e5b23557b57b518ca5397632bcb8",
+            "sourceSha256": "8b8480adf265d29499a4498915599e3551aef97e5a5fc9ecbedc72aeddbef27f"
+          }
+        ],
+        "missingUniqueHashes": []
+      }
+    ]
+  },
+  "production": {
+    "action": "promote",
+    "completedAt": "2026-12-12T19:43:46.399422+00:00",
+    "before": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:0d02e06bc1d8fab6f2e0b3068b02fb06804ae9c6"
+    },
+    "after": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:f4fa1d4e93ae3dd739ac74da4cf153d67f6a4449"
+    },
+    "digests": {
+      "pc": [
+        "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:0558d759427737870ed648a4a0040e94f0d914ed266e5385a73e7e30082c2943"
+      ]
+    },
+    "checkpoint": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-33/release-20261212T194301Z",
+    "databaseRollback": false,
+    "databaseSchemaMutation": false
+  },
+  "nativeVerification": [
+    {
+      "event": "verified",
+      "articles": 6,
+      "totals": {
+        "sites": 115,
+        "articles": 17382,
+        "published": 17382,
+        "analytics_sites": 115
+      },
+      "sourceImagesUnchanged": true,
+      "urlsPreserved": true
+    }
+  ],
+  "liveChecks": {
+    "checkedAt": "2026-12-12T19:46:31.099Z",
+    "passed": true,
+    "scenes": 12,
+    "results": [
+      {
+        "domain": "sinagslots.com",
+        "path": "/games/le-bandit",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Le Bandit: Reading the Archived Game Card and Artwork",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "sinagslots.com",
+        "path": "/games/le-bandit",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Le Bandit: Reading the Archived Game Card and Artwork",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "sinagslots.com",
+        "path": "/games/chaos-crew",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Chaos Crew: Reading the Archived Game Card and Artwork",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "sinagslots.com",
+        "path": "/games/chaos-crew",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Chaos Crew: Reading the Archived Game Card and Artwork",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "sinagslots.com",
+        "path": "/games/le-zeus",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Le Zeus: Reading the Archived Game Card and Artwork",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "sinagslots.com",
+        "path": "/games/le-zeus",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Le Zeus: Reading the Archived Game Card and Artwork",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "padmaslots.com",
+        "path": "/games/book-of-dead",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "Book of Dead: সংরক্ষিত তথ্য ও উৎসচিত্র পড়ার নির্দেশিকা",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "padmaslots.com",
+        "path": "/games/book-of-dead",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "Book of Dead: সংরক্ষিত তথ্য ও উৎসচিত্র পড়ার নির্দেশিকা",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "padmaslots.com",
+        "path": "/games/fire-joker",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "Fire Joker: Play'n GO-র ক্লাসিক ফ্রুট স্লট পরিচিতি",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "padmaslots.com",
+        "path": "/games/fire-joker",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "Fire Joker: Play'n GO-র ক্লাসিক ফ্রুট স্লট পরিচিতি",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "padmaslots.com",
+        "path": "/games/wolf-gold",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "Wolf Gold: Pragmatic Play-এর ওয়েস্টার্ন স্লট গেম গাইড",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "padmaslots.com",
+        "path": "/games/wolf-gold",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "Wolf Gold: Pragmatic Play-এর ওয়েস্টার্ন স্লট গেম গাইড",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "mediaPairs": 24,
+  "reviewMode": "description",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-12T19:36:13.189Z",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:0d02e06bc1d8fab6f2e0b3068b02fb06804ae9c6"
+    },
+    "containers": {
+      "pc": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:0d02e06bc1d8fab6f2e0b3068b02fb06804ae9c6",
+        "id": "sha256:d269fd79442695440c8bd832d169f9b9ae631452b9c9e68117d65186f38f5450",
+        "status": "running"
+      },
+      "admin": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+        "id": "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
+        "status": "running"
+      },
+      "api": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+        "id": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
+        "status": "running"
+      }
+    }
+  },
+  "runtimeAtRelease": {
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:0d02e06bc1d8fab6f2e0b3068b02fb06804ae9c6"
+    }
+  },
+  "scope": "PC artifact, six reviewed game article bodies, six exact source illustrations in24 four-language SVG/JPG pairs, and six source JPG cover fields only. API/admin images retained from the current runtime. No schema change, data rollback, source-image replacement or other site redesign.",
+  "recovery": {
+    "reportingCommitRevert": "git revert --no-edit release/editorial-source-batch33-20261213",
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:f4fa1d4e93ae3dd739ac74da4cf153d67f6a4449",
+    "databaseRollbackAuthorized": false,
+    "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-33/managed-before.json",
+    "scope": "Preserve articles, messages, database, captures and original/derived media. Reuse a verified runtime containing all referenced JPG assets; do not roll back data without an explicit request."
+  }
+}
