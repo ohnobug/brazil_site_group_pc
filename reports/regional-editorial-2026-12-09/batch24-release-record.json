@@ -1,0 +1,543 @@
+{
+  "completedAt": "2026-12-12T17:47:43.471Z",
+  "batch": "24",
+  "newUniqueArticles": 12,
+  "cumulativePublished": 190,
+  "remaining": 1408,
+  "baseline": {
+    "tag": "checkpoint/editorial-batch24-20261213",
+    "commit": "ffc7ae6d35bad04d210744cce42df34588aec873"
+  },
+  "contentCommit": "0734191e2ad116261239aa5c8c50df4e78023e83",
+  "articles": [
+    {
+      "id": "region_art_amihanbet_23f4b789500390",
+      "domain": "amihanbet.com",
+      "path": "/guides/finding-provider-support",
+      "kind": "guide",
+      "words": 522,
+      "minimumSourceWords": 255,
+      "afterBodySha256": "c2c884964c20237f5adf8283554341db7be8651f3e519cc8631497f74512f878"
+    },
+    {
+      "id": "region_art_amihanbet_9b296c7ddf9ce3",
+      "domain": "amihanbet.com",
+      "path": "/payments/payment-checks-and-transaction-records",
+      "kind": "payment",
+      "words": 705,
+      "minimumSourceWords": 338,
+      "afterBodySha256": "81ec41f58447cee5026b871d758bbdbef1518f38e6f1187c5a898a95c2aea9da"
+    },
+    {
+      "id": "region_art_amihanbet_a906b81eea6321",
+      "domain": "amihanbet.com",
+      "path": "/offers/understanding-offer-conditions",
+      "kind": "bonus",
+      "words": 574,
+      "minimumSourceWords": 267,
+      "afterBodySha256": "869a0dd63d0857721292dc80ec1d068619cb0b98cce54968afae89912a8ccd73"
+    },
+    {
+      "id": "region_art_amihanbet_b82952b97ac953",
+      "domain": "amihanbet.com",
+      "path": "/policies/privacy-and-visit-statistics",
+      "kind": "policy",
+      "words": 708,
+      "minimumSourceWords": 365,
+      "afterBodySha256": "014c2da41f6b441493b8550dc160545a32f3d8eae766cc1475aaffb6637386b3"
+    },
+    {
+      "id": "region_art_amihanbet_dc1574656051ba",
+      "domain": "amihanbet.com",
+      "path": "/guides/preparing-useful-feedback",
+      "kind": "guide",
+      "words": 768,
+      "minimumSourceWords": 244,
+      "afterBodySha256": "4b3fda87d87258931a1d9e94536a3c738a620898ba717dca7281cc9b6de59fce"
+    },
+    {
+      "id": "region_art_amihanbet_ddc81b1225922f",
+      "domain": "amihanbet.com",
+      "path": "/guides/about-this-information-guide",
+      "kind": "guide",
+      "words": 642,
+      "minimumSourceWords": 203,
+      "afterBodySha256": "838d18debdeb909b854ac443d5f7977ffea8d1675eee8ecb0261620c48e025bf"
+    },
+    {
+      "id": "region_art_amihanbet_ec0c20057cc1eb",
+      "domain": "amihanbet.com",
+      "path": "/guides/questions-and-answers",
+      "kind": "guide",
+      "words": 693,
+      "minimumSourceWords": 308,
+      "afterBodySha256": "0f344320dd420c5c418c0437bcc0df4672c85fa7b756049c0f4748294116e0f3"
+    },
+    {
+      "id": "region_art_dalisaybet_23f4b789500390",
+      "domain": "dalisaybet.com",
+      "path": "/guides/finding-provider-support",
+      "kind": "guide",
+      "words": 754,
+      "minimumSourceWords": 204,
+      "afterBodySha256": "b6f4e656aed671b5bb21ea1d67b0b8ef33ee0aea86587d42f01edf3dbd9af453"
+    },
+    {
+      "id": "region_art_dalisaybet_348afb898dadb4",
+      "domain": "dalisaybet.com",
+      "path": "/mobile/checking-mobile-download-safety",
+      "kind": "mobile",
+      "words": 445,
+      "minimumSourceWords": 245,
+      "afterBodySha256": "81dd7905df925ab8e8d3c07f780f38bc582cd05fbd84e886216ef3ecdcd5992c"
+    },
+    {
+      "id": "region_art_dalisaybet_5ea496afdccf97",
+      "domain": "dalisaybet.com",
+      "path": "/accounts/account-registration-checklist",
+      "kind": "account",
+      "words": 790,
+      "minimumSourceWords": 250,
+      "afterBodySha256": "6ebdddcdd52ad97950464a30de1c146a9e57ee251cc7b83ada917c9b6e3fe85e"
+    },
+    {
+      "id": "region_art_dalisaybet_98d957036cca36",
+      "domain": "dalisaybet.com",
+      "path": "/accounts/contact-and-help-information",
+      "kind": "account",
+      "words": 606,
+      "minimumSourceWords": 237,
+      "afterBodySha256": "c1f37cb1fd131609fe66d967f818a836f00c37d65f5ae4e110eb86127bcc03ce"
+    },
+    {
+      "id": "region_art_dalisaybet_ddc81b1225922f",
+      "domain": "dalisaybet.com",
+      "path": "/guides/about-this-information-guide",
+      "kind": "guide",
+      "words": 642,
+      "minimumSourceWords": 232,
+      "afterBodySha256": "c63237606849c4a76aee2870a2c9c6646d7a37b39b7b4fbd1079fa5c068fa752"
+    }
+  ],
+  "publicationMode": "Native data-only; no runtime deployment, image changes or schema changes",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-12T17:44:07.604Z",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:5f07f95cfbb4ee97b6f92f1119492a6777c20f1f"
+    },
+    "containers": {
+      "pc": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:5f07f95cfbb4ee97b6f92f1119492a6777c20f1f",
+        "id": "sha256:d408199e76b0c163faa41f41fc94934989dc67653058a0300519ec19d25f34d0",
+        "status": "running"
+      },
+      "admin": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+        "id": "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
+        "status": "running"
+      },
+      "api": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+        "id": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
+        "status": "running"
+      }
+    }
+  },
+  "runtimeAfter": {
+    "checkedAt": "2026-12-12T17:47:44.115198+00:00",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:5f07f95cfbb4ee97b6f92f1119492a6777c20f1f"
+    },
+    "disk": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/vda2       469G  458G  4.1G 100% /\n"
+  },
+  "runtimeValidation": {
+    "sites": 60,
+    "pages": 1598,
+    "existingSitesChecked": 55,
+    "uniqueAnalyticsIds": 60
+  },
+  "liveValidation": {
+    "checkedAt": "2026-12-12T17:47:34.397Z",
+    "passed": true,
+    "scenes": 24,
+    "results": [
+      {
+        "domain": "amihanbet.com",
+        "path": "/guides/finding-provider-support",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Finding Provider Support: Channels, Ticket Details and Impersonation Warnings",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "amihanbet.com",
+        "path": "/guides/finding-provider-support",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Finding Provider Support: Channels, Ticket Details and Impersonation Warnings",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "amihanbet.com",
+        "path": "/payments/payment-checks-and-transaction-records",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Payment Checks and Transaction Records · Amihan Bet",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "amihanbet.com",
+        "path": "/payments/payment-checks-and-transaction-records",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Payment Checks and Transaction Records · Amihan Bet",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "amihanbet.com",
+        "path": "/offers/understanding-offer-conditions",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Understanding Offer Conditions · Amihan Bet",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "amihanbet.com",
+        "path": "/offers/understanding-offer-conditions",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Understanding Offer Conditions · Amihan Bet",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "amihanbet.com",
+        "path": "/policies/privacy-and-visit-statistics",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Privacy and Visit Statistics · Amihan Bet",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "amihanbet.com",
+        "path": "/policies/privacy-and-visit-statistics",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Privacy and Visit Statistics · Amihan Bet",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "amihanbet.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Preparing Useful Feedback: Location, Reproduction Steps and Private Details",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "amihanbet.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Preparing Useful Feedback: Location, Reproduction Steps and Private Details",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "amihanbet.com",
+        "path": "/guides/about-this-information-guide",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "About This Information Guide · Amihan Bet",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "amihanbet.com",
+        "path": "/guides/about-this-information-guide",
+        "width": 390,
+        "language": "en-PH",
+        "title": "About This Information Guide · Amihan Bet",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "amihanbet.com",
+        "path": "/guides/questions-and-answers",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Questions and Answers About the Referenced Operator Platform",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "amihanbet.com",
+        "path": "/guides/questions-and-answers",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Questions and Answers About the Referenced Operator Platform",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dalisaybet.com",
+        "path": "/guides/finding-provider-support",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Finding Provider Support: A Guide to Reporting Issues with Dates and Times",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dalisaybet.com",
+        "path": "/guides/finding-provider-support",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Finding Provider Support: A Guide to Reporting Issues with Dates and Times",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dalisaybet.com",
+        "path": "/mobile/checking-mobile-download-safety",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Mobile Browser Access and Home-Screen Entries: Reading the 516bet Guide",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dalisaybet.com",
+        "path": "/mobile/checking-mobile-download-safety",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Mobile Browser Access and Home-Screen Entries: Reading the 516bet Guide",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dalisaybet.com",
+        "path": "/accounts/account-registration-checklist",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Account Registration Checklist · Dalisay Bet",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dalisaybet.com",
+        "path": "/accounts/account-registration-checklist",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Account Registration Checklist · Dalisay Bet",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dalisaybet.com",
+        "path": "/accounts/contact-and-help-information",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Contact and Help Information for Dalisay Bet",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dalisaybet.com",
+        "path": "/accounts/contact-and-help-information",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Contact and Help Information for Dalisay Bet",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dalisaybet.com",
+        "path": "/guides/about-this-information-guide",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "About This Information Guide · Dalisay Bet",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dalisaybet.com",
+        "path": "/guides/about-this-information-guide",
+        "width": 390,
+        "language": "en-PH",
+        "title": "About This Information Guide · Dalisay Bet",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "previewChecksPassed": 24,
+  "mediaChanged": 0,
+  "nativeVerification": [
+    {
+      "event": "verified",
+      "articles": 12,
+      "totals": {
+        "sites": 115,
+        "articles": 17258,
+        "published": 17258,
+        "analytics_sites": 115
+      },
+      "sourceImagesUnchanged": true,
+      "urlsPreserved": true
+    }
+  ],
+  "modelContinuation": {
+    "coverageWorkerRunning": true,
+    "coverageWorkerPid": 64548,
+    "coverageQueueTotal": 1135,
+    "coverageCurrentRunCompleted": 807,
+    "coverageActiveRequests": 6,
+    "coverageRemainingThisRun": 221,
+    "coverageLastUpdated": "2026-12-12T17:47:33.246Z",
+    "coverageDraftsSaved": 1110,
+    "coverageHeldUnresolved": 107,
+    "updatedAt": "2026-12-12T17:47:35.166Z",
+    "scope": 1598,
+    "model": "Qwen4-35B-A3B",
+    "modelEndpoint": "http://192.168.204.206:30000",
+    "reviewPassPhase": "complete-description-repair-remaining-five",
+    "reviewFollowupState": "completed",
+    "reviewFollowupTargets": 133,
+    "reviewWorkerRunning": false,
+    "reviewConcurrency": 0,
+    "reviewLastLogAt": "2026-12-12T13:39:16.413Z",
+    "resumeMachineReviewed": 0,
+    "resumeHeld": 5,
+    "resumeErrors": 0,
+    "reviewMode": "description",
+    "reviewCoverageFollowupState": "completed",
+    "reviewCoverageFollowupTargets": 102,
+    "rawDrafts": 1598,
+    "longFormRawDrafts": 1594,
+    "longFormStructurallyChecked": 870,
+    "longFormMachineReviewed": 1587,
+    "pendingAdditionalNumericChecks": 0,
+    "imageGroupsAudited": 1261,
+    "imageGroupsTotal": 1261,
+    "localSvgJpgPairs": 568,
+    "publishedExpandedBatchArticles": 186,
+    "publishedGameLongFormArticles": 62,
+    "totalPublished": 190
+  },
+  "recovery": {
+    "reportingCommitRevert": "git revert --no-edit release/editorial-text-batch24-20261213",
+    "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-24/managed-before.json",
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:5f07f95cfbb4ee97b6f92f1119492a6777c20f1f",
+    "databaseRollbackAuthorized": false,
+    "scope": "The release tag reverts only its reporting/controller commit. Preserve articles, images, messages, database, captures and review history. No data rollback is authorized."
+  }
+}
