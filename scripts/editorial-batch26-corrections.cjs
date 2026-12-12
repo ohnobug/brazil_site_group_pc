@@ -1,6 +1,7 @@
 const {load}=require('E:/brazil_site_group/competitor-mirrors/tools/node_modules/cheerio');
 module.exports=({input,draft})=>{
- if(input.language!=='en-PH')throw Error('Bengali half still requires root reading and corrections');
+ if(input.language==='bn-BD')return require('./editorial-batch26-bengali.cjs')({input,draft});
+ if(input.language!=='en-PH')throw Error('Unexpected batch26 language');
  const slug=input.path.split('/').pop(),replace=(a,b)=>{if(!draft.bodyHtml.includes(a))throw Error('Missing frozen passage '+input.id+': '+a);draft.bodyHtml=draft.bodyHtml.replace(a,b)};
  const paragraph=(needle,html)=>{const $=load(draft.bodyHtml),p=$('p').filter((i,e)=>$(e).text().includes(needle));if(p.length!==1)throw Error('Expected one paragraph '+input.id+': '+needle);p.replaceWith(html?'<p>'+html+'</p>':'');draft.bodyHtml=$('body').html()};
  const messages='<h2>Private Editorial Messages</h2><p>Our <a href="/contact">contact form</a> accepts an optional name of up to 80 characters and a message of 5–4,000 characters. Text is stored privately for administrators; there is no email or attachment field, public board or reply thread. Message text is excluded from Umami tracking events, which does not mean it is unstored. A response or an editorial change is not guaranteed.</p>';
