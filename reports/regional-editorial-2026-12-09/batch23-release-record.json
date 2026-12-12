@@ -1,0 +1,310 @@
+{
+  "completedAt": "2026-12-12T17:43:52.459Z",
+  "batch": "23",
+  "newUniqueArticles": 6,
+  "cumulativePublished": 178,
+  "revision": "5f07f95cfbb4ee97b6f92f1119492a6777c20f1f",
+  "reviewedAssetsRevision": "5f07f95cfbb4ee97b6f92f1119492a6777c20f1f",
+  "approval": {
+    "reviewedAt": "2026-12-12T17:31:31.438Z",
+    "reviewer": "Codex",
+    "automatedModelApproval": false,
+    "approvedDirectory": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/23/approved",
+    "records": [
+      {
+        "id": "region_art_sinagslots_79aaff11e64b1a",
+        "domain": "sinagslots.com",
+        "path": "/games/caishen-wins",
+        "language": "en-PH",
+        "bodySha256": "2c32cd2fc918724c6ec34e0e19a9ffced0e1d7b8257afe31868f6c010eaf2c5e",
+        "words": 514,
+        "minimumSourceWords": 67
+      },
+      {
+        "id": "region_art_sinagslots_801a34cc7e7550",
+        "domain": "sinagslots.com",
+        "path": "/games/cocktail-nights",
+        "language": "en-PH",
+        "bodySha256": "d36d86a2021f8219749e55a56a562b7a53cbddb19600eb9b69ce3c7de395eb46",
+        "words": 658,
+        "minimumSourceWords": 62
+      },
+      {
+        "id": "region_art_sinagslots_5cea937255faf3",
+        "domain": "sinagslots.com",
+        "path": "/games/fortune-ox",
+        "language": "en-PH",
+        "bodySha256": "5d8ccc0594cec94725f01dd1cb5d2dd00b8f1a96348025a8d2ad8f1887354d98",
+        "words": 677,
+        "minimumSourceWords": 259
+      },
+      {
+        "id": "region_art_gintoslots_94d352a79e9365",
+        "domain": "gintoslots.com",
+        "path": "/games/book-of-dead",
+        "language": "en-PH",
+        "bodySha256": "6a0372cc039ffa8aa229a1c4e0370727885ea77ccbe3fe424dc634f0eeb8889a",
+        "words": 475,
+        "minimumSourceWords": 85
+      },
+      {
+        "id": "region_art_gintoslots_c7771400accd8b",
+        "domain": "gintoslots.com",
+        "path": "/games/wild-west-gold",
+        "language": "en-PH",
+        "bodySha256": "ef55673e2635fead5245cfd0a85d1ed70462ed2699ab02197596cebdfc1e87f8",
+        "words": 717,
+        "minimumSourceWords": 252
+      },
+      {
+        "id": "region_art_gintoslots_aa4d18a9d1eb50",
+        "domain": "gintoslots.com",
+        "path": "/games/aztec-gems",
+        "language": "en-PH",
+        "bodySha256": "00386068373c6a226d6f64033b00abc32c50e4191495d411264816031a0774c9",
+        "words": 554,
+        "minimumSourceWords": 70
+      }
+    ]
+  },
+  "production": {
+    "action": "promote",
+    "completedAt": "2026-12-12T17:40:56.088338+00:00",
+    "before": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:cca012b7909b43f0c776c32385fbde7a3fae77f7"
+    },
+    "after": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:5f07f95cfbb4ee97b6f92f1119492a6777c20f1f"
+    },
+    "digests": {
+      "pc": [
+        "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:d408199e76b0c163faa41f41fc94934989dc67653058a0300519ec19d25f34d0"
+      ]
+    },
+    "checkpoint": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-23/release-20261212T174010Z",
+    "databaseRollback": false,
+    "databaseSchemaMutation": false
+  },
+  "nativeVerification": [
+    {
+      "event": "verified",
+      "articles": 6,
+      "totals": {
+        "sites": 115,
+        "articles": 17254,
+        "published": 17254,
+        "analytics_sites": 115
+      },
+      "sourceImagesUnchanged": true,
+      "urlsPreserved": true
+    }
+  ],
+  "liveChecks": {
+    "checkedAt": "2026-12-12T17:43:51.177Z",
+    "passed": true,
+    "scenes": 12,
+    "results": [
+      {
+        "domain": "sinagslots.com",
+        "path": "/games/caishen-wins",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Caishen Wins: Free-Spin Awards, Retriggers and the Optional Gamble",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "sinagslots.com",
+        "path": "/games/caishen-wins",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Caishen Wins: Free-Spin Awards, Retriggers and the Optional Gamble",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "sinagslots.com",
+        "path": "/games/cocktail-nights",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Cocktail Nights: Wild Multipliers and the Order of an Ordinary Spin",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "sinagslots.com",
+        "path": "/games/cocktail-nights",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Cocktail Nights: Wild Multipliers and the Order of an Ordinary Spin",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "sinagslots.com",
+        "path": "/games/fortune-ox",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Fortune Ox: The 3-4-3 Grid, Respin Feature and Full-Screen Multiplier",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "sinagslots.com",
+        "path": "/games/fortune-ox",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Fortune Ox: The 3-4-3 Grid, Respin Feature and Full-Screen Multiplier",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/book-of-dead",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Book of Dead: Egyptian Artwork, Source Specifications and Feature Labels",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/book-of-dead",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Book of Dead: Egyptian Artwork, Source Specifications and Feature Labels",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/wild-west-gold",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Wild West Gold: The Western Grid, Multiplier Wilds and Sticky Feature",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/wild-west-gold",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Wild West Gold: The Western Grid, Multiplier Wilds and Sticky Feature",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/aztec-gems",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Aztec Gems: Theme, Captured Figures and the Limits of a Short Listing",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/aztec-gems",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Aztec Gems: Theme, Captured Figures and the Limits of a Short Listing",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "mediaPairs": 52,
+  "reviewMode": "description",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-12T17:32:55.255Z",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:cca012b7909b43f0c776c32385fbde7a3fae77f7"
+    },
+    "containers": {
+      "pc": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:cca012b7909b43f0c776c32385fbde7a3fae77f7",
+        "id": "sha256:7c91ae201317a4e73b4ab8d5478d447af72f1830f3d86d4bc9aa3cb5cdbeb28e",
+        "status": "running"
+      },
+      "admin": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+        "id": "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
+        "status": "running"
+      },
+      "api": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+        "id": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
+        "status": "running"
+      }
+    }
+  },
+  "runtimeAtRelease": {
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:cca012b7909b43f0c776c32385fbde7a3fae77f7"
+    }
+  },
+  "scope": "PC artifact and six reviewed article bodies only. API/admin images retained from the current runtime. No schema change, data rollback, source-image replacement or other site redesign.",
+  "recovery": {
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:5f07f95cfbb4ee97b6f92f1119492a6777c20f1f",
+    "databaseRollbackAuthorized": false,
+    "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-23/managed-before.json",
+    "scope": "Preserve articles, messages, database, captures and original/derived media. Reuse a verified runtime containing all referenced JPG assets; do not roll back data without an explicit request."
+  }
+}
