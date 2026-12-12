@@ -1,0 +1,534 @@
+{
+  "completedAt": "2026-12-12T14:49:52.432Z",
+  "batch": "16",
+  "newUniqueArticles": 12,
+  "cumulativePublished": 112,
+  "remaining": 1486,
+  "baseline": {
+    "tag": "checkpoint/editorial-batch16-20261212",
+    "commit": "c7e421c4125a06f54e91c1e4a699fc407ec0acb5"
+  },
+  "contentCommit": "fa504be44790328d484c4eb7598495b3f8b19c1c",
+  "articles": [
+    {
+      "id": "region_art_alonslots_5ea496afdccf97",
+      "domain": "alonslots.com",
+      "path": "/accounts/account-registration-checklist",
+      "kind": "account",
+      "words": 762,
+      "minimumSourceWords": 513,
+      "afterBodySha256": "f71da71a5c44f9ff2f0f8ddea11621db1aa1dc4747559605cea0e0cfe7cf42a2"
+    },
+    {
+      "id": "region_art_alonslots_846b3460b625ad",
+      "domain": "alonslots.com",
+      "path": "/accounts/account-access-and-security",
+      "kind": "account",
+      "words": 823,
+      "minimumSourceWords": 423,
+      "afterBodySha256": "2efde649ac48cb51f88a1658ff71717976fa100c737dfc3e68e933f169ea2f52"
+    },
+    {
+      "id": "region_art_alonslots_98d957036cca36",
+      "domain": "alonslots.com",
+      "path": "/accounts/contact-and-help-information",
+      "kind": "account",
+      "words": 1162,
+      "minimumSourceWords": 231,
+      "afterBodySha256": "a4aff21a5bea09e6015221461169b8256b1fdb27d53b403b50f0f2ad14d4a514"
+    },
+    {
+      "id": "region_art_amihanbet_5ea496afdccf97",
+      "domain": "amihanbet.com",
+      "path": "/accounts/account-registration-checklist",
+      "kind": "account",
+      "words": 972,
+      "minimumSourceWords": 461,
+      "afterBodySha256": "57de414beae4fb8b399abc030f17aaf5b17120145d8f19e54101b8f915dc844c"
+    },
+    {
+      "id": "region_art_amihanbet_98d957036cca36",
+      "domain": "amihanbet.com",
+      "path": "/accounts/contact-and-help-information",
+      "kind": "account",
+      "words": 1286,
+      "minimumSourceWords": 246,
+      "afterBodySha256": "ba9996ce91ef0f849232310c5d84bdba301ebba8b1ca53b6afc43151542293a7"
+    },
+    {
+      "id": "region_art_bituinslots_846b3460b625ad",
+      "domain": "bituinslots.com",
+      "path": "/accounts/account-access-and-security",
+      "kind": "account",
+      "words": 805,
+      "minimumSourceWords": 156,
+      "afterBodySha256": "88978500ef273628af47dc0ce7de92942183f773513512ac65bb369b64a623a6"
+    },
+    {
+      "id": "region_art_hirayaslots_846b3460b625ad",
+      "domain": "hirayaslots.com",
+      "path": "/accounts/account-access-and-security",
+      "kind": "account",
+      "words": 879,
+      "minimumSourceWords": 350,
+      "afterBodySha256": "49599efa9e9407a56e0691f2df0d730f51a35b0464eba5996a681c0b21ab1a61"
+    },
+    {
+      "id": "region_art_hirayaslots_98d957036cca36",
+      "domain": "hirayaslots.com",
+      "path": "/accounts/contact-and-help-information",
+      "kind": "account",
+      "words": 826,
+      "minimumSourceWords": 267,
+      "afterBodySha256": "cd2e8cdb9dad89696fe8393755950fecce7617f57a534c75a0e43002d6a28214"
+    },
+    {
+      "id": "region_art_dalisaybet_846b3460b625ad",
+      "domain": "dalisaybet.com",
+      "path": "/accounts/account-access-and-security",
+      "kind": "account",
+      "words": 1333,
+      "minimumSourceWords": 287,
+      "afterBodySha256": "ce35f48556a457b24ca5cc37b961f378d7f0519f83222e532f592802bf5dee10"
+    },
+    {
+      "id": "region_art_harayabet_846b3460b625ad",
+      "domain": "harayabet.com",
+      "path": "/accounts/account-access-and-security",
+      "kind": "account",
+      "words": 921,
+      "minimumSourceWords": 321,
+      "afterBodySha256": "66a556484a4612478ff6fec8151304e2263045658aa1a5143a755e5d0c02ff41"
+    },
+    {
+      "id": "region_art_hiyasslots_846b3460b625ad",
+      "domain": "hiyasslots.com",
+      "path": "/accounts/account-access-and-security",
+      "kind": "account",
+      "words": 960,
+      "minimumSourceWords": 417,
+      "afterBodySha256": "70874bf3ab8bd60cbf32136b9a4c2eef04d2ed4edb061abcb7487ce87efcf42c"
+    },
+    {
+      "id": "region_art_davaoslots_846b3460b625ad",
+      "domain": "davaoslots.com",
+      "path": "/accounts/account-access-and-security",
+      "kind": "account",
+      "words": 824,
+      "minimumSourceWords": 379,
+      "afterBodySha256": "fdc550f7c3fe7b1ac1d97f43f93bcaa47405bd4551a94c6e2af7754a449be0d6"
+    }
+  ],
+  "publicationMode": "Native data-only; no runtime deployment, image changes or schema changes",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-12T13:42:07.295Z",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:47872fe7485368be3797ffabccfcf34149162f50"
+    },
+    "containers": {
+      "pc": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:47872fe7485368be3797ffabccfcf34149162f50",
+        "id": "sha256:658cef3aabb7f95cb238bf9b8bcac74913835546db86869eff6470d9dd975051",
+        "status": "running"
+      },
+      "admin": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+        "id": "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
+        "status": "running"
+      },
+      "api": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+        "id": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
+        "status": "running"
+      }
+    }
+  },
+  "runtimeAfter": {
+    "checkedAt": "2026-12-12T14:49:53.039128+00:00",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:47872fe7485368be3797ffabccfcf34149162f50"
+    },
+    "disk": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/vda2       469G  456G  2.4G 100% /\n"
+  },
+  "runtimeValidation": {
+    "sites": 60,
+    "pages": 1598,
+    "existingSitesChecked": 55,
+    "uniqueAnalyticsIds": 60
+  },
+  "liveValidation": {
+    "checkedAt": "2026-12-12T14:49:36.617Z",
+    "passed": true,
+    "scenes": 24,
+    "results": [
+      {
+        "domain": "alonslots.com",
+        "path": "/accounts/account-registration-checklist",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Registration Terms: Confirmation Codes, ID Review and Payment Ownership",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "alonslots.com",
+        "path": "/accounts/account-registration-checklist",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Registration Terms: Confirmation Codes, ID Review and Payment Ownership",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "alonslots.com",
+        "path": "/accounts/account-access-and-security",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "The Padlock Misconception: Why HTTPS Alone Doesn't Confirm You're on the Right Login Page",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "alonslots.com",
+        "path": "/accounts/account-access-and-security",
+        "width": 390,
+        "language": "en-PH",
+        "title": "The Padlock Misconception: Why HTTPS Alone Doesn't Confirm You're on the Right Login Page",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "alonslots.com",
+        "path": "/accounts/contact-and-help-information",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Contact and Help Information for Alon Slots: Understanding Each Term Before You Reach Out",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "alonslots.com",
+        "path": "/accounts/contact-and-help-information",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Contact and Help Information for Alon Slots: Understanding Each Term Before You Reach Out",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "amihanbet.com",
+        "path": "/accounts/account-registration-checklist",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Registration and KYC: Reading an Archived Account Checklist",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "amihanbet.com",
+        "path": "/accounts/account-registration-checklist",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Registration and KYC: Reading an Archived Account Checklist",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "amihanbet.com",
+        "path": "/accounts/contact-and-help-information",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Contact and Help Information: Decoding the Terms on a Provider's Support Page",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "amihanbet.com",
+        "path": "/accounts/contact-and-help-information",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Contact and Help Information: Decoding the Terms on a Provider's Support Page",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bituinslots.com",
+        "path": "/accounts/account-access-and-security",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Account Security: Known Destinations, Recovery and Troubleshooting",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bituinslots.com",
+        "path": "/accounts/account-access-and-security",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Account Security: Known Destinations, Recovery and Troubleshooting",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hirayaslots.com",
+        "path": "/accounts/account-access-and-security",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Account Access: Passwords, Verification Codes and Recovery Records",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hirayaslots.com",
+        "path": "/accounts/account-access-and-security",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Account Access: Passwords, Verification Codes and Recovery Records",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hirayaslots.com",
+        "path": "/accounts/contact-and-help-information",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Contact and Help Information for Online Gaming Accounts: A Reader's Preparation Checklist",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hirayaslots.com",
+        "path": "/accounts/contact-and-help-information",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Contact and Help Information for Online Gaming Accounts: A Reader's Preparation Checklist",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dalisaybet.com",
+        "path": "/accounts/account-access-and-security",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Reading an Archived Login Walkthrough: Stages, Errors and Security Checks",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dalisaybet.com",
+        "path": "/accounts/account-access-and-security",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Reading an Archived Login Walkthrough: Stages, Errors and Security Checks",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "harayabet.com",
+        "path": "/accounts/account-access-and-security",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Account Access and Security on Haraya Bet: What Each Term Actually Covers",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "harayabet.com",
+        "path": "/accounts/account-access-and-security",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Account Access and Security on Haraya Bet: What Each Term Actually Covers",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hiyasslots.com",
+        "path": "/accounts/account-access-and-security",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Account Access and Security: Reading the Source Carefully Before You Trust a Login Guide",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hiyasslots.com",
+        "path": "/accounts/account-access-and-security",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Account Access and Security: Reading the Source Carefully Before You Trust a Login Guide",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "davaoslots.com",
+        "path": "/accounts/account-access-and-security",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Account Access: Reading the Address, Password and Extra-Code Stages",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "davaoslots.com",
+        "path": "/accounts/account-access-and-security",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Account Access: Reading the Address, Password and Extra-Code Stages",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "previewChecksPassed": 24,
+  "mediaChanged": 0,
+  "nativeVerification": [
+    {
+      "event": "verified",
+      "articles": 12,
+      "totals": {
+        "sites": 115,
+        "articles": 17113,
+        "published": 17113,
+        "analytics_sites": 115
+      },
+      "sourceImagesUnchanged": true,
+      "urlsPreserved": true
+    }
+  ],
+  "modelContinuation": {
+    "updatedAt": "2026-12-12T14:49:46.330Z",
+    "scope": 1598,
+    "model": "Qwen4-35B-A3B",
+    "modelEndpoint": "http://192.168.204.206:30000",
+    "reviewPassPhase": "complete-description-repair-remaining-five",
+    "reviewFollowupState": "completed",
+    "reviewFollowupTargets": 133,
+    "reviewWorkerRunning": false,
+    "reviewConcurrency": 0,
+    "reviewLastLogAt": "2026-12-12T13:39:16.413Z",
+    "resumeMachineReviewed": 0,
+    "resumeHeld": 5,
+    "resumeErrors": 0,
+    "reviewMode": "description",
+    "reviewCoverageFollowupState": "completed",
+    "reviewCoverageFollowupTargets": 102,
+    "rawDrafts": 1598,
+    "longFormRawDrafts": 1594,
+    "longFormStructurallyChecked": 870,
+    "longFormMachineReviewed": 1587,
+    "pendingAdditionalNumericChecks": 0,
+    "imageGroupsAudited": 1261,
+    "imageGroupsTotal": 1261,
+    "localSvgJpgPairs": 388,
+    "publishedExpandedBatchArticles": 108,
+    "publishedGameLongFormArticles": 44,
+    "totalPublished": 112
+  },
+  "recovery": {
+    "reportingCommitRevert": "git revert --no-edit release/editorial-text-batch16-20261212",
+    "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-16/managed-before.json",
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:47872fe7485368be3797ffabccfcf34149162f50",
+    "databaseRollbackAuthorized": false,
+    "scope": "The release tag reverts only its reporting/controller commit. Preserve articles, images, messages, database, captures and review history. No data rollback is authorized."
+  }
+}
