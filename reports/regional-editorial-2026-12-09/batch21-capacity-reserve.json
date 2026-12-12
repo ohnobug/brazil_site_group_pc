@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-12-12T16:31:12.270570+00:00",
+  "device": "/dev/vda2",
+  "before": {
+    "total": 502865162240,
+    "used": 491309821952,
+    "free": 811905024
+  },
+  "after": {
+    "total": 502865162240,
+    "used": 491309821952,
+    "free": 2117763072
+  },
+  "oldReservedBlocks": 2618813,
+  "newReservedBlocks": 2300000,
+  "reservedBytesRetained": 9420800000,
+  "restoreCommand": "tune2fs -r 2618813 /dev/vda2",
+  "restoreCondition": "Only restore after verifying sufficient ordinary free space; never automatic during constrained publication",
+  "filesDeleted": 0
+}
