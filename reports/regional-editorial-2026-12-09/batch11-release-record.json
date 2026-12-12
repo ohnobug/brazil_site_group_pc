@@ -1,0 +1,304 @@
+{
+  "acceptedAt": "2026-12-12T10:55:22.687Z",
+  "batch": "11",
+  "baseline": {
+    "tag": "checkpoint/editorial-batch11-20261211",
+    "commit": "bb27ea7687b720607d7e81fd7f72e2b3594d9e33"
+  },
+  "newUniqueGameArticles": 6,
+  "cumulativeUniquePublished": 60,
+  "remaining": 1538,
+  "revision": "47872fe7485368be3797ffabccfcf34149162f50",
+  "production": {
+    "action": "promote",
+    "completedAt": "2026-12-11T10:45:50.521910+00:00",
+    "before": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:ba0d1d46c0fe9285f2d5ca5bd664d9287e8bc431"
+    },
+    "after": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:47872fe7485368be3797ffabccfcf34149162f50"
+    },
+    "digests": {
+      "pc": [
+        "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:658cef3aabb7f95cb238bf9b8bcac74913835546db86869eff6470d9dd975051"
+      ]
+    },
+    "checkpoint": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-11/release-20261211T104510Z",
+    "databaseRollback": false,
+    "databaseSchemaMutation": false
+  },
+  "articles": [
+    {
+      "id": "region_art_dilagslots_2c51271e0b5f45",
+      "domain": "dilagslots.com",
+      "path": "/games/sugar-rush",
+      "language": "en-PH",
+      "bodySha256": "2c33d6ce4c93881b79438f1da594fc4d7839490b988b4205d0d4890da06644e4",
+      "words": 970,
+      "minimumSourceWords": 186
+    },
+    {
+      "id": "region_art_gintoslots_42009b86bd0082",
+      "domain": "gintoslots.com",
+      "path": "/games/lucky-neko",
+      "language": "en-PH",
+      "bodySha256": "e145e4857118e61687a5bd0ae41a17b65c505c98bc29c0476a672a82d30fe032",
+      "words": 1082,
+      "minimumSourceWords": 190
+    },
+    {
+      "id": "region_art_habagatbet_71e041dbd9e6aa",
+      "domain": "habagatbet.com",
+      "path": "/games/ways-of-the-qilin",
+      "language": "en-PH",
+      "bodySha256": "ac84c461bb05f91391bf8f3a90d477bc82d3922ba2bfd423025b17be50b87dd9",
+      "words": 1113,
+      "minimumSourceWords": 84
+    },
+    {
+      "id": "region_art_himigbet_3a566fe51a0dd4",
+      "domain": "himigbet.com",
+      "path": "/games/gates-of-olympus",
+      "language": "en-PH",
+      "bodySha256": "f3a7531c4222e30a447bb3a01fc16811d41e326ab4c7ec45e724526ee3730ef3",
+      "words": 789,
+      "minimumSourceWords": 184
+    },
+    {
+      "id": "region_art_mahikaslots_a8db4539b37b96",
+      "domain": "mahikaslots.com",
+      "path": "/games/starlight-princess",
+      "language": "en-PH",
+      "bodySha256": "280c426db3c5c3a08a87b17a5f7716ccf2f41f19c2f57454ecf5429b2dd16d1b",
+      "words": 977,
+      "minimumSourceWords": 186
+    },
+    {
+      "id": "region_art_pinasslots_801a34cc7e7550",
+      "domain": "pinasslots.com",
+      "path": "/games/cocktail-nights",
+      "language": "en-PH",
+      "bodySha256": "d119b80df476a12ca4063cf71d7491449d467701ab26bcbcc3948955ddba03ee",
+      "words": 1117,
+      "minimumSourceWords": 62
+    }
+  ],
+  "reviewMode": "description",
+  "formalFactCardsRequired": false,
+  "mediaPairs": 60,
+  "nativeVerification": [
+    {
+      "event": "verified",
+      "articles": 6,
+      "totals": {
+        "sites": 115,
+        "articles": 16582,
+        "published": 16582,
+        "analytics_sites": 115
+      },
+      "sourceImagesUnchanged": true,
+      "urlsPreserved": true
+    }
+  ],
+  "runtimeValidation": {
+    "checkedAt": "2026-12-12T10:52:45.837Z",
+    "sites": 60,
+    "pages": 1598,
+    "existingSitesChecked": 55,
+    "uniqueAnalyticsIds": 60
+  },
+  "liveValidation": {
+    "checkedAt": "2026-12-12T10:54:14.853Z",
+    "passed": true,
+    "scenes": 12,
+    "results": [
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/sugar-rush",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Sugar Rush: Candy Clusters, Marked Positions and Free Spins",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/sugar-rush",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Sugar Rush: Candy Clusters, Marked Positions and Free Spins",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/lucky-neko",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Lucky Neko: Scatters, Cat Multipliers and Cascading Wins",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/lucky-neko",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Lucky Neko: Scatters, Cat Multipliers and Cascading Wins",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "habagatbet.com",
+        "path": "/games/ways-of-the-qilin",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Ways of the Qilin: Free Spins, Scatter Reveals and Multiplier Growth",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "habagatbet.com",
+        "path": "/games/ways-of-the-qilin",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Ways of the Qilin: Free Spins, Scatter Reveals and Multiplier Growth",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "himigbet.com",
+        "path": "/games/gates-of-olympus",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Gates of Olympus: Tumbling Reels, Scatters and Multiplier Symbols",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "himigbet.com",
+        "path": "/games/gates-of-olympus",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Gates of Olympus: Tumbling Reels, Scatters and Multiplier Symbols",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mahikaslots.com",
+        "path": "/games/starlight-princess",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Starlight Princess: Tumbling Wins and Multiplier Behaviour in Free Spins",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mahikaslots.com",
+        "path": "/games/starlight-princess",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Starlight Princess: Tumbling Wins and Multiplier Behaviour in Free Spins",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 3,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "pinasslots.com",
+        "path": "/games/cocktail-nights",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Cocktail Nights: Wild Symbols and the Ordinary-Spin Multiplier Reel",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "pinasslots.com",
+        "path": "/games/cocktail-nights",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Cocktail Nights: Wild Symbols and the Ordinary-Spin Multiplier Reel",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "recovery": {
+    "previousFailure": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/11/release-history/failed-20261211.json",
+    "note": "PC promotion and six-body publication completed on Dec 11. A later runtime check failed. Read-only runtime and public-browser revalidation on Dec 12 passed without a new deployment or article mutation. Original failure logs preserved.",
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:47872fe7485368be3797ffabccfcf34149162f50",
+    "reportingCommitRevert": "git revert --no-edit release/editorial-game-batch11-20261212",
+    "databaseRollbackAuthorized": false,
+    "scope": "Revert only this final reporting commit if needed. Keep all articles, messages, databases, original/derived media and capture records. Do not restore pre-asset PC images after these bodies have been published."
+  },
+  "retryContinuation": {
+    "scope": 32,
+    "concurrency": 6,
+    "mode": "description",
+    "supervisingReviewRequired": true,
+    "automaticPublication": false,
+    "launch": {
+      "pid": 78584,
+      "concurrency": 6,
+      "reviewPromptVersion": 7,
+      "reviewMode": "description",
+      "phase": "description-retry32-20261212",
+      "startedAt": "2026-12-12T10:54:10.1766345Z",
+      "stdout": "E:\\brazil_site_group\\reports\\local-model-editorial-2026-12-09\\retry32-20261212\\review.log",
+      "stderr": "E:\\brazil_site_group\\reports\\local-model-editorial-2026-12-09\\retry32-20261212\\review.err.log",
+      "targets": 32,
+      "scope": "Retry only 32 remaining drafts; source-sized content and sound description; no automatic publication"
+    }
+  }
+}
