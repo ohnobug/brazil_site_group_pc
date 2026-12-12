@@ -1,0 +1,1058 @@
+{
+  "host": "216.128.173.106",
+  "containers": [
+    {
+      "name": "brazil-site-group-production-pc-1",
+      "id": "f292a5480aa2a132e24021fdce2924c330781337b54222f3f1be1188d4ebfa5b",
+      "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:47872fe7485368be3797ffabccfcf34149162f50",
+      "imageId": "sha256:658cef3aabb7f95cb238bf9b8bcac74913835546db86869eff6470d9dd975051",
+      "health": "healthy",
+      "project": "brazil-site-group-production"
+    },
+    {
+      "name": "brazil-site-group-production-admin-1",
+      "id": "0f5d40c4f194d5b732cdf2e89ff285144e717709168aa20c8c6fc23db33470d5",
+      "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "imageId": "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
+      "health": "healthy",
+      "project": "brazil-site-group-production"
+    },
+    {
+      "name": "brazil-site-group-production-api-1",
+      "id": "ff592f1eb3a3cf9a12485d99d22d85bb6b5a7aa7ce0eab699b52098aed3bc4a6",
+      "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "imageId": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
+      "health": "healthy",
+      "project": "brazil-site-group-production"
+    },
+    {
+      "name": "brazil-site-group-production-ai-worker-1",
+      "id": "e4c47142587133e6ca827ff5982e8f68cbfc6a317b4b0bb3d459e39918fb8234",
+      "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:56034e057a5546f8f3beda0007b012fb135f60bb",
+      "imageId": "sha256:25b5ad87ad7278d61d0942e5c3e0ddc3671d79d6ad22f7aa4824ddd2b3fcbd3f",
+      "health": "healthy",
+      "project": "brazil-site-group-production"
+    },
+    {
+      "name": "brazil-site-group-production-mapa-backfill-1",
+      "id": "39f694a8457920e85be68848423cb7e03a527cdb7321fce2effdbe52741c6c89",
+      "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:56034e057a5546f8f3beda0007b012fb135f60bb",
+      "imageId": "sha256:25b5ad87ad7278d61d0942e5c3e0ddc3671d79d6ad22f7aa4824ddd2b3fcbd3f",
+      "health": "healthy",
+      "project": "brazil-site-group-production"
+    },
+    {
+      "name": "brazil-site-group-production-collector-1",
+      "id": "b1c4f9e575a67cff45540c337a845b4b2850d890eb0051fdb2fb839465c188e0",
+      "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:56034e057a5546f8f3beda0007b012fb135f60bb",
+      "imageId": "sha256:25b5ad87ad7278d61d0942e5c3e0ddc3671d79d6ad22f7aa4824ddd2b3fcbd3f",
+      "health": "healthy",
+      "project": "brazil-site-group-production"
+    },
+    {
+      "name": "brazil-jogonova-english",
+      "id": "c9615a4aff5737ca9984c13cb208b42804223b53cb21f7bb986f5ee1506d7a04",
+      "image": "brazil-jogonova-english:e0f9e8f68cc8f1835dbe05a0880899305e1a9b54",
+      "imageId": "sha256:1f57fafbb8ead932023cf14f796787868515eff2437fd90ae47833f3ddc4597e",
+      "health": "healthy",
+      "project": "brazil-jogonova-english"
+    },
+    {
+      "name": "brazil-site-group-production-mapa-capture-1",
+      "id": "6b3d71d359a3f22999e8a83b2ebf8895f240882db46b8a1176e05e75e88981d2",
+      "image": "mitmproxy/mitmproxy:12.3.1",
+      "imageId": "sha256:2711066c855659b5af8b1dbb84494ed3eff69b42ece439c60b4fe09a2db829d4",
+      "health": "healthy",
+      "project": "brazil-site-group-production"
+    },
+    {
+      "name": "brazil-telamundo-editor",
+      "id": "599471bf2671a3cd240525988d7e7031218682879fd1a1966f6cbb37224f4ec9",
+      "image": "brazil-telamundo-patchy:84bc2d00105004009b9fae5332235940c75f0405",
+      "imageId": "sha256:4bfe6beae31f04ea03907c44b4dd5e40f732cc7fe52adc9c7680c4a9bd43a7a3",
+      "health": "healthy",
+      "project": "brazil-telamundo"
+    },
+    {
+      "name": "brazil-site-group-production-rabbitmq-1",
+      "id": "f61d8da86fe4cfbb2d5aa6bb36185df1510fa226f1aced27f6a3b6ed67b4732a",
+      "image": "rabbitmq:4.4-management-alpine",
+      "imageId": "sha256:e65f02835cd4c3d2160e5b983e2212be11432b1b4b59602f466e07cec5431e94",
+      "health": "healthy",
+      "project": "brazil-site-group-production"
+    },
+    {
+      "name": "brazil-site-group-production-redis-1",
+      "id": "a863c1f96b8f26e19f2919f34c3236159e5e2ff2cab79be855461f43052d213e",
+      "image": "redis:8-alpine",
+      "imageId": "sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483",
+      "health": "healthy",
+      "project": "brazil-site-group-production"
+    },
+    {
+      "name": "brazil-umami",
+      "id": "45895af137e89fed37e661b495714b3eb8834bd4f7494fbeba0f1fb362c7fbc4",
+      "image": "docker.umami.is/umami-software/umami:3.5.0",
+      "imageId": "sha256:b64f40400d77bcadd39cf5c62a1e368c99524ca442024f96e1133355a19a5dbc",
+      "health": "healthy",
+      "project": "brazil-analytics"
+    },
+    {
+      "name": "brazil-analytics-db-1",
+      "id": "72fe318af8a57e550171cd63a898ccb250a02729f40365dc172108cd5976d9b3",
+      "image": "postgres:16-alpine",
+      "imageId": "sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d",
+      "health": "healthy",
+      "project": "brazil-analytics"
+    },
+    {
+      "name": "brazil-site-group-production-nginx-1",
+      "id": "5e6892ad0b28ba34867596529558fdc3fcc32cd137f3234b3f2d3671a50e4a52",
+      "image": "nginx:1.28-alpine",
+      "imageId": "sha256:a8b39bd9cf0f83869a2162827a0caf6137ddf759d50a171451b335cecc87d236",
+      "health": null,
+      "project": "brazil-site-group-production"
+    },
+    {
+      "name": "brazil-site-group-production-mysql-1",
+      "id": "d44741b2366819f691f1e17f59e1faae750f0308bdfe1ca321415b23c5402e76",
+      "image": "mysql:8.4",
+      "imageId": "sha256:8c233bad33d520a7aae1c1e619c3a9775f4a1ba2d463d692fada04ec7f40be00",
+      "health": "healthy",
+      "project": "brazil-site-group-production"
+    }
+  ],
+  "native": {
+    "sites": [
+      {
+        "id": "0f094558-7097-5bcf-8c0d-4be48a9ba847",
+        "name": "CineJogora",
+        "domain": "cinejogora.com",
+        "referenceUrl": "https://www.afhgrj.com/",
+        "language": "pt-BR",
+        "enabled": true
+      },
+      {
+        "id": "15c1304f-8ace-5f0a-9106-65e8b382564f",
+        "name": "JogoNova Inglês",
+        "domain": "jogonova.com.br",
+        "referenceUrl": "https://basicenglishspeaking.com/3000-most-common-words/",
+        "language": "pt-BR",
+        "enabled": true
+      },
+      {
+        "id": "30aca267-e8f3-5c5d-ba70-fdec05f647b0",
+        "name": "Explora Slots",
+        "domain": "exploraslots.com",
+        "referenceUrl": "https://wifflegif.com/",
+        "language": "pt-BR",
+        "enabled": true
+      },
+      {
+        "id": "4aec39e6-f0a2-571e-bd8a-59b2c539c2af",
+        "name": "TelaMundo · 独立图片编辑器",
+        "domain": "telamundo.com.br",
+        "referenceUrl": "https://github.com/SethRobinson/Patchy",
+        "language": "pt-BR",
+        "enabled": true
+      },
+      {
+        "id": "5051e21c-c403-583a-a20f-6fb2b1c084d7",
+        "name": "Central do Giro",
+        "domain": "centraldogiro.com",
+        "referenceUrl": "https://myanimelist.net/",
+        "language": "pt-BR",
+        "enabled": true
+      },
+      {
+        "id": "8556e6d9-a99e-5369-9939-0b485b5608d2",
+        "name": "PixelTela BR",
+        "domain": "pixeltelabr.com",
+        "referenceUrl": "https://poki.com/zh",
+        "language": "pt-BR",
+        "enabled": true
+      },
+      {
+        "id": "997c5fcc-36cf-57b8-8db3-f2425f48d1cb",
+        "name": "Brasil Giro",
+        "domain": "brasilgiro.com",
+        "referenceUrl": "https://www.pcauto.com.cn/",
+        "language": "pt-BR",
+        "enabled": true
+      },
+      {
+        "id": "ac8ffd25-6d3a-5806-bf05-e1942ab8fe26",
+        "name": "Farol dos Slots",
+        "domain": "faroldoslots.com.br",
+        "referenceUrl": "https://zamsino.com/br/brazil/",
+        "language": "pt-BR",
+        "enabled": true
+      },
+      {
+        "id": "b39f512f-4fdc-5d06-81f9-a8481e1e9bf7",
+        "name": "TelaFlix Brasil",
+        "domain": "telaflixbrasil.com.br",
+        "referenceUrl": "https://www.behance.net/search/projects/slot%20brazil%20design?locale=zh_CN",
+        "language": "pt-BR",
+        "enabled": true
+      },
+      {
+        "id": "bb1472d9-8ba5-5663-b6ba-5d5fa07ea35f",
+        "name": "JogoPixel BR",
+        "domain": "jogopixelbr.com.br",
+        "referenceUrl": "https://slotcatalog.com/en/slot-themes/brazil",
+        "language": "pt-BR",
+        "enabled": true
+      },
+      {
+        "id": "bb60be7c-ac91-50dc-97c7-e57096a05724",
+        "name": "Universo Giro",
+        "domain": "universogiro.com.br",
+        "referenceUrl": "https://china.nba.cn/index",
+        "language": "pt-BR",
+        "enabled": true
+      },
+      {
+        "id": "bench_b1_arco",
+        "name": "Arco PG",
+        "domain": "arcopg.com.br",
+        "referenceUrl": "https://ir6.com.br/",
+        "language": "pt-BR",
+        "enabled": true
+      },
+      {
+        "id": "bench_b1_brisa",
+        "name": "Brisa 777",
+        "domain": "brisa777.com.br",
+        "referenceUrl": "https://betef.com.br/",
+        "language": "pt-BR",
+        "enabled": true
+      },
+      {
+        "id": "bench_b1_nexo",
+        "name": "Nexo PG",
+        "domain": "nexopg.com.br",
+        "referenceUrl": "https://2010b.com.br/",
+        "language": "pt-BR",
+        "enabled": true
+      },
+      {
+        "id": "bench_b1_pulso",
+        "name": "Pulso PG",
+        "domain": "pulsopg.com.br",
+        "referenceUrl": "https://valeu777.com.br/",
+        "language": "pt-BR",
+        "enabled": true
+      },
+      {
+        "id": "bench_b1_vela",
+        "name": "Vela PG",
+        "domain": "velapg.com.br",
+        "referenceUrl": "https://1859bet.com.br/",
+        "language": "pt-BR",
+        "enabled": true
+      },
+      {
+        "id": "bench_b2_brilho",
+        "name": "Brilho PG",
+        "domain": "brilhopg.com.br",
+        "referenceUrl": "https://28bet.com.br/",
+        "language": "pt-BR",
+        "enabled": true
+      },
+      {
+        "id": "bench_b2_lua",
+        "name": "Lua PG 777",
+        "domain": "luapg777.com.br",
+        "referenceUrl": "https://1994win.com.br/",
+        "language": "pt-BR",
+        "enabled": true
+      },
+      {
+        "id": "bench_b2_ritmo",
+        "name": "Ritmo 777",
+        "domain": "ritmo777.com.br",
+        "referenceUrl": "https://3355win.com.br/",
+        "language": "pt-BR",
+        "enabled": true
+      },
+      {
+        "id": "bench_b2_trevo",
+        "name": "Trevo PG 777",
+        "domain": "trevopg777.com.br",
+        "referenceUrl": "https://36slots.com.br/",
+        "language": "pt-BR",
+        "enabled": true
+      },
+      {
+        "id": "bench_b2_viva",
+        "name": "Viva PG 777",
+        "domain": "vivapg777.com.br",
+        "referenceUrl": "https://777lily.com.br/",
+        "language": "pt-BR",
+        "enabled": true
+      },
+      {
+        "id": "c085ed7c-3ef2-5b8f-bfe5-6c51631a74e6",
+        "name": "Cine Tela Viva",
+        "domain": "cinetelaviva.com.br",
+        "referenceUrl": "https://www.bbc.com/news/topics/cmj34zmw77wt",
+        "language": "pt-BR",
+        "enabled": true
+      },
+      {
+        "id": "c0e10e92-5a4a-5eeb-b000-8e23b2e83449",
+        "name": "Jogos Radar",
+        "domain": "jogosradar.com",
+        "referenceUrl": "https://www.qimao.com/",
+        "language": "pt-BR",
+        "enabled": true
+      },
+      {
+        "id": "c22c09d4-8353-5ac9-9a5d-c04a643d39c6",
+        "name": "Rota dos Jogos",
+        "domain": "rotadosjogos.com.br",
+        "referenceUrl": "https://www.infomoney.com.br/",
+        "language": "pt-BR",
+        "enabled": true
+      },
+      {
+        "id": "d915164b-f930-52ca-bc4f-c018807ca57c",
+        "name": "Mapa dos Slots",
+        "domain": "mapadosslots.com.br",
+        "referenceUrl": "https://www.ali213.net/",
+        "language": "pt-BR",
+        "enabled": true
+      },
+      {
+        "id": "indo_alunslot",
+        "name": "Alun Slot",
+        "domain": "alunslot.com",
+        "referenceUrl": "https://bet44k.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_cerahspin",
+        "name": "Cerah Spin",
+        "domain": "cerahspin.com",
+        "referenceUrl": "https://387u.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_embunspin",
+        "name": "Embun Spin",
+        "domain": "embunspin.com",
+        "referenceUrl": "https://1948bet.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_jackpotrimba",
+        "name": "Jackpot Rimba",
+        "domain": "jackpotrimba.id",
+        "referenceUrl": "https://bebida777.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_kasinoaruna",
+        "name": "Kasino Aruna",
+        "domain": "kasinoaruna.com",
+        "referenceUrl": "https://56zc.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_kasinokilau",
+        "name": "Kasino Kilau",
+        "domain": "kasinokilau.com",
+        "referenceUrl": "https://br170.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_kasinopijar",
+        "name": "Kasino Pijar",
+        "domain": "kasinopijar.com",
+        "referenceUrl": "https://136win.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_kasinosenja",
+        "name": "Kasino Senja",
+        "domain": "kasinosenja.id",
+        "referenceUrl": "https://jxbet.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_kilaujackpot",
+        "name": "Kilau Jackpot",
+        "domain": "kilaujackpot.id",
+        "referenceUrl": "https://suco777.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_kiranaspin",
+        "name": "Kirana Spin",
+        "domain": "kiranaspin.com",
+        "referenceUrl": "https://bet5055.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_koinlentera",
+        "name": "Koin Lentera",
+        "domain": "koinlentera.com",
+        "referenceUrl": "https://47qq.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_koinpijar",
+        "name": "Koin Pijar",
+        "domain": "koinpijar.id",
+        "referenceUrl": "https://sss55.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_lenterareel",
+        "name": "Lentera Reel",
+        "domain": "lenterareel.com",
+        "referenceUrl": "https://535bet.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_mahkotareel",
+        "name": "Mahkota Reel",
+        "domain": "mahkotareel.com",
+        "referenceUrl": "https://bet5u.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_mahkotaspin",
+        "name": "Mahkota Spin",
+        "domain": "mahkotaspin.id",
+        "referenceUrl": "https://okpg.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_putaremas",
+        "name": "Putar Emas",
+        "domain": "putaremas.id",
+        "referenceUrl": "https://win3e.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_putarhoki",
+        "name": "Putar Hoki",
+        "domain": "putarhoki.id",
+        "referenceUrl": "https://tqwin.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_putarpermata",
+        "name": "Putar Permata",
+        "domain": "putarpermata.com",
+        "referenceUrl": "https://49bet.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_reelceria",
+        "name": "Reel Ceria",
+        "domain": "reelceria.id",
+        "referenceUrl": "https://pk77.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_reelnusa",
+        "name": "Reel Nusa",
+        "domain": "reelnusa.id",
+        "referenceUrl": "https://clc777.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_reelpelangi",
+        "name": "Reel Pelangi",
+        "domain": "reelpelangi.id",
+        "referenceUrl": "https://jzjz.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_reelrimba",
+        "name": "Reel Rimba",
+        "domain": "reelrimba.com",
+        "referenceUrl": "https://1558bet.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_reelsenja",
+        "name": "Reel Senja",
+        "domain": "reelsenja.com",
+        "referenceUrl": "https://chc777.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_slotaruna",
+        "name": "Slot Aruna",
+        "domain": "slotaruna.id",
+        "referenceUrl": "https://js55.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_slotlentera",
+        "name": "Slot Lentera",
+        "domain": "slotlentera.id",
+        "referenceUrl": "https://u7pg.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_slotmentari",
+        "name": "Slot Mentari",
+        "domain": "slotmentari.id",
+        "referenceUrl": "https://n995.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_slotseruni",
+        "name": "Slot Seruni",
+        "domain": "slotseruni.com",
+        "referenceUrl": "https://10game.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_spinpermata",
+        "name": "Spin Permata",
+        "domain": "spinpermata.id",
+        "referenceUrl": "https://ff7g.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_spinseruni",
+        "name": "Spin Seruni",
+        "domain": "spinseruni.id",
+        "referenceUrl": "https://5588bet.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "indo_tirtareel",
+        "name": "Tirta Reel",
+        "domain": "tirtareel.com",
+        "referenceUrl": "https://2rbet.com.br/",
+        "language": "id",
+        "enabled": true
+      },
+      {
+        "id": "region_akashslots",
+        "name": "Akash Slots",
+        "domain": "akashslots.com",
+        "referenceUrl": "https://552xbet.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_alonslots",
+        "name": "Alon Slots",
+        "domain": "alonslots.com",
+        "referenceUrl": "https://148betbet.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_amihanbet",
+        "name": "Amihan Bet",
+        "domain": "amihanbet.com",
+        "referenceUrl": "https://79ffbet.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_bijoyslots",
+        "name": "Bijoy Slots",
+        "domain": "bijoyslots.com",
+        "referenceUrl": "https://888oxebet.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_bituinslots",
+        "name": "Bituin Slots",
+        "domain": "bituinslots.com",
+        "referenceUrl": "https://own777bet.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_bokulbet",
+        "name": "Bokul Bet",
+        "domain": "bokulbet.com",
+        "referenceUrl": "https://23betbet.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_bongoslots",
+        "name": "Bongo Slots",
+        "domain": "bongoslots.com",
+        "referenceUrl": "https://75bet.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_cebuslots",
+        "name": "Cebu Slots",
+        "domain": "cebuslots.com",
+        "referenceUrl": "https://66vip.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_chomokslots",
+        "name": "Chomok Slots",
+        "domain": "chomokslots.com",
+        "referenceUrl": "https://rioaa.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_dalisaybet",
+        "name": "Dalisay Bet",
+        "domain": "dalisaybet.com",
+        "referenceUrl": "https://516betbet.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_davaoslots",
+        "name": "Davao Slots",
+        "domain": "davaoslots.com",
+        "referenceUrl": "https://26hbet.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_dhakaslots",
+        "name": "Dhaka Slots",
+        "domain": "dhakaslots.com",
+        "referenceUrl": "https://8020bet.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_dilagslots",
+        "name": "Dilag Slots",
+        "domain": "dilagslots.com",
+        "referenceUrl": "https://iiikf.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_fagunslots",
+        "name": "Fagun Slots",
+        "domain": "fagunslots.com",
+        "referenceUrl": "https://6777brl.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_gintoslots",
+        "name": "Ginto Slots",
+        "domain": "gintoslots.com",
+        "referenceUrl": "https://89e.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_habagatbet",
+        "name": "Habagat Bet",
+        "domain": "habagatbet.com",
+        "referenceUrl": "https://w1fff.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_harayabet",
+        "name": "Haraya Bet",
+        "domain": "harayabet.com",
+        "referenceUrl": "https://70gamebet.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_himigbet",
+        "name": "Himig Bet",
+        "domain": "himigbet.com",
+        "referenceUrl": "https://t111bet.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_hirangbet",
+        "name": "Hirang Bet",
+        "domain": "hirangbet.com",
+        "referenceUrl": "https://7cattle.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_hirayaslots",
+        "name": "Hiraya Slots",
+        "domain": "hirayaslots.com",
+        "referenceUrl": "https://5678kbet.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_hiwagabet",
+        "name": "Hiwaga Bet",
+        "domain": "hiwagabet.com",
+        "referenceUrl": "https://amourpg.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_hiyasslots",
+        "name": "Hiyas Slots",
+        "domain": "hiyasslots.com",
+        "referenceUrl": "https://55simbet.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_jamunaslots",
+        "name": "Jamuna Slots",
+        "domain": "jamunaslots.com",
+        "referenceUrl": "https://888roxobet.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_jhilikbet",
+        "name": "Jhilik Bet",
+        "domain": "jhilikbet.com",
+        "referenceUrl": "https://121betbet.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_jhinukbet",
+        "name": "Jhinuk Bet",
+        "domain": "jhinukbet.com",
+        "referenceUrl": "https://94a.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_jochhonabet",
+        "name": "Jochhona Bet",
+        "domain": "jochhonabet.com",
+        "referenceUrl": "https://818p.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_khulnaslots",
+        "name": "Khulna Slots",
+        "domain": "khulnaslots.com",
+        "referenceUrl": "https://t44bet.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_kislapslots",
+        "name": "Kislap Slots",
+        "domain": "kislapslots.com",
+        "referenceUrl": "https://7700betbet.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_kusumslots",
+        "name": "Kusum Slots",
+        "domain": "kusumslots.com",
+        "referenceUrl": "https://522betbet.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_ligayaslots",
+        "name": "Ligaya Slots",
+        "domain": "ligayaslots.com",
+        "referenceUrl": "https://34bet.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_liwaywaybet",
+        "name": "Liwayway Bet",
+        "domain": "liwaywaybet.com",
+        "referenceUrl": "https://444tigerbet.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_luzonslots",
+        "name": "Luzon Slots",
+        "domain": "luzonslots.com",
+        "referenceUrl": "https://888boabet.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_mahikaslots",
+        "name": "Mahika Slots",
+        "domain": "mahikaslots.com",
+        "referenceUrl": "https://9fgame.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_meghnaslots",
+        "name": "Meghna Slots",
+        "domain": "meghnaslots.com",
+        "referenceUrl": "https://95ybet.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_meghslots",
+        "name": "Megh Slots",
+        "domain": "meghslots.com",
+        "referenceUrl": "https://wow55.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_mindanaoslots",
+        "name": "Mindanao Slots",
+        "domain": "mindanaoslots.com",
+        "referenceUrl": "https://777rr.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_mitalibet",
+        "name": "Mitali Bet",
+        "domain": "mitalibet.com",
+        "referenceUrl": "https://t22bet.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_mutyaslots",
+        "name": "Mutya Slots",
+        "domain": "mutyaslots.com",
+        "referenceUrl": "https://518betbet.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_nodislots",
+        "name": "Nodi Slots",
+        "domain": "nodislots.com",
+        "referenceUrl": "https://6r6rbet.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_notunslots",
+        "name": "Notun Slots",
+        "domain": "notunslots.com",
+        "referenceUrl": "https://xt7.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_padmaslots",
+        "name": "Padma Slots",
+        "domain": "padmaslots.com",
+        "referenceUrl": "https://zz789.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_perlasslots",
+        "name": "Perlas Slots",
+        "domain": "perlasslots.com",
+        "referenceUrl": "https://35cbet.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_pinasslots",
+        "name": "Pinas Slots",
+        "domain": "pinasslots.com",
+        "referenceUrl": "https://s29.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_polashbet",
+        "name": "Polash Bet",
+        "domain": "polashbet.com",
+        "referenceUrl": "https://9ffff.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_rangpurslots",
+        "name": "Rangpur Slots",
+        "domain": "rangpurslots.com",
+        "referenceUrl": "https://88uut.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_ronginbet",
+        "name": "Rongin Bet",
+        "domain": "ronginbet.com",
+        "referenceUrl": "https://43rbet.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_rupalibet",
+        "name": "Rupali Bet",
+        "domain": "rupalibet.com",
+        "referenceUrl": "https://praca777.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_rupshaslots",
+        "name": "Rupsha Slots",
+        "domain": "rupshaslots.com",
+        "referenceUrl": "https://aggpg.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_saganaslots",
+        "name": "Sagana Slots",
+        "domain": "saganaslots.com",
+        "referenceUrl": "https://6rbet.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_shiulibet",
+        "name": "Shiuli Bet",
+        "domain": "shiulibet.com",
+        "referenceUrl": "https://888suabet.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_shokalslots",
+        "name": "Shokal Slots",
+        "domain": "shokalslots.com",
+        "referenceUrl": "https://dm779.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_shonarbet",
+        "name": "Shonar Bet",
+        "domain": "shonarbet.com",
+        "referenceUrl": "https://9bm.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_shonaslots",
+        "name": "Shona Slots",
+        "domain": "shonaslots.com",
+        "referenceUrl": "https://665a.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_silahisbet",
+        "name": "Silahis Bet",
+        "domain": "silahisbet.com",
+        "referenceUrl": "https://rei99.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_silakbobet",
+        "name": "Silakbo Bet",
+        "domain": "silakbobet.com",
+        "referenceUrl": "https://255bet.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_sinagslots",
+        "name": "Sinag Slots",
+        "domain": "sinagslots.com",
+        "referenceUrl": "https://rumpg.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_sobujslots",
+        "name": "Sobuj Slots",
+        "domain": "sobujslots.com",
+        "referenceUrl": "https://baixo777.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_sylhetslots",
+        "name": "Sylhet Slots",
+        "domain": "sylhetslots.com",
+        "referenceUrl": "https://888iwcbet.com.br/",
+        "language": "bn-BD",
+        "enabled": true
+      },
+      {
+        "id": "region_talaslots",
+        "name": "Tala Slots",
+        "domain": "talaslots.com",
+        "referenceUrl": "https://617betbet.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      },
+      {
+        "id": "region_visayasslots",
+        "name": "Visayas Slots",
+        "domain": "visayasslots.com",
+        "referenceUrl": "https://888cpfbet.com.br/",
+        "language": "en-PH",
+        "enabled": true
+      }
+    ],
+    "counts": {
+      "sites": 115,
+      "articles": 17051,
+      "published": 17051,
+      "analytics_sites": 115
+    }
+  },
+  "disk": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/vda2       469G  452G  7.2G  99% /\n",
+  "memory": "               total        used        free      shared  buff/cache   available\nMem:           24023       16085        1776          24        6600        7937\nSwap:           8191         727        7464\n",
+  "gatewaySha256": "14f593b0fdbba8e69e815a3a98e807fcbf777f72a70f74ed685062c38221abe2"
+}

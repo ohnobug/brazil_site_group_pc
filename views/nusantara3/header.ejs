@@ -1,0 +1,5 @@
+<header class="r-header">
+ <a class="r-brand" href="/"><img src="/nusantara3/brands/<%= profile.key %>.svg" width="48" height="48" alt=""><span><%= profile.name %><small>Pustaka permainan & panduan</small></span></a>
+ <nav aria-label="Navigasi utama"><a href="/" <%- pathname==='/'?'aria-current="page"':'' %>>Beranda</a><a href="/games" <%- pathname==='/games'?'aria-current="page"':'' %>>Jelajahi</a><a href="/guides" <%- pathname==='/guides'?'aria-current="page"':'' %>>Panduan</a><a href="/about">Tentang</a></nav>
+ <form class="r-search" action="/search" method="get"><label class="r-sr" for="site-search">Cari panduan</label><input id="site-search" name="q" value="<%= q %>" type="search" placeholder="Cari bacaan…"><button aria-label="Cari panduan" type="submit">↗</button></form>
+</header>

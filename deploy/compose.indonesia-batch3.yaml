@@ -1,0 +1,2081 @@
+{
+  "name": "brazil-indo3",
+  "services": {
+    "indo3-reelkemuning": {
+      "image": "${INDO3_REELKEMUNING_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "reelkemuning.com",
+        "SITE_VIEW": "${INDO3_REELKEMUNING_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "reelkemuning.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/reelkemuning",
+          "target": "/app/public/nusantara3/source/reelkemuning",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-reelseroja": {
+      "image": "${INDO3_REELSEROJA_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "reelseroja.com",
+        "SITE_VIEW": "${INDO3_REELSEROJA_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "reelseroja.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/reelseroja",
+          "target": "/app/public/nusantara3/source/reelseroja",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-reeltambora": {
+      "image": "${INDO3_REELTAMBORA_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "reeltambora.com",
+        "SITE_VIEW": "${INDO3_REELTAMBORA_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "reeltambora.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/reeltambora",
+          "target": "/app/public/nusantara3/source/reeltambora",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-reelsamirana": {
+      "image": "${INDO3_REELSAMIRANA_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "reelsamirana.com",
+        "SITE_VIEW": "${INDO3_REELSAMIRANA_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "reelsamirana.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/reelsamirana",
+          "target": "/app/public/nusantara3/source/reelsamirana",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-reelsuralaya": {
+      "image": "${INDO3_REELSURALAYA_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "reelsuralaya.com",
+        "SITE_VIEW": "${INDO3_REELSURALAYA_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "reelsuralaya.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/reelsuralaya",
+          "target": "/app/public/nusantara3/source/reelsuralaya",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-reelmahitala": {
+      "image": "${INDO3_REELMAHITALA_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "reelmahitala.com",
+        "SITE_VIEW": "${INDO3_REELMAHITALA_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "reelmahitala.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/reelmahitala",
+          "target": "/app/public/nusantara3/source/reelmahitala",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-spinsamirana": {
+      "image": "${INDO3_SPINSAMIRANA_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "spinsamirana.com",
+        "SITE_VIEW": "${INDO3_SPINSAMIRANA_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "spinsamirana.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/spinsamirana",
+          "target": "/app/public/nusantara3/source/spinsamirana",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-putarkemuning": {
+      "image": "${INDO3_PUTARKEMUNING_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "putarkemuning.com",
+        "SITE_VIEW": "${INDO3_PUTARKEMUNING_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "putarkemuning.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/putarkemuning",
+          "target": "/app/public/nusantara3/source/putarkemuning",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-putartambora": {
+      "image": "${INDO3_PUTARTAMBORA_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "putartambora.com",
+        "SITE_VIEW": "${INDO3_PUTARTAMBORA_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "putartambora.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/putartambora",
+          "target": "/app/public/nusantara3/source/putartambora",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-kasinoaksara": {
+      "image": "${INDO3_KASINOAKSARA_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "kasinoaksara.com",
+        "SITE_VIEW": "${INDO3_KASINOAKSARA_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "kasinoaksara.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/kasinoaksara",
+          "target": "/app/public/nusantara3/source/kasinoaksara",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-kasinosembada": {
+      "image": "${INDO3_KASINOSEMBADA_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "kasinosembada.com",
+        "SITE_VIEW": "${INDO3_KASINOSEMBADA_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "kasinosembada.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/kasinosembada",
+          "target": "/app/public/nusantara3/source/kasinosembada",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-slotwirama": {
+      "image": "${INDO3_SLOTWIRAMA_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "slotwirama.com",
+        "SITE_VIEW": "${INDO3_SLOTWIRAMA_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "slotwirama.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/slotwirama",
+          "target": "/app/public/nusantara3/source/slotwirama",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-slotprabaswara": {
+      "image": "${INDO3_SLOTPRABASWARA_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "slotprabaswara.com",
+        "SITE_VIEW": "${INDO3_SLOTPRABASWARA_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "slotprabaswara.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/slotprabaswara",
+          "target": "/app/public/nusantara3/source/slotprabaswara",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-slotsembada": {
+      "image": "${INDO3_SLOTSEMBADA_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "slotsembada.com",
+        "SITE_VIEW": "${INDO3_SLOTSEMBADA_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "slotsembada.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/slotsembada",
+          "target": "/app/public/nusantara3/source/slotsembada",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-koincempaka": {
+      "image": "${INDO3_KOINCEMPAKA_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "koincempaka.com",
+        "SITE_VIEW": "${INDO3_KOINCEMPAKA_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "koincempaka.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/koincempaka",
+          "target": "/app/public/nusantara3/source/koincempaka",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-koinseroja": {
+      "image": "${INDO3_KOINSEROJA_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "koinseroja.com",
+        "SITE_VIEW": "${INDO3_KOINSEROJA_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "koinseroja.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/koinseroja",
+          "target": "/app/public/nusantara3/source/koinseroja",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-jackpotkenari": {
+      "image": "${INDO3_JACKPOTKENARI_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "jackpotkenari.com",
+        "SITE_VIEW": "${INDO3_JACKPOTKENARI_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "jackpotkenari.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/jackpotkenari",
+          "target": "/app/public/nusantara3/source/jackpotkenari",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-jackpottambora": {
+      "image": "${INDO3_JACKPOTTAMBORA_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "jackpottambora.com",
+        "SITE_VIEW": "${INDO3_JACKPOTTAMBORA_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "jackpottambora.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/jackpottambora",
+          "target": "/app/public/nusantara3/source/jackpottambora",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-betkemuning": {
+      "image": "${INDO3_BETKEMUNING_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "betkemuning.com",
+        "SITE_VIEW": "${INDO3_BETKEMUNING_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "betkemuning.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/betkemuning",
+          "target": "/app/public/nusantara3/source/betkemuning",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-betseroja": {
+      "image": "${INDO3_BETSEROJA_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "betseroja.com",
+        "SITE_VIEW": "${INDO3_BETSEROJA_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "betseroja.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/betseroja",
+          "target": "/app/public/nusantara3/source/betseroja",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-nirmalaspin": {
+      "image": "${INDO3_NIRMALASPIN_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "nirmalaspin.com",
+        "SITE_VIEW": "${INDO3_NIRMALASPIN_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "nirmalaspin.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/nirmalaspin",
+          "target": "/app/public/nusantara3/source/nirmalaspin",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-merantireel": {
+      "image": "${INDO3_MERANTIREEL_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "merantireel.com",
+        "SITE_VIEW": "${INDO3_MERANTIREEL_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "merantireel.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/merantireel",
+          "target": "/app/public/nusantara3/source/merantireel",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-serojareel": {
+      "image": "${INDO3_SEROJAREEL_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "serojareel.com",
+        "SITE_VIEW": "${INDO3_SEROJAREEL_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "serojareel.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/serojareel",
+          "target": "/app/public/nusantara3/source/serojareel",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-tarunareel": {
+      "image": "${INDO3_TARUNAREEL_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "tarunareel.com",
+        "SITE_VIEW": "${INDO3_TARUNAREEL_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "tarunareel.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/tarunareel",
+          "target": "/app/public/nusantara3/source/tarunareel",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-nayakaspin": {
+      "image": "${INDO3_NAYAKASPIN_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "nayakaspin.com",
+        "SITE_VIEW": "${INDO3_NAYAKASPIN_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "nayakaspin.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/nayakaspin",
+          "target": "/app/public/nusantara3/source/nayakaspin",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-pradanareel": {
+      "image": "${INDO3_PRADANAREEL_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "pradanareel.com",
+        "SITE_VIEW": "${INDO3_PRADANAREEL_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "pradanareel.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/pradanareel",
+          "target": "/app/public/nusantara3/source/pradanareel",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-embunreel": {
+      "image": "${INDO3_EMBUNREEL_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "embunreel.com",
+        "SITE_VIEW": "${INDO3_EMBUNREEL_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "embunreel.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/embunreel",
+          "target": "/app/public/nusantara3/source/embunreel",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-slotgemintang": {
+      "image": "${INDO3_SLOTGEMINTANG_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "slotgemintang.com",
+        "SITE_VIEW": "${INDO3_SLOTGEMINTANG_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "slotgemintang.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/slotgemintang",
+          "target": "/app/public/nusantara3/source/slotgemintang",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-kasinosemarak": {
+      "image": "${INDO3_KASINOSEMARAK_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "kasinosemarak.com",
+        "SITE_VIEW": "${INDO3_KASINOSEMARAK_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "kasinosemarak.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/kasinosemarak",
+          "target": "/app/public/nusantara3/source/kasinosemarak",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "indo3-harimaureel": {
+      "image": "${INDO3_HARIMAUREEL_IMAGE}",
+      "command": [
+        "node",
+        "dist/src/nusantara3-site.js"
+      ],
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 128,
+      "mem_limit": "192m",
+      "mem_reservation": "48m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=16m"
+      ],
+      "environment": {
+        "NODE_ENV": "production",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "SITE_DOMAIN": "harimaureel.com",
+        "SITE_VIEW": "${INDO3_HARIMAUREEL_VIEW:-rich}",
+        "API_BASE": "http://api:8000",
+        "NODE_OPTIONS": "--max-old-space-size=128"
+      },
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "20s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "10m",
+          "max-file": "3"
+        }
+      },
+      "labels": {
+        "site-group.batch": "indonesia-batch3-20261212",
+        "site-group.domain": "harimaureel.com",
+        "site-group.managed-by": "unified-brazil-admin"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/indonesia-batch3-20261212/harimaureel",
+          "target": "/app/public/nusantara3/source/harimaureel",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    }
+  },
+  "networks": {
+    "backend": {
+      "external": true,
+      "name": "brazil-platform"
+    }
+  }
+}

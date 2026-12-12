@@ -1,0 +1,11 @@
+<% const picks=articles.filter(e=>!['policy','bonus','account'].includes(e.kind)).slice(0,3); %>
+<section class="r-hero">
+ <div class="r-hero-copy"><p class="r-eyebrow"><span class="r-dot"></span> Pustaka independen / Indonesia</p><h1><%= heading %></h1><p class="r-hero-description">Jelajahi penjelasan, pahami fitur, dan temukan panduan yang mudah dibaca dalam Bahasa Indonesia.</p><div class="r-actions"><a class="r-button" href="/directory">Jelajahi panduan <span aria-hidden="true">↗</span></a><a class="r-text-link" href="/about">Kenali <%= profile.name %> →</a></div><p class="r-edition"><%= entries.length %> halaman bacaan · Bahasa Indonesia</p></div>
+ <% if(designFamily==='observatory'){ %>
+ <div class="r-observatory-art" aria-hidden="true"><div class="r-orbit r-orbit-one"></div><div class="r-orbit r-orbit-two"></div><div class="r-orbit-center"><img src="/nusantara3/brands/<%= profile.key %>.svg" width="110" height="110" alt=""><span><%= profile.name %></span><small>JELAJAHI / PAHAMI / BACA</small></div><span class="r-orbit-tag r-tag-one">01 / Fitur</span><span class="r-orbit-tag r-tag-two">02 / Panduan</span><span class="r-orbit-tag r-tag-three">03 / Wawasan</span></div>
+ <% }else if(designFamily==='botanical'){ %>
+ <div class="r-botanical-art"><div class="r-petal r-petal-a"></div><div class="r-petal r-petal-b"></div><div class="r-botanical-note"><img src="/nusantara3/brands/<%= profile.key %>.svg" width="64" height="64" alt=""><p>Bacaan yang memberi<br><em>ruang untuk memahami.</em></p><span>Catatan untuk pembaca Indonesia</span></div></div>
+ <% }else{ %>
+ <aside class="r-dispatch-index"><p class="r-eyebrow">Mulai dari sini / 01—03</p><% for(const [i,e] of picks.entries()){ %><a href="<%= e.path %>"><span>0<%= i+1 %></span><strong><%= e.title.split(' · ')[0] %></strong><b aria-hidden="true">↗</b></a><% } %><a class="r-dispatch-all" href="/directory">Lihat seluruh pustaka →</a></aside>
+ <% } %>
+</section>
