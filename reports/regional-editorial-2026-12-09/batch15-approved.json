@@ -1,0 +1,464 @@
+{
+  "batchId": "regional-editorial-20261212-15",
+  "createdAt": "2026-12-12T13:30:14.182Z",
+  "siteIds": [
+    "region_sinagslots",
+    "region_perlasslots",
+    "region_gintoslots",
+    "region_talaslots",
+    "region_alonslots",
+    "region_ligayaslots",
+    "region_kislapslots",
+    "region_saganaslots",
+    "region_bituinslots",
+    "region_mutyaslots",
+    "region_cebuslots",
+    "region_luzonslots",
+    "region_davaoslots",
+    "region_pinasslots",
+    "region_visayasslots",
+    "region_mindanaoslots",
+    "region_mahikaslots",
+    "region_dilagslots",
+    "region_hirayaslots",
+    "region_hiyasslots",
+    "region_harayabet",
+    "region_hiwagabet",
+    "region_silahisbet",
+    "region_dalisaybet",
+    "region_liwaywaybet",
+    "region_silakbobet",
+    "region_amihanbet",
+    "region_habagatbet",
+    "region_himigbet",
+    "region_hirangbet",
+    "region_padmaslots",
+    "region_meghnaslots",
+    "region_jamunaslots",
+    "region_bongoslots",
+    "region_dhakaslots",
+    "region_sylhetslots",
+    "region_khulnaslots",
+    "region_akashslots",
+    "region_nodislots",
+    "region_meghslots",
+    "region_shonaslots",
+    "region_rangpurslots",
+    "region_kusumslots",
+    "region_fagunslots",
+    "region_notunslots",
+    "region_sobujslots",
+    "region_chomokslots",
+    "region_bijoyslots",
+    "region_shokalslots",
+    "region_rupshaslots",
+    "region_jhilikbet",
+    "region_jochhonabet",
+    "region_ronginbet",
+    "region_rupalibet",
+    "region_shonarbet",
+    "region_polashbet",
+    "region_bokulbet",
+    "region_shiulibet",
+    "region_jhinukbet",
+    "region_mitalibet"
+  ],
+  "patches": [
+    {
+      "id": "region_art_bituinslots_ab2b99c67823e4",
+      "siteId": "region_bituinslots",
+      "domain": "bituinslots.com",
+      "path": "/policies/safer-play-and-informed-reading",
+      "kind": "policy",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "15e749a797fc821b3f5df773d00a9bb1bf873b123a0bf25511245bb04a5c240c",
+      "before": {
+        "title": "Safer play and informed reading · Bituin Slots",
+        "summary": "Information for readers in the Philippines about this guide website and its scope.",
+        "body": "<h2>Keep games in perspective</h2><p>Game descriptions explain features and rules. They do not guarantee outcomes, offer income or establish that a service is available to you in the Philippines.</p><h2>Set boundaries</h2><p>Set limits on time and spending, take regular breaks and do not chase losses. If an activity is causing distress or financial pressure, step away and seek support from someone you trust.</p><h2>Check before acting</h2><p>Read the relevant provider’s current terms and check the requirements that apply to you. This website does not accept deposits or wagers and does not process withdrawals.</p>"
+      },
+      "changes": {
+        "title": "Safer Play: Reading Game Artwork and Setting Personal Limits",
+        "summary": "A practical guide to reading game artwork critically, understanding what visual material does and does not prove, and setting healthy boundaries around play.",
+        "body": "<h2>Why Artwork Alone Is Not Enough</h2><p>A promotional image, screenshot or paytable graphic can show a theme, a printed title or particular rule labels. It is still worth separating what is actually visible from what you infer. One image does not establish a complete current rule set, the operator's applicable configuration, or availability to a reader in the Philippines. Read a feature explanation alongside the relevant rules rather than turning a visual impression into an expected result.</p><p>Provider descriptions can help explain documented mechanics, but a description does not guarantee a winning outcome or establish that a particular service is available to you. Use the image to identify questions worth checking, and keep the question of participation separate from understanding the artwork.</p><h2>Reading Artwork Critically</h2><p>Here are questions worth asking when you encounter game art:</p><ul><li><strong>Does the image name a specific edition?</strong> Some artwork visibly references a different version or regional variant of a game. If the logo or text on the image identifies a particular edition, that edition may have different rules from the one you are researching.</li><li><strong>Is the art current?</strong> Promotional materials can become outdated. A screenshot from an earlier release may not reflect updated features or mechanics.</li><li><strong>Does the artwork make claims about availability?</strong> Visual material is not a licence document. It cannot confirm regulatory status or country availability.</li></ul><p>These are hypothetical scenarios, but they illustrate why relying solely on what an image shows can lead to incorrect assumptions.</p><h2>Set Boundaries Before You Engage</h2><p>Regardless of what any game image or description tells you, the most important step is deciding your own limits. Set clear boundaries on time and spending. Take regular breaks. Do not chase losses. If an activity is causing distress or financial pressure, step away and talk to someone you trust.</p><h2>Check Before Acting</h2><p>Read the relevant provider's current terms and conditions directly. Verify the requirements that apply to your situation. This website does not accept deposits or wagers, does not process withdrawals, and does not create gaming accounts. If you have questions about our editorial process, you can reach us through our <a href=\"/contact\">contact page</a>.</p>"
+      },
+      "afterBodySha256": "8e5586edb558eef9463e010d46b48a10594621d221a25467241bbcfc2f5efd50",
+      "sources": [],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-12T13:30:14.120Z",
+        "words": 340,
+        "minimumSourceWords": 231,
+        "reviewMode": "description",
+        "noImagesInSource": true,
+        "scope": "Full source and draft read. Corrected privacy and message-storage descriptions, editorial scope and unsupported universal claims. Source-sized policy coverage retained; no media changes."
+      }
+    },
+    {
+      "id": "region_art_mindanaoslots_b82952b97ac953",
+      "siteId": "region_mindanaoslots",
+      "domain": "mindanaoslots.com",
+      "path": "/policies/privacy-and-visit-statistics",
+      "kind": "policy",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "e9b570a27ce3590af680f190a8ab78301110955bad22be7a1aca6c3300d21590",
+      "before": {
+        "title": "Privacy and visit statistics · Mindanao Slots",
+        "summary": "Information for readers in the Philippines about this guide website and its scope.",
+        "body": "<h2>Reading without an account</h2><p>This information website is written for readers in the Philippines. You can read its pages without registering, signing in or providing payment information.</p><h2>Visit statistics</h2><p>We use Umami visit statistics to understand readership. The web server also processes technical access information when delivering pages. Do not enter passwords, identity documents or payment details into this website.</p><h2>Other websites</h2><p>References may link to other websites. Their account features, operating terms and privacy practices belong to those providers. Check the information on the destination website before sharing data.</p>"
+      },
+      "changes": {
+        "title": "Privacy and Visit Statistics on Mindanao Slots: What Is Verified and What Belongs Elsewhere",
+        "summary": "How Mindanao Slots separates page-visit statistics, server access information and private editorial messages, and why external websites have their own data practices.",
+        "body": "<h2>A Reader's Dilemma: Which Privacy Rules Apply Here?</h2><p>Imagine a reader in Davao who opens an article on this site, then clicks a link to an external page that mentions bonuses and account registration. She wonders: does this site collect her name? Does the linked page follow the same privacy rules? These are fair questions, and the answer depends on distinguishing what Mindanao Slots actually does from what other websites promise.</p><h2>What This Site Does — and Does Not Do</h2><p>Mindanao Slots publishes informational articles about slot games for readers in the Philippines. The site does not accept wagers, does not accept deposits, does not handle withdrawals, does not create gaming accounts, and does not distribute any independent application package. Every page can be read without registering, signing in, or providing payment information.</p><h2>Visit Statistics and Data Handling</h2><p>The site uses <strong>Umami visit statistics</strong> to understand readership, including page visits. The web server also processes technical access information when delivering content. These are distinct from a message you deliberately submit: message text is not included in Umami tracking events, but a submitted message is stored for editorial review.</p><p>Because the site does not operate accounts or process transactions, there is no reason to enter passwords, identity documents, or payment details into any page here. If a form ever asks for such information, treat it as unexpected and do not submit it.</p><h2>Separating Verified Details from Unverified Promises</h2><p>An external page may describe account features, payment services or promotions. Those statements belong to its operator. Following a reference from this information site does not transfer this site's contact-form arrangements or privacy explanation to that destination.</p><p>When an article links to another website, the privacy practices, operating terms, and account features of that destination are governed entirely by that provider. Review the information on the destination site before sharing any personal data there.</p><h2>Editorial Contact</h2><p>If you spot an error or have a correction, the <a href=\"/contact\">contact page</a> is available for editorial messages. This channel is for corrections to this site's content, not for operator or casino support.</p><h2>Private Editorial Messages</h2><p>A message and any optional name are retained in the private site management system, where website administrators can review feedback and follow up on corrections. This is not a public comment board. No email address is requested by the form, and without a return contact the team cannot reply directly; a correction may instead appear on the relevant page. Do not send sensitive account, identity or payment information.</p><p>Message storage and form-security cookies serve different purposes. The cookie lifetime is not a promised retention period for messages or access logs. This notice does not specify a fixed deletion schedule for those records.</p>"
+      },
+      "afterBodySha256": "a7c22e7ffe1b59eebf64560739a7041f72d4036164357831a378c29e3e801265",
+      "sources": [],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-12T13:30:14.129Z",
+        "words": 436,
+        "minimumSourceWords": 234,
+        "reviewMode": "description",
+        "noImagesInSource": true,
+        "scope": "Full source and draft read. Corrected privacy and message-storage descriptions, editorial scope and unsupported universal claims. Source-sized policy coverage retained; no media changes."
+      }
+    },
+    {
+      "id": "region_art_mutyaslots_ab2b99c67823e4",
+      "siteId": "region_mutyaslots",
+      "domain": "mutyaslots.com",
+      "path": "/policies/safer-play-and-informed-reading",
+      "kind": "policy",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "15e749a797fc821b3f5df773d00a9bb1bf873b123a0bf25511245bb04a5c240c",
+      "before": {
+        "title": "Safer play and informed reading · Mutya Slots",
+        "summary": "Information for readers in the Philippines about this guide website and its scope.",
+        "body": "<h2>Keep games in perspective</h2><p>Game descriptions explain features and rules. They do not guarantee outcomes, offer income or establish that a service is available to you in the Philippines.</p><h2>Set boundaries</h2><p>Set limits on time and spending, take regular breaks and do not chase losses. If an activity is causing distress or financial pressure, step away and seek support from someone you trust.</p><h2>Check before acting</h2><p>Read the relevant provider’s current terms and check the requirements that apply to you. This website does not accept deposits or wagers and does not process withdrawals.</p>"
+      },
+      "changes": {
+        "title": "Safer Reading at Mutya Slots: Editions, Expectations and Personal Boundaries",
+        "summary": "Game descriptions explain features and rules but do not guarantee outcomes or confirm availability in the Philippines. Before acting on any feature description, confirm which edition you are reading about and set personal boundaries.",
+        "body": "<h2>Why Edition Confusion Matters Before You Read Feature Rules</h2><p>Imagine you are browsing a game directory and you find a title you recognise from an earlier visit. The name looks familiar, the artwork is similar, but the feature list mentions a bonus round you do not remember. Before you assume the rules have changed, consider whether you are looking at the same edition. A familiar name is not enough to decide that two descriptions concern the same release or configuration. A mismatch may also be a listing error or outdated wording; it does not prove a new edition.</p><p>Game descriptions explain features and rules. They do not guarantee outcomes, offer income, or establish that a service is available to you in the Philippines. The first practical step before acting on any feature description is to confirm exactly which edition you are reading about.</p><h2>How to Verify the Edition</h2><p>Compare the full printed title, credited provider and applicable rules. Where version or edition labels are supplied, retain them rather than treating a sequel's description as interchangeable with the original. A logo or matching name helps identify the subject, but does not authenticate the business presenting it.</p><p>Do not assume that rules from one edition carry over to another. Different editions of the same title can carry different mechanics, paytable structures, or feature availability. If you are unsure which edition you are looking at, verify with the provider's own documentation before drawing conclusions.</p><h2>Set Boundaries Regardless of Edition</h2><p>Set limits on time and spending, take regular breaks, and do not chase losses. If an activity is causing distress or financial pressure, step away and seek support from someone you trust. These boundaries apply regardless of which edition, version, or platform you are using.</p><h2>Check Before Acting</h2><p>Read the relevant provider's current terms and check the requirements that apply to you. This website does not accept deposits or wagers and does not process withdrawals. We publish information only.</p><h3>A Boundary Is Separate from a Rule</h3><p>In a hypothetical reading example, a reader understands the condition for a bonus feature but has already reached a personal time limit. Understanding that feature does not give a reason to extend the session or recover money already lost. A rule describes a condition in the game; a personal boundary concerns whether to continue at all.</p><p>For editorial corrections or questions about this page, you may reach us through our <a href=\"/contact\">contact page</a>.</p>"
+      },
+      "afterBodySha256": "c2c6993bbd250d0b29fa4910a13f129423f00830460f54f6f57d0c49f6d63ea4",
+      "sources": [],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-12T13:30:14.133Z",
+        "words": 392,
+        "minimumSourceWords": 251,
+        "reviewMode": "description",
+        "noImagesInSource": true,
+        "scope": "Full source and draft read. Corrected privacy and message-storage descriptions, editorial scope and unsupported universal claims. Source-sized policy coverage retained; no media changes."
+      }
+    },
+    {
+      "id": "region_art_perlasslots_ab2b99c67823e4",
+      "siteId": "region_perlasslots",
+      "domain": "perlasslots.com",
+      "path": "/policies/safer-play-and-informed-reading",
+      "kind": "policy",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "15e749a797fc821b3f5df773d00a9bb1bf873b123a0bf25511245bb04a5c240c",
+      "before": {
+        "title": "Safer play and informed reading · Perlas Slots",
+        "summary": "Information for readers in the Philippines about this guide website and its scope.",
+        "body": "<h2>Keep games in perspective</h2><p>Game descriptions explain features and rules. They do not guarantee outcomes, offer income or establish that a service is available to you in the Philippines.</p><h2>Set boundaries</h2><p>Set limits on time and spending, take regular breaks and do not chase losses. If an activity is causing distress or financial pressure, step away and seek support from someone you trust.</p><h2>Check before acting</h2><p>Read the relevant provider’s current terms and check the requirements that apply to you. This website does not accept deposits or wagers and does not process withdrawals.</p>"
+      },
+      "changes": {
+        "title": "Safer Play and Informed Reading: A Reader's Checklist for Perlas Slots",
+        "summary": "A practical guide to setting personal boundaries, reading game descriptions critically, and understanding what this information website does and does not offer.",
+        "body": "<h2>Why a Personal Checklist Matters Before You Read Any Game Description</h2><p>Imagine you are browsing a game page and come across a detailed feature list—multipliers, scatter triggers, bonus rounds. It is easy to read those descriptions as if they promise something predictable. They do not. Game descriptions explain features and rules as documented by their source. They do not guarantee outcomes, offer income, or establish that a particular service is available to you in the Philippines. Keeping that distinction sharp is the foundation of informed reading, and a short personal checklist can help you stay grounded every time you open a new page.</p><h2>Four Boundaries Worth Setting for Yourself</h2><p>Responsible play is not a single decision—it is a set of habits you choose before, during, and after each session. The source guidance on this page points to four core practices:</p><ul><li><strong>Set a time limit.</strong> Decide in advance how long you will spend on any activity and honour that boundary.</li><li><strong>Set a spending limit.</strong> Keep essential expenses outside any spending allocation, and do not increase the limit to recover earlier losses.</li><li><strong>Take regular breaks.</strong> Step away periodically so you can reassess how you feel rather than running on autopilot.</li><li><strong>Do not chase losses.</strong> Do not increase wagers or extend a session to try to recover money already lost.</li></ul><p>These are general responsible-play practices. They are not game-specific mechanics and should never be confused with rules published by a game provider.</p><h2>What This Website Is — and What It Is Not</h2><p>This website is an informational resource. It does not accept wagers or deposits, does not process withdrawals, and does not create gaming accounts. Understanding this scope helps you evaluate what you read here: the content is meant to inform, not to facilitate any transaction. If an activity is causing you distress or financial pressure, step away and seek support from someone you trust.</p><h2>Verifying Provider Terms on Your Own</h2><p>Before acting on any game-related decision, read the relevant provider's current terms directly. Requirements and availability can change over time, and this guide has not verified every detail of every provider's offering. Checking the primary source yourself is the most reliable way to stay accurately informed. You can also explore our <a href=\"/directory\">game directory</a> or browse <a href=\"/guides\">guides</a> for additional context on how we present information.</p><h2>Editorial Contact</h2><p>If you have a correction or question about content on this site, you may use our <a href=\"/contact\">contact page</a>.</p>"
+      },
+      "afterBodySha256": "078db28d7e15fb4394cba6f7151b07a4d8723f8c267a3a8279c2a2b15e1df811",
+      "sources": [],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-12T13:30:14.137Z",
+        "words": 388,
+        "minimumSourceWords": 266,
+        "reviewMode": "description",
+        "noImagesInSource": true,
+        "scope": "Full source and draft read. Corrected privacy and message-storage descriptions, editorial scope and unsupported universal claims. Source-sized policy coverage retained; no media changes."
+      }
+    },
+    {
+      "id": "region_art_talaslots_b82952b97ac953",
+      "siteId": "region_talaslots",
+      "domain": "talaslots.com",
+      "path": "/policies/privacy-and-visit-statistics",
+      "kind": "policy",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "e9b570a27ce3590af680f190a8ab78301110955bad22be7a1aca6c3300d21590",
+      "before": {
+        "title": "Privacy and visit statistics · Tala Slots",
+        "summary": "Information for readers in the Philippines about this guide website and its scope.",
+        "body": "<h2>Reading without an account</h2><p>This information website is written for readers in the Philippines. You can read its pages without registering, signing in or providing payment information.</p><h2>Visit statistics</h2><p>We use Umami visit statistics to understand readership. The web server also processes technical access information when delivering pages. Do not enter passwords, identity documents or payment details into this website.</p><h2>Other websites</h2><p>References may link to other websites. Their account features, operating terms and privacy practices belong to those providers. Check the information on the destination website before sharing data.</p>"
+      },
+      "changes": {
+        "title": "Privacy and Visit Statistics at Tala Slots: Questions a Careful Reader Can Verify",
+        "summary": "Reading without a gaming account, Umami visit statistics, private messages and external links: the separate data-handling contexts on Tala Slots.",
+        "body": "<p>Imagine you are reading an article on Tala Slots and you wonder: <em>Is anything being recorded about me right now?</em> That is a fair question, and the answer is straightforward enough to verify. This guide walks through the key points so you can check each one yourself.</p><h2>Do I need an account to read?</h2><p>No. Every page on Tala Slots is open without registration, sign-in, or payment details. You can browse articles, the <a href=\"/directory\">directory</a>, and <a href=\"/search\">search results</a> freely.</p><h2>What does the site collect when I visit?</h2><p>Tala Slots uses <strong>Umami visit statistics</strong> to understand readership. This means the site gathers aggregate visit data — which pages are read and general traffic trends. The web server also processes standard technical access information (such as request logs) when it delivers pages to your browser.</p><p>If you send a message through the <a href=\"/contact\">contact form</a>, <strong>your message text is not included in tracking events</strong>. The analytics system records page visits, not what you type into forms.</p><h2>Can I deposit, wager, or open a gaming account here?</h2><p>No. Tala Slots is an information website. It does not accept wagers, deposits, or handle withdrawals. It does not create gaming accounts and does not distribute any independent gaming application. The site exists solely to publish informational content.</p><h2>What should I never enter on this site?</h2><p>Do not enter passwords, identity documents or payment details into this website. The contact form accepts free text, so it can receive sensitive information if you type it there. That is a reason to keep such details out of the message, rather than a claim that receiving them is technically impossible.</p><h2>What about links to other websites?</h2><p>Articles may reference or link to external sites. Those destinations have their own account features, operating terms, and privacy practices. Tala Slots cannot speak for them. Always review the privacy information on any destination website before sharing personal data there.</p><h2>How can I reach the editorial team?</h2><p>For a correction or editorial concern, use the <a href=\"/contact\">contact page</a>. It accepts a message of 5 to 4,000 characters and an optional name of up to 80 characters. There is no email field. A form-security cookie has a six-hour lifetime; that lifetime is not a deletion schedule for a submitted message.</p><h2>Quick FAQ</h2><dl><dt>Is my message content tracked?</dt><dd>No. Message text is excluded from Umami tracking events.</dd><dt>Does excluding message text from analytics mean it is not stored?</dt><dd>No. Submitted messages are retained privately in the management system for administrators to review. This is separate from Umami tracking events.</dd><dt>Is there a mobile app?</dt><dd>No. Tala Slots does not distribute any independent application.</dd></dl><h2>Private Editorial Messages</h2><p>A message and any optional name are retained in the private site management system, where website administrators can review feedback and follow up on corrections. This is not a public comment board. No email address is requested by the form, and without a return contact the team cannot reply directly; a correction may instead appear on the relevant page. Do not send sensitive account, identity or payment information.</p><p>Message storage and form-security cookies serve different purposes. The cookie lifetime is not a promised retention period for messages or access logs. This notice does not specify a fixed deletion schedule for those records.</p>"
+      },
+      "afterBodySha256": "2547d26ee9f6cccaa73d733fb875fec8a955a68310c2e9f42dbaa2cc60bd8dca",
+      "sources": [],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-12T13:30:14.144Z",
+        "words": 517,
+        "minimumSourceWords": 252,
+        "reviewMode": "description",
+        "noImagesInSource": true,
+        "scope": "Full source and draft read. Corrected privacy and message-storage descriptions, editorial scope and unsupported universal claims. Source-sized policy coverage retained; no media changes."
+      }
+    },
+    {
+      "id": "region_art_saganaslots_e1e8c482e300ab",
+      "siteId": "region_saganaslots",
+      "domain": "saganaslots.com",
+      "path": "/policies/privacy-and-visit-statistics",
+      "kind": "policy",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "e9b570a27ce3590af680f190a8ab78301110955bad22be7a1aca6c3300d21590",
+      "before": {
+        "title": "Privacy and visit statistics · Sagana Slots",
+        "summary": "Information for readers in the Philippines about this guide website and its scope.",
+        "body": "<h2>Reading without an account</h2><p>This information website is written for readers in the Philippines. You can read its pages without registering, signing in or providing payment information.</p><h2>Visit statistics</h2><p>We use Umami visit statistics to understand readership. The web server also processes technical access information when delivering pages. Do not enter passwords, identity documents or payment details into this website.</p><h2>Other websites</h2><p>References may link to other websites. Their account features, operating terms and privacy practices belong to those providers. Check the information on the destination website before sharing data.</p>"
+      },
+      "changes": {
+        "title": "Privacy and Visit Statistics · Sagana Slots",
+        "summary": "How Sagana Slots uses visit statistics and technical access information, handles private editorial messages, and separates its information pages from external operators.",
+        "body": "<h2>Why This Page Exists</h2><p>Imagine you are reading an article about a slot game on Sagana Slots and you notice a link to an external site. You wonder: does this website know who I am? Does it store anything I type? These are fair questions, and this page answers them directly.</p><p>Sagana Slots is an information website written for readers in the Philippines. It publishes articles about slot games and related topics. It does not accept wagers, does not accept deposits, does not handle withdrawals, does not create gaming accounts, and does not distribute any verified independent app. Every page can be read without registering, signing in, or providing payment information.</p><h2>What Visit Statistics Collect</h2><p>The site uses <strong>Umami visit statistics</strong> to understand page readership. Message text is excluded from tracking events. This statement concerns the site's analytics integration; it is not a promise that the website processes no personal information or that every external destination follows the same practice.</p><p>The web server also processes technical access information when delivering pages. This is standard for any website and includes basic request data needed to load content on your device.</p><h3>What Is Not Collected</h3><p>If you use the <a href=\"/contact\">contact page</a> to send a message, the text you write is <strong>not included in tracking events</strong>. The analytics system records page visits, not the content of your messages. There is no account system on this site, so there is no password, identity document, or payment detail that you would ever need to enter here.</p><p>Keep passwords, identity documents and payment details out of this site's free-text contact form. If another page asks for them, check the destination and purpose before proceeding; an unexpected request is a reason to stop and investigate, not proof of who operates that page.</p><h2>External Links and Other Websites</h2><p>Articles on this site may reference or link to other websites. Those destinations have their own account features, operating terms, and privacy practices. Sagana Slots has no control over what happens on another website. Before sharing any personal data on a linked site, review that site's own privacy information.</p><h2>Using the Contact Form</h2><p>The contact form is for editorial purposes only — reporting factual errors or suggesting corrections. It accepts an optional name and a message between 5 and 4,000 characters. There is no email field required. This channel is not customer support for any gaming operator.</p><h2>Key Takeaway</h2><p>Sagana Slots publishes information and uses visit statistics. The optional contact name and message are a separate submission stored privately for editorial review. Exclusion from analytics does not mean that a message is never received or retained.</p><h2>Private Editorial Messages</h2><p>A message and any optional name are retained in the private site management system, where website administrators can review feedback and follow up on corrections. This is not a public comment board. No email address is requested by the form, and without a return contact the team cannot reply directly; a correction may instead appear on the relevant page. Do not send sensitive account, identity or payment information.</p><p>Message storage and form-security cookies serve different purposes. The cookie lifetime is not a promised retention period for messages or access logs. This notice does not specify a fixed deletion schedule for those records.</p>"
+      },
+      "afterBodySha256": "37aaa765de76f780e5e05f20e720190b9a08214d5933b1f5db9bdc469fe2db26",
+      "sources": [],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-12T13:30:14.149Z",
+        "words": 524,
+        "minimumSourceWords": 341,
+        "reviewMode": "description",
+        "noImagesInSource": true,
+        "scope": "Full source and draft read. Corrected privacy and message-storage descriptions, editorial scope and unsupported universal claims. Source-sized policy coverage retained; no media changes."
+      }
+    },
+    {
+      "id": "region_art_visayasslots_02bbd4dfbeadbb",
+      "siteId": "region_visayasslots",
+      "domain": "visayasslots.com",
+      "path": "/policies/using-this-information-website",
+      "kind": "policy",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "534a5f1c941dd9f8dc3e2ce7f2ecad7268053403ded47483ed938582600d442d",
+      "before": {
+        "title": "Using this information website · Visayas Slots",
+        "summary": "Information for readers in the Philippines about this guide website and its scope.",
+        "body": "<h2>Purpose and audience</h2><p>This independent information website serves readers in the Philippines in Philippine English. It publishes game introductions and practical guides.</p><h2>Website scope</h2><p>This website does not operate games, provide player accounts, take deposits or wagers, or process withdrawals. References to game or studio names identify the subject of an editorial page; they do not establish a partnership or local availability.</p><h2>Using reference information</h2><p>Reference material is edited for the intended audience. A source website’s promotions, payments, identity requirements and operating terms do not apply to this information website. Verify time-sensitive details directly with the relevant provider.</p><h2>Editorial updates</h2><p>Content is managed as individual articles and may be corrected or updated. A game description is information for reading, rather than a guarantee about a future result.</p>"
+      },
+      "changes": {
+        "title": "Using Visayas Slots: A Reader's Checklist Before You Rely on Any Game Article",
+        "summary": "Visayas Slots publishes game introductions and reference guides for readers in the Philippines. This page gives a practical checklist for reading those articles responsibly — covering what the site does, what it does not do, and how to separate editorial information from operator terms.",
+        "body": "<h2>A Reader's Starting Point</h2><p>Imagine you have just finished reading a game article on Visayas Slots and you want to know whether anything you learned there applies to a real account you hold elsewhere. That is a reasonable question, and the answer starts with understanding what this website actually is.</p><p>Visayas Slots is an independent information website serving readers in the Philippines. It publishes game introductions and practical guides written in Philippine English. It does not operate games, provide player accounts, accept deposits or wagers, or process withdrawals. It also does not distribute any independent application or APK.</p><h2>Checklist: What to Keep in Mind While Reading</h2><p>Before you treat any article here as actionable reference material, run through these points:</p><ul><li><strong>Editorial subject, not a partnership.</strong> When an article names a game or studio, that reference identifies the subject of the page. It does not establish a partnership, endorsement, or local availability of any product.</li><li><strong>Source terms belong to the source.</strong> Promotions, payment methods, identity requirements, and operating terms you encounter on a source website belong to that source — not to Visayas Slots.</li><li><strong>Time-sensitive details need direct verification.</strong> If you need current promotions, account policies, or availability information, verify them directly with the relevant provider. Nothing on this website substitutes for checking with the operator itself.</li><li><strong>Descriptions are not guarantees.</strong> A game description found here is information for reading purposes, not a guarantee about any future result.</li><li><strong>Internal links open guides, not transactions.</strong> Links to account or payment topics on this site lead to informational pages. They do not open a login screen, cashier, or withdrawal form.</li></ul><h2>How Articles Are Managed</h2><p>Articles are managed individually and may be corrected or updated. A description should be read as reference information rather than evidence of a playing test or a predicted result. The site uses Umami visit statistics; contact-message text is excluded from tracking events and is handled separately as a private editorial submission.</p><h2>Submitting a Correction or Feedback</h2><p>If you spot a factual error in a published article, you can reach the editorial team through the <a href=\"/contact\">contact page</a>. This channel is for corrections and feedback about published content — not for operator support, account issues, or withdrawal questions. For help with those matters, consult the relevant provider's own support channels.</p><h2>Finding Other Articles</h2><p>Readers can browse published articles through the <a href=\"/directory\">directory</a> or use the <a href=\"/search\">search function</a> to locate specific topics. The site currently maintains a collection of informational articles covering various game subjects.</p><h2>Related Reading</h2><ul><li><a href=\"/guides/questions-and-answers\">Questions and answers</a></li><li><a href=\"/policies/privacy-and-visit-statistics\">Privacy and visit statistics</a></li><li><a href=\"/guides/about-this-information-guide\">About this information guide</a></li></ul>"
+      },
+      "afterBodySha256": "8db9780049bddae2452907d5b39e207f9069202ed9218b2717f0f76945819cb1",
+      "sources": [],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-12T13:30:14.154Z",
+        "words": 406,
+        "minimumSourceWords": 266,
+        "reviewMode": "description",
+        "noImagesInSource": true,
+        "scope": "Full source and draft read. Corrected privacy and message-storage descriptions, editorial scope and unsupported universal claims. Source-sized policy coverage retained; no media changes."
+      }
+    },
+    {
+      "id": "region_art_liwaywaybet_02bbd4dfbeadbb",
+      "siteId": "region_liwaywaybet",
+      "domain": "liwaywaybet.com",
+      "path": "/policies/using-this-information-website",
+      "kind": "policy",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "534a5f1c941dd9f8dc3e2ce7f2ecad7268053403ded47483ed938582600d442d",
+      "before": {
+        "title": "Using this information website · Liwayway Bet",
+        "summary": "Information for readers in the Philippines about this guide website and its scope.",
+        "body": "<h2>Purpose and audience</h2><p>This independent information website serves readers in the Philippines in Philippine English. It publishes game introductions and practical guides.</p><h2>Website scope</h2><p>This website does not operate games, provide player accounts, take deposits or wagers, or process withdrawals. References to game or studio names identify the subject of an editorial page; they do not establish a partnership or local availability.</p><h2>Using reference information</h2><p>Reference material is edited for the intended audience. A source website’s promotions, payments, identity requirements and operating terms do not apply to this information website. Verify time-sensitive details directly with the relevant provider.</p><h2>Editorial updates</h2><p>Content is managed as individual articles and may be corrected or updated. A game description is information for reading, rather than a guarantee about a future result.</p>"
+      },
+      "changes": {
+        "title": "Reading Liwayway Bet: Source Context, Editorial Scope and Updates",
+        "summary": "How to distinguish source references, game descriptions and operator terms when reading Liwayway Bet, with information about editorial updates and contact messages.",
+        "body": "<h2>What Happens Between a Source and a Published Article</h2><p>Imagine you open a game introduction on this site and wonder: where did every sentence come from, and who decided what stayed and what was cut? Understanding the sequence behind an article helps you read it with the right expectations — as reference material, not as a live gaming interface or a promotional brochure.</p><h2>Step 1 — Source material is collected, not adopted</h2><p>Reference material provides context for the articles. A source's promotions, payment conditions, identity checks and operating terms describe that source's services; they do not establish the same services on Liwayway Bet. Keep the owner of a claim clear before applying it to an account elsewhere.</p><h2>Step 2 — Content is rewritten for a specific audience</h2><p>The site presents information in Philippine English for readers in the Philippines. Editing aims to explain the subject clearly and distinguish archived operator claims from current verified details. A source's promotional tone or a deadline printed in its archive should not be read as an offer or commitment by this information website.</p><h2>Step 3 — Scope boundaries are enforced</h2><p>The website's scope provides a boundary for reading an article: it does not operate games, create player accounts, accept deposits or wagers, or process withdrawals. A game or studio name identifies the subject; it does not establish a partnership or local availability. If a detail is unclear, compare the applicable provider information or report the passage for review. This description does not certify that every page has completed the same review process.</p><h2>Step 4 — Articles are managed as living documents</h2><p>Published content is maintained as individual articles that may be corrected or updated when new information becomes available. A game description here is information for reading; it is not a guarantee about any future result. If you spot something that looks inaccurate, you can reach the editorial team through the <a href=\"/contact\">contact page</a>.</p><h2>What about privacy and visit data?</h2><p>This website uses Umami for visit statistics. Message text you submit through the contact form is not included in tracking events. For the full breakdown, see the <a href=\"/policies/privacy-and-visit-statistics\">privacy and visit statistics policy</a>.</p><h2>Frequently asked questions</h2><h3>Can I deposit or play games through this site?</h3><p>No. This is an independent information website. It does not handle wagers, deposits, withdrawals, or gaming accounts. For guidance on how to evaluate an operator's account process, see the <a href=\"/accounts/account-registration-checklist\">account registration checklist</a>.</p><h3>Is every game mentioned here available in the Philippines?</h3><p>Not necessarily. Naming a game or provider in an article identifies the editorial subject. This guide has not verified country-by-country availability for every title discussed.</p>"
+      },
+      "afterBodySha256": "c7ab422f0ea8c1d818683694ab14c33746a527a82df1da1bd149b4e1a27d2f17",
+      "sources": [],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-12T13:30:14.161Z",
+        "words": 419,
+        "minimumSourceWords": 345,
+        "reviewMode": "description",
+        "noImagesInSource": true,
+        "scope": "Full source and draft read. Corrected privacy and message-storage descriptions, editorial scope and unsupported universal claims. Source-sized policy coverage retained; no media changes."
+      }
+    },
+    {
+      "id": "region_art_amihanbet_ab2b99c67823e4",
+      "siteId": "region_amihanbet",
+      "domain": "amihanbet.com",
+      "path": "/policies/safer-play-and-informed-reading",
+      "kind": "policy",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "15e749a797fc821b3f5df773d00a9bb1bf873b123a0bf25511245bb04a5c240c",
+      "before": {
+        "title": "Safer play and informed reading · Amihan Bet",
+        "summary": "Information for readers in the Philippines about this guide website and its scope.",
+        "body": "<h2>Keep games in perspective</h2><p>Game descriptions explain features and rules. They do not guarantee outcomes, offer income or establish that a service is available to you in the Philippines.</p><h2>Set boundaries</h2><p>Set limits on time and spending, take regular breaks and do not chase losses. If an activity is causing distress or financial pressure, step away and seek support from someone you trust.</p><h2>Check before acting</h2><p>Read the relevant provider’s current terms and check the requirements that apply to you. This website does not accept deposits or wagers and does not process withdrawals.</p>"
+      },
+      "changes": {
+        "title": "Safer Play and Informed Reading: Why Game Descriptions Are Not Outcome Promises",
+        "summary": "A hypothetical reader scenario illustrates how game feature descriptions can be misread as guarantees, and explains how to separate rule explanations from outcome expectations while practising safer play.",
+        "body": "<h2>A Possible Misreading: Rules as Promises</h2><p>Imagine a reader named Marco who opens a game description page and sees a feature listed — say, a bonus round or a special symbol mechanic. He reads the description and concludes that because the feature exists, he can count on it appearing often enough to be worthwhile. This is a misreading worth examining, because game descriptions explain <strong>how a feature works</strong>, not <strong>how often it will benefit you</strong>. The existence of a mechanic and the frequency or value of its outcomes are two separate things.</p><p>In this hypothetical example, Marco has turned the existence of a feature into an expectation about his session. Keep the documented condition attached to its effect. A short rule description by itself does not establish when the condition will arise, how often it will benefit a particular reader, or whether participating is appropriate.</p><h2>What Game Descriptions Actually Cover</h2><p>According to the source material reviewed for this guide, game descriptions explain features and rules. They do not guarantee outcomes, offer income, or establish that a service is available to you in the Philippines. Each of those three boundaries matters:</p><ul><li><strong>Features and rules</strong> — a description may detail how symbols work, how rounds are structured, or what triggers a specific mode.</li><li><strong>No outcome guarantee</strong> — knowing a feature exists does not mean it will activate at any predictable time or produce a particular result.</li><li><strong>No income promise</strong> — a game description is not a financial plan or earnings forecast.</li><li><strong>No availability confirmation</strong> — a description does not verify that you can legally or technically access the game from your location.</li></ul><h2>Setting Practical Boundaries</h2><p>The source guidance recommends setting limits on time and spending, taking regular breaks, and not chasing losses. If an activity is causing distress or financial pressure, the advice is to step away and seek support from someone you trust. These are general responsible-play principles, not game-specific strategies.</p><p>For readers who want to explore how to structure personal limits in more detail, our guide on <a href=\"/guides/betting-terms-and-personal-limits\">betting terms and personal limits</a> covers related concepts.</p><h2>Checking Before Acting</h2><p>Before engaging with any game or service, read the relevant provider's current terms and check the requirements that apply to your situation. This website does not accept deposits or wagers and does not process withdrawals. For more on how this site operates, see our <a href=\"/policies/using-this-information-website\">information website policy</a>.</p><h3>Frequently Asked</h3><p><strong>Does reading a game description mean I should play?</strong> No. A description is informational. It helps you understand mechanics, not decide whether to participate.</p><p>If an activity is causing distress or financial pressure, step away and seek support from someone you trust. The operator-support guides on this site explain account-service channels; they are not a counselling service or a substitute for personal support.</p>"
+      },
+      "afterBodySha256": "5b67e45552ef04e1c1f8151204097700b28533f5e310468a7b7bf341c1b6c635",
+      "sources": [],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-12T13:30:14.165Z",
+        "words": 444,
+        "minimumSourceWords": 232,
+        "reviewMode": "description",
+        "noImagesInSource": true,
+        "scope": "Full source and draft read. Corrected privacy and message-storage descriptions, editorial scope and unsupported universal claims. Source-sized policy coverage retained; no media changes."
+      }
+    },
+    {
+      "id": "region_art_silakbobet_02bbd4dfbeadbb",
+      "siteId": "region_silakbobet",
+      "domain": "silakbobet.com",
+      "path": "/policies/using-this-information-website",
+      "kind": "policy",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "534a5f1c941dd9f8dc3e2ce7f2ecad7268053403ded47483ed938582600d442d",
+      "before": {
+        "title": "Using this information website · Silakbo Bet",
+        "summary": "Information for readers in the Philippines about this guide website and its scope.",
+        "body": "<h2>Purpose and audience</h2><p>This independent information website serves readers in the Philippines in Philippine English. It publishes game introductions and practical guides.</p><h2>Website scope</h2><p>This website does not operate games, provide player accounts, take deposits or wagers, or process withdrawals. References to game or studio names identify the subject of an editorial page; they do not establish a partnership or local availability.</p><h2>Using reference information</h2><p>Reference material is edited for the intended audience. A source website’s promotions, payments, identity requirements and operating terms do not apply to this information website. Verify time-sensitive details directly with the relevant provider.</p><h2>Editorial updates</h2><p>Content is managed as individual articles and may be corrected or updated. A game description is information for reading, rather than a guarantee about a future result.</p>"
+      },
+      "changes": {
+        "title": "Using This Information Website: Questions a Careful Reader Can Verify",
+        "summary": "Questions about the purpose of Silakbo Bet, its information-only pages, external operator terms, editorial corrections and visit statistics.",
+        "body": "<p>Imagine you are reading a game introduction on this site and you want to know whether you can deposit money, create an account, or claim a bonus directly through the page you are on. These are reasonable questions, and the answers matter before you act on anything you read here. This guide walks through the key points a careful reader should verify, one question at a time.</p>\n\n<h2>What is this website?</h2>\n<p>Silakbo Bet is an independent information website that serves readers in the Philippines. It publishes game introductions and practical guides written in Philippine English. The content is editorial in nature — designed to help you understand games and related topics before you make decisions elsewhere.</p>\n\n<h2>Does this site accept deposits or wagers?</h2>\n<p>No. This website does not operate games, provide player accounts, take deposits or wagers, or process withdrawals. If you are looking for a place to register, fund an account, or cash out, this site is not that place. References to game or studio names on editorial pages identify the subject of an article; they do not establish a partnership, a sponsorship, or local availability of any particular title.</p>\n\n<h2>What about promotions and payment terms from other sites?</h2>\n<p>Reference material on this site is edited for the intended audience. A source website's promotions, payment methods, identity requirements, and operating terms do not apply to this information website. If you encounter a time-sensitive detail — such as a bonus expiry or a withdrawal window — verify it directly with the relevant provider rather than assuming it carries over here.</p>\n\n<h2>How is content managed and updated?</h2>\n<p>Content is managed as individual articles and may be corrected or updated over time. A game description published here is information for reading, not a guarantee about a future result. If you notice something that seems inaccurate, you can reach the editorial team through the <a href=\"/contact\">contact page</a>.</p>\n\n<h2>Where can I learn more about related topics?</h2>\n<p>The site covers a range of practical subjects beyond individual game pages. Useful guides include:</p>\n<ul>\n<li><a href=\"/guides/betting-terms-and-personal-limits\">Betting terms and personal limits</a></li>\n<li><a href=\"/payments/payment-checks-and-transaction-records\">Payment checks and transaction records</a></li>\n<li><a href=\"/accounts/account-access-and-security\">Account access and security</a></li>\n<li><a href=\"/guides/finding-provider-support\">Finding provider support</a></li>\n</ul>\n\n<h2>How is my visit data handled?</h2>\n<p>This site uses Umami visit statistics. Message text you submit is not included in tracking events. For a full explanation, see the <a href=\"/policies/privacy-and-visit-statistics\">privacy and visit statistics</a> page.</p>\n\n<h2>Frequently asked questions</h2>\n<dl>\n<dt>Can I play games directly on this website?</dt>\n<dd>No. This site publishes information only. It does not operate games or accept wagers. The pages and internal links provide reading material.</dd>\n<dt>Is this site affiliated with game studios?</dt>\n<dd>No partnership is established by mentioning a studio or game name in an editorial context.</dd>\n<dt>Does this site offer an independent app?</dt>\n<dd>No. This website does not distribute an independent application.</dd>\n</dl>"
+      },
+      "afterBodySha256": "416d932af4328a1c9c9f8d39e4c064919465bcc70112c62511d50cfc3ecb31b3",
+      "sources": [],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-12T13:30:14.168Z",
+        "words": 457,
+        "minimumSourceWords": 205,
+        "reviewMode": "description",
+        "noImagesInSource": true,
+        "scope": "Full source and draft read. Corrected privacy and message-storage descriptions, editorial scope and unsupported universal claims. Source-sized policy coverage retained; no media changes."
+      }
+    },
+    {
+      "id": "region_art_ligayaslots_b82952b97ac953",
+      "siteId": "region_ligayaslots",
+      "domain": "ligayaslots.com",
+      "path": "/policies/privacy-and-visit-statistics",
+      "kind": "policy",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "e9b570a27ce3590af680f190a8ab78301110955bad22be7a1aca6c3300d21590",
+      "before": {
+        "title": "Privacy and visit statistics · Ligaya Slots",
+        "summary": "Information for readers in the Philippines about this guide website and its scope.",
+        "body": "<h2>Reading without an account</h2><p>This information website is written for readers in the Philippines. You can read its pages without registering, signing in or providing payment information.</p><h2>Visit statistics</h2><p>We use Umami visit statistics to understand readership. The web server also processes technical access information when delivering pages. Do not enter passwords, identity documents or payment details into this website.</p><h2>Other websites</h2><p>References may link to other websites. Their account features, operating terms and privacy practices belong to those providers. Check the information on the destination website before sharing data.</p>"
+      },
+      "changes": {
+        "title": "Privacy and Visit Statistics on Ligaya Slots: What the Site Tracks and What Belongs Elsewhere",
+        "summary": "A practical guide to the data practices on this information website, explaining Umami analytics, server access logs, contact-form boundaries, and why linked third-party sites operate under their own rules.",
+        "body": "<h2>Why a Privacy Notice Matters Even on an Information Site</h2><p>Imagine you are reading a game guide on Ligaya Slots late at night. You have not signed up for anything, you have not entered a card number, and yet you wonder: <em>what exactly does this website know about me right now?</em> That is a reasonable question for any site you visit, and this page answers it with the specific technical details that apply here — nothing more, nothing less.</p><h2>Umami Visit Statistics: What Is Collected</h2><p>Ligaya Slots uses <strong>Umami visit statistics</strong> to understand page readership. The text submitted through the <a href=\"/contact\">contact form</a> is not included in Umami tracking events. The message is still received and stored in the private management system for editorial review; these are separate uses of information.</p><h2>Server Access Information</h2><p>When a browser requests content, the web server processes technical access information to handle the request. This is separate from the visit-statistics integration and from the text deliberately submitted in an editorial message. None of these layers requires a gaming account on Ligaya Slots.</p><h2>No Account, No Payment, No Wager</h2><p>You can read every page on this website without registering, signing in, or providing payment information. Ligaya Slots does not accept wagers, does not accept deposits, does not handle withdrawals, and does not create gaming accounts on any operator's platform. It is purely an information resource.</p><h3>Contact Form Details</h3><p>The contact form accepts an optional name of up to 80 characters and a message of 5 to 4,000 characters. There is no email field. Its form-security cookie has a six-hour lifetime and can be renewed when the form is loaded again. Cookie expiry does not imply that submitted messages are deleted at that time.</p><h2>Linked Third-Party Websites: Their Rules, Not Ours</h2><p>Our guides may reference or link to other websites. Those destination sites operate under their own privacy policies, their own data-collection practices, and their own terms of service. This guide has not independently audited or verified the privacy claims, licence status, or data-retention schedules of any external site we may reference. Before sharing personal data on any linked website, review that site's own published privacy notice.</p><h2>Quick FAQ</h2><dl><dt>Do I need an account to read Ligaya Slots?</dt><dd>No. Every page is open without registration or sign-in.</dd><dt>Is my contact message tracked by analytics?</dt><dd>No. Message text is excluded from Umami tracking events.</dd><dt>Does this site handle money or create gaming accounts?</dt><dd>No. We accept no wagers, deposits, or withdrawals, and we do not create accounts on any gaming platform.</dd></dl><p>For more context on how this information website operates, see our <a href=\"/policies/using-this-information-website\">overview of this information website</a> or browse the <a href=\"/guides\">guides section</a>.</p><h2>Private Editorial Messages</h2><p>A message and any optional name are retained in the private site management system, where website administrators can review feedback and follow up on corrections. This is not a public comment board. No email address is requested by the form, and without a return contact the team cannot reply directly; a correction may instead appear on the relevant page. Do not send sensitive account, identity or payment information.</p><p>Message storage and form-security cookies serve different purposes. The cookie lifetime is not a promised retention period for messages or access logs. This notice does not specify a fixed deletion schedule for those records.</p>"
+      },
+      "afterBodySha256": "9fad63e71521d99a0679a1bc99b47b29d6b744f07d2dece9ceaefb2bbdde5a86",
+      "sources": [],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-12T13:30:14.175Z",
+        "words": 527,
+        "minimumSourceWords": 201,
+        "reviewMode": "description",
+        "noImagesInSource": true,
+        "scope": "Full source and draft read. Corrected privacy and message-storage descriptions, editorial scope and unsupported universal claims. Source-sized policy coverage retained; no media changes."
+      }
+    },
+    {
+      "id": "region_art_luzonslots_b82952b97ac953",
+      "siteId": "region_luzonslots",
+      "domain": "luzonslots.com",
+      "path": "/policies/privacy-and-visit-statistics",
+      "kind": "policy",
+      "language": "en-PH",
+      "expectedPublishedBodySha256": "e9b570a27ce3590af680f190a8ab78301110955bad22be7a1aca6c3300d21590",
+      "before": {
+        "title": "Privacy and visit statistics · Luzon Slots",
+        "summary": "Information for readers in the Philippines about this guide website and its scope.",
+        "body": "<h2>Reading without an account</h2><p>This information website is written for readers in the Philippines. You can read its pages without registering, signing in or providing payment information.</p><h2>Visit statistics</h2><p>We use Umami visit statistics to understand readership. The web server also processes technical access information when delivering pages. Do not enter passwords, identity documents or payment details into this website.</p><h2>Other websites</h2><p>References may link to other websites. Their account features, operating terms and privacy practices belong to those providers. Check the information on the destination website before sharing data.</p>"
+      },
+      "changes": {
+        "title": "Privacy and Visit Statistics at Luzon Slots — What Happens When You Read a Page",
+        "summary": "Luzon Slots is an information-only website for readers in the Philippines. This article explains what data the site collects through Umami analytics and server logs, what it never asks for, and how to assess linked external sites before sharing personal information.",
+        "body": "<h2>Why a Reading-Only Site Still Processes Data</h2><p>Imagine opening a Luzon Slots article without registering or supplying payment information. Delivering the page still requires the web server to process access information. The site also uses Umami visit statistics; whether a particular analytics request is sent can depend on browser settings and blocking. This is separate from information deliberately entered into the contact form.</p><h2>Two Layers of Data Processing</h2><h3>Server-Level Access Information</h3><p>When the server delivers a page, it processes technical access information associated with the request. This is a different layer from Umami visit statistics. Describing these layers does not imply that either layer contains the content of a private message.</p><h3>Umami Visit Statistics</h3><p>Separately, the site uses <strong>Umami visit statistics</strong> to understand general readership patterns — such as which pages are visited and how readers arrive. Importantly, if you send a message through the contact form, the text you type is <em>not</em> included in Umami tracking events. Your words stay out of the analytics pipeline.</p><h2>What the Site Never Asks For</h2><p>Luzon Slots publishes information without requiring a gaming account, sign-in or payment information. It does not accept wagers or deposits, process withdrawals, create gaming accounts, or distribute an independent app. Its contact form accepts free text, so avoid including passwords, identity documents or payment details in that text.</p><h2>The Contact Form and Its Limits</h2><p>The <a href=\"/contact\">contact form</a> accepts a message of 5 to 4,000 characters and an optional name of up to 80 characters. There is no email field. A form-security cookie has a six-hour lifetime; that is separate from message storage. The form is for editorial feedback, not operator account recovery or payment processing.</p><h2>Assessing Linked External Websites</h2><p>Some articles on Luzon Slots reference or link to external websites. Any account features, operating terms, privacy practices, or data-collection methods on those destination sites belong entirely to their respective providers. Before sharing personal data on a linked site, review that site's own privacy policy and terms. For a broader understanding of how this information website operates, see <a href=\"/policies/using-this-information-website\">Using This Information Website</a>.</p><h2>Frequently Asked Questions</h2><h3>Is contact-message text included in analytics?</h3><p>No. It is excluded from Umami tracking events, while the submitted message is stored privately for editorial review.</p><h3>Can I read every page without registering?</h3><p>Yes. All pages are accessible without an account, sign-in, or payment information.</p><h3>Does this site offer an app download?</h3><p>No. Luzon Slots does not distribute any independent application or APK.</p><h2>Private Editorial Messages</h2><p>A message and any optional name are retained in the private site management system, where website administrators can review feedback and follow up on corrections. This is not a public comment board. No email address is requested by the form, and without a return contact the team cannot reply directly; a correction may instead appear on the relevant page. Do not send sensitive account, identity or payment information.</p><p>Message storage and form-security cookies serve different purposes. The cookie lifetime is not a promised retention period for messages or access logs. This notice does not specify a fixed deletion schedule for those records.</p>"
+      },
+      "afterBodySha256": "079328032425750b48cbd1c367ef7ac66de9703955da2ae88097e1414fe2edad",
+      "sources": [],
+      "images": {
+        "all": []
+      },
+      "review": {
+        "reviewer": "Codex",
+        "checkedAt": "2026-12-12T13:30:14.182Z",
+        "words": 490,
+        "minimumSourceWords": 258,
+        "reviewMode": "description",
+        "noImagesInSource": true,
+        "scope": "Full source and draft read. Corrected privacy and message-storage descriptions, editorial scope and unsupported universal claims. Source-sized policy coverage retained; no media changes."
+      }
+    }
+  ]
+}
