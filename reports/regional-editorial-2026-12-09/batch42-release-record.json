@@ -1,0 +1,844 @@
+{
+  "completedAt": "2026-12-12T22:21:42.096Z",
+  "batch": "42",
+  "newUniqueArticles": 8,
+  "cumulativePublished": 324,
+  "revision": "789cb44372b749ef54ba4e1d28805104bd8f97ab",
+  "reviewedAssetsRevision": "789cb44372b749ef54ba4e1d28805104bd8f97ab",
+  "gitBaseline": {
+    "tag": "checkpoint/editorial-batch42-20261213",
+    "commit": "16212d1d4616555627ff36de1322f14ec177fe01"
+  },
+  "approval": {
+    "reviewedAt": "2026-12-12T21:59:32.719Z",
+    "reviewer": "Codex",
+    "automatedModelApproval": false,
+    "approvedDirectory": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/42/approved",
+    "records": [
+      {
+        "id": "region_art_dilagslots_79aaff11e64b1a",
+        "domain": "dilagslots.com",
+        "path": "/games/caishen-wins",
+        "language": "en-PH",
+        "bodySha256": "1f9b6434b8b23ac3b1eb559fc2b72a31b746a568fc177e5cb397a8f0642cc4c8",
+        "words": 738,
+        "minimumSourceWords": 67,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_dilagslots_801a34cc7e7550",
+        "domain": "dilagslots.com",
+        "path": "/games/cocktail-nights",
+        "language": "en-PH",
+        "bodySha256": "f0c1459b6f6a7aa1a56e230c02d6fadcd31b3b0a4678aab8511d4f56caa7c658",
+        "words": 726,
+        "minimumSourceWords": 62,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_dilagslots_8d2e24a468f65c",
+        "domain": "dilagslots.com",
+        "path": "/games/fire-joker",
+        "language": "en-PH",
+        "bodySha256": "5ea74e71c8d1817a62d03a6ca1e0db172e3a74e9dd5c7d816c634b3e5fc0e261",
+        "words": 666,
+        "minimumSourceWords": 75,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_dilagslots_94d352a79e9365",
+        "domain": "dilagslots.com",
+        "path": "/games/book-of-dead",
+        "language": "en-PH",
+        "bodySha256": "abd8fd02ca36b5714d2e493df848cbe3f6127a0b4d149f7a186c1247d1617b1a",
+        "words": 613,
+        "minimumSourceWords": 85,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_dilagslots_aa4d18a9d1eb50",
+        "domain": "dilagslots.com",
+        "path": "/games/aztec-gems",
+        "language": "en-PH",
+        "bodySha256": "90c4511332779b58d448f8c299b804818592c7e99d2005e82cff3a7c96ed4701",
+        "words": 553,
+        "minimumSourceWords": 70,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_dilagslots_c9cf4d9776afd8",
+        "domain": "dilagslots.com",
+        "path": "/games/gemstones-gold",
+        "language": "en-PH",
+        "bodySha256": "11986d1634fca21b2cfc41a8da0877ccabc3c29b2d4a1965502c5c6a90bb5d4e",
+        "words": 593,
+        "minimumSourceWords": 64,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_dilagslots_ee7b518a9097ca",
+        "domain": "dilagslots.com",
+        "path": "/games/wild-bounty-showdown",
+        "language": "en-PH",
+        "bodySha256": "54d0b0b6740c402bc7ca231f27c60994ea5679a1c47a8ddb761d35315d5fafdb",
+        "words": 708,
+        "minimumSourceWords": 74,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_dilagslots_ed158243566e07",
+        "domain": "dilagslots.com",
+        "path": "/games/fortune-rabbit",
+        "language": "en-PH",
+        "bodySha256": "e417ab42db44f4c71413a9e280af5ba12cbfbf396a763597d080227d271a00f4",
+        "words": 773,
+        "minimumSourceWords": 210,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      }
+    ]
+  },
+  "sourceCoverMetadataRecovery": {
+    "commit": "81c407475e25507ff3a6c991cfeda39b8bbfc2cf",
+    "revertCommand": "git revert --no-edit 81c407475e25507ff3a6c991cfeda39b8bbfc2cf",
+    "scope": "Only eight reviewed source JPG cover metadata fields. Preserve article bodies, original and derived images, messages, database, captures and other releases."
+  },
+  "baseline": {
+    "checkedAt": "2026-12-12T22:02:41.170Z",
+    "passed": true,
+    "scenes": 16,
+    "scope": "Actual public pages before batch42; full current body text matched frozen published snapshot, no batch42 images present.",
+    "results": [
+      {
+        "id": "region_art_dilagslots_79aaff11e64b1a",
+        "domain": "dilagslots.com",
+        "path": "/games/caishen-wins",
+        "width": 390,
+        "title": "Caishen Wins · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "dilagslots.com-caishen-wins-390.png"
+      },
+      {
+        "id": "region_art_dilagslots_79aaff11e64b1a",
+        "domain": "dilagslots.com",
+        "path": "/games/caishen-wins",
+        "width": 1440,
+        "title": "Caishen Wins · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "dilagslots.com-caishen-wins-1440.png"
+      },
+      {
+        "id": "region_art_dilagslots_801a34cc7e7550",
+        "domain": "dilagslots.com",
+        "path": "/games/cocktail-nights",
+        "width": 1440,
+        "title": "Cocktail Nights · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "dilagslots.com-cocktail-nights-1440.png"
+      },
+      {
+        "id": "region_art_dilagslots_801a34cc7e7550",
+        "domain": "dilagslots.com",
+        "path": "/games/cocktail-nights",
+        "width": 390,
+        "title": "Cocktail Nights · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "dilagslots.com-cocktail-nights-390.png"
+      },
+      {
+        "id": "region_art_dilagslots_8d2e24a468f65c",
+        "domain": "dilagslots.com",
+        "path": "/games/fire-joker",
+        "width": 1440,
+        "title": "Fire Joker · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "dilagslots.com-fire-joker-1440.png"
+      },
+      {
+        "id": "region_art_dilagslots_8d2e24a468f65c",
+        "domain": "dilagslots.com",
+        "path": "/games/fire-joker",
+        "width": 390,
+        "title": "Fire Joker · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "dilagslots.com-fire-joker-390.png"
+      },
+      {
+        "id": "region_art_dilagslots_94d352a79e9365",
+        "domain": "dilagslots.com",
+        "path": "/games/book-of-dead",
+        "width": 1440,
+        "title": "Book of Dead · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "dilagslots.com-book-of-dead-1440.png"
+      },
+      {
+        "id": "region_art_dilagslots_94d352a79e9365",
+        "domain": "dilagslots.com",
+        "path": "/games/book-of-dead",
+        "width": 390,
+        "title": "Book of Dead · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "dilagslots.com-book-of-dead-390.png"
+      },
+      {
+        "id": "region_art_dilagslots_aa4d18a9d1eb50",
+        "domain": "dilagslots.com",
+        "path": "/games/aztec-gems",
+        "width": 1440,
+        "title": "Aztec Gems · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "dilagslots.com-aztec-gems-1440.png"
+      },
+      {
+        "id": "region_art_dilagslots_aa4d18a9d1eb50",
+        "domain": "dilagslots.com",
+        "path": "/games/aztec-gems",
+        "width": 390,
+        "title": "Aztec Gems · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "dilagslots.com-aztec-gems-390.png"
+      },
+      {
+        "id": "region_art_dilagslots_c9cf4d9776afd8",
+        "domain": "dilagslots.com",
+        "path": "/games/gemstones-gold",
+        "width": 390,
+        "title": "Gemstones Gold · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "dilagslots.com-gemstones-gold-390.png"
+      },
+      {
+        "id": "region_art_dilagslots_c9cf4d9776afd8",
+        "domain": "dilagslots.com",
+        "path": "/games/gemstones-gold",
+        "width": 1440,
+        "title": "Gemstones Gold · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "dilagslots.com-gemstones-gold-1440.png"
+      },
+      {
+        "id": "region_art_dilagslots_ee7b518a9097ca",
+        "domain": "dilagslots.com",
+        "path": "/games/wild-bounty-showdown",
+        "width": 390,
+        "title": "Wild Bounty Showdown · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "dilagslots.com-wild-bounty-showdown-390.png"
+      },
+      {
+        "id": "region_art_dilagslots_ee7b518a9097ca",
+        "domain": "dilagslots.com",
+        "path": "/games/wild-bounty-showdown",
+        "width": 1440,
+        "title": "Wild Bounty Showdown · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "dilagslots.com-wild-bounty-showdown-1440.png"
+      },
+      {
+        "id": "region_art_dilagslots_ed158243566e07",
+        "domain": "dilagslots.com",
+        "path": "/games/fortune-rabbit",
+        "width": 1440,
+        "title": "Fortune Rabbit · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "dilagslots.com-fortune-rabbit-1440.png"
+      },
+      {
+        "id": "region_art_dilagslots_ed158243566e07",
+        "domain": "dilagslots.com",
+        "path": "/games/fortune-rabbit",
+        "width": 390,
+        "title": "Fortune Rabbit · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "dilagslots.com-fortune-rabbit-390.png"
+      }
+    ]
+  },
+  "sourceCoverLiveChecks": {
+    "checkedAt": "2026-12-12T22:21:40.871Z",
+    "results": [
+      {
+        "key": "dilagslots",
+        "domain": "dilagslots.com",
+        "design": "poster-ledger",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dilagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 17,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dilagslots",
+        "domain": "dilagslots.com",
+        "design": "poster-ledger",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dilagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 17,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dilagslots",
+        "domain": "dilagslots.com",
+        "design": "poster-ledger",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dilagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 17,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dilagslots",
+        "domain": "dilagslots.com",
+        "design": "poster-ledger",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dilagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 17,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      }
+    ]
+  },
+  "publicSourcePixels": {
+    "checkedAt": "2026-12-12T22:21:09.146Z",
+    "passed": true,
+    "inspectedRecoveredArticles": 8,
+    "articlesWithMissingSourceImages": 0,
+    "uniqueMissingSourceImages": 0,
+    "scope": "The eight new source-based game pages in batch42. Actual full public article text, decoded images and HTTP-served JPG bytes matched reviewed plans and full-capture source hashes. Does not claim all60 homepages or all unreviewed articles are complete.",
+    "results": [
+      {
+        "id": "region_art_dilagslots_79aaff11e64b1a",
+        "domain": "dilagslots.com",
+        "path": "/games/caishen-wins",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://dilagslots.com/editorial/20261209-batch42/dilagslots/caishen-wins.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "fc4b936c9a92367493e9392f5b1004e351aa512f87ad8222551dd34f97a65404",
+            "sourceSha256": "69365c0f627071dfc11a49d6b29e123f50ff17ff8f591a02e24f5d3036dcf27f"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_dilagslots_801a34cc7e7550",
+        "domain": "dilagslots.com",
+        "path": "/games/cocktail-nights",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://dilagslots.com/editorial/20261209-batch42/dilagslots/cocktail-nights.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "ac515abe21e52e3f1a391620b4447138aaf0e4ff5f8b479251e9881918616bd5",
+            "sourceSha256": "d71b6f5a4c758128c2f64586809d40a5ab5c2143d1b472ce195e88b1be23f151"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_dilagslots_8d2e24a468f65c",
+        "domain": "dilagslots.com",
+        "path": "/games/fire-joker",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://dilagslots.com/editorial/20261209-batch42/dilagslots/fire-joker.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "ab616e7938344d4c552082c8060bbf4aaf41b83913ac7d956706dce13d20b07c",
+            "sourceSha256": "e72dd7f506bd7bab1a1c98113073feb3fe58081f3c6355753bc0d224527909c0"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_dilagslots_aa4d18a9d1eb50",
+        "domain": "dilagslots.com",
+        "path": "/games/aztec-gems",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://dilagslots.com/editorial/20261209-batch42/dilagslots/aztec-gems.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "a43bbbec35de009f1bba9199c4bd4318960a45b9c8c3befaa7ab1cfef774039f",
+            "sourceSha256": "1c9c06f0004f4a8b6cced701423e09695349b3cd3dbca54c2bedfdc6de75a92a"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_dilagslots_c9cf4d9776afd8",
+        "domain": "dilagslots.com",
+        "path": "/games/gemstones-gold",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://dilagslots.com/editorial/20261209-batch42/dilagslots/gemstones-gold.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "5438f4f53f9af0143ac1d375f4b3e00d800740ab1da01f638b6a33067b0e3ca5",
+            "sourceSha256": "551f85f3f249996e065376a3e7c8c5cdf0eb8d3640f114b9a0c59ee54af30826"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_dilagslots_94d352a79e9365",
+        "domain": "dilagslots.com",
+        "path": "/games/book-of-dead",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://dilagslots.com/editorial/20261209-batch42/dilagslots/book-of-dead.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "278e0f5fc2138cd758b750e0010b8b00a522aca8e00c3d8ba909541637eab838",
+            "sourceSha256": "ee08c5bb9d8feff976bc501b4a428a1c7b87344b6f3edafe45c9dc3ab1000201"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_dilagslots_ee7b518a9097ca",
+        "domain": "dilagslots.com",
+        "path": "/games/wild-bounty-showdown",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://dilagslots.com/editorial/20261209-batch42/dilagslots/wild-bounty-showdown.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "e76da326a0ee31af75ed2ed5be2a623f899a08cff8df98f65d3371a35ec931ae",
+            "sourceSha256": "880fc64fd368d84c4552c4fde5e604a7e87b4f0b1931fafef9955a8ab506db19"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_dilagslots_ed158243566e07",
+        "domain": "dilagslots.com",
+        "path": "/games/fortune-rabbit",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 4,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://dilagslots.com/editorial/20261209-batch42/dilagslots/fortune-rabbit.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "ae2c2a1e3637f7c9d6f186cdd96c4f22914b29fb56f0464e33e42fac2d9dea9c",
+            "sourceSha256": "a1485923c934c85fc0b5848d7dae77eecababe0ddc8a2cfc2f076c43667df0ba"
+          },
+          {
+            "url": "https://dilagslots.com/editorial/20261209-batch42/dilagslots/fortune-rabbit.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "ae2c2a1e3637f7c9d6f186cdd96c4f22914b29fb56f0464e33e42fac2d9dea9c",
+            "sourceSha256": "a1485923c934c85fc0b5848d7dae77eecababe0ddc8a2cfc2f076c43667df0ba"
+          }
+        ],
+        "missingUniqueHashes": []
+      }
+    ]
+  },
+  "production": {
+    "action": "promote",
+    "completedAt": "2026-12-12T22:17:48.488469+00:00",
+    "before": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:eb4940fb370fe78b6770401e21507d4e536ed4b6"
+    },
+    "after": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:789cb44372b749ef54ba4e1d28805104bd8f97ab"
+    },
+    "digests": {
+      "pc": [
+        "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:fb1dd02517d0b35b2ab2909d1f4ae80dae501bcbaeba02c01325cf2ca9e1e632"
+      ]
+    },
+    "checkpoint": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-42/release-20261212T221703Z",
+    "databaseRollback": false,
+    "databaseSchemaMutation": false
+  },
+  "nativeVerification": [
+    {
+      "event": "verified",
+      "articles": 8,
+      "totals": {
+        "sites": 115,
+        "articles": 17544,
+        "published": 17544,
+        "analytics_sites": 115
+      },
+      "sourceImagesUnchanged": true,
+      "urlsPreserved": true
+    }
+  ],
+  "liveChecks": {
+    "checkedAt": "2026-12-12T22:20:55.255Z",
+    "passed": true,
+    "scenes": 16,
+    "results": [
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/caishen-wins",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Caishen Wins by PG Soft: What the Archived Page and Official Feature Document Describe",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/caishen-wins",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Caishen Wins by PG Soft: What the Archived Page and Official Feature Document Describe",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/cocktail-nights",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Cocktail Nights by PG Soft: What the Archived Page and Official PDF Show",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/cocktail-nights",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Cocktail Nights by PG Soft: What the Archived Page and Official PDF Show",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/fire-joker",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Fire Joker by Play'n GO: What the Archived Source Page Covers",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/fire-joker",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Fire Joker by Play'n GO: What the Archived Source Page Covers",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/book-of-dead",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Book of Dead: What the Archived Source Page Covers",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/book-of-dead",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Book of Dead: What the Archived Source Page Covers",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/aztec-gems",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Aztec Gems by Pragmatic Play: What the Archived Source Page Covers",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/aztec-gems",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Aztec Gems by Pragmatic Play: What the Archived Source Page Covers",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/gemstones-gold",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Gemstones Gold by PG Soft: What the Archived Page Covers",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/gemstones-gold",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Gemstones Gold by PG Soft: What the Archived Page Covers",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/wild-bounty-showdown",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Wild Bounty Showdown by PG Soft: Game Overview and Features",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/wild-bounty-showdown",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Wild Bounty Showdown by PG Soft: Game Overview and Features",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/fortune-rabbit",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Fortune Rabbit by PG Soft — Technical Overview and Feature Breakdown",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/fortune-rabbit",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Fortune Rabbit by PG Soft — Technical Overview and Feature Breakdown",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "mediaPairs": 36,
+  "reviewMode": "description",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-12T21:55:46.460766+00:00",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:eb4940fb370fe78b6770401e21507d4e536ed4b6"
+    },
+    "disk": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/vda2       469G  457G  4.7G  99% /\n"
+  },
+  "runtimeAtRelease": {
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:eb4940fb370fe78b6770401e21507d4e536ed4b6"
+    }
+  },
+  "scope": "PC artifact, eight reviewed game article bodies, nine original image positions (eight distinct source files) in36 four-language SVG/JPG pairs, and eight source JPG cover fields only. API/admin images retained from the current runtime. No schema change, data rollback, source-image replacement or other site redesign.",
+  "recovery": {
+    "reportingCommitRevert": "git revert --no-edit release/editorial-source-batch42-20261213",
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:789cb44372b749ef54ba4e1d28805104bd8f97ab",
+    "databaseRollbackAuthorized": false,
+    "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-42/managed-before.json",
+    "scope": "Preserve articles, messages, database, captures and original/derived media. Reuse a verified runtime containing all referenced JPG assets; do not roll back data without an explicit request."
+  }
+}
