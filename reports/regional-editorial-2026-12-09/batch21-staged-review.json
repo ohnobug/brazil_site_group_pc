@@ -1,7 +1,6 @@
 {
-  "checkedAt": "2026-12-12T16:22:47.567Z",
-  "published": 0,
-  "reviewed": 5,
+  "checkedAt": "2026-12-12T16:24:57.549Z",
+  "reviewed": 12,
   "total": 12,
   "records": [
     {
@@ -35,7 +34,7 @@
       "issues": [],
       "reviewer": "Codex",
       "reviewStatus": "text-reviewed-media-and-final-packet-pending",
-      "reviewedAt": "2026-12-12T16:22:19.577Z"
+      "reviewedAt": "2026-12-12T16:24:57.462Z"
     },
     {
       "id": "region_art_perlasslots_5ea496afdccf97",
@@ -67,7 +66,7 @@
       "issues": [],
       "reviewer": "Codex",
       "reviewStatus": "text-reviewed-media-and-final-packet-pending",
-      "reviewedAt": "2026-12-12T16:22:19.588Z"
+      "reviewedAt": "2026-12-12T16:24:57.471Z"
     },
     {
       "id": "region_art_perlasslots_846b3460b625ad",
@@ -100,7 +99,7 @@
       "issues": [],
       "reviewer": "Codex",
       "reviewStatus": "text-reviewed-media-and-final-packet-pending",
-      "reviewedAt": "2026-12-12T16:22:19.595Z"
+      "reviewedAt": "2026-12-12T16:24:57.480Z"
     },
     {
       "id": "region_art_perlasslots_fa0068e38cf957",
@@ -131,7 +130,7 @@
       "issues": [],
       "reviewer": "Codex",
       "reviewStatus": "text-reviewed-media-and-final-packet-pending",
-      "reviewedAt": "2026-12-12T16:22:19.605Z"
+      "reviewedAt": "2026-12-12T16:24:57.488Z"
     },
     {
       "id": "region_art_perlasslots_348afb898dadb4",
@@ -162,8 +161,227 @@
       "issues": [],
       "reviewer": "Codex",
       "reviewStatus": "text-reviewed-media-and-final-packet-pending",
-      "reviewedAt": "2026-12-12T16:22:19.608Z"
+      "reviewedAt": "2026-12-12T16:24:57.494Z"
+    },
+    {
+      "id": "region_art_perlasslots_9b296c7ddf9ce3",
+      "words": 702,
+      "draft": {
+        "articleId": "region_art_perlasslots_9b296c7ddf9ce3",
+        "language": "en-PH",
+        "title": "Payment Records and PIX: Reading the Captured 35c Guide",
+        "summary": "An overview of how the archived source page describes PIX-based deposits, withdrawals, payment keys, timing, costs, and scam warnings for the referenced provider.",
+        "bodyHtml": "<p>The archived source page from <a href=\"https://35cbet.com.br/pix/\">35cbet.com.br</a> describes how deposits and withdrawals work through PIX at the referenced provider. This article summarizes what that page says, organized for readers who want to understand the documented process and spot common fraud patterns. <strong>This site does not process deposits, withdrawals, or create gaming accounts.</strong> Everything below reflects the captured source content, not verified current services.</p>\n\n<h2>How the Archived Page Describes Deposits</h2>\n\n<p>According to the source, the deposit process follows a clear sequence. The page outlines these steps as documented by the provider:</p>\n\n<ol>\n<li>Open the cashier section from the account menu.</li>\n<li>Select PIX as the payment method and choose the amount.</li>\n<li>Use the QR code displayed by the cashier.</li>\n<li>At your bank, double-check the payee name and the amount before approving.</li>\n<li>Approve the payment and save the receipt.</li>\n</ol>\n\n<p>The source states that the deposited amount typically appears within a few minutes after approval, and the cashier history records each deposit. It also warns that deposits should only come from the account holder's own bank account, because payments from other people often get held up when the account holder name does not match.</p>\n\n<h2>Which Payment Key to Use</h2>\n\n<p>The archived page includes a table explaining when each type of PIX key is appropriate. Here is what the source documents:</p>\n\n<table>\n<thead>\n<tr><th>Key Type</th><th>When to Use (per source)</th></tr>\n</thead>\n<tbody>\n<tr><td>CPF (Brazilian tax ID)</td><td>Direct withdrawals to the account holder</td></tr>\n<tr><td>Phone number</td><td>If enrolled with your bank</td></tr>\n<tr><td>Email</td><td>If it belongs to you</td></tr>\n<tr><td>Random key</td><td>When you prefer not to expose personal data</td></tr>\n</tbody>\n</table>\n\n<p>An important detail from the source: for deposits, the user does not choose the key. The system generates a specific QR code that the user pays through their bank app. The source advises checking what the operator currently supports, since methods may change.</p>\n\n<h2>Amounts, Timeframes, and Costs</h2>\n\n<p>The source page states that deposits are usually credited quickly, while withdrawals may take longer depending on verification status. It also mentions that adjusting your own spending cap at the bank level is one way to stay in control, in addition to any limits set within the provider's account.</p>\n\n<p>Regarding fees, the archived FAQ section says that any costs are shown before confirmation. The source explicitly warns that requests for extra payments outside the displayed process are scams.</p>\n\n<h2>Signs of a Scam, According to the Source</h2>\n\n<p>The captured page lists several red flags that the provider warns about:</p>\n\n<ul>\n<li><strong>Being charged to unlock a withdrawal</strong> — the source labels this as fraud.</li>\n<li><strong>An unknown payee appearing at confirmation</strong> — the source advises cancelling the transaction.</li>\n<li><strong>A fake agent asking for your code</strong> — the source says to report it.</li>\n<li><strong>Guaranteed-win promises</strong> — the source says to steer clear.</li>\n</ul>\n\n<p>The archive recommends promptly contacting the bank after suspected fraud. A request for review or recovery is not a promise that a transfer can be reversed. This article does not determine a bank’s remedies, eligibility rules or the outcome of a complaint.</p>\n\n<h2>Frequently Asked Questions from the Archive</h2>\n\n<p>The archived FAQ discusses displayed fees, possible reasons for a held withdrawal, and whether a random PIX key can be used. On that last question it prefers the holder’s CPF key and says other keys must also belong to that holder. It is not a question authorising withdrawals to someone else’s bank account. Identity review, promotion conditions and mismatched details are listed as possible causes of delay, not diagnoses of a particular transaction.</p>\n\n<p>For readers interested in related topics covered elsewhere on this information site, see the <a href=\"/accounts/account-registration-checklist\">registration checklist</a>, <a href=\"/offers/understanding-offer-conditions\">offer conditions guide</a>, or the <a href=\"/guides/questions-and-answers\">general questions page</a>.</p><h2>A Featured Game Is Not Payment Evidence</h2><p>The captured payment page also includes a Flirting Scholar game card. Its artwork and statistics are separate from transaction records; they do not establish payment speed, identity approval or a bank’s reversal decision. This guide does not adopt the card’s game statistics as payment rules. A receipt records a transaction, while an operator’s account history describes what that operator has credited; the archive treats them as related records rather than identical proof of every stage.</p><p>Perlas Slots has no cashier or withdrawal process. Its <a href=\"/contact\">private editorial contact form</a> is for corrections to this article, not payment recovery. Do not paste payment credentials, full bank details or identity documents into it.</p>",
+        "claims": [],
+        "omittedClaims": [],
+        "editorNotes": [
+          "The source page is in Portuguese and references PIX (Brazilian instant payment system) and CPF (Brazilian tax ID). These are specific to the Brazilian context and are preserved as documented by the source, not presented as applicable to Philippine readers.",
+          "The featured game promotion (Flirting Scholar by PG Soft) in the source is an unrelated banner and has been excluded from this payment-focused article.",
+          "The source references 35cbet.com.br as the provider. All operational statements are attributed to the archived source, not presented as current verified services.",
+          "No images were supplied for this article; the source contained one game banner image which is unrelated to the payment topic."
+        ]
+      },
+      "checks": {
+        "words": 702,
+        "characters": 4435,
+        "headings": 6,
+        "images": 0,
+        "bodySha256": "b04de2f5c91d4507d86d4da7add2174f338e13f57e414cf6668253ec86e6d9ae",
+        "normalizations": []
+      },
+      "issues": [],
+      "reviewer": "Codex",
+      "reviewStatus": "text-reviewed-media-and-final-packet-pending",
+      "reviewedAt": "2026-12-12T16:24:57.500Z"
+    },
+    {
+      "id": "region_art_perlasslots_ec0c20057cc1eb",
+      "words": 562,
+      "draft": {
+        "articleId": "region_art_perlasslots_ec0c20057cc1eb",
+        "language": "en-PH",
+        "title": "Account, Payment and Offer Questions in the Captured 35c FAQ",
+        "summary": "A clear, organized FAQ guide covering account rules, deposits and withdrawals, bonuses, and scam protection based on the archived 35c FAQ page, rewritten for Philippine readers.",
+        "bodyHtml": "<h2>How to Use This FAQ</h2><p>This guide groups questions selected from the captured <a href=\"https://35cbet.com.br/faq/\">35c FAQ</a>. Its answers describe that source’s account, payment and promotion statements, not current verified services or Perlas Slots functions. Our related <a href=\"/accounts/account-registration-checklist\">registration</a>, <a href=\"/payments/payment-checks-and-transaction-records\">payment records</a>, <a href=\"/offers/understanding-offer-conditions\">offer conditions</a> and <a href=\"/mobile/checking-mobile-download-safety\">mobile safety</a> pages are information guides, not operational account screens.</p><p>The archived page organizes its questions into four shortcut sections: Your account, Deposits and withdrawals, Bonuses and promotions, and Scams and protection. This rewrite follows the same structure so readers can jump to the topic they need.</p><h2>Your Account</h2><p>The archived FAQ addresses three common account questions. According to the source, the provider allows only one account per person, identified by the Brazilian tax ID (CPF). Duplicate registrations are flagged for review.</p><p>Identity verification, referred to as KYC (Know Your Customer), is described as a requirement to confirm identity and legal age. The source states that without completing this step, withdrawal requests remain on hold.</p><p>Closing an account is described as possible through the settings area under the account section. The source advises withdrawing any remaining balance before closing.</p><h2>Deposits and Withdrawals</h2><p>The archived page describes the deposit process as follows: open the cashier section, select PIX (Brazil's instant payment system), choose the amount, and pay through your bank. The source advises checking the recipient details before confirming.</p><p>For withdrawals, the source says to select the Withdraw option in the cashier, enter the amount and the account holder's key, and that an estimate is shown before confirmation.</p><p>If a PIX payment does not appear in the balance, the archived FAQ recommends waiting a few minutes and refreshing the transaction history. If the issue persists, the source advises contacting support with proof of payment and explicitly warns against repeating the transaction.</p><h2>Bonuses and Promotions</h2><p>The term <strong>rollover</strong> is explained in the source as the amount a player needs to wager before bonus funds become withdrawable real balance. The rules for each campaign are described as appearing on the campaign page itself.</p><p>The archived FAQ also advises saving a screenshot of the promotion rules as a personal record. Regarding withdrawals with an active bonus, the source warns that doing so may void the promotion, and recommends checking the rules before withdrawing.</p><h2>Scams and Protection</h2><p>The source is clear that no legitimate agent will ever ask for a user's verification code. Any such contact is described as a scam.</p><p>To avoid fake sites, the archived page recommends opening the platform through the brand's official app and reading the full address carefully. Links received in messages may lead to copycat sites.</p><p>The source rejects guaranteed-winning strategies and warns that betting involves risk. Its statement that there is no reliable winning pattern should not be turned into a new technical claim about every possible game configuration. No rule described in this FAQ promises a future result.</p><h2>Still Have Questions?</h2><p>The archived source notes that the provider's support team responds in Portuguese. For more detailed guidance on any of these topics, see the <a href=\"/guides/finding-provider-support\">support guide</a>, the <a href=\"/accounts/account-registration-checklist\">registration checklist</a>, or the <a href=\"/payments/payment-checks-and-transaction-records\">payment methods guide</a> on this site.</p><h2>Where This FAQ Ends</h2><p>Perlas Slots does not hold a player balance, verify a gaming identity or operate the source’s support team. An archive’s instruction to check a platform screen does not make every screen authoritative or genuine. Check the identity of the particular service and the relevant conditions rather than treating this translation as confirmation. Use <a href=\"/contact\">editorial contact</a> for errors in our article; no operator-account remedy or response time is promised.</p>",
+        "claims": [],
+        "omittedClaims": [],
+        "editorNotes": [
+          "The archived source is in Portuguese and references Brazilian-specific systems (CPF, PIX). These are preserved as archived context, not presented as available or applicable in the Philippines.",
+          "The source mentions support responding in Portuguese; this is stated as archived context only.",
+          "No image markers were present in the source capture, so none are included.",
+          "The rewrite organizes the FAQ material into clear sections with explanatory paragraphs rather than reproducing the collapsible Q&A format verbatim.",
+          "All operational statements are attributed to the archived source document, not presented as current verified services or this publisher's functions."
+        ]
+      },
+      "checks": {
+        "words": 562,
+        "characters": 3777,
+        "headings": 7,
+        "images": 0,
+        "bodySha256": "7c3bdad79c6047b7d40fa0b4d7df5e88c870e488f3c4598a325dd72a2228b23f",
+        "normalizations": []
+      },
+      "issues": [],
+      "reviewer": "Codex",
+      "reviewStatus": "text-reviewed-media-and-final-packet-pending",
+      "reviewedAt": "2026-12-12T16:24:57.505Z"
+    },
+    {
+      "id": "region_art_perlasslots_23f4b789500390",
+      "words": 665,
+      "draft": {
+        "articleId": "region_art_perlasslots_23f4b789500390",
+        "language": "en-PH",
+        "title": "Finding Provider Support: How to Reach the Right Help Channel",
+        "summary": "A guide based on an archived support page from 35cbet.com.br, covering official contact channels, common support cases, fake agent warnings, response times, and frequently asked questions about reaching provider support.",
+        "bodyHtml": "<p>This guide draws from an archived support page originally published at <a href=\"https://35cbet.com.br/suporte/\">35cbet.com.br/suporte</a>. The source page described how users of that platform could reach customer support through official channels, what to do when common problems arise, and how to spot fake support agents. All statements below reflect what the archived document said at the time of capture; they are not verified current services, local legal requirements, or functions of this information website.</p><h2>Official Contact Channels Described in the Archive</h2><p>The captured page lists in-account chat, an official email channel and a help centre. These have different described purposes; the archive does not establish that an account is needed to read every help resource. It says support is offered in Portuguese, but this article does not verify current language coverage or response availability.</p><ul><li><strong>In-account chat</strong> — Accessible from within the user's account through the help menu. The archive described this channel as suitable for cashier and account-related questions.</li><li><strong>Official email</strong> — Intended for formal requests that would be documented. The archive noted that the email address was displayed on the provider's official site.</li><li><strong>Help center</strong> — A self-service resource covering frequently asked questions about registration, payments, and the mobile app, without needing to wait for an agent.</li></ul><p>The archived page emphasized using only channels published within the provider's own platform. It warned that contacts and groups found through random advertisements are not always official.</p><h2>Common Support Cases and First Steps</h2><p>The source document included a table of typical situations users might encounter and the recommended first action for each. As recorded in the archive:</p><table><caption>Cases and recommended first steps (as stated in the archived source)</caption><thead><tr><th>Case</th><th>First step according to the archive</th></tr></thead><tbody><tr><td>Delayed withdrawal</td><td>Check the status and open a support ticket</td></tr><tr><td>Account hacked or compromised</td><td>Change the password and report the incident</td></tr><tr><td>Confusing offer or promotion</td><td>Request an explanation in writing</td></tr><tr><td>App with errors</td><td>Update the app and report the issue</td></tr></tbody></table><p>The archive also mentioned that options for limits, pauses, and self-exclusion could be found in profile settings, with support staff available to assist if users had questions about those features.</p><h2>Recognizing Fake Support Agents</h2><p>One section of the archived page addressed the problem of impersonation. According to the source, profiles posing as support agents often targeted people who had mentioned the platform in a public post, offering to \"unlock\" accounts. The archive advised that anyone receiving such a message should block the sender, change their password immediately, and report the incident to the provider through official chat channels.</p><p>This is a general safety practice that applies across many online platforms. The specific tactics described in the archive — such as unsolicited offers to unlock accounts — reflect what that document stated at the time of capture.</p><h2>Support Response Times</h2><p>The archived page noted that formal requests typically take longer to resolve than chat inquiries. It advised users to track the status of their request using the reference number provided and to avoid opening duplicate tickets, rather than treating a repeated submission as a promised faster resolution.</p><h2>Frequently Asked Questions from the Archive</h2><p>The source page included two FAQ entries. According to the archived document:</p><ul><li><strong>\"The agent asked for my code. Is that normal?\"</strong> — The archive stated that no, this is not normal. The support team may ask for documents, but not for a verification code.</li><li><strong>\"Support is taking too long.\"</strong> — The archive indicated that response times vary and advised tracking the request through the reference number while avoiding duplicate tickets.</li></ul><h2>Where to Find More Information</h2><p>The archived page linked to related resources covering frequently asked questions, account access, and payment methods through PIX. For readers interested in broader topics, this information website also offers guides on <a href=\"/guides/questions-and-answers\">questions and answers</a>, <a href=\"/accounts/account-access-and-security\">account access and security</a>, and <a href=\"/payments/payment-checks-and-transaction-records\">payment checks and transaction records</a>.</p><p>For additional context on safer practices, see <a href=\"/policies/safer-play-and-informed-reading\">safer play and informed reading</a> and <a href=\"/policies/using-this-information-website\">how to use this information website</a>.</p><p>Our <a href=\"/contact\">editorial contact form</a> is separate from the captured operator’s channels. It stores private text messages for administrators and has no public board or private reply thread. It does not recover gaming accounts, accept attachments or promise an answer. Do not send passwords, verification codes or identity documents.</p>",
+        "claims": [],
+        "omittedClaims": [],
+        "editorNotes": [
+          "Source page was in Portuguese from 35cbet.com.br/suporte/. All operational details are attributed to the archived document.",
+          "No image markers were required or supplied for this article.",
+          "PIX references from the source are preserved as archived context only, not as current payment recommendations.",
+          "The assigned angle about distinguishing the title from similarly named versions was not present in the actual archived page content and was therefore not imported.",
+          "No phone numbers, email addresses, or download promotions were reproduced from the source."
+        ]
+      },
+      "checks": {
+        "words": 665,
+        "characters": 4534,
+        "headings": 6,
+        "images": 0,
+        "bodySha256": "6d8272a345949fc2f38088283ce79422cba0a1ca4f3240a15ef51eddbff8ee55",
+        "normalizations": []
+      },
+      "issues": [],
+      "reviewer": "Codex",
+      "reviewStatus": "text-reviewed-media-and-final-packet-pending",
+      "reviewedAt": "2026-12-12T16:24:57.529Z"
+    },
+    {
+      "id": "region_art_perlasslots_dc1574656051ba",
+      "words": 838,
+      "draft": {
+        "articleId": "region_art_perlasslots_dc1574656051ba",
+        "language": "en-PH",
+        "title": "Preparing Useful Feedback: Source Guidance and Our Private Message Form",
+        "summary": "How the captured 35c feedback guide separates suggestions from account support, which details make a report useful, and how this website’s text-only private editorial form differs.",
+        "bodyHtml": "<p>The archived feedback page from <a href=\"https://35cbet.com.br/feedback/\">35c</a> lays out a clear framework for submitting platform reviews. Whether you encountered a technical glitch, want to suggest an improvement, or simply had a positive experience worth noting, the source document explains how to organize your report so that it is actually useful. This guide walks through each section of that archived page and connects the advice to practical steps.</p>\n\n<h2>Types of Feedback Worth Submitting</h2>\n\n<p>The source page identifies four main categories of feedback that the platform expects from its users. Understanding these categories helps you decide whether your concern belongs in a feedback submission or needs to go directly to customer support.</p>\n\n<ul>\n<li><strong>Site or app errors.</strong> If a screen froze, a link stopped working, or a feature behaved unexpectedly, the archived page advises noting exactly where and when the problem occurred. Context matters more than length.</li>\n<li><strong>Suggestions for improvement.</strong> The source encourages users to propose features or changes — for example, a filter that would make navigation easier — and to explain the reasoning behind the suggestion.</li>\n<li><strong>Customer service experience.</strong> If you interacted with support, the archived guidance says to include the solution you received along with the support ticket or protocol number so the experience can be traced.</li>\n<li><strong>Compliments.</strong> Good service deserves recognition. The source notes that positive feedback signals what went right and helps the platform maintain quality standards.</li>\n</ul>\n\n<p>The more complete your report, the easier it is for the team to understand and act on it. The archived page specifically mentions that noting your phone model and browser helps reproduce a failure.</p>\n\n<h2>Personal Data You Should Never Include</h2>\n\n<p>One of the most important sections of the archived feedback page is the list of data that should stay with you. The source is explicit: certain pieces of information must never be sent through a feedback channel.</p>\n\n<ol>\n<li>Your password or access code</li>\n<li>Identity documents submitted by message</li>\n<li>Card information of any kind</li>\n<li>Screenshots that contain personal data</li>\n</ol>\n\n<p>Even when attaching a screenshot of an error, the archived guidance says to remove any personal data visible in the image. The essential part is the error message itself, not the account details surrounding it. This is a practical privacy measure that protects you regardless of where you submit the report.</p>\n\n<h2>Step-by-Step Process for Sending Feedback</h2>\n\n<p>The following sequence is the captured document’s suggested report format. Its screenshot step belongs to that source’s discussion, not a file-upload facility on Perlas Slots. Our current editorial form accepts text only; describe the error message without attaching an image.</p>\n\n<ol>\n<li><strong>Write the topic first.</strong> A clear subject line or heading lets the reader immediately understand what your feedback is about.</li>\n<li><strong>Explain the case with date and time.</strong> When did the issue happen? This helps distinguish the particular occurrence without assuming what records the recipient keeps.</li>\n<li><strong>Mention your device.</strong> Phone model, operating system, and browser — these details can help describe the conditions in which the problem occurred.</li>\n<li><strong>Send a screenshot of the error.</strong> Make sure no documents or personal information are visible in the image.</li>\n<li><strong>Send it through the official contact channel.</strong> The archived page directs users to the contact method listed on the platform's own site.</li>\n</ol>\n\n<p>The source also notes that an objective report usually works better than several long paragraphs. The situation, the page where it happened, and your proposed resolution are typically enough.</p>\n\n<h2>What Happens After You Submit</h2>\n\n<p>According to the archive, feedback is read with other submissions and may receive no individual reply. It directs urgent or account-specific problems to its own operator support. Our <a href=\"/guides/finding-provider-support\">provider-support article</a> explains that distinction; it is not itself the operator’s customer-service channel.</p>\n\n<p>The distinction the source draws is important: feedback is for suggestions, reports, and general observations, while support is for urgent or account-specific problems that need immediate resolution. Sending an urgent account issue through the feedback channel may delay a fix.</p>\n\n<h2>Frequently Asked Questions</h2>\n\n<p>The archived page addresses two common questions about the feedback process:</p>\n\n<p><strong>Is feedback the same as a support ticket?</strong> Not exactly. The source explains that feedback covers suggestions and general reports, while urgent cases should go through the support channel instead.</p>\n\n<p><strong>Will I get a reply?</strong> The archived guidance says there may be no individual reply, because feedback is read together with other submissions. For urgent matters, the support channel remains the appropriate route.</p>\n\n<p>For related reading on this website, see <a href=\"/guides/questions-and-answers\">questions and answers</a> and <a href=\"/accounts/account-access-and-security\">account access and security</a>. These internal links lead to our editorial guides, not the source website’s operational help pages.</p><h2>Sending an Editorial Message Here</h2><p>The <a href=\"/contact\">private contact form</a> accepts an optional name of up to 80 characters and a message of 5–4,000 characters. It has no email field or attachments. Messages are stored privately for administrators, not posted to a public board, and there is no private reply thread or guaranteed response. Their text is excluded from Umami events but still stored in the message system. Describe the affected page, what you saw and the proposed correction; keep passwords, codes, identity documents and payment details out of the report.</p>",
+        "claims": [],
+        "omittedClaims": [],
+        "editorNotes": [
+          "Source is the archived 35c feedback page (Portuguese original). All operational guidance is attributed to the archived document, not presented as current verified services or this publisher's own functions.",
+          "The source page references '35c' as the platform name; this is preserved as source context rather than conflated with the publishing site.",
+          "No images were captured from the source, so no image markers are included.",
+          "Internal links to /guides/finding-provider-support, /guides/questions-and-answers, and /accounts/account-access-and-security are retained from the source's own cross-references and are within permitted links.",
+          "The source's FAQ section is reproduced in substance without inventing additional questions or answers."
+        ]
+      },
+      "checks": {
+        "words": 838,
+        "characters": 5413,
+        "headings": 6,
+        "images": 0,
+        "bodySha256": "27f92837df1900839cd057ac0fc422cd283a2284f301732f804db2ce71536a56",
+        "normalizations": []
+      },
+      "issues": [],
+      "reviewer": "Codex",
+      "reviewStatus": "text-reviewed-media-and-final-packet-pending",
+      "reviewedAt": "2026-12-12T16:24:57.534Z"
+    },
+    {
+      "id": "region_art_perlasslots_ddc81b1225922f",
+      "words": 619,
+      "draft": {
+        "articleId": "region_art_perlasslots_ddc81b1225922f",
+        "language": "en-PH",
+        "title": "About This Information Guide · Perlas Slots",
+        "summary": "An overview of what the Perlas Slots information pages cover, how the content is prepared, who the pages are written for, and how to navigate the site's reference material.",
+        "bodyHtml": "<h2>What These Pages Cover</h2>\n<p>The Perlas Slots website is a reference-only information site. It does not process registrations, logins, deposits, or withdrawals. Instead, it provides explanatory articles about a referenced online gaming provider, written in plain language so that readers can understand how the platform works before making any decisions.</p>\n<p>The archived source pages describe several key areas, each covered on its own separate page:</p>\n<ul>\n<li><strong>Account registration</strong> — common procedures the provider uses when a new player signs up.</li>\n<li><strong>Login and access</strong> — how account access and security features are typically structured.</li>\n<li><strong>Payment methods</strong> — the deposit and withdrawal channels the provider supports, including local options such as PIX in the original Brazilian context.</li>\n<li><strong>Promotions and bonuses</strong> — what the provider has offered, described as common procedures rather than guaranteed conditions.</li>\n<li><strong>Game information</strong> — technical profiles for individual slot titles, including RTP, volatility, and maximum prize values.</li>\n</ul>\n<p>The source describes its own address as a reading resource without a player login or balance. Perlas Slots likewise does not provide gaming accounts or a wallet, but it does have a <a href=\"/contact\">private editorial contact form</a>. That difference matters: a website can be informational and still store messages or process visit data.</p>\n\n<h2>How the Content Is Prepared</h2>\n<p>The archived about page says its game statistics come from studio publications. That is a description of the source publisher’s method, not proof that every figure is current or that this website independently tested it. Our articles distinguish source context from supplied game references; a named studio or a technical-looking table is not by itself verification.</p>\n<p>The guides covering registration, payments, and promotions describe <em>common procedures</em> observed at the referenced provider. They do not guarantee that any specific condition will apply to every user or at every time. The archived pages are explicit on this point: if a reader notices a difference between what the guide says and what appears on their own account screen, the screen takes priority.</p>\n<p>There are no rankings, star ratings, or quality seals on these pages. The purpose is explanation, not endorsement. This distinction matters because it keeps the content factual rather than promotional.</p>\n\n<h2>Who the Pages Are Written For</h2>\n<p>These information pages are intended for adult readers. The archived source mentions an 18-year threshold in its Brazilian setting; this article does not establish a universal legal minimum or determine a reader’s eligibility. It also advises keeping essential monthly expenses separate from leisure spending.</p>\n<p>For readers who want to understand safer-play practices, the site links to a dedicated <a href=\"/policies/safer-play-and-informed-reading\">responsible gaming</a> page that covers precautions around time and money management. The original Brazilian source also mentions a free 24-hour helpline number associated with CVV, which is a local support resource in that country's context.</p>\n\n<h2>Navigating the Site</h2>\n<p>The Perlas Slots information site organizes its material into distinct sections so that readers can find what they need without wading through unrelated content. The main areas include:</p>\n<ul>\n<li><a href=\"/guides\">Guides</a> — explanatory articles on registration, payments, terms, and general questions.</li>\n<li><a href=\"/games\">Game pages</a> — individual slot profiles with title-specific features and source references.</li>\n<li><a href=\"/directory\">Directory</a> — a browsable listing of available content.</li>\n<li><a href=\"/guides/questions-and-answers\">FAQ</a> — answers to common questions about the referenced provider.</li>\n<li><a href=\"/accounts/contact-and-help-information\">Contact and help</a> — information about reaching the provider's support.</li>\n</ul>\n<p>Readers who want to understand offer conditions, mobile safety, or privacy practices can find dedicated pages for each topic through the site's navigation. The <a href=\"/\">homepage</a> provides an overview of all available sections.</p>\n<p>For readers interested in the original source material, the archived pages are available at <a href=\"https://35cbet.com.br/sobre/\">35cbet.com.br/sobre</a>.</p><p>For how this website handles visits and stored private messages, read the <a href=\"/policies/privacy-and-visit-statistics\">privacy and visit-statistics notice</a>. An informational purpose does not mean no data is processed, and excluding message text from analytics does not mean the message is deleted.</p>",
+        "claims": [],
+        "omittedClaims": [],
+        "editorNotes": [
+          "The source page is an 'About' page from a Brazilian gaming information site (35cbet.com.br). The rewrite adapts the structure and content for the en-PH locale while preserving the informational, non-promotional tone.",
+          "The assigned angle about 'the sequence in which the interface evaluates an outcome' is unrelated to the actual archived page content, which is a general about/overview page. Per instructions, this unrelated angle is ignored.",
+          "The CVV helpline number (188) is mentioned as archived context from the Brazilian source without reproducing the number as a local recommendation.",
+          "No image markers were required or supplied for this article.",
+          "The source is written in Portuguese; all content has been translated and reorganized into natural English for a Philippine audience."
+        ]
+      },
+      "checks": {
+        "words": 619,
+        "characters": 4133,
+        "headings": 4,
+        "images": 0,
+        "bodySha256": "4778936aae00e40629918bdc620c22b09094868b65ebc7fa252d0f8b41e66aa2",
+        "normalizations": []
+      },
+      "issues": [],
+      "reviewer": "Codex",
+      "reviewStatus": "text-reviewed-media-and-final-packet-pending",
+      "reviewedAt": "2026-12-12T16:24:57.538Z"
+    },
+    {
+      "id": "region_art_perlasslots_98d957036cca36",
+      "words": 704,
+      "draft": {
+        "articleId": "region_art_perlasslots_98d957036cca36",
+        "language": "en-PH",
+        "title": "Contact and Help Information for Perlas Slots",
+        "summary": "An overview of the contact and support guidance found on the archived 35c contact page, covering how to reach the operator, privacy expectations, and tips for preparing a useful support request.",
+        "bodyHtml": "<p>The archived contact page at <a href=\"https://35cbet.com.br/contato/\">35cbet.com.br/contato</a> serves as a reference for readers who need to understand how the operator handles customer support. This article summarizes what the captured document says about reaching the provider, privacy expectations, and how to prepare a clear support request. None of the information below represents a service offered by this information website.</p>\n\n<h2>Where to Find Operator Support</h2>\n\n<p>According to the archived page, the contact address itself does not offer live chat, email, or phone support directly. Instead, the document explains that issues related to registration, identity verification, and payments are handled exclusively through the operator's own account area. In other words, if a reader has a problem with an existing account at the referenced provider, the captured text directs them to log in and use the support tools available inside their account dashboard.</p>\n\n<p>The archive also notes that for access errors — such as being locked out or unable to recover credentials — the provider's login page contains recovery steps. Readers who need more detail on this topic can consult the <a href=\"/accounts/account-access-and-security\">account access and security</a> guide on this site for general context.</p>\n\n<p>One important warning from the captured document: any WhatsApp number or unofficial channel that promises to resolve account issues outside the official support area should be treated as untrustworthy. Legitimate support from the operator happens only through verified in-account channels, according to the source.</p>\n\n<h2>Privacy and Data Requests</h2>\n\n<p>The captured document distinguishes its technical website-access records from the account records held by an operator. It also claims that no identifying information is received without registration. This article does not adopt that broad claim: technical access processing and voluntarily submitted private messages are separate from gaming-account registration.</p>\n\n<p>The source directs requests about operator-held account records to that operator’s own support and mentions Brazilian LGPD and ANPD references. This is an account of the captured wording, not a legal comparison, a determination of rights or a current data-request service provided here.</p>\n\n<p>Readers who want to understand how this information website handles visit statistics and privacy can review the <a href=\"/policies/privacy-and-visit-statistics\">privacy and visit statistics</a> policy page.</p>\n\n<h2>Preparing a Useful Support Request</h2>\n\n<p>The archived contact page offers practical advice for anyone who needs to open a support ticket with the operator. The core message is straightforward: the more direct and specific the report, the fewer back-and-forth messages will be needed.</p>\n\n<p>Here are the key points from the captured document:</p>\n\n<ul>\n<li><strong>Include proof of payment.</strong> If a deposit or transaction did not reflect in the account balance, the bank confirmation slip or transaction receipt is described as the most useful evidence to attach.</li>\n<li><strong>Never share passwords or one-time PINs.</strong> The source explicitly states that passwords and banking OTPs are personal credentials that should never be part of any legitimate support interaction. Anyone requesting these is not acting through official channels.</li>\n<li><strong>Escalate through official complaint channels if needed.</strong> The original document references consumidor.gov.br as the official consumer complaint platform in Brazil. Philippine readers would use the appropriate local consumer protection or regulatory channels instead.</li>\n</ul>\n\n<p>For additional guidance on preparing clear and useful feedback when contacting any service provider, see the <a href=\"/guides/preparing-useful-feedback\">preparing useful feedback</a> guide.</p>\n\n<h2>Related Resources</h2>\n\n<p>The archived page links to three related sections on the original site: a support page, a privacy page, and a frequently asked questions page. On this information website, readers can explore similar topics through the <a href=\"/guides/finding-provider-support\">finding provider support</a> guide, the <a href=\"/guides/questions-and-answers\">questions and answers</a> guide, or the main <a href=\"/\">homepage</a> for a full directory of available articles.</p>\n\n<p>This article is based solely on the archived content from the captured source document and does not constitute an endorsement of any operator, service, or platform mentioned within it.</p><h2>Our Own Editorial Contact</h2><p>Use <a href=\"/contact\">Perlas Slots’ private message form</a> for errors in our published material. A name of up to 80 characters is optional; the text message must contain 5–4,000 characters. No email field or attachments are provided. Messages are stored privately for administrators, with no public board, private reply thread or guaranteed response. Their text is not sent as Umami tracking events, but it remains stored separately. The form cannot accept a bank receipt image, resolve a gaming account or recover money. Describe an article error without sending credentials, identity documents or full payment details.</p>",
+        "claims": [],
+        "omittedClaims": [],
+        "editorNotes": [
+          "The assigned angle about separating ordinary symbols from feature symbols is unrelated to the actual archived contact/help page content and has been disregarded as instructed.",
+          "Brazilian-specific references (LGPD, ANPD, consumidor.gov.br, PIX) are noted as source context with Philippine equivalents provided where appropriate.",
+          "No image markers were required or supplied for this article.",
+          "The source page is a simple contact/help page with no game mechanics, symbol information, or promotional content to extract."
+        ]
+      },
+      "checks": {
+        "words": 704,
+        "characters": 4710,
+        "headings": 5,
+        "images": 0,
+        "bodySha256": "19a91bb220a4615f5705be9ee65425a9ced349887ce36070bc7f7a0337315272",
+        "normalizations": []
+      },
+      "issues": [],
+      "reviewer": "Codex",
+      "reviewStatus": "text-reviewed-media-and-final-packet-pending",
+      "reviewedAt": "2026-12-12T16:24:57.542Z"
+    },
+    {
+      "id": "region_home_gintoslots",
+      "words": 536,
+      "draft": {
+        "articleId": "region_home_gintoslots",
+        "language": "en-PH",
+        "title": "Ginto Slots · Game guides for the Philippines",
+        "summary": "An introduction to the Ginto Slots information collection for Philippine readers, covering the game profiles, practical guides, and the archived Brazilian source page that inspired the reference material.",
+        "bodyHtml": "<h2>What is this collection?</h2><p>Ginto Slots publishes game profiles and practical guides in Philippine English. The <a href=\"/directory\">directory</a> lists available subjects without relying on a fixed current page count. A listing is an article about a game or topic, not confirmation of an operator’s licence, offer or availability to a particular reader.</p><p>This site does not operate player accounts, accept deposits or wagers, provide a downloadable app, or process withdrawals. It exists to help readers understand what questions to ask and what to look for before relying on any feature or offer from a gaming provider.</p><h2>Browse the game profiles</h2><p>The game library covers a range of well-known slot titles from studios such as Pragmatic Play, PG Soft, Hacksaw Gaming, and Play'n GO. Each profile page explains the features and rules described in the reference material. Start with a profile to learn about a game's mechanics before making any decisions.</p><ul><li><a href=\"/games/sweet-bonanza\">Sweet Bonanza</a></li><li><a href=\"/games/le-bandit\">Le Bandit</a></li><li><a href=\"/games/chaos-crew\">Chaos Crew</a></li><li><a href=\"/games/le-zeus\">Le Zeus</a></li><li><a href=\"/games/book-of-dead\">Book of Dead</a></li><li><a href=\"/games/fire-joker\">Fire Joker</a></li><li><a href=\"/games/sugar-rush\">Sugar Rush</a></li><li><a href=\"/games/gates-of-olympus\">Gates of Olympus</a></li><li><a href=\"/games/starlight-princess\">Starlight Princess</a></li><li><a href=\"/games/wolf-gold\">Wolf Gold</a></li><li><a href=\"/games/mahjong-ways-2\">Mahjong Ways 2</a></li><li><a href=\"/games/wild-bounty-showdown\">Wild Bounty Showdown</a></li></ul><p>You can also browse the full <a href=\"/games\">game directory</a> or use <a href=\"/search\">search</a> to find a specific title.</p><h2>Read the practical guides</h2><p>The guide library covers topics that help readers evaluate information from gaming providers. These are not instructions to sign up or deposit anywhere — they explain what to check and what terms to read.</p><ul><li><a href=\"/accounts/account-registration-checklist\">Account registration checklist</a> — what steps and documents a provider may require during sign-up.</li><li><a href=\"/accounts/account-access-and-security\">Account access and security</a> — how to protect login credentials and recognise phishing attempts.</li><li><a href=\"/guides/betting-terms-and-personal-limits\">Betting terms and personal limits</a> — how to read wagering requirements and set responsible-play boundaries.</li><li><a href=\"/mobile/checking-mobile-download-safety\">Checking mobile download safety</a> — how to verify whether an app or APK is legitimate before installing.</li><li><a href=\"/offers/understanding-offer-conditions\">Understanding offer conditions</a> — what rollover, expiry, and eligibility clauses typically mean.</li><li><a href=\"/guides/how-to-compare-a-game-platform\">How to compare a game platform</a> — criteria for evaluating providers objectively.</li><li><a href=\"/guides/finding-provider-support\">Finding provider support</a> — how to locate official help channels.</li></ul><h2>What the archived source page showed</h2><p>The collection draws from a captured <a href=\"https://89e.com.br/index.html\">89e.com.br lobby page</a>. The archive uses separate featured-game, slots and PG Soft collections, with browsing arrows or touch gestures described for moving through them. It presents Brazilian PIX/CPF payment references and a campaign-dependent registration promotion. These are archived claims, not current offers or services on Ginto Slots. A company name in that capture is not verified here or adopted as this publisher’s identity.</p><p>The source’s featured-title player counts are labels shown in a capture, not live statistics for this website. Its FAQ separately addresses installation charges, featured titles, minimum withdrawals and conditional bonus terms. A free-download claim does not authenticate an app; a promotion headline does not remove its conditions. This guide does not republish the source’s company contact details as local support or promise a payment or download.</p><h2>How to use this site responsibly</h2><p>Treat every game profile and guide as reference information, not as a recommendation to play. Verify current availability, requirements, and conditions directly with the relevant provider. If you engage with games of chance, set personal limits and take regular breaks. For questions about this website's role, read the <a href=\"/policies/using-this-information-website\">usage policy</a> and <a href=\"/policies/privacy-and-visit-statistics\">privacy policy</a>.</p><p>Use <a href=\"/contact\">private editorial contact</a> to report an incorrect article or source attribution. The text is stored for administrators, separately from Umami events; there is no public board, private reply thread or guaranteed reply. This contact route is not the source operator’s support service.</p>",
+        "claims": [],
+        "omittedClaims": [],
+        "editorNotes": [
+          "Removed all Brazilian phone numbers, email addresses, physical addresses, and CNPJ from the article body per instructions. Archived PIX amounts and bonus figures are mentioned only as source context, not as current offers or local promises. No image markers were required. Player counts from the archive are noted as historical context only."
+        ]
+      },
+      "checks": {
+        "words": 536,
+        "characters": 3641,
+        "headings": 5,
+        "images": 0,
+        "bodySha256": "55fc14cef48f800a9972cc500a1965314702274f341f0c20f42c88133df9e22d",
+        "normalizations": []
+      },
+      "issues": [],
+      "reviewer": "Codex",
+      "reviewStatus": "text-reviewed-media-and-final-packet-pending",
+      "reviewedAt": "2026-12-12T16:24:57.547Z"
     }
   ],
-  "pendingSourceMedia": "Original registration/payments feature images differ from current repeated Farmstead Fortune cover. Source mapping needs correction before publication."
+  "publicationAuthorized": false,
+  "sourceImageFollowup": "Actual registration Forbidden Alchemy/payment Flirting Scholar featured artwork differs from repeated Farmstead Fortune cover; restore source-specific art and verify home game cards before publishing."
 }
