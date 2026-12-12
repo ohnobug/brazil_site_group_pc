@@ -37,17 +37,15 @@
       "_class": "org.jenkinsci.plugins.pipeline.modeldefinition.actions.RestartDeclarativePipelineAction"
     },
     {},
-    {},
-    {},
     {
       "_class": "org.jenkinsci.plugins.workflow.job.views.FlowGraphAction"
     },
     {},
     {}
   ],
-  "building": true,
-  "duration": 0,
+  "building": false,
+  "duration": 295157,
   "number": 13,
-  "result": null,
+  "result": "SUCCESS",
   "url": "https://46.250.237.49/jenkins/job/brazil-site-group-pc-editorial-20261209/13/"
 }
