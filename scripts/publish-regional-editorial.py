@@ -50,7 +50,7 @@ if action in ['check','prepare']:
  for p in changes:
   a=editable[p['id']];b=live[p['id']]
   assert a['siteId']==p['siteId'] and a['language']==p['language'],'Scope mismatch'
-  if a['title']==p['changes']['title'] and a['body']==p['changes']['body']:continue
+  if all(a[k]==v for k,v in p['changes'].items()):continue
   assert digest(b['body'])==p['expectedPublishedBodySha256'],'Live content changed since snapshot: '+p['id']
   # An amended approval may replace this task's own exact staged fields.
   # Any different body, title or summary remains protected as a managed edit.
@@ -62,7 +62,7 @@ if action in ['check','prepare']:
   task_ordinal=c.execute(select(func.max(tasks.c.ordinal))).scalar_one() or 0
   for p in changes:
    row=c.execute(select(articles).where(articles.c.id==p['id'])).mappings().one();a=row['data']
-   if a['title']!=p['changes']['title'] or a['body']!=p['changes']['body']:
+   if any(a[k]!=v for k,v in p['changes'].items()):
     assert a==editable[p['id']],'Concurrent editable change: '+p['id']
     new=Article.model_validate({**a,**p['changes'],'updatedAt':now}).model_dump()
     assert new['slug']==a['slug'] and new['sourceUrl']==a['sourceUrl'],'Identity changed'
@@ -72,6 +72,9 @@ if action in ['check','prepare']:
    if existing is None:
     task_ordinal+=1;c.execute(insert(tasks).values(id=tid(p),site_id=p['siteId'],article_id=p['id'],ordinal=task_ordinal,data=task))
   c.execute(update(state).where(state.c.id==1).values(revision=revision+1))
+ with db.connect() as c:
+  staged={r['id']:r['data'] for r in c.execute(select(articles.c.id,articles.c.data).where(articles.c.id.in_(ids))).mappings()}
+ assert all(all(staged[p['id']][k]==v for k,v in p['changes'].items()) for p in changes),'Prepared fields differ from the approved packet'
  emit({'event':'prepared','articles':len(changes),'scope':'title summary body only','urlsPreserved':True})
 elif action=='publish':
  from unittest.mock import patch
@@ -89,6 +92,7 @@ elif action=='publish':
   assert connection is not None
   return {'revision':connection.execute(select(state.c.revision).where(state.c.id==1)).scalar_one()}
  native_db.read=publication_ack
+ assert all(all(editable[p['id']][k]==v for k,v in p['changes'].items()) for p in changes),'Native editable packet not fully prepared'
  for p in changes:
   a=editable[p['id']]
   assert all(a[k]==v for k,v in p['changes'].items()),'Native editable patch not prepared'
