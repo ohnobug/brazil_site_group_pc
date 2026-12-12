@@ -1,0 +1,269 @@
+{
+  "completedAt": "2026-12-12T12:26:05.937680+00:00",
+  "host": "46.250.237.49",
+  "sites": 30,
+  "pages": 368,
+  "images": 837,
+  "aliases": 338,
+  "language": "id-ID",
+  "timezone": "Asia/Jakarta",
+  "independentContainers": 30,
+  "sharedManagementStacks": 1,
+  "frontendRevision": "02f09ce4a73023b6083bede391f186378d2eefa8",
+  "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+  "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+  "checks": {
+    "browser-local": 120,
+    "browser-inner-local": 120,
+    "browser-narrow": 60,
+    "browser-public": 60,
+    "browser-inner-public": 120
+  },
+  "ciTests": 119,
+  "existingContainersUnchanged": 55,
+  "existingManagedSitesPreserved": 44,
+  "existingArticlesPreserved": 528,
+  "databaseRollback": false,
+  "mapping": [
+    {
+      "domain": "reelkemuning.com",
+      "reference": "riogame.com.br",
+      "siteId": "indo3_reelkemuning",
+      "service": "indo3-reelkemuning",
+      "designFamily": "深色专题 Observatory",
+      "pages": 12
+    },
+    {
+      "domain": "reelseroja.com",
+      "reference": "tt99.com.br",
+      "siteId": "indo3_reelseroja",
+      "service": "indo3-reelseroja",
+      "designFamily": "暖色杂志 Botanical",
+      "pages": 11
+    },
+    {
+      "domain": "reeltambora.com",
+      "reference": "36tbet.com.br",
+      "siteId": "indo3_reeltambora",
+      "service": "indo3-reeltambora",
+      "designFamily": "清爽目录 Dispatch",
+      "pages": 12
+    },
+    {
+      "domain": "reelsamirana.com",
+      "reference": "6161bet.com.br",
+      "siteId": "indo3_reelsamirana",
+      "service": "indo3-reelsamirana",
+      "designFamily": "深色专题 Observatory",
+      "pages": 11
+    },
+    {
+      "domain": "reelsuralaya.com",
+      "reference": "gata777.com.br",
+      "siteId": "indo3_reelsuralaya",
+      "service": "indo3-reelsuralaya",
+      "designFamily": "暖色杂志 Botanical",
+      "pages": 11
+    },
+    {
+      "domain": "reelmahitala.com",
+      "reference": "ctc777.com.br",
+      "siteId": "indo3_reelmahitala",
+      "service": "indo3-reelmahitala",
+      "designFamily": "清爽目录 Dispatch",
+      "pages": 11
+    },
+    {
+      "domain": "spinsamirana.com",
+      "reference": "54999bet.com.br",
+      "siteId": "indo3_spinsamirana",
+      "service": "indo3-spinsamirana",
+      "designFamily": "深色专题 Observatory",
+      "pages": 12
+    },
+    {
+      "domain": "putarkemuning.com",
+      "reference": "bz788.com.br",
+      "siteId": "indo3_putarkemuning",
+      "service": "indo3-putarkemuning",
+      "designFamily": "暖色杂志 Botanical",
+      "pages": 11
+    },
+    {
+      "domain": "putartambora.com",
+      "reference": "36t.com.br",
+      "siteId": "indo3_putartambora",
+      "service": "indo3-putartambora",
+      "designFamily": "清爽目录 Dispatch",
+      "pages": 12
+    },
+    {
+      "domain": "kasinoaksara.com",
+      "reference": "lnbet.com.br",
+      "siteId": "indo3_kasinoaksara",
+      "service": "indo3-kasinoaksara",
+      "designFamily": "深色专题 Observatory",
+      "pages": 12
+    },
+    {
+      "domain": "kasinosembada.com",
+      "reference": "6ztop.com.br",
+      "siteId": "indo3_kasinosembada",
+      "service": "indo3-kasinosembada",
+      "designFamily": "暖色杂志 Botanical",
+      "pages": 12
+    },
+    {
+      "domain": "slotwirama.com",
+      "reference": "77kkbet.com.br",
+      "siteId": "indo3_slotwirama",
+      "service": "indo3-slotwirama",
+      "designFamily": "清爽目录 Dispatch",
+      "pages": 11
+    },
+    {
+      "domain": "slotprabaswara.com",
+      "reference": "q6q6.com.br",
+      "siteId": "indo3_slotprabaswara",
+      "service": "indo3-slotprabaswara",
+      "designFamily": "深色专题 Observatory",
+      "pages": 17
+    },
+    {
+      "domain": "slotsembada.com",
+      "reference": "6666tiger.com.br",
+      "siteId": "indo3_slotsembada",
+      "service": "indo3-slotsembada",
+      "designFamily": "暖色杂志 Botanical",
+      "pages": 11
+    },
+    {
+      "domain": "koincempaka.com",
+      "reference": "bet160.com.br",
+      "siteId": "indo3_koincempaka",
+      "service": "indo3-koincempaka",
+      "designFamily": "清爽目录 Dispatch",
+      "pages": 11
+    },
+    {
+      "domain": "koinseroja.com",
+      "reference": "98brl.com.br",
+      "siteId": "indo3_koinseroja",
+      "service": "indo3-koinseroja",
+      "designFamily": "深色专题 Observatory",
+      "pages": 17
+    },
+    {
+      "domain": "jackpotkenari.com",
+      "reference": "luck199.com.br",
+      "siteId": "indo3_jackpotkenari",
+      "service": "indo3-jackpotkenari",
+      "designFamily": "暖色杂志 Botanical",
+      "pages": 11
+    },
+    {
+      "domain": "jackpottambora.com",
+      "reference": "okjogo.com.br",
+      "siteId": "indo3_jackpottambora",
+      "service": "indo3-jackpottambora",
+      "designFamily": "清爽目录 Dispatch",
+      "pages": 11
+    },
+    {
+      "domain": "betkemuning.com",
+      "reference": "pggo.com.br",
+      "siteId": "indo3_betkemuning",
+      "service": "indo3-betkemuning",
+      "designFamily": "深色专题 Observatory",
+      "pages": 11
+    },
+    {
+      "domain": "betseroja.com",
+      "reference": "tela777.com.br",
+      "siteId": "indo3_betseroja",
+      "service": "indo3-betseroja",
+      "designFamily": "暖色杂志 Botanical",
+      "pages": 11
+    },
+    {
+      "domain": "nirmalaspin.com",
+      "reference": "7fjogo.com.br",
+      "siteId": "indo3_nirmalaspin",
+      "service": "indo3-nirmalaspin",
+      "designFamily": "清爽目录 Dispatch",
+      "pages": 12
+    },
+    {
+      "domain": "merantireel.com",
+      "reference": "ebapg.com.br",
+      "siteId": "indo3_merantireel",
+      "service": "indo3-merantireel",
+      "designFamily": "深色专题 Observatory",
+      "pages": 11
+    },
+    {
+      "domain": "serojareel.com",
+      "reference": "fcdog.com.br",
+      "siteId": "indo3_serojareel",
+      "service": "indo3-serojareel",
+      "designFamily": "暖色杂志 Botanical",
+      "pages": 11
+    },
+    {
+      "domain": "tarunareel.com",
+      "reference": "cuc777.com.br",
+      "siteId": "indo3_tarunareel",
+      "service": "indo3-tarunareel",
+      "designFamily": "清爽目录 Dispatch",
+      "pages": 17
+    },
+    {
+      "domain": "nayakaspin.com",
+      "reference": "776bet.com.br",
+      "siteId": "indo3_nayakaspin",
+      "service": "indo3-nayakaspin",
+      "designFamily": "深色专题 Observatory",
+      "pages": 11
+    },
+    {
+      "domain": "pradanareel.com",
+      "reference": "668e.com.br",
+      "siteId": "indo3_pradanareel",
+      "service": "indo3-pradanareel",
+      "designFamily": "暖色杂志 Botanical",
+      "pages": 17
+    },
+    {
+      "domain": "embunreel.com",
+      "reference": "2216bet.com.br",
+      "siteId": "indo3_embunreel",
+      "service": "indo3-embunreel",
+      "designFamily": "清爽目录 Dispatch",
+      "pages": 12
+    },
+    {
+      "domain": "slotgemintang.com",
+      "reference": "48x.com.br",
+      "siteId": "indo3_slotgemintang",
+      "service": "indo3-slotgemintang",
+      "designFamily": "深色专题 Observatory",
+      "pages": 11
+    },
+    {
+      "domain": "kasinosemarak.com",
+      "reference": "bet7game.com.br",
+      "siteId": "indo3_kasinosemarak",
+      "service": "indo3-kasinosemarak",
+      "designFamily": "暖色杂志 Botanical",
+      "pages": 11
+    },
+    {
+      "domain": "harimaureel.com",
+      "reference": "tftf.com.br",
+      "siteId": "indo3_harimaureel",
+      "service": "indo3-harimaureel",
+      "designFamily": "清爽目录 Dispatch",
+      "pages": 17
+    }
+  ]
+}

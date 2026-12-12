@@ -1,0 +1,71 @@
+[
+  {
+    "event": "new-containers-healthy",
+    "services": [
+      "indo3-reelkemuning",
+      "indo3-reelseroja",
+      "indo3-reeltambora",
+      "indo3-reelsamirana",
+      "indo3-reelsuralaya"
+    ]
+  },
+  {
+    "event": "new-containers-healthy",
+    "services": [
+      "indo3-reelmahitala",
+      "indo3-spinsamirana",
+      "indo3-putarkemuning",
+      "indo3-putartambora",
+      "indo3-kasinoaksara"
+    ]
+  },
+  {
+    "event": "new-containers-healthy",
+    "services": [
+      "indo3-kasinosembada",
+      "indo3-slotwirama",
+      "indo3-slotprabaswara",
+      "indo3-slotsembada",
+      "indo3-koincempaka"
+    ]
+  },
+  {
+    "event": "new-containers-healthy",
+    "services": [
+      "indo3-koinseroja",
+      "indo3-jackpotkenari",
+      "indo3-jackpottambora",
+      "indo3-betkemuning",
+      "indo3-betseroja"
+    ]
+  },
+  {
+    "event": "new-containers-healthy",
+    "services": [
+      "indo3-nirmalaspin",
+      "indo3-merantireel",
+      "indo3-serojareel",
+      "indo3-tarunareel",
+      "indo3-nayakaspin"
+    ]
+  },
+  {
+    "event": "new-containers-healthy",
+    "services": [
+      "indo3-pradanareel",
+      "indo3-embunreel",
+      "indo3-slotgemintang",
+      "indo3-kasinosemarak",
+      "indo3-harimaureel"
+    ]
+  },
+  {
+    "event": "launched",
+    "sites": 30,
+    "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+    "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+    "digests": [
+      "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e"
+    ]
+  }
+]

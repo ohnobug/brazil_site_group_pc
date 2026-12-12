@@ -32,4 +32,12 @@ elif action=='status':
  print(json.dumps(json.load(call('/job/'+job+'/lastBuild/api/json?tree=number,building,result,url,duration,actions[parameters[name,value],lastBuiltRevision[SHA1]]'))))
 elif action=='log':
  print('\n'.join(call('/job/'+job+'/lastBuild/consoleText').read().decode().splitlines()[-50:]))
+elif action=='validation':
+ import re,subprocess
+ text=call('/job/'+job+'/lastBuild/consoleText').read().decode()
+ totals={name:int(values[-1]) for name in ['tests','pass','fail'] if (values:=re.findall(r'(?:#|ℹ)\s+'+name+r'\s+(\d+)',text))}
+ assert totals.get('tests')==119 and totals.get('pass')==119 and totals.get('fail')==0
+ enabled=subprocess.run(['systemctl','is-enabled','brazil-certificates.timer'],capture_output=True,text=True)
+ active=subprocess.run(['systemctl','is-active','brazil-certificates.timer'],capture_output=True,text=True)
+ print(json.dumps({'ciTests':totals,'certificateRenewalEnabled':enabled.stdout.strip(),'certificateRenewalActive':active.stdout.strip()}))
 else:raise ValueError('Unsupported action')

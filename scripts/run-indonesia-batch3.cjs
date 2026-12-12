@@ -12,7 +12,7 @@ if(mode==='native'){
 }
 if(['deploy','media'].includes(mode)){
  packet.media=read(folder+'/media-manifest.json');
- if(mode==='deploy'){packet.compose=read(root+'/deploy/compose.indonesia-batch3.yaml');packet.nginx=fs.readFileSync(folder+'/nginx-new-sites.conf','utf8');packet.revision=read(folder+'/release-plan.json').revision;packet.cssSha256=crypto.createHash('sha256').update(fs.readFileSync(root+'/public/nusantara3/site.css')).digest('hex');packet.build=read(folder+'/ci-status.json')[0];}
+ if(mode==='deploy'){packet.compose=read(root+'/deploy/compose.indonesia-batch3.yaml');packet.nginx=fs.readFileSync(folder+'/nginx-new-sites.conf','utf8');packet.revision=read(folder+'/release-plan.json').revision;packet.cssSha256=crypto.createHash('sha256').update(fs.readFileSync(root+'/public/nusantara3/site.css')).digest('hex');packet.build=read(folder+'/ci-status.json')[0];packet.rollbackSource=fs.readFileSync(root+'/scripts/rollback-indonesia-batch3.py','utf8');}
 }
 if(mode==='public'){packet.profiles=Object.values(packet.profiles);packet.existing=packet.before.native.sites;}
 const source=fs.readFileSync(root+'/scripts/'+names[mode]),payload=zlib.gzipSync(Buffer.from(JSON.stringify(packet))).toString('base64');

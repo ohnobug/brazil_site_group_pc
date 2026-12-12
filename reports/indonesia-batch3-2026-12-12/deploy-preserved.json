@@ -1,0 +1,221 @@
+[
+  {
+    "event": "existing-system-preserved",
+    "existingContainersUnchanged": 55,
+    "newHealthyContainers": 30,
+    "containers": [
+      {
+        "domain": "reelkemuning.com",
+        "name": "brazil-indo3-indo3-reelkemuning-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "reelseroja.com",
+        "name": "brazil-indo3-indo3-reelseroja-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "reeltambora.com",
+        "name": "brazil-indo3-indo3-reeltambora-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "reelsamirana.com",
+        "name": "brazil-indo3-indo3-reelsamirana-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "reelsuralaya.com",
+        "name": "brazil-indo3-indo3-reelsuralaya-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "reelmahitala.com",
+        "name": "brazil-indo3-indo3-reelmahitala-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "spinsamirana.com",
+        "name": "brazil-indo3-indo3-spinsamirana-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "putarkemuning.com",
+        "name": "brazil-indo3-indo3-putarkemuning-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "putartambora.com",
+        "name": "brazil-indo3-indo3-putartambora-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "kasinoaksara.com",
+        "name": "brazil-indo3-indo3-kasinoaksara-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "kasinosembada.com",
+        "name": "brazil-indo3-indo3-kasinosembada-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "slotwirama.com",
+        "name": "brazil-indo3-indo3-slotwirama-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "slotprabaswara.com",
+        "name": "brazil-indo3-indo3-slotprabaswara-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "slotsembada.com",
+        "name": "brazil-indo3-indo3-slotsembada-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "koincempaka.com",
+        "name": "brazil-indo3-indo3-koincempaka-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "koinseroja.com",
+        "name": "brazil-indo3-indo3-koinseroja-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "jackpotkenari.com",
+        "name": "brazil-indo3-indo3-jackpotkenari-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "jackpottambora.com",
+        "name": "brazil-indo3-indo3-jackpottambora-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "betkemuning.com",
+        "name": "brazil-indo3-indo3-betkemuning-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "betseroja.com",
+        "name": "brazil-indo3-indo3-betseroja-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "nirmalaspin.com",
+        "name": "brazil-indo3-indo3-nirmalaspin-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "merantireel.com",
+        "name": "brazil-indo3-indo3-merantireel-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "serojareel.com",
+        "name": "brazil-indo3-indo3-serojareel-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "tarunareel.com",
+        "name": "brazil-indo3-indo3-tarunareel-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "nayakaspin.com",
+        "name": "brazil-indo3-indo3-nayakaspin-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "pradanareel.com",
+        "name": "brazil-indo3-indo3-pradanareel-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "embunreel.com",
+        "name": "brazil-indo3-indo3-embunreel-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "slotgemintang.com",
+        "name": "brazil-indo3-indo3-slotgemintang-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "kasinosemarak.com",
+        "name": "brazil-indo3-indo3-kasinosemarak-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      },
+      {
+        "domain": "harimaureel.com",
+        "name": "brazil-indo3-indo3-harimaureel-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:02f09ce4a73023b6083bede391f186378d2eefa8",
+        "imageId": "sha256:e997e5df02d1deeee516a72535654e760d173b595087b988c13dbcc510d9506e",
+        "health": "healthy"
+      }
+    ],
+    "existingManagementImagesUnchanged": true,
+    "checkedAt": "2026-12-12T12:26:38.543165+00:00"
+  }
+]
