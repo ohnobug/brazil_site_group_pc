@@ -10,7 +10,7 @@ const builtRevision=build.actions?.filter(a=>a.lastBuiltRevision?.SHA1).at(-1)?.
 if(builtRevision!==revision)throw Error('CI revision does not match requested immutable image');
 
 const editorialQa=JSON.parse(fs.readFileSync('E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/51/preview/validation.json','utf8'));if(!editorialQa.passed||editorialQa.scenes!==32)throw Error('Editorial preview incomplete');
-const qa=JSON.parse(fs.readFileSync('reports/regional-editorial-2026-12-09/local-browser-validation.json','utf8'));if(qa.results.length!==160||qa.results.some(r=>!r.passed))throw Error('Four-width design checks incomplete');
+const qa=JSON.parse(fs.readFileSync('reports/regional-editorial-2026-12-09/local-browser-validation.json','utf8'));if(qa.results.length!==60*4||qa.results.some(r=>!r.passed))throw Error('Four-width design checks incomplete');
 const before=JSON.parse(fs.readFileSync(folder+'promotion-expected.json','utf8'));
 if(action==='promote'){const candidate=JSON.parse(fs.readFileSync(folder+'candidate.json'));if(candidate.image.split(':').at(-1)!==revision||candidate.validation.sites!==60||candidate.validation.pages!==1598)throw Error('Reviewed candidate differs');}
 const packet={profiles:Object.values(JSON.parse(fs.readFileSync(root+'/src/generated/region-portals.json','utf8'))),images:JSON.parse(fs.readFileSync(source+'provenance.json','utf8')).images,existingSites:JSON.parse(fs.readFileSync(source+'runtime-before.json','utf8')).native.sites};
