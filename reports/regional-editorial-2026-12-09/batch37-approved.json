@@ -1,0 +1,85 @@
+{
+  "reviewedAt": "2026-12-12T20:31:28.380Z",
+  "reviewer": "Codex",
+  "automatedModelApproval": false,
+  "approvedDirectory": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/37/approved",
+  "records": [
+    {
+      "id": "region_art_dilagslots_e9b337155d2512",
+      "domain": "dilagslots.com",
+      "path": "/games/speed-winner",
+      "language": "en-PH",
+      "bodySha256": "f68abe22038b300bff26bf97b6236d188b7dcd4bdb4a330e6d737a7ee6683ee4",
+      "words": 690,
+      "minimumSourceWords": 58,
+      "sourceExtractionVersion": 2,
+      "sourceImagePositions": 1
+    },
+    {
+      "id": "region_art_gintoslots_c2995b2af992d3",
+      "domain": "gintoslots.com",
+      "path": "/games/fortune-snake",
+      "language": "en-PH",
+      "bodySha256": "ec0933b300ebdf8f0c51b9d3b17e8e101cbc9a2b9383f752aeaca080662a86ba",
+      "words": 1071,
+      "minimumSourceWords": 210,
+      "sourceExtractionVersion": 2,
+      "sourceImagePositions": 2
+    },
+    {
+      "id": "region_art_hirangbet_082afa4320ae08",
+      "domain": "hirangbet.com",
+      "path": "/games/prosperity-lion",
+      "language": "en-PH",
+      "bodySha256": "cd0a640ab048f35275e8118d4a9652e7b4de80027f76c27a1bb702c88ccf8651",
+      "words": 718,
+      "minimumSourceWords": 213,
+      "sourceExtractionVersion": 2,
+      "sourceImagePositions": 2
+    },
+    {
+      "id": "region_art_mindanaoslots_85216e51a25b72",
+      "domain": "mindanaoslots.com",
+      "path": "/games/chocolate-deluxe",
+      "language": "en-PH",
+      "bodySha256": "1da8b943ee2b46398649a9d0553c5575fd8092a18e3ea9dc50f8070f765f0d26",
+      "words": 602,
+      "minimumSourceWords": 79,
+      "sourceExtractionVersion": 2,
+      "sourceImagePositions": 1
+    },
+    {
+      "id": "region_art_pinasslots_5090475304c8c1",
+      "domain": "pinasslots.com",
+      "path": "/games/wolf-gold",
+      "language": "en-PH",
+      "bodySha256": "4591abbc35270084568e27832025a4f91a8f30d7e6ecb62fec9b39af4ae83e78",
+      "words": 625,
+      "minimumSourceWords": 77,
+      "sourceExtractionVersion": 2,
+      "sourceImagePositions": 1
+    },
+    {
+      "id": "region_art_pinasslots_794999512d04ab",
+      "domain": "pinasslots.com",
+      "path": "/games/sweet-bonanza-xmas",
+      "language": "en-PH",
+      "bodySha256": "45042b5a29753bc1d35339ffb3ffafcc85292717df7835eb238f62711ce71186",
+      "words": 566,
+      "minimumSourceWords": 82,
+      "sourceExtractionVersion": 2,
+      "sourceImagePositions": 1
+    },
+    {
+      "id": "region_art_pinasslots_a6696779715e87",
+      "domain": "pinasslots.com",
+      "path": "/games/captain-s-bounty",
+      "language": "en-PH",
+      "bodySha256": "08b636b7a5c86fa78a5faa60797f67ccb682339cf6a149813b7202958315548f",
+      "words": 517,
+      "minimumSourceWords": 68,
+      "sourceExtractionVersion": 2,
+      "sourceImagePositions": 1
+    }
+  ]
+}
