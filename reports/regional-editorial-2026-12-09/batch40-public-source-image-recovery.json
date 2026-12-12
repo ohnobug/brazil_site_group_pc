@@ -1,0 +1,103 @@
+{
+  "checkedAt": "2026-12-12T21:48:08.589Z",
+  "passed": true,
+  "inspectedRecoveredArticles": 4,
+  "articlesWithMissingSourceImages": 0,
+  "uniqueMissingSourceImages": 0,
+  "scope": "The four new source-based game pages in batch40. Actual full public article text, decoded images and HTTP-served JPG bytes matched reviewed plans and full-capture source hashes. Does not claim all60 homepages or all unreviewed articles are complete.",
+  "results": [
+    {
+      "id": "region_art_dilagslots_60ce423647b3b0",
+      "domain": "dilagslots.com",
+      "path": "/games/fortune-tiger",
+      "fullPublishedTextMatched": true,
+      "preservedSourceAnchors": 4,
+      "capturedImages": 2,
+      "displayed": [
+        {
+          "url": "https://dilagslots.com/editorial/20261209-batch40/dilagslots/fortune-tiger.en-PH.cover.jpg",
+          "width": 1200,
+          "height": 1405,
+          "servedSha256": "a7caa042f8b70ee4252a133acb39f4548b05bb858096aa9ec3995b65776d3637",
+          "sourceSha256": "df5fc038643d0be5bd834ed1a8fa7f6b6a17d2066a8310fb4f734cf68936422a"
+        },
+        {
+          "url": "https://dilagslots.com/editorial/20261209-batch40/dilagslots/fortune-tiger.en-PH.archive-1.jpg",
+          "width": 1200,
+          "height": 1405,
+          "servedSha256": "a7caa042f8b70ee4252a133acb39f4548b05bb858096aa9ec3995b65776d3637",
+          "sourceSha256": "df5fc038643d0be5bd834ed1a8fa7f6b6a17d2066a8310fb4f734cf68936422a"
+        }
+      ],
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_dilagslots_48db2b4638d795",
+      "domain": "dilagslots.com",
+      "path": "/games/sweet-bonanza",
+      "fullPublishedTextMatched": true,
+      "preservedSourceAnchors": 4,
+      "capturedImages": 2,
+      "displayed": [
+        {
+          "url": "https://dilagslots.com/editorial/20261209-batch40/dilagslots/sweet-bonanza.en-PH.cover.jpg",
+          "width": 1200,
+          "height": 1405,
+          "servedSha256": "1c570f902a4144ec46436faecd5d5a6bcd2b56d6c181ec9306a8df67bbcbf9d7",
+          "sourceSha256": "95e5750b4261f03ee4be15b0aa5cf323d7b2413de49422f93f6c7071ab0802fa"
+        },
+        {
+          "url": "https://dilagslots.com/editorial/20261209-batch40/dilagslots/sweet-bonanza.en-PH.archive-1.jpg",
+          "width": 1200,
+          "height": 1405,
+          "servedSha256": "1c570f902a4144ec46436faecd5d5a6bcd2b56d6c181ec9306a8df67bbcbf9d7",
+          "sourceSha256": "95e5750b4261f03ee4be15b0aa5cf323d7b2413de49422f93f6c7071ab0802fa"
+        }
+      ],
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_dilagslots_42009b86bd0082",
+      "domain": "dilagslots.com",
+      "path": "/games/lucky-neko",
+      "fullPublishedTextMatched": true,
+      "preservedSourceAnchors": 4,
+      "capturedImages": 2,
+      "displayed": [
+        {
+          "url": "https://dilagslots.com/editorial/20261209-batch40/dilagslots/lucky-neko.en-PH.cover.jpg",
+          "width": 1200,
+          "height": 1405,
+          "servedSha256": "dafb14937b0e25f422b487e1eb2e89237a017479b2b5e5956d2400d17aacaebc",
+          "sourceSha256": "6e6a0485509a9d548dfc324cbc097ff5189f4d200ea06e8047de60ffe2fb7325"
+        },
+        {
+          "url": "https://dilagslots.com/editorial/20261209-batch40/dilagslots/lucky-neko.en-PH.archive-1.jpg",
+          "width": 1200,
+          "height": 1405,
+          "servedSha256": "dafb14937b0e25f422b487e1eb2e89237a017479b2b5e5956d2400d17aacaebc",
+          "sourceSha256": "6e6a0485509a9d548dfc324cbc097ff5189f4d200ea06e8047de60ffe2fb7325"
+        }
+      ],
+      "missingUniqueHashes": []
+    },
+    {
+      "id": "region_art_dilagslots_71e041dbd9e6aa",
+      "domain": "dilagslots.com",
+      "path": "/games/ways-of-the-qilin",
+      "fullPublishedTextMatched": true,
+      "preservedSourceAnchors": 2,
+      "capturedImages": 1,
+      "displayed": [
+        {
+          "url": "https://dilagslots.com/editorial/20261209-batch40/dilagslots/ways-of-the-qilin.en-PH.cover.jpg",
+          "width": 1200,
+          "height": 1405,
+          "servedSha256": "e3ffc18d3885202142242c7fff67f7e13e2188c5a00aad82651b4ed96d66126d",
+          "sourceSha256": "50e9b7bb8d3f154b51c3cb1da3fb6f504eb35eb2111df5fd5561737e757cf33b"
+        }
+      ],
+      "missingUniqueHashes": []
+    }
+  ]
+}

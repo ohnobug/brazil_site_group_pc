@@ -1,0 +1,542 @@
+{
+  "completedAt": "2026-12-12T21:48:34.781Z",
+  "batch": "40",
+  "newUniqueArticles": 4,
+  "cumulativePublished": 304,
+  "revision": "eb4940fb370fe78b6770401e21507d4e536ed4b6",
+  "reviewedAssetsRevision": "eb4940fb370fe78b6770401e21507d4e536ed4b6",
+  "gitBaseline": {
+    "tag": "checkpoint/editorial-batch40-20261213",
+    "commit": "884a0a9c0531cbdae2c1c4ff4a78d7f04116f9e0"
+  },
+  "approval": {
+    "reviewedAt": "2026-12-12T21:34:05.358Z",
+    "reviewer": "Codex",
+    "automatedModelApproval": false,
+    "approvedDirectory": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/40/approved",
+    "records": [
+      {
+        "id": "region_art_dilagslots_42009b86bd0082",
+        "domain": "dilagslots.com",
+        "path": "/games/lucky-neko",
+        "language": "en-PH",
+        "bodySha256": "29cd35a55904a7f4e62cdc35560c26bf990d5b05658e42af380f50099c4253f8",
+        "words": 844,
+        "minimumSourceWords": 190,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_dilagslots_48db2b4638d795",
+        "domain": "dilagslots.com",
+        "path": "/games/sweet-bonanza",
+        "language": "en-PH",
+        "bodySha256": "0612775b332acfbc9f842944d380d8fffab5c3f0d61a7605970aec080ea6d467",
+        "words": 718,
+        "minimumSourceWords": 194,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_dilagslots_60ce423647b3b0",
+        "domain": "dilagslots.com",
+        "path": "/games/fortune-tiger",
+        "language": "en-PH",
+        "bodySha256": "14bd0e348561bf4958da15ae53ed1198a12f4e444dd743b6c49efa347730cbfa",
+        "words": 828,
+        "minimumSourceWords": 271,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_dilagslots_71e041dbd9e6aa",
+        "domain": "dilagslots.com",
+        "path": "/games/ways-of-the-qilin",
+        "language": "en-PH",
+        "bodySha256": "82c915947a25d38fce127fe3d37ff0420decc777eb94848f522ffd9956709236",
+        "words": 739,
+        "minimumSourceWords": 84,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      }
+    ]
+  },
+  "sourceCoverMetadataRecovery": {
+    "commit": "3ba8f5a90d28997b88dca7e7b599b3debdf65954",
+    "revertCommand": "git revert --no-edit 3ba8f5a90d28997b88dca7e7b599b3debdf65954",
+    "scope": "Exactly four reviewed source JPG cover metadata fields. Preserve article bodies, original/derived images, database, messages, captures and other releases."
+  },
+  "baseline": {
+    "checkedAt": "2026-12-12T21:36:43.511Z",
+    "passed": true,
+    "scenes": 8,
+    "scope": "Actual public pages before batch40; full current body text matched frozen published snapshot, no batch40 images present.",
+    "results": [
+      {
+        "id": "region_art_dilagslots_42009b86bd0082",
+        "domain": "dilagslots.com",
+        "path": "/games/lucky-neko",
+        "width": 390,
+        "title": "Lucky Neko · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "dilagslots.com-lucky-neko-390.png"
+      },
+      {
+        "id": "region_art_dilagslots_42009b86bd0082",
+        "domain": "dilagslots.com",
+        "path": "/games/lucky-neko",
+        "width": 1440,
+        "title": "Lucky Neko · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "dilagslots.com-lucky-neko-1440.png"
+      },
+      {
+        "id": "region_art_dilagslots_48db2b4638d795",
+        "domain": "dilagslots.com",
+        "path": "/games/sweet-bonanza",
+        "width": 1440,
+        "title": "Sweet Bonanza · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "dilagslots.com-sweet-bonanza-1440.png"
+      },
+      {
+        "id": "region_art_dilagslots_48db2b4638d795",
+        "domain": "dilagslots.com",
+        "path": "/games/sweet-bonanza",
+        "width": 390,
+        "title": "Sweet Bonanza · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "dilagslots.com-sweet-bonanza-390.png"
+      },
+      {
+        "id": "region_art_dilagslots_60ce423647b3b0",
+        "domain": "dilagslots.com",
+        "path": "/games/fortune-tiger",
+        "width": 1440,
+        "title": "Fortune Tiger · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "dilagslots.com-fortune-tiger-1440.png"
+      },
+      {
+        "id": "region_art_dilagslots_60ce423647b3b0",
+        "domain": "dilagslots.com",
+        "path": "/games/fortune-tiger",
+        "width": 390,
+        "title": "Fortune Tiger · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "dilagslots.com-fortune-tiger-390.png"
+      },
+      {
+        "id": "region_art_dilagslots_71e041dbd9e6aa",
+        "domain": "dilagslots.com",
+        "path": "/games/ways-of-the-qilin",
+        "width": 390,
+        "title": "Ways of the Qilin · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "dilagslots.com-ways-of-the-qilin-390.png"
+      },
+      {
+        "id": "region_art_dilagslots_71e041dbd9e6aa",
+        "domain": "dilagslots.com",
+        "path": "/games/ways-of-the-qilin",
+        "width": 1440,
+        "title": "Ways of the Qilin · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "dilagslots.com-ways-of-the-qilin-1440.png"
+      }
+    ]
+  },
+  "sourceCoverLiveChecks": {
+    "checkedAt": "2026-12-12T21:48:33.589Z",
+    "results": [
+      {
+        "key": "dilagslots",
+        "domain": "dilagslots.com",
+        "design": "poster-ledger",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dilagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dilagslots",
+        "domain": "dilagslots.com",
+        "design": "poster-ledger",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dilagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dilagslots",
+        "domain": "dilagslots.com",
+        "design": "poster-ledger",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dilagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dilagslots",
+        "domain": "dilagslots.com",
+        "design": "poster-ledger",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dilagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      }
+    ]
+  },
+  "publicSourcePixels": {
+    "checkedAt": "2026-12-12T21:48:08.589Z",
+    "passed": true,
+    "inspectedRecoveredArticles": 4,
+    "articlesWithMissingSourceImages": 0,
+    "uniqueMissingSourceImages": 0,
+    "scope": "The four new source-based game pages in batch40. Actual full public article text, decoded images and HTTP-served JPG bytes matched reviewed plans and full-capture source hashes. Does not claim all60 homepages or all unreviewed articles are complete.",
+    "results": [
+      {
+        "id": "region_art_dilagslots_60ce423647b3b0",
+        "domain": "dilagslots.com",
+        "path": "/games/fortune-tiger",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 4,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://dilagslots.com/editorial/20261209-batch40/dilagslots/fortune-tiger.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "a7caa042f8b70ee4252a133acb39f4548b05bb858096aa9ec3995b65776d3637",
+            "sourceSha256": "df5fc038643d0be5bd834ed1a8fa7f6b6a17d2066a8310fb4f734cf68936422a"
+          },
+          {
+            "url": "https://dilagslots.com/editorial/20261209-batch40/dilagslots/fortune-tiger.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "a7caa042f8b70ee4252a133acb39f4548b05bb858096aa9ec3995b65776d3637",
+            "sourceSha256": "df5fc038643d0be5bd834ed1a8fa7f6b6a17d2066a8310fb4f734cf68936422a"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_dilagslots_48db2b4638d795",
+        "domain": "dilagslots.com",
+        "path": "/games/sweet-bonanza",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 4,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://dilagslots.com/editorial/20261209-batch40/dilagslots/sweet-bonanza.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "1c570f902a4144ec46436faecd5d5a6bcd2b56d6c181ec9306a8df67bbcbf9d7",
+            "sourceSha256": "95e5750b4261f03ee4be15b0aa5cf323d7b2413de49422f93f6c7071ab0802fa"
+          },
+          {
+            "url": "https://dilagslots.com/editorial/20261209-batch40/dilagslots/sweet-bonanza.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "1c570f902a4144ec46436faecd5d5a6bcd2b56d6c181ec9306a8df67bbcbf9d7",
+            "sourceSha256": "95e5750b4261f03ee4be15b0aa5cf323d7b2413de49422f93f6c7071ab0802fa"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_dilagslots_42009b86bd0082",
+        "domain": "dilagslots.com",
+        "path": "/games/lucky-neko",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 4,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://dilagslots.com/editorial/20261209-batch40/dilagslots/lucky-neko.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "dafb14937b0e25f422b487e1eb2e89237a017479b2b5e5956d2400d17aacaebc",
+            "sourceSha256": "6e6a0485509a9d548dfc324cbc097ff5189f4d200ea06e8047de60ffe2fb7325"
+          },
+          {
+            "url": "https://dilagslots.com/editorial/20261209-batch40/dilagslots/lucky-neko.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "dafb14937b0e25f422b487e1eb2e89237a017479b2b5e5956d2400d17aacaebc",
+            "sourceSha256": "6e6a0485509a9d548dfc324cbc097ff5189f4d200ea06e8047de60ffe2fb7325"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_dilagslots_71e041dbd9e6aa",
+        "domain": "dilagslots.com",
+        "path": "/games/ways-of-the-qilin",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://dilagslots.com/editorial/20261209-batch40/dilagslots/ways-of-the-qilin.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "e3ffc18d3885202142242c7fff67f7e13e2188c5a00aad82651b4ed96d66126d",
+            "sourceSha256": "50e9b7bb8d3f154b51c3cb1da3fb6f504eb35eb2111df5fd5561737e757cf33b"
+          }
+        ],
+        "missingUniqueHashes": []
+      }
+    ]
+  },
+  "production": {
+    "action": "promote",
+    "completedAt": "2026-12-12T21:45:33.049798+00:00",
+    "before": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:bba6bf34f0f45ac93cd89c088627c4f5028db7d0"
+    },
+    "after": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:eb4940fb370fe78b6770401e21507d4e536ed4b6"
+    },
+    "digests": {
+      "pc": [
+        "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:03cda9ff31166160c3aedb9ee9e6ac3eb50c5f88b8b01b0ea5b16f2402ef051d"
+      ]
+    },
+    "checkpoint": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-40/release-20261212T214449Z",
+    "databaseRollback": false,
+    "databaseSchemaMutation": false
+  },
+  "nativeVerification": [
+    {
+      "event": "verified",
+      "articles": 4,
+      "totals": {
+        "sites": 115,
+        "articles": 17521,
+        "published": 17521,
+        "analytics_sites": 115
+      },
+      "sourceImagesUnchanged": true,
+      "urlsPreserved": true
+    }
+  ],
+  "liveChecks": {
+    "checkedAt": "2026-12-12T21:47:58.335Z",
+    "passed": true,
+    "scenes": 8,
+    "results": [
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/lucky-neko",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Lucky Neko by PG Soft: What the Archived Page Covers and What the Official PDF Confirms",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/lucky-neko",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Lucky Neko by PG Soft: What the Archived Page Covers and What the Official PDF Confirms",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/sweet-bonanza",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Sweet Bonanza: A Guide to the Pragmatic Play Slot",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/sweet-bonanza",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Sweet Bonanza: A Guide to the Pragmatic Play Slot",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/fortune-tiger",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Fortune Tiger by PG Soft: Game Facts and Feature Overview",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/fortune-tiger",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Fortune Tiger by PG Soft: Game Facts and Feature Overview",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/ways-of-the-qilin",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Ways of the Qilin by PG Soft: Feature Mechanics and Source Overview",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/ways-of-the-qilin",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Ways of the Qilin by PG Soft: Feature Mechanics and Source Overview",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "mediaPairs": 28,
+  "reviewMode": "description",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-12T21:33:35.015550+00:00",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:bba6bf34f0f45ac93cd89c088627c4f5028db7d0"
+    },
+    "disk": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/vda2       469G  456G  6.2G  99% /\n"
+  },
+  "runtimeAtRelease": {
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:bba6bf34f0f45ac93cd89c088627c4f5028db7d0"
+    }
+  },
+  "scope": "PC artifact, four reviewed game article bodies, seven original image positions (four distinct source files) in28 four-language SVG/JPG pairs, and four source JPG cover fields only. API/admin images retained from the current runtime. No schema change, data rollback, source-image replacement or other site redesign.",
+  "recovery": {
+    "reportingCommitRevert": "git revert --no-edit release/editorial-source-batch40-20261213",
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:eb4940fb370fe78b6770401e21507d4e536ed4b6",
+    "databaseRollbackAuthorized": false,
+    "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-40/managed-before.json",
+    "scope": "Preserve articles, messages, database, captures and original/derived media. Reuse a verified runtime containing all referenced JPG assets; do not roll back data without an explicit request."
+  }
+}
