@@ -1,0 +1,54 @@
+{
+  "at": "2026-12-12T19:30:11.969Z",
+  "changes": [
+    {
+      "id": "region_art_sinagslots_6f0689b12c47f0",
+      "domain": "sinagslots.com",
+      "path": "/games/le-bandit",
+      "before": "/regions/source/sinagslots/3ed79d4d7501b6a6eaa6.png",
+      "after": "/editorial/20261209-batch33/sinagslots/le-bandit.en-PH.cover.jpg",
+      "sourceSha256": "3ed79d4d7501b6a6eaa6c141bc6ff3c38eda7b7c0d9f1851c941d54c4c2d0f45"
+    },
+    {
+      "id": "region_art_sinagslots_2eccc028d3ad53",
+      "domain": "sinagslots.com",
+      "path": "/games/chaos-crew",
+      "before": "/regions/source/sinagslots/469e8c70fd5c7e3bae3c.png",
+      "after": "/editorial/20261209-batch33/sinagslots/chaos-crew.en-PH.cover.jpg",
+      "sourceSha256": "469e8c70fd5c7e3bae3ca677685177f83a9c9cacb0da03030856b0a33af4d16f"
+    },
+    {
+      "id": "region_art_sinagslots_ed7faea56c5e1b",
+      "domain": "sinagslots.com",
+      "path": "/games/le-zeus",
+      "before": "/regions/source/sinagslots/080840cd8dcd7453afb2.png",
+      "after": "/editorial/20261209-batch33/sinagslots/le-zeus.en-PH.cover.jpg",
+      "sourceSha256": "080840cd8dcd7453afb2d08e87c133d970ec4e9165e5137f014c2a44a4fe33a9"
+    },
+    {
+      "id": "region_art_padmaslots_94d352a79e9365",
+      "domain": "padmaslots.com",
+      "path": "/games/book-of-dead",
+      "before": "/regions/source/padmaslots/84e8a57c06c1d1f983db.png",
+      "after": "/editorial/20261209-batch33/padmaslots/book-of-dead.bn-BD.cover.jpg",
+      "sourceSha256": "84e8a57c06c1d1f983db3638356ea4206d537e66cf1a65940f22709fc24f9edb"
+    },
+    {
+      "id": "region_art_padmaslots_8d2e24a468f65c",
+      "domain": "padmaslots.com",
+      "path": "/games/fire-joker",
+      "before": "/regions/source/padmaslots/da88cef65f0ffc82a998.png",
+      "after": "/editorial/20261209-batch33/padmaslots/fire-joker.bn-BD.cover.jpg",
+      "sourceSha256": "da88cef65f0ffc82a998b9b7f5b227aed51bdc846f15afc273590b4bb52f66aa"
+    },
+    {
+      "id": "region_art_padmaslots_5090475304c8c1",
+      "domain": "padmaslots.com",
+      "path": "/games/wolf-gold",
+      "before": "/regions/source/padmaslots/8b8480adf265d29499a4.png",
+      "after": "/editorial/20261209-batch33/padmaslots/wolf-gold.bn-BD.cover.jpg",
+      "sourceSha256": "8b8480adf265d29499a4498915599e3551aef97e5a5fc9ecbedc72aeddbef27f"
+    }
+  ],
+  "scope": "Only six exact-source JPG cover fields; no other profile field changed."
+}
