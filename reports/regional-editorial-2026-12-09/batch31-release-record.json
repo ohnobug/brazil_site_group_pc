@@ -1,0 +1,363 @@
+{
+  "completedAt": "2026-12-12T19:15:12.745Z",
+  "batch": "31",
+  "newUniqueArticles": 6,
+  "cumulativePublished": 234,
+  "remaining": 1364,
+  "baseline": {
+    "tag": "checkpoint/editorial-batch31-20261213",
+    "commit": "f0e99d24d5ef7143711b3f45425976d18a65852e"
+  },
+  "contentCommit": "b9a0b044424410bba39084c3f27cd45306780815",
+  "repositoryHeadAtAcceptance": "b69d15d4a8718cbb17b888b1d02930c60b254b1a",
+  "articles": [
+    {
+      "id": "region_art_meghnaslots_b82952b97ac953",
+      "domain": "meghnaslots.com",
+      "path": "/policies/privacy-information",
+      "kind": "policy",
+      "words": 593,
+      "minimumSourceWords": 414,
+      "afterBodySha256": "121b0db6153691beb2f46c6f8e75aa926ba0633cec4ce5a3fd5ccd5cb36e041a"
+    },
+    {
+      "id": "region_art_jamunaslots_a906b81eea6321",
+      "domain": "jamunaslots.com",
+      "path": "/offers/offer-terms",
+      "kind": "bonus",
+      "words": 733,
+      "minimumSourceWords": 271,
+      "afterBodySha256": "0663e42248569b960b51572047bf1a9e33e4bd32371b9e76cc8808d8c1edae52"
+    },
+    {
+      "id": "region_art_khulnaslots_fa0068e38cf957",
+      "domain": "khulnaslots.com",
+      "path": "/guides/betting-information",
+      "kind": "guide",
+      "words": 457,
+      "minimumSourceWords": 297,
+      "afterBodySha256": "82d772f693b22a0760a65bd22ce52dd9868564b1fe4a9dbc5f0db1661dcf6f2f"
+    },
+    {
+      "id": "region_art_khulnaslots_23f4b789500390",
+      "domain": "khulnaslots.com",
+      "path": "/guides/support-information",
+      "kind": "guide",
+      "words": 543,
+      "minimumSourceWords": 229,
+      "afterBodySha256": "a6daa5bd3c02459f27151d909bd4f9b3339bd1d3d504adf4b6830a90d02e82d9"
+    },
+    {
+      "id": "region_art_bijoyslots_5ea496afdccf97",
+      "domain": "bijoyslots.com",
+      "path": "/accounts/account-registration-guide",
+      "kind": "account",
+      "words": 562,
+      "minimumSourceWords": 429,
+      "afterBodySha256": "06afbf82adf9a49f5a367773873a3bed2162f77c82755634677ae2d9086239e8"
+    },
+    {
+      "id": "region_art_bijoyslots_ddc81b1225922f",
+      "domain": "bijoyslots.com",
+      "path": "/guides/about-the-guide",
+      "kind": "guide",
+      "words": 478,
+      "minimumSourceWords": 234,
+      "afterBodySha256": "fa861681bdbc50977381a633798a4e7126367e936a8e56a5090060d09ca1d61a"
+    }
+  ],
+  "publicationMode": "Native data-only; no runtime deployment, image changes or schema changes",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-12T19:11:56.875Z",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:0d02e06bc1d8fab6f2e0b3068b02fb06804ae9c6"
+    },
+    "containers": {
+      "pc": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:0d02e06bc1d8fab6f2e0b3068b02fb06804ae9c6",
+        "id": "sha256:d269fd79442695440c8bd832d169f9b9ae631452b9c9e68117d65186f38f5450",
+        "status": "running"
+      },
+      "admin": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+        "id": "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
+        "status": "running"
+      },
+      "api": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+        "id": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
+        "status": "running"
+      }
+    }
+  },
+  "runtimeAfter": {
+    "checkedAt": "2026-12-12T19:15:13.524624+00:00",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:0d02e06bc1d8fab6f2e0b3068b02fb06804ae9c6"
+    },
+    "disk": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/vda2       469G  457G  5.0G  99% /\n"
+  },
+  "runtimeValidation": {
+    "sites": 60,
+    "pages": 1598,
+    "existingSitesChecked": 55,
+    "uniqueAnalyticsIds": 60
+  },
+  "liveValidation": {
+    "checkedAt": "2026-12-12T19:15:04.199Z",
+    "passed": true,
+    "scenes": 12,
+    "results": [
+      {
+        "domain": "meghnaslots.com",
+        "path": "/policies/privacy-information",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "গোপনীয়তা ও ভিজিট পরিসংখ্যান · Meghna Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "meghnaslots.com",
+        "path": "/policies/privacy-information",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "গোপনীয়তা ও ভিজিট পরিসংখ্যান · Meghna Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "jamunaslots.com",
+        "path": "/offers/offer-terms",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "অফারের শর্ত বোঝার নির্দেশিকা · Jamuna Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "jamunaslots.com",
+        "path": "/offers/offer-terms",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "অফারের শর্ত বোঝার নির্দেশিকা · Jamuna Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "khulnaslots.com",
+        "path": "/guides/betting-information",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "বাজির শর্ত ও ব্যক্তিগত সীমা · Khulna Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "khulnaslots.com",
+        "path": "/guides/betting-information",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "বাজির শর্ত ও ব্যক্তিগত সীমা · Khulna Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "khulnaslots.com",
+        "path": "/guides/support-information",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "প্রদানকারীর সহায়তা খুঁজুন · Khulna Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "khulnaslots.com",
+        "path": "/guides/support-information",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "প্রদানকারীর সহায়তা খুঁজুন · Khulna Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bijoyslots.com",
+        "path": "/accounts/account-registration-guide",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "অ্যাকাউন্ট নিবন্ধনের যাচাই তালিকা · Bijoy Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bijoyslots.com",
+        "path": "/accounts/account-registration-guide",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "অ্যাকাউন্ট নিবন্ধনের যাচাই তালিকা · Bijoy Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bijoyslots.com",
+        "path": "/guides/about-the-guide",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "এই তথ্যভিত্তিক নির্দেশিকা সম্পর্কে · Bijoy Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bijoyslots.com",
+        "path": "/guides/about-the-guide",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "এই তথ্যভিত্তিক নির্দেশিকা সম্পর্কে · Bijoy Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "previewChecksPassed": 12,
+  "mediaChanged": 0,
+  "nativeVerification": [
+    {
+      "event": "verified",
+      "articles": 6,
+      "totals": {
+        "sites": 115,
+        "articles": 17334,
+        "published": 17334,
+        "analytics_sites": 115
+      },
+      "sourceImagesUnchanged": true,
+      "urlsPreserved": true
+    }
+  ],
+  "modelContinuation": {
+    "coverageWorkerRunning": false,
+    "coverageWorkerPid": 64548,
+    "coveragePhase": "completed",
+    "coverageQueueTotal": 1135,
+    "coverageCurrentRunCompleted": 997,
+    "coverageActiveRequests": 0,
+    "coverageRemainingThisRun": 0,
+    "coverageLastUpdated": "2026-12-12T18:03:49.817Z",
+    "coverageDraftsSaved": 1300,
+    "coverageHeldUnresolved": 70,
+    "qualityWorkerRunning": false,
+    "qualityPhase": "completed",
+    "qualityCurrentPhaseTotal": 1312,
+    "qualityCurrentPhaseCompleted": 1312,
+    "qualityCurrentPhaseHeld": 0,
+    "qualityActiveRequests": 0,
+    "qualityLastUpdated": "2026-12-12T19:04:03.816Z",
+    "qualityRepairDraftsSaved": 392,
+    "qualityAdvisoryReviewsSaved": 1312,
+    "revisionWorkerRunning": true,
+    "revisionPhase": "revising-source-descriptions",
+    "revisionQueueTotal": 388,
+    "revisionDraftsCompleted": 63,
+    "revisionHeld": 4,
+    "revisionActiveRequests": 6,
+    "revisionLastUpdated": "2026-12-12T19:14:49.384Z",
+    "updatedAt": "2026-12-12T19:15:04.979Z",
+    "scope": 1598,
+    "model": "Qwen4-35B-A3B",
+    "modelEndpoint": "http://192.168.204.206:30000",
+    "reviewPassPhase": "complete-description-repair-remaining-five",
+    "reviewFollowupState": "completed",
+    "reviewFollowupTargets": 133,
+    "reviewWorkerRunning": false,
+    "reviewConcurrency": 0,
+    "reviewLastLogAt": "2026-12-12T13:39:16.413Z",
+    "resumeMachineReviewed": 0,
+    "resumeHeld": 5,
+    "resumeErrors": 0,
+    "reviewMode": "description",
+    "reviewCoverageFollowupState": "completed",
+    "reviewCoverageFollowupTargets": 102,
+    "rawDrafts": 1598,
+    "longFormRawDrafts": 1594,
+    "longFormStructurallyChecked": 870,
+    "longFormMachineReviewed": 1587,
+    "pendingAdditionalNumericChecks": 0,
+    "imageGroupsAudited": 1261,
+    "imageGroupsTotal": 1261,
+    "localSvgJpgPairs": 732,
+    "publishedExpandedBatchArticles": 231,
+    "publishedGameLongFormArticles": 62,
+    "totalPublished": 234
+  },
+  "recovery": {
+    "reportingCommitRevert": "git revert --no-edit release/editorial-text-batch31-20261213",
+    "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-31/managed-before.json",
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:0d02e06bc1d8fab6f2e0b3068b02fb06804ae9c6",
+    "databaseRollbackAuthorized": false,
+    "scope": "The release tag reverts only its reporting/controller commit. Preserve articles, images, messages, database, captures and review history. No data rollback is authorized."
+  }
+}
