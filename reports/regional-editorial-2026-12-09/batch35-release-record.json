@@ -1,0 +1,409 @@
+{
+  "completedAt": "2026-12-12T20:15:09.588Z",
+  "batch": "35",
+  "newUniqueArticles": 7,
+  "updatedPreviouslyAccepted": 0,
+  "cumulativePublished": 253,
+  "remaining": 1345,
+  "baseline": {
+    "tag": "checkpoint/editorial-batch35-20261213",
+    "commit": "f1d769f8a045ba728445450a0b612de5fb1aa5a7"
+  },
+  "contentCommit": "63b6e08f7ba2bee13b856b5e6a04754854d950d4",
+  "repositoryHeadAtAcceptance": "7a7161a9eb16ab516ad79362cbc6247bc0c51648",
+  "articles": [
+    {
+      "id": "region_art_davaoslots_9b296c7ddf9ce3",
+      "domain": "davaoslots.com",
+      "path": "/payments/payment-checks-and-transaction-records",
+      "kind": "payment",
+      "words": 670,
+      "minimumSourceWords": 371,
+      "afterBodySha256": "9aeaf20d78bc958a1516ac39995531b24ee6bcc986311b8eb316c06a813dce8a"
+    },
+    {
+      "id": "region_art_himigbet_ec0c20057cc1eb",
+      "domain": "himigbet.com",
+      "path": "/guides/questions-and-answers",
+      "kind": "guide",
+      "words": 621,
+      "minimumSourceWords": 192,
+      "afterBodySha256": "fed660ddb6d6d5025ead5e60c32ed5c2ac962b23ab0385a8a6bb668fe51930e5"
+    },
+    {
+      "id": "region_art_hiwagabet_5ea496afdccf97",
+      "domain": "hiwagabet.com",
+      "path": "/accounts/account-registration-checklist",
+      "kind": "account",
+      "words": 457,
+      "minimumSourceWords": 64,
+      "afterBodySha256": "8fb782e8eb4155b1eeda24ebfe04023277e8bcf3b289e6652e98a25bf1d8844b"
+    },
+    {
+      "id": "region_art_hiyasslots_5ea496afdccf97",
+      "domain": "hiyasslots.com",
+      "path": "/accounts/account-registration-checklist",
+      "kind": "account",
+      "words": 794,
+      "minimumSourceWords": 523,
+      "afterBodySha256": "152fec0adf3f40a909b84a6f90b3899bf5be8c3220d2770b3f99b84f90bcdaba"
+    },
+    {
+      "id": "region_art_hiyasslots_a906b81eea6321",
+      "domain": "hiyasslots.com",
+      "path": "/offers/understanding-offer-conditions",
+      "kind": "bonus",
+      "words": 738,
+      "minimumSourceWords": 290,
+      "afterBodySha256": "8bc553969e228b5c735116a6d1241009231a12de9b00b533000ac496ac1bb6e8"
+    },
+    {
+      "id": "region_art_hiyasslots_fa0068e38cf957",
+      "domain": "hiyasslots.com",
+      "path": "/guides/betting-terms-and-personal-limits",
+      "kind": "guide",
+      "words": 795,
+      "minimumSourceWords": 344,
+      "afterBodySha256": "d0c7c9585d5b8d8baf8ca54673ef99c1a94e5b41a48a9b4ce08f2f8a67713470"
+    },
+    {
+      "id": "region_art_mindanaoslots_846b3460b625ad",
+      "domain": "mindanaoslots.com",
+      "path": "/accounts/account-access-and-security",
+      "kind": "account",
+      "words": 444,
+      "minimumSourceWords": 18,
+      "afterBodySha256": "02de0f8dfa91966580327f118569e612024fb5a0a656ef7522c2bdfa7c37d52d"
+    }
+  ],
+  "publicationMode": "Native data-only; no runtime deployment, image changes or schema changes",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-12T20:12:00.102Z",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:f4fa1d4e93ae3dd739ac74da4cf153d67f6a4449"
+    },
+    "containers": {
+      "pc": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:f4fa1d4e93ae3dd739ac74da4cf153d67f6a4449",
+        "id": "sha256:0558d759427737870ed648a4a0040e94f0d914ed266e5385a73e7e30082c2943",
+        "status": "running"
+      },
+      "admin": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+        "id": "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
+        "status": "running"
+      },
+      "api": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+        "id": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
+        "status": "running"
+      }
+    }
+  },
+  "runtimeAfter": {
+    "checkedAt": "2026-12-12T20:15:10.440602+00:00",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:f4fa1d4e93ae3dd739ac74da4cf153d67f6a4449"
+    },
+    "disk": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/vda2       469G  459G  2.9G 100% /\n"
+  },
+  "runtimeValidation": {
+    "sites": 60,
+    "pages": 1598,
+    "existingSitesChecked": 55,
+    "uniqueAnalyticsIds": 60
+  },
+  "liveValidation": {
+    "checkedAt": "2026-12-12T20:15:00.829Z",
+    "passed": true,
+    "scenes": 14,
+    "results": [
+      {
+        "domain": "davaoslots.com",
+        "path": "/payments/payment-checks-and-transaction-records",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Payment Checks and Transaction Records at Davao Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "davaoslots.com",
+        "path": "/payments/payment-checks-and-transaction-records",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Payment Checks and Transaction Records at Davao Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "himigbet.com",
+        "path": "/guides/questions-and-answers",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Questions and Answers About Himig Bet",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "himigbet.com",
+        "path": "/guides/questions-and-answers",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Questions and Answers About Himig Bet",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hiwagabet.com",
+        "path": "/accounts/account-registration-checklist",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Account Registration Checklist · Hiwaga Bet",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hiwagabet.com",
+        "path": "/accounts/account-registration-checklist",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Account Registration Checklist · Hiwaga Bet",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hiyasslots.com",
+        "path": "/accounts/account-registration-checklist",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Account Registration Checklist · Hiyas Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hiyasslots.com",
+        "path": "/accounts/account-registration-checklist",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Account Registration Checklist · Hiyas Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hiyasslots.com",
+        "path": "/offers/understanding-offer-conditions",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Understanding Offer Conditions · Hiyas Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hiyasslots.com",
+        "path": "/offers/understanding-offer-conditions",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Understanding Offer Conditions · Hiyas Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hiyasslots.com",
+        "path": "/guides/betting-terms-and-personal-limits",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Betting Terms and Personal Limits · Hiyas Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "hiyasslots.com",
+        "path": "/guides/betting-terms-and-personal-limits",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Betting Terms and Personal Limits · Hiyas Slots",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mindanaoslots.com",
+        "path": "/accounts/account-access-and-security",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Account Access and Security: What the Archived 777rr Login Page Shows",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mindanaoslots.com",
+        "path": "/accounts/account-access-and-security",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Account Access and Security: What the Archived 777rr Login Page Shows",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "previewChecksPassed": 14,
+  "mediaChanged": 0,
+  "nativeVerification": [
+    {
+      "event": "verified",
+      "articles": 7,
+      "totals": {
+        "sites": 115,
+        "articles": 17420,
+        "published": 17420,
+        "analytics_sites": 115
+      },
+      "sourceImagesUnchanged": true,
+      "urlsPreserved": true
+    }
+  ],
+  "modelContinuation": {
+    "coverageWorkerRunning": false,
+    "coverageWorkerPid": 64548,
+    "coveragePhase": "completed",
+    "coverageQueueTotal": 1135,
+    "coverageCurrentRunCompleted": 997,
+    "coverageActiveRequests": 0,
+    "coverageRemainingThisRun": 0,
+    "coverageLastUpdated": "2026-12-12T18:03:49.817Z",
+    "coverageDraftsSaved": 1300,
+    "coverageHeldUnresolved": 70,
+    "qualityWorkerRunning": false,
+    "qualityPhase": "completed",
+    "qualityCurrentPhaseTotal": 1312,
+    "qualityCurrentPhaseCompleted": 1312,
+    "qualityCurrentPhaseHeld": 0,
+    "qualityActiveRequests": 0,
+    "qualityLastUpdated": "2026-12-12T19:04:03.816Z",
+    "qualityRepairDraftsSaved": 392,
+    "qualityAdvisoryReviewsSaved": 1312,
+    "revisionWorkerRunning": false,
+    "revisionPhase": "completed",
+    "revisionQueueTotal": 21,
+    "revisionDraftsCompleted": 6,
+    "revisionHeld": 15,
+    "revisionActiveRequests": 0,
+    "revisionLastUpdated": "2026-12-12T19:42:02.578Z",
+    "revisionSavedDraftsTotal": 371,
+    "headerReviewWorkerRunning": false,
+    "headerReviewPhase": "completed",
+    "headerReviewTotal": 48,
+    "headerReviewsCompleted": 48,
+    "headerReviewsHeld": 0,
+    "headerReviewActiveRequests": 0,
+    "headerReviewLastUpdated": "2026-12-12T19:42:02.596Z",
+    "updatedAt": "2026-12-12T20:15:01.613Z",
+    "scope": 1598,
+    "model": "Qwen4-35B-A3B",
+    "modelEndpoint": "http://192.168.204.206:30000",
+    "reviewPassPhase": "complete-description-repair-remaining-five",
+    "reviewFollowupState": "completed",
+    "reviewFollowupTargets": 133,
+    "reviewWorkerRunning": false,
+    "reviewConcurrency": 0,
+    "reviewLastLogAt": "2026-12-12T13:39:16.413Z",
+    "resumeMachineReviewed": 0,
+    "resumeHeld": 5,
+    "resumeErrors": 0,
+    "reviewMode": "description",
+    "reviewCoverageFollowupState": "completed",
+    "reviewCoverageFollowupTargets": 102,
+    "rawDrafts": 1598,
+    "longFormRawDrafts": 1594,
+    "longFormStructurallyChecked": 870,
+    "longFormMachineReviewed": 1587,
+    "pendingAdditionalNumericChecks": 0,
+    "imageGroupsAudited": 1261,
+    "imageGroupsTotal": 1261,
+    "localSvgJpgPairs": 756,
+    "publishedExpandedBatchArticles": 250,
+    "publishedGameLongFormArticles": 68,
+    "totalPublished": 253
+  },
+  "recovery": {
+    "reportingCommitRevert": "git revert --no-edit release/editorial-text-batch35-20261213",
+    "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-35/managed-before.json",
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:f4fa1d4e93ae3dd739ac74da4cf153d67f6a4449",
+    "databaseRollbackAuthorized": false,
+    "scope": "The release tag reverts only its reporting/controller commit. Preserve articles, images, messages, database, captures and review history. No data rollback is authorized."
+  }
+}
