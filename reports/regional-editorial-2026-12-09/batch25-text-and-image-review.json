@@ -1,0 +1,121 @@
+{
+  "reviewedAt": "2026-12-12T17:52:50.623Z",
+  "reviewer": "Codex",
+  "automatedModelApproval": false,
+  "approvedDirectory": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/25/approved",
+  "records": [
+    {
+      "id": "region_art_amihanbet_348afb898dadb4",
+      "domain": "amihanbet.com",
+      "path": "/mobile/checking-mobile-download-safety",
+      "language": "en-PH",
+      "bodySha256": "9cb8c124367c29a117699b6ce11b889bcc8d5899413177e64b6b31486d91039f",
+      "words": 698,
+      "newText": true
+    },
+    {
+      "id": "region_art_dalisaybet_a906b81eea6321",
+      "domain": "dalisaybet.com",
+      "path": "/offers/understanding-offer-conditions",
+      "language": "en-PH",
+      "bodySha256": "9f2f14420d5b8ddeff2662486437dda0d31938384d6144a16f26530733bc3494",
+      "words": 701,
+      "newText": true
+    },
+    {
+      "id": "region_art_alonslots_5ea496afdccf97",
+      "domain": "alonslots.com",
+      "path": "/accounts/account-registration-checklist",
+      "language": "en-PH",
+      "bodySha256": "f71da71a5c44f9ff2f0f8ddea11621db1aa1dc4747559605cea0e0cfe7cf42a2",
+      "words": 762,
+      "newText": false
+    },
+    {
+      "id": "region_art_alonslots_846b3460b625ad",
+      "domain": "alonslots.com",
+      "path": "/accounts/account-access-and-security",
+      "language": "en-PH",
+      "bodySha256": "2efde649ac48cb51f88a1658ff71717976fa100c737dfc3e68e933f169ea2f52",
+      "words": 823,
+      "newText": false
+    },
+    {
+      "id": "region_art_alonslots_a906b81eea6321",
+      "domain": "alonslots.com",
+      "path": "/offers/understanding-offer-conditions",
+      "language": "en-PH",
+      "bodySha256": "7d30373cc533c291b249994467e5cba670eac8087614255d704309e2c6324fcb",
+      "words": 775,
+      "newText": false
+    }
+  ],
+  "observations": [
+    {
+      "id": "region_art_amihanbet_348afb898dadb4",
+      "file": "E:/brazil_site_group/competitor-mirrors/2026-12-04/79ffbet.com.br/assets/games/pg-soft/azteca-legacy/tile.webp",
+      "sourceSha256": "c04a1e7d322138b1d441cf6d5bc3d45b5a92404084a9aaf8e40df15cb66ea55f",
+      "src": "/regions/source/amihanbet/c04a1e7d322138b1d441.webp",
+      "sourceCardTitle": "Azteca Legacy",
+      "visibleTitleInArt": false,
+      "observation": "Gold circular mask; source card provides the title, not text visible in the crop.",
+      "rootVisuallyInspected": true,
+      "authenticatesGameOrOperator": false
+    },
+    {
+      "id": "region_art_amihanbet_348afb898dadb4",
+      "file": "E:/brazil_site_group/competitor-mirrors/2026-12-04/79ffbet.com.br/assets/games/pg-soft/jungle-delight/tile.webp",
+      "sourceSha256": "037057932690ccbede419c5abd865fecdb6d8c7a9b6d75e751f86a43ab4329cc",
+      "src": "/regions/source/amihanbet/037057932690ccbede41.webp",
+      "sourceCardTitle": "Jungle Delight",
+      "visibleTitleInArt": false,
+      "observation": "Fruit and jungle character; source card provides the title, not text visible in the crop.",
+      "rootVisuallyInspected": true,
+      "authenticatesGameOrOperator": false
+    },
+    {
+      "id": "region_art_dalisaybet_a906b81eea6321",
+      "file": "E:/brazil_site_group/competitor-mirrors/2026-12-04/516betbet.com.br/assets/games/pg-soft/crypt-fortune/hero.webp",
+      "sourceSha256": "9f00dc0041cdaac64c897b11f0fb42795ed3938530234f9c2338263ee3cd10a9",
+      "src": "/regions/source/dalisaybet/9f00dc0041cdaac64c89.webp",
+      "sourceCardTitle": "Raider Jane’s Crypt of Fortune",
+      "visibleTitleInArt": false,
+      "observation": "Explorer with a rope in a stone passage; title supplied by adjacent captured card.",
+      "rootVisuallyInspected": true,
+      "authenticatesGameOrOperator": false
+    },
+    {
+      "id": "region_art_alonslots_5ea496afdccf97",
+      "file": "E:/brazil_site_group/competitor-mirrors/2026-12-04/148betbet.com.br/assets/games/pg-soft/dragon-hatch/hero.webp",
+      "sourceSha256": "436e90876c5a5b7af29e7744ff571029db8b8a613728a6106c1c971dc06efdd3",
+      "src": "/regions/source/alonslots/436e90876c5a5b7af29e.webp",
+      "sourceCardTitle": "Dragon Hatch",
+      "visibleTitleInArt": false,
+      "observation": "Several colourful dragons and coins; title supplied by captured card.",
+      "rootVisuallyInspected": true,
+      "authenticatesGameOrOperator": false
+    },
+    {
+      "id": "region_art_alonslots_846b3460b625ad",
+      "file": "E:/brazil_site_group/competitor-mirrors/2026-12-04/148betbet.com.br/assets/games/pg-soft/dragon-hatch2/tile.webp",
+      "sourceSha256": "6c472f7da6e600c64f1520a3950e067f01c6d316869199bfb61ff2e3fc816b03",
+      "src": "/regions/source/alonslots/6c472f7da6e600c64f15.webp",
+      "sourceCardTitle": "Dragon Hatch 2",
+      "visibleTitleInArt": false,
+      "observation": "Blue dragon with other dragons and coins; title supplied by captured card.",
+      "rootVisuallyInspected": true,
+      "authenticatesGameOrOperator": false
+    },
+    {
+      "id": "region_art_alonslots_a906b81eea6321",
+      "file": "E:/brazil_site_group/competitor-mirrors/2026-12-04/148betbet.com.br/assets/games/pg-soft/dragon-legend/hero.webp",
+      "sourceSha256": "16b255b05ca3e70c89134d8937935c95f1f5b31f4bd793631c7a519282f06d4e",
+      "src": "/regions/source/alonslots/16b255b05ca3e70c8913.webp",
+      "sourceCardTitle": "Dragon Legend",
+      "visibleTitleInArt": false,
+      "observation": "Long dragon above water and a fish; title supplied by captured card.",
+      "rootVisuallyInspected": true,
+      "authenticatesGameOrOperator": false
+    }
+  ]
+}

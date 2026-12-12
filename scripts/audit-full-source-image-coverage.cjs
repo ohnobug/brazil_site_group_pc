@@ -2,7 +2,7 @@
 // A homepage diagnostic is not proof about its separately rendered card directory.
 const fs=require('fs'),path=require('path'),crypto=require('crypto'),{root,read,save}=require('./local-editorial-client.cjs'),{load}=require('E:/brazil_site_group/competitor-mirrors/tools/node_modules/cheerio');
 const archiveRoot='E:/brazil_site_group/competitor-mirrors/2026-12-04',hashes=new Map(),digest=file=>{if(!hashes.has(file))hashes.set(file,crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex'));return hashes.get(file)};
-const reviewed=new Map();for(const b of fs.readdirSync(root+'/batches')){const file=root+'/batches/'+b+'/image-manifest.json';if(!fs.existsSync(file))continue;for(const a of read(file).assets||[]){if(!reviewed.has(a.articleId))reviewed.set(a.articleId,new Set());reviewed.get(a.articleId).add(a.sourceSha256)}}
+const reviewed=require('./editorial-source-asset-provenance.cjs')().byArticle;
 const accepted=new Set(read('E:/brazil_site_group/reports/regional-editorial-2026-12-09/tracking.json').records.filter(x=>x.status==='published').map(x=>x.id)),rows=[];
 for(const job of read(root+'/queue.json').jobs){const input=read(root+'/inputs/'+job.id+'.json'),url=new URL(input.sourceUrl),file=archiveRoot+'/'+url.hostname+url.pathname+(url.pathname.endsWith('/')?'index.html':'');if(!fs.existsSync(file)){rows.push({id:input.id,domain:input.domain,path:input.path,kind:input.kind,archiveMissing:true});continue}
  const $=load(fs.readFileSync(file));$('script,style,header,footer,nav,form').remove();const main=$('main').length?$('main'):$.root(),covered=new Set(reviewed.get(input.id)||[]);for(const im of input.images){const p=path.resolve('public'+im.src);if(fs.existsSync(p))covered.add(digest(p))}
