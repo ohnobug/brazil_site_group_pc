@@ -1,0 +1,24 @@
+{
+  "comparison": {
+    "checkedAt": "2026-12-12T23:52:48.141Z",
+    "passed": true,
+    "serialAndParallelResultRowsIdentical": true,
+    "scenes": 32,
+    "parallelContexts": 3,
+    "parallelDurationMs": 17319,
+    "identicalScreenshotBytes": 32,
+    "comparisonScope": "Same frozen16article packet and unchanged localpreview51; complete-body/canonical/source/overflow/image/JS checks preserved",
+    "productionChanged": false
+  },
+  "freshPacketPositive": {
+    "scenes": 4,
+    "concurrency": 3,
+    "durationMs": 3806,
+    "packetSha256": "3ebc0d69b121fee7a8e29767e29a80c5506baea5c296e73996e6f84b1e6d2912"
+  },
+  "intentionalWrongTitleRejected": true,
+  "stalePassedRecordOverwrittenWithPendingFalse": true,
+  "priorValidationArchived": true,
+  "contextsDrainedAfterFailure": true,
+  "siteRuntimeOrDataChanged": false
+}
