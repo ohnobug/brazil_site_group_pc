@@ -1,0 +1,534 @@
+{
+  "completedAt": "2026-12-12T15:27:21.495Z",
+  "batch": "18",
+  "newUniqueArticles": 12,
+  "cumulativePublished": 130,
+  "remaining": 1468,
+  "baseline": {
+    "tag": "checkpoint/editorial-batch18-20261212",
+    "commit": "03d6c61fc8b8d795a434bafa3f1436673c63b142"
+  },
+  "contentCommit": "f19f381e25860ea8c92c3273d3665866082b8185",
+  "articles": [
+    {
+      "id": "region_art_akashslots_02bbd4dfbeadbb",
+      "domain": "akashslots.com",
+      "path": "/policies/terms-of-use",
+      "kind": "policy",
+      "words": 527,
+      "minimumSourceWords": 377,
+      "afterBodySha256": "dad78397b32e325713366850c718b56f53545af52320ffe666fdd74bf4a60be5"
+    },
+    {
+      "id": "region_art_bijoyslots_02bbd4dfbeadbb",
+      "domain": "bijoyslots.com",
+      "path": "/policies/terms-of-use",
+      "kind": "policy",
+      "words": 530,
+      "minimumSourceWords": 136,
+      "afterBodySha256": "71f93eb635099d7ada1c6cb820497045e219e216a7ef0e35cf6b6e25d55bd0bc"
+    },
+    {
+      "id": "region_art_bokulbet_02bbd4dfbeadbb",
+      "domain": "bokulbet.com",
+      "path": "/policies/terms-of-use",
+      "kind": "policy",
+      "words": 563,
+      "minimumSourceWords": 223,
+      "afterBodySha256": "c0901913f1180aea0ffb12c57cc870993f68092d3d5780cb2adee2fdc96f04df"
+    },
+    {
+      "id": "region_art_bongoslots_c218f352a1d438",
+      "domain": "bongoslots.com",
+      "path": "/policies/terms-of-use",
+      "kind": "policy",
+      "words": 2325,
+      "minimumSourceWords": 1804,
+      "afterBodySha256": "6d27134589c8eab93de3829639e57fa0486e06396689bb3a1eb1a00d77a69ce5"
+    },
+    {
+      "id": "region_art_chomokslots_c218f352a1d438",
+      "domain": "chomokslots.com",
+      "path": "/policies/terms-of-use",
+      "kind": "policy",
+      "words": 2280,
+      "minimumSourceWords": 1804,
+      "afterBodySha256": "c183f0f1fbd13fc91ee26b8afe8412c4c0b67a126f1283459a6da6b17821b628"
+    },
+    {
+      "id": "region_art_dhakaslots_cf0465b7d14e2e",
+      "domain": "dhakaslots.com",
+      "path": "/policies/terms-of-use",
+      "kind": "policy",
+      "words": 527,
+      "minimumSourceWords": 368,
+      "afterBodySha256": "18e65b55f3d1324ee370f73c2c22fc99049eabee52bfac9e43d2d5ce7bd078ef"
+    },
+    {
+      "id": "region_art_fagunslots_c218f352a1d438",
+      "domain": "fagunslots.com",
+      "path": "/policies/terms-of-use",
+      "kind": "policy",
+      "words": 2786,
+      "minimumSourceWords": 1804,
+      "afterBodySha256": "e76586bfa1acc9f79b65e5af2921f1df8dee4160490df9ccccbc113c95639ac1"
+    },
+    {
+      "id": "region_art_jamunaslots_02bbd4dfbeadbb",
+      "domain": "jamunaslots.com",
+      "path": "/policies/terms-of-use",
+      "kind": "policy",
+      "words": 466,
+      "minimumSourceWords": 390,
+      "afterBodySha256": "3018c2bb61dd6c5a33f58fa7a670447c2a2f3e8330952e4bce4391a56ac00407"
+    },
+    {
+      "id": "region_art_jhilikbet_02bbd4dfbeadbb",
+      "domain": "jhilikbet.com",
+      "path": "/policies/terms-of-use",
+      "kind": "policy",
+      "words": 606,
+      "minimumSourceWords": 377,
+      "afterBodySha256": "b51242b3ce0ade052df743a3ea7d4edd8f78a39409a4c7f218cd4aa3a1d20837"
+    },
+    {
+      "id": "region_art_jhinukbet_c218f352a1d438",
+      "domain": "jhinukbet.com",
+      "path": "/policies/terms-of-use",
+      "kind": "policy",
+      "words": 2170,
+      "minimumSourceWords": 1804,
+      "afterBodySha256": "aeebdaa89f054e08172e7064417cd0b260452eb8644b6383149e9d8e17d2c177"
+    },
+    {
+      "id": "region_art_jochhonabet_02bbd4dfbeadbb",
+      "domain": "jochhonabet.com",
+      "path": "/policies/terms-of-use",
+      "kind": "policy",
+      "words": 744,
+      "minimumSourceWords": 133,
+      "afterBodySha256": "22f7c7e1022f6ed2b7b74cde908c8b89092efe72802ac95f252f93695395ecf8"
+    },
+    {
+      "id": "region_art_khulnaslots_02bbd4dfbeadbb",
+      "domain": "khulnaslots.com",
+      "path": "/policies/terms-of-use",
+      "kind": "policy",
+      "words": 533,
+      "minimumSourceWords": 321,
+      "afterBodySha256": "b740b375d34b6cba7489b9ca2cd86b7cebbf53742ac5f1137f1fed90f6b5e92c"
+    }
+  ],
+  "publicationMode": "Native data-only; no runtime deployment, image changes or schema changes",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-12T15:11:38.978Z",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:03d6c61fc8b8d795a434bafa3f1436673c63b142"
+    },
+    "containers": {
+      "pc": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:03d6c61fc8b8d795a434bafa3f1436673c63b142",
+        "id": "sha256:7809c7523d84c9fd2020ce9a89b13816858dd59343045873140b1ee9af277ddf",
+        "status": "running"
+      },
+      "admin": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+        "id": "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
+        "status": "running"
+      },
+      "api": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+        "id": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
+        "status": "running"
+      }
+    }
+  },
+  "runtimeAfter": {
+    "checkedAt": "2026-12-12T15:27:22.149375+00:00",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:03d6c61fc8b8d795a434bafa3f1436673c63b142"
+    },
+    "disk": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/vda2       469G  457G  1.9G 100% /\n"
+  },
+  "runtimeValidation": {
+    "sites": 60,
+    "pages": 1598,
+    "existingSitesChecked": 55,
+    "uniqueAnalyticsIds": 60
+  },
+  "liveValidation": {
+    "checkedAt": "2026-12-12T15:27:10.285Z",
+    "passed": true,
+    "scenes": 24,
+    "results": [
+      {
+        "domain": "akashslots.com",
+        "path": "/policies/terms-of-use",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "Akash Slots ব্যবহারের পরিধি ও সূত্রের বিবরণ পড়ার নির্দেশিকা",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "akashslots.com",
+        "path": "/policies/terms-of-use",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "Akash Slots ব্যবহারের পরিধি ও সূত্রের বিবরণ পড়ার নির্দেশিকা",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bijoyslots.com",
+        "path": "/policies/terms-of-use",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "Bijoy Slots ব্যবহারের শর্ত ও পাঠনীতি: গেম বর্ণনায় বেস-গেম ও ফিচারের পার্থক্য চেনার কৌশল",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bijoyslots.com",
+        "path": "/policies/terms-of-use",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "Bijoy Slots ব্যবহারের শর্ত ও পাঠনীতি: গেম বর্ণনায় বেস-গেম ও ফিচারের পার্থক্য চেনার কৌশল",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bokulbet.com",
+        "path": "/policies/terms-of-use",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "Bokul Bet: তথ্যভিত্তিক ওয়েবসাইটের ব্যবহারের শর্ত ও পাঠক-চেকলিস্ট",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bokulbet.com",
+        "path": "/policies/terms-of-use",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "Bokul Bet: তথ্যভিত্তিক ওয়েবসাইটের ব্যবহারের শর্ত ও পাঠক-চেকলিস্ট",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bongoslots.com",
+        "path": "/policies/terms-of-use",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "Bongo Slots: তথ্যপ্রকাশের পরিধি ও সংরক্ষিত অপারেটর শর্ত পাঠ",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bongoslots.com",
+        "path": "/policies/terms-of-use",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "Bongo Slots: তথ্যপ্রকাশের পরিধি ও সংরক্ষিত অপারেটর শর্ত পাঠ",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "chomokslots.com",
+        "path": "/policies/terms-of-use",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "Chomok Slots: তথ্য ব্যবহারের পরিধি ও সংরক্ষিত অপারেটর নথির পাঠ",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "chomokslots.com",
+        "path": "/policies/terms-of-use",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "Chomok Slots: তথ্য ব্যবহারের পরিধি ও সংরক্ষিত অপারেটর নথির পাঠ",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dhakaslots.com",
+        "path": "/policies/terms-of-use",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "Dhaka Slots-এর ব্যবহারের শর্তাবলি: পাঠক যাচাই করার প্রশ্নভিত্তিক গাইড",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dhakaslots.com",
+        "path": "/policies/terms-of-use",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "Dhaka Slots-এর ব্যবহারের শর্তাবলি: পাঠক যাচাই করার প্রশ্নভিত্তিক গাইড",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "fagunslots.com",
+        "path": "/policies/terms-of-use",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "Fagun Slots-এর ব্যবহারনীতি ও আর্কাইভ তৃতীয়-পক্ষ অপারেটর নথির ব্যাখ্যা",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "fagunslots.com",
+        "path": "/policies/terms-of-use",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "Fagun Slots-এর ব্যবহারনীতি ও আর্কাইভ তৃতীয়-পক্ষ অপারেটর নথির ব্যাখ্যা",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "jamunaslots.com",
+        "path": "/policies/terms-of-use",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "ব্যবহারের শর্ত ও তথ্য-নীতি · Jamuna Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "jamunaslots.com",
+        "path": "/policies/terms-of-use",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "ব্যবহারের শর্ত ও তথ্য-নীতি · Jamuna Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "jhilikbet.com",
+        "path": "/policies/terms-of-use",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "Jhilik Bet-এর ব্যবহারের শর্তাবলি ও তথ্যনীতি: সূত্রের শর্ত থেকে এই সাইটের নীতি আলাদা কীভাবে চেনবেন",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "jhilikbet.com",
+        "path": "/policies/terms-of-use",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "Jhilik Bet-এর ব্যবহারের শর্তাবলি ও তথ্যনীতি: সূত্রের শর্ত থেকে এই সাইটের নীতি আলাদা কীভাবে চেনবেন",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "jhinukbet.com",
+        "path": "/policies/terms-of-use",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "Jhinuk Bet তথ্যভিত্তিক ওয়েবসাইট: ব্যবহার-নীতি ও সংরক্ষিত অপারেটর-নথির পাঠ",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "jhinukbet.com",
+        "path": "/policies/terms-of-use",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "Jhinuk Bet তথ্যভিত্তিক ওয়েবসাইট: ব্যবহার-নীতি ও সংরক্ষিত অপারেটর-নথির পাঠ",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "jochhonabet.com",
+        "path": "/policies/terms-of-use",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "Jochhona Bet-এর তথ্যপাতা: প্রকাশনার পরিধি, সূত্র ও সম্পাদকীয় যোগাযোগ",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "jochhonabet.com",
+        "path": "/policies/terms-of-use",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "Jochhona Bet-এর তথ্যপাতা: প্রকাশনার পরিধি, সূত্র ও সম্পাদকীয় যোগাযোগ",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "khulnaslots.com",
+        "path": "/policies/terms-of-use",
+        "width": 1440,
+        "language": "bn-BD",
+        "title": "এই তথ্যভিত্তিক ওয়েবসাইটের ব্যবহারের শর্ত ও সীমা · Khulna Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "khulnaslots.com",
+        "path": "/policies/terms-of-use",
+        "width": 390,
+        "language": "bn-BD",
+        "title": "এই তথ্যভিত্তিক ওয়েবসাইটের ব্যবহারের শর্ত ও সীমা · Khulna Slots",
+        "originalUrlPreserved": true,
+        "jpgIllustrations": false,
+        "bodyImages": 0,
+        "sourceLinks": 0,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "previewChecksPassed": 24,
+  "mediaChanged": 0,
+  "nativeVerification": [
+    {
+      "event": "verified",
+      "articles": 12,
+      "totals": {
+        "sites": 115,
+        "articles": 17181,
+        "published": 17181,
+        "analytics_sites": 115
+      },
+      "sourceImagesUnchanged": true,
+      "urlsPreserved": true
+    }
+  ],
+  "modelContinuation": {
+    "updatedAt": "2026-12-12T15:27:16.021Z",
+    "scope": 1598,
+    "model": "Qwen4-35B-A3B",
+    "modelEndpoint": "http://192.168.204.206:30000",
+    "reviewPassPhase": "complete-description-repair-remaining-five",
+    "reviewFollowupState": "completed",
+    "reviewFollowupTargets": 133,
+    "reviewWorkerRunning": false,
+    "reviewConcurrency": 0,
+    "reviewLastLogAt": "2026-12-12T13:39:16.413Z",
+    "resumeMachineReviewed": 0,
+    "resumeHeld": 5,
+    "resumeErrors": 0,
+    "reviewMode": "description",
+    "reviewCoverageFollowupState": "completed",
+    "reviewCoverageFollowupTargets": 102,
+    "rawDrafts": 1598,
+    "longFormRawDrafts": 1594,
+    "longFormStructurallyChecked": 870,
+    "longFormMachineReviewed": 1587,
+    "pendingAdditionalNumericChecks": 0,
+    "imageGroupsAudited": 1261,
+    "imageGroupsTotal": 1261,
+    "localSvgJpgPairs": 448,
+    "publishedExpandedBatchArticles": 126,
+    "publishedGameLongFormArticles": 50,
+    "totalPublished": 130
+  },
+  "recovery": {
+    "reportingCommitRevert": "git revert --no-edit release/editorial-text-batch18-20261212",
+    "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-18/managed-before.json",
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:03d6c61fc8b8d795a434bafa3f1436673c63b142",
+    "databaseRollbackAuthorized": false,
+    "scope": "The release tag reverts only its reporting/controller commit. Preserve articles, images, messages, database, captures and review history. No data rollback is authorized."
+  }
+}
