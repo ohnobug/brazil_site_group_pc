@@ -1,0 +1,19 @@
+// A bounded repair of known model JSON defects. This never approves or publishes.
+const fs=require('fs'),crypto=require('crypto'),{load}=require('E:/brazil_site_group/competitor-mirrors/tools/node_modules/cheerio'),{root,read,save}=require('./local-editorial-client.cjs');
+if(fs.existsSync(root+'/review.lock'))throw Error('Inspect the active reviewer before changing its inputs');
+const ids=['region_art_jochhonabet_02bbd4dfbeadbb','region_art_jochhonabet_ab2b99c67823e4','region_art_jochhonabet_a906b81eea6321','region_art_jochhonabet_98d957036cca36','region_art_jochhonabet_ddc81b1225922f','region_art_jochhonabet_e385c09f43d4dd','region_art_silahisbet_b4410f8ad73e9c','region_art_shonaslots_b4410f8ad73e9c','region_art_bongoslots_b4410f8ad73e9c'];
+const folder=root+'/format9-20261212';if(fs.existsSync(folder+'/normalizations.json'))throw Error('Repair already recorded; inspect before repeating');
+const records=[];for(const id of ids){
+ const input=read(root+'/inputs/'+id+'.json'),raw=read(root+'/raw-drafts/'+id+'.json');if(raw.sourceSha256!==input.bodySha256)throw Error('Source differs');
+ const file=root+'/repairs/'+id+'-v3-p8-1.json',history=folder+'/history/repairs/'+id+'.json',original=read(fs.existsSync(history)?history:file),next=structuredClone(original),draft=next.data,changes=[];
+ if(id.startsWith('region_art_jochhonabet_')){if(draft.articleId!==id.replace('jochhonabet_','jochhona_bet_')||draft.language!==input.language)throw Error('Unexpected metadata mismatch');draft.articleId=id;changes.push('Corrected the known extra underscore in returned JSON articleId to the immutable input ID. No live article identity changed.');for(const key of ['claims','omittedClaims','editorNotes'])if(!(key in draft)){draft[key]=[];changes.push('Restored missing empty '+key+' array for description-mode review.');}}
+ if(id.endsWith('_b4410f8ad73e9c')){
+  const expected=new Set(input.images.map(i=>String(i.index))),seen=new Set();draft.bodyHtml=draft.bodyHtml.replace(/\[\[IMAGE:(\d+)\]\]/g,(marker,index)=>{if(!expected.has(index))throw Error('Unknown image marker');if(seen.has(index))return '';seen.add(index);return marker;});
+  for(const image of input.images)if(!seen.has(String(image.index))){if(image.index!==2||image.alt!=='Chaos Crew')throw Error('Unexpected missing source image');const $=load(draft.bodyHtml),entry=$('a,strong').filter((_i,e)=>$(e).text()==='Chaos Crew').first();if(!entry.length)throw Error('Missing named source entry');entry.after(' [[IMAGE:2]]');draft.bodyHtml=$('body').html();}
+  for(const image of input.images)if(draft.bodyHtml.split('[[IMAGE:'+image.index+']]').length!==2)throw Error('Image mapping remains invalid');
+  changes.push('Retained the first occurrence of every required source-image marker; removed repeated markers. Restored the missing Chaos Crew marker next to its named entry when required. No source pixels changed.');
+ }
+ if(!fs.existsSync(history))save(history,original);for(const sub of ['held-drafts','review-errors','reviewed-drafts','review-audits','repairs'])for(const name of fs.readdirSync(root+'/'+sub).filter(n=>n.startsWith(id))){const src=root+'/'+sub+'/'+name,dest=folder+'/history/'+sub+'/'+name;if(fs.statSync(src).isFile()&&!fs.existsSync(dest))save(dest,read(src));}
+ next.normalizedAt=new Date().toISOString();next.reviewStatus='pending-model-and-Codex-review';next.formatCorrections=changes;save(file,next);records.push({id,sourceSha256:input.bodySha256,changes,bodyChanged:draft.bodyHtml!==original.data.bodyHtml,afterBodySha256:crypto.createHash('sha256').update(draft.bodyHtml).digest('hex')});
+}
+save(folder+'/targets.json',{ids});save(folder+'/normalizations.json',{createdAt:new Date().toISOString(),records,published:0});save('reports/regional-editorial-2026-12-09/format9-normalizations.json',read(folder+'/normalizations.json'));console.log(JSON.stringify({normalized:ids.length,published:0}));

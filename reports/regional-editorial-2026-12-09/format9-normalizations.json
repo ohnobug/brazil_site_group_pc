@@ -1,0 +1,90 @@
+{
+  "createdAt": "2026-12-12T13:34:45.411Z",
+  "records": [
+    {
+      "id": "region_art_jochhonabet_02bbd4dfbeadbb",
+      "sourceSha256": "f16787833a91bef856f11e451fcfcf3de0bd01c5251b98ec1516ae8ed8034d00",
+      "changes": [
+        "Corrected the known extra underscore in returned JSON articleId to the immutable input ID. No live article identity changed."
+      ],
+      "bodyChanged": false,
+      "afterBodySha256": "28ac0b9011fe1767e69290c9577ac0f6f6331cd0357432e8cc387fe7c2c2a4b5"
+    },
+    {
+      "id": "region_art_jochhonabet_ab2b99c67823e4",
+      "sourceSha256": "eedb028f101f03b92880b27470f2e25edc32592f61d529d2765902aca6f0b821",
+      "changes": [
+        "Corrected the known extra underscore in returned JSON articleId to the immutable input ID. No live article identity changed."
+      ],
+      "bodyChanged": false,
+      "afterBodySha256": "dac7b038c53fdd553f728e9a41cc9ee877bb6ce3ed201de2d4d6e480180a60ae"
+    },
+    {
+      "id": "region_art_jochhonabet_a906b81eea6321",
+      "sourceSha256": "b50ba303a41698e0b839ed7859c409be9a66c9b4a383a0708248a3a4f5535621",
+      "changes": [
+        "Corrected the known extra underscore in returned JSON articleId to the immutable input ID. No live article identity changed."
+      ],
+      "bodyChanged": false,
+      "afterBodySha256": "bd1f89aef86728fbd5b3560955e7b91bf45d06dfcfe9b5c7d85b0e27945da899"
+    },
+    {
+      "id": "region_art_jochhonabet_98d957036cca36",
+      "sourceSha256": "d39d48e751c874616735c912c922512bc889dafcb2612e41ad5339811c215226",
+      "changes": [
+        "Corrected the known extra underscore in returned JSON articleId to the immutable input ID. No live article identity changed."
+      ],
+      "bodyChanged": false,
+      "afterBodySha256": "1fadddba841170f9f54cf7c43e606c9dadb5e0b1b79a9c1573dd7b44826f2b12"
+    },
+    {
+      "id": "region_art_jochhonabet_ddc81b1225922f",
+      "sourceSha256": "0c460748ada1f135fbc9463e4a6103a910c22d2e75e68c58fb9c809bf9386d34",
+      "changes": [
+        "Corrected the known extra underscore in returned JSON articleId to the immutable input ID. No live article identity changed."
+      ],
+      "bodyChanged": false,
+      "afterBodySha256": "15243391efdc84f908a49080ea5324547b79967f5803c587558aa07f91b6b65e"
+    },
+    {
+      "id": "region_art_jochhonabet_e385c09f43d4dd",
+      "sourceSha256": "6da5e91b78f24b582173920ff102c6b7da0ca76e9f1d97030f2f065aeaae2a0d",
+      "changes": [
+        "Corrected the known extra underscore in returned JSON articleId to the immutable input ID. No live article identity changed.",
+        "Restored missing empty claims array for description-mode review.",
+        "Restored missing empty omittedClaims array for description-mode review.",
+        "Restored missing empty editorNotes array for description-mode review."
+      ],
+      "bodyChanged": false,
+      "afterBodySha256": "54f99721c7b14248a7760521f01b3be56d9c51259ff0acc3e99d62174aed27a2"
+    },
+    {
+      "id": "region_art_silahisbet_b4410f8ad73e9c",
+      "sourceSha256": "67fd5554c562880b8be180a9845c10de8ad232548179316efc93b4a3b2cb322f",
+      "changes": [
+        "Retained the first occurrence of every required source-image marker; removed repeated markers. Restored the missing Chaos Crew marker next to its named entry when required. No source pixels changed."
+      ],
+      "bodyChanged": true,
+      "afterBodySha256": "a224e4499df0995a6941fa846ec2bf86ee85001f5bd36cb00ec1c093132d7d32"
+    },
+    {
+      "id": "region_art_shonaslots_b4410f8ad73e9c",
+      "sourceSha256": "c707bde96c93279aa229f6b7a2fc5da1169251d254af3f1c0c94dd7d0ee160f6",
+      "changes": [
+        "Retained the first occurrence of every required source-image marker; removed repeated markers. Restored the missing Chaos Crew marker next to its named entry when required. No source pixels changed."
+      ],
+      "bodyChanged": true,
+      "afterBodySha256": "29c6be2b51cb76d89f32ae58fcbfa5388d776dcc4b0c4455290c2e18868c6b40"
+    },
+    {
+      "id": "region_art_bongoslots_b4410f8ad73e9c",
+      "sourceSha256": "008e2f3c2dee5d2970f409cfcc6865e5ddfb4d8305f06d983c37f5a1b0c78016",
+      "changes": [
+        "Retained the first occurrence of every required source-image marker; removed repeated markers. Restored the missing Chaos Crew marker next to its named entry when required. No source pixels changed."
+      ],
+      "bodyChanged": true,
+      "afterBodySha256": "b423672df5fe8cc27879dfb1f55b86c06c6c16196ee57042fd446ff40c9e6966"
+    }
+  ],
+  "published": 0
+}
