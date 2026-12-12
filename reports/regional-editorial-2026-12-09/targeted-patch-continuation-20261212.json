@@ -1,0 +1,17 @@
+{
+  "createdAt": "2026-12-12T11:58:25.383Z",
+  "targetCount": 29,
+  "concurrency": 6,
+  "reviewPromptVersion": 8,
+  "mode": "description",
+  "repairMethod": "Bounded exact text replacements; retain prior repairs even when coverage or image markers still need correction. All structural, source-coverage and description audits still required.",
+  "validation": {
+    "targetedTestsPassed": 17
+  },
+  "automaticPublication": false,
+  "baselineTag": "checkpoint/editorial-patch-repairs-20261212",
+  "recovery": {
+    "toolingRevert": "git revert --no-edit release/editorial-targeted-patches-20261212",
+    "scope": "Stop this reviewer before reverting only its tooling commit. Preserve all source captures, raw drafts, repairs, review history, articles, media, messages and database."
+  }
+}

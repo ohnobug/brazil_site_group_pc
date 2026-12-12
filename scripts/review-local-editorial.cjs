@@ -4,10 +4,13 @@ const {makeTask,validate,writingPolicyVersion}=require('./draft-local-editorial.
 const {policyVersion}=require('./local-editorial-guards.cjs');
 const {parseReviewSelection}=require('./local-editorial-targets.cjs');
 const {reviewModeFromArgs,applyReviewMode,reviewIssues,descriptionCritic}=require('./editorial-review-policy.cjs');
+const {applyTextEdits}=require('./editorial-text-edits.cjs');
 const {targetIds,recheckExisting,refreshSources}=parseReviewSelection(process.argv.slice(2),read);
 const reviewMode=reviewModeFromArgs(process.argv.slice(2));
 if(reviewMode==='description'&&refreshSources)throw Error('Description review does not require a source refresh');
-const concurrency=Number(process.env.LOCAL_REVIEW_CONCURRENCY||2),reviewPromptVersion=7;
+const patchRepairs=process.argv.includes('--patch-repairs');
+if(patchRepairs&&reviewMode!=='description')throw Error('Targeted patches require description review');
+const concurrency=Number(process.env.LOCAL_REVIEW_CONCURRENCY||2),reviewPromptVersion=patchRepairs?8:7;
 const limit=Number(process.argv.find(a=>/^\d+$/.test(a))||1598),watch=process.argv.includes('--watch');
 const lock=root+'/review.lock',attempted=new Set();let completed=0,held=0,claimed=0;
 if(fs.existsSync(lock))throw Error('A reviewer may already be running');
@@ -48,8 +51,8 @@ async function review(job){
  // A held draft already has costly repairs. Reuse the latest structurally valid
  // repair for this source instead of starting again from the rejected raw text.
  if(process.argv.includes('--retry-held')&&fs.existsSync(root+'/held-drafts/'+file)){
-  const candidates=[...new Set([reviewPromptVersion,6,5,4])].flatMap(version=>[1,0].map(round=>root+'/repairs/'+id+'-v'+policyVersion+'-p'+version+'-'+round+'.json')).concat([1,0].map(round=>root+'/repairs/'+id+'-v'+policyVersion+'-'+round+'.json'));
-  for(const candidate of candidates){if(!fs.existsSync(candidate))continue;const prior=read(candidate).data;try{validate(input,prior,task.payload);draft=prior;break;}catch{}}
+  const candidates=[...new Set([reviewPromptVersion,7,6,5,4])].flatMap(version=>[1,0].map(round=>root+'/repairs/'+id+'-v'+policyVersion+'-p'+version+'-'+round+'.json')).concat([1,0].map(round=>root+'/repairs/'+id+'-v'+policyVersion+'-'+round+'.json'));
+  for(const candidate of candidates){if(!fs.existsSync(candidate))continue;const prior=read(candidate).data;if(patchRepairs&&prior?.articleId===id&&prior.language===input.language&&typeof prior.bodyHtml==='string'){draft=prior;break}try{validate(input,prior,task.payload);draft=prior;break;}catch{}}
  }
  if(refreshSources&&task.payload.approvedFacts.length){
   const tokens=Math.min(48000,Math.max(input.language==='bn-BD'?24000:12000,Math.ceil(input.targetWords*(input.language==='bn-BD'?12:5)+3000)));
@@ -69,7 +72,11 @@ async function review(job){
   if(round===2)break;
   const tokens=Math.min(48000,Math.max(input.language==='bn-BD'?24000:12000,Math.ceil(input.targetWords*(input.language==='bn-BD'?12:5)+3000)));
   const repairInstruction=reviewMode==='description'?' Correct the concrete description and expression defects. Preserve useful coverage and the assigned angle, without padding or invented details. Return the complete structured article; evidence arrays may remain empty.':' Revise the draft to correct every defect. Preserve useful page-specific explanations and the assigned angle. Expand to the supplied minimum without repeated disclaimers, fabricated mechanics or keyword lists. Record distinct claims once with evidence quotes of at most 25 words. Return the full structured article.';
-  const repaired=await complete([{role:'system',content:task.instructions+repairInstruction},{role:'user',content:JSON.stringify({task:task.payload,draft,defects,minimumWords:input.minWords,targetWords:input.targetWords})}],tokens);
+  let repaired;
+  if(patchRepairs){
+   const result=await complete([{role:'system',content:task.instructions+' For THIS repair, return only {edits:[{field:"title"|"summary"|"bodyHtml",find:"exact existing substring",replace:"replacement",all:false}]}, rather than a full article. Supply at most 24 precise edits. Preserve every unrelated passage, link and image marker. A find string must exist exactly once unless all:true is deliberately needed. For short coverage, add useful source-based paragraphs next to a unique existing passage; do not rewrite the whole body. Restore missing required image markers at sensible relevant locations, keeping every marker exactly once. Correct every concrete listed defect, with no formal evidence ledger. Never change articleId or language.'},{role:'user',content:JSON.stringify({task:task.payload,draft,defects,minimumWords:input.minWords,targetWords:input.targetWords})}],input.language==='bn-BD'?12000:8000);
+   repaired={...result,data:applyTextEdits(draft,result.data.edits),textEdits:result.data.edits,repairMethod:'targeted-text-edits'};
+  }else repaired=await complete([{role:'system',content:task.instructions+repairInstruction},{role:'user',content:JSON.stringify({task:task.payload,draft,defects,minimumWords:input.minWords,targetWords:input.targetWords})}],tokens);
   save(root+'/repairs/'+id+'-v'+policyVersion+'-p'+reviewPromptVersion+'-'+round+'.json',repaired);draft=repaired.data;
  }
  if(!checks||verdict?.verdict!=='pass'||verdict.issues.length){
