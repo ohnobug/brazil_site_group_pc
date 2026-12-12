@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-12-12T22:47:49.302Z",
+  "images": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:789cb44372b749ef54ba4e1d28805104bd8f97ab"
+  },
+  "containers": {
+    "pc": {
+      "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:789cb44372b749ef54ba4e1d28805104bd8f97ab",
+      "id": "sha256:fb1dd02517d0b35b2ab2909d1f4ae80dae501bcbaeba02c01325cf2ca9e1e632",
+      "status": "running"
+    },
+    "admin": {
+      "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "id": "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
+      "status": "running"
+    },
+    "api": {
+      "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "id": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
+      "status": "running"
+    }
+  }
+}
