@@ -5,6 +5,8 @@ const folder=root+'/unattended-source-editorial-supervisor-20261213',lock=folder
 const alive=pid=>{try{process.kill(pid,0);return true}catch{return false}};
 if(fs.existsSync(lock)){const old=read(lock);if(alive(old.pid))throw Error('Existing supervisor running');save(folder+'/stale-lock-'+Date.now()+'.json',old);fs.unlinkSync(lock)}
 const startedAt=new Date().toISOString();save(lock,{pid:process.pid,startedAt});
+const startRound=Number(process.argv.find(a=>a.startsWith('--from-round='))?.split('=')[1]||1);
+if(!Number.isInteger(startRound)||startRound<1||startRound>8)throw Error('Invalid explicitly resumed round');
 const roundFolder=n=>root+'/unattended-source-editorial-repair-20261213'+(n>1?'-round'+n:'');
 const wait=()=>new Promise(r=>setTimeout(r,15000));
 const history=fs.existsSync(folder+'/history.json')?read(folder+'/history.json').rounds:[];
@@ -12,7 +14,7 @@ const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[
 function state(phase,extra={}){const s={pid:process.pid,startedAt,updatedAt:new Date().toISOString(),phase,rounds:history,concurrency:6,maxRounds:8,stallLimit:2,automaticPublication:false,...extra};save(folder+'/status.json',s);fs.writeFileSync(folder+'/index.html','<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="30"><title>内网模型自动接续</title><style>body{font:16px/1.7 system-ui;max-width:1000px;margin:40px auto;padding:20px}pre{white-space:pre-wrap;background:#eef2f6;padding:20px}</style><h1>内网模型自动接续</h1><p>首轮518篇模型通过稿保留。每轮只处理上一轮仍有问题的文章，最多6路并发；通过数不代表发布数。</p><p>连续两轮没有新增通过，或达到8轮，会明确标为阻塞；全部通过才标为完成。不会用无效循环保持显卡占用。</p><p><a href="status.json">状态</a> · <a href="history.json">逐轮记录</a></p><pre>'+esc(JSON.stringify(s,null,2))+'</pre>')}
 (async()=>{try{
  let stalled=0;
- for(let n=1;n<=8;n++){
+ for(let n=startRound;n<=8;n++){
   const d=roundFolder(n);
   if(fs.existsSync(folder+'/STOP.json')){state('paused-by-stop-file',{currentRound:n});return}
   let s=fs.existsSync(d+'/status.json')?read(d+'/status.json'):null;
