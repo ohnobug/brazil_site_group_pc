@@ -1,0 +1,198 @@
+{
+  "at": "2026-12-13T04:20:52.628Z",
+  "changes": [
+    {
+      "id": "region_art_padmaslots_c218f352a1d438",
+      "domain": "padmaslots.com",
+      "path": "/policies/terms-of-use",
+      "before": "/regions/source/padmaslots/4d20d6ed7cb1523960bb.webp",
+      "after": "/editorial/20261209-batch62/padmaslots/terms-of-use.bn-BD.cover.jpg",
+      "sourceSha256": "4d20d6ed7cb1523960bb7d95a75195216a004e03aacedb522b4075fcb03a49d6"
+    },
+    {
+      "id": "region_art_padmaslots_eb8eaeb2c96aa3",
+      "domain": "padmaslots.com",
+      "path": "/policies/privacy-information",
+      "before": "/regions/source/padmaslots/6823979602cb902c8c1d.webp",
+      "after": "/editorial/20261209-batch62/padmaslots/privacy-information.bn-BD.cover.jpg",
+      "sourceSha256": "6823979602cb902c8c1db68167a15ab64ace10dee19c73498e1c51d5be42c02e"
+    },
+    {
+      "id": "region_art_bongoslots_eb8eaeb2c96aa3",
+      "domain": "bongoslots.com",
+      "path": "/policies/privacy-information",
+      "before": "/regions/source/bongoslots/c2546ffb6dd21187f649.webp",
+      "after": "/editorial/20261209-batch62/bongoslots/privacy-information.bn-BD.cover.jpg",
+      "sourceSha256": "c2546ffb6dd21187f649cf2d87dbe44d18d76d2d9ae059072121a0e8633304ea"
+    },
+    {
+      "id": "region_art_meghslots_c218f352a1d438",
+      "domain": "meghslots.com",
+      "path": "/policies/terms-of-use",
+      "before": "/regions/source/meghslots/c55783dd1f560b1c6ad9.webp",
+      "after": "/editorial/20261209-batch62/meghslots/terms-of-use.bn-BD.cover.jpg",
+      "sourceSha256": "c55783dd1f560b1c6ad9f395a8a519d900a8ebc4a624ad92b2428ace815e2e4a"
+    },
+    {
+      "id": "region_art_meghslots_eb8eaeb2c96aa3",
+      "domain": "meghslots.com",
+      "path": "/policies/privacy-information",
+      "before": "/regions/source/meghslots/67afcea49611aeb4b41c.webp",
+      "after": "/editorial/20261209-batch62/meghslots/privacy-information.bn-BD.cover.jpg",
+      "sourceSha256": "67afcea49611aeb4b41cf8104be677c8911dc010c588b7f496babe39e732252e"
+    },
+    {
+      "id": "region_art_shonaslots_c218f352a1d438",
+      "domain": "shonaslots.com",
+      "path": "/policies/terms-of-use",
+      "before": "/regions/source/shonaslots/3f32ea9d42181f61efa2.webp",
+      "after": "/editorial/20261209-batch62/shonaslots/terms-of-use.bn-BD.cover.jpg",
+      "sourceSha256": "3f32ea9d42181f61efa2f5d371a89efb1619da648bdf64648bcd369be90a54b1"
+    },
+    {
+      "id": "region_art_shonaslots_eb8eaeb2c96aa3",
+      "domain": "shonaslots.com",
+      "path": "/policies/privacy-information",
+      "before": "/regions/source/shonaslots/791cb1d4c0ce0fd6af7d.webp",
+      "after": "/editorial/20261209-batch62/shonaslots/privacy-information.bn-BD.cover.jpg",
+      "sourceSha256": "791cb1d4c0ce0fd6af7d30e2e6d1e4c8588d06aac1121929111f88134246f082"
+    },
+    {
+      "id": "region_art_fagunslots_eb8eaeb2c96aa3",
+      "domain": "fagunslots.com",
+      "path": "/policies/privacy-information",
+      "before": "/regions/source/fagunslots/dccfa1311cec5beeda0d.webp",
+      "after": "/editorial/20261209-batch62/fagunslots/privacy-information.bn-BD.cover.jpg",
+      "sourceSha256": "dccfa1311cec5beeda0de2ef76286e8ed8dc25e4577e55c5d72257e84a256084"
+    },
+    {
+      "id": "region_art_chomokslots_eb8eaeb2c96aa3",
+      "domain": "chomokslots.com",
+      "path": "/policies/privacy-information",
+      "before": "/regions/source/chomokslots/bcc60449323e60ffc325.webp",
+      "after": "/editorial/20261209-batch62/chomokslots/privacy-information.bn-BD.cover.jpg",
+      "sourceSha256": "bcc60449323e60ffc32568e3fd17511752724c4a37791bcfcc6aef5c90ae863c"
+    },
+    {
+      "id": "region_art_shokalslots_c218f352a1d438",
+      "domain": "shokalslots.com",
+      "path": "/policies/terms-of-use",
+      "before": "/regions/source/shokalslots/443f639a0c4630ded0ca.webp",
+      "after": "/editorial/20261209-batch62/shokalslots/terms-of-use.bn-BD.cover.jpg",
+      "sourceSha256": "443f639a0c4630ded0cad03e8d3d28a584a1238317543452934f8eeff4965bf9"
+    },
+    {
+      "id": "region_art_shokalslots_eb8eaeb2c96aa3",
+      "domain": "shokalslots.com",
+      "path": "/policies/privacy-information",
+      "before": "/regions/source/shokalslots/48f5e0779256b1f398c8.webp",
+      "after": "/editorial/20261209-batch62/shokalslots/privacy-information.bn-BD.cover.jpg",
+      "sourceSha256": "48f5e0779256b1f398c8f196252f163729b442ba732233ba4518502e47e4911d"
+    },
+    {
+      "id": "region_art_mindanaoslots_9b296c7ddf9ce3",
+      "domain": "mindanaoslots.com",
+      "path": "/payments/payment-checks-and-transaction-records",
+      "before": "/regions/source/mindanaoslots/5b5bb847f9f8fd62c2b0.webp",
+      "after": "/editorial/20261209-batch62/mindanaoslots/payment-checks-and-transaction-records.en-PH.cover.jpg",
+      "sourceSha256": "165c2693ff274d309961594c0b4d65b9d3573f7863506d0545afb85ce512ddd9"
+    },
+    {
+      "id": "region_art_hirayaslots_fa0068e38cf957",
+      "domain": "hirayaslots.com",
+      "path": "/guides/betting-terms-and-personal-limits",
+      "before": "/regions/source/hirayaslots/80c95785a02a3031a30e.webp",
+      "after": "/editorial/20261209-batch62/hirayaslots/betting-terms-and-personal-limits.en-PH.cover.jpg",
+      "sourceSha256": "ff13be4316687cd82b72f97615e907d0f96de267ec9ff2717eebac5efbf3e27d"
+    },
+    {
+      "id": "region_art_hiyasslots_9b296c7ddf9ce3",
+      "domain": "hiyasslots.com",
+      "path": "/payments/payment-checks-and-transaction-records",
+      "before": "/regions/source/hiyasslots/373c42ca40c38819f847.webp",
+      "after": "/editorial/20261209-batch62/hiyasslots/payment-checks-and-transaction-records.en-PH.cover.jpg",
+      "sourceSha256": "373c42ca40c38819f84775ef5f636299d62d3fa11e36e5ec042ba6418847c69e"
+    },
+    {
+      "id": "region_art_harayabet_a906b81eea6321",
+      "domain": "harayabet.com",
+      "path": "/offers/understanding-offer-conditions",
+      "before": "/regions/source/harayabet/aba480bc7011cd68c674.webp",
+      "after": "/editorial/20261209-batch62/harayabet/understanding-offer-conditions.en-PH.cover.jpg",
+      "sourceSha256": "276caca13cd6b9106e63af90f2194c35ba8f9ea8446e1c1ccc0ff73e0495fce2"
+    },
+    {
+      "id": "region_art_hiwagabet_fa0068e38cf957",
+      "domain": "hiwagabet.com",
+      "path": "/guides/betting-terms-and-personal-limits",
+      "before": "/regions/source/hiwagabet/a0964321c0a1bf71377f.webp",
+      "after": "/editorial/20261209-batch62/hiwagabet/betting-terms-and-personal-limits.en-PH.cover.jpg",
+      "sourceSha256": "055ff521c9f5d8c204b567a9395e475b3be6d485b9e33241cfe859d398393920"
+    },
+    {
+      "id": "region_art_hiwagabet_9b296c7ddf9ce3",
+      "domain": "hiwagabet.com",
+      "path": "/payments/payment-checks-and-transaction-records",
+      "before": "/regions/source/hiwagabet/a0964321c0a1bf71377f.webp",
+      "after": "/editorial/20261209-batch62/hiwagabet/payment-checks-and-transaction-records.en-PH.cover.jpg",
+      "sourceSha256": "5835af2a53bf1cf288137f2bda7ca56be44996d358c12ce95e9276f6895b652c"
+    },
+    {
+      "id": "region_art_liwaywaybet_5ea496afdccf97",
+      "domain": "liwaywaybet.com",
+      "path": "/accounts/account-registration-checklist",
+      "before": "/regions/source/liwaywaybet/801e5a0973a95c0ccade.webp",
+      "after": "/editorial/20261209-batch62/liwaywaybet/account-registration-checklist.en-PH.cover.jpg",
+      "sourceSha256": "ed7dd7d58a6f612cb542b1bc64b5c938caa2ea8042511926a225d748ae59d404"
+    },
+    {
+      "id": "region_art_liwaywaybet_fa0068e38cf957",
+      "domain": "liwaywaybet.com",
+      "path": "/guides/betting-terms-and-personal-limits",
+      "before": "/regions/source/liwaywaybet/801e5a0973a95c0ccade.webp",
+      "after": "/editorial/20261209-batch62/liwaywaybet/betting-terms-and-personal-limits.en-PH.cover.jpg",
+      "sourceSha256": "801e5a0973a95c0ccade1c51be4a8a4b17f48868230c0d253d7c7fdd0d9d7d6f"
+    },
+    {
+      "id": "region_art_silakbobet_5ea496afdccf97",
+      "domain": "silakbobet.com",
+      "path": "/accounts/account-registration-checklist",
+      "before": "/regions/source/silakbobet/01d094da23790ab5d648.webp",
+      "after": "/editorial/20261209-batch62/silakbobet/account-registration-checklist.en-PH.cover.jpg",
+      "sourceSha256": "8713666c324216cd1afbc553d29b35cbd2b9884b87236203397c33bb7e4b434c"
+    },
+    {
+      "id": "region_art_silakbobet_fa0068e38cf957",
+      "domain": "silakbobet.com",
+      "path": "/guides/betting-terms-and-personal-limits",
+      "before": "/regions/source/silakbobet/01d094da23790ab5d648.webp",
+      "after": "/editorial/20261209-batch62/silakbobet/betting-terms-and-personal-limits.en-PH.cover.jpg",
+      "sourceSha256": "01d094da23790ab5d64821e1f8477465d28239075276055578ba89e75db249f5"
+    },
+    {
+      "id": "region_art_silakbobet_9b296c7ddf9ce3",
+      "domain": "silakbobet.com",
+      "path": "/payments/payment-checks-and-transaction-records",
+      "before": "/regions/source/silakbobet/01d094da23790ab5d648.webp",
+      "after": "/editorial/20261209-batch62/silakbobet/payment-checks-and-transaction-records.en-PH.cover.jpg",
+      "sourceSha256": "ece1397add6c7f0e9714b46ec647411a43eb20d0e9acf4db04d52d65a87f9204"
+    },
+    {
+      "id": "region_art_himigbet_846b3460b625ad",
+      "domain": "himigbet.com",
+      "path": "/accounts/account-access-and-security",
+      "before": "/regions/source/himigbet/4443e6c2888de495a8d3.webp",
+      "after": "/editorial/20261209-batch62/himigbet/account-access-and-security.en-PH.cover.jpg",
+      "sourceSha256": "4443e6c2888de495a8d30f6d412738343370e59f0a85864cb8a8300a3aef8da2"
+    },
+    {
+      "id": "region_art_himigbet_a906b81eea6321",
+      "domain": "himigbet.com",
+      "path": "/offers/understanding-offer-conditions",
+      "before": "/regions/source/himigbet/4443e6c2888de495a8d3.webp",
+      "after": "/editorial/20261209-batch62/himigbet/understanding-offer-conditions.en-PH.cover.jpg",
+      "sourceSha256": "cdde752b674daa45cfbee6628bb4b0cee338012547d21c0652343ebe3d126832"
+    }
+  ],
+  "scope": "Exactly twenty-four reviewed source JPG cover fields. No other profile field changed."
+}
