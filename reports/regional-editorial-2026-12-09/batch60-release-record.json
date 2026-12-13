@@ -1,0 +1,1548 @@
+{
+  "completedAt": "2026-12-13T01:51:51.752Z",
+  "batch": "60",
+  "newUniqueArticles": 8,
+  "cumulativePublished": 580,
+  "revision": "13d9ef31498804cf6af667672303ae71bff02057",
+  "reviewedAssetsRevision": "c6fee6293e035af2835489f8291886d2667c7e6a",
+  "gitBaseline": {
+    "tag": "checkpoint/editorial-batch60-20261213",
+    "commit": "6a690f629f77d5e7c61923b277167bcd13fd37de"
+  },
+  "approval": {
+    "reviewedAt": "2026-12-13T01:32:32.585Z",
+    "reviewer": "Codex",
+    "automatedModelApproval": false,
+    "approvedDirectory": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/60/approved",
+    "records": [
+      {
+        "id": "region_art_dilagslots_816c4983c0380c",
+        "domain": "dilagslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "language": "en-PH",
+        "bodySha256": "0dc87978d77d5c53da4134bce328456b4154d56a8e97c7c4ce34be7f41abc9e2",
+        "words": 755,
+        "minimumSourceWords": 399,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_gintoslots_816c4983c0380c",
+        "domain": "gintoslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "language": "en-PH",
+        "bodySha256": "6e78a47c5b615ef281add81cf2280166fe7d765e63350600a4f9b56250982c1f",
+        "words": 682,
+        "minimumSourceWords": 399,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_habagatbet_816c4983c0380c",
+        "domain": "habagatbet.com",
+        "path": "/guides/preparing-useful-feedback",
+        "language": "en-PH",
+        "bodySha256": "d5d445f89d656ebc55562e01b213b18d49e480b1b5f2583016e461da65945857",
+        "words": 773,
+        "minimumSourceWords": 399,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_mahikaslots_816c4983c0380c",
+        "domain": "mahikaslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "language": "en-PH",
+        "bodySha256": "c5f5a51f328d2e3bc5d1f3604fbf2a23303e43185cec6745a99b07b5eb14946a",
+        "words": 855,
+        "minimumSourceWords": 399,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_pinasslots_816c4983c0380c",
+        "domain": "pinasslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "language": "en-PH",
+        "bodySha256": "da670d3b14fc18a92b4d55fa9395ef2ded80d6db60d81df06261cddc85a642b2",
+        "words": 876,
+        "minimumSourceWords": 399,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_silahisbet_816c4983c0380c",
+        "domain": "silahisbet.com",
+        "path": "/guides/preparing-useful-feedback",
+        "language": "en-PH",
+        "bodySha256": "7b4a948e3cb10e91964a637d4867b41ea39a365b3e8f897fec31937a799dce2f",
+        "words": 714,
+        "minimumSourceWords": 399,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_sinagslots_816c4983c0380c",
+        "domain": "sinagslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "language": "en-PH",
+        "bodySha256": "646f6d780500d24bb476236e320c1379796518aa25b4af7ba3050886c8bb16f2",
+        "words": 883,
+        "minimumSourceWords": 399,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_saganaslots_c901115e96b3c5",
+        "domain": "saganaslots.com",
+        "path": "/offers/checking-daily-offer-conditions",
+        "language": "en-PH",
+        "bodySha256": "aa0197e48155e7af89c401559eb819db4b3ac6d4f2535114ce0a3c6f4f4e8de7",
+        "words": 863,
+        "minimumSourceWords": 435,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      }
+    ]
+  },
+  "sourceCoverMetadataRecovery": {
+    "at": "2026-12-13T01:37:51.240Z",
+    "baseline": {
+      "tag": "checkpoint/editorial-batch60-20261213",
+      "commit": "6a690f629f77d5e7c61923b277167bcd13fd37de",
+      "pushed": true,
+      "images": {
+        "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+        "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+        "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:6a690f629f77d5e7c61923b277167bcd13fd37de"
+      },
+      "runtimeSnapshotMustRefreshAfterBatch59": false,
+      "databaseRollbackAuthorized": false,
+      "runtimeSnapshotAt": "2026-12-13T01:33:04.210Z",
+      "precedingAcceptedBatch": 59
+    },
+    "mediaAssetCommit": "00ed345982760eeb8050c423a52b052c828ec506",
+    "coverMetadataCommit": "c6fee6293e035af2835489f8291886d2667c7e6a",
+    "scopedCoverMetadataRevert": "git revert --no-edit c6fee6293e035af2835489f8291886d2667c7e6a",
+    "scope": "Only eight article cover image fields. Preserve all16 originals,64 editable SVG/JPG pairs, article bodies, database, messages and captures. If later profile edits cause a Git conflict, merge these eight ID-scoped fields using metadata-changes.json; never replace the entire profile file or remove referenced assets.",
+    "sourceImages": 16,
+    "derivedPairs": 64,
+    "databaseRollbackAuthorized": false
+  },
+  "baseline": {
+    "checkedAt": "2026-12-13T01:34:30.860Z",
+    "passed": true,
+    "scenes": 16,
+    "scope": "Actual public pages before batch60; full current body text matched frozen published snapshot, no batch60 images present.",
+    "results": [
+      {
+        "id": "region_art_gintoslots_816c4983c0380c",
+        "domain": "gintoslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 1440,
+        "title": "Preparing useful feedback · Ginto Slots",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "gintoslots.com-preparing-useful-feedback-1440.png"
+      },
+      {
+        "id": "region_art_dilagslots_816c4983c0380c",
+        "domain": "dilagslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 390,
+        "title": "Preparing useful feedback · Dilag Slots",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "dilagslots.com-preparing-useful-feedback-390.png"
+      },
+      {
+        "id": "region_art_dilagslots_816c4983c0380c",
+        "domain": "dilagslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 1440,
+        "title": "Preparing useful feedback · Dilag Slots",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "dilagslots.com-preparing-useful-feedback-1440.png"
+      },
+      {
+        "id": "region_art_gintoslots_816c4983c0380c",
+        "domain": "gintoslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 390,
+        "title": "Preparing useful feedback · Ginto Slots",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "gintoslots.com-preparing-useful-feedback-390.png"
+      },
+      {
+        "id": "region_art_habagatbet_816c4983c0380c",
+        "domain": "habagatbet.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 390,
+        "title": "Preparing useful feedback · Habagat Bet",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "habagatbet.com-preparing-useful-feedback-390.png"
+      },
+      {
+        "id": "region_art_habagatbet_816c4983c0380c",
+        "domain": "habagatbet.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 1440,
+        "title": "Preparing useful feedback · Habagat Bet",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "habagatbet.com-preparing-useful-feedback-1440.png"
+      },
+      {
+        "id": "region_art_mahikaslots_816c4983c0380c",
+        "domain": "mahikaslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 1440,
+        "title": "Preparing useful feedback · Mahika Slots",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "mahikaslots.com-preparing-useful-feedback-1440.png"
+      },
+      {
+        "id": "region_art_mahikaslots_816c4983c0380c",
+        "domain": "mahikaslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 390,
+        "title": "Preparing useful feedback · Mahika Slots",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "mahikaslots.com-preparing-useful-feedback-390.png"
+      },
+      {
+        "id": "region_art_pinasslots_816c4983c0380c",
+        "domain": "pinasslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 390,
+        "title": "Preparing useful feedback · Pinas Slots",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "pinasslots.com-preparing-useful-feedback-390.png"
+      },
+      {
+        "id": "region_art_pinasslots_816c4983c0380c",
+        "domain": "pinasslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 1440,
+        "title": "Preparing useful feedback · Pinas Slots",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "pinasslots.com-preparing-useful-feedback-1440.png"
+      },
+      {
+        "id": "region_art_sinagslots_816c4983c0380c",
+        "domain": "sinagslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 1440,
+        "title": "Preparing useful feedback · Sinag Slots",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "sinagslots.com-preparing-useful-feedback-1440.png"
+      },
+      {
+        "id": "region_art_silahisbet_816c4983c0380c",
+        "domain": "silahisbet.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 390,
+        "title": "Preparing useful feedback · Silahis Bet",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "silahisbet.com-preparing-useful-feedback-390.png"
+      },
+      {
+        "id": "region_art_silahisbet_816c4983c0380c",
+        "domain": "silahisbet.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 1440,
+        "title": "Preparing useful feedback · Silahis Bet",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "silahisbet.com-preparing-useful-feedback-1440.png"
+      },
+      {
+        "id": "region_art_sinagslots_816c4983c0380c",
+        "domain": "sinagslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 390,
+        "title": "Preparing useful feedback · Sinag Slots",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "sinagslots.com-preparing-useful-feedback-390.png"
+      },
+      {
+        "id": "region_art_saganaslots_c901115e96b3c5",
+        "domain": "saganaslots.com",
+        "path": "/offers/checking-daily-offer-conditions",
+        "width": 390,
+        "title": "Checking daily offer conditions · Sagana Slots",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "saganaslots.com-checking-daily-offer-conditions-390.png"
+      },
+      {
+        "id": "region_art_saganaslots_c901115e96b3c5",
+        "domain": "saganaslots.com",
+        "path": "/offers/checking-daily-offer-conditions",
+        "width": 1440,
+        "title": "Checking daily offer conditions · Sagana Slots",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "saganaslots.com-checking-daily-offer-conditions-1440.png"
+      }
+    ]
+  },
+  "sourceCoverLiveChecks": {
+    "checkedAt": "2026-12-13T01:51:50.290Z",
+    "results": [
+      {
+        "key": "sinagslots",
+        "domain": "sinagslots.com",
+        "design": "catalog-market",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "sinagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "sinagslots",
+        "domain": "sinagslots.com",
+        "design": "catalog-market",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "sinagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "sinagslots",
+        "domain": "sinagslots.com",
+        "design": "catalog-market",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "sinagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "sinagslots",
+        "domain": "sinagslots.com",
+        "design": "catalog-market",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "sinagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "gintoslots",
+        "domain": "gintoslots.com",
+        "design": "cover-collage",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "gintoslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 8,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "gintoslots",
+        "domain": "gintoslots.com",
+        "design": "cover-collage",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "gintoslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 8,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "gintoslots",
+        "domain": "gintoslots.com",
+        "design": "cover-collage",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "gintoslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 8,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "gintoslots",
+        "domain": "gintoslots.com",
+        "design": "cover-collage",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "gintoslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 8,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "saganaslots",
+        "domain": "saganaslots.com",
+        "design": "reference-counter",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "saganaslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 17,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "saganaslots",
+        "domain": "saganaslots.com",
+        "design": "reference-counter",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "saganaslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 17,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "saganaslots",
+        "domain": "saganaslots.com",
+        "design": "reference-counter",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "saganaslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 17,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "saganaslots",
+        "domain": "saganaslots.com",
+        "design": "reference-counter",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "saganaslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 17,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "pinasslots",
+        "domain": "pinasslots.com",
+        "design": "arcade-wall",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "pinasslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "pinasslots",
+        "domain": "pinasslots.com",
+        "design": "arcade-wall",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "pinasslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "pinasslots",
+        "domain": "pinasslots.com",
+        "design": "arcade-wall",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "pinasslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "pinasslots",
+        "domain": "pinasslots.com",
+        "design": "arcade-wall",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "pinasslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "mahikaslots",
+        "domain": "mahikaslots.com",
+        "design": "studio-atlas",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "mahikaslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 11,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "mahikaslots",
+        "domain": "mahikaslots.com",
+        "design": "studio-atlas",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "mahikaslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 11,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "mahikaslots",
+        "domain": "mahikaslots.com",
+        "design": "studio-atlas",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "mahikaslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 11,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "mahikaslots",
+        "domain": "mahikaslots.com",
+        "design": "studio-atlas",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "mahikaslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 11,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dilagslots",
+        "domain": "dilagslots.com",
+        "design": "poster-ledger",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dilagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 14,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dilagslots",
+        "domain": "dilagslots.com",
+        "design": "poster-ledger",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dilagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 14,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dilagslots",
+        "domain": "dilagslots.com",
+        "design": "poster-ledger",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dilagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 14,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dilagslots",
+        "domain": "dilagslots.com",
+        "design": "poster-ledger",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dilagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 14,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "silahisbet",
+        "domain": "silahisbet.com",
+        "design": "game-observatory",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "silahisbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 10,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "silahisbet",
+        "domain": "silahisbet.com",
+        "design": "game-observatory",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "silahisbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 10,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "silahisbet",
+        "domain": "silahisbet.com",
+        "design": "game-observatory",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "silahisbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 10,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "silahisbet",
+        "domain": "silahisbet.com",
+        "design": "game-observatory",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "silahisbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 10,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "habagatbet",
+        "domain": "habagatbet.com",
+        "design": "cover-register",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "habagatbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 10,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "habagatbet",
+        "domain": "habagatbet.com",
+        "design": "cover-register",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "habagatbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 10,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "habagatbet",
+        "domain": "habagatbet.com",
+        "design": "cover-register",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "habagatbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 10,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "habagatbet",
+        "domain": "habagatbet.com",
+        "design": "cover-register",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "habagatbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 10,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      }
+    ]
+  },
+  "publicSourcePixels": {
+    "checkedAt": "2026-12-13T01:48:57.030Z",
+    "passed": true,
+    "inspectedRecoveredArticles": 8,
+    "articlesWithMissingSourceImages": 0,
+    "uniqueMissingSourceImages": 0,
+    "scope": "The eight new source-based game pages in batch60. Actual full public article text, decoded images and HTTP-served JPG bytes matched reviewed plans and full-capture source hashes. Does not claim all60 homepages or all unreviewed articles are complete.",
+    "results": [
+      {
+        "id": "region_art_dilagslots_816c4983c0380c",
+        "domain": "dilagslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 0,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://dilagslots.com/editorial/20261209-batch60/dilagslots/preparing-useful-feedback.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "290afc9292c0b1e5a3c35d6597016b34d65359c3ec5393520d511adca8db42e1",
+            "sourceSha256": "d8efd3553893d9b125dfbae069e49e3f8603b0450d62c7c919c333de58e0f6cd"
+          },
+          {
+            "url": "https://dilagslots.com/editorial/20261209-batch60/dilagslots/preparing-useful-feedback.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "c5d2b98f6b4251918f6e4d8eccafd693cff6cbabc13d4660ae382ee184eb18d9",
+            "sourceSha256": "a42a06b3e15fe6b6ac9ec9ea0a32f5902dd6135aae9f69c36a644b1b51398a71"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_habagatbet_816c4983c0380c",
+        "domain": "habagatbet.com",
+        "path": "/guides/preparing-useful-feedback",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 0,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://habagatbet.com/editorial/20261209-batch60/habagatbet/preparing-useful-feedback.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "dee661ced20011cf86eabecc295a838a116dc263c0713a65be2e63ad97d55a9b",
+            "sourceSha256": "7a5d12b7e8ba7bc69e3031da3be83ed922131821935777cb660a62b30d2cd724"
+          },
+          {
+            "url": "https://habagatbet.com/editorial/20261209-batch60/habagatbet/preparing-useful-feedback.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "907e7872bcfb60206d5d94913937ee8d6734bb5c067cb820d8296e915df0c5d2",
+            "sourceSha256": "f4c6bee99df06e1e0f7e2a9ab1e920ea1da165bf9df8490384ab4b3c99200470"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_gintoslots_816c4983c0380c",
+        "domain": "gintoslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 0,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://gintoslots.com/editorial/20261209-batch60/gintoslots/preparing-useful-feedback.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "d342c4323b7ab019c29d817d490e6cde1258289f4bd01c8f375ff97363838cca",
+            "sourceSha256": "ce2d13286a3f761e03061bf76aa329c71344c101d54137e446c99c59ad194150"
+          },
+          {
+            "url": "https://gintoslots.com/editorial/20261209-batch60/gintoslots/preparing-useful-feedback.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "13eede53b0294abaf0e872821b2c822558079961be860066e016e27e97ccaea0",
+            "sourceSha256": "690847d4f6e0415ba0eef657ead62641e1599af19dd70af3031e6abf2bdf4f24"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_mahikaslots_816c4983c0380c",
+        "domain": "mahikaslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 0,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://mahikaslots.com/editorial/20261209-batch60/mahikaslots/preparing-useful-feedback.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "c31d00161731969616cef39b4002dc0f9e71052e8db4b6829ac9b73c531aaa59",
+            "sourceSha256": "645b04820de6018a8d60e857754057e2fc168f9e6dca59947f0b74c26d744b98"
+          },
+          {
+            "url": "https://mahikaslots.com/editorial/20261209-batch60/mahikaslots/preparing-useful-feedback.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "f0baa7a349f8fd596eab0ac1c28c3a658c722caa14697e39b0a36e72be3f3d32",
+            "sourceSha256": "b18617399d20a6c6ece0474ecb564ee70adae3ba346a1bbfef4a90d72a8a9b0f"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_pinasslots_816c4983c0380c",
+        "domain": "pinasslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 0,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://pinasslots.com/editorial/20261209-batch60/pinasslots/preparing-useful-feedback.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "2c962a9510cf165b356dd75171b6df062f915c4d151b1c8a19cd588247084dcd",
+            "sourceSha256": "03177a00c2d236413cf46985a57d29eb868f2e9621dec9e38d677b19e2d43ee8"
+          },
+          {
+            "url": "https://pinasslots.com/editorial/20261209-batch60/pinasslots/preparing-useful-feedback.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "9d62e1dfc060aa935e8c10f1a9d0296b2f71228236453f1f4db0edce1f292e75",
+            "sourceSha256": "98e4c4bf773b77aa30242636cd595a1dac7023d0cd09c37008eb95217d1bf6c4"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_silahisbet_816c4983c0380c",
+        "domain": "silahisbet.com",
+        "path": "/guides/preparing-useful-feedback",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 0,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://silahisbet.com/editorial/20261209-batch60/silahisbet/preparing-useful-feedback.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "32e02ec6261fa1f8003c8f57b989d20c802d4101d9e5a98a4d54d90bee59dc9d",
+            "sourceSha256": "7038d61fc5c747faa0b9eeb64513cb1fddb644580dc61a699ff9a87558bc5560"
+          },
+          {
+            "url": "https://silahisbet.com/editorial/20261209-batch60/silahisbet/preparing-useful-feedback.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "4b9c93db824aac2cbb40cce9ab20104c74dd80a9c82252d8d3f04da2c89a8609",
+            "sourceSha256": "795fab6d6603479215797e48ff161f5da3dd24e48dd8273204323f65dd7f8546"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_sinagslots_816c4983c0380c",
+        "domain": "sinagslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 0,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://sinagslots.com/editorial/20261209-batch60/sinagslots/preparing-useful-feedback.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "42f941dec3d0c9773c350ef82f8b2c9d38312c5a12038a9b6f054dbcda506534",
+            "sourceSha256": "5fff8dc202eee0830acf9df484bd45a587561aeb4c451e0c8469ed89c1f41ae1"
+          },
+          {
+            "url": "https://sinagslots.com/editorial/20261209-batch60/sinagslots/preparing-useful-feedback.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "e528e116540a03ff422fb440ec88f80db4c79f415a6a69041e2683fe3f2febda",
+            "sourceSha256": "aece17c2f3bf9b62927ea9611964150a7bd0b08b460db48c85699c66f53f3612"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_saganaslots_c901115e96b3c5",
+        "domain": "saganaslots.com",
+        "path": "/offers/checking-daily-offer-conditions",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 0,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://saganaslots.com/editorial/20261209-batch60/saganaslots/checking-daily-offer-conditions.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 915,
+            "servedSha256": "c9a0addaa6fa394c6d9b284df14cc34063c21284b08967360c3de492d5a8149a",
+            "sourceSha256": "0ba84cbc83369997efb1f6a5f611a17a91215aef316137d08fb5e51bb957e54b"
+          },
+          {
+            "url": "https://saganaslots.com/editorial/20261209-batch60/saganaslots/checking-daily-offer-conditions.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "b9c17f0f900dbb5e8b7f6b52267d300a972632520a8f6447f3f274512abae919",
+            "sourceSha256": "ed544d719ffcf523624b0bbfed2008fc0f701c00b4bc2034deb09b90fc25a3c6"
+          }
+        ],
+        "missingUniqueHashes": []
+      }
+    ]
+  },
+  "production": {
+    "action": "promote",
+    "completedAt": "2026-12-13T01:46:10.324332+00:00",
+    "before": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:6a690f629f77d5e7c61923b277167bcd13fd37de"
+    },
+    "after": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:13d9ef31498804cf6af667672303ae71bff02057"
+    },
+    "digests": {
+      "pc": [
+        "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:60aa73af6883517d7faa1fdcaf867ca909a4e9af74ba4b9f816eee4ecf047f87"
+      ]
+    },
+    "checkpoint": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-60/release-20261213T014527Z",
+    "databaseRollback": false,
+    "databaseSchemaMutation": false
+  },
+  "nativeVerification": [
+    {
+      "event": "verified",
+      "articles": 8,
+      "totals": {
+        "sites": 115,
+        "articles": 17690,
+        "published": 17690,
+        "analytics_sites": 115
+      },
+      "sourceImagesUnchanged": true,
+      "urlsPreserved": true
+    }
+  ],
+  "liveChecks": {
+    "startedAt": "2026-12-13T01:47:47.502Z",
+    "checkedAt": "2026-12-13T01:48:26.035Z",
+    "durationMs": 38533,
+    "packetSha256": "0261f4dda987082eb41777703293ef76d7f3ce2a44a51b875dcae31b7fcf2913",
+    "concurrency": 3,
+    "passed": true,
+    "scenes": 16,
+    "results": [
+      {
+        "domain": "dilagslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Writing a Reproducible Feedback Report: The iiikf Source Example",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Writing a Reproducible Feedback Report: The iiikf Source Example",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Bug, UX, Idea or Promo? Reading the 89e Feedback Categories",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Bug, UX, Idea or Promo? Reading the 89e Feedback Categories",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "habagatbet.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "The w1fff Feedback Process and Habagat Bet’s Editorial Form",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "habagatbet.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 390,
+        "language": "en-PH",
+        "title": "The w1fff Feedback Process and Habagat Bet’s Editorial Form",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mahikaslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "9fgame Feedback: Categories, Evidence and the Five Source Steps",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mahikaslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 390,
+        "language": "en-PH",
+        "title": "9fgame Feedback: Categories, Evidence and the Five Source Steps",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "pinasslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "From a Blank History Screen to a Clear Report: The s29 Example",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "pinasslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 390,
+        "language": "en-PH",
+        "title": "From a Blank History Screen to a Clear Report: The s29 Example",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "silahisbet.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "What the rei99 Feedback Page Says about Reports and Updates",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "silahisbet.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 390,
+        "language": "en-PH",
+        "title": "What the rei99 Feedback Page Says about Reports and Updates",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "sinagslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "The rumpg Feedback Guide: Source App Reports and Editorial Corrections",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "sinagslots.com",
+        "path": "/guides/preparing-useful-feedback",
+        "width": 390,
+        "language": "en-PH",
+        "title": "The rumpg Feedback Guide: Source App Reports and Editorial Corrections",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "saganaslots.com",
+        "path": "/offers/checking-daily-offer-conditions",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "The 6r Daily Gift Archive: Timing, CPF Conditions and Bonus Redemption",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "saganaslots.com",
+        "path": "/offers/checking-daily-offer-conditions",
+        "width": 390,
+        "language": "en-PH",
+        "title": "The 6r Daily Gift Archive: Timing, CPF Conditions and Bonus Redemption",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "mediaPairs": 64,
+  "reviewMode": "description",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-13T01:33:04.210Z",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:6a690f629f77d5e7c61923b277167bcd13fd37de"
+    },
+    "containers": {
+      "pc": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:6a690f629f77d5e7c61923b277167bcd13fd37de",
+        "id": "sha256:270bb0ab81009cde91ba67310003c8de7867294d75d2f4bd7cb26f36ae15ef46",
+        "status": "running"
+      },
+      "admin": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+        "id": "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
+        "status": "running"
+      },
+      "api": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+        "id": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
+        "status": "running"
+      }
+    }
+  },
+  "runtimeAtRelease": {
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:6a690f629f77d5e7c61923b277167bcd13fd37de"
+    }
+  },
+  "scope": "PC artifact, eight reviewed reference article bodies, sixteen original image positions (sixteen distinct source files) in64 four-language SVG/JPG pairs, and eight source JPG cover fields only. API/admin images retained from the current runtime. No schema change, data rollback, source-image replacement or other site redesign.",
+  "recovery": {
+    "reportingCommitRevert": "git revert --no-edit release/editorial-source-batch60-20261213",
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:13d9ef31498804cf6af667672303ae71bff02057",
+    "databaseRollbackAuthorized": false,
+    "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-60/managed-before.json",
+    "scope": "Preserve articles, messages, database, captures and original/derived media. Reuse a verified runtime containing all referenced JPG assets; do not roll back data without an explicit request."
+  }
+}
