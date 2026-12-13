@@ -11,7 +11,7 @@ const jobs=[];
 for(const file of fs.readdirSync(root+'/inputs')){
  if(!file.endsWith('.json'))continue;const id=file.slice(0,-5);if(accepted.has(id)||reserved.has(id)||id.startsWith('region_home_'))continue;
  const input=read(root+'/inputs/'+file);if(input.language!==language||input.kind==='game'||input.images.length)continue;
- let priorFile;for(const dir of ['section-critic-description-repair','source-section-repair','publisher-context-description-repair','full-header-description-repair','full-header-source-revision','description-repair-v2','continuous-source-revision','continuous-source-coverage']){const p=root+'/'+dir+'/drafts/'+file;if(fs.existsSync(p)){priorFile=p;break}}
+ let priorFile;for(const dir of ['section-critic-description-repair','source-section-repair','publisher-context-description-repair','full-header-description-repair','full-header-source-revision','description-repair-v2','continuous-source-revision','continuous-source-quality','continuous-source-coverage']){const p=root+'/'+dir+'/drafts/'+file;if(fs.existsSync(p)){priorFile=p;break}}
  if(!priorFile)continue;const record=read(priorFile),draft=record.draft||record.data;if(!draft?.bodyHtml)continue;
  const u=new URL(input.sourceUrl),sourceFile='E:/brazil_site_group/competitor-mirrors/2026-12-04/'+u.hostname+u.pathname+(u.pathname.endsWith('/')?'index.html':''),source=capture(sourceFile);
  if(source.images.length||/<(?:img|image|picture|source|svg)\b|background(?:-image)?\s*:[^;>]*url\(/i.test(source.html))continue;

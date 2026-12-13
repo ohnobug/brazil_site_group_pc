@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-13T00:53:59.675Z",
+  "passed": true,
+  "scenes": 2,
+  "scope": "Actual public pages before batch58; full current body text matched frozen published snapshot, no batch58 images present.",
+  "results": [
+    {
+      "id": "region_art_hiwagabet_23f4b789500390",
+      "domain": "hiwagabet.com",
+      "path": "/guides/finding-provider-support",
+      "width": 1440,
+      "title": "Finding provider support · Hiwaga Bet",
+      "language": "en-PH",
+      "oldBodyTextMatched": true,
+      "bodyImages": 0,
+      "screenshot": "hiwagabet.com-finding-provider-support-1440.png"
+    },
+    {
+      "id": "region_art_hiwagabet_23f4b789500390",
+      "domain": "hiwagabet.com",
+      "path": "/guides/finding-provider-support",
+      "width": 390,
+      "title": "Finding provider support · Hiwaga Bet",
+      "language": "en-PH",
+      "oldBodyTextMatched": true,
+      "bodyImages": 0,
+      "screenshot": "hiwagabet.com-finding-provider-support-390.png"
+    }
+  ]
+}
