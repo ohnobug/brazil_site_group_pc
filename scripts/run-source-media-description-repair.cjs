@@ -1,0 +1,36 @@
+// Queue the genuinely omitted source-header media/content work behind batch61 review.
+// Generates suggestions only; does not copy public assets or publish articles.
+const fs=require('fs'),path=require('path'),Module=require('module');
+const source=path.join(__dirname,'run-continuous-source-revision.cjs');let code=fs.readFileSync(source,'utf8');
+function once(a,b){if(!code.includes(a))throw Error('Underlying worker changed; inspect adapter');code=code.replace(a,b)}
+once("const fs=require('fs'),crypto=require('crypto')","const fs=require('fs'),path=require('path'),crypto=require('crypto')");
+once("const parent=root+'/continuous-source-quality',folder=root+'/continuous-source-revision'","const parent=root+'/batch61-description-review',folder=root+'/source-media-description-repair'");
+const start=code.indexOf('function jobs(){'),end=code.indexOf("\nif(process.argv.includes('--inspect'))",start);if(start<0||end<0)throw Error('Queue boundaries changed');
+code=code.slice(0,start)+`function jobs(){
+ const file=folder+'/eligible-source-inputs.json';if(!fs.existsSync(file)){
+  const skip=excluded(),rows=[];
+  for(const item of read(root+'/pending-source-media-gaps.json').rows){if(skip.has(item.id))continue;let draftFile;
+   for(const dir of ['section-critic-description-repair','source-section-repair','publisher-context-description-repair','full-header-description-repair','full-header-source-revision','description-repair-v2','continuous-source-revision','continuous-source-quality','continuous-source-coverage']){const f=root+'/'+dir+'/drafts/'+item.id+'.json';if(fs.existsSync(f)){draftFile=f;break}}
+   if(!draftFile)continue;const r=read(draftFile),draft=r.draft||r.data;if(!draft?.bodyHtml)continue;rows.push({...item,draftFile,draftBodySha256:hash(draft.bodyHtml)});
+  }save(file,{createdAt:new Date().toISOString(),rows,publicationAuthorized:false,scope:'Unaccepted/unreserved full captures with known omitted source-image positions; no general repeat rewrite of all articles'});
+ }return read(file).rows.map(r=>r.id).filter(id=>!excluded().has(id)&&!fs.existsSync(folder+'/drafts/'+id+'.json'));
+}`+code.slice(end);
+const ps=code.indexOf('function previous(id){'),pe=code.indexOf('\nasync function revise',ps);if(ps<0||pe<0)throw Error('Prior draft boundary changed');
+code=code.slice(0,ps)+`function previous(id){const row=read(folder+'/eligible-source-inputs.json').rows.find(r=>r.id===id),r=read(row.draftFile),draft=r.draft||r.data;if(hash(draft.bodyHtml)!==row.draftBodySha256)throw Error('Frozen prior body changed');return{file:row.draftFile,draft}}
+function augment(base,source){
+ const input=structuredClone(base),row=read(folder+'/eligible-source-inputs.json').rows.find(r=>r.id===base.id);if(!row||row.archiveSha256!==source.sha256)throw Error('Full capture changed');const $=load(source.html),images=$('img,image').toArray();if(images.length!==row.images.length)throw Error('Full source image count differs');
+ input.originalInputImages=structuredClone(base.images);input.images=row.images.map((im,index)=>{if(hash(fs.readFileSync(im.localFile))!==im.sha256)throw Error('Source bytes changed');return{index,src:'/regions/source/'+base.domain.split('.')[0]+'/'+im.sha256.slice(0,20)+path.extname(im.localFile),alt:$(images[index]).attr('alt')||'',sourceSha256:im.sha256,archiveFile:im.localFile}});
+ source.sourceImagePositions=input.images.map(im=>({index:im.index,reference:row.images[im.index].reference,sourceSha256:im.sourceSha256,alt:im.alt}));source.rootOrPriorObservations=[];
+ for(const im of input.images){let rootNotes=[];for(const b of fs.readdirSync(root+'/batches')){const f=root+'/batches/'+b+'/source-image-observations.json';if(fs.existsSync(f))rootNotes.push(...(read(f).observations||[]).filter(o=>o.rootVisuallyInspected&&o.sourceSha256===im.sourceSha256))}const auditFile=root+'/image-audit/'+im.sourceSha256+'.json';source.rootOrPriorObservations.push({index:im.index,rootNotes,priorAutomatedObservation:fs.existsSync(auditFile)?read(auditFile).output:null})}
+ $(images).each((index,e)=>$(e).replaceWith('[[IMAGE:'+index+']]'));source.html=$('body').html();source.sourceAnchors=$('[id]').map((_,e)=>({sourceId:$(e).attr('id'),nativeId:'src-'+$(e).attr('id')})).get();input.sourceImageAugmentation={originalInputCount:base.images.length,fullCaptureCount:input.images.length,sourceCaptureSha256:source.sha256,publicSourceCopyPending:true};save(folder+'/source-inputs/'+input.id+'.json',input);return input;
+}`+code.slice(pe);
+once("const input=read(root+'/inputs/'+id+'.json'),source=archive(input),prior=previous(id)","const baseInput=read(root+'/inputs/'+id+'.json'),source=archive(baseInput),input=augment(baseInput,source),prior=previous(id)");
+once("const result=await complete([",`task.payload.permittedLinks.push(...source.sourceAnchors.map(a=>input.path+'#'+a.nativeId));
+ task.payload.requiredImageMarkers=input.images.map(im=>'[[IMAGE:'+im.index+']]');
+ const result=await complete([`);
+once('Use the actual full captured subject and retain useful coverage.',`Use the actual full captured subject and retain useful coverage. This pass repairs known source-header omissions. FullArchive is the numbering authority for every image marker; older input/draft image indices may omit the hero and must not be reused blindly. Reconstruct all complete source sections, tables, procedural lists, conditions and FAQs, not a generic website essay padded to the word minimum. Preserve every full-source image marker exactly once at a meaningful corresponding section boundary. Root visual notes override filenames and automated observations; without a visual observation, do not invent pictured details or printed titles. A game poster is not a tested registration, cashier, legal document or privacy-control screen. Source-quoted companies, contacts, numbers and laws can be reported as archival claims without an external fact-card system. Do not assert that foreign law can never apply to a reader or that all publisher data is anonymous: names/messages are stored and technical logs can contain personal information. Use native src-prefixed IDs for source section anchors and permitted native path-plus-fragment links; avoid inventing an operator endpoint. Preserve source currency and conditions, correct actual mistranslations and unsupported timing/probability/volatility or independent-state claims. Source card figures are not automatically studio verification. Do not change game editions or infer mechanics from artwork. No named fictional reviewers, empirical success claims, real player stories, keyword padding or new local services. No public asset changes or publishing.`);
+once('sourceFocusVersion:5','sourceFocusVersion:14');
+once("phase='waiting-for-description-review'","phase='waiting-for-batch61-description-review'");
+once("if(!['completed','failed'].includes(prior.phase))","if(prior.phase!=='completed')");
+once("scope:'Held source drafts and concrete advisory revisions; reserved/frozen/published articles excluded'","scope:'Known omitted source-header media/content; source-input overrides saved separately; root review and exact-source copying required before any publication'");
+const worker=new Module(source,module);worker.filename=source;worker.paths=module.paths;worker._compile(code,source);
