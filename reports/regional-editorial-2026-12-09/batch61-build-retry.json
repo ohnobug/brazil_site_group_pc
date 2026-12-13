@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-13T02:52:45.721Z",
+  "failedBuild": 25,
+  "retryBuild": 26,
+  "publicationPerformedByFailedAttempt": false,
+  "reviewedAssetsRevision": "c567711698e618289ba86af52bf8192ce99803cb",
+  "failure": "Harbor project20GiB limit blocked393.2MiB upload at19.8GiB usage",
+  "quotaChange": {
+    "at": "2026-12-13T02:52:20.660916+00:00",
+    "projectId": 2,
+    "projectName": "brazil-site-group",
+    "before": {
+      "creation_time": "2026-11-30T04:03:23.955Z",
+      "hard": {
+        "storage": 21474836480
+      },
+      "id": 2,
+      "ref": {
+        "id": 2,
+        "name": "brazil-site-group",
+        "owner_name": ""
+      },
+      "update_time": "0001-01-01T00:00:00.000Z",
+      "used": {
+        "storage": 21261517463
+      }
+    },
+    "after": {
+      "creation_time": "2026-11-30T04:03:23.955Z",
+      "hard": {
+        "storage": 32212254720
+      },
+      "id": 2,
+      "ref": {
+        "id": 2,
+        "name": "brazil-site-group",
+        "owner_name": ""
+      },
+      "update_time": "0001-01-01T00:00:00.000Z",
+      "used": {
+        "storage": 21261517463
+      }
+    },
+    "diskFreeBytes": 41141481472,
+    "checkpoint": "/opt/brazil-cicd/checkpoints/editorial-batch61-quota-20261213.json",
+    "otherProjectsChanged": false,
+    "imagesDeleted": false,
+    "paidStorageAllocated": false,
+    "restoreCommand": "node scripts/repair-editorial-registry-quota.cjs --restore-20g",
+    "restoreGuard": "Only succeeds after current quota usage is at or below20GiB; never deletes images to force restoration."
+  },
+  "frozenArticleAndMediaPacketUnchanged": true
+}

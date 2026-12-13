@@ -3,7 +3,7 @@
 const fs=require('fs'),path=require('path'),crypto=require('crypto'),{spawn,execFileSync}=require('child_process');
 const {root,read,save}=require('./local-editorial-client.cjs');
 const repo=path.resolve(__dirname,'..'),folder=root+'/batches/61',lock=folder+'/release-worker.lock',stateFile=folder+'/release-worker.json';
-const revision=process.argv[2],expectedBuild=25;if(!/^[a-f0-9]{40}$/.test(revision||''))throw Error('Expected exact reviewed asset commit');
+const revision=process.argv[2],expectedBuild=26;if(!/^[a-f0-9]{40}$/.test(revision||''))throw Error('Expected exact reviewed asset commit');
 let releaseRevision=revision;
 const alive=pid=>{try{process.kill(pid,0);return true}catch{return false}};
 if(fs.existsSync(lock)){const old=read(lock);if(alive(old.pid))throw Error('Batch 61 release worker already active');save(folder+'/stale-release-lock-'+Date.now()+'.json',old);fs.unlinkSync(lock)}
