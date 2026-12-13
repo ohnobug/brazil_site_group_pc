@@ -1,0 +1,16 @@
+{
+  "target": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:c6873784210d5635bed419b1461eee6edb8b9b06",
+  "removedLocalCache": true,
+  "remoteManifestVerified": true,
+  "allContainerImageIdsChecked": 18,
+  "imageId": "sha256:79f373082e66839322b12d72ae5fdcb1417e7036ca2743abd9426ecb9e16add1",
+  "beforeFreeBytes": 1580941312,
+  "afterFreeBytes": 3245109248,
+  "runtimeImagesRetained": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:e3b9632df719090673be6f7aa14ae293f8937995"
+  },
+  "volumesTouched": false,
+  "dataRollback": false
+}
