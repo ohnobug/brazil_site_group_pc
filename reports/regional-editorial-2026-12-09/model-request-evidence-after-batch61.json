@@ -1,0 +1,49 @@
+{
+  "at": "2026-12-13T03:22:05.405Z",
+  "serviceStatus": 200,
+  "modelMetrics": [
+    "vllm:num_requests_running{engine=\"0\",model_name=\"Qwen4-35B-A3B\"} 6.0",
+    "vllm:num_requests_waiting{engine=\"0\",model_name=\"Qwen4-35B-A3B\"} 0.0",
+    "vllm:prompt_tokens_total{engine=\"0\",model_name=\"Qwen4-35B-A3B\"} 9.5460893e+07",
+    "vllm:generation_tokens_total{engine=\"0\",model_name=\"Qwen4-35B-A3B\"} 2.9307668e+07"
+  ],
+  "worker": {
+    "pid": 54364,
+    "startedAt": "2026-12-13T03:05:56.805Z",
+    "updatedAt": "2026-12-13T03:20:04.122Z",
+    "phase": "completed",
+    "total": 229,
+    "done": 219,
+    "held": 10,
+    "active": 0,
+    "remaining": 0,
+    "concurrency": 6,
+    "articlesReviewed": 874,
+    "runningIds": [],
+    "publicationAuthorized": false
+  },
+  "queuedRepair": {
+    "pid": 23624,
+    "startedAt": "2026-12-13T03:14:26.498Z",
+    "updatedAt": "2026-12-13T03:22:05.120Z",
+    "phase": "repairing-concrete-source-metadata-issues",
+    "total": 86,
+    "done": 27,
+    "held": 32,
+    "active": 6,
+    "remaining": 27,
+    "concurrency": 6,
+    "articleSuggestions": 32,
+    "runningIds": [
+      "metadata-0151",
+      "metadata-0154",
+      "metadata-0161",
+      "metadata-0162",
+      "metadata-0164",
+      "metadata-0165"
+    ],
+    "publicationAuthorized": false
+  },
+  "acceptedArticles": 604,
+  "physicalGpuPowerMeasured": false
+}
