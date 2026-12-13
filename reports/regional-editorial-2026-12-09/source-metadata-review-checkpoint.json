@@ -1,0 +1,30 @@
+{
+  "at": "2026-12-13T03:11:40.341Z",
+  "baselineTag": "checkpoint/editorial-batch61-20261213",
+  "baselineCommit": "13d9ef31498804cf6af667672303ae71bff02057",
+  "currentPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:c6873784210d5635bed419b1461eee6edb8b9b06",
+  "scope": "Finite source-title/summary advisory reviewer and progress catalog. No public article, image, profile, API/admin, database or source-capture modification. Suggestions remain bound to their frozen body/source hashes and need root review.",
+  "workerStatus": {
+    "pid": 54364,
+    "startedAt": "2026-12-13T03:05:56.805Z",
+    "updatedAt": "2026-12-13T03:11:37.451Z",
+    "phase": "reviewing-source-specific-metadata-descriptions",
+    "total": 229,
+    "done": 65,
+    "held": 4,
+    "active": 6,
+    "remaining": 160,
+    "concurrency": 6,
+    "articlesReviewed": 258,
+    "runningIds": [
+      "metadata-0070",
+      "metadata-0071",
+      "metadata-0072",
+      "metadata-0073",
+      "metadata-0074",
+      "metadata-0075"
+    ],
+    "publicationAuthorized": false
+  },
+  "publicationAuthorized": false
+}
