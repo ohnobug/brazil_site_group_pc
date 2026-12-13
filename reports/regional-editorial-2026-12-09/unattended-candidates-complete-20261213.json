@@ -1,0 +1,37 @@
+{
+  "verifiedAt": "2026-12-13T15:44:36.882Z",
+  "uniqueCandidates": 859,
+  "machinePassed": 859,
+  "remaining": 0,
+  "publiclyAcceptedStill": 652,
+  "userAcceptedFinalTwo": true,
+  "waiverNeeded": false,
+  "reason": "Both final articles completed model self-review before the latest user instruction was processed. Preserve actual passing records; no fabricated machine pass or further revision.",
+  "finalTwo": [
+    {
+      "id": "region_art_jamunaslots_fa0068e38cf957",
+      "domain": "jamunaslots.com",
+      "path": "/guides/betting-information",
+      "language": "bn-BD",
+      "words": 604,
+      "bodySha256": "6637688c228e96400cd087d9a1639d30ca6783e22e8c3abd114211099bcfcc12",
+      "sourceSha256": "f4f4b3206a72b48e97e5b0c8d0def0ce0c709c6c24205685e2e7ce1d348d6546",
+      "file": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/unattended-source-editorial-repair-20261213-round6/candidates/region_art_jamunaslots_fa0068e38cf957.json",
+      "modelReview": "pass",
+      "publiclyPublishedByThisWorker": false
+    },
+    {
+      "id": "region_art_shonaslots_4bd05a9ef933da",
+      "domain": "shonaslots.com",
+      "path": "/accounts/account-access",
+      "language": "bn-BD",
+      "words": 869,
+      "bodySha256": "b5bb6843e1d07af61217e4321eef2db18d354022051a3df7d3d4ed8ebe5f3f54",
+      "sourceSha256": "fb088675b9f641dddeba87bfa2e8f6c9f63e17aa44d386092c948c72a81181f5",
+      "file": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/unattended-source-editorial-repair-20261213-round7/candidates/region_art_shonaslots_4bd05a9ef933da.json",
+      "modelReview": "pass",
+      "publiclyPublishedByThisWorker": false
+    }
+  ],
+  "automaticPublication": false
+}
