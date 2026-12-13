@@ -6,9 +6,13 @@ const { load } = require('E:/brazil_site_group/competitor-mirrors/tools/node_mod
 const { root, read, save, complete, config } = require('./local-editorial-client.cjs');
 const capture = require('./editorial-captured-content.cjs');
 const tail = process.argv.includes('--tail');
-const repair = process.argv.includes('--repair');
-const folder = root + (repair ? '/unattended-source-editorial-repair-20261213' : tail ? '/unattended-source-editorial-tail-20261213' : '/unattended-source-editorial-20261213');
-const parent = root + (repair ? '/unattended-source-editorial-tail-20261213' : tail ? '/unattended-source-editorial-20261213' : '/reviewed-source-counterpart-review');
+const roundArg = process.argv.find(a => a.startsWith('--repair-round='));
+const repair = process.argv.includes('--repair') || !!roundArg;
+const repairRound = roundArg ? Number(roundArg.split('=')[1]) : 1;
+if (!Number.isInteger(repairRound) || repairRound < 1 || repairRound > 8) throw Error('Invalid bounded repair round');
+const repairFolder = n => root + '/unattended-source-editorial-repair-20261213' + (n > 1 ? '-round' + n : '');
+const folder = repair ? repairFolder(repairRound) : root + (tail ? '/unattended-source-editorial-tail-20261213' : '/unattended-source-editorial-20261213');
+const parent = repair && repairRound > 1 ? repairFolder(repairRound - 1) : root + (repair ? '/unattended-source-editorial-tail-20261213' : tail ? '/unattended-source-editorial-20261213' : '/reviewed-source-counterpart-review');
 const lock = folder + '/worker.lock';
 const hash = s => crypto.createHash('sha256').update(s).digest('hex');
 const pause = ms => new Promise(r => setTimeout(r, ms));
@@ -37,7 +41,8 @@ function freeze() {
   if (fs.existsSync(folder + '/queue.json')) return read(folder + '/queue.json').jobs;
   if (repair) {
     const jobs = [], excluded = [];
-    for (const name of ['unattended-source-editorial-20261213','unattended-source-editorial-tail-20261213']) {
+    const names = repairRound > 1 ? [path.basename(parent)] : ['unattended-source-editorial-20261213','unattended-source-editorial-tail-20261213'];
+    for (const name of names) {
       const base = root + '/' + name, status = read(base + '/status.json');
       if (status.phase !== 'completed' || status.active || fs.existsSync(base + '/worker.lock')) throw Error('Finish previous queue before repairing it');
       const bank = new Map(read(base + '/queue.json').jobs.map(j => [j.id,j]));
@@ -60,8 +65,9 @@ function freeze() {
         jobs.push(j);
       }
     }
-    if (jobs.length !== 341 || new Set(jobs.map(j => j.id)).size !== jobs.length || excluded.length !== 518) throw Error('Held-only repair scope changed; inspect');
-    save(folder + '/queue.json',{createdAt:new Date().toISOString(),jobs,excluded,unavailable:[],scope:'341 held articles only. Reuse their latest saved prose and concrete errors, preserve all 518 passed candidates, no public writes.',publicationAuthorized:false});
+    const expectedHeld = repairRound === 1 ? 341 : read(parent + '/results.json').records.filter(r => r.status === 'held').length;
+    if (jobs.length !== expectedHeld || new Set(jobs.map(j => j.id)).size !== jobs.length || (repairRound === 1 && excluded.length !== 518)) throw Error('Held-only repair scope changed; inspect');
+    save(folder + '/queue.json',{createdAt:new Date().toISOString(),jobs,excluded,unavailable:[],repairRound,scope:'Only unresolved held articles from the previous finished queue. Reuse latest saved prose and concrete errors; preserve all passed candidates and public data.',publicationAuthorized:false});
     return jobs;
   }
   const accepted = new Set(read('E:/brazil_site_group/reports/regional-editorial-2026-12-09/tracking.json').records.filter(r => r.status === 'published').map(r => r.id));
