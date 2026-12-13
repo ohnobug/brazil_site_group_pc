@@ -1,0 +1,20 @@
+{
+  "beforeFree": 899117056,
+  "removedLocalCacheTags": [
+    {
+      "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:789cb44372b749ef54ba4e1d28805104bd8f97ab",
+      "imageId": "sha256:fb1dd02517d0b35b2ab2909d1f4ae80dae501bcbaeba02c01325cf2ca9e1e632",
+      "registryCopyConfirmed": true,
+      "output": "Untagged: 46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:789cb44372b749ef54ba4e1d28805104bd8f97ab\nDeleted: sha256:fb1dd02517d0b35b2ab2909d1f4ae80dae501bcbaeba02c01325cf2ca9e1e632"
+    },
+    {
+      "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:eb4940fb370fe78b6770401e21507d4e536ed4b6",
+      "imageId": "sha256:03cda9ff31166160c3aedb9ee9e6ac3eb50c5f88b8b01b0ea5b16f2402ef051d",
+      "registryCopyConfirmed": true,
+      "output": "Untagged: 46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:eb4940fb370fe78b6770401e21507d4e536ed4b6\nDeleted: sha256:03cda9ff31166160c3aedb9ee9e6ac3eb50c5f88b8b01b0ea5b16f2402ef051d"
+    }
+  ],
+  "preservePreviousVerified": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:f6dad83fbaa95f5aa8c6a5127dcef30349e7500c",
+  "databaseOrBackupsTouched": false,
+  "afterFree": 3673247744
+}
