@@ -1,0 +1,65 @@
+{
+  "checkedAt": "2026-12-13T13:49:03.901Z",
+  "firstRound": {
+    "total": 859,
+    "modelPassed": 518,
+    "held": 341,
+    "endedAt": "2026-12-13T09:45:16.402Z"
+  },
+  "alreadyPubliclyAccepted": 652,
+  "firstRoundPublicationCount": 0,
+  "nextQueue": {
+    "folder": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/unattended-source-editorial-repair-20261213",
+    "scope": "341 held articles only; preserve 518 model-passed candidates and public sites",
+    "concurrency": 6,
+    "automaticPublication": false
+  },
+  "baselineTag": "checkpoint/unattended-repair-20261213",
+  "baselineCommit": "a30a0b0875e43f0aef033b3b1daa6580778cfd88",
+  "rollbackCommand": "git revert --no-edit e3bd561e99764f34002b10b8a47db91730db63ad",
+  "rollbackScope": "Worker code only; preserve all generated drafts, sources, media, database and existing public articles",
+  "workerChangeCommit": "e3bd561e99764f34002b10b8a47db91730db63ad",
+  "repairAtVerification": {
+    "pid": 73304,
+    "startedAt": "2026-12-13T13:49:03.570Z",
+    "updatedAt": "2026-12-13T13:49:21.356Z",
+    "phase": "running-source-expansion-and-self-review",
+    "total": 341,
+    "done": 2,
+    "held": 0,
+    "active": 6,
+    "remaining": 339,
+    "concurrency": 6,
+    "model": "Qwen4-35B-A3B",
+    "endpoint": "http://192.168.204.206:30000",
+    "running": [
+      {
+        "id": "region_art_amihanbet_0dce21e465af8a",
+        "stage": "format-or-coverage-repair"
+      },
+      {
+        "id": "region_art_bongoslots_ad9219f4a3917a",
+        "stage": "description-repair"
+      },
+      {
+        "id": "region_art_hiwagabet_01298799611b0f",
+        "stage": "format-or-coverage-repair"
+      },
+      {
+        "id": "region_art_gintoslots_ad55dffed13ea0",
+        "stage": "held-description-repair"
+      },
+      {
+        "id": "region_art_hiyasslots_1d2e918b786190",
+        "stage": "held-description-repair"
+      },
+      {
+        "id": "region_art_jochhonabet_d541821fe02c10",
+        "stage": "held-description-repair"
+      }
+    ],
+    "publishedByThisWorker": 0,
+    "machineOnly": true,
+    "publicationAuthorized": false
+  }
+}
