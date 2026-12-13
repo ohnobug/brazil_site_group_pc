@@ -1,0 +1,130 @@
+{
+  "createdAt": "2026-12-13T15:53:30.563Z",
+  "articles": 859,
+  "chunks": [
+    {
+      "id": "01",
+      "articles": 40,
+      "packetSha256": "a501559b1d067353854305c36fdf089609043307db3932d28b60d2ed18ae4252"
+    },
+    {
+      "id": "02",
+      "articles": 40,
+      "packetSha256": "255b23cf5bb30021f739d5d7180faba738db18d66b3003dff3c38facbcfe5bc3"
+    },
+    {
+      "id": "03",
+      "articles": 40,
+      "packetSha256": "7f1d6412f57ce43d62247d5518b1997e29693af9b6027d42c414ce383d256383"
+    },
+    {
+      "id": "04",
+      "articles": 40,
+      "packetSha256": "ca577527f83cbeae6e65523b3a68a206de8e1673978ae67e7d220f3ec03d7c26"
+    },
+    {
+      "id": "05",
+      "articles": 40,
+      "packetSha256": "9c88dae1040aa811aa82924bce2a9d4b8b21105ea2129d4a47eb795a03e2550a"
+    },
+    {
+      "id": "06",
+      "articles": 40,
+      "packetSha256": "01cab95fb3784d013271b5b866694562e43bee6d9277ad55d09282f1d8c8492f"
+    },
+    {
+      "id": "07",
+      "articles": 40,
+      "packetSha256": "37e18e3e4cbe23fb4337d8db55ace9931bca5ae7133875450e41bfe9c64c06c1"
+    },
+    {
+      "id": "08",
+      "articles": 40,
+      "packetSha256": "e8e93b72b0b4c8c355bd30cd5744507761305e2cb6575dfd9057bbb0ce783719"
+    },
+    {
+      "id": "09",
+      "articles": 40,
+      "packetSha256": "16d9943328ef4c9d73d17af36e444e8a38329bd380ba71198e9e379900ff650c"
+    },
+    {
+      "id": "10",
+      "articles": 40,
+      "packetSha256": "dcf17f50a3b0b94ab1eac297c4dc08990596b45edd8a505f1fe3f679ec5d575e"
+    },
+    {
+      "id": "11",
+      "articles": 40,
+      "packetSha256": "5230e49a15fdbbd44ca40b0e93f881cebe35dc7109ade180ce7d9cdf257d27c7"
+    },
+    {
+      "id": "12",
+      "articles": 40,
+      "packetSha256": "099e24b963f0804bf5759fd0d6a964a54b62f1a99132f7dc50379ad11a257675"
+    },
+    {
+      "id": "13",
+      "articles": 40,
+      "packetSha256": "4a08393e3ccbf5ce4b005d4a8065a65ae5ddabfbac6e3365cbbf5c74d7c0e8a0"
+    },
+    {
+      "id": "14",
+      "articles": 40,
+      "packetSha256": "cb49f84ae148a6049955f18c0fd84ee817883724e32ef8545589c830b889e459"
+    },
+    {
+      "id": "15",
+      "articles": 40,
+      "packetSha256": "43308a2f1b38b279c516facdd2933cbe72b88462981d4b0391038f494a0e7e06"
+    },
+    {
+      "id": "16",
+      "articles": 40,
+      "packetSha256": "f9be4f20c0595bbcf68b98df87ba29882232836554a671d780f2763303f80c2b"
+    },
+    {
+      "id": "17",
+      "articles": 40,
+      "packetSha256": "09082af99b21850c04cc0e66b2af0a9fe9e87bcd7a456483c7104b5ec1b4cf24"
+    },
+    {
+      "id": "18",
+      "articles": 40,
+      "packetSha256": "3664c4e260640c0c78fceed34c7d3349e078326bfa21941dd6b8416f0bf45604"
+    },
+    {
+      "id": "19",
+      "articles": 40,
+      "packetSha256": "cc4bf5fa7549560718ec1ac1d2b75143c5bab778fd153aeb9f853a07dac0f2aa"
+    },
+    {
+      "id": "20",
+      "articles": 40,
+      "packetSha256": "270be568f202df5689917ab2a7501c7e78539483fde7af73a571ed9e63fe657c"
+    },
+    {
+      "id": "21",
+      "articles": 40,
+      "packetSha256": "c52f6039c2f671bfe2142b52c754a725d66202456e119085e8e1116458848204"
+    },
+    {
+      "id": "22",
+      "articles": 19,
+      "packetSha256": "404d71818dc709cec12d6a9fc884cd2aabf11b8a678c8b12362c895cb9530e84"
+    }
+  ],
+  "sourceImagePositions": 2739,
+  "artworkLanguagePairs": 1223,
+  "existingAnchors": 1845,
+  "nativeLinkNormalization": 92,
+  "profileCoverFields": 859,
+  "planSha256": "b9d54aa6e77c5cdd43079b27e4b14d4a3e0cb5b2ae4183c30340ce91731e2f92",
+  "baselineTag": "checkpoint/unattended-publication-20261213",
+  "nativeBackup": "/opt/brazil-site-group/backups/unattended-editorial-20261213/managed-before.json",
+  "productionBefore": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:1ee4a8b23a90735ae595d74990a21cb216eeafdc"
+  },
+  "automaticDatabaseRollback": false
+}
