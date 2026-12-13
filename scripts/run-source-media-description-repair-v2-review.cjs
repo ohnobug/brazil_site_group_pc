@@ -1,0 +1,20 @@
+// Finite advisory handoff: examine the new full-source/media repair drafts once.
+const fs=require('fs'),path=require('path'),Module=require('module');
+const source=path.join(__dirname,'run-batch61-description-review.cjs');let code=fs.readFileSync(source,'utf8');
+function once(a,b){if(!code.includes(a))throw Error('Underlying reviewer changed; inspect');code=code.replace(a,b)}
+once("const batch=root+'/batches/61',folder=root+'/batch61-description-review',parent=root+'/source-art-caption-review'","const batch=null,folder=root+'/source-media-description-repair-review',parent=root+'/source-media-description-repair'");
+once('Review a source-grounded English article','Review a source-grounded article in its assigned language (natural Bengali for bn-BD or English for en-PH)');
+once("while(read(parent+'/status.json').phase!=='completed'||read(parent+'/status.json').active||fs.existsSync(parent+'/worker.lock')){await new Promise(r=>setTimeout(r,15000));state()}","for(;;){const p=read(parent+'/status.json');if(p.phase==='completed'&&!p.active&&!fs.existsSync(parent+'/worker.lock'))break;if(p.phase==='failed')throw Error('Parent source-media repair failed; inspect');try{process.kill(p.pid,0)}catch{throw Error('Parent repair process stopped unexpectedly')}await new Promise(r=>setTimeout(r,15000));state()}");
+const a=code.indexOf(' const qfile=folder+'),b=code.indexOf('\n total=jobs.length',a);if(a<0||b<0)throw Error('Review queue boundaries changed');
+code=code.slice(0,a)+` const qfile=folder+'/queue.json';let jobs;if(fs.existsSync(qfile))jobs=read(qfile).jobs;else{
+ const skip=new Set(read('E:/brazil_site_group/reports/regional-editorial-2026-12-09/tracking.json').records.filter(r=>r.status==='published').map(r=>r.id));for(const n of fs.readdirSync(root+'/batches')){const f=root+'/batches/'+n+'/candidates.json';if(fs.existsSync(f))for(const id of read(f).ids)skip.add(id)}
+ const profiles=Object.values(require('../src/generated/region-portals.json'));jobs=[];
+ for(const file of fs.readdirSync(parent+'/drafts')){if(!file.endsWith('.json'))continue;const r=read(parent+'/drafts/'+file),draft=r.draft,id=draft.articleId;if(skip.has(id))continue;const input=read(parent+'/source-inputs/'+file),source=require('./editorial-captured-content.cjs')(r.archiveFile);if(source.sha256!==r.archiveSha256||hash(draft.bodyHtml)!==r.checks.bodySha256)throw Error('Frozen source/media draft changed');const profile=profiles.find(p=>p.id===input.siteId),task=require('./draft-local-editorial.cjs').makeTask(structuredClone(input),{reviewMode:'description'}),rootImageObservations=[];
+ for(const im of input.images){const notes=[];for(const batch of fs.readdirSync(root+'/batches')){const f=root+'/batches/'+batch+'/source-image-observations.json';if(fs.existsSync(f))notes.push(...(read(f).observations||[]).filter(o=>o.rootVisuallyInspected&&o.sourceSha256===im.sourceSha256))}const audit=root+'/image-audit/'+im.sourceSha256+'.json';rootImageObservations.push({index:im.index,sourceSha256:im.sourceSha256,rootNotes:notes,priorAutomatedObservation:fs.existsSync(audit)?read(audit).output:null})}
+ jobs.push({id,input,source,draft,rootImageObservations,existingStudioExcerpts:task.payload.approvedFacts,permittedNativeRoutes:['/','/contact','/search','/directory','/guides','/games',...profile.entries.map(e=>e.path)],permittedCurrentArticleFragments:load(draft.bodyHtml)('[id]').map((_,e)=>input.path+'#'+e.attribs.id).get(),draftBodySha256:r.checks.bodySha256})}
+ save(qfile,{createdAt:new Date().toISOString(),jobs,publicationAuthorized:false});}
+`+code.slice(b);
+once("phase='waiting-for-prior-six-lane-review'","phase='waiting-for-source-media-repair'");
+once("phase='reviewing-next-publication-source-descriptions'","phase='reviewing-source-media-repair-descriptions'");
+code=code.replace("folder=root+'/source-media-description-repair-review',parent=root+'/source-media-description-repair'","folder=root+'/source-media-description-repair-v2-review',parent=root+'/source-media-description-repair-v2'");
+const worker=new Module(source,module);worker.filename=source;worker.paths=module.paths;worker._compile(code,source);
