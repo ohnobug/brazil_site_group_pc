@@ -1,0 +1,27 @@
+{
+  "reviewedAt": "2026-12-13T05:13:40.004Z",
+  "finalModelResults": {
+    "pass": 22,
+    "revise": 2,
+    "held": 0
+  },
+  "rootDisposition": [
+    {
+      "id": "region_art_gintoslots_6f0689b12c47f0",
+      "sourceSha256": "82f4df009290d70f1ff8b93b62d55ab058791efffcaccadbe0b3d2ae178d4795",
+      "decision": "retain-root-reviewed-text",
+      "reason": "Rejected the crowbar objection after direct full-resolution source inspection. The critic had no direct image access and treated omission from a short note as evidence of absence. The heist/noir wording is a visual interpretation alongside the source’s French-casino/noir labels, not an invented rule or claimed source quote.",
+      "actualOriginalFullResolutionViewed": true
+    },
+    {
+      "id": "region_art_habagatbet_5090475304c8c1",
+      "sourceSha256": "d653d7b8e45311ed4aa5cd16ff177e012a2fa0562a75eb5124018b90e5761484",
+      "decision": "retain-root-reviewed-text",
+      "reason": "Rejected the lighting/spatial objection after direct full-resolution source inspection. Both details are visible in the original; the short initial observation was not an exhaustive inventory.",
+      "actualOriginalFullResolutionViewed": true
+    }
+  ],
+  "all24FinalTextsRetained": true,
+  "bodyPlanUnchanged": true,
+  "publicationAuthorizedByModel": false
+}

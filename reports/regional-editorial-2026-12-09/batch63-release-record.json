@@ -1,0 +1,2730 @@
+{
+  "completedAt": "2026-12-13T05:28:55.720Z",
+  "batch": "63",
+  "newUniqueArticles": 24,
+  "cumulativePublished": 652,
+  "revision": "1ee4a8b23a90735ae595d74990a21cb216eeafdc",
+  "reviewedAssetsRevision": "1ee4a8b23a90735ae595d74990a21cb216eeafdc",
+  "gitBaseline": {
+    "tag": "checkpoint/editorial-batch63-20261213",
+    "commit": "6bc3bef13a9db03ec4dad5a9b80d59cc07b15d75"
+  },
+  "approval": {
+    "reviewedAt": "2026-12-13T05:03:26.298Z",
+    "reviewer": "Codex",
+    "automatedModelApproval": false,
+    "approvedDirectory": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/63/approved",
+    "records": [
+      {
+        "id": "region_art_dilagslots_2eccc028d3ad53",
+        "domain": "dilagslots.com",
+        "path": "/games/chaos-crew",
+        "language": "en-PH",
+        "bodySha256": "b4218f9ed5740b9e73e4adcb7e449347e8c1bd115af4c8e7be1a64e1a10b1428",
+        "words": 541,
+        "minimumSourceWords": 80,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_habagatbet_2eccc028d3ad53",
+        "domain": "habagatbet.com",
+        "path": "/games/chaos-crew",
+        "language": "en-PH",
+        "bodySha256": "7cf5c526d6c671caef9d4470716e0d94a33474542d49c686cd3169d5c79f4daa",
+        "words": 649,
+        "minimumSourceWords": 80,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_pinasslots_2eccc028d3ad53",
+        "domain": "pinasslots.com",
+        "path": "/games/chaos-crew",
+        "language": "en-PH",
+        "bodySha256": "c90c192fab7da52dcf94a54e4150c17381207517a044ba90c4d8c855d9087852",
+        "words": 542,
+        "minimumSourceWords": 80,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_silahisbet_2eccc028d3ad53",
+        "domain": "silahisbet.com",
+        "path": "/games/chaos-crew",
+        "language": "en-PH",
+        "bodySha256": "88e7bcf5dc4d22e1fff2e27aedeabeb3e83d674b262c15569aa8b07c0a5184c7",
+        "words": 652,
+        "minimumSourceWords": 80,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_habagatbet_42009b86bd0082",
+        "domain": "habagatbet.com",
+        "path": "/games/lucky-neko",
+        "language": "en-PH",
+        "bodySha256": "91285585c6b2e9d38dae3ebb089556aee662c44cdc3eef79c1d7f086c9e128ff",
+        "words": 708,
+        "minimumSourceWords": 190,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_mahikaslots_42009b86bd0082",
+        "domain": "mahikaslots.com",
+        "path": "/games/lucky-neko",
+        "language": "en-PH",
+        "bodySha256": "e532df6d87cc492f77e4ef05d9827eb70d09f3cb82138fb9abd7d13a80421428",
+        "words": 703,
+        "minimumSourceWords": 190,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_pinasslots_42009b86bd0082",
+        "domain": "pinasslots.com",
+        "path": "/games/lucky-neko",
+        "language": "en-PH",
+        "bodySha256": "878e0f5d27be50fa840100e2b913cd55b004a0576cfb3867fcd1bd91d7cdcda0",
+        "words": 917,
+        "minimumSourceWords": 190,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_silahisbet_42009b86bd0082",
+        "domain": "silahisbet.com",
+        "path": "/games/lucky-neko",
+        "language": "en-PH",
+        "bodySha256": "97d981124aa0668c40fb9fbdb0e15a94fe035275582bc978b5d10b739226322a",
+        "words": 636,
+        "minimumSourceWords": 190,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_sinagslots_42009b86bd0082",
+        "domain": "sinagslots.com",
+        "path": "/games/lucky-neko",
+        "language": "en-PH",
+        "bodySha256": "52b3c7628fad3b8df94e257c383c1ffb7fd073bf1fe4eb6822d250c2180480a4",
+        "words": 793,
+        "minimumSourceWords": 190,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_gintoslots_48db2b4638d795",
+        "domain": "gintoslots.com",
+        "path": "/games/sweet-bonanza",
+        "language": "en-PH",
+        "bodySha256": "4e8febd8ff3f587a5031cc2b513cad3647b355a341e046b0eac7299e55f6645f",
+        "words": 667,
+        "minimumSourceWords": 194,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_mahikaslots_48db2b4638d795",
+        "domain": "mahikaslots.com",
+        "path": "/games/sweet-bonanza",
+        "language": "en-PH",
+        "bodySha256": "c207da2e9d48f7ce1e53ad936a27896773758ec9cd85ed807e78723a1f020c7f",
+        "words": 631,
+        "minimumSourceWords": 194,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_pinasslots_48db2b4638d795",
+        "domain": "pinasslots.com",
+        "path": "/games/sweet-bonanza",
+        "language": "en-PH",
+        "bodySha256": "5ba317478b05df50a63515a98546d7f32876b9eadd071659062a895ed7cf67dc",
+        "words": 640,
+        "minimumSourceWords": 194,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_silahisbet_48db2b4638d795",
+        "domain": "silahisbet.com",
+        "path": "/games/sweet-bonanza",
+        "language": "en-PH",
+        "bodySha256": "5480c03ededb34967567abe7b7d830bb4f688652b187f1a4cad0e0cc939452e3",
+        "words": 782,
+        "minimumSourceWords": 194,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_dilagslots_5090475304c8c1",
+        "domain": "dilagslots.com",
+        "path": "/games/wolf-gold",
+        "language": "en-PH",
+        "bodySha256": "1f921962d409e016dabd55094e48ac3c56dec80d94c5c64e19df476cc9566cc8",
+        "words": 708,
+        "minimumSourceWords": 77,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_gintoslots_5090475304c8c1",
+        "domain": "gintoslots.com",
+        "path": "/games/wolf-gold",
+        "language": "en-PH",
+        "bodySha256": "f46ec5e3f19ee3a1356e4796358ce63fac3d6ac68ae12b7e74e030e8c290f4d3",
+        "words": 595,
+        "minimumSourceWords": 77,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_habagatbet_5090475304c8c1",
+        "domain": "habagatbet.com",
+        "path": "/games/wolf-gold",
+        "language": "en-PH",
+        "bodySha256": "cc8b3f5062666b5c812aee680f8a39d6b55b0b1fad5e3c9bccce086acc83f43d",
+        "words": 674,
+        "minimumSourceWords": 77,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_silahisbet_5090475304c8c1",
+        "domain": "silahisbet.com",
+        "path": "/games/wolf-gold",
+        "language": "en-PH",
+        "bodySha256": "6795ae6903a9809e5abfa46632cc5a5768208bd330a122e1c09cfd3641a2d448",
+        "words": 756,
+        "minimumSourceWords": 77,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_gintoslots_60ce423647b3b0",
+        "domain": "gintoslots.com",
+        "path": "/games/fortune-tiger",
+        "language": "en-PH",
+        "bodySha256": "dcd4bab251d173d8ae3db18ad0f6649e57dc51ff7daeebe01c89f9f6617f8350",
+        "words": 982,
+        "minimumSourceWords": 271,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_habagatbet_60ce423647b3b0",
+        "domain": "habagatbet.com",
+        "path": "/games/fortune-tiger",
+        "language": "en-PH",
+        "bodySha256": "f72b81e52320648bcb46656e51551c5308456e84c49b8a50feb8c8ffbbb9fd63",
+        "words": 855,
+        "minimumSourceWords": 271,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_mahikaslots_60ce423647b3b0",
+        "domain": "mahikaslots.com",
+        "path": "/games/fortune-tiger",
+        "language": "en-PH",
+        "bodySha256": "3038437cc65cc039ff16217dd74017d301779e92ef71651398f8a9b422ec214a",
+        "words": 527,
+        "minimumSourceWords": 271,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_pinasslots_60ce423647b3b0",
+        "domain": "pinasslots.com",
+        "path": "/games/fortune-tiger",
+        "language": "en-PH",
+        "bodySha256": "44b57a54187d4de6ece7bae77764e7941bdfe0d67ac8aed369b52b1a78dc7242",
+        "words": 872,
+        "minimumSourceWords": 271,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_sinagslots_60ce423647b3b0",
+        "domain": "sinagslots.com",
+        "path": "/games/fortune-tiger",
+        "language": "en-PH",
+        "bodySha256": "3f16c827b6f1124680671f7ea359caa055baa70a35c8f11ea38a16573cebf238",
+        "words": 683,
+        "minimumSourceWords": 271,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 2
+      },
+      {
+        "id": "region_art_gintoslots_6f0689b12c47f0",
+        "domain": "gintoslots.com",
+        "path": "/games/le-bandit",
+        "language": "en-PH",
+        "bodySha256": "31811f0502fd2ffeec49d09e755bcdc45ff9706772b158cd79205429c3d50eed",
+        "words": 524,
+        "minimumSourceWords": 105,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_habagatbet_6f0689b12c47f0",
+        "domain": "habagatbet.com",
+        "path": "/games/le-bandit",
+        "language": "en-PH",
+        "bodySha256": "a242ac02823dbbcb144e6654e903e0141077ccf3c876d5f8ec6d32e9aa646afb",
+        "words": 702,
+        "minimumSourceWords": 105,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      }
+    ]
+  },
+  "sourceCoverMetadataRecovery": {
+    "commit": "a1e65e1ce7c5a9a9caf95cd26cf29cd109697dae",
+    "exactCommand": "git revert --no-edit a1e65e1ce7c5a9a9caf95cd26cf29cd109697dae",
+    "scope": "Exactly24 reviewed source cover fields. Retain all article data, messages, original/derived media and captures. If later metadata conflicts arise, merge only these24 fields."
+  },
+  "baseline": {
+    "checkedAt": "2026-12-13T05:06:23.200Z",
+    "passed": true,
+    "scenes": 48,
+    "scope": "Actual public pages before batch63; full current body text matched frozen published snapshot, no batch63 images present.",
+    "results": [
+      {
+        "id": "region_art_dilagslots_2eccc028d3ad53",
+        "domain": "dilagslots.com",
+        "path": "/games/chaos-crew",
+        "width": 1440,
+        "title": "Chaos Crew · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "dilagslots.com-chaos-crew-1440.png"
+      },
+      {
+        "id": "region_art_dilagslots_2eccc028d3ad53",
+        "domain": "dilagslots.com",
+        "path": "/games/chaos-crew",
+        "width": 390,
+        "title": "Chaos Crew · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "dilagslots.com-chaos-crew-390.png"
+      },
+      {
+        "id": "region_art_habagatbet_2eccc028d3ad53",
+        "domain": "habagatbet.com",
+        "path": "/games/chaos-crew",
+        "width": 1440,
+        "title": "Chaos Crew · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "habagatbet.com-chaos-crew-1440.png"
+      },
+      {
+        "id": "region_art_habagatbet_2eccc028d3ad53",
+        "domain": "habagatbet.com",
+        "path": "/games/chaos-crew",
+        "width": 390,
+        "title": "Chaos Crew · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "habagatbet.com-chaos-crew-390.png"
+      },
+      {
+        "id": "region_art_pinasslots_2eccc028d3ad53",
+        "domain": "pinasslots.com",
+        "path": "/games/chaos-crew",
+        "width": 390,
+        "title": "Chaos Crew · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "pinasslots.com-chaos-crew-390.png"
+      },
+      {
+        "id": "region_art_pinasslots_2eccc028d3ad53",
+        "domain": "pinasslots.com",
+        "path": "/games/chaos-crew",
+        "width": 1440,
+        "title": "Chaos Crew · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "pinasslots.com-chaos-crew-1440.png"
+      },
+      {
+        "id": "region_art_silahisbet_2eccc028d3ad53",
+        "domain": "silahisbet.com",
+        "path": "/games/chaos-crew",
+        "width": 1440,
+        "title": "Chaos Crew · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "silahisbet.com-chaos-crew-1440.png"
+      },
+      {
+        "id": "region_art_silahisbet_2eccc028d3ad53",
+        "domain": "silahisbet.com",
+        "path": "/games/chaos-crew",
+        "width": 390,
+        "title": "Chaos Crew · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "silahisbet.com-chaos-crew-390.png"
+      },
+      {
+        "id": "region_art_habagatbet_42009b86bd0082",
+        "domain": "habagatbet.com",
+        "path": "/games/lucky-neko",
+        "width": 1440,
+        "title": "Lucky Neko · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "habagatbet.com-lucky-neko-1440.png"
+      },
+      {
+        "id": "region_art_habagatbet_42009b86bd0082",
+        "domain": "habagatbet.com",
+        "path": "/games/lucky-neko",
+        "width": 390,
+        "title": "Lucky Neko · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "habagatbet.com-lucky-neko-390.png"
+      },
+      {
+        "id": "region_art_mahikaslots_42009b86bd0082",
+        "domain": "mahikaslots.com",
+        "path": "/games/lucky-neko",
+        "width": 390,
+        "title": "Lucky Neko · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "mahikaslots.com-lucky-neko-390.png"
+      },
+      {
+        "id": "region_art_mahikaslots_42009b86bd0082",
+        "domain": "mahikaslots.com",
+        "path": "/games/lucky-neko",
+        "width": 1440,
+        "title": "Lucky Neko · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "mahikaslots.com-lucky-neko-1440.png"
+      },
+      {
+        "id": "region_art_pinasslots_42009b86bd0082",
+        "domain": "pinasslots.com",
+        "path": "/games/lucky-neko",
+        "width": 1440,
+        "title": "Lucky Neko · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "pinasslots.com-lucky-neko-1440.png"
+      },
+      {
+        "id": "region_art_pinasslots_42009b86bd0082",
+        "domain": "pinasslots.com",
+        "path": "/games/lucky-neko",
+        "width": 390,
+        "title": "Lucky Neko · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "pinasslots.com-lucky-neko-390.png"
+      },
+      {
+        "id": "region_art_silahisbet_42009b86bd0082",
+        "domain": "silahisbet.com",
+        "path": "/games/lucky-neko",
+        "width": 1440,
+        "title": "Lucky Neko · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "silahisbet.com-lucky-neko-1440.png"
+      },
+      {
+        "id": "region_art_silahisbet_42009b86bd0082",
+        "domain": "silahisbet.com",
+        "path": "/games/lucky-neko",
+        "width": 390,
+        "title": "Lucky Neko · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "silahisbet.com-lucky-neko-390.png"
+      },
+      {
+        "id": "region_art_sinagslots_42009b86bd0082",
+        "domain": "sinagslots.com",
+        "path": "/games/lucky-neko",
+        "width": 390,
+        "title": "Lucky Neko · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "sinagslots.com-lucky-neko-390.png"
+      },
+      {
+        "id": "region_art_sinagslots_42009b86bd0082",
+        "domain": "sinagslots.com",
+        "path": "/games/lucky-neko",
+        "width": 1440,
+        "title": "Lucky Neko · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "sinagslots.com-lucky-neko-1440.png"
+      },
+      {
+        "id": "region_art_gintoslots_48db2b4638d795",
+        "domain": "gintoslots.com",
+        "path": "/games/sweet-bonanza",
+        "width": 1440,
+        "title": "Sweet Bonanza · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "gintoslots.com-sweet-bonanza-1440.png"
+      },
+      {
+        "id": "region_art_gintoslots_48db2b4638d795",
+        "domain": "gintoslots.com",
+        "path": "/games/sweet-bonanza",
+        "width": 390,
+        "title": "Sweet Bonanza · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "gintoslots.com-sweet-bonanza-390.png"
+      },
+      {
+        "id": "region_art_mahikaslots_48db2b4638d795",
+        "domain": "mahikaslots.com",
+        "path": "/games/sweet-bonanza",
+        "width": 1440,
+        "title": "Sweet Bonanza · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "mahikaslots.com-sweet-bonanza-1440.png"
+      },
+      {
+        "id": "region_art_mahikaslots_48db2b4638d795",
+        "domain": "mahikaslots.com",
+        "path": "/games/sweet-bonanza",
+        "width": 390,
+        "title": "Sweet Bonanza · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "mahikaslots.com-sweet-bonanza-390.png"
+      },
+      {
+        "id": "region_art_pinasslots_48db2b4638d795",
+        "domain": "pinasslots.com",
+        "path": "/games/sweet-bonanza",
+        "width": 390,
+        "title": "Sweet Bonanza · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "pinasslots.com-sweet-bonanza-390.png"
+      },
+      {
+        "id": "region_art_pinasslots_48db2b4638d795",
+        "domain": "pinasslots.com",
+        "path": "/games/sweet-bonanza",
+        "width": 1440,
+        "title": "Sweet Bonanza · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "pinasslots.com-sweet-bonanza-1440.png"
+      },
+      {
+        "id": "region_art_silahisbet_48db2b4638d795",
+        "domain": "silahisbet.com",
+        "path": "/games/sweet-bonanza",
+        "width": 1440,
+        "title": "Sweet Bonanza · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "silahisbet.com-sweet-bonanza-1440.png"
+      },
+      {
+        "id": "region_art_silahisbet_48db2b4638d795",
+        "domain": "silahisbet.com",
+        "path": "/games/sweet-bonanza",
+        "width": 390,
+        "title": "Sweet Bonanza · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "silahisbet.com-sweet-bonanza-390.png"
+      },
+      {
+        "id": "region_art_dilagslots_5090475304c8c1",
+        "domain": "dilagslots.com",
+        "path": "/games/wolf-gold",
+        "width": 1440,
+        "title": "Wolf Gold · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "dilagslots.com-wolf-gold-1440.png"
+      },
+      {
+        "id": "region_art_dilagslots_5090475304c8c1",
+        "domain": "dilagslots.com",
+        "path": "/games/wolf-gold",
+        "width": 390,
+        "title": "Wolf Gold · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "dilagslots.com-wolf-gold-390.png"
+      },
+      {
+        "id": "region_art_gintoslots_5090475304c8c1",
+        "domain": "gintoslots.com",
+        "path": "/games/wolf-gold",
+        "width": 390,
+        "title": "Wolf Gold · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "gintoslots.com-wolf-gold-390.png"
+      },
+      {
+        "id": "region_art_habagatbet_5090475304c8c1",
+        "domain": "habagatbet.com",
+        "path": "/games/wolf-gold",
+        "width": 1440,
+        "title": "Wolf Gold · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "habagatbet.com-wolf-gold-1440.png"
+      },
+      {
+        "id": "region_art_gintoslots_5090475304c8c1",
+        "domain": "gintoslots.com",
+        "path": "/games/wolf-gold",
+        "width": 1440,
+        "title": "Wolf Gold · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "gintoslots.com-wolf-gold-1440.png"
+      },
+      {
+        "id": "region_art_habagatbet_5090475304c8c1",
+        "domain": "habagatbet.com",
+        "path": "/games/wolf-gold",
+        "width": 390,
+        "title": "Wolf Gold · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "habagatbet.com-wolf-gold-390.png"
+      },
+      {
+        "id": "region_art_silahisbet_5090475304c8c1",
+        "domain": "silahisbet.com",
+        "path": "/games/wolf-gold",
+        "width": 1440,
+        "title": "Wolf Gold · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "silahisbet.com-wolf-gold-1440.png"
+      },
+      {
+        "id": "region_art_silahisbet_5090475304c8c1",
+        "domain": "silahisbet.com",
+        "path": "/games/wolf-gold",
+        "width": 390,
+        "title": "Wolf Gold · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "silahisbet.com-wolf-gold-390.png"
+      },
+      {
+        "id": "region_art_gintoslots_60ce423647b3b0",
+        "domain": "gintoslots.com",
+        "path": "/games/fortune-tiger",
+        "width": 1440,
+        "title": "Fortune Tiger · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "gintoslots.com-fortune-tiger-1440.png"
+      },
+      {
+        "id": "region_art_gintoslots_60ce423647b3b0",
+        "domain": "gintoslots.com",
+        "path": "/games/fortune-tiger",
+        "width": 390,
+        "title": "Fortune Tiger · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "gintoslots.com-fortune-tiger-390.png"
+      },
+      {
+        "id": "region_art_habagatbet_60ce423647b3b0",
+        "domain": "habagatbet.com",
+        "path": "/games/fortune-tiger",
+        "width": 1440,
+        "title": "Fortune Tiger · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "habagatbet.com-fortune-tiger-1440.png"
+      },
+      {
+        "id": "region_art_habagatbet_60ce423647b3b0",
+        "domain": "habagatbet.com",
+        "path": "/games/fortune-tiger",
+        "width": 390,
+        "title": "Fortune Tiger · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "habagatbet.com-fortune-tiger-390.png"
+      },
+      {
+        "id": "region_art_mahikaslots_60ce423647b3b0",
+        "domain": "mahikaslots.com",
+        "path": "/games/fortune-tiger",
+        "width": 1440,
+        "title": "Fortune Tiger · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "mahikaslots.com-fortune-tiger-1440.png"
+      },
+      {
+        "id": "region_art_mahikaslots_60ce423647b3b0",
+        "domain": "mahikaslots.com",
+        "path": "/games/fortune-tiger",
+        "width": 390,
+        "title": "Fortune Tiger · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "mahikaslots.com-fortune-tiger-390.png"
+      },
+      {
+        "id": "region_art_pinasslots_60ce423647b3b0",
+        "domain": "pinasslots.com",
+        "path": "/games/fortune-tiger",
+        "width": 1440,
+        "title": "Fortune Tiger · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "pinasslots.com-fortune-tiger-1440.png"
+      },
+      {
+        "id": "region_art_pinasslots_60ce423647b3b0",
+        "domain": "pinasslots.com",
+        "path": "/games/fortune-tiger",
+        "width": 390,
+        "title": "Fortune Tiger · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "pinasslots.com-fortune-tiger-390.png"
+      },
+      {
+        "id": "region_art_sinagslots_60ce423647b3b0",
+        "domain": "sinagslots.com",
+        "path": "/games/fortune-tiger",
+        "width": 1440,
+        "title": "Fortune Tiger · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "sinagslots.com-fortune-tiger-1440.png"
+      },
+      {
+        "id": "region_art_sinagslots_60ce423647b3b0",
+        "domain": "sinagslots.com",
+        "path": "/games/fortune-tiger",
+        "width": 390,
+        "title": "Fortune Tiger · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 2,
+        "screenshot": "sinagslots.com-fortune-tiger-390.png"
+      },
+      {
+        "id": "region_art_gintoslots_6f0689b12c47f0",
+        "domain": "gintoslots.com",
+        "path": "/games/le-bandit",
+        "width": 1440,
+        "title": "Le Bandit · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "gintoslots.com-le-bandit-1440.png"
+      },
+      {
+        "id": "region_art_gintoslots_6f0689b12c47f0",
+        "domain": "gintoslots.com",
+        "path": "/games/le-bandit",
+        "width": 390,
+        "title": "Le Bandit · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "gintoslots.com-le-bandit-390.png"
+      },
+      {
+        "id": "region_art_habagatbet_6f0689b12c47f0",
+        "domain": "habagatbet.com",
+        "path": "/games/le-bandit",
+        "width": 1440,
+        "title": "Le Bandit · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "habagatbet.com-le-bandit-1440.png"
+      },
+      {
+        "id": "region_art_habagatbet_6f0689b12c47f0",
+        "domain": "habagatbet.com",
+        "path": "/games/le-bandit",
+        "width": 390,
+        "title": "Le Bandit · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "habagatbet.com-le-bandit-390.png"
+      }
+    ]
+  },
+  "sourceCoverLiveChecks": {
+    "checkedAt": "2026-12-13T05:28:54.132Z",
+    "results": [
+      {
+        "key": "sinagslots",
+        "domain": "sinagslots.com",
+        "design": "catalog-market",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "sinagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "sinagslots",
+        "domain": "sinagslots.com",
+        "design": "catalog-market",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "sinagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "sinagslots",
+        "domain": "sinagslots.com",
+        "design": "catalog-market",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "sinagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "sinagslots",
+        "domain": "sinagslots.com",
+        "design": "catalog-market",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "sinagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "gintoslots",
+        "domain": "gintoslots.com",
+        "design": "cover-collage",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "gintoslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 10,
+          "h1": 1
+        },
+        "search": 2,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "gintoslots",
+        "domain": "gintoslots.com",
+        "design": "cover-collage",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "gintoslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 10,
+          "h1": 1
+        },
+        "search": 2,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "gintoslots",
+        "domain": "gintoslots.com",
+        "design": "cover-collage",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "gintoslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 10,
+          "h1": 1
+        },
+        "search": 2,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "gintoslots",
+        "domain": "gintoslots.com",
+        "design": "cover-collage",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "gintoslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 10,
+          "h1": 1
+        },
+        "search": 2,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "pinasslots",
+        "domain": "pinasslots.com",
+        "design": "arcade-wall",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "pinasslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 10,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "pinasslots",
+        "domain": "pinasslots.com",
+        "design": "arcade-wall",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "pinasslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 10,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "pinasslots",
+        "domain": "pinasslots.com",
+        "design": "arcade-wall",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "pinasslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 10,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "pinasslots",
+        "domain": "pinasslots.com",
+        "design": "arcade-wall",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "pinasslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 10,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "mahikaslots",
+        "domain": "mahikaslots.com",
+        "design": "studio-atlas",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "mahikaslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "mahikaslots",
+        "domain": "mahikaslots.com",
+        "design": "studio-atlas",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "mahikaslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "mahikaslots",
+        "domain": "mahikaslots.com",
+        "design": "studio-atlas",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "mahikaslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "mahikaslots",
+        "domain": "mahikaslots.com",
+        "design": "studio-atlas",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "mahikaslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dilagslots",
+        "domain": "dilagslots.com",
+        "design": "poster-ledger",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dilagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 9,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dilagslots",
+        "domain": "dilagslots.com",
+        "design": "poster-ledger",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dilagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 9,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dilagslots",
+        "domain": "dilagslots.com",
+        "design": "poster-ledger",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dilagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 9,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "dilagslots",
+        "domain": "dilagslots.com",
+        "design": "poster-ledger",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "dilagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 9,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "silahisbet",
+        "domain": "silahisbet.com",
+        "design": "game-observatory",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "silahisbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 10,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "silahisbet",
+        "domain": "silahisbet.com",
+        "design": "game-observatory",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "silahisbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 10,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "silahisbet",
+        "domain": "silahisbet.com",
+        "design": "game-observatory",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "silahisbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 10,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "silahisbet",
+        "domain": "silahisbet.com",
+        "design": "game-observatory",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "silahisbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 10,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "habagatbet",
+        "domain": "habagatbet.com",
+        "design": "cover-register",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "habagatbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 11,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "habagatbet",
+        "domain": "habagatbet.com",
+        "design": "cover-register",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "habagatbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 11,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "habagatbet",
+        "domain": "habagatbet.com",
+        "design": "cover-register",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "habagatbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 11,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "habagatbet",
+        "domain": "habagatbet.com",
+        "design": "cover-register",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "habagatbet",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 11,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      }
+    ]
+  },
+  "publicSourcePixels": {
+    "checkedAt": "2026-12-13T05:25:54.690Z",
+    "passed": true,
+    "inspectedRecoveredArticles": 24,
+    "articlesWithMissingSourceImages": 0,
+    "uniqueMissingSourceImages": 0,
+    "scope": "The twenty-four new source-based policy and guide pages in batch63. Actual full public article text, decoded images and HTTP-served JPG bytes matched reviewed plans and full-capture source hashes. Does not claim all60 homepages or all unreviewed articles are complete.",
+    "results": [
+      {
+        "id": "region_art_pinasslots_2eccc028d3ad53",
+        "domain": "pinasslots.com",
+        "path": "/games/chaos-crew",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://pinasslots.com/editorial/20261209-batch63/pinasslots/chaos-crew.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "617fad07e2519f7d7f7d87b82faa6b80073db9560ccf42143d9d3876d040a7e3",
+            "sourceSha256": "85a15426dc719f79c696eb8483a63067506eeafb38627d609aaf98aabc02ef3a"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_dilagslots_2eccc028d3ad53",
+        "domain": "dilagslots.com",
+        "path": "/games/chaos-crew",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://dilagslots.com/editorial/20261209-batch63/dilagslots/chaos-crew.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "cef785863706621c07d2c1a1b0866809967a3a1fb78ee08c68693b2da17985d1",
+            "sourceSha256": "49ebcff8ddf4434b0a5d9aec7a3f12b21434d835742beebdcf71d90459f331db"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_habagatbet_2eccc028d3ad53",
+        "domain": "habagatbet.com",
+        "path": "/games/chaos-crew",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://habagatbet.com/editorial/20261209-batch63/habagatbet/chaos-crew.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "57d251c56c0d47812bf1cac953471dcb3c7e6c9ad23de5a026b05596842795db",
+            "sourceSha256": "2ea75109196a007d9ed5ebe0e8dfe362cff45042ed78e89f6fc58b600cede0f0"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_silahisbet_2eccc028d3ad53",
+        "domain": "silahisbet.com",
+        "path": "/games/chaos-crew",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://silahisbet.com/editorial/20261209-batch63/silahisbet/chaos-crew.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "f84b4173251889c9ba9138bf3eaf1c3dc1c033df8065d624d6c690f2226fccd2",
+            "sourceSha256": "9ad70bf1ceefe359f7d4240cf9e9502ef677009e000049b547a84067734028f6"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_habagatbet_42009b86bd0082",
+        "domain": "habagatbet.com",
+        "path": "/games/lucky-neko",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 5,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://habagatbet.com/editorial/20261209-batch63/habagatbet/lucky-neko.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "47bb0936c6320a64d73e03c8960d5a9993a15dd7ac241e3a3837372c09444c0c",
+            "sourceSha256": "5febcb3f8c63f5f006546bcb010f5959773f28e5fe35eed37910b37603ec1904"
+          },
+          {
+            "url": "https://habagatbet.com/editorial/20261209-batch63/habagatbet/lucky-neko.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "47bb0936c6320a64d73e03c8960d5a9993a15dd7ac241e3a3837372c09444c0c",
+            "sourceSha256": "5febcb3f8c63f5f006546bcb010f5959773f28e5fe35eed37910b37603ec1904"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_mahikaslots_42009b86bd0082",
+        "domain": "mahikaslots.com",
+        "path": "/games/lucky-neko",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 5,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://mahikaslots.com/editorial/20261209-batch63/mahikaslots/lucky-neko.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "0e9884548ed649fdf71566e64453ceb12589779984e82a342d36dd751d72734c",
+            "sourceSha256": "1229a90f1b6781b4d0465639141f6a82b08cf44b59b66245eed49cc06b36799c"
+          },
+          {
+            "url": "https://mahikaslots.com/editorial/20261209-batch63/mahikaslots/lucky-neko.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "0e9884548ed649fdf71566e64453ceb12589779984e82a342d36dd751d72734c",
+            "sourceSha256": "1229a90f1b6781b4d0465639141f6a82b08cf44b59b66245eed49cc06b36799c"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_pinasslots_42009b86bd0082",
+        "domain": "pinasslots.com",
+        "path": "/games/lucky-neko",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 5,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://pinasslots.com/editorial/20261209-batch63/pinasslots/lucky-neko.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "abe34277e07b14378255d6e820aa6ca64d6b7e47aa030f482ca329652072bd4f",
+            "sourceSha256": "7d2d6bb952506e1fbaf8ba629604ee8960d466a6bd7c54d14f87016c36a000b0"
+          },
+          {
+            "url": "https://pinasslots.com/editorial/20261209-batch63/pinasslots/lucky-neko.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "abe34277e07b14378255d6e820aa6ca64d6b7e47aa030f482ca329652072bd4f",
+            "sourceSha256": "7d2d6bb952506e1fbaf8ba629604ee8960d466a6bd7c54d14f87016c36a000b0"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_silahisbet_42009b86bd0082",
+        "domain": "silahisbet.com",
+        "path": "/games/lucky-neko",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 5,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://silahisbet.com/editorial/20261209-batch63/silahisbet/lucky-neko.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "ab9a790720879982ca994c208bfad0ba348847e2cc6635a6a5c2386a6b063dc7",
+            "sourceSha256": "760cb42036a8e08d4c81e9def0a3f8898d60f847b26944e21e301b89194c59be"
+          },
+          {
+            "url": "https://silahisbet.com/editorial/20261209-batch63/silahisbet/lucky-neko.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "ab9a790720879982ca994c208bfad0ba348847e2cc6635a6a5c2386a6b063dc7",
+            "sourceSha256": "760cb42036a8e08d4c81e9def0a3f8898d60f847b26944e21e301b89194c59be"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_sinagslots_42009b86bd0082",
+        "domain": "sinagslots.com",
+        "path": "/games/lucky-neko",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 5,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://sinagslots.com/editorial/20261209-batch63/sinagslots/lucky-neko.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "8c85e27bb606d997e2f3cbed83140f9115c6d1b4b7977adfe6cd7a477b3f3f69",
+            "sourceSha256": "75f61741b53d4bd07659282d71d473b9221975ee7d59610396f5b1794e71c4a5"
+          },
+          {
+            "url": "https://sinagslots.com/editorial/20261209-batch63/sinagslots/lucky-neko.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "8c85e27bb606d997e2f3cbed83140f9115c6d1b4b7977adfe6cd7a477b3f3f69",
+            "sourceSha256": "75f61741b53d4bd07659282d71d473b9221975ee7d59610396f5b1794e71c4a5"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_mahikaslots_48db2b4638d795",
+        "domain": "mahikaslots.com",
+        "path": "/games/sweet-bonanza",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 5,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://mahikaslots.com/editorial/20261209-batch63/mahikaslots/sweet-bonanza.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "379836220d199e60d7dfef1ae758bb17a69dc45a92e9adbb9b1027fea778493c",
+            "sourceSha256": "b9c2eb736f335ffe3dda75726568a1d0ce1431dfeb9eeb9c1afda5ba5a48b12f"
+          },
+          {
+            "url": "https://mahikaslots.com/editorial/20261209-batch63/mahikaslots/sweet-bonanza.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "379836220d199e60d7dfef1ae758bb17a69dc45a92e9adbb9b1027fea778493c",
+            "sourceSha256": "b9c2eb736f335ffe3dda75726568a1d0ce1431dfeb9eeb9c1afda5ba5a48b12f"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_gintoslots_48db2b4638d795",
+        "domain": "gintoslots.com",
+        "path": "/games/sweet-bonanza",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 5,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://gintoslots.com/editorial/20261209-batch63/gintoslots/sweet-bonanza.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "4e7f40f9038d02713bb3f8cdac018767ec14e51ef2dd8ccb96f0e550211a7142",
+            "sourceSha256": "91edc8053f973e369c13a856e1c4fd2b4589024ff831b5c251fba59604f9c6c5"
+          },
+          {
+            "url": "https://gintoslots.com/editorial/20261209-batch63/gintoslots/sweet-bonanza.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "4e7f40f9038d02713bb3f8cdac018767ec14e51ef2dd8ccb96f0e550211a7142",
+            "sourceSha256": "91edc8053f973e369c13a856e1c4fd2b4589024ff831b5c251fba59604f9c6c5"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_pinasslots_48db2b4638d795",
+        "domain": "pinasslots.com",
+        "path": "/games/sweet-bonanza",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 5,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://pinasslots.com/editorial/20261209-batch63/pinasslots/sweet-bonanza.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "379b29c9da6c6b2367f048d254b2e79e69f9aa2250f1d79d14b8e68e4439a6f1",
+            "sourceSha256": "ef3f8964049f0c272c1e2281a2e057a628ab4ebfc9c83f9e787abd500fce99ea"
+          },
+          {
+            "url": "https://pinasslots.com/editorial/20261209-batch63/pinasslots/sweet-bonanza.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "379b29c9da6c6b2367f048d254b2e79e69f9aa2250f1d79d14b8e68e4439a6f1",
+            "sourceSha256": "ef3f8964049f0c272c1e2281a2e057a628ab4ebfc9c83f9e787abd500fce99ea"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_gintoslots_5090475304c8c1",
+        "domain": "gintoslots.com",
+        "path": "/games/wolf-gold",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://gintoslots.com/editorial/20261209-batch63/gintoslots/wolf-gold.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "bb6994196e9618f5970457148560e47ebf3d405aebce4b127d99df74879ca6de",
+            "sourceSha256": "4d1c4d1e5ee710b04ef3f8d762d82e1a6845237e8bf1975981ba905f731ac146"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_dilagslots_5090475304c8c1",
+        "domain": "dilagslots.com",
+        "path": "/games/wolf-gold",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://dilagslots.com/editorial/20261209-batch63/dilagslots/wolf-gold.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "480c9641815569676d844972a18c24d97adfd6c5936ad2ebf5bdb5e5d0925d13",
+            "sourceSha256": "78d80f70db8681904cc09306b4d05e93fa0b50f20c6da2d9253ce75409028fc9"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_silahisbet_48db2b4638d795",
+        "domain": "silahisbet.com",
+        "path": "/games/sweet-bonanza",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 5,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://silahisbet.com/editorial/20261209-batch63/silahisbet/sweet-bonanza.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "8296b91d523ee3271262ab9b471029d74e4bca091946c53f4ce5d7eb63a0bc17",
+            "sourceSha256": "2098dd4e5d2be401c9af470c43cacb8e72e8d770011cc23e7aaeba69282d9569"
+          },
+          {
+            "url": "https://silahisbet.com/editorial/20261209-batch63/silahisbet/sweet-bonanza.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "8296b91d523ee3271262ab9b471029d74e4bca091946c53f4ce5d7eb63a0bc17",
+            "sourceSha256": "2098dd4e5d2be401c9af470c43cacb8e72e8d770011cc23e7aaeba69282d9569"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_habagatbet_5090475304c8c1",
+        "domain": "habagatbet.com",
+        "path": "/games/wolf-gold",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://habagatbet.com/editorial/20261209-batch63/habagatbet/wolf-gold.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "37e1575af965ed88041c68f9976649d2757ffc828df851caf012364aa4bb9bfb",
+            "sourceSha256": "d653d7b8e45311ed4aa5cd16ff177e012a2fa0562a75eb5124018b90e5761484"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_silahisbet_5090475304c8c1",
+        "domain": "silahisbet.com",
+        "path": "/games/wolf-gold",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://silahisbet.com/editorial/20261209-batch63/silahisbet/wolf-gold.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "34b9a2a49f8e31d64b5976392ea2e73f85dc2c27af28eea40a30ceaf9df3ef45",
+            "sourceSha256": "0e4fbc5f37aec978a4726c26a78f5ccc8cd4c9791562184d15c2a286d08bdea8"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_gintoslots_60ce423647b3b0",
+        "domain": "gintoslots.com",
+        "path": "/games/fortune-tiger",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 5,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://gintoslots.com/editorial/20261209-batch63/gintoslots/fortune-tiger.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "3bd80737a256b7951d0e1e801d5ab0b22465b6bc9a57bc107c9a22b13e9ad24c",
+            "sourceSha256": "fa10f86ccc0a774a437250eaf39ab167eabdf82bde235eb2d9c048ff7acf89f8"
+          },
+          {
+            "url": "https://gintoslots.com/editorial/20261209-batch63/gintoslots/fortune-tiger.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "3bd80737a256b7951d0e1e801d5ab0b22465b6bc9a57bc107c9a22b13e9ad24c",
+            "sourceSha256": "fa10f86ccc0a774a437250eaf39ab167eabdf82bde235eb2d9c048ff7acf89f8"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_habagatbet_60ce423647b3b0",
+        "domain": "habagatbet.com",
+        "path": "/games/fortune-tiger",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 5,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://habagatbet.com/editorial/20261209-batch63/habagatbet/fortune-tiger.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "ea7350c4d9b0185df5ccad26228a2bfc3da6e9e32d096a522401e0b38ff616ff",
+            "sourceSha256": "567aeedc762d288229ef965fe8568ee328a23dcb848e4060234d6be53bee8bbf"
+          },
+          {
+            "url": "https://habagatbet.com/editorial/20261209-batch63/habagatbet/fortune-tiger.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "ea7350c4d9b0185df5ccad26228a2bfc3da6e9e32d096a522401e0b38ff616ff",
+            "sourceSha256": "567aeedc762d288229ef965fe8568ee328a23dcb848e4060234d6be53bee8bbf"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_mahikaslots_60ce423647b3b0",
+        "domain": "mahikaslots.com",
+        "path": "/games/fortune-tiger",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 5,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://mahikaslots.com/editorial/20261209-batch63/mahikaslots/fortune-tiger.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "b598287272e4eedb5c5af427351a46cb277442fce1a639a915096ed062e556a0",
+            "sourceSha256": "95556cdd190ea8f7e2e3d9feebf487005ea74e2f70dcf29dae2b621a5666fec5"
+          },
+          {
+            "url": "https://mahikaslots.com/editorial/20261209-batch63/mahikaslots/fortune-tiger.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "b598287272e4eedb5c5af427351a46cb277442fce1a639a915096ed062e556a0",
+            "sourceSha256": "95556cdd190ea8f7e2e3d9feebf487005ea74e2f70dcf29dae2b621a5666fec5"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_pinasslots_60ce423647b3b0",
+        "domain": "pinasslots.com",
+        "path": "/games/fortune-tiger",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 5,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://pinasslots.com/editorial/20261209-batch63/pinasslots/fortune-tiger.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "7f098c9552095d125e9e8396fcbfd95bb91e850c45b57a88f9f1a5f39e9c97fe",
+            "sourceSha256": "f08c1fd32d3fa68cdbac0ff47603c65197bd8390a32f5bcf69a899401c2b0e6b"
+          },
+          {
+            "url": "https://pinasslots.com/editorial/20261209-batch63/pinasslots/fortune-tiger.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "7f098c9552095d125e9e8396fcbfd95bb91e850c45b57a88f9f1a5f39e9c97fe",
+            "sourceSha256": "f08c1fd32d3fa68cdbac0ff47603c65197bd8390a32f5bcf69a899401c2b0e6b"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_sinagslots_60ce423647b3b0",
+        "domain": "sinagslots.com",
+        "path": "/games/fortune-tiger",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 5,
+        "capturedImages": 2,
+        "displayed": [
+          {
+            "url": "https://sinagslots.com/editorial/20261209-batch63/sinagslots/fortune-tiger.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "59a77c5549797eceed2682afe2fb0b8fb41dc6fe1de82b8c6dfd94b28da1bf0c",
+            "sourceSha256": "2fb52a074a099a1d61abd3fdd20b3fc23bdec7b49399558f33872c4a87befcfd"
+          },
+          {
+            "url": "https://sinagslots.com/editorial/20261209-batch63/sinagslots/fortune-tiger.en-PH.archive-1.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "59a77c5549797eceed2682afe2fb0b8fb41dc6fe1de82b8c6dfd94b28da1bf0c",
+            "sourceSha256": "2fb52a074a099a1d61abd3fdd20b3fc23bdec7b49399558f33872c4a87befcfd"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_gintoslots_6f0689b12c47f0",
+        "domain": "gintoslots.com",
+        "path": "/games/le-bandit",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://gintoslots.com/editorial/20261209-batch63/gintoslots/le-bandit.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "e81f33eb72b4bafea49a143935d7bb877e7256a04b8688afc928202adf210ae1",
+            "sourceSha256": "82f4df009290d70f1ff8b93b62d55ab058791efffcaccadbe0b3d2ae178d4795"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_habagatbet_6f0689b12c47f0",
+        "domain": "habagatbet.com",
+        "path": "/games/le-bandit",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://habagatbet.com/editorial/20261209-batch63/habagatbet/le-bandit.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "937cb1a9b09998e0672f7b71c32fc9db6716cc347343fd1660684e84d29fee6d",
+            "sourceSha256": "fad9af477a66ee5e705d5cbf42e84b8b27f44e82c9aed3f10142d9a47affea82"
+          }
+        ],
+        "missingUniqueHashes": []
+      }
+    ]
+  },
+  "production": {
+    "action": "promote",
+    "completedAt": "2026-12-13T05:20:31.798336+00:00",
+    "before": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:e3b9632df719090673be6f7aa14ae293f8937995"
+    },
+    "after": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:1ee4a8b23a90735ae595d74990a21cb216eeafdc"
+    },
+    "digests": {
+      "pc": [
+        "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:910b74ce5bbb0dca2833eb44775f1947ce58c13b881b25f78cd72342d982e285"
+      ]
+    },
+    "checkpoint": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-63/release-20261213T051949Z",
+    "databaseRollback": false,
+    "databaseSchemaMutation": false
+  },
+  "nativeVerification": [
+    {
+      "event": "verified",
+      "articles": 24,
+      "totals": {
+        "sites": 115,
+        "articles": 17830,
+        "published": 17830,
+        "analytics_sites": 115
+      },
+      "sourceImagesUnchanged": true,
+      "urlsPreserved": true
+    }
+  ],
+  "liveChecks": {
+    "startedAt": "2026-12-13T05:22:14.649Z",
+    "checkedAt": "2026-12-13T05:24:21.490Z",
+    "durationMs": 126841,
+    "packetSha256": "97eec4d9ae86090006e58b69c43f6fe3bf5277919a5f63fc127ca7fcc3766b98",
+    "concurrency": 3,
+    "passed": true,
+    "scenes": 48,
+    "results": [
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/chaos-crew",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Chaos Crew: Reading 96.36%, 10,000× and the Archive’s Feature Labels",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/chaos-crew",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Chaos Crew: Reading 96.36%, 10,000× and the Archive’s Feature Labels",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "habagatbet.com",
+        "path": "/games/chaos-crew",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Chaos Crew at w1fff: Six Source Fields, xWays/xNudge and the +R$500 Label",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "habagatbet.com",
+        "path": "/games/chaos-crew",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Chaos Crew at w1fff: Six Source Fields, xWays/xNudge and the +R$500 Label",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "pinasslots.com",
+        "path": "/games/chaos-crew",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Chaos Crew’s xWays/xNudge Labels: What the s29 Card Explains",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "pinasslots.com",
+        "path": "/games/chaos-crew",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Chaos Crew’s xWays/xNudge Labels: What the s29 Card Explains",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "silahisbet.com",
+        "path": "/games/chaos-crew",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Chaos Crew at rei99: Six Data Fields, Graffiti Artwork and Stop-Loss Advice",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "silahisbet.com",
+        "path": "/games/chaos-crew",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Chaos Crew at rei99: Six Data Fields, Graffiti Artwork and Stop-Loss Advice",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "habagatbet.com",
+        "path": "/games/lucky-neko",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Lucky Neko: Cascades, Four Scatters and the Cat-Symbol Increment",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "habagatbet.com",
+        "path": "/games/lucky-neko",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Lucky Neko: Cascades, Four Scatters and the Cat-Symbol Increment",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mahikaslots.com",
+        "path": "/games/lucky-neko",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Lucky Neko’s Two Descriptions: Archive Ratings and PG Soft’s Free Spins",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mahikaslots.com",
+        "path": "/games/lucky-neko",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Lucky Neko’s Two Descriptions: Archive Ratings and PG Soft’s Free Spins",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "pinasslots.com",
+        "path": "/games/lucky-neko",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Lucky Neko: Cascading Symbols, Initial Scatters and the Archive’s Ratings",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "pinasslots.com",
+        "path": "/games/lucky-neko",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Lucky Neko: Cascading Symbols, Initial Scatters and the Archive’s Ratings",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "silahisbet.com",
+        "path": "/games/lucky-neko",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Reading Lucky Neko: Cat Increments, a 6×5 Archive Card and Four Scores",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "silahisbet.com",
+        "path": "/games/lucky-neko",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Reading Lucky Neko: Cat Increments, a 6×5 Archive Card and Four Scores",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "sinagslots.com",
+        "path": "/games/lucky-neko",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Lucky Neko at rumpg: Cat Increments, Source Scores and Four Archive Answers",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "sinagslots.com",
+        "path": "/games/lucky-neko",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Lucky Neko at rumpg: Cat Increments, Source Scores and Four Archive Answers",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/sweet-bonanza",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Sweet Bonanza: 89e’s 21,100× Card and the Tumble-Multiplier Sequence",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/sweet-bonanza",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Sweet Bonanza: 89e’s 21,100× Card and the Tumble-Multiplier Sequence",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mahikaslots.com",
+        "path": "/games/sweet-bonanza",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Sweet Bonanza at 9fgame: Archive Scores, Scatters and Sequence-End Multipliers",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mahikaslots.com",
+        "path": "/games/sweet-bonanza",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Sweet Bonanza at 9fgame: Archive Scores, Scatters and Sequence-End Multipliers",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "pinasslots.com",
+        "path": "/games/sweet-bonanza",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Sweet Bonanza: Anywhere Symbol Counts and the Source’s Four Answers",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "pinasslots.com",
+        "path": "/games/sweet-bonanza",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Sweet Bonanza: Anywhere Symbol Counts and the Source’s Four Answers",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "silahisbet.com",
+        "path": "/games/sweet-bonanza",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Sweet Bonanza at rei99: Source Figures, Tumbles and the End-of-Sequence Rule",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "silahisbet.com",
+        "path": "/games/sweet-bonanza",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Sweet Bonanza at rei99: Source Figures, Tumbles and the End-of-Sequence Rule",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/wolf-gold",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Wolf Gold: Three Scatters, Three Respins and a Separate Jackpot Condition",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "dilagslots.com",
+        "path": "/games/wolf-gold",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Wolf Gold: Three Scatters, Three Respins and a Separate Jackpot Condition",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/wolf-gold",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Wolf Gold: Reading the Money-Symbol Trigger and 15-Position Jackpot",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/wolf-gold",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Wolf Gold: Reading the Money-Symbol Trigger and 15-Position Jackpot",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "habagatbet.com",
+        "path": "/games/wolf-gold",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Wolf Gold: A Combined Giant Symbol and a Resetting Three-Respin Counter",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "habagatbet.com",
+        "path": "/games/wolf-gold",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Wolf Gold: A Combined Giant Symbol and a Resetting Three-Respin Counter",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "silahisbet.com",
+        "path": "/games/wolf-gold",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Resetting to Three: Wolf Gold’s Money Symbols and the Mega Jackpot",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "silahisbet.com",
+        "path": "/games/wolf-gold",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Resetting to Three: Wolf Gold’s Money Symbols and the Mega Jackpot",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/fortune-tiger",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Fortune Tiger: Winning-Symbol Participation and the Archive’s 96.81% Label",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/fortune-tiger",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Fortune Tiger: Winning-Symbol Participation and the Archive’s 96.81% Label",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "habagatbet.com",
+        "path": "/games/fortune-tiger",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Fortune Tiger at w1fff: Five Paylines, Source Scores and the x10 Condition",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "habagatbet.com",
+        "path": "/games/fortune-tiger",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Fortune Tiger at w1fff: Five Paylines, Source Scores and the x10 Condition",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mahikaslots.com",
+        "path": "/games/fortune-tiger",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Fortune Tiger: A 2022 Archive Card, Four Scores and a Conditional Multiplier",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "mahikaslots.com",
+        "path": "/games/fortune-tiger",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Fortune Tiger: A 2022 Archive Card, Four Scores and a Conditional Multiplier",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "pinasslots.com",
+        "path": "/games/fortune-tiger",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Fortune Tiger’s Compact Grid: Source Ratings and Winning-Symbol Participation",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "pinasslots.com",
+        "path": "/games/fortune-tiger",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Fortune Tiger’s Compact Grid: Source Ratings and Winning-Symbol Participation",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "sinagslots.com",
+        "path": "/games/fortune-tiger",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Fortune Tiger at rumpg: Hero Labels, Ranking Claims and the x10 Rule",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "sinagslots.com",
+        "path": "/games/fortune-tiger",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Fortune Tiger at rumpg: Hero Labels, Ranking Claims and the x10 Rule",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 2,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/le-bandit",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Le Bandit’s Feature Labels: 96.34% RTP, Bonus Buy and Noir Artwork",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/le-bandit",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Le Bandit’s Feature Labels: 96.34% RTP, Bonus Buy and Noir Artwork",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "habagatbet.com",
+        "path": "/games/le-bandit",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Le Bandit at w1fff: A Six-Field Card and the Archive’s Volatility Rhetoric",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "habagatbet.com",
+        "path": "/games/le-bandit",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Le Bandit at w1fff: A Six-Field Card and the Archive’s Volatility Rhetoric",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 1,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "mediaPairs": 152,
+  "reviewMode": "description",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-13T04:43:24.376Z",
+    "images": {
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:e3b9632df719090673be6f7aa14ae293f8937995",
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb"
+    }
+  },
+  "runtimeAtRelease": {
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:e3b9632df719090673be6f7aa14ae293f8937995"
+    }
+  },
+  "scope": "PC artifact, twenty-four reviewed reference article bodies, thirty-eight original image positions (twenty-four distinct source files) in152 four-language SVG/JPG pairs, and twenty-four source JPG cover fields only. API/admin images retained from the current runtime. No schema change, data rollback, source-image replacement or other site redesign.",
+  "recovery": {
+    "reportingCommitRevert": "git revert --no-edit release/editorial-source-batch63-20261213",
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:1ee4a8b23a90735ae595d74990a21cb216eeafdc",
+    "databaseRollbackAuthorized": false,
+    "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-63/managed-before.json",
+    "scope": "Preserve articles, messages, database, captures and original/derived media. Reuse a verified runtime containing all referenced JPG assets; do not roll back data without an explicit request."
+  }
+}

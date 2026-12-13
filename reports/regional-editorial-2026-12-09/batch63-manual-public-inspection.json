@@ -1,0 +1,22 @@
+{
+  "reviewedAt": "2026-12-13T05:29:55.052Z",
+  "reviewer": "Codex",
+  "samples": [
+    {
+      "id": "region_art_dilagslots_2eccc028d3ad53",
+      "width": 390,
+      "cropHeight": 1800,
+      "screenshot": "live/inspect-dilagslots.com-chaos-crew-390.png",
+      "observed": "Mobile typography, title, source illustration and source brand mark legible; no clipping."
+    },
+    {
+      "id": "region_art_sinagslots_42009b86bd0082",
+      "width": 1440,
+      "cropHeight": 1100,
+      "screenshot": "live/inspect-sinagslots.com-lucky-neko-1440.png",
+      "observed": "Desktop layout, article header, sidebar and technical-text opening render as expected."
+    }
+  ],
+  "allScreenshotsManuallyViewed": false,
+  "allPublicScenesMachineChecked": 48
+}
