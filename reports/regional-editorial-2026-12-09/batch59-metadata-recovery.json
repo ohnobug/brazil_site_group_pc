@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-13T01:17:12.847Z",
+  "baseline": {
+    "tag": "checkpoint/editorial-batch59-20261213",
+    "commit": "c9ccae0ce2e35e4c2392c346461fbf76335d6bbf",
+    "pushed": true,
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:f6dad83fbaa95f5aa8c6a5127dcef30349e7500c"
+    },
+    "databaseRollbackAuthorized": false
+  },
+  "mediaAssetCommit": "6c22e947b2390534b4ae224ae17de888ff7f851f",
+  "coverMetadataCommit": "57d93fbbf5e812bc6582dfbd4bf3eec46931656b",
+  "scopedCoverMetadataRevert": "git revert --no-edit 57d93fbbf5e812bc6582dfbd4bf3eec46931656b",
+  "scope": "Revert only eight source-cover image fields. Retain all source and derived SVG/JPG assets, article bodies, database, messages, captures and collection records. Do not revert the media asset commit to remove files already referenced by published bodies.",
+  "newSourceImages": 8,
+  "derivedPairs": 32,
+  "databaseRollbackAuthorized": false
+}
