@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-13T02:42:40.055Z",
+  "baseline": {
+    "tag": "checkpoint/editorial-batch61-20261213",
+    "commit": "13d9ef31498804cf6af667672303ae71bff02057",
+    "pushed": true,
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:13d9ef31498804cf6af667672303ae71bff02057"
+    },
+    "runtimeSnapshotMustRefreshAfterBatch60": false,
+    "databaseRollbackAuthorized": false,
+    "runtimeSnapshotAt": "2026-12-13T02:12:42.507Z",
+    "precedingAcceptedBatch": 60
+  },
+  "mediaAssetCommit": "7976b2d3b5378513cf4f0f5abeff4a128b2ffb1c",
+  "coverMetadataCommit": "30847b4aa82d3311a4ba08c6093c0dfc76c56e18",
+  "scopedCoverMetadataRevert": "git revert --no-edit 30847b4aa82d3311a4ba08c6093c0dfc76c56e18",
+  "scope": "Only24 reviewed cover fields. Preserve all original and derived images, article bodies, database, stored messages and captures. If later edits cause a conflict, merge these24 ID-scoped image fields using metadata-changes.json; never replace the entire profile file or remove referenced assets.",
+  "sourceImagePositions": 24,
+  "distinctSourceImages": 22,
+  "derivedPairs": 96,
+  "databaseRollbackAuthorized": false
+}
