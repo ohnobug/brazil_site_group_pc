@@ -1,0 +1,23 @@
+{
+  "generatedAt": "2026-12-13T00:58:25.323Z",
+  "passed": true,
+  "actualPublicCaptures": true,
+  "pairs": [
+    {
+      "id": "region_art_hiwagabet_23f4b789500390",
+      "domain": "hiwagabet.com",
+      "path": "/guides/finding-provider-support",
+      "width": 1440,
+      "before": "../baseline/hiwagabet.com-finding-provider-support-1440.png",
+      "after": "../live/hiwagabet.com-finding-provider-support-1440.png"
+    },
+    {
+      "id": "region_art_hiwagabet_23f4b789500390",
+      "domain": "hiwagabet.com",
+      "path": "/guides/finding-provider-support",
+      "width": 390,
+      "before": "../baseline/hiwagabet.com-finding-provider-support-390.png",
+      "after": "../live/hiwagabet.com-finding-provider-support-390.png"
+    }
+  ]
+}
