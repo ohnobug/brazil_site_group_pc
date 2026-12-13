@@ -1,0 +1,1489 @@
+{
+  "completedAt": "2026-12-13T01:31:25.937Z",
+  "batch": "59",
+  "newUniqueArticles": 8,
+  "cumulativePublished": 572,
+  "revision": "6a690f629f77d5e7c61923b277167bcd13fd37de",
+  "reviewedAssetsRevision": "57d93fbbf5e812bc6582dfbd4bf3eec46931656b",
+  "gitBaseline": {
+    "tag": "checkpoint/editorial-batch59-20261213",
+    "commit": "c9ccae0ce2e35e4c2392c346461fbf76335d6bbf"
+  },
+  "approval": {
+    "reviewedAt": "2026-12-13T01:13:58.861Z",
+    "reviewer": "Codex",
+    "automatedModelApproval": false,
+    "approvedDirectory": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/59/approved",
+    "records": [
+      {
+        "id": "region_art_sinagslots_5090475304c8c1",
+        "domain": "sinagslots.com",
+        "path": "/games/wolf-gold",
+        "language": "en-PH",
+        "bodySha256": "b66bf507b8ff24f8111ddd36c0455a06461fbd404c2d964994304f70eb147fc7",
+        "words": 561,
+        "minimumSourceWords": 77,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_perlasslots_4a2b98076d1d33",
+        "domain": "perlasslots.com",
+        "path": "/games/farmstead-fortune",
+        "language": "en-PH",
+        "bodySha256": "f3c3af37769991620f641037fb98a5e3138da768ce98c12aaa06daa19a551062",
+        "words": 827,
+        "minimumSourceWords": 326,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_gintoslots_71e041dbd9e6aa",
+        "domain": "gintoslots.com",
+        "path": "/games/ways-of-the-qilin",
+        "language": "en-PH",
+        "bodySha256": "480f74b2194c12de7a9ee0406dd99f41646b5b31734f8b0dc42e50e7c73c8864",
+        "words": 838,
+        "minimumSourceWords": 84,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_talaslots_7fc4de14c0eca5",
+        "domain": "talaslots.com",
+        "path": "/games/butterfly-blossom",
+        "language": "en-PH",
+        "bodySha256": "dce9486260448904dc2f3e1dddf65b2c1d47b023112775e4180fa71a016fb4bf",
+        "words": 750,
+        "minimumSourceWords": 195,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_alonslots_a1736bd6aa02a3",
+        "domain": "alonslots.com",
+        "path": "/games/dragon-hatch-2",
+        "language": "en-PH",
+        "bodySha256": "0d5ed5127c438a7e74ece264eece7351d489cbdc82581f16af506cf5aa3002d6",
+        "words": 844,
+        "minimumSourceWords": 311,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_ligayaslots_72513c26a182b7",
+        "domain": "ligayaslots.com",
+        "path": "/games/legend-of-perseus",
+        "language": "en-PH",
+        "bodySha256": "bb66d9fd36fc824a30d7ff5a4767d3b0ce1974327638466aa5ac58d32c1b5180",
+        "words": 629,
+        "minimumSourceWords": 123,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_kislapslots_9acdc2c381cb78",
+        "domain": "kislapslots.com",
+        "path": "/games/jungle-delight",
+        "language": "en-PH",
+        "bodySha256": "4dc5da92403b8bed8b6fadad0e57ea6413982665deb6effc579df712c6ef1113",
+        "words": 898,
+        "minimumSourceWords": 317,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      },
+      {
+        "id": "region_art_bituinslots_a39acba23a5caf",
+        "domain": "bituinslots.com",
+        "path": "/games/grimms-bounty-hansel-gretel",
+        "language": "en-PH",
+        "bodySha256": "7a5c00527fb52b4ccbc4113b48b2d25f48f75aa84cb737fcaf0e08a7e9c73a18",
+        "words": 588,
+        "minimumSourceWords": 137,
+        "sourceExtractionVersion": 2,
+        "sourceImagePositions": 1
+      }
+    ]
+  },
+  "sourceCoverMetadataRecovery": {
+    "at": "2026-12-13T01:17:12.847Z",
+    "baseline": {
+      "tag": "checkpoint/editorial-batch59-20261213",
+      "commit": "c9ccae0ce2e35e4c2392c346461fbf76335d6bbf",
+      "pushed": true,
+      "images": {
+        "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+        "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+        "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:f6dad83fbaa95f5aa8c6a5127dcef30349e7500c"
+      },
+      "databaseRollbackAuthorized": false
+    },
+    "mediaAssetCommit": "6c22e947b2390534b4ae224ae17de888ff7f851f",
+    "coverMetadataCommit": "57d93fbbf5e812bc6582dfbd4bf3eec46931656b",
+    "scopedCoverMetadataRevert": "git revert --no-edit 57d93fbbf5e812bc6582dfbd4bf3eec46931656b",
+    "scope": "Revert only eight source-cover image fields. Retain all source and derived SVG/JPG assets, article bodies, database, messages, captures and collection records. Do not revert the media asset commit to remove files already referenced by published bodies.",
+    "newSourceImages": 8,
+    "derivedPairs": 32,
+    "databaseRollbackAuthorized": false
+  },
+  "baseline": {
+    "checkedAt": "2026-12-13T01:16:08.508Z",
+    "passed": true,
+    "scenes": 16,
+    "scope": "Actual public pages before batch59; full current body text matched frozen published snapshot, no batch59 images present.",
+    "results": [
+      {
+        "id": "region_art_perlasslots_4a2b98076d1d33",
+        "domain": "perlasslots.com",
+        "path": "/games/farmstead-fortune",
+        "width": 1440,
+        "title": "Farmstead Fortune · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "perlasslots.com-farmstead-fortune-1440.png"
+      },
+      {
+        "id": "region_art_sinagslots_5090475304c8c1",
+        "domain": "sinagslots.com",
+        "path": "/games/wolf-gold",
+        "width": 1440,
+        "title": "Wolf Gold · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "sinagslots.com-wolf-gold-1440.png"
+      },
+      {
+        "id": "region_art_sinagslots_5090475304c8c1",
+        "domain": "sinagslots.com",
+        "path": "/games/wolf-gold",
+        "width": 390,
+        "title": "Wolf Gold · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "sinagslots.com-wolf-gold-390.png"
+      },
+      {
+        "id": "region_art_perlasslots_4a2b98076d1d33",
+        "domain": "perlasslots.com",
+        "path": "/games/farmstead-fortune",
+        "width": 390,
+        "title": "Farmstead Fortune · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "perlasslots.com-farmstead-fortune-390.png"
+      },
+      {
+        "id": "region_art_gintoslots_71e041dbd9e6aa",
+        "domain": "gintoslots.com",
+        "path": "/games/ways-of-the-qilin",
+        "width": 390,
+        "title": "Ways of the Qilin · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "gintoslots.com-ways-of-the-qilin-390.png"
+      },
+      {
+        "id": "region_art_gintoslots_71e041dbd9e6aa",
+        "domain": "gintoslots.com",
+        "path": "/games/ways-of-the-qilin",
+        "width": 1440,
+        "title": "Ways of the Qilin · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "gintoslots.com-ways-of-the-qilin-1440.png"
+      },
+      {
+        "id": "region_art_talaslots_7fc4de14c0eca5",
+        "domain": "talaslots.com",
+        "path": "/games/butterfly-blossom",
+        "width": 1440,
+        "title": "Butterfly Blossom · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "talaslots.com-butterfly-blossom-1440.png"
+      },
+      {
+        "id": "region_art_talaslots_7fc4de14c0eca5",
+        "domain": "talaslots.com",
+        "path": "/games/butterfly-blossom",
+        "width": 390,
+        "title": "Butterfly Blossom · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "talaslots.com-butterfly-blossom-390.png"
+      },
+      {
+        "id": "region_art_alonslots_a1736bd6aa02a3",
+        "domain": "alonslots.com",
+        "path": "/games/dragon-hatch-2",
+        "width": 1440,
+        "title": "Dragon Hatch 2 · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "alonslots.com-dragon-hatch-2-1440.png"
+      },
+      {
+        "id": "region_art_alonslots_a1736bd6aa02a3",
+        "domain": "alonslots.com",
+        "path": "/games/dragon-hatch-2",
+        "width": 390,
+        "title": "Dragon Hatch 2 · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "alonslots.com-dragon-hatch-2-390.png"
+      },
+      {
+        "id": "region_art_ligayaslots_72513c26a182b7",
+        "domain": "ligayaslots.com",
+        "path": "/games/legend-of-perseus",
+        "width": 390,
+        "title": "Legend of Perseus · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "ligayaslots.com-legend-of-perseus-390.png"
+      },
+      {
+        "id": "region_art_ligayaslots_72513c26a182b7",
+        "domain": "ligayaslots.com",
+        "path": "/games/legend-of-perseus",
+        "width": 1440,
+        "title": "Legend of Perseus · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "ligayaslots.com-legend-of-perseus-1440.png"
+      },
+      {
+        "id": "region_art_kislapslots_9acdc2c381cb78",
+        "domain": "kislapslots.com",
+        "path": "/games/jungle-delight",
+        "width": 390,
+        "title": "Jungle Delight · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "kislapslots.com-jungle-delight-390.png"
+      },
+      {
+        "id": "region_art_kislapslots_9acdc2c381cb78",
+        "domain": "kislapslots.com",
+        "path": "/games/jungle-delight",
+        "width": 1440,
+        "title": "Jungle Delight · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "kislapslots.com-jungle-delight-1440.png"
+      },
+      {
+        "id": "region_art_bituinslots_a39acba23a5caf",
+        "domain": "bituinslots.com",
+        "path": "/games/grimms-bounty-hansel-gretel",
+        "width": 1440,
+        "title": "Grimms' Bounty: Hansel & Gretel · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "bituinslots.com-grimms-bounty-hansel-gretel-1440.png"
+      },
+      {
+        "id": "region_art_bituinslots_a39acba23a5caf",
+        "domain": "bituinslots.com",
+        "path": "/games/grimms-bounty-hansel-gretel",
+        "width": 390,
+        "title": "Grimms' Bounty: Hansel & Gretel · Features and game guide",
+        "language": "en-PH",
+        "oldBodyTextMatched": true,
+        "bodyImages": 1,
+        "screenshot": "bituinslots.com-grimms-bounty-hansel-gretel-390.png"
+      }
+    ]
+  },
+  "sourceCoverLiveChecks": {
+    "checkedAt": "2026-12-13T01:31:24.720Z",
+    "results": [
+      {
+        "key": "sinagslots",
+        "domain": "sinagslots.com",
+        "design": "catalog-market",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "sinagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 9,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "sinagslots",
+        "domain": "sinagslots.com",
+        "design": "catalog-market",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "sinagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 9,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "sinagslots",
+        "domain": "sinagslots.com",
+        "design": "catalog-market",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "sinagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 9,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "sinagslots",
+        "domain": "sinagslots.com",
+        "design": "catalog-market",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "sinagslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 9,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "perlasslots",
+        "domain": "perlasslots.com",
+        "design": "brand-rail",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "perlasslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 15,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "perlasslots",
+        "domain": "perlasslots.com",
+        "design": "brand-rail",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "perlasslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 15,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "perlasslots",
+        "domain": "perlasslots.com",
+        "design": "brand-rail",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "perlasslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 15,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "perlasslots",
+        "domain": "perlasslots.com",
+        "design": "brand-rail",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "perlasslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 15,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "gintoslots",
+        "domain": "gintoslots.com",
+        "design": "cover-collage",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "gintoslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 15,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "gintoslots",
+        "domain": "gintoslots.com",
+        "design": "cover-collage",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "gintoslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 15,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "gintoslots",
+        "domain": "gintoslots.com",
+        "design": "cover-collage",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "gintoslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 15,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "gintoslots",
+        "domain": "gintoslots.com",
+        "design": "cover-collage",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "gintoslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 15,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "talaslots",
+        "domain": "talaslots.com",
+        "design": "bulletin-desk",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "talaslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 16,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "talaslots",
+        "domain": "talaslots.com",
+        "design": "bulletin-desk",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "talaslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 16,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "talaslots",
+        "domain": "talaslots.com",
+        "design": "bulletin-desk",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "talaslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 16,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "talaslots",
+        "domain": "talaslots.com",
+        "design": "bulletin-desk",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "talaslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 16,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "alonslots",
+        "domain": "alonslots.com",
+        "design": "image-index",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "alonslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 15,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "alonslots",
+        "domain": "alonslots.com",
+        "design": "image-index",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "alonslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 15,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "alonslots",
+        "domain": "alonslots.com",
+        "design": "image-index",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "alonslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 15,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "alonslots",
+        "domain": "alonslots.com",
+        "design": "image-index",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "alonslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 15,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "ligayaslots",
+        "domain": "ligayaslots.com",
+        "design": "chapter-journey",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "ligayaslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "ligayaslots",
+        "domain": "ligayaslots.com",
+        "design": "chapter-journey",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "ligayaslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "ligayaslots",
+        "domain": "ligayaslots.com",
+        "design": "chapter-journey",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "ligayaslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "ligayaslots",
+        "domain": "ligayaslots.com",
+        "design": "chapter-journey",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "ligayaslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 12,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "kislapslots",
+        "domain": "kislapslots.com",
+        "design": "opening-spread",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "kislapslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "kislapslots",
+        "domain": "kislapslots.com",
+        "design": "opening-spread",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "kislapslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "kislapslots",
+        "domain": "kislapslots.com",
+        "design": "opening-spread",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "kislapslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "kislapslots",
+        "domain": "kislapslots.com",
+        "design": "opening-spread",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "kislapslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "bituinslots",
+        "domain": "bituinslots.com",
+        "design": "window-panels",
+        "width": 1440,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "bituinslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "bituinslots",
+        "domain": "bituinslots.com",
+        "design": "window-panels",
+        "width": 1024,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "bituinslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "bituinslots",
+        "domain": "bituinslots.com",
+        "design": "window-panels",
+        "width": 768,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "bituinslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      },
+      {
+        "key": "bituinslots",
+        "domain": "bituinslots.com",
+        "design": "window-panels",
+        "width": 390,
+        "home": {
+          "overflow": false,
+          "h1": 1,
+          "language": "en-PH",
+          "design": "bituinslots",
+          "broken": []
+        },
+        "article": {
+          "overflow": false,
+          "broken": [],
+          "paragraphs": 13,
+          "h1": 1
+        },
+        "search": 1,
+        "passed": true,
+        "errors": []
+      }
+    ]
+  },
+  "publicSourcePixels": {
+    "checkedAt": "2026-12-13T01:28:54.500Z",
+    "passed": true,
+    "inspectedRecoveredArticles": 8,
+    "articlesWithMissingSourceImages": 0,
+    "uniqueMissingSourceImages": 0,
+    "scope": "The eight new source-based game pages in batch59. Actual full public article text, decoded images and HTTP-served JPG bytes matched reviewed plans and full-capture source hashes. Does not claim all60 homepages or all unreviewed articles are complete.",
+    "results": [
+      {
+        "id": "region_art_perlasslots_4a2b98076d1d33",
+        "domain": "perlasslots.com",
+        "path": "/games/farmstead-fortune",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 6,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://perlasslots.com/editorial/20261209-batch59/perlasslots/farmstead-fortune.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1256,
+            "servedSha256": "d42728e4924da9e8c45e4588f48a4e57018ed60bfe58b00f4fac55d60805035e",
+            "sourceSha256": "707d4f7a00773b1d916981d36d99c2e9cf06ae6d13ed66db23208bfe9586c336"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_sinagslots_5090475304c8c1",
+        "domain": "sinagslots.com",
+        "path": "/games/wolf-gold",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://sinagslots.com/editorial/20261209-batch59/sinagslots/wolf-gold.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "3d606b9f411498b7a20436372e39e82ace405e16f13198f1981672060fa2bf46",
+            "sourceSha256": "0afa26144a5c83dd53e9c9234158c2cc08f0ca560b2169c282dd70025130092a"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_gintoslots_71e041dbd9e6aa",
+        "domain": "gintoslots.com",
+        "path": "/games/ways-of-the-qilin",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 2,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://gintoslots.com/editorial/20261209-batch59/gintoslots/ways-of-the-qilin.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "adeae2b5803a2b2a9cf5d4fac42e3a1185d99db1692790c54247b445ecdb9640",
+            "sourceSha256": "1a0dbed0fa9be8c68f821bb18d446cf2ba82fa1f095273bc08b05cd6de3cd1af"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_ligayaslots_72513c26a182b7",
+        "domain": "ligayaslots.com",
+        "path": "/games/legend-of-perseus",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 4,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://ligayaslots.com/editorial/20261209-batch59/ligayaslots/legend-of-perseus.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1256,
+            "servedSha256": "0af06da2c49ce961791784c4143fdab31903818793fca13a134a236dfa780e62",
+            "sourceSha256": "ac4a876c504a3a3f65947285d2d23f2d8805974dfcf4fe03c37c6ac3d8755a89"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_talaslots_7fc4de14c0eca5",
+        "domain": "talaslots.com",
+        "path": "/games/butterfly-blossom",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 5,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://talaslots.com/editorial/20261209-batch59/talaslots/butterfly-blossom.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1256,
+            "servedSha256": "04754ea265c54458ab0d80d461bd5182e875a5731dad9cad187393b260dbc3bb",
+            "sourceSha256": "7c1ae45a5801e7199a6c7ee3ac0d9b2265d49809fc7ffb72ad39091109281418"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_alonslots_a1736bd6aa02a3",
+        "domain": "alonslots.com",
+        "path": "/games/dragon-hatch-2",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 6,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://alonslots.com/editorial/20261209-batch59/alonslots/dragon-hatch-2.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1256,
+            "servedSha256": "b6777e6695c9f8e3575a72cc1706a679495bee72e27bd2df180cb5659dbad646",
+            "sourceSha256": "a594729aa0d40d1099a7b8c875f38c53306a06dce2b112f7e4dbb1f458b063c8"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_kislapslots_9acdc2c381cb78",
+        "domain": "kislapslots.com",
+        "path": "/games/jungle-delight",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 6,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://kislapslots.com/editorial/20261209-batch59/kislapslots/jungle-delight.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1256,
+            "servedSha256": "03a86d0a842f792179665478e0ea1ed5a969f87c036a2aa15898452799e6d17a",
+            "sourceSha256": "a4198aa3bff83fdeaa887d6eae06e0e4a1a893f8bbad510106f99258142ca848"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_bituinslots_a39acba23a5caf",
+        "domain": "bituinslots.com",
+        "path": "/games/grimms-bounty-hansel-gretel",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 5,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://bituinslots.com/editorial/20261209-batch59/bituinslots/grimms-bounty-hansel-gretel.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1256,
+            "servedSha256": "557c823c7a19418bac39bd7398af1c919ff4c74a6db6aef6031b09d6f7b5d0bf",
+            "sourceSha256": "40068808796433f111d0ba6aa5796977d190f1e733046a5295fdf388d1d26896"
+          }
+        ],
+        "missingUniqueHashes": []
+      }
+    ]
+  },
+  "production": {
+    "action": "promote",
+    "completedAt": "2026-12-13T01:26:15.541238+00:00",
+    "before": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:f6dad83fbaa95f5aa8c6a5127dcef30349e7500c"
+    },
+    "after": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:6a690f629f77d5e7c61923b277167bcd13fd37de"
+    },
+    "digests": {
+      "pc": [
+        "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:270bb0ab81009cde91ba67310003c8de7867294d75d2f4bd7cb26f36ae15ef46"
+      ]
+    },
+    "checkpoint": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-59/release-20261213T012532Z",
+    "databaseRollback": false,
+    "databaseSchemaMutation": false
+  },
+  "nativeVerification": [
+    {
+      "event": "verified",
+      "articles": 8,
+      "totals": {
+        "sites": 115,
+        "articles": 17677,
+        "published": 17677,
+        "analytics_sites": 115
+      },
+      "sourceImagesUnchanged": true,
+      "urlsPreserved": true
+    }
+  ],
+  "liveChecks": {
+    "startedAt": "2026-12-13T01:27:52.921Z",
+    "checkedAt": "2026-12-13T01:28:27.243Z",
+    "durationMs": 34322,
+    "packetSha256": "cf1a265205ba99c1bc828652c520fd81cec38bcde6eb8fed0e400c0ae57311bb",
+    "concurrency": 3,
+    "passed": true,
+    "scenes": 16,
+    "results": [
+      {
+        "domain": "sinagslots.com",
+        "path": "/games/wolf-gold",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Wolf Gold: Pragmatic Play's Western Slot and Its Documented Features",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "sinagslots.com",
+        "path": "/games/wolf-gold",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Wolf Gold: Pragmatic Play's Western Slot and Its Documented Features",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/games/farmstead-fortune",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Farmstead Fortune: Source Specifications, Bonus Features and Rules",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "perlasslots.com",
+        "path": "/games/farmstead-fortune",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Farmstead Fortune: Source Specifications, Bonus Features and Rules",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/ways-of-the-qilin",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Ways of the Qilin: How the Free-Spin Multiplier Really Works",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "gintoslots.com",
+        "path": "/games/ways-of-the-qilin",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Ways of the Qilin: How the Free-Spin Multiplier Really Works",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "talaslots.com",
+        "path": "/games/butterfly-blossom",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Butterfly Blossom: Source Figures and the Free-Spin Multiplier Description",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "talaslots.com",
+        "path": "/games/butterfly-blossom",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Butterfly Blossom: Source Figures and the Free-Spin Multiplier Description",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "alonslots.com",
+        "path": "/games/dragon-hatch-2",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Dragon Hatch 2 by PG Soft: Features, Specs, and How to Find It",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "alonslots.com",
+        "path": "/games/dragon-hatch-2",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Dragon Hatch 2 by PG Soft: Features, Specs, and How to Find It",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "ligayaslots.com",
+        "path": "/games/legend-of-perseus",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Legend of Perseus: Source Figures, Multiplier Collection and Stake Arithmetic",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "ligayaslots.com",
+        "path": "/games/legend-of-perseus",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Legend of Perseus: Source Figures, Multiplier Collection and Stake Arithmetic",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "kislapslots.com",
+        "path": "/games/jungle-delight",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Jungle Delight: Source Card, Mystery Boxes and Free-Spin Features",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "kislapslots.com",
+        "path": "/games/jungle-delight",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Jungle Delight: Source Card, Mystery Boxes and Free-Spin Features",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bituinslots.com",
+        "path": "/games/grimms-bounty-hansel-gretel",
+        "width": 1440,
+        "language": "en-PH",
+        "title": "Grimms' Bounty: Hansel & Gretel — Source Card and Symbol Collection",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      },
+      {
+        "domain": "bituinslots.com",
+        "path": "/games/grimms-bounty-hansel-gretel",
+        "width": 390,
+        "language": "en-PH",
+        "title": "Grimms' Bounty: Hansel & Gretel — Source Card and Symbol Collection",
+        "originalUrlPreserved": true,
+        "publishedTextMatched": true,
+        "jpgIllustrations": true,
+        "bodyImages": 1,
+        "sourceLinks": 2,
+        "overflow": false,
+        "brokenImages": 0
+      }
+    ]
+  },
+  "mediaPairs": 32,
+  "reviewMode": "description",
+  "runtimeBefore": {
+    "checkedAt": "2026-12-13T01:14:57.152Z",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:f6dad83fbaa95f5aa8c6a5127dcef30349e7500c"
+    },
+    "containers": {
+      "pc": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:f6dad83fbaa95f5aa8c6a5127dcef30349e7500c",
+        "id": "sha256:4f7b3088dcc90aee8330b8713a3f4fb52056df3d62a6b074001a94b4e2e54874",
+        "status": "running"
+      },
+      "admin": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+        "id": "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
+        "status": "running"
+      },
+      "api": {
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+        "id": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
+        "status": "running"
+      }
+    }
+  },
+  "runtimeAtRelease": {
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:f6dad83fbaa95f5aa8c6a5127dcef30349e7500c"
+    }
+  },
+  "scope": "PC artifact, eight reviewed game article bodies, eight original image positions (eight distinct source files) in32 four-language SVG/JPG pairs, and eight source JPG cover fields only. API/admin images retained from the current runtime. No schema change, data rollback, source-image replacement or other site redesign.",
+  "recovery": {
+    "reportingCommitRevert": "git revert --no-edit release/editorial-source-batch59-20261213",
+    "preferredVerifiedPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:6a690f629f77d5e7c61923b277167bcd13fd37de",
+    "databaseRollbackAuthorized": false,
+    "nativeBackup": "/opt/brazil-site-group/backups/local-model-editorial-20261209/batch-59/managed-before.json",
+    "scope": "Preserve articles, messages, database, captures and original/derived media. Reuse a verified runtime containing all referenced JPG assets; do not roll back data without an explicit request."
+  }
+}

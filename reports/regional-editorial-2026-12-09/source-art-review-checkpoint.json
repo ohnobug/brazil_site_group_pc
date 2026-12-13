@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-13T01:32:26.749Z",
+  "baselineTag": "checkpoint/editorial-art-review-20261213",
+  "baselineCommit": "46ecb8ec139149fbfaf40e8b822c568e417da5bd",
+  "codeCommits": [
+    "093a745279010b0d3c8d73709ce8c8545463a699",
+    "a6a4ad32c9b0969702ffeb2831c24871e185af5f"
+  ],
+  "scopedCodeRevert": "git revert --no-edit a6a4ad32c9b0969702ffeb2831c24871e185af5f 093a745279010b0d3c8d73709ce8c8545463a699",
+  "reviewerPid": 62088,
+  "reviewerWaitsFor": "source-art-caption-localization completed with active=0 and lock removed",
+  "concurrency": 6,
+  "publicationAuthorized": false,
+  "scope": "One finite advisory semantic/translation pass against supplied observations and later root visual notes. Not direct vision or publication approval. Retain all articles, media, sources and model results; no database rollback."
+}
