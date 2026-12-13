@@ -1,0 +1,1636 @@
+{
+  "completedAt": "2026-12-13T03:16:10.957Z",
+  "cumulativeAccepted": 604,
+  "remaining": 994,
+  "newUniqueAccepted": 24,
+  "words": 33842,
+  "sourceMinimum": 27003,
+  "manualPublicReview": {
+    "reviewedAt": "2026-12-13T03:15:38.968Z",
+    "reviewer": "Codex",
+    "actualPublicCropsVisuallyViewed": [
+      {
+        "domain": "sinagslots.com",
+        "path": "/policies/using-this-information-website",
+        "width": 390,
+        "scope": "First1800pixels of full current public screenshot"
+      },
+      {
+        "domain": "davaoslots.com",
+        "path": "/accounts/account-registration-checklist",
+        "width": 1440,
+        "scope": "First1100pixels of full current public screenshot"
+      }
+    ],
+    "all24FullPublicBodiesCheckedByBrowser": true,
+    "actualPublicDesktopMobileScenes": 48,
+    "sourceImagesVisuallyReviewed": 24,
+    "noClaimEveryScreenshotManuallyViewed": true
+  },
+  "sourceSectionAcceptance": {
+    "checkedAt": "2026-12-13T03:11:17.208Z",
+    "live": true,
+    "passed": true,
+    "pages": 24,
+    "sourceAnchors": 234,
+    "sectionLinksClicked": 168,
+    "results": [
+      {
+        "id": "region_art_gintoslots_c218f352a1d438",
+        "domain": "gintoslots.com",
+        "path": "/policies/using-this-information-website",
+        "checkedSourceAnchors": 12,
+        "selfSectionLinksClicked": 12,
+        "passed": true
+      },
+      {
+        "id": "region_art_sinagslots_eb8eaeb2c96aa3",
+        "domain": "sinagslots.com",
+        "path": "/policies/privacy-and-visit-statistics",
+        "checkedSourceAnchors": 12,
+        "selfSectionLinksClicked": 12,
+        "passed": true
+      },
+      {
+        "id": "region_art_sinagslots_c218f352a1d438",
+        "domain": "sinagslots.com",
+        "path": "/policies/using-this-information-website",
+        "checkedSourceAnchors": 12,
+        "selfSectionLinksClicked": 12,
+        "passed": true
+      },
+      {
+        "id": "region_art_gintoslots_eb8eaeb2c96aa3",
+        "domain": "gintoslots.com",
+        "path": "/policies/privacy-and-visit-statistics",
+        "checkedSourceAnchors": 12,
+        "selfSectionLinksClicked": 12,
+        "passed": true
+      },
+      {
+        "id": "region_art_pinasslots_c218f352a1d438",
+        "domain": "pinasslots.com",
+        "path": "/policies/using-this-information-website",
+        "checkedSourceAnchors": 12,
+        "selfSectionLinksClicked": 12,
+        "passed": true
+      },
+      {
+        "id": "region_art_pinasslots_eb8eaeb2c96aa3",
+        "domain": "pinasslots.com",
+        "path": "/policies/privacy-and-visit-statistics",
+        "checkedSourceAnchors": 12,
+        "selfSectionLinksClicked": 12,
+        "passed": true
+      },
+      {
+        "id": "region_art_mahikaslots_c218f352a1d438",
+        "domain": "mahikaslots.com",
+        "path": "/policies/using-this-information-website",
+        "checkedSourceAnchors": 12,
+        "selfSectionLinksClicked": 12,
+        "passed": true
+      },
+      {
+        "id": "region_art_mahikaslots_eb8eaeb2c96aa3",
+        "domain": "mahikaslots.com",
+        "path": "/policies/privacy-and-visit-statistics",
+        "checkedSourceAnchors": 12,
+        "selfSectionLinksClicked": 12,
+        "passed": true
+      },
+      {
+        "id": "region_art_dilagslots_c218f352a1d438",
+        "domain": "dilagslots.com",
+        "path": "/policies/using-this-information-website",
+        "checkedSourceAnchors": 12,
+        "selfSectionLinksClicked": 12,
+        "passed": true
+      },
+      {
+        "id": "region_art_dilagslots_eb8eaeb2c96aa3",
+        "domain": "dilagslots.com",
+        "path": "/policies/privacy-and-visit-statistics",
+        "checkedSourceAnchors": 12,
+        "selfSectionLinksClicked": 12,
+        "passed": true
+      },
+      {
+        "id": "region_art_silahisbet_c218f352a1d438",
+        "domain": "silahisbet.com",
+        "path": "/policies/using-this-information-website",
+        "checkedSourceAnchors": 12,
+        "selfSectionLinksClicked": 12,
+        "passed": true
+      },
+      {
+        "id": "region_art_silahisbet_eb8eaeb2c96aa3",
+        "domain": "silahisbet.com",
+        "path": "/policies/privacy-and-visit-statistics",
+        "checkedSourceAnchors": 12,
+        "selfSectionLinksClicked": 12,
+        "passed": true
+      },
+      {
+        "id": "region_art_habagatbet_c218f352a1d438",
+        "domain": "habagatbet.com",
+        "path": "/policies/using-this-information-website",
+        "checkedSourceAnchors": 12,
+        "selfSectionLinksClicked": 12,
+        "passed": true
+      },
+      {
+        "id": "region_art_habagatbet_eb8eaeb2c96aa3",
+        "domain": "habagatbet.com",
+        "path": "/policies/privacy-and-visit-statistics",
+        "checkedSourceAnchors": 12,
+        "selfSectionLinksClicked": 12,
+        "passed": true
+      },
+      {
+        "id": "region_art_bituinslots_fa0068e38cf957",
+        "domain": "bituinslots.com",
+        "path": "/guides/betting-terms-and-personal-limits",
+        "checkedSourceAnchors": 6,
+        "selfSectionLinksClicked": 0,
+        "passed": true
+      },
+      {
+        "id": "region_art_bituinslots_9b296c7ddf9ce3",
+        "domain": "bituinslots.com",
+        "path": "/payments/payment-checks-and-transaction-records",
+        "checkedSourceAnchors": 5,
+        "selfSectionLinksClicked": 0,
+        "passed": true
+      },
+      {
+        "id": "region_art_mutyaslots_846b3460b625ad",
+        "domain": "mutyaslots.com",
+        "path": "/accounts/account-access-and-security",
+        "checkedSourceAnchors": 7,
+        "selfSectionLinksClicked": 0,
+        "passed": true
+      },
+      {
+        "id": "region_art_mutyaslots_a906b81eea6321",
+        "domain": "mutyaslots.com",
+        "path": "/offers/understanding-offer-conditions",
+        "checkedSourceAnchors": 7,
+        "selfSectionLinksClicked": 0,
+        "passed": true
+      },
+      {
+        "id": "region_art_mutyaslots_9b296c7ddf9ce3",
+        "domain": "mutyaslots.com",
+        "path": "/payments/payment-checks-and-transaction-records",
+        "checkedSourceAnchors": 7,
+        "selfSectionLinksClicked": 0,
+        "passed": true
+      },
+      {
+        "id": "region_art_luzonslots_5ea496afdccf97",
+        "domain": "luzonslots.com",
+        "path": "/accounts/account-registration-checklist",
+        "checkedSourceAnchors": 8,
+        "selfSectionLinksClicked": 0,
+        "passed": true
+      },
+      {
+        "id": "region_art_davaoslots_5ea496afdccf97",
+        "domain": "davaoslots.com",
+        "path": "/accounts/account-registration-checklist",
+        "checkedSourceAnchors": 8,
+        "selfSectionLinksClicked": 0,
+        "passed": true
+      },
+      {
+        "id": "region_art_visayasslots_5ea496afdccf97",
+        "domain": "visayasslots.com",
+        "path": "/accounts/account-registration-checklist",
+        "checkedSourceAnchors": 8,
+        "selfSectionLinksClicked": 0,
+        "passed": true
+      },
+      {
+        "id": "region_art_luzonslots_348afb898dadb4",
+        "domain": "luzonslots.com",
+        "path": "/mobile/checking-mobile-download-safety",
+        "checkedSourceAnchors": 5,
+        "selfSectionLinksClicked": 0,
+        "passed": true
+      },
+      {
+        "id": "region_art_visayasslots_348afb898dadb4",
+        "domain": "visayasslots.com",
+        "path": "/mobile/checking-mobile-download-safety",
+        "checkedSourceAnchors": 5,
+        "selfSectionLinksClicked": 0,
+        "passed": true
+      }
+    ]
+  },
+  "publicSourcePixels": {
+    "checkedAt": "2026-12-13T03:11:58.867Z",
+    "passed": true,
+    "inspectedRecoveredArticles": 24,
+    "articlesWithMissingSourceImages": 0,
+    "uniqueMissingSourceImages": 0,
+    "scope": "The twenty-four new source-based policy and guide pages in batch61. Actual full public article text, decoded images and HTTP-served JPG bytes matched reviewed plans and full-capture source hashes. Does not claim all60 homepages or all unreviewed articles are complete.",
+    "results": [
+      {
+        "id": "region_art_sinagslots_c218f352a1d438",
+        "domain": "sinagslots.com",
+        "path": "/policies/using-this-information-website",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 12,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://sinagslots.com/editorial/20261209-batch61/sinagslots/using-this-information-website.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "e8bc6ec0d8ed42a4cfa83b5eb6ce00612ebbe074c6aca7957d964d76355cca89",
+            "sourceSha256": "c2448441b179af27d153348ca693bb77c292e73381e87f859286022b778f3adb"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_gintoslots_c218f352a1d438",
+        "domain": "gintoslots.com",
+        "path": "/policies/using-this-information-website",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 12,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://gintoslots.com/editorial/20261209-batch61/gintoslots/using-this-information-website.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "c14beb62e85226456d04823864f28f07dfc040797ea19fcd81c162671a665ce7",
+            "sourceSha256": "6b5659365a7b2959f6be2d9ecce5372c7882b07fc24a3d4699318378e10371ae"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_sinagslots_eb8eaeb2c96aa3",
+        "domain": "sinagslots.com",
+        "path": "/policies/privacy-and-visit-statistics",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 12,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://sinagslots.com/editorial/20261209-batch61/sinagslots/privacy-and-visit-statistics.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "8ce64921238fada322cdb99aadcd1ef76c86de2b1c743bffbd7dfa5be63d08e3",
+            "sourceSha256": "3cb218542fcd01ddc7a75c90cf6891cfb12dcc808ab664e22e9da783d42eb380"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_pinasslots_eb8eaeb2c96aa3",
+        "domain": "pinasslots.com",
+        "path": "/policies/privacy-and-visit-statistics",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 12,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://pinasslots.com/editorial/20261209-batch61/pinasslots/privacy-and-visit-statistics.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "df38842e6884266adea3676ffeb0192e6dee37379c9de5b44ba174449f0a150e",
+            "sourceSha256": "434d57bde82a651f89ec3e8c304311f2656cb823c3c02ba184981a914d24cd36"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_gintoslots_eb8eaeb2c96aa3",
+        "domain": "gintoslots.com",
+        "path": "/policies/privacy-and-visit-statistics",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 12,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://gintoslots.com/editorial/20261209-batch61/gintoslots/privacy-and-visit-statistics.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "cb44c077b2b31b6d072032490134b613078e5726e9b5af41be3805da1b88a2e4",
+            "sourceSha256": "e6d6a9f32ab4da3cc1e7a8a9fe89b80ca5f077d53a52cfe603ee5f79e3ef233a"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_pinasslots_c218f352a1d438",
+        "domain": "pinasslots.com",
+        "path": "/policies/using-this-information-website",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 12,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://pinasslots.com/editorial/20261209-batch61/pinasslots/using-this-information-website.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "d784c61dfafe93b425bff3f9fa60a0948ca610c5dd4d0d53949feb143a9ec6c1",
+            "sourceSha256": "4fd4f66469e16dad3fe9e0668f14cb391b3c0feae4ba2cd05416a4a29903b6e3"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_mahikaslots_c218f352a1d438",
+        "domain": "mahikaslots.com",
+        "path": "/policies/using-this-information-website",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 12,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://mahikaslots.com/editorial/20261209-batch61/mahikaslots/using-this-information-website.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "6dc7a9dd509bce365851a14113f036a2589a3cbd7bedc7e454d4135aaa08f211",
+            "sourceSha256": "9f829e59d36e6d7aa4dd98a822c7f7f2320afa0900416888430c3f58ddf3b20f"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_mahikaslots_eb8eaeb2c96aa3",
+        "domain": "mahikaslots.com",
+        "path": "/policies/privacy-and-visit-statistics",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 12,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://mahikaslots.com/editorial/20261209-batch61/mahikaslots/privacy-and-visit-statistics.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "45a942581cadf7b150ede242378ecc5939b2105612425c667c5b2c5488e40914",
+            "sourceSha256": "d94c6448edfca58016668ecf7ac3966328740d967d785402b504f8499eb67038"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_dilagslots_c218f352a1d438",
+        "domain": "dilagslots.com",
+        "path": "/policies/using-this-information-website",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 12,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://dilagslots.com/editorial/20261209-batch61/dilagslots/using-this-information-website.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "d63eecfab985728083ae0d7a51a8ea74cd99dcd561a2a2deaf3d6360668db93f",
+            "sourceSha256": "e119218c3b62734953fbee9e1161b4cdb682d3ecb6fa9e33a533c8c2cfedc1e2"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_dilagslots_eb8eaeb2c96aa3",
+        "domain": "dilagslots.com",
+        "path": "/policies/privacy-and-visit-statistics",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 12,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://dilagslots.com/editorial/20261209-batch61/dilagslots/privacy-and-visit-statistics.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "20f0d3f4a4d8a495a6a7abb821351a915342127f87f9bd32a61e9d6d49e402d9",
+            "sourceSha256": "ea13f0f3b3caf1c5eb7663b4d907f28bcf95f0b3ac182937e6470d543b0c1029"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_silahisbet_c218f352a1d438",
+        "domain": "silahisbet.com",
+        "path": "/policies/using-this-information-website",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 12,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://silahisbet.com/editorial/20261209-batch61/silahisbet/using-this-information-website.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "2434a9690d7c8b3c3508b51a970dc8d23b09985a8008d7dc0c2d6b1553c6e0e3",
+            "sourceSha256": "3bc2df07b55a1463810f371eb5060b8980c88329290c6d50a2a290e6fe1dc6e2"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_silahisbet_eb8eaeb2c96aa3",
+        "domain": "silahisbet.com",
+        "path": "/policies/privacy-and-visit-statistics",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 12,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://silahisbet.com/editorial/20261209-batch61/silahisbet/privacy-and-visit-statistics.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "f47a8ea91e12040aa33253bfa5fb4e9cfdc0d7c5858cc1393ebc4453274567c3",
+            "sourceSha256": "7933dccb2bcb7b8f5374295f7c59fccb9ee25eea63f8d9f9b9fe4d9ac8e53c47"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_habagatbet_c218f352a1d438",
+        "domain": "habagatbet.com",
+        "path": "/policies/using-this-information-website",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 12,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://habagatbet.com/editorial/20261209-batch61/habagatbet/using-this-information-website.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "cf70f88c8c70065ad0cb8c1b970c5fbb0ae2ffead0b1760cfe6813e0d85d2143",
+            "sourceSha256": "b9f9cc17dce364370fcec6cd9ded434a544da8121a6aed09bcd458bae766b2b0"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_habagatbet_eb8eaeb2c96aa3",
+        "domain": "habagatbet.com",
+        "path": "/policies/privacy-and-visit-statistics",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 12,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://habagatbet.com/editorial/20261209-batch61/habagatbet/privacy-and-visit-statistics.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 845,
+            "servedSha256": "c7a6af61933540df73ac5a28e94f4dccbac8e1166b8dada4fc9ae0f412ab9bd3",
+            "sourceSha256": "47798d892e5cbd1857215c454d6c77ac3978bc714ad81518236d9addd38559bd"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_bituinslots_fa0068e38cf957",
+        "domain": "bituinslots.com",
+        "path": "/guides/betting-terms-and-personal-limits",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 6,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://bituinslots.com/editorial/20261209-batch61/bituinslots/betting-terms-and-personal-limits.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 873,
+            "servedSha256": "a54539b62782a1e092e0d24d1ac6e34551e803b32bfc1ad07945b0f7f557eb94",
+            "sourceSha256": "373c42ca40c38819f84775ef5f636299d62d3fa11e36e5ec042ba6418847c69e"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_bituinslots_9b296c7ddf9ce3",
+        "domain": "bituinslots.com",
+        "path": "/payments/payment-checks-and-transaction-records",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 5,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://bituinslots.com/editorial/20261209-batch61/bituinslots/payment-checks-and-transaction-records.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "ec988a5db7bd24e77eb28cae5616eb10820d5ce225885ced3a81b0324ec6c0fa",
+            "sourceSha256": "e6241ceaa795c109b7841d5a15b96df8bee7eb1011eee09c400db1afe29982e1"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_mutyaslots_846b3460b625ad",
+        "domain": "mutyaslots.com",
+        "path": "/accounts/account-access-and-security",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 7,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://mutyaslots.com/editorial/20261209-batch61/mutyaslots/account-access-and-security.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1256,
+            "servedSha256": "1e94940aefa9dfe6b2a1b043d2f15d9fc758c0905bbc632945abc500d5c7a8ff",
+            "sourceSha256": "e56e79b588794bbed2cd4a62152074020b4b27682e7b50853e3f390d10fa3056"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_mutyaslots_a906b81eea6321",
+        "domain": "mutyaslots.com",
+        "path": "/offers/understanding-offer-conditions",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 7,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://mutyaslots.com/editorial/20261209-batch61/mutyaslots/understanding-offer-conditions.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1256,
+            "servedSha256": "a2bf5291478bc4b08cd9f79aa6de1336980d2804ae67a068bcfaf9b559b321d8",
+            "sourceSha256": "9f00dc0041cdaac64c897b11f0fb42795ed3938530234f9c2338263ee3cd10a9"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_mutyaslots_9b296c7ddf9ce3",
+        "domain": "mutyaslots.com",
+        "path": "/payments/payment-checks-and-transaction-records",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 7,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://mutyaslots.com/editorial/20261209-batch61/mutyaslots/payment-checks-and-transaction-records.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "69be6706aac4de166148ce7e2584a3145ae2dfa9949b28913aaf674061b3c140",
+            "sourceSha256": "98ee7340a6b30c3284545478e26b4b9a5bf785a473922683a54417686c3e0076"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_luzonslots_5ea496afdccf97",
+        "domain": "luzonslots.com",
+        "path": "/accounts/account-registration-checklist",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 8,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://luzonslots.com/editorial/20261209-batch61/luzonslots/account-registration-checklist.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1256,
+            "servedSha256": "5f379007223ea283cfb44a67b1dd731fd6df532f37281f059bfa4fb13d122ef4",
+            "sourceSha256": "a0b2625073965331f439cd49be105d7712d561e1628fd7b0d275de9f50884817"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_luzonslots_348afb898dadb4",
+        "domain": "luzonslots.com",
+        "path": "/mobile/checking-mobile-download-safety",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 5,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://luzonslots.com/editorial/20261209-batch61/luzonslots/checking-mobile-download-safety.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "f529541526a5fc2c63293eaa8be4502d5c1a4ff33a86eafc46ddad86681eeb57",
+            "sourceSha256": "2ed46a1d619c15ce897198f2a7d8aa507cf7619fad84806bb010fad1d16fe974"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_davaoslots_5ea496afdccf97",
+        "domain": "davaoslots.com",
+        "path": "/accounts/account-registration-checklist",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 8,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://davaoslots.com/editorial/20261209-batch61/davaoslots/account-registration-checklist.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "6580455499480be5e75e73f569a4d9fa7bacf3c8e4ea11289f75ceaaa8c901fe",
+            "sourceSha256": "acbeada2c99bb15977568286785a8370ea83a97446d2cd84b54a638df991402d"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_visayasslots_5ea496afdccf97",
+        "domain": "visayasslots.com",
+        "path": "/accounts/account-registration-checklist",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 8,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://visayasslots.com/editorial/20261209-batch61/visayasslots/account-registration-checklist.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1256,
+            "servedSha256": "fab931574f36b48847d368922546cf9a6f38b0fa6635037bfcf617afd36c474f",
+            "sourceSha256": "a0b2625073965331f439cd49be105d7712d561e1628fd7b0d275de9f50884817"
+          }
+        ],
+        "missingUniqueHashes": []
+      },
+      {
+        "id": "region_art_visayasslots_348afb898dadb4",
+        "domain": "visayasslots.com",
+        "path": "/mobile/checking-mobile-download-safety",
+        "fullPublishedTextMatched": true,
+        "preservedSourceAnchors": 5,
+        "capturedImages": 1,
+        "displayed": [
+          {
+            "url": "https://visayasslots.com/editorial/20261209-batch61/visayasslots/checking-mobile-download-safety.en-PH.cover.jpg",
+            "width": 1200,
+            "height": 1405,
+            "servedSha256": "e8bf99946526abf78f43a56b4434fe7668f5ff5a61251d456ff34562d19f9bfc",
+            "sourceSha256": "2ed46a1d619c15ce897198f2a7d8aa507cf7619fad84806bb010fad1d16fe974"
+          }
+        ],
+        "missingUniqueHashes": []
+      }
+    ]
+  },
+  "runtime": {
+    "action": "verify",
+    "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:c6873784210d5635bed419b1461eee6edb8b9b06",
+    "validation": {
+      "checkedAt": "2026-12-13T03:08:56.013Z",
+      "sites": 60,
+      "pages": 1598,
+      "aliases": 1538,
+      "contactSitesVerified": 115,
+      "contactRetries": 0,
+      "sourceImages": 1420,
+      "uniqueAnalyticsIds": 60,
+      "existingSitesChecked": 55,
+      "results": [
+        {
+          "domain": "sinagslots.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 49,
+          "aliases": 48,
+          "websiteId": "e6884392-1bb0-5e63-9ba2-1a410768b6a3",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "perlasslots.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "0268ccc1-b82e-54ba-ace2-2b5bbecd29eb",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "gintoslots.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 49,
+          "aliases": 48,
+          "websiteId": "af1979fc-e771-5f31-bb10-b4078fb76c1b",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "talaslots.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 19,
+          "aliases": 18,
+          "websiteId": "441f8155-a574-554b-b9e4-241a29a0bbf1",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "alonslots.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "2a4cd1aa-7e1c-544a-b206-95e8cf8e697e",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "ligayaslots.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "46973f67-4759-55f4-bcdf-08324d34fc5c",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "kislapslots.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "263dc53d-8549-515b-ba72-24a8797a1407",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "saganaslots.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 24,
+          "aliases": 23,
+          "websiteId": "7bc8b642-fa69-5884-9038-c68855fe3c20",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "bituinslots.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 19,
+          "aliases": 18,
+          "websiteId": "4897015c-3228-53e8-a1d9-0ac594678010",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "mutyaslots.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "7c059c83-6678-5951-a290-c1132e8efe17",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "cebuslots.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 19,
+          "aliases": 18,
+          "websiteId": "3f4f701b-6021-54fc-939e-164e938d540d",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "luzonslots.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "7a1bee64-5f03-5e7d-b8ad-be83a3cdb591",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "davaoslots.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "433d1c11-2c2e-5506-aad1-977db1b9a83c",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "pinasslots.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 49,
+          "aliases": 48,
+          "websiteId": "b0e75cdb-5791-534e-a9e8-4369d4985678",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "visayasslots.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "700da021-4a60-58f4-ab66-05fd213e7006",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "mindanaoslots.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "8d089ef3-0ae9-5e22-a78c-b85d713b1020",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "mahikaslots.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 40,
+          "aliases": 39,
+          "websiteId": "e2b41d8c-4606-5619-ace2-3dd6a77fe1bf",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "dilagslots.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 49,
+          "aliases": 48,
+          "websiteId": "4a14eaf9-420e-5f0d-bcf3-150b5b86fe75",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "hirayaslots.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "ee5fab3e-bf5b-50ea-86d3-14a36be9b4de",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "hiyasslots.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "296731b7-9739-57bc-8933-42e37ff080ae",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "harayabet.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "7ad05723-9fec-5d03-abfc-404b8878c375",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "hiwagabet.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "54be320e-e44d-5cd3-8ef8-01c5a16e8792",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "silahisbet.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 49,
+          "aliases": 48,
+          "websiteId": "abe371ac-4ccd-51f1-af52-39e0a31647cb",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "dalisaybet.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "3ef8ef24-6a53-5289-810e-6b1177ca600c",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "liwaywaybet.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "555b314f-41c1-5cd1-8844-6c225bb2bcfb",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "silakbobet.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "6853df79-11c6-5da5-a1c3-cbc93fc4ddbf",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "amihanbet.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "6053e420-8feb-52b9-9f27-5854b47d3b8a",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "habagatbet.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 49,
+          "aliases": 48,
+          "websiteId": "93c1f244-7465-5d9c-b506-16501f547adb",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "himigbet.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 19,
+          "aliases": 18,
+          "websiteId": "f80ba0a8-495a-5198-b487-0b5770fbe5ba",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "hirangbet.com",
+          "language": "en-PH",
+          "audience": "PH",
+          "pages": 19,
+          "aliases": 18,
+          "websiteId": "5671f2ad-ee20-5b06-a4d7-566280549f4d",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "padmaslots.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 49,
+          "aliases": 48,
+          "websiteId": "388a2f70-a8ad-54b6-8eb1-9e189deec7cb",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "meghnaslots.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "7948acaa-e157-52af-a824-3b0eee19932b",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "jamunaslots.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "81d4d8a4-e6db-5467-98ba-2c8420f9a764",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "bongoslots.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 49,
+          "aliases": 48,
+          "websiteId": "0212a818-2ac3-595a-96fa-434e0cd0f643",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "dhakaslots.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 24,
+          "aliases": 23,
+          "websiteId": "32aaeb2b-9583-5118-b475-d8f132c5ee5f",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "sylhetslots.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "2be856fc-cd06-5936-a2b5-befb6cf46043",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "khulnaslots.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 19,
+          "aliases": 18,
+          "websiteId": "4ca0c99d-6863-5515-9be1-705da4284e90",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "akashslots.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "5b98b893-7b2a-57cc-a7c2-dce4675986fa",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "nodislots.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 24,
+          "aliases": 23,
+          "websiteId": "cbc0df8a-f690-52b8-bfdd-e1d0efc249fd",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "meghslots.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 49,
+          "aliases": 48,
+          "websiteId": "6784f10e-678d-5195-a8e7-5025e06c0a7a",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "shonaslots.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 49,
+          "aliases": 48,
+          "websiteId": "665651ed-5f87-56d7-8ba2-91ff949bcf9a",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "rangpurslots.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 39,
+          "aliases": 38,
+          "websiteId": "87086843-538e-5aa1-94c0-9e7e334979de",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "kusumslots.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "60d601bd-98a0-574f-a3d5-a72b92708e71",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "fagunslots.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 49,
+          "aliases": 48,
+          "websiteId": "bc1fd637-d06b-5bb5-8103-05a0880aeae3",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "notunslots.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 19,
+          "aliases": 18,
+          "websiteId": "fa5b4bec-e75e-5522-9d3e-315ebffdd049",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "sobujslots.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "7d9d4b00-b053-5fb6-98cf-f60bb68b0a90",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "chomokslots.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 49,
+          "aliases": 48,
+          "websiteId": "04c1bb25-8651-55ee-8550-37135258e313",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "bijoyslots.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "a5da1b4a-7c4c-5449-b6bb-c494752c822f",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "shokalslots.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 49,
+          "aliases": 48,
+          "websiteId": "544af97a-8957-5f5d-9343-d47b1a07fc14",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "rupshaslots.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 19,
+          "aliases": 18,
+          "websiteId": "5acd054f-c4b1-591f-bbf0-6b851585e15b",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "jhilikbet.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "f13d63b6-d739-5502-9504-48d98ee63b8c",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "jochhonabet.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 19,
+          "aliases": 18,
+          "websiteId": "903a9d8a-df40-5983-a00f-3bc9a5089579",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "ronginbet.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "391f03ac-9c47-5edc-94de-d7ac8a8b4cd6",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "rupalibet.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 19,
+          "aliases": 18,
+          "websiteId": "1c5aec66-0e1e-5745-b260-57f527d22dcc",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "shonarbet.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "60a40158-bf08-5a07-a113-9da09b9d81a2",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "polashbet.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 39,
+          "aliases": 38,
+          "websiteId": "77a9b2fe-07f2-5f9e-8b38-f8af4a15da88",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "bokulbet.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "7db162e1-1960-5059-a073-1f3ec7732890",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "shiulibet.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 18,
+          "aliases": 17,
+          "websiteId": "421aeb99-af6e-598e-a29a-95eaf64696cf",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "jhinukbet.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 40,
+          "aliases": 39,
+          "websiteId": "44b7b730-9410-5482-9b88-07123b1edf2c",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        },
+        {
+          "domain": "mitalibet.com",
+          "language": "bn-BD",
+          "audience": "BD",
+          "pages": 19,
+          "aliases": 18,
+          "websiteId": "02c53243-82cd-5ce7-b31d-4b6c5f76e6cb",
+          "fullNativeBodies": true,
+          "search": true,
+          "sitemap": true,
+          "robots": true
+        }
+      ],
+      "existing": [
+        {
+          "domain": "cinejogora.com",
+          "status": 200
+        },
+        {
+          "domain": "jogonova.com.br",
+          "status": 200
+        },
+        {
+          "domain": "exploraslots.com",
+          "status": 200
+        },
+        {
+          "domain": "telamundo.com.br",
+          "status": 200
+        },
+        {
+          "domain": "centraldogiro.com",
+          "status": 200
+        },
+        {
+          "domain": "pixeltelabr.com",
+          "status": 200
+        },
+        {
+          "domain": "brasilgiro.com",
+          "status": 200
+        },
+        {
+          "domain": "faroldoslots.com.br",
+          "status": 200
+        },
+        {
+          "domain": "telaflixbrasil.com.br",
+          "status": 200
+        },
+        {
+          "domain": "jogopixelbr.com.br",
+          "status": 200
+        },
+        {
+          "domain": "universogiro.com.br",
+          "status": 200
+        },
+        {
+          "domain": "arcopg.com.br",
+          "status": 200
+        },
+        {
+          "domain": "brisa777.com.br",
+          "status": 200
+        },
+        {
+          "domain": "nexopg.com.br",
+          "status": 200
+        },
+        {
+          "domain": "pulsopg.com.br",
+          "status": 200
+        },
+        {
+          "domain": "velapg.com.br",
+          "status": 200
+        },
+        {
+          "domain": "brilhopg.com.br",
+          "status": 200
+        },
+        {
+          "domain": "luapg777.com.br",
+          "status": 200
+        },
+        {
+          "domain": "ritmo777.com.br",
+          "status": 200
+        },
+        {
+          "domain": "trevopg777.com.br",
+          "status": 200
+        },
+        {
+          "domain": "vivapg777.com.br",
+          "status": 200
+        },
+        {
+          "domain": "cinetelaviva.com.br",
+          "status": 200
+        },
+        {
+          "domain": "jogosradar.com",
+          "status": 200
+        },
+        {
+          "domain": "rotadosjogos.com.br",
+          "status": 200
+        },
+        {
+          "domain": "mapadosslots.com.br",
+          "status": 200
+        },
+        {
+          "domain": "alunslot.com",
+          "status": 200
+        },
+        {
+          "domain": "cerahspin.com",
+          "status": 200
+        },
+        {
+          "domain": "embunspin.com",
+          "status": 200
+        },
+        {
+          "domain": "jackpotrimba.id",
+          "status": 200
+        },
+        {
+          "domain": "kasinoaruna.com",
+          "status": 200
+        },
+        {
+          "domain": "kasinokilau.com",
+          "status": 200
+        },
+        {
+          "domain": "kasinopijar.com",
+          "status": 200
+        },
+        {
+          "domain": "kasinosenja.id",
+          "status": 200
+        },
+        {
+          "domain": "kilaujackpot.id",
+          "status": 200
+        },
+        {
+          "domain": "kiranaspin.com",
+          "status": 200
+        },
+        {
+          "domain": "koinlentera.com",
+          "status": 200
+        },
+        {
+          "domain": "koinpijar.id",
+          "status": 200
+        },
+        {
+          "domain": "lenterareel.com",
+          "status": 200
+        },
+        {
+          "domain": "mahkotareel.com",
+          "status": 200
+        },
+        {
+          "domain": "mahkotaspin.id",
+          "status": 200
+        },
+        {
+          "domain": "putaremas.id",
+          "status": 200
+        },
+        {
+          "domain": "putarhoki.id",
+          "status": 200
+        },
+        {
+          "domain": "putarpermata.com",
+          "status": 200
+        },
+        {
+          "domain": "reelceria.id",
+          "status": 200
+        },
+        {
+          "domain": "reelnusa.id",
+          "status": 200
+        },
+        {
+          "domain": "reelpelangi.id",
+          "status": 200
+        },
+        {
+          "domain": "reelrimba.com",
+          "status": 200
+        },
+        {
+          "domain": "reelsenja.com",
+          "status": 200
+        },
+        {
+          "domain": "slotaruna.id",
+          "status": 200
+        },
+        {
+          "domain": "slotlentera.id",
+          "status": 200
+        },
+        {
+          "domain": "slotmentari.id",
+          "status": 200
+        },
+        {
+          "domain": "slotseruni.com",
+          "status": 200
+        },
+        {
+          "domain": "spinpermata.id",
+          "status": 200
+        },
+        {
+          "domain": "spinseruni.id",
+          "status": 200
+        },
+        {
+          "domain": "tirtareel.com",
+          "status": 200
+        }
+      ]
+    }
+  },
+  "visualComparison": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/61/visual-comparison/index.html",
+  "codeCoverMetadataRevert": "git revert --no-edit 30847b4aa82d3311a4ba08c6093c0dfc76c56e18",
+  "scope": "Keep every article, original/derived image, database, message and capture during code/cover recovery. Verified current runtime includes all new JPG references."
+}
