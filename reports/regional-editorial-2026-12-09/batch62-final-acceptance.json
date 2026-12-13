@@ -1,0 +1,72 @@
+{
+  "completedAt": "2026-12-13T04:43:24.376Z",
+  "acceptedArticles": 24,
+  "cumulativeAccepted": 628,
+  "remaining": 970,
+  "revision": "e3b9632df719090673be6f7aa14ae293f8937995",
+  "pcDigest": {
+    "pc": [
+      "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:817c186077374af3e108654abba93f4f4a299178e85e4095ba181d4ef232cc1c"
+    ]
+  },
+  "sourceImagePositions": 26,
+  "distinctSourceImages": 26,
+  "svgJpgPairs": 104,
+  "beforeScenes": 48,
+  "previewScenes": 48,
+  "publicScenes": 48,
+  "fourWidthSiteCases": 60,
+  "sourceAnchors": 199,
+  "selfSectionLinksClicked": 132,
+  "runtimeContactSites": 115,
+  "manualPreview": {
+    "checkedAt": "2026-12-13T04:36:03.890Z",
+    "reviewer": "Codex",
+    "samples": [
+      {
+        "id": "region_art_himigbet_846b3460b625ad",
+        "width": 390,
+        "viewedCropHeight": 1800,
+        "screenshot": "preview/inspect-himigbet.com-account-access-and-security-390.png",
+        "observed": "Readable mobile title/body, original POP artwork and source-comparison label fit without clipping."
+      },
+      {
+        "id": "region_art_padmaslots_eb8eaeb2c96aa3",
+        "width": 1440,
+        "viewedCropHeight": 1100,
+        "screenshot": "preview/inspect-padmaslots.com-privacy-information-1440.png",
+        "observed": "Bengali title/body render legibly in the three-column site layout; source artwork and navigation visible."
+      }
+    ],
+    "allPreviewScenesMachineChecked": 48,
+    "claimAllFullScreenshotsManuallyViewed": false
+  },
+  "manualPublic": {
+    "checkedAt": "2026-12-13T04:41:46.736Z",
+    "reviewer": "Codex",
+    "samples": [
+      {
+        "id": "region_art_himigbet_846b3460b625ad",
+        "width": 390,
+        "viewedCropHeight": 1800,
+        "screenshot": "live/inspect-himigbet.com-account-access-and-security-390.png",
+        "observed": "Actual public mobile page matches inspected preview; original POP artwork, comparison label, readable heading and text."
+      },
+      {
+        "id": "region_art_padmaslots_eb8eaeb2c96aa3",
+        "width": 1440,
+        "viewedCropHeight": 1100,
+        "screenshot": "live/inspect-padmaslots.com-privacy-information-1440.png",
+        "observed": "Actual public Bengali page matches preview; three-column layout, visible source image and legible Bengali typography."
+      }
+    ],
+    "allPublicDesktopMobileScenesChecked": 48,
+    "allFullScreenshotsManuallyViewed": false
+  },
+  "metadataRecovery": {
+    "commit": "160027616fd1c28298025bc276bbc8353bb7cdd8",
+    "exactCommand": "git revert --no-edit 160027616fd1c28298025bc276bbc8353bb7cdd8",
+    "scope": "Exactly 24 cover metadata fields; preserve article bodies, original/derived images, database, messages and captures. Resolve later metadata conflicts at field level only."
+  },
+  "dataRollback": false
+}
