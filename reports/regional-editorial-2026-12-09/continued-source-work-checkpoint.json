@@ -55,5 +55,11 @@
     "runningIds": [],
     "publicationAuthorized": false
   },
-  "scope": "Six requests maximum within the sequential worker chain. Candidate text changes and source-grounded optional expansions only; exact body/source hashes retained. Models do not approve themselves or publish. No user-facing code, styles, data or images changed by these workers. Final description/source review required; no new external fact-card research."
+  "scope": "Six requests maximum within the sequential worker chain. Candidate text changes and source-grounded optional expansions only; exact body/source hashes retained. Models do not approve themselves or publish. No user-facing code, styles, data or images changed by these workers. Final description/source review required; no new external fact-card research.",
+  "workerCodeCommit": "1a56a1ffb0ea35178a63c4e98ff77d5195675c0f",
+  "scopedWorkerCodeRevert": "git revert --no-edit 1a56a1ffb0ea35178a63c4e98ff77d5195675c0f",
+  "suggestionsRemainUnapplied": true,
+  "copyeditorAdvisoriesAreFallible": true,
+  "rootRejectedExample": "Do not reinterpret source shared-device wording as split-screen; do not treat provider/platform synonyms as material defects without changed meaning.",
+  "checkpointAt": "2026-12-13T03:42:35.418Z"
 }
