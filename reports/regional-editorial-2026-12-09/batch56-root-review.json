@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-12-13T00:41:44.959Z",
+  "reviewedBy": "Codex",
+  "fullSourceAndDraftRead": 5,
+  "sourceAnchors": 13,
+  "sourceWords": 1019,
+  "revisedWords": 2305,
+  "sourceMediaAbsent": 5,
+  "allMetadataRead": true,
+  "sourceSpecificCorrectionModule": "scripts/editorial-batch56-corrections.cjs",
+  "language": "bn-BD",
+  "publicationPending": true,
+  "previewPassed": 10,
+  "previewPacketSha256": "3f31092fc8ca7f8550604729a59a276fb63fa521e5c6d5d75fa10e93694b3c99",
+  "actualBeforePassed": 10,
+  "actualSectionAnchorsPassed": 13,
+  "clickedFragmentLinks": 0,
+  "visualInspection": {
+    "screens": [
+      "review-visuals/sylhetslots-1440.png",
+      "review-visuals/sylhetslots-390.png"
+    ],
+    "findings": "Desktop seven-row source privacy table and mobile feedback sensitive-data list/private message details read. Bengali text and table readable, no overflow or missing images. Source operator policy separated from actual stored editorial form; original URLs and language retained."
+  }
+}
