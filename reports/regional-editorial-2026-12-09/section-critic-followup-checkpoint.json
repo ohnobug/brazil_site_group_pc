@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-12-13T00:44:57.702Z",
+  "baseline": {
+    "tag": "checkpoint/editorial-section-followup-20261213",
+    "commit": "de2ec5f"
+  },
+  "codeCommit": "e8ef47dca10739b0d0c603403d165be9a7394003",
+  "revert": "git revert --no-edit e8ef47dca10739b0d0c603403d165be9a7394003",
+  "runtime": {
+    "checkedAt": "2026-12-13T00:42:20.614051+00:00",
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:f6dad83fbaa95f5aa8c6a5127dcef30349e7500c"
+    },
+    "disk": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/vda2       469G  459G  2.8G 100% /\n"
+  },
+  "nativePublishingChanged": false,
+  "databaseRollbackAuthorized": false,
+  "scope": "One queued finite six-lane source-backed repair after the current six-lane critic fully drains. Frozen body/archive hashes; already permitted mapped/reference URLs are not repaired merely because they differ from the archive. Outputs remain pending root review. Preserve articles, images, messages, captures and runtime.",
+  "preflight": "node --check plus --inspect compiled all adapter boundaries with zero model requests while parent active",
+  "queued": {
+    "pid": 77224,
+    "startedAt": "2026-12-13T00:44:28.850Z",
+    "updatedAt": "2026-12-13T00:44:43.863Z",
+    "phase": "waiting-for-section-critic",
+    "concurrency": 6,
+    "total": 0,
+    "done": 0,
+    "held": 0,
+    "skippedReserved": 0,
+    "active": 0,
+    "remaining": 0,
+    "runningIds": [],
+    "publicationAuthorized": false,
+    "antecedent": "reviewing-revised-full-source-descriptions"
+  }
+}
