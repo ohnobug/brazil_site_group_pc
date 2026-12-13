@@ -1,0 +1,87 @@
+{
+  "generatedAt": "2026-12-13T00:45:13.189Z",
+  "passed": true,
+  "actualPublicCaptures": true,
+  "pairs": [
+    {
+      "id": "region_art_sylhetslots_98d957036cca36",
+      "domain": "sylhetslots.com",
+      "path": "/accounts/contact-and-help",
+      "width": 1440,
+      "before": "../baseline/sylhetslots.com-contact-and-help-1440.png",
+      "after": "../live/sylhetslots.com-contact-and-help-1440.png"
+    },
+    {
+      "id": "region_art_sylhetslots_98d957036cca36",
+      "domain": "sylhetslots.com",
+      "path": "/accounts/contact-and-help",
+      "width": 390,
+      "before": "../baseline/sylhetslots.com-contact-and-help-390.png",
+      "after": "../live/sylhetslots.com-contact-and-help-390.png"
+    },
+    {
+      "id": "region_art_sylhetslots_ab2b99c67823e4",
+      "domain": "sylhetslots.com",
+      "path": "/policies/safer-play",
+      "width": 1440,
+      "before": "../baseline/sylhetslots.com-safer-play-1440.png",
+      "after": "../live/sylhetslots.com-safer-play-1440.png"
+    },
+    {
+      "id": "region_art_sylhetslots_ab2b99c67823e4",
+      "domain": "sylhetslots.com",
+      "path": "/policies/safer-play",
+      "width": 390,
+      "before": "../baseline/sylhetslots.com-safer-play-390.png",
+      "after": "../live/sylhetslots.com-safer-play-390.png"
+    },
+    {
+      "id": "region_art_sylhetslots_b82952b97ac953",
+      "domain": "sylhetslots.com",
+      "path": "/policies/privacy-information",
+      "width": 1440,
+      "before": "../baseline/sylhetslots.com-privacy-information-1440.png",
+      "after": "../live/sylhetslots.com-privacy-information-1440.png"
+    },
+    {
+      "id": "region_art_sylhetslots_b82952b97ac953",
+      "domain": "sylhetslots.com",
+      "path": "/policies/privacy-information",
+      "width": 390,
+      "before": "../baseline/sylhetslots.com-privacy-information-390.png",
+      "after": "../live/sylhetslots.com-privacy-information-390.png"
+    },
+    {
+      "id": "region_art_sylhetslots_dc1574656051ba",
+      "domain": "sylhetslots.com",
+      "path": "/guides/reader-feedback-guide",
+      "width": 1440,
+      "before": "../baseline/sylhetslots.com-reader-feedback-guide-1440.png",
+      "after": "../live/sylhetslots.com-reader-feedback-guide-1440.png"
+    },
+    {
+      "id": "region_art_sylhetslots_dc1574656051ba",
+      "domain": "sylhetslots.com",
+      "path": "/guides/reader-feedback-guide",
+      "width": 390,
+      "before": "../baseline/sylhetslots.com-reader-feedback-guide-390.png",
+      "after": "../live/sylhetslots.com-reader-feedback-guide-390.png"
+    },
+    {
+      "id": "region_art_sylhetslots_ddc81b1225922f",
+      "domain": "sylhetslots.com",
+      "path": "/guides/about-the-guide",
+      "width": 1440,
+      "before": "../baseline/sylhetslots.com-about-the-guide-1440.png",
+      "after": "../live/sylhetslots.com-about-the-guide-1440.png"
+    },
+    {
+      "id": "region_art_sylhetslots_ddc81b1225922f",
+      "domain": "sylhetslots.com",
+      "path": "/guides/about-the-guide",
+      "width": 390,
+      "before": "../baseline/sylhetslots.com-about-the-guide-390.png",
+      "after": "../live/sylhetslots.com-about-the-guide-390.png"
+    }
+  ]
+}
