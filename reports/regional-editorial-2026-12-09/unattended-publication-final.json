@@ -1,0 +1,90 @@
+{
+  "completedAt": "2026-12-13T17:00:01.799Z",
+  "scope": "859 user-authorized model-reviewed article revisions on existing 60 regional sites",
+  "newPubliclyAccepted": 859,
+  "cumulativeAccepted": 1511,
+  "remainingOutsideThisBatch": 87,
+  "languageCounts": {
+    "bn-BD": 589,
+    "en-PH": 270
+  },
+  "languageSiteCorrespondencePassed": true,
+  "publicArticleScenes": 1718,
+  "publicHomeArticleSearchCases": 240,
+  "managedRuntime": {
+    "sites": 60,
+    "pages": 1598,
+    "uniqueAnalyticsIds": 60,
+    "existingSitesPreserved": 55,
+    "contacts": 115,
+    "contactRetries": 0
+  },
+  "sourceImages": {
+    "originalPositions": 2739,
+    "distinctFiles": 1182,
+    "editableSvgJpgPairs": 1223,
+    "originalBytesAndMarksPreserved": true,
+    "currentLanguageLabels": true
+  },
+  "publicEvidencePlatforms": {
+    "local-windows-public-browser": 524,
+    "isolated-linux-public-browser": 1194
+  },
+  "manualPublicInspection": {
+    "checkedAt": "2026-12-13T17:03:41.426Z",
+    "reviewer": "Codex",
+    "actualPublicSamples": [
+      {
+        "id": "region_art_bongoslots_79aaff11e64b1a",
+        "domain": "bongoslots.com",
+        "language": "bn-BD",
+        "width": 390,
+        "file": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/unattended-publication-20261213/live/region_art_bongoslots_79aaff11e64b1a-390.jpg",
+        "observed": "Bengali navigation/title/summary and retained original Caishen Wins artwork render legibly."
+      },
+      {
+        "id": "region_art_cebuslots_e385c09f43d4dd",
+        "domain": "cebuslots.com",
+        "language": "en-PH",
+        "width": 390,
+        "file": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/unattended-publication-20261213/live/region_art_cebuslots_e385c09f43d4dd-390.jpg",
+        "observed": "English navigation/title/summary and full-source cover render legibly in the Cebu layout."
+      }
+    ],
+    "allScreenshotsManuallyViewed": false
+  },
+  "publication": {
+    "pcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:11e2455215c91cc27508e1e44c8edb4cd68e31c6",
+    "pcDigests": {
+      "pc": [
+        "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc@sha256:fb15078e7c0d53e8226008e2296a30a466074e6c56d143c73c28bb5a078cc2da"
+      ]
+    },
+    "apiUnchanged": true,
+    "adminUnchanged": true
+  },
+  "recovery": {
+    "recordedAt": "2026-12-13T16:07:39.126Z",
+    "baselineTag": "checkpoint/unattended-publication-20261213",
+    "baselineCommit": "0349b5eb6ef99f2ac3123106522b3c4e1778390d",
+    "sourceAssetsCommit": "4ed79eb76f5b734c3b6e9a95bc7949a1fb0b8338",
+    "coverMetadataCommit": "443979d4afcf0ac4c3efe3b9c6829aead0eaac35",
+    "coverOnlyRollback": "git revert --no-edit 443979d4afcf0ac4c3efe3b9c6829aead0eaac35",
+    "beforeImages": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:1ee4a8b23a90735ae595d74990a21cb216eeafdc"
+    },
+    "nativeBackup": "/opt/brazil-site-group/backups/unattended-editorial-20261213/managed-before.json",
+    "scope": "Only 859 selected title/summary/body fields, their exact source-image JPG covers, and added SVG/JPG artifacts. Preserve languages, URLs, 60 trackers, messages, original captures, other 55 sites and all other projects.",
+    "dataRollbackAuthorized": false,
+    "recoveryRule": "After publication, retain the new source-media files and reuse the verified immutable PC image containing them. Do not deploy the old PC image lacking the newly referenced JPGs or revert the source-assets commit. No article/image/database/message rollback without explicit user instruction.",
+    "futureRollbackRule": "Before reusing a prior runtime, inspect current live images and later releases. Merge only the 859 recorded cover image fields if reverting the JSON conflicts; preserve later unrelated edits, all referenced artwork files, article bodies, messages, database and capture records."
+  },
+  "qaCleanup": {
+    "removedOwnStoppedQaContainer": "unattended-public-qa-20261214",
+    "acceptanceScreenshotsAndLogsRetained": true,
+    "otherContainersUnchanged": true
+  },
+  "noDatabaseRollback": true
+}
