@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-12-13T00:09:36.626Z",
+  "reviewedBy": "Codex",
+  "fullSourceAndDraftRead": 24,
+  "sourceAnchors": 102,
+  "sourceWords": 6091,
+  "revisedWords": 11798,
+  "sourceMediaAbsent": 24,
+  "allMetadataRead": true,
+  "sourceSpecificCorrectionModule": "scripts/editorial-batch52-corrections.cjs",
+  "language": "bn-BD",
+  "publicationPending": true,
+  "previewPassed": 48,
+  "previewPacketSha256": "f4b4050888b7a0e778db524649593fe086abf8cfe3e84fa5a739f5ab86c45f3a",
+  "actualBeforePassed": 48,
+  "actualSectionAnchorsPassed": 102,
+  "clickedFragmentLinks": 0,
+  "visualInspection": {
+    "screens": [
+      "review-visuals/region_art_jamunaslots_b82952b97ac953-1440.png",
+      "review-visuals/region_art_jhilikbet_5ea496afdccf97-390.png"
+    ],
+    "findings": "Bengali text, four-row purpose table and phone registration checklist readable. No horizontal overflow or missing images. Source-only context separated from publisher message form; original URL and language retained."
+  }
+}
