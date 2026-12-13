@@ -1,0 +1,41 @@
+{
+  "createdAt": "2026-12-13T05:38:27.629Z",
+  "userRequest": "Let LAN model run independently without Codex participating article by article; original publication goal cleared.",
+  "model": "Qwen4-35B-A3B",
+  "endpoint": "http://192.168.204.206:30000",
+  "concurrency": 6,
+  "queues": [
+    {
+      "jobs": 80,
+      "path": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/unattended-source-editorial-20261213",
+      "pid": 11444
+    },
+    {
+      "jobs": 779,
+      "path": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/unattended-source-editorial-tail-20261213",
+      "pid": 56852
+    }
+  ],
+  "uniqueQueuedArticles": 859,
+  "otherFreshCounterpartDrafts": 79,
+  "separatelyReservedPolicies": 8,
+  "alreadyPubliclyAccepted": 652,
+  "queueCoverageTotal": 1598,
+  "automaticSteps": [
+    "full captured source and prior draft where available",
+    "individual expansion",
+    "structure, language, source-volume and original-image-slot checks",
+    "model description self-review",
+    "one directed semantic repair if needed",
+    "final model self-review and saved candidate or held record"
+  ],
+  "publicMutationAuthorized": false,
+  "automaticPublication": false,
+  "sourceAndDraftDataUnchanged": true,
+  "liveEvidence": "E:/brazil_site_group/reports/local-model-editorial-2026-12-09/unattended-model-live-evidence-20261213.json",
+  "resumeCommands": [
+    "node scripts/run-unattended-editorial.cjs",
+    "node scripts/run-unattended-editorial.cjs --tail"
+  ],
+  "stopInstructions": "Write STOP.json into each queue folder. Current in-flight calls finish/timeout before workers pause. Remove STOP.json before a manual resume. No dummy keep-busy work; queues finish when all assigned sources have been processed."
+}
