@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-13T01:37:51.240Z",
+  "baseline": {
+    "tag": "checkpoint/editorial-batch60-20261213",
+    "commit": "6a690f629f77d5e7c61923b277167bcd13fd37de",
+    "pushed": true,
+    "images": {
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:6a690f629f77d5e7c61923b277167bcd13fd37de"
+    },
+    "runtimeSnapshotMustRefreshAfterBatch59": false,
+    "databaseRollbackAuthorized": false,
+    "runtimeSnapshotAt": "2026-12-13T01:33:04.210Z",
+    "precedingAcceptedBatch": 59
+  },
+  "mediaAssetCommit": "00ed345982760eeb8050c423a52b052c828ec506",
+  "coverMetadataCommit": "c6fee6293e035af2835489f8291886d2667c7e6a",
+  "scopedCoverMetadataRevert": "git revert --no-edit c6fee6293e035af2835489f8291886d2667c7e6a",
+  "scope": "Only eight article cover image fields. Preserve all16 originals,64 editable SVG/JPG pairs, article bodies, database, messages and captures. If later profile edits cause a Git conflict, merge these eight ID-scoped fields using metadata-changes.json; never replace the entire profile file or remove referenced assets.",
+  "sourceImages": 16,
+  "derivedPairs": 64,
+  "databaseRollbackAuthorized": false
+}
