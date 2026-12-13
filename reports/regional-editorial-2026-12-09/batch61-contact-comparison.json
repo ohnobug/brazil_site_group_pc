@@ -1,0 +1,50 @@
+{
+  "checkedAt": "2026-12-13T03:03:35.591Z",
+  "rows": [
+    {
+      "version": "current",
+      "host": "mapadosslots.com.br",
+      "status": 200,
+      "bodySha256": "038ed9b31fa943fa95714c28858ba2e45533c6acaf437fd74a831c516ff3e740",
+      "messageField": true,
+      "nonceField": true,
+      "tracker": true,
+      "title": "Fale com a equipe editorial · Mapa dos Slots",
+      "errorSnippet": null
+    },
+    {
+      "version": "current",
+      "host": "sinagslots.com",
+      "status": 200,
+      "bodySha256": "b42905ca8dbfe3c784913ae50ecb6fc5bb42d1f917c9fa618fbcd27584e4d39d",
+      "messageField": true,
+      "nonceField": true,
+      "tracker": true,
+      "title": "Contact the editorial team · Sinag Slots",
+      "errorSnippet": null
+    },
+    {
+      "version": "candidate",
+      "host": "mapadosslots.com.br",
+      "status": 200,
+      "bodySha256": "e127fccb9847c5eb0d888cc2e6abc1acf8eeea48ea9840385fef0cb65e0e8b12",
+      "messageField": true,
+      "nonceField": true,
+      "tracker": true,
+      "title": "Fale com a equipe editorial · Mapa dos Slots",
+      "errorSnippet": null
+    },
+    {
+      "version": "candidate",
+      "host": "sinagslots.com",
+      "status": 200,
+      "bodySha256": "a870fb031331a934aa95c2e2609bccc152595c93888fdc65c75524c9e181c2d9",
+      "messageField": true,
+      "nonceField": true,
+      "tracker": true,
+      "title": "Contact the editorial team · Sinag Slots",
+      "errorSnippet": null
+    }
+  ],
+  "productionMutations": false
+}
