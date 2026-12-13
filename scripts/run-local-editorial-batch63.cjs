@@ -1,7 +1,9 @@
 const fs=require('fs'),zlib=require('zlib'),{spawnSync}=require('child_process');
 const action=process.argv[2];if(!['backup','check','prepare','publish','verify'].includes(action))throw Error('Unsupported action');
 const folder='E:/brazil_site_group/reports/local-model-editorial-2026-12-09/batches/63',plan=JSON.parse(fs.readFileSync(folder+'/patches.json','utf8')),packet={action,plan};
-const code=fs.readFileSync('scripts/publish-regional-editorial.py','utf8');
+const originalCode=fs.readFileSync('scripts/publish-regional-editorial.py','utf8'),oldTaskIdentity="plan['batchId']+p['id']+p['afterBodySha256']";if(!originalCode.includes(oldTaskIdentity))throw Error('Native task identity implementation changed');
+// Preserve this batch’s existing task IDs after proven native whitespace normalization.
+const code=originalCode.replace(oldTaskIdentity,"plan['batchId']+p['id']+p.get('preparedTaskBodySha256',p['afterBodySha256'])");
 const remote=String.raw`import base64,gzip,json,os,sys,subprocess,fcntl
 from pathlib import Path
 os.umask(0o077)
