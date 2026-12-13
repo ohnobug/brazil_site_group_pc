@@ -1,0 +1,9 @@
+{
+  "checkedAt": "2026-12-13T00:13:47.018951+00:00",
+  "images": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:f6dad83fbaa95f5aa8c6a5127dcef30349e7500c"
+  },
+  "disk": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/vda2       469G  459G  3.1G 100% /\n"
+}
