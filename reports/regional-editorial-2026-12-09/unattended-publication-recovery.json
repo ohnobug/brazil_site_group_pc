@@ -1,0 +1,17 @@
+{
+  "recordedAt": "2026-12-13T16:07:39.126Z",
+  "baselineTag": "checkpoint/unattended-publication-20261213",
+  "baselineCommit": "0349b5eb6ef99f2ac3123106522b3c4e1778390d",
+  "sourceAssetsCommit": "4ed79eb76f5b734c3b6e9a95bc7949a1fb0b8338",
+  "coverMetadataCommit": "443979d4afcf0ac4c3efe3b9c6829aead0eaac35",
+  "coverOnlyRollback": "git revert --no-edit 443979d4afcf0ac4c3efe3b9c6829aead0eaac35",
+  "beforeImages": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:1ee4a8b23a90735ae595d74990a21cb216eeafdc"
+  },
+  "nativeBackup": "/opt/brazil-site-group/backups/unattended-editorial-20261213/managed-before.json",
+  "scope": "Only 859 selected title/summary/body fields, their exact source-image JPG covers, and added SVG/JPG artifacts. Preserve languages, URLs, 60 trackers, messages, original captures, other 55 sites and all other projects.",
+  "dataRollbackAuthorized": false,
+  "recoveryRule": "After publication, retain the new source-media files and reuse the verified immutable PC image containing them. Do not deploy the old PC image lacking the newly referenced JPGs or revert the source-assets commit. No article/image/database/message rollback without explicit user instruction."
+}

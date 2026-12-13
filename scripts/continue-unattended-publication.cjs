@@ -40,10 +40,7 @@ async function qa(args,log,proof,expected){for(let i=0;i<3;i++){try{await run('s
   if(sha(d+'/patches.json')!==chunk.packetSha256)throw Error('Chunk changed '+chunk.id);
   if(!fs.existsSync(d+'/native-verify.json')){
    state('publishing-native-chunk',{chunk:chunk.id,chunkArticles:chunk.articles,nativePublished});
-   await run('scripts/native-unattended-publication.cjs',['check',chunk.id],'chunks/'+chunk.id+'/coordinator-check.log');
-   if(!fs.existsSync(d+'/native-prepare.json'))await run('scripts/native-unattended-publication.cjs',['prepare',chunk.id],'chunks/'+chunk.id+'/coordinator-prepare.log');
-   await run('scripts/native-unattended-publication.cjs',['publish',chunk.id],'chunks/'+chunk.id+'/coordinator-publish.log');
-   await run('scripts/native-unattended-publication.cjs',['verify',chunk.id],'chunks/'+chunk.id+'/coordinator-verify.log');
+   await run('scripts/native-unattended-publication-bundle.cjs',[chunk.id],'chunks/'+chunk.id+'/coordinator-native-bundle.log');
   }
   if(!read(d+'/native-verify.json').some(r=>r.event==='verified'&&r.articles===chunk.articles))throw Error('Native chunk proof incomplete');nativePublished+=chunk.articles;
   if(chunk.id==='01'&&!fs.existsSync(folder+'/pilot-live/accepted.json')){state('waiting-for-pilot-cache',{nativePublished});await wait(59000);await wait(2000);state('checking-pilot-public-pages',{nativePublished});await qa(['--live','--pilot'],'pilot-live-worker.log','pilot-live/validation.json',80);save(folder+'/pilot-live/accepted.json',{acceptedAt:new Date().toISOString(),articles:40,scenes:80})}
