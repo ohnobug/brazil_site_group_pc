@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-13T03:40:19.180Z",
+  "baselineTag": "checkpoint/editorial-batch62-20261213",
+  "baseline": {
+    "tag": "checkpoint/editorial-batch62-20261213",
+    "commit": "f5717ff5bbd8b0e9f11be4597692111e2cea3e06",
+    "pushed": true,
+    "images": {
+      "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:c6873784210d5635bed419b1461eee6edb8b9b06",
+      "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb"
+    },
+    "precedingAcceptedBatch": 61,
+    "databaseRollbackAuthorized": false
+  },
+  "accepted": 604,
+  "remaining": 994,
+  "nextReservedArticles": 24,
+  "nextOriginalImagePositions": 26,
+  "copyeditWorker": {
+    "pid": 77540,
+    "startedAt": "2026-12-13T03:26:35.309Z",
+    "updatedAt": "2026-12-13T03:40:15.592Z",
+    "phase": "copyediting-concrete-bengali-description-problems",
+    "total": 574,
+    "done": 56,
+    "held": 368,
+    "active": 6,
+    "remaining": 150,
+    "concurrency": 6,
+    "changedSuggestions": 41,
+    "runningIds": [
+      "region_art_rangpurslots_71e041dbd9e6aa",
+      "region_art_rangpurslots_eed2b6e9a30b7d",
+      "region_art_rangpurslots_f0913fa453e092",
+      "region_art_rangpurslots_ff720e8af3062b",
+      "region_art_ronginbet_5ea496afdccf97",
+      "region_art_ronginbet_679f4787f9cbe7"
+    ],
+    "publicationAuthorized": false
+  },
+  "supplementWorker": {
+    "pid": 25300,
+    "startedAt": "2026-12-13T03:38:47.022Z",
+    "updatedAt": "2026-12-13T03:40:17.058Z",
+    "phase": "waiting-for-bengali-description-pass",
+    "total": 0,
+    "done": 0,
+    "held": 0,
+    "active": 0,
+    "remaining": 0,
+    "concurrency": 6,
+    "additions": 0,
+    "skippedReserved": 0,
+    "runningIds": [],
+    "publicationAuthorized": false
+  },
+  "scope": "Six requests maximum within the sequential worker chain. Candidate text changes and source-grounded optional expansions only; exact body/source hashes retained. Models do not approve themselves or publish. No user-facing code, styles, data or images changed by these workers. Final description/source review required; no new external fact-card research."
+}
