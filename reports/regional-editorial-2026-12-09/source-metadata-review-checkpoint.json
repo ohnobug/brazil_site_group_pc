@@ -3,7 +3,7 @@
   "baselineTag": "checkpoint/editorial-batch61-20261213",
   "baselineCommit": "13d9ef31498804cf6af667672303ae71bff02057",
   "currentPcImage": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:c6873784210d5635bed419b1461eee6edb8b9b06",
-  "scope": "Finite source-title/summary advisory reviewer and progress catalog. No public article, image, profile, API/admin, database or source-capture modification. Suggestions remain bound to their frozen body/source hashes and need root review.",
+  "scope": "Finite source-title/summary advisory reviewer and progress catalog. No public article, image, profile, API/admin, database or source-capture modification. Suggestions remain bound to their frozen body/source hashes and need root review. The next finite handoff repairs only actual advisory revisions and excludes accepted/reserved articles; no model can publish itself.",
   "workerStatus": {
     "pid": 54364,
     "startedAt": "2026-12-13T03:05:56.805Z",
@@ -26,5 +26,22 @@
     ],
     "publicationAuthorized": false
   },
-  "publicationAuthorized": false
+  "publicationAuthorized": false,
+  "reviewCodeCommit": "e49b242e6bdca932cfcfa639c7468fd897b9e1aa",
+  "scopedReviewCodeRevert": "git revert --no-edit e49b242e6bdca932cfcfa639c7468fd897b9e1aa",
+  "repairHandoff": {
+    "pid": 23624,
+    "startedAt": "2026-12-13T03:14:26.498Z",
+    "updatedAt": "2026-12-13T03:15:26.524Z",
+    "phase": "waiting-for-source-metadata-review",
+    "total": 0,
+    "done": 0,
+    "held": 0,
+    "active": 0,
+    "remaining": 0,
+    "concurrency": 6,
+    "articleSuggestions": 0,
+    "runningIds": [],
+    "publicationAuthorized": false
+  }
 }
