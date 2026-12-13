@@ -1,0 +1,70 @@
+{
+  "at": "2026-12-13T01:15:16.399Z",
+  "changes": [
+    {
+      "id": "region_art_sinagslots_5090475304c8c1",
+      "domain": "sinagslots.com",
+      "path": "/games/wolf-gold",
+      "before": "/regions/source/sinagslots/0afa26144a5c83dd53e9.png",
+      "after": "/editorial/20261209-batch59/sinagslots/wolf-gold.en-PH.cover.jpg",
+      "sourceSha256": "0afa26144a5c83dd53e9c9234158c2cc08f0ca560b2169c282dd70025130092a"
+    },
+    {
+      "id": "region_art_perlasslots_4a2b98076d1d33",
+      "domain": "perlasslots.com",
+      "path": "/games/farmstead-fortune",
+      "before": "/regions/source/perlasslots/707d4f7a00773b1d9169.webp",
+      "after": "/editorial/20261209-batch59/perlasslots/farmstead-fortune.en-PH.cover.jpg",
+      "sourceSha256": "707d4f7a00773b1d916981d36d99c2e9cf06ae6d13ed66db23208bfe9586c336"
+    },
+    {
+      "id": "region_art_gintoslots_71e041dbd9e6aa",
+      "domain": "gintoslots.com",
+      "path": "/games/ways-of-the-qilin",
+      "before": "/regions/source/gintoslots/1a0dbed0fa9be8c68f82.png",
+      "after": "/editorial/20261209-batch59/gintoslots/ways-of-the-qilin.en-PH.cover.jpg",
+      "sourceSha256": "1a0dbed0fa9be8c68f821bb18d446cf2ba82fa1f095273bc08b05cd6de3cd1af"
+    },
+    {
+      "id": "region_art_talaslots_7fc4de14c0eca5",
+      "domain": "talaslots.com",
+      "path": "/games/butterfly-blossom",
+      "before": "/regions/source/talaslots/7c1ae45a5801e7199a6c.webp",
+      "after": "/editorial/20261209-batch59/talaslots/butterfly-blossom.en-PH.cover.jpg",
+      "sourceSha256": "7c1ae45a5801e7199a6c7ee3ac0d9b2265d49809fc7ffb72ad39091109281418"
+    },
+    {
+      "id": "region_art_alonslots_a1736bd6aa02a3",
+      "domain": "alonslots.com",
+      "path": "/games/dragon-hatch-2",
+      "before": "/regions/source/alonslots/a594729aa0d40d1099a7.webp",
+      "after": "/editorial/20261209-batch59/alonslots/dragon-hatch-2.en-PH.cover.jpg",
+      "sourceSha256": "a594729aa0d40d1099a7b8c875f38c53306a06dce2b112f7e4dbb1f458b063c8"
+    },
+    {
+      "id": "region_art_ligayaslots_72513c26a182b7",
+      "domain": "ligayaslots.com",
+      "path": "/games/legend-of-perseus",
+      "before": "/regions/source/ligayaslots/ac4a876c504a3a3f6594.webp",
+      "after": "/editorial/20261209-batch59/ligayaslots/legend-of-perseus.en-PH.cover.jpg",
+      "sourceSha256": "ac4a876c504a3a3f65947285d2d23f2d8805974dfcf4fe03c37c6ac3d8755a89"
+    },
+    {
+      "id": "region_art_kislapslots_9acdc2c381cb78",
+      "domain": "kislapslots.com",
+      "path": "/games/jungle-delight",
+      "before": "/regions/source/kislapslots/a4198aa3bff83fdeaa88.webp",
+      "after": "/editorial/20261209-batch59/kislapslots/jungle-delight.en-PH.cover.jpg",
+      "sourceSha256": "a4198aa3bff83fdeaa887d6eae06e0e4a1a893f8bbad510106f99258142ca848"
+    },
+    {
+      "id": "region_art_bituinslots_a39acba23a5caf",
+      "domain": "bituinslots.com",
+      "path": "/games/grimms-bounty-hansel-gretel",
+      "before": "/regions/source/bituinslots/40068808796433f111d0.webp",
+      "after": "/editorial/20261209-batch59/bituinslots/grimms-bounty-hansel-gretel.en-PH.cover.jpg",
+      "sourceSha256": "40068808796433f111d0ba6aa5796977d190f1e733046a5295fdf388d1d26896"
+    }
+  ],
+  "scope": "Exactly eight reviewed source JPG cover fields. No other profile field changed."
+}

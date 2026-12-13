@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-13T01:15:15.918Z",
+  "baselineTag": "checkpoint/editorial-art-localization-20261213",
+  "baselineCommit": "5fcaf33",
+  "codeCommit": "8cca1ea",
+  "scopedCodeRevert": "git revert --no-edit 8cca1ea",
+  "finalCriticCodeCommit": "d1686ae",
+  "finalCriticScopedRevert": "git revert --no-edit d1686ae",
+  "runtimeImages": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:f6dad83fbaa95f5aa8c6a5127dcef30349e7500c"
+  },
+  "sourceArtGroups": 1135,
+  "concurrency": 6,
+  "publicationAuthorized": false,
+  "scope": "Caption and alt-text suggestions from supplied textual image observations only. Root visual and language review required. No public asset, article, account, model-service configuration or data rollback."
+}
