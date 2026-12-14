@@ -1,0 +1,345 @@
+{
+  "host": "216.128.173.106",
+  "checked": "2026-12-14T08:33:27.967756+00:00",
+  "existingContainers": 18,
+  "newContainers": 30,
+  "oldGatewayUnchanged": true,
+  "gateway": "a938b60e7398db8988a6eeaa5de734a06b9ee3398365e1ac36c56947ac637b38",
+  "nginxTest": true,
+  "domainsVerified": 60,
+  "imageId": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146",
+  "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+  "sites": [
+    {
+      "domain": "giroaroeira.com",
+      "id": "a82dd1349dead72bb4976c322465063834328faa9da7a11eef7a8212b5eacd5f",
+      "name": "brazil-r140-r140-giroaroeira-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:06:26 2027 GMT",
+      "dns": [
+        "giroaroeira.com",
+        "www.giroaroeira.com"
+      ]
+    },
+    {
+      "domain": "girobacaba.com",
+      "id": "68233d8ac48283c89b8d067eaa29f72f568fce7b30690b2cbb72c3819f621dc4",
+      "name": "brazil-r140-r140-girobacaba-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:06:37 2027 GMT",
+      "dns": [
+        "girobacaba.com",
+        "www.girobacaba.com"
+      ]
+    },
+    {
+      "domain": "giroburiti.com",
+      "id": "508493b6f1ac58ca3701e35476de2183be7dd480870eb1f75315c1f9d44fcfee",
+      "name": "brazil-r140-r140-giroburiti-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:06:49 2027 GMT",
+      "dns": [
+        "giroburiti.com",
+        "www.giroburiti.com"
+      ]
+    },
+    {
+      "domain": "girocambara.com",
+      "id": "c19e74ec9251b05957e407a6cb64a832c289a98d0b80893d5f9cac29f4dfd311",
+      "name": "brazil-r140-r140-girocambara-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:06:59 2027 GMT",
+      "dns": [
+        "girocambara.com",
+        "www.girocambara.com"
+      ]
+    },
+    {
+      "domain": "girocopaiba.com",
+      "id": "ef833a48b8f0100579eea297c2e84bf338e6dc3e6047fc65e6a8f3597dc54497",
+      "name": "brazil-r140-r140-girocopaiba-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:07:09 2027 GMT",
+      "dns": [
+        "girocopaiba.com",
+        "www.girocopaiba.com"
+      ]
+    },
+    {
+      "domain": "giroguatambu.com",
+      "id": "d507fd744a77e4b862a4febf4ee3f1b52c0208f484aa972d3c0072fa6b3aecec",
+      "name": "brazil-r140-r140-giroguatambu-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:07:20 2027 GMT",
+      "dns": [
+        "giroguatambu.com",
+        "www.giroguatambu.com"
+      ]
+    },
+    {
+      "domain": "giroinga.com",
+      "id": "d68cae0fd3c23302452754572273895a99e8a120856ae53b3a8b7d53036853ec",
+      "name": "brazil-r140-r140-giroinga-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:07:30 2027 GMT",
+      "dns": [
+        "giroinga.com",
+        "www.giroinga.com"
+      ]
+    },
+    {
+      "domain": "girojatoba.com",
+      "id": "72eb8068cba064a92922e26fe7eb3f57c0a6939a22cb6f9344879b5c704d732b",
+      "name": "brazil-r140-r140-girojatoba-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:07:41 2027 GMT",
+      "dns": [
+        "girojatoba.com",
+        "www.girojatoba.com"
+      ]
+    },
+    {
+      "domain": "giromangaba.com",
+      "id": "4f452526aadf5e022a3eba2a83d5ebc61938a7f0e869fd2eab285c0e30172df5",
+      "name": "brazil-r140-r140-giromangaba-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:07:52 2027 GMT",
+      "dns": [
+        "giromangaba.com",
+        "www.giromangaba.com"
+      ]
+    },
+    {
+      "domain": "giromurici.com",
+      "id": "7c9a1c486b3060e75a721d7dad34119f4ae7611b94afcfbfd75ffa362b945afd",
+      "name": "brazil-r140-r140-giromurici-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:08:02 2027 GMT",
+      "dns": [
+        "giromurici.com",
+        "www.giromurici.com"
+      ]
+    },
+    {
+      "domain": "giropitanga.com",
+      "id": "584bfd4826ccfb52e4891e5c1aed7bc91063a44a11d6f0c922dea39273f6ff33",
+      "name": "brazil-r140-r140-giropitanga-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:08:14 2027 GMT",
+      "dns": [
+        "giropitanga.com",
+        "www.giropitanga.com"
+      ]
+    },
+    {
+      "domain": "pgaroeira.com",
+      "id": "1b8e3bd552cc2f86ec7b743ec6bb6d18dae09ed7d6823efca0f7bd4c3335ec4a",
+      "name": "brazil-r140-r140-pgaroeira-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:08:24 2027 GMT",
+      "dns": [
+        "pgaroeira.com",
+        "www.pgaroeira.com"
+      ]
+    },
+    {
+      "domain": "pgburiti.com",
+      "id": "2d15b7228210a8da02783b91f2dcff12248f45fb11db69177d49f87d29aca702",
+      "name": "brazil-r140-r140-pgburiti-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:08:35 2027 GMT",
+      "dns": [
+        "pgburiti.com",
+        "www.pgburiti.com"
+      ]
+    },
+    {
+      "domain": "pgcambara.com",
+      "id": "47b90b7ad92609991e1f4b17ee435c171ec1bf5493ab9598bbe7d9ff00e50e0f",
+      "name": "brazil-r140-r140-pgcambara-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:08:45 2027 GMT",
+      "dns": [
+        "pgcambara.com",
+        "www.pgcambara.com"
+      ]
+    },
+    {
+      "domain": "pgcopaiba.com",
+      "id": "cc38c85f0e153666ff6b70bc9e3d0b773020f05f46e4bfb683ec5929ee6ce7ee",
+      "name": "brazil-r140-r140-pgcopaiba-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:08:55 2027 GMT",
+      "dns": [
+        "pgcopaiba.com",
+        "www.pgcopaiba.com"
+      ]
+    },
+    {
+      "domain": "pgguatambu.com",
+      "id": "8d44787cd42ba52ca35dd0a48c14d742af11b2bad83bf3267d3ecd8dfda60673",
+      "name": "brazil-r140-r140-pgguatambu-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:09:06 2027 GMT",
+      "dns": [
+        "pgguatambu.com",
+        "www.pgguatambu.com"
+      ]
+    },
+    {
+      "domain": "pginga.com",
+      "id": "683fc45061df37126304355783ac5e918b8ac64daf37c2f80fa0ae79c45e8d19",
+      "name": "brazil-r140-r140-pginga-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:09:18 2027 GMT",
+      "dns": [
+        "pginga.com",
+        "www.pginga.com"
+      ]
+    },
+    {
+      "domain": "pgjatoba.com",
+      "id": "e508f08079feabbbd106791d9a4f13285dc69c29d7a4a212971eff87ede1b7ac",
+      "name": "brazil-r140-r140-pgjatoba-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:09:28 2027 GMT",
+      "dns": [
+        "pgjatoba.com",
+        "www.pgjatoba.com"
+      ]
+    },
+    {
+      "domain": "pgmangaba.com",
+      "id": "86f47e92497a647c1028e8ca177ecfc7d9981ff0fd3476e8b14956747e911407",
+      "name": "brazil-r140-r140-pgmangaba-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:09:39 2027 GMT",
+      "dns": [
+        "pgmangaba.com",
+        "www.pgmangaba.com"
+      ]
+    },
+    {
+      "domain": "pgmurici.com",
+      "id": "bfd0ea7a8b0668783d55e7f73b6349d12ea641fa1709166c940b76b994d6390e",
+      "name": "brazil-r140-r140-pgmurici-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:09:51 2027 GMT",
+      "dns": [
+        "pgmurici.com",
+        "www.pgmurici.com"
+      ]
+    },
+    {
+      "domain": "reelaroeira.com",
+      "id": "c2e838065ed3089a265a316b78c997585b358eada5ca5b2015bb34a1bd1a6d93",
+      "name": "brazil-r140-r140-reelaroeira-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:10:01 2027 GMT",
+      "dns": [
+        "reelaroeira.com",
+        "www.reelaroeira.com"
+      ]
+    },
+    {
+      "domain": "reelburiti.com",
+      "id": "8727c7433400cac9afd5f99af4b4eee4fc499bd77d7fce310231c869e660cb58",
+      "name": "brazil-r140-r140-reelburiti-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:10:11 2027 GMT",
+      "dns": [
+        "reelburiti.com",
+        "www.reelburiti.com"
+      ]
+    },
+    {
+      "domain": "reelcambara.com",
+      "id": "6fa993c456da91ef67490254fd6df454103c3006013e7d27620dcce3170eed49",
+      "name": "brazil-r140-r140-reelcambara-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:10:22 2027 GMT",
+      "dns": [
+        "reelcambara.com",
+        "www.reelcambara.com"
+      ]
+    },
+    {
+      "domain": "reelcopaiba.com",
+      "id": "3a0bff46b65e68b0d72c4a97d419f3e7cace4ef34c9427b5a778c4a189626f78",
+      "name": "brazil-r140-r140-reelcopaiba-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:10:32 2027 GMT",
+      "dns": [
+        "reelcopaiba.com",
+        "www.reelcopaiba.com"
+      ]
+    },
+    {
+      "domain": "reelguatambu.com",
+      "id": "20694efc096b71fe4ce487bc774721d52e72278d51f6a65f32eb59e21fe9ef9a",
+      "name": "brazil-r140-r140-reelguatambu-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:10:42 2027 GMT",
+      "dns": [
+        "reelguatambu.com",
+        "www.reelguatambu.com"
+      ]
+    },
+    {
+      "domain": "reelinga.com",
+      "id": "2958cb5f0c67e2360810107c734115b2f0b9b25fefefa4f5b1cd6629ee6b98c7",
+      "name": "brazil-r140-r140-reelinga-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:10:51 2027 GMT",
+      "dns": [
+        "reelinga.com",
+        "www.reelinga.com"
+      ]
+    },
+    {
+      "domain": "reeljatoba.com",
+      "id": "d4e1713cfa005df46d5f725f74afcdcd535765675c51103247ecbc3a505773a5",
+      "name": "brazil-r140-r140-reeljatoba-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:11:01 2027 GMT",
+      "dns": [
+        "reeljatoba.com",
+        "www.reeljatoba.com"
+      ]
+    },
+    {
+      "domain": "reelmangaba.com",
+      "id": "dfb4379f04254ea3846519b8771c1b7a53913945391e494d83368e2246e7d503",
+      "name": "brazil-r140-r140-reelmangaba-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:11:12 2027 GMT",
+      "dns": [
+        "reelmangaba.com",
+        "www.reelmangaba.com"
+      ]
+    },
+    {
+      "domain": "reelmurici.com",
+      "id": "b3212f7638fb5928a5e8acc8d3707c3809562f7214054e60e3f7c77c67dd16e8",
+      "name": "brazil-r140-r140-reelmurici-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:11:22 2027 GMT",
+      "dns": [
+        "reelmurici.com",
+        "www.reelmurici.com"
+      ]
+    },
+    {
+      "domain": "reelpitanga.com",
+      "id": "67aaaeeeec8dd23a338eb64c75ff1f06bf90ce41488a46ef18b1eaf8989cf158",
+      "name": "brazil-r140-r140-reelpitanga-1",
+      "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+      "expires": "Mar 14 07:11:33 2027 GMT",
+      "dns": [
+        "reelpitanga.com",
+        "www.reelpitanga.com"
+      ]
+    }
+  ],
+  "memory": "               total        used        free      shared  buff/cache   available\nMem:           24023       16629        2022          41        5814        7393\nSwap:           8191        1887        6304\n"
+}

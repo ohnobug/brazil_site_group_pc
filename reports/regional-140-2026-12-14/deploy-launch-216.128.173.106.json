@@ -1,0 +1,30 @@
+[
+  {
+    "event": "healthy",
+    "host": "216.128.173.106",
+    "completed": 10,
+    "sites": 30
+  },
+  {
+    "event": "healthy",
+    "host": "216.128.173.106",
+    "completed": 20,
+    "sites": 30
+  },
+  {
+    "event": "healthy",
+    "host": "216.128.173.106",
+    "completed": 30,
+    "sites": 30
+  },
+  {
+    "event": "launched",
+    "host": "216.128.173.106",
+    "sites": 30,
+    "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:25a48920ec5571e46af8007fd67d46d9b2e96c2e",
+    "imageId": "sha256:fd0ba5785b50bbca98a8e23a08d5887426e186dfaaf74679b569bd3bbb47833b",
+    "digests": [
+      "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140@sha256:fd0ba5785b50bbca98a8e23a08d5887426e186dfaaf74679b569bd3bbb47833b"
+    ]
+  }
+]

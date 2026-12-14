@@ -1,0 +1,133 @@
+{
+  "containers": [
+    {
+      "name": "brazil-site-group-production-pc-1",
+      "id": "b9c790f3febc1138cce6e4abc9efc9074d31073e6f07d80f7dc301513948923a",
+      "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:9ff175bdbe1b9b32c7ce9c08e754133adbb1d386",
+      "imageId": "sha256:9e2cab1317283d529eb6a20157c15586be7fcd183e14b52397da628596b47241",
+      "health": "healthy"
+    },
+    {
+      "name": "brazil-traffic-report-bot-1",
+      "id": "2d0debeeb00e41943269d9071d6bfeb353872f59544a9f5d0b8f8f88acd6082b",
+      "image": "brazil-traffic-report:ee7a872501c0bd8d4eb66094cedac0182512d9fe",
+      "imageId": "sha256:7f88324ede8f32287fdc1e558d8bf52615793ae420e5a716e50f4720748af879",
+      "health": null
+    },
+    {
+      "name": "brazil-traffic-report-report-1",
+      "id": "c489ff451f5581e0c168a6469f5dba63bf77c0031a8d41f3fcd79ba57e6d2aff",
+      "image": "brazil-traffic-report:10db14546043caab487db300664d1bc166c7d2a0",
+      "imageId": "sha256:257574d64c8e32073cc62b3f53082a6d71b06a7b26552f5e05397aa58c2aea81",
+      "health": "healthy"
+    },
+    {
+      "name": "brazil-traffic-report-browser-1",
+      "id": "64ed66a68f83df3f4101a802d4e24ebf3336c6f23b6f773ff23c1d85d918e4e3",
+      "image": "ghcr.io/browserless/chromium@sha256:c6b12b56731ace76f35de778ca93b12a1fb9c2ad0925f2b14e8423c056a9b62c",
+      "imageId": "sha256:c6b12b56731ace76f35de778ca93b12a1fb9c2ad0925f2b14e8423c056a9b62c",
+      "health": null
+    },
+    {
+      "name": "brazil-site-group-production-admin-1",
+      "id": "0f5d40c4f194d5b732cdf2e89ff285144e717709168aa20c8c6fc23db33470d5",
+      "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+      "imageId": "sha256:9d081cba8b7b49d6e3d3197a92e9e8618ed639513fdceeedb5cb6896690c7f16",
+      "health": "healthy"
+    },
+    {
+      "name": "brazil-site-group-production-api-1",
+      "id": "ff592f1eb3a3cf9a12485d99d22d85bb6b5a7aa7ce0eab699b52098aed3bc4a6",
+      "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+      "imageId": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c",
+      "health": "healthy"
+    },
+    {
+      "name": "brazil-site-group-production-ai-worker-1",
+      "id": "e4c47142587133e6ca827ff5982e8f68cbfc6a317b4b0bb3d459e39918fb8234",
+      "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:56034e057a5546f8f3beda0007b012fb135f60bb",
+      "imageId": "sha256:25b5ad87ad7278d61d0942e5c3e0ddc3671d79d6ad22f7aa4824ddd2b3fcbd3f",
+      "health": "healthy"
+    },
+    {
+      "name": "brazil-site-group-production-mapa-backfill-1",
+      "id": "39f694a8457920e85be68848423cb7e03a527cdb7321fce2effdbe52741c6c89",
+      "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:56034e057a5546f8f3beda0007b012fb135f60bb",
+      "imageId": "sha256:25b5ad87ad7278d61d0942e5c3e0ddc3671d79d6ad22f7aa4824ddd2b3fcbd3f",
+      "health": "healthy"
+    },
+    {
+      "name": "brazil-site-group-production-collector-1",
+      "id": "b1c4f9e575a67cff45540c337a845b4b2850d890eb0051fdb2fb839465c188e0",
+      "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:56034e057a5546f8f3beda0007b012fb135f60bb",
+      "imageId": "sha256:25b5ad87ad7278d61d0942e5c3e0ddc3671d79d6ad22f7aa4824ddd2b3fcbd3f",
+      "health": "healthy"
+    },
+    {
+      "name": "brazil-jogonova-english",
+      "id": "c9615a4aff5737ca9984c13cb208b42804223b53cb21f7bb986f5ee1506d7a04",
+      "image": "brazil-jogonova-english:e0f9e8f68cc8f1835dbe05a0880899305e1a9b54",
+      "imageId": "sha256:1f57fafbb8ead932023cf14f796787868515eff2437fd90ae47833f3ddc4597e",
+      "health": "healthy"
+    },
+    {
+      "name": "brazil-site-group-production-mapa-capture-1",
+      "id": "6b3d71d359a3f22999e8a83b2ebf8895f240882db46b8a1176e05e75e88981d2",
+      "image": "mitmproxy/mitmproxy:12.3.1",
+      "imageId": "sha256:2711066c855659b5af8b1dbb84494ed3eff69b42ece439c60b4fe09a2db829d4",
+      "health": "healthy"
+    },
+    {
+      "name": "brazil-telamundo-editor",
+      "id": "599471bf2671a3cd240525988d7e7031218682879fd1a1966f6cbb37224f4ec9",
+      "image": "brazil-telamundo-patchy:84bc2d00105004009b9fae5332235940c75f0405",
+      "imageId": "sha256:4bfe6beae31f04ea03907c44b4dd5e40f732cc7fe52adc9c7680c4a9bd43a7a3",
+      "health": "healthy"
+    },
+    {
+      "name": "brazil-site-group-production-rabbitmq-1",
+      "id": "f61d8da86fe4cfbb2d5aa6bb36185df1510fa226f1aced27f6a3b6ed67b4732a",
+      "image": "rabbitmq:4.4-management-alpine",
+      "imageId": "sha256:e65f02835cd4c3d2160e5b983e2212be11432b1b4b59602f466e07cec5431e94",
+      "health": "healthy"
+    },
+    {
+      "name": "brazil-site-group-production-redis-1",
+      "id": "a863c1f96b8f26e19f2919f34c3236159e5e2ff2cab79be855461f43052d213e",
+      "image": "redis:8-alpine",
+      "imageId": "sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483",
+      "health": "healthy"
+    },
+    {
+      "name": "brazil-umami",
+      "id": "45895af137e89fed37e661b495714b3eb8834bd4f7494fbeba0f1fb362c7fbc4",
+      "image": "docker.umami.is/umami-software/umami:3.5.0",
+      "imageId": "sha256:b64f40400d77bcadd39cf5c62a1e368c99524ca442024f96e1133355a19a5dbc",
+      "health": "healthy"
+    },
+    {
+      "name": "brazil-analytics-db-1",
+      "id": "72fe318af8a57e550171cd63a898ccb250a02729f40365dc172108cd5976d9b3",
+      "image": "postgres:16-alpine",
+      "imageId": "sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d",
+      "health": "healthy"
+    },
+    {
+      "name": "brazil-site-group-production-nginx-1",
+      "id": "5e6892ad0b28ba34867596529558fdc3fcc32cd137f3234b3f2d3671a50e4a52",
+      "image": "nginx:1.28-alpine",
+      "imageId": "sha256:a8b39bd9cf0f83869a2162827a0caf6137ddf759d50a171451b335cecc87d236",
+      "health": null
+    },
+    {
+      "name": "brazil-site-group-production-mysql-1",
+      "id": "d44741b2366819f691f1e17f59e1faae750f0308bdfe1ca321415b23c5402e76",
+      "image": "mysql:8.4",
+      "imageId": "sha256:8c233bad33d520a7aae1c1e619c3a9775f4a1ba2d463d692fada04ec7f40be00",
+      "health": "healthy"
+    }
+  ],
+  "memory": "               total        used        free      shared  buff/cache   available\nMem:           24023       17118        1711          36        5947        6904\nSwap:           8191        1903        6288\n",
+  "gateway": "5e8865e4b316a76fa664a7ec49a617b722b7db597d8299fb9e4810a21ca131bb",
+  "media": true
+}

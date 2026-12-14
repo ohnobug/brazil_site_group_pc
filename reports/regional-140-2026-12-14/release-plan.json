@@ -1,0 +1,12 @@
+{
+  "revision": "6413d6aa21ef46008115c18c53b25997019ce1fa",
+  "baseline": "be897b7155d5deb4be1f9baea9e2c585c0461a93",
+  "checkpoint": "checkpoint/regional-140-20261214",
+  "revert": "git revert --no-edit 52057c0513960386701a61e8ce82619c1c113f7e 6413d6aa21ef46008115c18c53b25997019ce1fa 25a48920ec5571e46af8007fd67d46d9b2e96c2e 7c2a8e468a7f1971ebdad0fa33512341a33bf02f",
+  "initial": "7c2a8e468a7f1971ebdad0fa33512341a33bf02f",
+  "designBaseline": "checkpoint/regional-140-redesign-20261214",
+  "revertDesign": "git revert --no-edit 6413d6aa21ef46008115c18c53b25997019ce1fa 25a48920ec5571e46af8007fd67d46d9b2e96c2e",
+  "designRevision": "25a48920ec5571e46af8007fd67d46d9b2e96c2e",
+  "preHttps": "checkpoint/regional-140-https-20261214",
+  "operations": "52057c0513960386701a61e8ce82619c1c113f7e"
+}
