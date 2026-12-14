@@ -1,0 +1,7161 @@
+{
+  "name": "brazil-r140",
+  "services": {
+    "r140-pgangsoka": {
+      "image": "${R140_PGANGSOKA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgangsoka.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgangsoka",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgangsoka.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pgarunika": {
+      "image": "${R140_PGARUNIKA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgarunika.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgarunika",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgarunika.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pgcandrika": {
+      "image": "${R140_PGCANDRIKA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgcandrika.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgcandrika",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgcandrika.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pggandaria": {
+      "image": "${R140_PGGANDARIA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pggandaria.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pggandaria",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pggandaria.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pgkastuba": {
+      "image": "${R140_PGKASTUBA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgkastuba.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgkastuba",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgkastuba.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pgkecapi": {
+      "image": "${R140_PGKECAPI_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgkecapi.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgkecapi",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgkecapi.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pgkesumba": {
+      "image": "${R140_PGKESUMBA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgkesumba.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgkesumba",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgkesumba.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pgketapang": {
+      "image": "${R140_PGKETAPANG_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgketapang.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgketapang",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgketapang.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pglamuru": {
+      "image": "${R140_PGLAMURU_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pglamuru.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pglamuru",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pglamuru.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pgpawana": {
+      "image": "${R140_PGPAWANA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgpawana.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgpawana",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgpawana.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelangsoka": {
+      "image": "${R140_REELANGSOKA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelangsoka.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelangsoka",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelangsoka.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelarunika": {
+      "image": "${R140_REELARUNIKA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelarunika.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelarunika",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelarunika.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelbirama": {
+      "image": "${R140_REELBIRAMA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelbirama.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelbirama",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelbirama.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelcandrika": {
+      "image": "${R140_REELCANDRIKA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelcandrika.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelcandrika",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelcandrika.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reeldaksina": {
+      "image": "${R140_REELDAKSINA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reeldaksina.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reeldaksina",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reeldaksina.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelgandaria": {
+      "image": "${R140_REELGANDARIA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelgandaria.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelgandaria",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelgandaria.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reeljelita": {
+      "image": "${R140_REELJELITA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reeljelita.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reeljelita",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reeljelita.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelkastuba": {
+      "image": "${R140_REELKASTUBA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelkastuba.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelkastuba",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelkastuba.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelkecapi": {
+      "image": "${R140_REELKECAPI_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelkecapi.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelkecapi",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelkecapi.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelkesumba": {
+      "image": "${R140_REELKESUMBA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelkesumba.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelkesumba",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelkesumba.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelketapang": {
+      "image": "${R140_REELKETAPANG_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelketapang.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelketapang",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelketapang.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelkusuma": {
+      "image": "${R140_REELKUSUMA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelkusuma.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelkusuma",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelkusuma.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reellaksana": {
+      "image": "${R140_REELLAKSANA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reellaksana.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reellaksana",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reellaksana.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reellamuru": {
+      "image": "${R140_REELLAMURU_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reellamuru.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reellamuru",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reellamuru.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelmanggala": {
+      "image": "${R140_REELMANGGALA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelmanggala.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelmanggala",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelmanggala.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelparamita": {
+      "image": "${R140_REELPARAMITA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelparamita.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelparamita",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelparamita.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelpawana": {
+      "image": "${R140_REELPAWANA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelpawana.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelpawana",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelpawana.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelpramesti": {
+      "image": "${R140_REELPRAMESTI_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelpramesti.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelpramesti",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelpramesti.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelsasmita": {
+      "image": "${R140_REELSASMITA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelsasmita.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelsasmita",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelsasmita.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelwening": {
+      "image": "${R140_REELWENING_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelwening.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelwening",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelwening.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinangsoka": {
+      "image": "${R140_SPINANGSOKA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinangsoka.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinangsoka",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinangsoka.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinarunika": {
+      "image": "${R140_SPINARUNIKA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinarunika.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinarunika",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinarunika.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinbirama": {
+      "image": "${R140_SPINBIRAMA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinbirama.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinbirama",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinbirama.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spincandrika": {
+      "image": "${R140_SPINCANDRIKA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spincandrika.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spincandrika",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spincandrika.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spindaksina": {
+      "image": "${R140_SPINDAKSINA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spindaksina.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spindaksina",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spindaksina.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spingandaria": {
+      "image": "${R140_SPINGANDARIA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spingandaria.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spingandaria",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spingandaria.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinjelita": {
+      "image": "${R140_SPINJELITA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinjelita.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinjelita",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinjelita.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinkastuba": {
+      "image": "${R140_SPINKASTUBA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinkastuba.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinkastuba",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinkastuba.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinkecapi": {
+      "image": "${R140_SPINKECAPI_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinkecapi.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinkecapi",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinkecapi.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinkesumba": {
+      "image": "${R140_SPINKESUMBA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinkesumba.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinkesumba",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinkesumba.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinketapang": {
+      "image": "${R140_SPINKETAPANG_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinketapang.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinketapang",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinketapang.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinkusuma": {
+      "image": "${R140_SPINKUSUMA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinkusuma.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinkusuma",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinkusuma.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinlaksana": {
+      "image": "${R140_SPINLAKSANA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinlaksana.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinlaksana",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinlaksana.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinlamuru": {
+      "image": "${R140_SPINLAMURU_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinlamuru.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinlamuru",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinlamuru.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinmanggala": {
+      "image": "${R140_SPINMANGGALA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinmanggala.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinmanggala",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinmanggala.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinparamita": {
+      "image": "${R140_SPINPARAMITA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinparamita.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinparamita",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinparamita.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinpawana": {
+      "image": "${R140_SPINPAWANA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinpawana.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinpawana",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinpawana.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinpramesti": {
+      "image": "${R140_SPINPRAMESTI_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinpramesti.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinpramesti",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinpramesti.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinsasmita": {
+      "image": "${R140_SPINSASMITA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinsasmita.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinsasmita",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinsasmita.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinwening": {
+      "image": "${R140_SPINWENING_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinwening.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinwening",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinwening.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pgdakila": {
+      "image": "${R140_PGDAKILA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgdakila.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgdakila",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgdakila.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pgdapithapon": {
+      "image": "${R140_PGDAPITHAPON_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgdapithapon.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgdapithapon",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgdapithapon.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pggunita": {
+      "image": "${R140_PGGUNITA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pggunita.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pggunita",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pggunita.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pgluningning": {
+      "image": "${R140_PGLUNINGNING_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgluningning.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgluningning",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgluningning.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pgmalaya": {
+      "image": "${R140_PGMALAYA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgmalaya.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgmalaya",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgmalaya.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pgmaningning": {
+      "image": "${R140_PGMANINGNING_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgmaningning.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgmaningning",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgmaningning.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pgmarilag": {
+      "image": "${R140_PGMARILAG_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgmarilag.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgmarilag",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgmarilag.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pgpagasa": {
+      "image": "${R140_PGPAGASA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgpagasa.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgpagasa",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgpagasa.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pgsilayan": {
+      "image": "${R140_PGSILAYAN_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgsilayan.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgsilayan",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgsilayan.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pgsulyap": {
+      "image": "${R140_PGSULYAP_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgsulyap.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgsulyap",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgsulyap.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reeldakila": {
+      "image": "${R140_REELDAKILA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reeldakila.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reeldakila",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reeldakila.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reeldapithapon": {
+      "image": "${R140_REELDAPITHAPON_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reeldapithapon.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reeldapithapon",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reeldapithapon.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelgunita": {
+      "image": "${R140_REELGUNITA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelgunita.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelgunita",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelgunita.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelluningning": {
+      "image": "${R140_REELLUNINGNING_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelluningning.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelluningning",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelluningning.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelmalaya": {
+      "image": "${R140_REELMALAYA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelmalaya.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelmalaya",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelmalaya.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelmaningning": {
+      "image": "${R140_REELMANINGNING_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelmaningning.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelmaningning",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelmaningning.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelmarilag": {
+      "image": "${R140_REELMARILAG_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelmarilag.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelmarilag",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelmarilag.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelpagasa": {
+      "image": "${R140_REELPAGASA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelpagasa.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelpagasa",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelpagasa.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelsilayan": {
+      "image": "${R140_REELSILAYAN_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelsilayan.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelsilayan",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelsilayan.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelsulyap": {
+      "image": "${R140_REELSULYAP_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelsulyap.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelsulyap",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelsulyap.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spindakila": {
+      "image": "${R140_SPINDAKILA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spindakila.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spindakila",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spindakila.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spindapithapon": {
+      "image": "${R140_SPINDAPITHAPON_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spindapithapon.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spindapithapon",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spindapithapon.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spingunita": {
+      "image": "${R140_SPINGUNITA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spingunita.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spingunita",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spingunita.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinluningning": {
+      "image": "${R140_SPINLUNINGNING_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinluningning.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinluningning",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinluningning.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinmalaya": {
+      "image": "${R140_SPINMALAYA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinmalaya.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinmalaya",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinmalaya.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinmaningning": {
+      "image": "${R140_SPINMANINGNING_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinmaningning.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinmaningning",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinmaningning.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinmarilag": {
+      "image": "${R140_SPINMARILAG_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinmarilag.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinmarilag",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinmarilag.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinpagasa": {
+      "image": "${R140_SPINPAGASA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinpagasa.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinpagasa",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinpagasa.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinsilayan": {
+      "image": "${R140_SPINSILAYAN_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinsilayan.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinsilayan",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinsilayan.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinsulyap": {
+      "image": "${R140_SPINSULYAP_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinsulyap.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinsulyap",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinsulyap.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pgbokul": {
+      "image": "${R140_PGBOKUL_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgbokul.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgbokul",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgbokul.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pgbonolota": {
+      "image": "${R140_PGBONOLOTA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgbonolota.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgbonolota",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgbonolota.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pgjhinuk": {
+      "image": "${R140_PGJHINUK_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgjhinuk.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgjhinuk",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgjhinuk.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pgkashful": {
+      "image": "${R140_PGKASHFUL_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgkashful.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgkashful",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgkashful.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pgkopot": {
+      "image": "${R140_PGKOPOT_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgkopot.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgkopot",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgkopot.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pgpolash": {
+      "image": "${R140_PGPOLASH_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgpolash.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgpolash",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgpolash.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pgruposhi": {
+      "image": "${R140_PGRUPOSHI_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgruposhi.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgruposhi",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgruposhi.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pgshapla": {
+      "image": "${R140_PGSHAPLA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgshapla.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgshapla",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgshapla.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pgshimul": {
+      "image": "${R140_PGSHIMUL_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgshimul.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgshimul",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgshimul.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-pgshiuli": {
+      "image": "${R140_PGSHIULI_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgshiuli.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgshiuli",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgshiuli.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelbokul": {
+      "image": "${R140_REELBOKUL_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelbokul.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelbokul",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelbokul.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelbonolota": {
+      "image": "${R140_REELBONOLOTA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelbonolota.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelbonolota",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelbonolota.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reeljhinuk": {
+      "image": "${R140_REELJHINUK_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reeljhinuk.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reeljhinuk",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reeljhinuk.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelkashful": {
+      "image": "${R140_REELKASHFUL_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelkashful.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelkashful",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelkashful.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelkopot": {
+      "image": "${R140_REELKOPOT_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelkopot.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelkopot",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelkopot.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelpolash": {
+      "image": "${R140_REELPOLASH_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelpolash.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelpolash",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelpolash.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelruposhi": {
+      "image": "${R140_REELRUPOSHI_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelruposhi.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelruposhi",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelruposhi.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelshapla": {
+      "image": "${R140_REELSHAPLA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelshapla.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelshapla",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelshapla.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelshimul": {
+      "image": "${R140_REELSHIMUL_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelshimul.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelshimul",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelshimul.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-reelshiuli": {
+      "image": "${R140_REELSHIULI_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelshiuli.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelshiuli",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelshiuli.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinbokul": {
+      "image": "${R140_SPINBOKUL_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinbokul.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinbokul",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinbokul.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinbonolota": {
+      "image": "${R140_SPINBONOLOTA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinbonolota.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinbonolota",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinbonolota.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinjhinuk": {
+      "image": "${R140_SPINJHINUK_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinjhinuk.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinjhinuk",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinjhinuk.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinkashful": {
+      "image": "${R140_SPINKASHFUL_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinkashful.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinkashful",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinkashful.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinkopot": {
+      "image": "${R140_SPINKOPOT_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinkopot.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinkopot",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinkopot.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinpolash": {
+      "image": "${R140_SPINPOLASH_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinpolash.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinpolash",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinpolash.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinruposhi": {
+      "image": "${R140_SPINRUPOSHI_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinruposhi.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinruposhi",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinruposhi.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinshapla": {
+      "image": "${R140_SPINSHAPLA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinshapla.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinshapla",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinshapla.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinshimul": {
+      "image": "${R140_SPINSHIMUL_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinshimul.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinshimul",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinshimul.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    },
+    "r140-spinshiuli": {
+      "image": "${R140_SPINSHIULI_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "spinshiuli.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/spinshiuli",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "spinshiuli.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "46.250.237.49"
+      }
+    }
+  },
+  "networks": {
+    "backend": {
+      "external": true,
+      "name": "brazil-platform"
+    }
+  }
+}

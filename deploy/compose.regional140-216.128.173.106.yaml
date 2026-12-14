@@ -1,0 +1,2261 @@
+{
+  "name": "brazil-r140",
+  "services": {
+    "r140-giroaroeira": {
+      "image": "${R140_GIROAROEIRA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "giroaroeira.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/giroaroeira",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "giroaroeira.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-girobacaba": {
+      "image": "${R140_GIROBACABA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "girobacaba.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/girobacaba",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "girobacaba.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-giroburiti": {
+      "image": "${R140_GIROBURITI_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "giroburiti.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/giroburiti",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "giroburiti.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-girocambara": {
+      "image": "${R140_GIROCAMBARA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "girocambara.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/girocambara",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "girocambara.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-girocopaiba": {
+      "image": "${R140_GIROCOPAIBA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "girocopaiba.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/girocopaiba",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "girocopaiba.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-giroguatambu": {
+      "image": "${R140_GIROGUATAMBU_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "giroguatambu.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/giroguatambu",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "giroguatambu.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-giroinga": {
+      "image": "${R140_GIROINGA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "giroinga.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/giroinga",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "giroinga.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-girojatoba": {
+      "image": "${R140_GIROJATOBA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "girojatoba.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/girojatoba",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "girojatoba.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-giromangaba": {
+      "image": "${R140_GIROMANGABA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "giromangaba.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/giromangaba",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "giromangaba.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-giromurici": {
+      "image": "${R140_GIROMURICI_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "giromurici.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/giromurici",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "giromurici.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-giropitanga": {
+      "image": "${R140_GIROPITANGA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "giropitanga.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/giropitanga",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "giropitanga.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-pgaroeira": {
+      "image": "${R140_PGAROEIRA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgaroeira.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgaroeira",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgaroeira.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-pgburiti": {
+      "image": "${R140_PGBURITI_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgburiti.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgburiti",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgburiti.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-pgcambara": {
+      "image": "${R140_PGCAMBARA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgcambara.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgcambara",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgcambara.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-pgcopaiba": {
+      "image": "${R140_PGCOPAIBA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgcopaiba.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgcopaiba",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgcopaiba.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-pgguatambu": {
+      "image": "${R140_PGGUATAMBU_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgguatambu.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgguatambu",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgguatambu.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-pginga": {
+      "image": "${R140_PGINGA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pginga.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pginga",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pginga.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-pgjatoba": {
+      "image": "${R140_PGJATOBA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgjatoba.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgjatoba",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgjatoba.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-pgmangaba": {
+      "image": "${R140_PGMANGABA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgmangaba.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgmangaba",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgmangaba.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-pgmurici": {
+      "image": "${R140_PGMURICI_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "pgmurici.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/pgmurici",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "pgmurici.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-reelaroeira": {
+      "image": "${R140_REELAROEIRA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelaroeira.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelaroeira",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelaroeira.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-reelburiti": {
+      "image": "${R140_REELBURITI_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelburiti.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelburiti",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelburiti.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-reelcambara": {
+      "image": "${R140_REELCAMBARA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelcambara.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelcambara",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelcambara.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-reelcopaiba": {
+      "image": "${R140_REELCOPAIBA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelcopaiba.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelcopaiba",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelcopaiba.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-reelguatambu": {
+      "image": "${R140_REELGUATAMBU_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelguatambu.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelguatambu",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelguatambu.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-reelinga": {
+      "image": "${R140_REELINGA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelinga.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelinga",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelinga.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-reeljatoba": {
+      "image": "${R140_REELJATOBA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reeljatoba.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reeljatoba",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reeljatoba.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-reelmangaba": {
+      "image": "${R140_REELMANGABA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelmangaba.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelmangaba",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelmangaba.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-reelmurici": {
+      "image": "${R140_REELMURICI_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelmurici.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelmurici",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelmurici.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    },
+    "r140-reelpitanga": {
+      "image": "${R140_REELPITANGA_IMAGE}",
+      "restart": "unless-stopped",
+      "user": "1000:1000",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "mem_limit": "64m",
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,size=8m"
+      ],
+      "environment": {
+        "SITE_DOMAIN": "reelpitanga.com",
+        "HOST": "0.0.0.0",
+        "PORT": "3000",
+        "MEDIA_ROOT": "/app/media",
+        "PUBLIC_INDEXING": "0",
+        "API_BASE": "https://46.250.237.49/api",
+        "API_CA": "/app/ca/central.pem"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/media/regional140-20261214/reelpitanga",
+          "target": "/app/media",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/brazil-site-group/cert-trust/regional140-central.pem",
+          "target": "/app/ca/central.pem",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "networks": [
+        "backend"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request;urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).read()"
+        ],
+        "interval": "60s",
+        "start_interval": "3s",
+        "timeout": "5s",
+        "retries": 3,
+        "start_period": "8s"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "labels": {
+        "site-group.batch": "regional140-20261214",
+        "site-group.domain": "reelpitanga.com",
+        "site-group.managed-by": "unified-admin-46",
+        "site-group.origin": "216.128.173.106"
+      }
+    }
+  },
+  "networks": {
+    "backend": {
+      "external": true,
+      "name": "brazil-platform"
+    }
+  }
+}

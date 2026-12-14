@@ -1,0 +1,23 @@
+const fs=require('fs'),path=require('path'),crypto=require('crypto'),{load}=require('E:/brazil_site_group/competitor-mirrors/tools/node_modules/cheerio');
+const root=path.resolve(__dirname,'..'),folder=root+'/reports/regional-140-2026-12-14',archive='E:/brazil_site_group/competitor-mirrors/2026-12-04',input='E:/brazil_site_group/reports/domain-expansion-2026-12-14',sha=s=>crypto.createHash('sha256').update(s).digest('hex');
+fs.mkdirSync(folder,{recursive:true});
+const before=['runtime-before','production-before'].map(n=>JSON.parse(fs.readFileSync(folder+'/'+n+'.json'))),used=new Set(before.flatMap(r=>r.native.sites.map(s=>{try{return new URL(s.referenceUrl).hostname.replace(/^www\./,'')}catch{return ''}}))),existing=new Set(before.flatMap(r=>r.native.sites.map(s=>s.domain)));
+const all=JSON.parse(fs.readFileSync(archive+'/summary.json')).sites;
+const candidates=all.filter(s=>!used.has(s.domain)&&['complete','partial'].includes(s.status)&&s.pages>=10).sort((a,b)=>(a.status==='complete'?0:1)-(b.status==='complete'?0:1)||a.failedAssets-b.failedAssets||sha(a.domain).localeCompare(sha(b.domain)));
+if(candidates.length<130)throw Error('Need 130 distinct unused usable sources');
+const regions=[['ID','indonesia-50.txt',50,4,'id-ID','Asia/Jakarta','46.250.237.49'],['BR','brazil-30.txt',30,2,'pt-BR','America/Sao_Paulo','216.128.173.106'],['PH','philippines-30.txt',30,2,'fil-PH','Asia/Manila','46.250.237.49'],['BD','bangladesh-30.txt',30,2,'bn-BD','Asia/Dhaka','46.250.237.49']];
+let counter=0;const sites=[];const banks=regions.map(([country,file,count,originals,language,timezone,host])=>{const domains=fs.readFileSync(input+'/'+file,'utf8').trim().split(/\r?\n/);if(domains.length!==count||domains.some(d=>existing.has(d)))throw Error('Domain count/conflict');return domains.map((domain,i)=>({id:'r140_'+domain.split('.')[0],key:domain.split('.')[0],domain,name:domain.split('.')[0].replace(/^(reel|spin|giro|pg)/,'$1 ').replace(/\b\w/g,c=>c.toUpperCase()),country,language,timezone,host,layout:i%6,palette:i%12,original:i>=count-originals}));});
+// Spread complete and partial archives across countries rather than putting all partials in one region.
+for(let i=0;i<50;i++)for(const bank of banks){const s=bank[i];if(!s)continue;if(s.original){sites.push({...s,reference:'',referenceUrl:'',selectedFiles:[],sourceStatus:'original'});continue;}
+ const source=candidates[counter++],base=archive+'/'+source.domain,m=JSON.parse(fs.readFileSync(base+'/_mirror/manifest.json')),seen=new Set();
+ const pages=[...new Map(m.pages.filter(p=>p.status===200&&p.file?.endsWith('.html')&&fs.existsSync(base+'/'+p.file)).map(p=>[p.file,p])).values()];
+ const rank=p=>p.file==='index.html'?0:/fortune|bonanza|mahjong|olympus|aviator|plinko|tiger|rabbit|dragon|jogos\/|games\//i.test(p.file)?1:/jogos|pragmatic|tada|pg\.html|slots|cassino|crash/i.test(p.file)?2:/app|download|faq|ajuda|suporte|tutoria|sobre|responsavel/i.test(p.file)?3:9;
+ const selected=pages.filter(p=>rank(p)<9).sort((a,b)=>rank(a)-rank(b)||a.file.localeCompare(b.file)).slice(0,20).filter(p=>{const $=load(fs.readFileSync(base+'/'+p.file,'utf8'));$('script,style,nav,header,footer').remove();const text=($('main').text()||$('body').text()).replace(/\s+/g,' ').trim();const key=sha(text);if(text.length<150||seen.has(key))return false;seen.add(key);return true;}).slice(0,12);
+ if(!selected.some(p=>p.file==='index.html')){const home=pages.find(p=>p.file==='index.html');if(!home)throw Error('Source lacks homepage '+source.domain);selected.unshift(home);}
+ sites.push({...s,reference:source.domain,referenceUrl:'https://'+source.domain+'/',sourceStatus:source.status,archivePages:source.pages,selectedFiles:selected.slice(0,12).map(p=>p.file)});
+}
+if(sites.length!==140||new Set(sites.map(s=>s.domain)).size!==140||new Set(sites.filter(s=>!s.original).map(s=>s.reference)).size!==130)throw Error('Mapping invariant');
+sites.sort((a,b)=>regions.findIndex(r=>r[0]===a.country)-regions.findIndex(r=>r[0]===b.country)||a.domain.localeCompare(b.domain));
+fs.writeFileSync(folder+'/mapping.json',JSON.stringify({createdAt:new Date().toISOString(),sites,sourcePolicy:'130 distinct unused archives, curated readable pages; 10 original editorial sites; no claim of complete archive reproduction'},null,2));
+fs.writeFileSync(folder+'/.gitignore','seed.json\nprovenance.json\n*.log\nscreenshots/\n');
+console.log(JSON.stringify({sites:sites.length,archiveSources:130,originalSites:10,selectedPages:sites.reduce((n,s)=>n+s.selectedFiles.length,0),partialSources:sites.filter(s=>s.sourceStatus==='partial').length,perCountry:regions.map(r=>({country:r[0],sites:sites.filter(s=>s.country===r[0]).length,host:r[6]}))}));
