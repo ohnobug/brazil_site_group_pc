@@ -1,0 +1,77 @@
+{
+  "firstPublication": {
+    "nativePublished": 1911,
+    "totalQueued": 1911,
+    "time": "2026-12-14T13:41:16.625525+00:00"
+  },
+  "firstVerification": [
+    {
+      "checked": 1911,
+      "tasks": 1911,
+      "remaining": 0,
+      "otherTablesChangedSinceSnapshot": []
+    },
+    {
+      "event": "verified",
+      "sites": 140,
+      "articles": 1911,
+      "tasksPublished": 1911,
+      "bodyMatches": true,
+      "revision": 4744,
+      "time": "2026-12-14T13:41:40.298652+00:00"
+    }
+  ],
+  "initialPublicTest": {
+    "checked": 1911,
+    "matched": 1909,
+    "failed": [
+      [
+        "https://giromangaba.com/",
+        "editorial text"
+      ],
+      [
+        "https://giromangaba.com/read/5ce24276f8885a0f",
+        "editorial text"
+      ]
+    ]
+  },
+  "correction": [
+    {
+      "event": "corrected",
+      "ids": [
+        "r140_art_giromangaba_5ce24276f8885a",
+        "r140_home_giromangaba"
+      ],
+      "unchanged": 1909,
+      "nativePublished": 2,
+      "previousRevision": 4744,
+      "revision": 4746,
+      "verified": 1911,
+      "otherTablesPreserved": true
+    }
+  ],
+  "mobile": {
+    "passed": 140,
+    "search": 140,
+    "sites": 140
+  },
+  "prepublish": {
+    "216.128.173.106": {
+      "time": "2026-12-14T13:35:20.935392+00:00",
+      "images": [
+        "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+        "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "brazil-traffic-report:10db14546043caab487db300664d1bc166c7d2a0",
+        "brazil-traffic-report:86eb42e933b56fdc2c2ba9433d78560805460418",
+        "ghcr.io/browserless/chromium@sha256:c6b12b56731ace76f35de778ca93b12a1fb9c2ad0925f2b14e8423c056a9b62c"
+      ]
+    },
+    "46.250.237.49": {
+      "time": "2026-12-14T13:35:31.274007+00:00",
+      "images": [
+        "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:16c28988ed32217d829f2c021482d82d7a38bbcf",
+        "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa"
+      ]
+    }
+  }
+}
