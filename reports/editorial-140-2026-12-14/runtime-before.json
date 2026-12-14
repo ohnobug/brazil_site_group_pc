@@ -1,0 +1,737 @@
+{
+  "216.128.173.106": {
+    "at": "2026-12-14T08:56:02.755133+00:00",
+    "containers": [
+      {
+        "name": "brazil-r140-r140-reeljatoba-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelmangaba-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelpitanga-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelmurici-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelinga-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelaroeira-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelcambara-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelburiti-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelguatambu-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelcopaiba-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgmurici-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgmangaba-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgguatambu-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgjatoba-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pginga-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgcambara-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgcopaiba-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgaroeira-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-giropitanga-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgburiti-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-giroinga-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-girojatoba-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-giromurici-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-giromangaba-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-giroguatambu-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-girocopaiba-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-giroaroeira-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-girobacaba-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-giroburiti-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-girocambara-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-traffic-report-bot-1",
+        "image": "brazil-traffic-report:ee7a872501c0bd8d4eb66094cedac0182512d9fe",
+        "digest": "sha256:7f88324ede8f32287fdc1e558d8bf52615793ae420e5a716e50f4720748af879"
+      },
+      {
+        "name": "brazil-traffic-report-report-1",
+        "image": "brazil-traffic-report:10db14546043caab487db300664d1bc166c7d2a0",
+        "digest": "sha256:257574d64c8e32073cc62b3f53082a6d71b06a7b26552f5e05397aa58c2aea81"
+      },
+      {
+        "name": "brazil-traffic-report-browser-1",
+        "image": "ghcr.io/browserless/chromium@sha256:c6b12b56731ace76f35de778ca93b12a1fb9c2ad0925f2b14e8423c056a9b62c",
+        "digest": "sha256:c6b12b56731ace76f35de778ca93b12a1fb9c2ad0925f2b14e8423c056a9b62c"
+      },
+      {
+        "name": "brazil-site-group-production-api-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+        "digest": "sha256:720ae1a061ccc7ba28bbeb62032239eace5650064cc35a55f4c62af1d9970e8c"
+      }
+    ]
+  },
+  "46.250.237.49": {
+    "at": "2026-12-14T08:56:14.317936+00:00",
+    "containers": [
+      {
+        "name": "brazil-r140-r140-spinshiuli-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinshimul-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinruposhi-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinpolash-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinkopot-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinkashful-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinshapla-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelshimul-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinjhinuk-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinbonolota-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelshiuli-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinbokul-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelpolash-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelkashful-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelshapla-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelkopot-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelruposhi-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgshimul-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgshiuli-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelbonolota-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelbokul-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reeljhinuk-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgkopot-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgshapla-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgpolash-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgruposhi-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgkashful-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgbokul-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgbonolota-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinwening-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinsulyap-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgjhinuk-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinpagasa-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinmarilag-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinsilayan-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinmaningning-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinmalaya-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spindakila-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinluningning-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spingunita-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spindapithapon-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelpagasa-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelsilayan-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelsulyap-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelmaningning-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelmarilag-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reeldakila-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelluningning-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelgunita-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reeldapithapon-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelmalaya-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgsilayan-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgmaningning-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgpagasa-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgmarilag-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgsulyap-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pggunita-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgluningning-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgdapithapon-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgmalaya-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgdakila-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinmanggala-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinpawana-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinpramesti-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinsasmita-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinparamita-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinketapang-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinlaksana-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinkusuma-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinkesumba-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinlamuru-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinkecapi-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinkastuba-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinjelita-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spingandaria-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spindaksina-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spincandrika-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinarunika-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinbirama-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-spinangsoka-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelwening-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelpramesti-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelsasmita-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelpawana-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelparamita-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reellaksana-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reellamuru-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelmanggala-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelketapang-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelkusuma-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelkecapi-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelkesumba-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelkastuba-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelgandaria-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reeljelita-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reeldaksina-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelarunika-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelcandrika-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelangsoka-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-reelbirama-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgpawana-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgkesumba-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgkecapi-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pglamuru-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgketapang-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgcandrika-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pggandaria-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgarunika-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgangsoka-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-r140-r140-pgkastuba-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-regional140:6413d6aa21ef46008115c18c53b25997019ce1fa",
+        "digest": "sha256:8f41fa09bb08abff2c9fb6b7147077983965b4bc920ef766d2226e0754460146"
+      },
+      {
+        "name": "brazil-site-group-api-1",
+        "image": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:16c28988ed32217d829f2c021482d82d7a38bbcf",
+        "digest": "sha256:593b101d6cf836775106a0d3a91370a16df571472f7c6128a3ab08b33ccb0110"
+      }
+    ]
+  }
+}
