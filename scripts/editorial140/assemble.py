@@ -19,6 +19,9 @@ def norm(s):
 def shingles(s):
     words=norm(s).split()
     return {hash(tuple(words[i:i+5])) for i in range(len(words)-4)}
+def rates(s):
+    # Normalize Brazilian, Indonesian and Bengali digits and decimal separators.
+    return {float(n) for n in re.findall(r'(?<![\d.,])(\d+(?:[.]\d+)?)\s*%',s.replace(',','.')) if 80<=float(n)<100}
 def clean(t):
     return ' '.join(t.split())
 def escape(t):
@@ -65,6 +68,8 @@ for key,x in sorted(drafts.items()):
         redo('Use Bengali script throughout, except for proper names.')
     if len(set(norm(s['heading']) for s in x['sections']))!=len(x['sections']):
         redo('Use different, concrete section headings.')
+    if rates(json.dumps(x,ensure_ascii=False)) - rates(a['title']+' '+a['summary']+' '+plain(a['body'])):
+        redo('Remove unsupported percentages including invented numerical examples. Use a qualitative comparison without rates or percentages.')
     grams=shingles(body)
     prior=shingles(plain(a['body']))
     ratio=len(grams&prior)/max(1,len(grams))
