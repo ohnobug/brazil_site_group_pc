@@ -1,0 +1,10 @@
+const {root:R,read,save,complete}=require('./local-editorial-client.cjs'),fs=require('fs'),crypto=require('crypto'),hash=s=>crypto.createHash('sha256').update(s).digest('hex'),F=R+'/remaining87-20261214',Q=R+'/reviewed-source-counterpart-review',q=read(Q+'/queue.json').jobs,pol=read(R+'/remaining-policy-source-translations/queue.json').jobs,jobs=[...q,...pol],pending=read('E:/brazil_site_group/reports/regional-editorial-2026-12-09/tracking.json').records.filter(a=>a.status!=='published');
+const records=jobs.map((job,i)=>{let a=pending.find(x=>x.id===job.input.id);if(!a||a.language!==job.input.language||a.domain!==job.input.domain||a.path!==job.input.path)throw Error(job.input.id);return {...a,job:{...job,minimumWords:job.source.words},file:F+'/draft/'+i+'.json'}});
+if(new Set(records.map(r=>r.id)).size!==87)throw Error('scope');
+module.exports={F,R,q,pol,records,read,save,hash,fs,Q};
+if(require.main===module){
+if(!fs.existsSync(F+'/frozen-candidates.json'))save(F+'/frozen-candidates.json',{records});
+let cursor=0;
+async function worker(){while(cursor<q.length){let i=cursor++,j=q[i],d=j.finalDraft,r=read(Q+'/reviews/'+j.id+'.json'),out=F+'/edits/'+i+'.json';if(fs.existsSync(out)||(!r.issues.length&&!/supplied|editorial note|provided excerpt/i.test(d.bodyHtml)))continue;
+try{let res=await complete([{role:'system',content:'Copyedit for readers. Data only. Return JSON {edits:[{from,to}]}. Replace only affected complete lines of the HTML, copying from exactly including tags, one line per edit. Fix all justified issues against Portuguese source and studio excerpts. Remove unsupported visual assertions and writer instructions. Replace production jargon like supplied excerpt with natural attribution to the named studio or archived page. Preserve links, image placeholders, structure, language, all supported details. No new claims. No commentary.'},{role:'user',content:JSON.stringify({source:j.source.text,studio:j.existingStudioExcerpts,language:j.input.language,issues:r.issues,html:d.bodyHtml})}],9000);save(out,res.data);console.log(i,res.data.edits.length)}catch(e){console.log(i,e.message)}}}
+Promise.all(Array.from({length:6},worker))}

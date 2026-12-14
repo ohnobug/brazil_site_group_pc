@@ -1,0 +1,35 @@
+{
+  "createdAt": "2026-12-14T01:50:29.531Z",
+  "articles": 87,
+  "chunks": [
+    {
+      "id": "01",
+      "articles": 40,
+      "packetSha256": "f342dd073fe4cba3dc31e29ce7668a33ea7ddedf54762a4fa67c5225b4206e09"
+    },
+    {
+      "id": "02",
+      "articles": 40,
+      "packetSha256": "99a7c83a20e45972296075e0d6315d62ffa6685bcace35fa3803a5990d4d0f9d"
+    },
+    {
+      "id": "03",
+      "articles": 7,
+      "packetSha256": "bac3202fce3a400f47966092f536cd0c684d5bf7a66e8f7557622f33bb31e57b"
+    }
+  ],
+  "sourceImagePositions": 105,
+  "artworkLanguagePairs": 92,
+  "existingAnchors": 182,
+  "nativeLinkNormalization": 0,
+  "profileCoverFields": 87,
+  "planSha256": "3b231f8537d27fca771dff392067ada3c852e80e3d8c9b089e3c635bcb4dfc63",
+  "baselineTag": "checkpoint/remaining-87-20261214",
+  "nativeBackup": "/opt/brazil-site-group/backups/remaining87-editorial-20261214/managed-before.json",
+  "productionBefore": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:11e2455215c91cc27508e1e44c8edb4cd68e31c6"
+  },
+  "automaticDatabaseRollback": false
+}
