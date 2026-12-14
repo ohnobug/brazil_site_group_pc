@@ -38,7 +38,7 @@ from app.schemas import Workspace
 from app.article_publication_state import publication_has_changes
 from contextlib import contextmanager
 
-assert action in ('prepare','publish','verify','audit')
+assert action in ('correct','prepare','publish','verify','audit')
 snapshot=packet['snapshot']
 assert digest(snapshot)=='846964c80d6a79607d283da101bfc174b97a84496dc3db59ee900a24f24f9b39'
 original=snapshot['articles']
@@ -79,6 +79,47 @@ def check(c,mode):
  delta=[k for k in before if before[k]!=snapshot['preserve'][k]]
  emit({'checked':len(active),'tasks':len(done),'remaining':len(remaining),'otherTablesChangedSinceSnapshot':delta})
  return remaining,done
+
+if action=='correct':
+ from contextlib import contextmanager
+ from app.main import create_app
+ from app.schemas import Workspace
+ from app.article_publication_state import publication_has_changes
+ targets=['r140_art_giromangaba_5ce24276f8885a','r140_home_giromangaba']
+ assert set(packet['previous'])==set(targets)
+ endpoint=next(r.endpoint for r in create_app().routes if getattr(r,'path','')=='/v1/admin/tasks/{task_id}/publish')
+ publisher=dict(zip(endpoint.__code__.co_freevars,[cell.cell_contents for cell in endpoint.__closure__]))['db']
+ with db.connect() as c:
+  revision=db.lock(c)
+  current=rows(c,articles,articles.c.id);live=rows(c,published,published.c.article_id)
+  ensure(set(current)==set(live)==ids,'changed site content')
+  prior={k:Article.model_validate({**original[k],**packet['previous'][k]}).model_dump() for k in targets}
+  assert current=={**planned,**prior}
+  assert all(not publication_has_changes(v,live[k]) for k,v in current.items())
+  before=others(c)
+  count=c.execute(select(func.max(tasks.c.ordinal))).scalar_one()
+  @contextmanager
+  def transaction():
+   yield c
+  publisher.connect=transaction
+  publisher.read=lambda connection=None:{'revision':connection.execute(select(state.c.revision).where(state.c.id==1)).scalar_one()}
+  for n,k in enumerate(targets,1):
+   a=planned[k]
+   assert a['siteId']=='r140_giromangaba'
+   c.execute(update(articles).where(articles.c.id==k).values(data=a))
+   task=queue[k]
+   c.execute(insert(tasks).values(id=task['id'],site_id=a['siteId'],article_id=k,ordinal=count+n,data=task))
+   endpoint(task['id'])
+   assert c.execute(select(tasks.c.data).where(tasks.c.id==task['id'])).scalar_one()['status']=='published'
+  after=rows(c,published,published.c.article_id)
+  assert all(after[k]==live[k] for k in ids-set(targets))
+  assert rows(c,articles,articles.c.id)==planned
+  assert all(not publication_has_changes(v,after[k]) for k,v in planned.items())
+  assert others(c)==before
+  Workspace.model_validate(db.read(c)['workspace'])
+  final_revision=c.execute(select(state.c.revision).where(state.c.id==1)).scalar_one()
+ emit({'event':'corrected','ids':targets,'unchanged':len(ids)-len(targets),'nativePublished':2,'previousRevision':revision,'revision':final_revision,'verified':len(after),'otherTablesPreserved':True})
+ sys.exit()
 
 if action=='audit' or action=='prepare':
  with db.connect() as c:

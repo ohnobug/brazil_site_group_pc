@@ -45,6 +45,8 @@ for key,x in sorted(drafts.items()):
             section['heading']=re.sub(r'\bPalamunti\b','Palamuti',section['heading'])
     parts=[x['opening']]+[s['body'] for s in x['sections']]
     body=' '.join(parts)
+    if re.search(r'[\x00-\x08\x0b-\x1f\x7f-\x9f\ufffd]|0{5,}\d|Ã[¡-¿]|Â[¡-¿]|â€|ï¿½|\\u00',' '.join([x['title'],x['summary']]+parts+[t['heading'] for t in x['sections']])):
+        repairs[key]='Corrupted text or control characters. Return clean, properly encoded native words.'
     def redo(reason):
         repairs[key]=reason+' Use a new angle. Previous headline to avoid: '+x['title']
     for field,v in [('title',x['title']),('summary',x['summary'])]+[('paragraph',t) for t in parts if len(t)>115]:

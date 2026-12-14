@@ -1,13 +1,17 @@
 const fs=require('fs'),z=require('zlib'),cp=require('child_process'),path=require('path');
 const root=path.resolve(__dirname,'../..'),old=root+'/reports/regional-140-2026-12-14',folder=root+'/reports/editorial-140-2026-12-14',read=f=>JSON.parse(fs.readFileSync(f+'.json')),action=process.argv[2];
-if(!['backup','pilot','draft','retry','status','pull','sample','prepare','publish','verify','audit','repair'].includes(action))throw Error('Unknown action');
+if(!['correct','backup','pilot','draft','retry','status','pull','sample','prepare','publish','verify','audit','repair'].includes(action))throw Error('Unknown action');
 const draft=['pilot','draft','retry','repair'].includes(action),peek=['status','sample','pull'].includes(action);
 const packet={action,threads:+process.argv[3]||4,limit:+process.argv[4]||0};
 if(!peek){
  packet.profiles=Object.values(read(old+'/profiles')).map(p=>({id:p.id,domain:p.domain,key:p.key,language:p.language,name:p.name,focus:p.ui.intro,deck:p.ui.summary,entries:p.entries.map(e=>({id:e.id,path:e.path,group:e.group}))}));
+ if(action==='correct'){
+  const oldEdits=read(folder+'/first-edits');
+  packet.previous=Object.fromEntries(['r140_art_giromangaba_5ce24276f8885a','r140_home_giromangaba'].map(k=>[k,oldEdits[k]]));
+ }
  if(action==='backup')packet.articles=read(old+'/seed').articles;
  if(action==='repair')packet.repairs=read(folder+'/repairs');
- if(['prepare','publish','verify','audit'].includes(action))packet.edits=read(folder+'/edits');
+ if(['correct','prepare','publish','verify','audit'].includes(action))packet.edits=read(folder+'/edits');
 }
 const py=peek?'':fs.readFileSync(__dirname+'/'+(draft?'draft.py':'cms.py'),'utf8');
 const bootstrap=fs.readFileSync(__dirname+'/runner.py','utf8');
