@@ -18,8 +18,41 @@ def lum(c):
 def ratio(a,b):return round(max(lum(a),lum(b))/min(lum(a),lum(b)),2)
 def digest(a):
  return hashlib.sha256(re.sub(r'\s+', ' ',html.unescape(re.sub('<[^>]+>',' ',a['body']))).strip().casefold().encode()).hexdigest()
-counts=Counter(digest(a) for a in seed['articles'] if not a['id'].startswith('r140_home_'))
-summary=[];seen=set();owners=set()
+# Keep at most one representative URL per normalized body. Prioritize topic fit
+# and cover the smaller libraries before assigning broadly shared guides.
+def terms(s):return set(re.findall(r'[^\W_]{4,}',s.casefold()))
+candidates={}
+for sid,p in profiles.items():
+ headline,deck=copy[p['key']]
+ choices=[]
+ for e in p['entries']:
+  if e['kind'] in ('home','account','bonus','policy','payment'):continue
+  a=articles[e['id']]
+  if len(re.sub('<[^>]+>',' ',a['body']).strip())<380:continue
+  t=terms(a['title'])
+  fit=len(t&terms(headline))*8+len(t&terms(deck))*2+int(bool(e['image']))
+  choices.append((fit,digest(a),e['id']))
+ candidates[sid]=sorted(choices,reverse=True)
+owners={}
+def assign(sid,seen):
+ for fit,h,article_id in candidates[sid]:
+  if h in seen:continue
+  seen.add(h)
+  if h not in owners or assign(owners[h][0],seen):
+   owners[h]=(sid,article_id);return True
+ return False
+for sid in sorted(candidates,key=lambda k:len(candidates[k])):assert assign(sid,set()),sid
+all_bodies={}
+for sid,choices in candidates.items():
+ for fit,h,article_id in choices:all_bodies.setdefault(h,[]).append((fit,sid,article_id))
+quantity=Counter(sid for sid,_ in owners.values())
+for h,choices in sorted(all_bodies.items(),key=lambda x:len(x[1])):
+ if h in owners:continue
+ _,sid,aid=max(choices,key=lambda v:(v[0],-quantity[v[1]],v[2]))
+ owners[h]=(sid,aid);quantity[sid]+=1
+representatives={aid for _,aid in owners.values()}
+assert len(representatives)==len(owners) and len(quantity)==140
+summary=[];seen=set()
 for i,p in enumerate(profiles.values()):
  key=p['key'];head,deck=copy[key];ui=p['ui'];country=p['country']
  ui.update(intro=head,summary=deck)
@@ -35,7 +68,8 @@ for i,p in enumerate(profiles.values()):
  words=lambda s:set(re.findall(r'[^\W_]{4,}',s.casefold()))
  for e in entries:
   a=articles[e['id']]
-  e['sharedText']=digest(a) in owners;owners.add(digest(a))
+  e['sharedText']=e['id'] not in representatives
+  e['indexReason']='representative' if not e['sharedText'] else ('duplicate' if digest(a) in owners else 'restricted-or-short')
   # Keep the source in the CMS. Shorten mechanical attribution in navigation labels.
   title=a['title'].replace(ui['reference'],p['name']).strip()
   e['label']=title if title!=a['title'] else ''
@@ -71,9 +105,9 @@ for i,p in enumerate(profiles.values()):
   order=[e['id'] for e in ranked],face=(number//79)%4,
   shape=(number//3)%4,illustrated=False)
  summary.append(dict(domain=p['domain'],country=country,headline=head,description=deck,theme=p['theme'],ratios=ratios,
-  **{k:v for k,v in p['edition'].items() if k!='order'},sharedArticles=sum(e['sharedText'] for e in entries)))
+  **{k:v for k,v in p['edition'].items() if k!='order'},sitemapArticles=quantity[p['id']],duplicates=sum(e['indexReason']=='duplicate' for e in entries),otherExcluded=sum(e['indexReason']=='restricted-or-short' for e in entries)))
  (root/'regional140/profiles'/(p['domain']+'.json')).write_text(json.dumps(p,ensure_ascii=False,separators=(',',':')),'utf8')
 assert len(set(s['headline'] for s in summary))==len(set(s['description'] for s in summary))==len(seen)==140
 (out/'profiles.json').write_text(json.dumps(profiles,ensure_ascii=False,separators=(',',':')),'utf8')
 (out/'designs.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2),'utf8')
-print('Designs:',len(seen),'Minimum contrast:',min(min(s['ratios']) for s in summary),'Shared articles:',sum(s['sharedArticles'] for s in summary))
+print('Designs:',len(seen),'Minimum contrast:',min(min(s['ratios']) for s in summary),'Representative articles:',len(owners),'Min:',min(quantity.values()),'Duplicates:',sum(s['duplicates'] for s in summary),'Other excluded:',sum(s['otherExcluded'] for s in summary))

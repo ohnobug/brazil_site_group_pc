@@ -35,6 +35,6 @@ if action=='build':
 elif action=='status':print(json.dumps(json.load(call('/job/'+job+'/lastBuild/api/json?tree=number,building,result,url,duration,actions[parameters[name,value],lastBuiltRevision[SHA1]]'))))
 elif action=='log':print('\n'.join(call('/job/'+job+'/lastBuild/consoleText').read().decode().splitlines()[-65:]))
 elif action=='validation':
- text=call('/job/'+job+'/lastBuild/consoleText').read().decode();assert 'Ran 23 tests' in text and '\nOK\n' in text.replace('\r','').replace('] ','\n'), 'Inspect Python test log'
- print(json.dumps({'tests':23,'passed':23,'failed':0}))
+ text=call('/job/'+job+'/lastBuild/consoleText').read().decode();assert 'Ran 25 tests' in text and '\nOK\n' in text.replace('\r','').replace('] ','\n'), 'Inspect Python test log'
+ print(json.dumps({'tests':25,'passed':25,'failed':0}))
 else:raise ValueError('Unsupported action')

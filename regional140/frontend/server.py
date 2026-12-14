@@ -115,7 +115,7 @@ class Site:
         else:
             for i in range(3):
                 for j in range(4):
-                    a,b=117+j*82,78+i*82;shape=(j+i*5+n)%5
+                    a,b=117+j*82,78+i*82;shape=(j+i*(1+n%4)+n)%5
                     drawing+=rect(a-37,b-37,74,74,4+3*d['shape'])
                     if shape==0:drawing+=dot(a,b,22,spot)
                     elif shape==1:drawing+=line(f'M{a-22} {b}l22 -22 22 22 -22 22Z',4)
@@ -133,8 +133,6 @@ class Site:
         stories=sorted((a for a in items if a['kind']!='home'),key=lambda a:order.get(a['id'],-1))
         if not stories:return '<h1>'+esc(ui['intro'])+'</h1><p>'+esc(ui['empty'])+'</p>'
         lead=stories[0];rest=stories[1:];art=self.plate(d)
-        if d['illustrated'] and lead.get('image'):
-            art=self.picture(lead,False)
         media=f'<a class="cover-art" href="{esc(lead["path"])}" aria-label="{esc(lead["title"])}">{art}</a>'
         copy=f'<div class="cover-copy"><p class="kicker">{esc(ui["audience"])}</p><h1>{esc(ui["intro"])}</h1><p class="deck">{esc(ui["summary"])}</p><a class="button" href="{esc(lead["path"])}">{esc(ui["read"])} <span aria-hidden="true">→</span></a></div>'
         def label(a):return (a.get('label') if a.get('title')==a.get('seedTitle') else '') or a['title']
@@ -156,7 +154,7 @@ class Site:
         hero=d['hero'];aside=''
         if hero in (1,2,6) and len(rest)>=5:
             aside=rail(rest[:3]);rest=rest[3:]
-        if hero==2:media=''
+        if hero==2 and aside:media=''
         if hero==5:media='<div class="cover-art">'+art+'</div>'
         top=f'<section class="cover">{copy}{media}{aside}</section>'
         groups=[c for c in data['categories'] if any(a.get('categoryId')==c['id'] for a in stories)]
@@ -197,7 +195,7 @@ class Site:
         return out+self.advertisements(data,'home_bottom')
     def layout(self,title,description,body,data,path,kind='page',query='',status=200):
         p=self.p;ui=self.ui;site=data['site'];name=site['name'];canonical='https://'+p['domain']+path
-        noindex=os.environ.get('PUBLIC_INDEXING','0')!='1' or kind=='shared' or path=='/search' or status!=200 or kind in ['account','bonus','payment','policy']
+        noindex=(bool(p.get('edition')) and path!='/' and kind!='article') or os.environ.get('PUBLIC_INDEXING','0')!='1' or kind=='shared' or path=='/search' or status!=200 or kind in ['account','bonus','payment','policy']
         schema={'@context':'https://schema.org','@type':'WebSite' if path=='/' else 'Article' if kind=='article' else 'WebPage','name':title,'url':canonical,'inLanguage':p['language'],'publisher':{'@type':'Organization','name':name,'url':'https://'+p['domain']+'/','areaServed':{'@type':'Country','name':p['countryName']}}}
         tracker='';umami=site.get('umami')
         if umami and umami.get('domain')==p['domain']:tracker=f'<script defer src="{esc(umami["scriptUrl"])}" data-website-id="{esc(umami["websiteId"])}" data-domains="{esc(p["domain"])}" data-do-not-track="true"></script>'
@@ -234,7 +232,7 @@ class Site:
         aliases.update({'/index.html':'/'})
         if path in aliases and aliases[path]!=path:return 301,{'Location':aliases[path]},b''
         if path=='/sitemap.xml':
-            paths=['/','/about','/privacy','/safer-play','/games','/guides']+[a['path'] for a in articles if not a.get('sharedText') and a['kind'] not in ['account','bonus','payment','policy']]
+            paths=(['/'] if p.get('edition') else ['/','/about','/privacy','/safer-play','/games','/guides'])+[a['path'] for a in articles if not a.get('sharedText') and a['kind'] not in ['account','bonus','payment','policy']]
             return 200,{'Content-Type':'application/xml; charset=utf-8'},('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+esc('https://'+p['domain']+path)+'</loc></url>' for path in dict.fromkeys(paths))+'</urlset>').encode()
         if path=='/':return self.layout(name+' · '+ui['intro'],ui['summary'] if p.get('edition') else data['site'].get('description',ui['summary']),self.home(items,data),data,path)
         info={'/about':('about','aboutBody'),'/privacy':('privacy','privacyBody'),'/safer-play':('safer','care')}
@@ -247,7 +245,10 @@ class Site:
             for_game=article['kind'] in ['game','collection']
             destination='/games' if for_game else '/guides'
             section_name=ui['games'] if for_game else ui['guides']
-            body=f'<nav class="breadcrumb"><a href="/">{esc(ui["home"])}</a><span>/</span><a href="{destination}">{esc(section_name)}</a></nav><div class="article-layout"><article><header class="article-head"><p class="topic">{esc(self.category(article,data))}</p><h1>{esc(article["title"])}</h1><p>{esc(article.get("summary",""))}</p></header>'+self.advertisements(data,'article_top')+'<div class="prose">'+article['body']+'</div>'+self.advertisements(data,'article_bottom')
+            abstract=article.get('summary','').rstrip('…').strip()
+            intro=plain(article.get('body','')).lstrip()
+            lead_html='<p>'+esc(article.get('summary',''))+'</p>' if abstract and not intro.startswith(abstract) else ''
+            body=f'<nav class="breadcrumb"><a href="/">{esc(ui["home"])}</a><span>/</span><a href="{destination}">{esc(section_name)}</a></nav><div class="article-layout"><article><header class="article-head"><p class="topic">{esc(self.category(article,data))}</p><h1>{esc(article["title"])}</h1>{lead_html}</header>'+self.advertisements(data,'article_top')+'<div class="prose">'+article['body']+'</div>'+self.advertisements(data,'article_bottom')
             source=article.get('sourceUrl','')
             if source.startswith(('http://','https://')):body+=f'<aside class="reference"><strong>{esc(ui["reference"])}</strong><p>{esc(ui["sourceNote"])}</p><a href="{esc(source)}" target="_blank" rel="nofollow noopener noreferrer">{esc(urllib.parse.urlsplit(source).hostname)}</a></aside>'
             body+='</article><aside class="sidebar"><h2>'+esc(ui['topics'])+'</h2>'+''.join(f'<a href="/topics/{esc(c["slug"])}">{esc(c["name"])}</a>' for c in data['categories'])+'<p>'+esc(ui['care'])+'</p></aside></div>'
