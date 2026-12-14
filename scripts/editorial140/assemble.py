@@ -37,6 +37,9 @@ repairs={};edits={};unique=defaultdict(dict);postings=defaultdict(list)
 size={};old_overlap=[];longest=0;words=[];examples=[];nearest=0;images=0
 for key,x in sorted(drafts.items()):
     a=articles[key]
+    if a['language']=='fil-PH':
+        for section in x['sections']:
+            section['heading']=re.sub(r'\bPalamunti\b','Palamuti',section['heading'])
     parts=[x['opening']]+[s['body'] for s in x['sections']]
     body=' '.join(parts)
     def redo(reason):
@@ -50,6 +53,14 @@ for key,x in sorted(drafts.items()):
         redo('Rewrite the headline and synopsis as well.')
     if re.search(r'\bsweep na pahamak\b|nagkomento ito na|\b(?:lorem ipsum|undefined|as an ai|chatgpt)\b|(?:\b(?:\w+)\.)+(?:com|net|org|br|xyz)\b|[\u3400-\u9fff]|https?://|[<>]|\*\*|#{2}|\[[^]]+\]\(',json.dumps(x,ensure_ascii=False),re.I):
         redo('Remove awkward literal translations, placeholder text, domains, links, and any markup. Write fluent idiomatic prose.')
+    vocabulary={'id-ID':r'\b(yang|dan|tidak|atau|untuk|ke|itu|bisa|ada|dari|ini)\b',
+                'pt-BR':r'\b(o|de|a|que|e|para|se|um|na|em)\b',
+                'fil-PH':r'\b(ang|at|na|sa|ng|hindi|mga|kung|ito)\b'}
+    language=a['language']
+    if language in vocabulary and len(re.findall(vocabulary[language],body,re.I))<8:
+        redo('Check the language. Use ordinary native vocabulary in every section.')
+    if re.search(r'[\u0400-\u04ff\u0600-\u06ff\u0e00-\u0e7f\u3040-\u30ff\u0900-\u0963\uac00-\ud7af]',body) or (language!='bn-BD' and re.search(r'[\u0980-\u09ff]',body)):
+        redo('Remove stray words in unrelated writing systems.')
     if a['language']=='bn-BD' and len(re.findall('[\u0980-\u09ff]',body))<len(body)*.40:
         redo('Use Bengali script throughout, except for proper names.')
     if len(set(norm(s['heading']) for s in x['sections']))!=len(x['sections']):
