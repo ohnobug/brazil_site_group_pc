@@ -84,7 +84,7 @@ elif action=='gateway':
    raise
   run(['docker','exec',nginx,'nginx','-s','reload']);save('gateway',{'beforeSha256':hashlib.sha256(current.encode()).hexdigest(),'afterSha256':hashlib.sha256(updated.encode()).hexdigest(),'oldPrefixPreserved':updated.startswith(current),'httpStagingOnly':True})
  emit({'event':'gateway-ready','host':host,'sites':len(profiles),'dnsAndTlsPending':True})
-elif action=='verify':
+elif action in ('verify','verify-content'):
  plan=json.loads((batch/'deployment-plan.json').read_text());assert plan['image']==image
  def verify(p):
   name='brazil-r140-r140-'+p['key']+'-1';container=inspect(name);url=address(name)+':3000';assert container['Config']['Image']==image and container['State']['Health']['Status']=='healthy';assert container['HostConfig']['ReadonlyRootfs'] and container['Config']['User']=='1000:1000' and not container['HostConfig']['PortBindings']
@@ -95,7 +95,10 @@ elif action=='verify':
   status,_=get(url+'/api/workspace',p['domain']);assert status==404
   # Ask the same domain-pinned reader inside its own process environment; this also verifies BR TLS trust.
   code="import server,json,os;from pathlib import Path;p=json.loads((Path('profiles')/(os.environ['SITE_DOMAIN']+'.json')).read_text());print(json.dumps(server.ContentReader(p).read()))"
-  data=json.loads(run(['docker','exec',name,'python','-c',code]));assert data['site']['id']==p['id'] and data['site']['umami']['domain']==p['domain'] and data['site']['umami']['websiteId'] in body
+  data=json.loads(run(['docker','exec',name,'python','-c',code]));assert data['site']['id']==p['id']
+  metric=data['site'].get('umami')
+  if action=='verify' or metric:assert metric and metric['domain']==p['domain'] and metric['websiteId'] in body
+  assert p['ui']['intro'] in body or __import__('html').escape(p['ui']['intro']) in body
   published={a['id']:a for a in data['articles']}
   for entry in p['entries']:
    status,raw=get(url+entry['path'],p['domain']);assert status==200 and published[entry['id']]['body'] in raw.decode(),(p['domain'],entry['path'],'native body')
@@ -103,7 +106,7 @@ elif action=='verify':
   for row in rows:
    status,raw=get(url+row['src'],p['domain']);assert status==200 and hashlib.sha256(raw).hexdigest()==row['sha256']
   status,origin=get('http://127.0.0.1/',p['domain']);assert status==200 and '<html lang="'+p['language']+'"' in origin.decode()
-  return {'domain':p['domain'],'host':host,'healthy':True,'pages':len(p['entries']),'images':len(rows),'centralApi':True,'uniqueTracker':data['site']['umami']['websiteId'],'readOnly':True,'isolated':True}
+  return {'domain':p['domain'],'host':host,'healthy':True,'pages':len(p['entries']),'images':len(rows),'centralApi':True,'uniqueTracker':metric['websiteId'] if metric else None,'readOnly':True,'isolated':True}
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:results=list(pool.map(verify,profiles))
- assert len({r['uniqueTracker'] for r in results})==len(profiles);count=preserved();output={'event':'verified','host':host,'sites':len(results),'pages':sum(r['pages'] for r in results),'images':sum(r['images'] for r in results),'existingContainersPreserved':count,'results':results,'passed':True};save('verification',output);emit(output)
+ bound=[r['uniqueTracker'] for r in results if r['uniqueTracker']];assert len(set(bound))==len(bound);count=preserved();output={'event':action,'analyticsCount':len(bound),'analyticsComplete':len(bound)==len(results),'host':host,'sites':len(results),'pages':sum(r['pages'] for r in results),'images':sum(r['images'] for r in results),'existingContainersPreserved':count,'results':results,'passed':True};save('verification',output);emit(output)
 else:raise ValueError('Unsupported action')

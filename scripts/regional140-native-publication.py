@@ -112,7 +112,7 @@ elif action=='publish':
   rows=[dict(r) for r in connection.execute(select(published).where(published.c.site_id.in_(allowed))).mappings()]
   assert len(rows)==packet['expectedPages']
  emit({'event':'published','articles':len(rows),'sites':140,'nativePublisherUsed':True,'databaseRollback':False,'perSite':[{'domain':s['domain'],'published':sum(r['site_id']==s['id'] for r in rows)} for s in planned_sites.values()]})
-elif action=='verify':
+elif action in ('verify','verify-content'):
  from app.article_publication_state import publication_has_changes
  with database.connect() as connection:
   stored={r['id']:r['data'] for r in connection.execute(select(articles.c.id,articles.c.data).where(articles.c.site_id.in_(allowed))).mappings()}
@@ -130,8 +130,9 @@ elif action=='verify':
  assert set(live)==set(planned_articles),'Published article set is incomplete'
  assert all(not publication_has_changes(a,live[key]) for key,a in planned_articles.items()),'Live body differs from native sanitized translation'
  assert len(task_rows)==packet['expectedPages'] and all(t['status']=='published' for t in task_rows)
- assert len(bindings)==140 and len({b['website_id'] for b in bindings})==140
+ assert len(bindings)==len({b['website_id'] for b in bindings})
+ if action=='verify':assert len(bindings)==140
  assert all('server_name www.'+s['domain']+';' in s['nginxConfig'] for s in all_site_data if s['id'] in allowed)
  Workspace.model_validate(database.read()['workspace'])
- emit({'event':'verified','sites':140,'editableArticles':len(stored),'publishedArticles':len(live),'publishedTasks':len(task_rows),'uniqueAnalyticsBindings':len(bindings),'existingRecordsPreserved':existing_preserved,'allLiveBodiesMatchNativeSanitizedTranslation':True,'workspaceCapacityValid':True,'totals':totals,'perSite':[{'domain':s['domain'],'articles':sum(a['siteId']==s['id'] for a in live.values()),'analyticsWebsiteId':next(b['website_id'] for b in bindings if b['site_id']==s['id'])} for s in planned_sites.values()]})
+ emit({'event':action,'analyticsComplete':len(bindings)==140,'sites':140,'editableArticles':len(stored),'publishedArticles':len(live),'publishedTasks':len(task_rows),'uniqueAnalyticsBindings':len(bindings),'existingRecordsPreserved':existing_preserved,'allLiveBodiesMatchNativeSanitizedTranslation':True,'workspaceCapacityValid':True,'totals':totals,'perSite':[{'domain':s['domain'],'articles':sum(a['siteId']==s['id'] for a in live.values()),'analyticsWebsiteId':next((b['website_id'] for b in bindings if b['site_id']==s['id']),None)} for s in planned_sites.values()]})
 else:raise ValueError('Unsupported action')
