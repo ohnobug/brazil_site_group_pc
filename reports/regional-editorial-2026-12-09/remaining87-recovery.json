@@ -1,0 +1,15 @@
+{
+  "baselineTag": "checkpoint/remaining-87-20261214",
+  "baseline": "360d1fb43a76755e9622808a9271b0733a6f8990",
+  "assets": "3ba6ccef69caf203fe694fb9f04a84fea79955af",
+  "cover": "9ff175bdbe1b9b32c7ce9c08e754133adbb1d386",
+  "coverRecovery": "git revert --no-edit 9ff175bdbe1b9b32c7ce9c08e754133adbb1d386",
+  "keep": "Keep all media, article records, captures, analytics, messages and database. Merge only the 87 changed cover fields if later edits overlap. Do not deploy a prior image without the new media after publishing. Verify concurrent releases before recovery.",
+  "before": {
+    "API_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-api:60d6f1a7e050d935964f09cca815f8c4a0d4ee17",
+    "ADMIN_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-admin:6c4723da871e87252b255b6dc3a6789404044beb",
+    "PC_IMAGE": "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:11e2455215c91cc27508e1e44c8edb4cd68e31c6"
+  },
+  "backup": "/opt/brazil-site-group/backups/remaining87-editorial-20261214/managed-before.json",
+  "automaticDataRollback": false
+}
