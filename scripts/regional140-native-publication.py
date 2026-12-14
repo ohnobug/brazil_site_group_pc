@@ -75,8 +75,40 @@ if action=='prepare':
    additions[table.name]=added
   connection.execute(update(state).where(state.c.id==1).values(revision=revision+1))
  emit({'event':'prepared','added':additions,'revisionBefore':revision,'revisionAfter':revision+1})
+elif action=='finalize':
+ assert set(packet['publicReady'])==domains
+ with database.connect() as connection:
+  revision=database.lock(connection)
+  complete={}
+  for sid,s in planned_sites.items():
+   p=profiles[sid];d=s['domain']
+   current=connection.execute(select(sites.c.data).where(sites.c.id==sid)).scalar_one()
+   config=f"""# Regional HTTPS and www canonicalization: {p['host']} /etc/nginx/conf.d/regional140.conf
+server {{
+    listen 80;
+    server_name {d};
+    location ^~ /.well-known/acme-challenge/ {{ root /var/www/certbot; try_files $uri =404; }}
+    location / {{ return 301 https://{d}$request_uri; }}
+}}
+server {{
+    listen 80;
+    server_name www.{d};
+    location ^~ /.well-known/acme-challenge/ {{ root /var/www/certbot; try_files $uri =404; }}
+    location / {{ return 301 https://{d}$request_uri; }}
+}}
+"""
+   final=Site.model_validate({**s,'description':p['ui']['summary'],'notes':s['notes'].replace('Regional140 staging','Regional140 HTTPS').replace('DNS registration pending.','DNS and HTTPS verified.'),'nginxConfig':config}).model_dump()
+   assert current in (s,final),'Concurrent operator change: '+d
+   if current!=final:connection.execute(update(sites).where(sites.c.id==sid).values(data=final))
+   complete[d]=hashlib.sha256(canonical(final).encode()).hexdigest()
+  connection.execute(update(state).where(state.c.id==1).values(revision=revision+1))
+ emit({'event':'finalized','sites':len(complete),'revision':revision+1,'digests':complete})
 elif action=='analytics':
  from app.analytics import Analytics
+ import urllib.request
+ opener=urllib.request.build_opener()
+ opener.addheaders=[('User-Agent','Brazil-Site-Group-Admin/1.0 (Umami integration)')]
+ urllib.request.install_opener(opener)
  adapter=Analytics(database);results=[]
  with database.connect() as connection:before=[dict(r) for r in connection.execute(select(analytics_sites)).mappings()]
  for s in planned_sites.values():

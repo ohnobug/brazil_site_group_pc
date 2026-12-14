@@ -7,7 +7,7 @@ for(const host of ['46.250.237.49','216.128.173.106']){
  const config=`# BEGIN regional140-site ${p.domain}\nserver {\n    listen 80;\n    server_name ${p.domain};\n    location ^~ /.well-known/acme-challenge/ { root /var/www/certbot; try_files $uri =404; }\n    location / { ${proxy} }\n}\nserver {\n    listen 80;\n    server_name www.${p.domain};\n    return 301 http://${p.domain}$request_uri;\n}\n# END regional140-site ${p.domain}\n`;
  seed.sites.find(s=>s.id===p.id).nginxConfig=config;
  }
- fs.writeFileSync(root+'/deploy/compose.regional140-'+host+'.yaml',JSON.stringify({name:'brazil-r140',services,networks:{backend:{external:true,name:'brazil-platform'}}},null,2));
+ fs.writeFileSync(root+'/deploy/compose.regional140-'+host+'.yaml',JSON.stringify({name:'brazil-r140',services,networks:{backend:{external:true,name:host==='46.250.237.49'?'brazil-platform':'brazil-production'}}},null,2));
  fs.writeFileSync(folder+'/nginx-'+host+'.conf',sites.map(p=>seed.sites.find(s=>s.id===p.id).nginxConfig).join('\n'));
 }
 fs.writeFileSync(folder+'/seed.json',JSON.stringify(seed,null,2));console.log(JSON.stringify({sites:140,origins:[{host:'46.250.237.49',sites:110},{host:'216.128.173.106',sites:30}],centralAdmin:'46.250.237.49',publicIndexing:false,dnsAndTlsPendingRegistration:true}));

@@ -1,14 +1,20 @@
 const fs=require('fs'),path=require('path'),zlib=require('zlib'),crypto=require('crypto'),{spawn}=require('child_process'),root=path.resolve(__dirname,'..'),folder=root+'/reports/regional-140-2026-12-14',mode=process.argv[2],action=process.argv[3],host=process.argv[4]||'46.250.237.49';
-if(!['ci','native','deploy'].includes(mode)||!['46.250.237.49','216.128.173.106'].includes(host))throw Error('Invalid operation');
-const read=p=>JSON.parse(fs.readFileSync(p)),packet={action,host};let source=fs.readFileSync(root+'/scripts/'+{ci:'ci-regional140.py',native:'regional140-native-publication.py',deploy:'deploy-regional140.py'}[mode],'utf8');
+if(!['ci','native','deploy','public','promote'].includes(mode)||!['46.250.237.49','216.128.173.106'].includes(host))throw Error('Invalid operation');
+const read=p=>JSON.parse(fs.readFileSync(p)),packet={action,host};let source=fs.readFileSync(root+'/scripts/'+{promote:'promote-regional140.py',public:'public-regional140.py',ci:'ci-regional140.py',native:'regional140-native-publication.py',deploy:'deploy-regional140.py'}[mode],'utf8');
 if(mode!=='ci'){
  packet.profiles=read(folder+'/profiles.json');packet.mapping=read(folder+'/mapping.json').sites;packet.before=read(folder+'/'+(host==='46.250.237.49'?'runtime-before':'production-before')+'.json');packet.expectedPages=Object.values(packet.profiles).reduce((n,p)=>n+p.entries.length,0);
 }
 if(mode==='native'){
+ if(action==='finalize'){
+  const live=['46.250.237.49','216.128.173.106'].map(ip=>read(folder+'/public-live-'+ip+'.json')[0]);
+  if(!live.every(r=>r.tested===r.passed&&r.staging===0&&r.tracker===r.tested)||new Set(live.flatMap(r=>r.results.map(s=>s.domain))).size!==140)throw Error('Public and analytics checks not complete');
+  packet.publicReady=live.flatMap(r=>r.results.map(s=>s.domain));
+ }
  if(host!=='46.250.237.49')throw Error('All 140 sites belong to the central API on46');packet.seed=read(folder+'/seed.json');packet.translationComplete=read(folder+'/content-audit.json').translationComplete;packet.regionalAdaptationAuthorized=true;
  const manifest=read(folder+'/content-manifest.json');if(crypto.createHash('sha256').update(fs.readFileSync(folder+'/seed.json')).digest('hex')!==manifest.seedSha256)throw Error('Frozen seed changed');
  if(fs.existsSync(folder+'/native-backup-'+host+'.json'))packet.nativeBaseline=read(folder+'/native-backup-'+host+'.json')[0];
-}else if(mode==='deploy'){
+}else if(mode==='public'){packet.cssSha256=crypto.createHash('sha256').update(fs.readFileSync(root+'/regional140/frontend/site.css')).digest('hex');}else if(mode==='deploy'||mode==='promote'){
+ if(mode==='promote')packet.checks=read(folder+'/public-'+action+'-'+host+'.json')[0];
  packet.revision=read(folder+'/release-plan.json').revision;packet.build=read(folder+'/ci-status-46.250.237.49.json')[0];packet.media=read(folder+'/media-manifest.json');packet.compose=read(root+'/deploy/compose.regional140-'+host+'.yaml');packet.nginx=fs.readFileSync(folder+'/nginx-'+host+'.conf','utf8');packet.cssSha256=crypto.createHash('sha256').update(fs.readFileSync(root+'/regional140/frontend/site.css')).digest('hex');packet.rollbackSource=fs.readFileSync(root+'/scripts/rollback-regional140.py','utf8');
 }
 const payload=zlib.gzipSync(Buffer.from(JSON.stringify(packet))).toString('base64');let code=`import base64,gzip,io,sys\nsys.stdin=io.StringIO(gzip.decompress(base64.b64decode('${payload}')).decode())\nexec(base64.b64decode('${Buffer.from(source).toString('base64')}').decode())`;

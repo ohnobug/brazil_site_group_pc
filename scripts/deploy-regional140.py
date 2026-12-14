@@ -21,7 +21,7 @@ def preserved():
  for before in packet['before']['containers']:
   assert before['name'] in current and current[before['name']]['id']==before['id'] and current[before['name']]['image']==before['image'],'Existing container changed: '+before['name']
  return len(packet['before']['containers'])
-def address(name):return 'http://'+inspect(name)['NetworkSettings']['Networks']['brazil-platform']['IPAddress']
+def address(name):return 'http://'+inspect(name)['NetworkSettings']['Networks'][packet['compose']['networks']['backend']['name']]['IPAddress']
 client=urllib.request.build_opener(urllib.request.ProxyHandler({}))
 def get(url,domain):
  try:
@@ -71,25 +71,13 @@ if action in ('launch','resume'):
  emit({'event':'launched','host':host,'sites':len(profiles),'image':image,'imageId':artifact['Id'],'digests':artifact.get('RepoDigests',[])})
 elif action=='media':pass
 elif action=='gateway':
- gate=(root/'.gateway.lock').open('a');fcntl.flock(gate,fcntl.LOCK_EX|fcntl.LOCK_NB);target=root/'nginx/managed.conf';current=target.read_text();marker='# BEGIN regional140-20261214';addition=marker+'\n'+packet['nginx']+'\n# END regional140-20261214\n'
- assert all(inspect('brazil-r140-r140-'+p['key']+'-1')['State']['Health']['Status']=='healthy' for p in profiles)
- if marker in current:assert addition in current,'Existing batch gateway differs'
- else:
-  assert all(not re.search(r'\b'+re.escape(p['domain'])+r'\b',current) for p in profiles),'Domain already configured'
-  nginx=next(n for n,v in inventory().items() if (inspect(n)['Config'].get('Labels') or {}).get('com.docker.compose.service')=='nginx')
-  updated=current+('' if current.endswith('\n') else '\n')+addition;target.write_text(updated)
-  try:run(['docker','exec',nginx,'nginx','-t'])
-  except Exception:
-   if target.read_text()==updated:target.write_text(current)
-   raise
-  run(['docker','exec',nginx,'nginx','-s','reload']);save('gateway',{'beforeSha256':hashlib.sha256(current.encode()).hexdigest(),'afterSha256':hashlib.sha256(updated.encode()).hexdigest(),'oldPrefixPreserved':updated.startswith(current),'httpStagingOnly':True})
- emit({'event':'gateway-ready','host':host,'sites':len(profiles),'dnsAndTlsPending':True})
+ raise RuntimeError('Use https-regional140.py for dedicated virtual hosts after DNS proof.')
 elif action in ('verify','verify-content'):
  plan=json.loads((batch/'deployment-plan.json').read_text());assert plan['image']==image
  def verify(p):
   name='brazil-r140-r140-'+p['key']+'-1';container=inspect(name);url=address(name)+':3000';assert container['Config']['Image']==image and container['State']['Health']['Status']=='healthy';assert container['HostConfig']['ReadonlyRootfs'] and container['Config']['User']=='1000:1000' and not container['HostConfig']['PortBindings']
   mounts=[m for m in container['Mounts'] if m['Type']=='bind'];assert all(not m['RW'] for m in mounts);assert any(m['Source']==str(root/'media/regional140-20261214'/p['key']) and m['Destination']=='/app/media' for m in mounts);assert len(mounts)==(1 if host=='46.250.237.49' else 2)
-  status,raw=get(url+'/',p['domain']);body=raw.decode();assert status==200 and 'lang="'+p['language']+'"' in body and p['timezone'] in body and 'noindex, follow' in body
+  status,raw=get(url+'/',p['domain']);body=raw.decode();assert status==200 and 'lang="'+p['language']+'"' in body and p['timezone'] in body and ('content="index, follow"' if p['domain'] in plan.get('enabledDomains',[]) else 'content="noindex, follow"') in body,(p['domain'],status)
   status,css=get(url+'/regional140/site.css',p['domain']);assert status==200 and hashlib.sha256(css).hexdigest()==packet['cssSha256']
   status,_=get(url+'/',next(q['domain'] for q in profiles if q['id']!=p['id']));assert status==421
   status,_=get(url+'/api/workspace',p['domain']);assert status==404
@@ -105,8 +93,12 @@ elif action in ('verify','verify-content'):
   rows=[i for i in packet['media']['images'] if i['siteId']==p['id']]
   for row in rows:
    status,raw=get(url+row['src'],p['domain']);assert status==200 and hashlib.sha256(raw).hexdigest()==row['sha256']
-  status,origin=get('http://127.0.0.1/',p['domain']);assert status==200 and '<html lang="'+p['language']+'"' in origin.decode()
+  if p['domain'] in json.loads((batch/'gateway.json').read_text())['readyDomains']:
+   origin=run(['curl','--max-time','25','--retry','2','-fsS','--resolve',p['domain']+':443:127.0.0.1','https://'+p['domain']+'/'])
+   assert '<html lang="'+p['language']+'"' in origin and p['ui']['intro'] in __import__('html').unescape(origin)
+  else:
+   status,origin=get('http://127.0.0.1/',p['domain']);assert status==200 and '<html lang="'+p['language']+'"' in origin.decode()
   return {'domain':p['domain'],'host':host,'healthy':True,'pages':len(p['entries']),'images':len(rows),'centralApi':True,'uniqueTracker':metric['websiteId'] if metric else None,'readOnly':True,'isolated':True}
- with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:results=list(pool.map(verify,profiles))
+ with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:results=list(pool.map(verify,profiles))
  bound=[r['uniqueTracker'] for r in results if r['uniqueTracker']];assert len(set(bound))==len(bound);count=preserved();output={'event':action,'analyticsCount':len(bound),'analyticsComplete':len(bound)==len(results),'host':host,'sites':len(results),'pages':sum(r['pages'] for r in results),'images':sum(r['images'] for r in results),'existingContainersPreserved':count,'results':results,'passed':True};save('verification',output);emit(output)
 else:raise ValueError('Unsupported action')
