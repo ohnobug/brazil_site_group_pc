@@ -1,0 +1,7 @@
+import re
+pairs={'touro dígital':'banteng digital','mecânica':'mekanisme','dèsak':'sejak','dès':'sejak','caixa eletrônico':'mesin ATM','permainan de bônus ilimitado':'permainan bonus tanpa batas','bônus':'bonus','roling':'gulungan','touro (?!sortudo)emas':'banteng emas','duelo mitológico com wilds presos':'duel mitologi dengan Wild terkunci','rodadas? gr[áa]tis':'putaran gratis','respin até ganhar':'putaran ulang hingga menang','aposta b[oô]nus':'taruhan bonus','formas? de ganhar':'cara menang','peças douradas':'ubin emas','touro dourado':'banteng emas','serpente dourada':'ular emas','rolo[s]? numérico[s]?':'gulungan angka','zodíak|zodíaco':'zodiak','multiplicador(?:es)?':'pengali','coringa':'Joker','cascatas?':'runtuhan simbol','rodadas?':'putaran','grátis':'gratis','rolos?|rolé':'gulungan','grade':'kisi','serpente':'ular','dourad[oa]s?':'emas','peças':'ubin','baú':'peti','pagamento':'pembayaran','moedas':'koin','média':'sedang','búfalo':'kerbau','jogo':'permainan','aposta':'taruhan','during':'selama','carefully crafted':'yang dibuat dengan cermat','sang snake':'ular','wilds':'Wild','multiplicer':'pengali','pengali pengali':'pengali','rol':'gulungan','grille':'kisi','scatter simbol':'simbol Scatter','free spins?':'putaran gratis','spins? grátis':'putaran gratis','yang yang':'yang','di di':'di','simbol simbol':'simbol','kisi kisi':'kisi','wilds presos':'Wild terkunci'}
+def localize(s):
+ for a,b in pairs.items():
+  s=re.sub(r'\b(?:'+a+r')\b',lambda m:b[0].upper()+b[1:] if m[0][0].isupper() else b,s,flags=re.I)
+ return s
+

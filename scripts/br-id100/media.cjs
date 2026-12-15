@@ -1,0 +1,5 @@
+const fs=require('fs'),crypto=require('crypto'),b='E:/brazil_site_group',o=b+'/reports/regional-100-2026-12-15',jobs=require(o+'/jobs.json'),sha=s=>crypto.createHash('sha256').update(s).digest('hex'),seen=new Set(),entries=[];
+for(let s of jobs){let root=o+'/media/'+s.key;fs.mkdirSync(root,{recursive:true});for(let item of s.items){
+let orig=b+'/competitor-mirrors/2026-12-04/'+s.reference+'/'+item.im,data=fs.readFileSync(orig),name=item.k+'.'+item.im.split('.').pop();if(sha(data)!==item.imgHash)throw Error(item.k);if(!data.length&&s.key==='girosabia'&&item.k==='sweet-bonanza'){data=fs.readFileSync(o+'/repair.png');if(sha(data)!=='a4e2e398e306ca6c9fc555dc78c831d8d4d624cc4ae236bb871b75cd88232e9e')throw Error('repair');fs.writeFileSync(o+'/repair.json',JSON.stringify({url:'https://chc777.com.br/slots/sweet-bonanza.png',hash:sha(data)}))}if(!data.length)throw Error(item.im);seen.add(sha(data));fs.writeFileSync(root+'/'+name,data);entries.push([sha(data),'media/'+s.key+'/'+name])}}
+fs.writeFileSync(o+'/images.sha256',entries.map(e=>e.join('  ')).join('\n')+'\n');console.log(seen.size,entries.length)
+
