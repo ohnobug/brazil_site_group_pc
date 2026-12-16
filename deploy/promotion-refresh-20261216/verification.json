@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-16",
+  "release": "54dc1e5d03bc394ea3c57def311940a9e08c1ec2",
+  "creativeCommit": "cc1b2c04410ddaa9c9aefda5e9e4eb48a823ee57",
+  "hosts": [
+    {
+      "host": "46.250.237.49",
+      "adFiles": 14,
+      "nginxImage": "nginx:1.28-alpine",
+      "nginxImageId": "sha256:a8b39bd9cf0f83869a2162827a0caf6137ddf759d50a171451b335cecc87d236",
+      "gatewayUnchanged": true
+    },
+    {
+      "host": "216.128.173.106",
+      "adFiles": 14,
+      "nginxImage": "nginx:1.28-alpine",
+      "nginxImageId": "sha256:a8b39bd9cf0f83869a2162827a0caf6137ddf759d50a171451b335cecc87d236",
+      "gatewayUnchanged": true
+    },
+    {
+      "host": "217.216.112.216",
+      "adFiles": 14,
+      "nginxImage": "nginx:alpine",
+      "nginxImageId": "sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8",
+      "gatewayUnchanged": true
+    }
+  ],
+  "mockCases": 24,
+  "liveTestClicksSent": 0,
+  "publicVisibility": [
+    {
+      "domain": "pgshapla.com",
+      "status": 200,
+      "hiddenAccordion": false,
+      "display": "block",
+      "position": "home_feature",
+      "creative": "brand-20261216-v1",
+      "version": "https://pgshapla.com/_country-promotion/site.js?v=brand2",
+      "overflow": false
+    },
+    {
+      "domain": "spinsulyap.com",
+      "status": 200,
+      "hiddenAccordion": false,
+      "display": "block",
+      "position": "home_feature",
+      "creative": "brand-20261216-v1",
+      "version": "https://spinsulyap.com/_country-promotion/site.js?v=brand2",
+      "overflow": false
+    },
+    {
+      "domain": "perlasslots.com",
+      "status": 200,
+      "hiddenAccordion": false,
+      "display": "block",
+      "position": "home_feature",
+      "creative": "brand-20261216-v1",
+      "version": "https://perlasslots.com/_country-promotion/site.js?v=brand2",
+      "overflow": false
+    },
+    {
+      "domain": "fichacarioca.com",
+      "status": 200,
+      "hiddenAccordion": false,
+      "display": "block",
+      "position": "home_feature",
+      "creative": "brand-20261216-v1",
+      "version": "https://fichacarioca.com/_country-promotion/site.js?v=brand2",
+      "overflow": false
+    },
+    {
+      "domain": "akashslotsbd.com",
+      "status": 200,
+      "hiddenAccordion": false,
+      "display": "block",
+      "position": "home_feature",
+      "creative": "brand-20261216-v1",
+      "version": "https://akashslotsbd.com/_country-promotion/site.js?v=brand2",
+      "overflow": false
+    }
+  ],
+  "creativeTool": "built-in imagegen",
+  "format": "WebP quality 92",
+  "dimensions": [
+    2172,
+    724
+  ],
+  "adCountIncreased": false
+}
