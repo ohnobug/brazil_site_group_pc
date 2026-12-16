@@ -1,0 +1,46 @@
+{
+  "sourceCommit": "3621ccc958d1446315bb1f3ec72714c56af34ead",
+  "scope": "Replace four country images with destination-branded creatives. Preserve affiliate URLs. Raise current article placement, do not add popups or increase concurrent ad count. Keep prior 24-site release and the next-50 task separate.",
+  "files": {
+    "id.png": {
+      "sha256": "7d390caeb020d7493007dd32654fe59f4475ac65112d6efe31bccd308b0222dd",
+      "bytes": 2020273
+    },
+    "ph.png": {
+      "sha256": "39c47cc6f09f5382b6369b0dbf52dfc7895579ea14f361f4afb118123232f316",
+      "bytes": 2111031
+    },
+    "bd.png": {
+      "sha256": "0c5957462e993a7a37c469deb0e0e8ec89e2ba0212f1e7217f1b2d2a6a068df1",
+      "bytes": 2051028
+    },
+    "br.png": {
+      "sha256": "c5891bd877a91df6aed669d54a88d327643998bc8474d354a160dd4814086dba",
+      "bytes": 2163669
+    },
+    "id.webp": {
+      "sha256": "8197f54a136d9261ffa048dc35582a929426fa35877e6e0d442fa7fd98e2d7cb",
+      "bytes": 258730
+    },
+    "ph.webp": {
+      "sha256": "93fb9492966878a9f8b31d53e41480113b6f71fcba6d32f3948e8c5c7c13e4d6",
+      "bytes": 290900
+    },
+    "bd.webp": {
+      "sha256": "a9beb238d4c415394e6f13b7180bb185b7f076740f814c062d7074f2ca429ae7",
+      "bytes": 267996
+    },
+    "br.webp": {
+      "sha256": "4f7cdcc4b9b13241da9463795df15883798abf1795bc3fb83260b3c937667e6f",
+      "bytes": 321762
+    },
+    "site.js": {
+      "sha256": "53c7110d4d5e72d37127ba1752456c0a34c3b0722603e120c10fb5b4351e25d1",
+      "bytes": 4107
+    },
+    "site.css": {
+      "sha256": "1daa3b6a01c8b12b2e488b729991a286cfdf50277dc5b893c8533dc6b78daef4",
+      "bytes": 4625
+    }
+  }
+}
