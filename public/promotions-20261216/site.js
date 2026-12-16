@@ -20,7 +20,7 @@ function inlineArticle(){
  const article=document.querySelector('article,.article-body,.article-content,.prose,.content-body');
  const paragraphs=article?[...article.querySelectorAll('p')].filter(p=>p.textContent.trim().length>50):[];
  if(paragraphs.length>=3){paragraphs[2].after(root);root.classList.add('cp-in-article')}
- else if(article)article.append(root);
+ else if(article&&article.textContent.trim().length>1200)article.append(root);
  else {const section=main.querySelector('section');if(section)section.after(root);else main.append(root)}
 }
 if(variant==='entry'){entry();root.remove();return}
