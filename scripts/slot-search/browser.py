@@ -9,9 +9,9 @@ def test(name):
     samples=[v for v in read(name+'-plan.json') if v['domain'] in PILOT]
     tasks=[]
     with sync_playwright() as p:
-        br=p.chromium.launch(headless=True,args=['--no-proxy-server','--host-resolver-rules=MAP * '+ip])
+        br=p.chromium.launch(headless=True,proxy={'server':'http://127.0.0.1:7891'})
         for w in [390,1360]:
-            ctx=br.new_context(viewport={'width':w,'height':850},ignore_https_errors=True,service_workers='block')
+            ctx=br.new_context(viewport={'width':w,'height':850},service_workers='block',user_agent='SiteOwner-LinkCheck/1.0')
             def safe(route):
                 r=route.request
                 if r.method!='GET' or r.url.split('/')[2] not in PILOT or r.resource_type in ('media','websocket','xhr','fetch','eventsource'):return route.abort()

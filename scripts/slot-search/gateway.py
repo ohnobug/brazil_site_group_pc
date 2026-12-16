@@ -1,4 +1,4 @@
-"""Runs over a pinned SSH channel. Only managed NGiNX insertions are reversible."""
+"""Runs over a pinned SSH channel. Only managed Nginx insertions are reversible."""
 import os,sys,base64,gzip,json,hashlib,re,subprocess,fcntl,tempfile,time,concurrent.futures
 from pathlib import Path
 checks,before=json.loads(gzip.decompress(base64.b64decode(PAYLOAD)))
@@ -44,7 +44,7 @@ def rewrite(src,desired):
         m=re.search(r'\bserver_name\s+([^;]+);',block)
         if m and m[1].split()[0] in desired and '# country-promotion-server' in block:
             d=m[1].split()[0]
-            block,n=re.subn(r'(location /\s*\{\s*include /etc/nginx/conf.d/promotions-20261216/[A-Z]{2}\.inc;)',lambda m:m[0]+mark,block)
+            block,n=re.subn(r'(location /\s*\{(?:\s*include /etc/nginx/conf.d/uv-discovery-20261216/(?:links|xml)\.inc; # uv-discovery-20261216)*\s*include /etc/nginx/conf.d/promotions-20261216/[A-Z]{2}\.inc;)',lambda m:m[0]+mark,block)
             assert n==1,(d,n)
             matched.add(d)
         out.append(block)
@@ -102,7 +102,10 @@ def publish():
             text=raw.decode()
             original=text.replace(mark,'')
             if ACTION!='rollback' and ('# country-promotion-server' in text):
-                assert sha(original.encode())==before['sha256'][p.name],('Unrelated edits',p.name)
+                approved={before['sha256'][p.name]}
+                if p.name=='managed.conf' and 'uv_managed' in before:
+                    approved.add(before['uv_managed'])
+                assert sha(original.encode()) in approved,('Unrelated edits',p.name)
             new,match=rewrite(text,targets if ACTION!='rollback' else set())
             found.update(match)
             if new!=text:patch[p]=new.encode()
@@ -126,7 +129,6 @@ def publish():
             if ACTION=='test':return dict(ok=True,planned=len(active),sites=len(targets),tested=True)
             loaded=True;reload()
             if ACTION=='apply':
-                probes={t[0] for t in active if t[1]=='/'} 
                 chosen=[t for t in active if t[1]=='/'][:4]+[t for t in active if t[1]!='/'][:6]+[t for t in checks if not t[2]][:4]
                 bad=verify(chosen)
                 if bad:return dict(ok=False,rolledBack=True,errors=bad)
