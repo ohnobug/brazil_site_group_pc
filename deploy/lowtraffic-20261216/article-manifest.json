@@ -1,0 +1,722 @@
+[
+  {
+    "id": "lt16_bench_b1_arco_1",
+    "siteId": "bench_b1_arco",
+    "title": "Como ler a ficha de Gates of Olympus 1000 sem confundir arte com mecânica",
+    "language": "pt-BR",
+    "url": "https://arcopg.com.br/articles/editorial-f3f22c5158c2",
+    "bodySha256": "4a403dd9964c2b44c87bc64ff1e074b20ce43a297ed4ad89ddbd5843353aaff2",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "bench_x_arco_357348beea45f8f2",
+      "bench_x_arco_367f0e12704202c7"
+    ],
+    "sourceHash": "0b7d05309376b2ad89c309dc518429cd01544e966e5d2a47ff74a5ff52d642b1",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_bench_b1_arco_2",
+    "siteId": "bench_b1_arco",
+    "title": "Como Distinguir uma Descrição Arquivada de uma Promessa de Serviço Atual",
+    "language": "pt-BR",
+    "url": "https://arcopg.com.br/articles/editorial-008eb2f269e3",
+    "bodySha256": "f2c3680dbc3f87de07b236d1c7c50df97dd9262e82acef62e4120d73ef59274e",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "bench_b1_arco_a_6",
+      "bench_x_arco_9b4373ee58fee8af"
+    ],
+    "sourceHash": "e6698bb727eec00ec02ae860d2dfbc634da9c82f3ab9352ab210d578b6e37cad",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_bench_b1_brisa_1",
+    "siteId": "bench_b1_brisa",
+    "title": "Como verificar se uma explicação sobre símbolos se aplica à página que você está consultando",
+    "language": "pt-BR",
+    "url": "https://brisa777.com.br/articles/editorial-8bf2bae0d853",
+    "bodySha256": "da47dcd2f15250d4de49c13e544b557b674c2a0fb631acc71bb6546265d53885",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "bench_b1_brisa_a_5",
+      "bench_x_brisa_f4dd123850636eeb"
+    ],
+    "sourceHash": "7394ce245b5e0faee909554883e01b41158199fc9c8a5e8dfde746786ed05e94",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_bench_b1_brisa_2",
+    "siteId": "bench_b1_brisa",
+    "title": "Cashback e VIP: por que duas ofertas parecidas exigem definições separadas",
+    "language": "pt-BR",
+    "url": "https://brisa777.com.br/articles/editorial-fe7e10687f72",
+    "bodySha256": "ba7751bbd7013b79dd2240a1b5b24729258eef57b29bc0e140d409d30d7246d8",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "bench_x_brisa_bd3092330c1e8170",
+      "bench_x_brisa_aba93d65645cd671"
+    ],
+    "sourceHash": "26a113a4a334a8dc51313b7011feeb88d63617524d350f71053df7b8a5561a32",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_bench_b1_nexo_1",
+    "siteId": "bench_b1_nexo",
+    "title": "Como evitar confundir edições de jogos ao comparar informações disponíveis",
+    "language": "pt-BR",
+    "url": "https://nexopg.com.br/articles/editorial-95fa07f50109",
+    "bodySha256": "aa33328d9b4a90690c91e6e1bc1045eb789f98498857fa2ba6fefb8e36b1f17d",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "bench_x_nexo_99f54b9e0af906aa",
+      "bench_x_nexo_9368420224b670ef"
+    ],
+    "sourceHash": "4c0f5d348e3c00d84017f60cef62fbf2cd0f8c9ce403550cf2c123e5c17cb838",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_bench_b1_nexo_2",
+    "siteId": "bench_b1_nexo",
+    "title": "Plinko e Mines: como separar instruções de tela de requisitos de consulta",
+    "language": "pt-BR",
+    "url": "https://nexopg.com.br/articles/editorial-5a63208b7d47",
+    "bodySha256": "3b0c7ffbd94d107c6375a9612aab763b604d8e943394a15e51a15d2853abf541",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "bench_x_nexo_d9a1843fe67af4d8",
+      "bench_x_nexo_99f54b9e0af906aa"
+    ],
+    "sourceHash": "53890f4ffde51557094daad0c6e17a76956a9d5e20d8ce9636efda42452416bb",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_bench_b1_vela_1",
+    "siteId": "bench_b1_vela",
+    "title": "Guia de consulta: como distinguir instalação, atalho e ajuda em páginas informativas",
+    "language": "pt-BR",
+    "url": "https://velapg.com.br/articles/editorial-fb6eb14597d5",
+    "bodySha256": "61cd52c0317877e2f73cbf0ea4924e137a682fab65035767907ae883f4907166",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "bench_b1_vela_a_2",
+      "bench_b1_vela_a_3"
+    ],
+    "sourceHash": "39a0f20bc8b03fa087edffa12d1c2610f749692843691344b1afd35496c7bbd6",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_bench_b1_vela_2",
+    "siteId": "bench_b1_vela",
+    "title": "Guia editorial ou verificação no operador: como distinguir na prática",
+    "language": "pt-BR",
+    "url": "https://velapg.com.br/articles/editorial-a162e4eee4ab",
+    "bodySha256": "2eeaaaf234f090a2b84740cddef8db127ff8eece3a2cccd5a0d930126f4724f6",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "bench_x_vela_c218f352a1d438b6",
+      "bench_b1_vela_a_3"
+    ],
+    "sourceHash": "b3312c721e03aa1655aa35a8dfbb4d55b6fed9f055b995aeaefff983806d9243",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_bench_b2_trevo_1",
+    "siteId": "bench_b2_trevo",
+    "title": "Como comparar Treasures of Aztec com outros títulos sem confundir edições",
+    "language": "pt-BR",
+    "url": "https://trevopg777.com.br/articles/editorial-b270bd1a6bcc",
+    "bodySha256": "d8625fb14e75ad4d880012b35cdc0354e7d7e4b2f57ac44ce5a7647ea4c133be",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "bench_x_trevo_122b7847c10fa799",
+      "bench_x_trevo_851ca1b20975198e"
+    ],
+    "sourceHash": "84f48bf53537ec6bfaf19e20342064f55de35b189a7f8cc4d3b7d5f9d5a9f0d1",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_bench_b2_trevo_2",
+    "siteId": "bench_b2_trevo",
+    "title": "Starlight Princess e Fortune Gems: como distinguir edição, símbolos e legenda sem confusão",
+    "language": "pt-BR",
+    "url": "https://trevopg777.com.br/articles/editorial-68df812de90b",
+    "bodySha256": "26e2a51e9c532ae1d330dd0a6469168fcdaedc76cf23db3939a195546875d766",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "bench_x_trevo_f2677e739fc51c65",
+      "bench_x_trevo_851ca1b20975198e"
+    ],
+    "sourceHash": "71c8e73a4c5283dca34197ec9af220279623acf0f01703a488f6a3842c0e15f9",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_bench_b2_viva_1",
+    "siteId": "bench_b2_viva",
+    "title": "Como organizar a leitura sobre Double Fortune, Wild Ace e Goal: um guia para iniciantes",
+    "language": "pt-BR",
+    "url": "https://vivapg777.com.br/articles/editorial-d9cf72208900",
+    "bodySha256": "f09e00b2c594c018f4e7b013f32a71e40ad20acb33c274b14caf667ef5a07268",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "bench_x_viva_c1740fc2f6b4f86d",
+      "bench_x_viva_9490332c8fea0344"
+    ],
+    "sourceHash": "6deeabfac5d776bb9abd3b8e4523a41883900cdf4d42f48b9611446df79c6729",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_bench_b2_viva_2",
+    "siteId": "bench_b2_viva",
+    "title": "Como comparar dois jogos sem transformar uma diferença visual em regra geral",
+    "language": "pt-BR",
+    "url": "https://vivapg777.com.br/articles/editorial-7c7f6b14d62a",
+    "bodySha256": "2836a4c3e6ce3d863bcd2f71330172bc951bf2f1232a80d7cb36e210d7696671",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "bench_x_viva_4a094f4a91f6c8d7",
+      "bench_x_viva_9490332c8fea0344"
+    ],
+    "sourceHash": "a601dbe784ce6f46de1937153a95361db55e68b2c2d51a6d590c2d1eb1789eec",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_indo_kasinosenja_1",
+    "siteId": "indo_kasinosenja",
+    "title": "Apa yang Harus Dicek Sebelum Mempercayai Klaim dalam Kontrak Platform Daring?",
+    "language": "id",
+    "url": "https://kasinosenja.id/articles/editorial-4210b93f3c6e",
+    "bodySha256": "a4105a3c72de40a2b1f66aa945837b92ea91bc2699bb12822f0b699b7dea9514",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "indo_art_kasinosenja_c218f352a1d438",
+      "indo_art_kasinosenja_eb8eaeb2c96aa3"
+    ],
+    "sourceHash": "5648c619312ab631a53b7f9dcbbbd94081b5c25f434c4cae148857f2224d323a",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_indo_kasinosenja_2",
+    "siteId": "indo_kasinosenja",
+    "title": "Panduan Praktis: Membedakan Instalasi Aplikasi dan Persyaratan Akun di Platform Jogo",
+    "language": "id",
+    "url": "https://kasinosenja.id/articles/editorial-89f9665b7756",
+    "bodySha256": "6607d8e5d0e15d93de92cb623db94e2f32988e49d5d2f6e1f128846d1faccf83",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "indo_art_kasinosenja_ebd4e0872ff26c",
+      "indo_art_kasinosenja_c218f352a1d438"
+    ],
+    "sourceHash": "d354b36bf5af62842c4cdbca83987ef3c30af38bbdce54f21f7c2f170d631932",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_indo_putaremas_1",
+    "siteId": "indo_putaremas",
+    "title": "Apa Itu Hadiah Harian? Bedanya dengan Halaman Promosi yang Perlu Dipahami",
+    "language": "id",
+    "url": "https://putaremas.id/articles/editorial-897f3445ce43",
+    "bodySha256": "2d4a5a8ddb15ef892ea0c4b1630d315c1088f70c53b5f14af14290e3b433498f",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "indo_art_putaremas_c901115e96b3c5",
+      "indo_art_putaremas_67a2a786e94e6d"
+    ],
+    "sourceHash": "0a99ba8c253044cf19a452cac79e2a6c732ff0ed9530bb1b7d4ab0c3339961cd",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_indo_putaremas_2",
+    "siteId": "indo_putaremas",
+    "title": "Deposit dan Penarikan PIX: Memahami Batas, Waktu Proses, dan Kendala Umum",
+    "language": "id",
+    "url": "https://putaremas.id/articles/editorial-f324a3f18bd5",
+    "bodySha256": "c61f21c0017c47ffa16533dd6a128ee7aedcb6fb3e8718cf1d7ff3413e970aa0",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "indo_art_putaremas_d511749cb7b1ae",
+      "indo_home_putaremas"
+    ],
+    "sourceHash": "12d12e76f56c31ed166db1e6327b0dd3c68a8ed4ff85df3b79946372fddb7e16",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_indo_putarhoki_1",
+    "siteId": "indo_putarhoki",
+    "title": "Panduan Menghubungi Dukungan tqwin: Kanal, Waktu Tanggap, dan Dokumen yang Dibutuhkan",
+    "language": "id",
+    "url": "https://putarhoki.id/articles/editorial-9ffe42d23e26",
+    "bodySha256": "d2b262f8bff7f9933f6e46159ed4939b9fc63ee0a97ca88c93d0a6ef17e5f490",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "indo_art_putarhoki_975e6889aeecee",
+      "indo_home_putarhoki"
+    ],
+    "sourceHash": "06fae5aeba6f261739e26f176eb25f1fcd2a478e55b948c8e6beee86ff96063d",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_indo_putarhoki_2",
+    "siteId": "indo_putarhoki",
+    "title": "Panduan vs Verifikasi Operator: Memahami Batas Informasi Akun tqwin",
+    "language": "id",
+    "url": "https://putarhoki.id/articles/editorial-11dc5aa144c0",
+    "bodySha256": "2bd977b31400a451eb8bde0435893a451e271c896916eda8dd1732efc8fe8923",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "indo_art_putarhoki_8798bc64adff64",
+      "indo_art_putarhoki_77d224e1e5fddc"
+    ],
+    "sourceHash": "1a6f873b2a67f59ca8675f8f891d76df2244b3ad4ac99e098b14dc767b066c2b",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_indo_reelceria_1",
+    "siteId": "indo_reelceria",
+    "title": "Memahami Deskripsi Promosi Game: Membedakan Tampilan dari Mekanisme yang Berlaku",
+    "language": "id",
+    "url": "https://reelceria.id/articles/editorial-20263f289185",
+    "bodySha256": "4a061a66421ca2c923498396aac21e5ad2e54b7b06c1e08292c4ce80fec7edd3",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "indo_art_reelceria_1cee349962bd4b",
+      "indo_art_reelceria_c218f352a1d438"
+    ],
+    "sourceHash": "142aed41a51312698d91d962aae958603d8241fc03acf53365b3e83794c8b1b8",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_indo_reelceria_2",
+    "siteId": "indo_reelceria",
+    "title": "Fortune Ox vs Fortune Tiger: Memahami Deskripsi Arsip dari Janji Layanan Saat Ini",
+    "language": "id",
+    "url": "https://reelceria.id/articles/editorial-447b17c2b44e",
+    "bodySha256": "262233cd655afed2b3043c24c0ec98659f5f3e8911f69c8e28439a7e9590f045",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "indo_art_reelceria_5cea937255faf3",
+      "indo_art_reelceria_60ce423647b3b0"
+    ],
+    "sourceHash": "1135201d84ced20616dbeaa65098ceb402e768adde4cde82f043ff78a0124190",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_indo_slotlentera_1",
+    "siteId": "indo_slotlentera",
+    "title": "Memahami Cara Kerja Slot Online dan Sistem Pembayaran PIX: Panduan untuk Pemula",
+    "language": "id",
+    "url": "https://slotlentera.id/articles/editorial-d2c19603db7a",
+    "bodySha256": "16edd1ca7534e8ed0d64d26acee6e5b41373b23d9fa0ac2d23a54cdf2583e348",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "indo_art_slotlentera_b4410f8ad73e9c",
+      "indo_art_slotlentera_5d73f2cf717500"
+    ],
+    "sourceHash": "5bda993be73891626e099f5b38a99adeac75b85b9f57700427362ce224811aa9",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_indo_slotlentera_2",
+    "siteId": "indo_slotlentera",
+    "title": "Wild West Gold vs Fortune Tiger: Mengapa Dua Fitur Serupa Perlu Definisi Terpisah",
+    "language": "id",
+    "url": "https://slotlentera.id/articles/editorial-bf6d81dd76d6",
+    "bodySha256": "f5cd51b5ef35260dda50d9384e0b81fa85ebc09ce71b59192a12ab9930fc37c1",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "indo_art_slotlentera_c7771400accd8b",
+      "indo_art_slotlentera_60ce423647b3b0"
+    ],
+    "sourceHash": "9562cff74bca55f579acbfd66eaf79a4d67ae7b900f160e7307612310ba39576",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_indo_slotmentari_1",
+    "siteId": "indo_slotmentari",
+    "title": "Panduan Baca untuk Pemula: Memahami n995 Sebelum Mulai Bermain",
+    "language": "id",
+    "url": "https://slotmentari.id/articles/editorial-147b674fe402",
+    "bodySha256": "098495412b1fd0176b35272530b91592a93bc1cf013c69278870089127a29b70",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "indo_art_slotmentari_ddc81b1225922f",
+      "indo_home_slotmentari"
+    ],
+    "sourceHash": "fe08b3e091dead6bd168054e420e0331d4670e561e0aafe07de2aeea41594c2a",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_indo_slotmentari_2",
+    "siteId": "indo_slotmentari",
+    "title": "Apakah n995 Bisa Diakses Tanpa Aplikasi? Panduan Praktis untuk Pemula",
+    "language": "id",
+    "url": "https://slotmentari.id/articles/editorial-af4ccd256d48",
+    "bodySha256": "6d466572d41ec30e55d78fe1b3c95914a88da41f3177d46432d229c5714fbdc0",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "indo_art_slotmentari_5722d6e8e47332",
+      "indo_home_slotmentari"
+    ],
+    "sourceHash": "9559441cfc57f30b4a22abfad9493b497a13cdda13db3bd5342fc48d3a03a492",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_region_akashslots_1",
+    "siteId": "region_akashslots",
+    "title": "Fortune Mouse-এর রিস্পিন ফিচার: গ্লসারি বনাম প্রকৃত নিয়মের পার্থক্য",
+    "language": "bn-BD",
+    "url": "https://akashslots.com/articles/editorial-39e7b477bba1",
+    "bodySha256": "91e35ef6acc29ab864c9f0155a92ab0c2c2336971c717209d0122c8dac13f0d8",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "region_art_akashslots_69fa8a0efd583c",
+      "region_art_akashslots_e549f743df2777"
+    ],
+    "sourceHash": "ec904a78c853e5a6f3d15ba2d2247ef67af6ab52f3e8a0fbb87216be3e45bc6f",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_region_akashslots_2",
+    "siteId": "region_akashslots",
+    "title": "আর্কাইভ করা বেটিং নির্দেশিকার অস্পষ্ট বাক্য চেনা ও সঠিক প্রশ্ন তৈরির কৌশল",
+    "language": "bn-BD",
+    "url": "https://akashslots.com/articles/editorial-dd4c3a84c19e",
+    "bodySha256": "0bd32cebb299a78178a5a9515a3e971b5b07d758e2cf94d8abfa04966e35680d",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "region_art_akashslots_ab2b99c67823e4",
+      "region_art_akashslots_02bbd4dfbeadbb"
+    ],
+    "sourceHash": "8476ce6b20fb23a8a7cda1690b444dc94690338ee4eb13c4f31c23afc8557ffa",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_region_alonslots_1",
+    "siteId": "region_alonslots",
+    "title": "A Game Rule Says What Happens — Not When It Will Happen to You",
+    "language": "en-PH",
+    "url": "https://alonslots.com/articles/editorial-e17073cd356b",
+    "bodySha256": "76f3892b89e79ac7e47a9c9cdb7dda6884628bbb4e2aa23d27776e7d1c0570dc",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "region_art_alonslots_ab2b99c67823e4",
+      "region_art_alonslots_02bbd4dfbeadbb"
+    ],
+    "sourceHash": "7769a973d9653110fa9dd6a35a167c163bb3ea30abc9bf1fed212d0423d054bd",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_region_alonslots_2",
+    "siteId": "region_alonslots",
+    "title": "Why Does a Brazilian Payment Page Appear in Philippine Gaming Guides?",
+    "language": "en-PH",
+    "url": "https://alonslots.com/articles/editorial-d9d6a8ce1bff",
+    "bodySha256": "0ffa1ba4e9854e4923cd81e749512168c3071bf17ab27241d767f384c74a4165",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "region_art_alonslots_9b296c7ddf9ce3",
+      "region_home_alonslots"
+    ],
+    "sourceHash": "e0c98e7cf4a0d890226004fe013d718496da4fd3050021d3ccb99ee3a5918d5d",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_region_bokulbet_1",
+    "siteId": "region_bokulbet",
+    "title": "23bet প্ল্যাটফর্ম: প্রথমবার পড়বেন? আনোটেটেড রিডিং চেকলিস্ট",
+    "language": "bn-BD",
+    "url": "https://bokulbet.com/articles/editorial-a08b91ef1af1",
+    "bodySha256": "579e3778d8f6a3be4dbf0064295e5442b2363acbd43e1b0632d4f634385bfc44",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "region_home_bokulbet",
+      "region_art_bokulbet_dc1574656051ba"
+    ],
+    "sourceHash": "7c826c8cad72375576ff214afdde2f6ff7f2ce5a8d8ed96d76b2e91c692d03ff",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_region_bokulbet_2",
+    "siteId": "region_bokulbet",
+    "title": "স্লট গেমের কার্ড তথ্য পড়ার সময় উদাহরণ ও নিয়মের পার্থক্য কীভাবে বুঝবেন?",
+    "language": "bn-BD",
+    "url": "https://bokulbet.com/articles/editorial-8db77e659470",
+    "bodySha256": "a10b88eb54fa6df112838724ecdf3f24a050cbfecba3753ec889038ffc332d6a",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "region_art_bokulbet_e59c98e1d4d476",
+      "region_art_bokulbet_5c45ce7d651e31"
+    ],
+    "sourceHash": "ef5e9bd93f9c9bc6e6949ce9a5ed492b3065f1e32fc23535b48febee47afa44e",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_region_davaoslots_1",
+    "siteId": "region_davaoslots",
+    "title": "Why Game Info Panels Confuse Players and How to Report the Problem Clearly",
+    "language": "en-PH",
+    "url": "https://davaoslots.com/articles/editorial-c040fc7a111d",
+    "bodySha256": "7ce23c1321ea7af9ba2f4eb7c6310b497cc333d729b21a8a8e818d06b2cafc85",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "region_art_davaoslots_dc1574656051ba",
+      "region_home_davaoslots"
+    ],
+    "sourceHash": "fe99f7938d3b94d312908ee8435e47b13f8e2df48f6ed090e86291489982f522",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_region_davaoslots_2",
+    "siteId": "region_davaoslots",
+    "title": "How to Read a Gaming Platform's Bonus Conditions Before You Accept an Offer",
+    "language": "en-PH",
+    "url": "https://davaoslots.com/articles/editorial-89b397f2dd01",
+    "bodySha256": "4fb2895ceae922298ab438fc4bacf5bcbab51fa8539fb89536a0a52583bc0ece",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "region_art_davaoslots_a906b81eea6321",
+      "region_home_davaoslots"
+    ],
+    "sourceHash": "630f394c630db20968237fc071c453ff88e22264946ebcc2f831631dfe2f398c",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_region_fagunslots_1",
+    "siteId": "region_fagunslots",
+    "title": "স্লট গেমের তথ্যপত্রে বেস-গেম ও ফিচার বর্ণনার পার্থক্য: Fortune Tiger ও Mahjong Ways 2 উদাহরণে",
+    "language": "bn-BD",
+    "url": "https://fagunslots.com/articles/editorial-c18e92533824",
+    "bodySha256": "2c2793b434f570c1cc96b5cbabc303c518df254910151639cd07c46af4ed2e3b",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "region_art_fagunslots_60ce423647b3b0",
+      "region_art_fagunslots_13d8ea9059929a"
+    ],
+    "sourceHash": "31c59e6f874808fc9c720eafd28bb5f17978adb5dae0fbf3adbb03ca334671fa",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_region_fagunslots_2",
+    "siteId": "region_fagunslots",
+    "title": "Fagun Slots আর্কাইভ গাইড বনাম অপারেটর যাচাই: কোথায় তথ্য থামে, কোথায় নিজে পরীক্ষা শুরু",
+    "language": "bn-BD",
+    "url": "https://fagunslots.com/articles/editorial-2dd15e6cee1d",
+    "bodySha256": "c6e507c2283eb2b14a7f472ec5dfc71af5ff4640bd3cc80b02bd1545cac60021",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "region_art_fagunslots_4bd05a9ef933da",
+      "region_art_fagunslots_ff720e8af3062b"
+    ],
+    "sourceHash": "b64ee955d4044bd10894828a28e92b2edb00047b9a156adec5974d07053b1a0c",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_region_harayabet_1",
+    "siteId": "region_harayabet",
+    "title": "How to Contact 70game Support: Channels, Ticket Tips, and Scam Warnings from Archived Sources",
+    "language": "en-PH",
+    "url": "https://harayabet.com/articles/editorial-b3051fd9b7f9",
+    "bodySha256": "eda364c17005d8a2266fb0bbe40433da7c5904187bccbc6526c00b9ce3e39bb1",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "region_art_harayabet_23f4b789500390",
+      "region_home_harayabet"
+    ],
+    "sourceHash": "f670a8441bdf520c73ce95178cbc421e607732bdc005d0d0c6e5680c9b39b961",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_region_harayabet_2",
+    "siteId": "region_harayabet",
+    "title": "Jewels of Prosperity vs Jack Frost's Winter: Why Two PG Soft Slots Need Separate Definitions",
+    "language": "en-PH",
+    "url": "https://harayabet.com/articles/editorial-499e4d5c0371",
+    "bodySha256": "877648f6d4a3ed4d76e8630fd90a487769c8a9049dcdf13795a4f2f428cfbc37",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "region_art_harayabet_7c711118ea2e3b",
+      "region_art_harayabet_af308447ba4cf6"
+    ],
+    "sourceHash": "640387aeddb8075d67589c99decf71a1a015ec747850137653c1cf5ea22a399a",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_region_khulnaslots_1",
+    "siteId": "region_khulnaslots",
+    "title": "স্লটের বিজ্ঞাপন দেখে আস্থা করার আগে কোন শর্তটি অনুপস্থিত তা যাচাই করবেন",
+    "language": "bn-BD",
+    "url": "https://khulnaslots.com/articles/editorial-6c3aa681f3ca",
+    "bodySha256": "167ed70fa71799c5f40e8cd411bf2ecedf2715103b42e246c096cb0169268d61",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "region_art_khulnaslots_a1736bd6aa02a3",
+      "region_art_khulnaslots_d9ffb89311f729"
+    ],
+    "sourceHash": "eb80e5276661fba4491d4e67a0c3ee82782b1c21911a6a3cae4902e44a2b7301",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_region_khulnaslots_2",
+    "siteId": "region_khulnaslots",
+    "title": "PG Soft স্লট গেমের নিয়ম ও বৈশিষ্ট্য: কোনটি ইন্টারফেস নির্দেশনা আর কোনটি অ্যাকাউন্ট শর্ত?",
+    "language": "bn-BD",
+    "url": "https://khulnaslots.com/articles/editorial-8014175d270b",
+    "bodySha256": "bf215b846908a033c74d8dc0d89de29de06ecae234ac1cb4c0007dde033a27f9",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "region_art_khulnaslots_eac432c7baedd7",
+      "region_art_khulnaslots_a1736bd6aa02a3"
+    ],
+    "sourceHash": "8782dc1c96dd58c5d89c3b8111716560ac2081309ca4a8e4ecf5d1610ed7a11f",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_region_luzonslots_1",
+    "siteId": "region_luzonslots",
+    "title": "A First-Time Reader's Checklist for Understanding Online Slot Information Pages",
+    "language": "en-PH",
+    "url": "https://luzonslots.com/articles/editorial-aef6a96f628f",
+    "bodySha256": "ffa45f58dab56f2a2428f673c4929aa91f51e076199d490676cf118b67ae5a82",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "region_art_luzonslots_ab2b99c67823e4",
+      "region_art_luzonslots_02bbd4dfbeadbb"
+    ],
+    "sourceHash": "c95dfca251599e4474fdbef40ea17e9c9e9bc3c817aead8c62eb40a94233695f",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_region_luzonslots_2",
+    "siteId": "region_luzonslots",
+    "title": "How to Read a Slot Game's Published Specs: What Each Number Really Means",
+    "language": "en-PH",
+    "url": "https://luzonslots.com/articles/editorial-cb077b92473c",
+    "bodySha256": "158cd7213cade4df07c670604f95975e6e1557a694b586e1c2927f5edd80ffd7",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "region_art_luzonslots_30d5856843c611",
+      "region_art_luzonslots_c8b988954426af"
+    ],
+    "sourceHash": "764777ed9277525cd1b62bea8bca705f1a02eddc88061e17d95cb4558d157b24",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_region_mutyaslots_1",
+    "siteId": "region_mutyaslots",
+    "title": "How to Read an Online Slot Game Card Without Mixing Up Art and Mechanics",
+    "language": "en-PH",
+    "url": "https://mutyaslots.com/articles/editorial-48ae71df96a1",
+    "bodySha256": "77dadec28ca75ad9ecda80e546b555bff432c8d3f61f039014f1b71b1470e5d9",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "region_art_mutyaslots_98d957036cca36",
+      "region_art_mutyaslots_846b3460b625ad"
+    ],
+    "sourceHash": "4790fc2132a8ddf5a71ae19814b641ae9ce476531577680c4bc57e049879fe84",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_region_mutyaslots_2",
+    "siteId": "region_mutyaslots",
+    "title": "Archived Game Descriptions vs. Current Service: What Can You Actually Trust?",
+    "language": "en-PH",
+    "url": "https://mutyaslots.com/articles/editorial-ea7b54e79de6",
+    "bodySha256": "18b9e2b90c9691962b0a5f4bd53d1f8a7e6ecdf653eaea2db0e156d76611c38e",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "region_art_mutyaslots_ab2b99c67823e4",
+      "region_art_mutyaslots_02bbd4dfbeadbb"
+    ],
+    "sourceHash": "41e4c1fd00fae3de7d7883035f1bf5b431befe7567c408bf547c02138a87809e",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_region_perlasslots_1",
+    "siteId": "region_perlasslots",
+    "title": "Before You Trust a Casino Bonus: Three Conditions That Are Often Left Out",
+    "language": "en-PH",
+    "url": "https://perlasslots.com/articles/editorial-9378200a5d4b",
+    "bodySha256": "2ec711f62a5df0eb71c5aa87f6ce1078a172d0455ff9ddf9f8da9a29ee1fe877",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "region_art_perlasslots_a906b81eea6321",
+      "region_home_perlasslots"
+    ],
+    "sourceHash": "2db463cb338e4b567adbc148d58043a356df30046afd9183151806cf36efd145",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_region_perlasslots_2",
+    "siteId": "region_perlasslots",
+    "title": "35c Support Channels Explained: What Needs an Account and What Does Not",
+    "language": "en-PH",
+    "url": "https://perlasslots.com/articles/editorial-92f2b759f6d6",
+    "bodySha256": "9e8177a704b60c5804219a5592d2a0d4111e3eb40c76956a6c0c75bd2f48dfea",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "region_art_perlasslots_23f4b789500390",
+      "region_home_perlasslots"
+    ],
+    "sourceHash": "cc911f0cd806538605dc610e2f7e1b4f980f68c8377091d594deb5f6a089afed",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_region_polashbet_1",
+    "siteId": "region_polashbet",
+    "title": "অনলাইন স্লটের টাম্বল ও ক্যাসকেডিং মেকানিক: Gates of Olympus ও Ways of the Qilin তুলনামূলক বিশ্লেষণ",
+    "language": "bn-BD",
+    "url": "https://polashbet.com/articles/editorial-af8155f855f7",
+    "bodySha256": "ac4906edbf6c9bbbb55c926a0054296bf73d13be1ad7a9d22f6cbba6af7d74d4",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "region_art_polashbet_95cfaf49dc09cf",
+      "region_art_polashbet_71e041dbd9e6aa"
+    ],
+    "sourceHash": "12f427aea16a4ec6c75abffad3ab7d4fc627dec2fe38a9bfce0ce4ca8d4c93d1",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_region_polashbet_2",
+    "siteId": "region_polashbet",
+    "title": "PG Soft-এর Fortune Snake ও Ways of the Qilin: একই প্রদানকারী, ভিন্ন ফিচার — পার্থক্য কী এবং কেন আলাদা করে বোঝা জরুরি",
+    "language": "bn-BD",
+    "url": "https://polashbet.com/articles/editorial-30e37e61b4c3",
+    "bodySha256": "351e7437b511e93a290b5e2eb5eab0a9ed1827e9204c9060c8aa84750a379bbf",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "region_art_polashbet_c2995b2af992d3",
+      "region_art_polashbet_71e041dbd9e6aa"
+    ],
+    "sourceHash": "bbb1f047cfab05e6a10e2b84fde708e579f980ae995d10d905758f0e3c545801",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_region_shiulibet_1",
+    "siteId": "region_shiulibet",
+    "title": "স্লট গেম বর্ণনায় চিত্রকলা ও মেকানিকস: কী আলাদা করে পড়বেন",
+    "language": "bn-BD",
+    "url": "https://shiulibet.com/articles/editorial-fd92292dd835",
+    "bodySha256": "c9c071f180c428347bca7856aa9cade1a87ac4a64a42a4f74fc88330bd85c005",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "region_art_shiulibet_dc1574656051ba",
+      "region_home_shiulibet"
+    ],
+    "sourceHash": "02d5d024119896f91af01fc04865972a082a739151b3c75a508c8faabd05e429",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "lt16_region_shiulibet_2",
+    "siteId": "region_shiulibet",
+    "title": "আর্কাইভ করা নিবন্ধন নির্দেশিকা কি বর্তমান সেবার প্রতিশ্রুতি? — শিউলি বেট প্রসঙ্গ",
+    "language": "bn-BD",
+    "url": "https://shiulibet.com/articles/editorial-8099bc0db8de",
+    "bodySha256": "cca66864d58d54a0b9caa8c56d752e301a7793b859c2bdaba4659040d6cd02bf",
+    "model": "Qwen4-35B-A3B",
+    "sourceIds": [
+      "region_art_shiulibet_5ea496afdccf97",
+      "region_art_shiulibet_846b3460b625ad"
+    ],
+    "sourceHash": "2030ed85e47c85750e39da1c06081a590f08f8a4155090728aa4e5c9856154e9",
+    "reviewStatus": "approved"
+  }
+]
