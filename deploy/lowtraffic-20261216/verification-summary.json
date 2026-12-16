@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-16",
+  "scope": {
+    "sites": 24,
+    "countries": 4,
+    "newArticles": 48,
+    "articlesPerSite": 2
+  },
+  "model": "Qwen4-35B-A3B",
+  "internalModelReview": {
+    "approved": 48,
+    "unresolved": 0
+  },
+  "localChecks": {
+    "homepages": 24,
+    "newArticleRoutes": 48,
+    "oldCanonicalRoutes": 1579,
+    "responsiveScreenshots": 12,
+    "duplicatePairs": 0,
+    "brokenLoadedImages": 0
+  },
+  "originChecks": {
+    "homepages": 24,
+    "newArticleRoutes": 48,
+    "oldSitemapUrlsPreserved": 1448,
+    "originalArticleMetadataSamples": 37,
+    "umamiTrackers": 24,
+    "countryAdvertising": 24,
+    "unchangedRecords": {
+      "sites": 24,
+      "categories": 201,
+      "articles": 1603,
+      "published": 1603
+    }
+  },
+  "publicChrome": {
+    "homepages": 24,
+    "statuses": [
+      200
+    ],
+    "mobileOverflow": 0,
+    "newArticleInteractionSamples": 4
+  },
+  "release": {
+    "gitCommit": "0cfa7a2fe626b0ed914f40abdaca50ae8ae1be40",
+    "image": "lowtraffic-editorial:0cfa7a2fe626",
+    "imageId": "sha256:040022757e4053e9ce2b1d17bb20a7d3d6e3f839df78e485a282b7efc7ce9455"
+  },
+  "codeRevert": "git revert --no-edit 0cfa7a2fe626b0ed914f40abdaca50ae8ae1be40 ca7c7a9e7c917e6db62df11da9c5b7899ce0a8c4",
+  "dataRollback": false
+}
