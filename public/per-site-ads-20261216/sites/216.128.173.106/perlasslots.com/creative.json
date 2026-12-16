@@ -1,0 +1,73 @@
+{
+  "revision": "per-site-v2-20261216",
+  "domain": "perlasslots.com",
+  "host": "216.128.173.106",
+  "country": "PH",
+  "brand": "A45.APP",
+  "assets": {
+    "pc.gif": {
+      "sha256": "e6079a1e1da5348dd30d1ce10398f2980f0ac6f972c8217d72b3e838c67aaf31",
+      "bytes": 248999
+    },
+    "pc-a.webp": {
+      "sha256": "e7519e15b93deafdc324503e144af62d3e5a144b89b3920a58893bf0c841a3f2",
+      "bytes": 74834
+    },
+    "mobile.gif": {
+      "sha256": "851fc9d26efd9980d4d09ece8aae082d425b0d18b70f54a562f2e4559aa92c9d",
+      "bytes": 233584
+    },
+    "mobile-a.webp": {
+      "sha256": "2f8a8caf08593f10637f39fd7849123b234bd2e6e4c58ef0b4f96c4c1b9130d9",
+      "bytes": 72714
+    }
+  },
+  "formats": {
+    "pc": {
+      "domain": "perlasslots.com",
+      "country": "PH",
+      "countryName": "Philippines",
+      "language": "fil-PH",
+      "brand": "A45.APP",
+      "family": "gallery",
+      "pcLayout": 1,
+      "mobileLayout": 1,
+      "headline": "Tuklasin ang mga laro",
+      "cta": "TINGNAN ANG MGA LARO",
+      "notice": "21+ · Patalastas · Panlabas na platform",
+      "sourceGames": [
+        "game-3.jpg",
+        "game-1.jpg",
+        "game-4.jpg"
+      ],
+      "productionPrompt": "Independently compose a pc campaign for adult viewers in Philippines, language fil-PH. Use the actual brand logo and approved gallery direction. Exact text: Tuklasin ang mga laro; CTA: TINGNAN ANG MGA LARO; disclosure: 21+ · Patalastas · Panlabas na platform. No fabricated bonuses or results. Mobile and desktop must have independent compositions.",
+      "width": 1200,
+      "height": 400,
+      "frames": 2,
+      "frameDurationMs": 1200
+    },
+    "mobile": {
+      "domain": "perlasslots.com",
+      "country": "PH",
+      "countryName": "Philippines",
+      "language": "fil-PH",
+      "brand": "A45.APP",
+      "family": "gallery",
+      "pcLayout": 1,
+      "mobileLayout": 1,
+      "headline": "Tuklasin ang mga laro",
+      "cta": "TINGNAN ANG MGA LARO",
+      "notice": "21+ · Patalastas · Panlabas na platform",
+      "sourceGames": [
+        "game-1.jpg",
+        "game-4.jpg",
+        "game-3.jpg"
+      ],
+      "productionPrompt": "Independently compose a mobile campaign for adult viewers in Philippines, language fil-PH. Use the actual brand logo and approved gallery direction. Exact text: Tuklasin ang mga laro; CTA: TINGNAN ANG MGA LARO; disclosure: 21+ · Patalastas · Panlabas na platform. No fabricated bonuses or results. Mobile and desktop must have independent compositions.",
+      "width": 640,
+      "height": 640,
+      "frames": 2,
+      "frameDurationMs": 1200
+    }
+  }
+}

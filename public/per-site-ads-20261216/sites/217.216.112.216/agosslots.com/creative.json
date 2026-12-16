@@ -1,0 +1,73 @@
+{
+  "revision": "per-site-v2-20261216",
+  "domain": "agosslots.com",
+  "host": "217.216.112.216",
+  "country": "PH",
+  "brand": "A45.APP",
+  "assets": {
+    "pc.gif": {
+      "sha256": "b1f453fd5e75eb5d91f16a3391a44577eec0ccd828f587475355c0a75162f73d",
+      "bytes": 335835
+    },
+    "pc-a.webp": {
+      "sha256": "7653545b71c4e6494279e182733adba3d906229822e2111826b628835d2fa19d",
+      "bytes": 101328
+    },
+    "mobile.gif": {
+      "sha256": "08d4be8b57d6458ba25372a9c9c2695fd25d5f81ce8e19a5a70b33f5b2436607",
+      "bytes": 273027
+    },
+    "mobile-a.webp": {
+      "sha256": "02a827f90cee57a2566a91e66956c5fe9ec53bf5570cc45f7a16af2f6690b109",
+      "bytes": 89748
+    }
+  },
+  "formats": {
+    "pc": {
+      "domain": "agosslots.com",
+      "country": "PH",
+      "countryName": "Philippines",
+      "language": "fil-PH",
+      "brand": "A45.APP",
+      "family": "feature",
+      "pcLayout": 5,
+      "mobileLayout": 1,
+      "headline": "Silipin ang mga pagpipilian",
+      "cta": "BISITAHIN ANG PLATFORM",
+      "notice": "21+ · Patalastas · Panlabas na platform",
+      "sourceGames": [
+        "game-4.jpg",
+        "game-2.jpg",
+        "game-1.jpg"
+      ],
+      "productionPrompt": "Independently compose a pc campaign for adult viewers in Philippines, language fil-PH. Use the actual brand logo and approved feature direction. Exact text: Silipin ang mga pagpipilian; CTA: BISITAHIN ANG PLATFORM; disclosure: 21+ · Patalastas · Panlabas na platform. No fabricated bonuses or results. Mobile and desktop must have independent compositions.",
+      "width": 1200,
+      "height": 400,
+      "frames": 2,
+      "frameDurationMs": 1200
+    },
+    "mobile": {
+      "domain": "agosslots.com",
+      "country": "PH",
+      "countryName": "Philippines",
+      "language": "fil-PH",
+      "brand": "A45.APP",
+      "family": "feature",
+      "pcLayout": 5,
+      "mobileLayout": 1,
+      "headline": "Silipin ang mga pagpipilian",
+      "cta": "BISITAHIN ANG PLATFORM",
+      "notice": "21+ · Patalastas · Panlabas na platform",
+      "sourceGames": [
+        "game-2.jpg",
+        "game-1.jpg",
+        "game-4.jpg"
+      ],
+      "productionPrompt": "Independently compose a mobile campaign for adult viewers in Philippines, language fil-PH. Use the actual brand logo and approved feature direction. Exact text: Silipin ang mga pagpipilian; CTA: BISITAHIN ANG PLATFORM; disclosure: 21+ · Patalastas · Panlabas na platform. No fabricated bonuses or results. Mobile and desktop must have independent compositions.",
+      "width": 640,
+      "height": 640,
+      "frames": 2,
+      "frameDurationMs": 1200
+    }
+  }
+}

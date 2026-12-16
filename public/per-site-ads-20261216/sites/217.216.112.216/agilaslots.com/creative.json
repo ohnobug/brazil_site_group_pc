@@ -1,0 +1,73 @@
+{
+  "revision": "per-site-v2-20261216",
+  "domain": "agilaslots.com",
+  "host": "217.216.112.216",
+  "country": "PH",
+  "brand": "A45.APP",
+  "assets": {
+    "pc.gif": {
+      "sha256": "942b3f4e01a6efeee87cd6ae540705ef2272e9d36b6751f31adfd744c17d3de2",
+      "bytes": 251990
+    },
+    "pc-a.webp": {
+      "sha256": "d303b622e10f769d7672d23b8414c86305804e5959790f21429fea699a751066",
+      "bytes": 77070
+    },
+    "mobile.gif": {
+      "sha256": "75705e8030ae22582b085884f279d127b9979747e1b6bef988d48d832d9804da",
+      "bytes": 233202
+    },
+    "mobile-a.webp": {
+      "sha256": "eb866ed6b432e745c8a91d83afaa8ba644405bf7dcdd737366c38214b5313b8a",
+      "bytes": 74386
+    }
+  },
+  "formats": {
+    "pc": {
+      "domain": "agilaslots.com",
+      "country": "PH",
+      "countryName": "Philippines",
+      "language": "fil-PH",
+      "brand": "A45.APP",
+      "family": "gallery",
+      "pcLayout": 4,
+      "mobileLayout": 0,
+      "headline": "Silipin ang mga pagpipilian",
+      "cta": "TINGNAN ANG MGA LARO",
+      "notice": "21+ · Patalastas · Panlabas na platform",
+      "sourceGames": [
+        "game-4.jpg",
+        "game-3.jpg",
+        "game-1.jpg"
+      ],
+      "productionPrompt": "Independently compose a pc campaign for adult viewers in Philippines, language fil-PH. Use the actual brand logo and approved gallery direction. Exact text: Silipin ang mga pagpipilian; CTA: TINGNAN ANG MGA LARO; disclosure: 21+ · Patalastas · Panlabas na platform. No fabricated bonuses or results. Mobile and desktop must have independent compositions.",
+      "width": 1200,
+      "height": 400,
+      "frames": 2,
+      "frameDurationMs": 1200
+    },
+    "mobile": {
+      "domain": "agilaslots.com",
+      "country": "PH",
+      "countryName": "Philippines",
+      "language": "fil-PH",
+      "brand": "A45.APP",
+      "family": "gallery",
+      "pcLayout": 4,
+      "mobileLayout": 0,
+      "headline": "Silipin ang mga pagpipilian",
+      "cta": "TINGNAN ANG MGA LARO",
+      "notice": "21+ · Patalastas · Panlabas na platform",
+      "sourceGames": [
+        "game-3.jpg",
+        "game-1.jpg",
+        "game-4.jpg"
+      ],
+      "productionPrompt": "Independently compose a mobile campaign for adult viewers in Philippines, language fil-PH. Use the actual brand logo and approved gallery direction. Exact text: Silipin ang mga pagpipilian; CTA: TINGNAN ANG MGA LARO; disclosure: 21+ · Patalastas · Panlabas na platform. No fabricated bonuses or results. Mobile and desktop must have independent compositions.",
+      "width": 640,
+      "height": 640,
+      "frames": 2,
+      "frameDurationMs": 1200
+    }
+  }
+}

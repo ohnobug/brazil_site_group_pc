@@ -1,0 +1,73 @@
+{
+  "revision": "per-site-v2-20261216",
+  "domain": "fichacarioca.com",
+  "host": "217.216.112.216",
+  "country": "BR",
+  "brand": "H456.COM",
+  "assets": {
+    "pc.gif": {
+      "sha256": "3379b683f1713fc9f5ec747fbe35e6f17c7380371c34fa128ab333e174e5da66",
+      "bytes": 378655
+    },
+    "pc-a.webp": {
+      "sha256": "f0eceecfcc2e9afa548114958b0c414a27d35ab6716d5a177476f4d65f21c24f",
+      "bytes": 106598
+    },
+    "mobile.gif": {
+      "sha256": "76a8ed8210e72c4fd6a5ccffc10aa993e734f4d145157e1fc47a15463094ea36",
+      "bytes": 267255
+    },
+    "mobile-a.webp": {
+      "sha256": "da0b9defe48285d475c2faed81a00e27a479aeb6454f079eb31880ed164aa0ab",
+      "bytes": 89910
+    }
+  },
+  "formats": {
+    "pc": {
+      "domain": "fichacarioca.com",
+      "country": "BR",
+      "countryName": "Brazil",
+      "language": "pt-BR",
+      "brand": "H456.COM",
+      "family": "hero",
+      "pcLayout": 3,
+      "mobileLayout": 3,
+      "headline": "Descubra novas experiências",
+      "cta": "EXPLORAR PLATAFORMA",
+      "notice": "21+ · Publicidade · Plataforma externa",
+      "sourceGames": [
+        "game-3.jpg",
+        "game-2.jpg",
+        "game-4.jpg"
+      ],
+      "productionPrompt": "Independently compose a pc campaign for adult viewers in Brazil, language pt-BR. Use the actual brand logo and approved hero direction. Exact text: Descubra novas experiências; CTA: EXPLORAR PLATAFORMA; disclosure: 21+ · Publicidade · Plataforma externa. No fabricated bonuses or results. Mobile and desktop must have independent compositions.",
+      "width": 1200,
+      "height": 400,
+      "frames": 2,
+      "frameDurationMs": 1200
+    },
+    "mobile": {
+      "domain": "fichacarioca.com",
+      "country": "BR",
+      "countryName": "Brazil",
+      "language": "pt-BR",
+      "brand": "H456.COM",
+      "family": "hero",
+      "pcLayout": 3,
+      "mobileLayout": 3,
+      "headline": "Descubra novas experiências",
+      "cta": "EXPLORAR PLATAFORMA",
+      "notice": "21+ · Publicidade · Plataforma externa",
+      "sourceGames": [
+        "game-2.jpg",
+        "game-4.jpg",
+        "game-3.jpg"
+      ],
+      "productionPrompt": "Independently compose a mobile campaign for adult viewers in Brazil, language pt-BR. Use the actual brand logo and approved hero direction. Exact text: Descubra novas experiências; CTA: EXPLORAR PLATAFORMA; disclosure: 21+ · Publicidade · Plataforma externa. No fabricated bonuses or results. Mobile and desktop must have independent compositions.",
+      "width": 640,
+      "height": 640,
+      "frames": 2,
+      "frameDurationMs": 1200
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "revision": "per-site-v2-20261216",
+  "domain": "koinseroja.com",
+  "host": "46.250.237.49",
+  "country": "ID",
+  "brand": "K234.BET",
+  "assets": {
+    "pc.gif": {
+      "sha256": "a84fb5e138e26317d2655f454069c53fef3287408d2a9bf0b36bc1e7cc04e233",
+      "bytes": 461990
+    },
+    "pc-a.webp": {
+      "sha256": "7866be0d4849f77b4df3e32935a41e3cffabed082b4f753f534f9d14716cb0a3",
+      "bytes": 135964
+    },
+    "mobile.gif": {
+      "sha256": "381fe54a56ca815baae3a47ac2255f60a0655e51453e7568a3471f0ab4f3e692",
+      "bytes": 346755
+    },
+    "mobile-a.webp": {
+      "sha256": "9ef90fc819a0e9da69c02d390d4ea0d0c947bd973a5186236eeee978ff0650a1",
+      "bytes": 111338
+    }
+  },
+  "formats": {
+    "pc": {
+      "domain": "koinseroja.com",
+      "country": "ID",
+      "countryName": "Indonesia",
+      "language": "id-ID",
+      "brand": "K234.BET",
+      "family": "hero",
+      "pcLayout": 0,
+      "mobileLayout": 0,
+      "headline": "Jelajahi pilihan permainan",
+      "cta": "JELAJAHI PLATFORM",
+      "notice": "21+ · Iklan · Platform eksternal",
+      "sourceGames": [
+        "id-hero-v2.png",
+        "logo.png",
+        "id-hero-v2.png"
+      ],
+      "productionPrompt": "Independently compose a pc campaign for adult viewers in Indonesia, language id-ID. Use the actual brand logo and approved hero direction. Exact text: Jelajahi pilihan permainan; CTA: JELAJAHI PLATFORM; disclosure: 21+ · Iklan · Platform eksternal. No fabricated bonuses or results. Mobile and desktop must have independent compositions.",
+      "width": 1200,
+      "height": 400,
+      "frames": 2,
+      "frameDurationMs": 1200
+    },
+    "mobile": {
+      "domain": "koinseroja.com",
+      "country": "ID",
+      "countryName": "Indonesia",
+      "language": "id-ID",
+      "brand": "K234.BET",
+      "family": "hero",
+      "pcLayout": 0,
+      "mobileLayout": 0,
+      "headline": "Jelajahi pilihan permainan",
+      "cta": "JELAJAHI PLATFORM",
+      "notice": "21+ · Iklan · Platform eksternal",
+      "sourceGames": [
+        "logo.png",
+        "id-hero-v2.png",
+        "id-hero-v2.png"
+      ],
+      "productionPrompt": "Independently compose a mobile campaign for adult viewers in Indonesia, language id-ID. Use the actual brand logo and approved hero direction. Exact text: Jelajahi pilihan permainan; CTA: JELAJAHI PLATFORM; disclosure: 21+ · Iklan · Platform eksternal. No fabricated bonuses or results. Mobile and desktop must have independent compositions.",
+      "width": 640,
+      "height": 640,
+      "frames": 2,
+      "frameDurationMs": 1200
+    }
+  }
+}
