@@ -24,3 +24,5 @@
 @keyframes cp-sweep{0%,35%{transform:translateX(-120%)}70%,100%{transform:translateX(120%)}}
 @media(min-width:1640px){body.cp-sides-mode{padding-inline:170px!important}}
 @media(prefers-reduced-motion:reduce){.cp-shine,.cp-shine:after{animation:none!important}}
+
+:root[data-promotion-country="ID"]{--cp-brand:#255b19}:root[data-promotion-country="PH"]{--cp-brand:#143f86}:root[data-promotion-country="BD"]{--cp-brand:#663080}:root[data-promotion-country="BR"]{--cp-brand:#184a93}.cp-entry-link{background:var(--cp-brand,#153e68)!important}
