@@ -27,6 +27,8 @@ original_request=m.request
 import urllib.request
 proxy=urllib.request.build_opener(urllib.request.ProxyHandler({'https':'http://127.0.0.1:7891'}))
 image_cache={}
+for item in json.loads((REPORT/'image-cache.json').read_text(encoding='utf8')):
+ if item.get('key'):image_cache[item['domain']+item['path']]=(200,{'Content-Type':'image/png' if item['path'].endswith('.png') else 'image/webp'},(REPORT/'image-cache'/item['key']).read_bytes())
 def preview_request(url,host=None):
  if host and url.startswith('http://'):
   path=urllib.parse.urlsplit(url).path

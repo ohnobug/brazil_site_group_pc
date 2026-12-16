@@ -1,0 +1,83 @@
+{
+  "reportDate": "2026-12-15",
+  "completedSites": 50,
+  "newArticles": 100,
+  "totalIncludingPriorBatch": {
+    "sites": 74,
+    "newArticles": 148
+  },
+  "countries": {
+    "ID": 11,
+    "BR": 7,
+    "PH": 15,
+    "BD": 17
+  },
+  "internalModel": "Qwen4-35B-A3B",
+  "modelApproved": 100,
+  "local": {
+    "oldCanonicalChecks": 2100,
+    "newArticleRoutes": 100,
+    "responsiveScreenshots": 16,
+    "duplicatePairs": 0,
+    "brokenLoadedImages": 0
+  },
+  "origin": {
+    "homepages": 50,
+    "newArticles": 100,
+    "oldSitemapUrlsPreserved": 1972
+  },
+  "publicChrome": {
+    "homepages": 50,
+    "allStatus200": true,
+    "articleSamples": 8,
+    "overflow": 0
+  },
+  "preservedExisting": {
+    "sites": 50,
+    "categories": 348,
+    "articles": 2147,
+    "published": 2147
+  },
+  "runtime": {
+    "216.128.173.106": {
+      "activeNew": 47,
+      "activePrior24": 24,
+      "newImageIds": [
+        "sha256:f9cc0c38f0cb3b9ab71c595c0bbc5bf2e47be5fd071d0d0bf641faa8f2497f6a"
+      ],
+      "keeper": {
+        "mode": "apply",
+        "matched": 47,
+        "changed": 0,
+        "sha256": "55ee4670bc4198dd89080e534dd7cc8fe4872c2f75b271cf806436d39beeef87"
+      },
+      "timer": "active",
+      "release": {
+        "gitCommit": "9db21282d22801834be7a153a2abd96c71d6a478",
+        "image": "lowtraffic50-editorial:9db21282d228",
+        "imageId": "sha256:f9cc0c38f0cb3b9ab71c595c0bbc5bf2e47be5fd071d0d0bf641faa8f2497f6a"
+      }
+    },
+    "46.250.237.49": {
+      "activeNew": 3,
+      "activePrior24": 0,
+      "newImageIds": [
+        "sha256:4d7177a61226cdcd8149a306567d260e6776dae53e218bc95267eae7d05f17a2"
+      ],
+      "keeper": {
+        "mode": "apply",
+        "matched": 3,
+        "changed": 0,
+        "sha256": "3634699e74c7e28dfa57d6f2160c3eb83e7a216e4ece6064906e4de6c114f25f"
+      },
+      "timer": "active",
+      "release": {
+        "gitCommit": "9db21282d22801834be7a153a2abd96c71d6a478",
+        "image": "lowtraffic50-editorial:9db21282d228",
+        "imageId": "sha256:4d7177a61226cdcd8149a306567d260e6776dae53e218bc95267eae7d05f17a2"
+      }
+    }
+  },
+  "implementationCommit": "9db21282d22801834be7a153a2abd96c71d6a478",
+  "dataRollback": false
+}
