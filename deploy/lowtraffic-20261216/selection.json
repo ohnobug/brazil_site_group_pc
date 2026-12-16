@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-15",
+  "criteria": "6 lowest measured PV per country; >=2 nonzero observation days; enabled native articles; exclude current 217 cohorts",
+  "scope": "Initial batch: 24 existing low-PV sites; 6 per country. Append 2 articles each. Independent frontend overhaul; preserve URLs, source articles, media and promotion integration.",
+  "sites": [
+    {
+      "id": "indo_kasinosenja",
+      "domain": "kasinosenja.id",
+      "host": "216.128.173.106",
+      "country": "ID",
+      "language": "id",
+      "pv": 41,
+      "ip": 34
+    },
+    {
+      "id": "indo_putaremas",
+      "domain": "putaremas.id",
+      "host": "216.128.173.106",
+      "country": "ID",
+      "language": "id",
+      "pv": 41,
+      "ip": 33
+    },
+    {
+      "id": "indo_reelceria",
+      "domain": "reelceria.id",
+      "host": "216.128.173.106",
+      "country": "ID",
+      "language": "id",
+      "pv": 41,
+      "ip": 34
+    },
+    {
+      "id": "indo_slotlentera",
+      "domain": "slotlentera.id",
+      "host": "216.128.173.106",
+      "country": "ID",
+      "language": "id",
+      "pv": 42,
+      "ip": 32
+    },
+    {
+      "id": "indo_slotmentari",
+      "domain": "slotmentari.id",
+      "host": "216.128.173.106",
+      "country": "ID",
+      "language": "id",
+      "pv": 42,
+      "ip": 32
+    },
+    {
+      "id": "indo_putarhoki",
+      "domain": "putarhoki.id",
+      "host": "216.128.173.106",
+      "country": "ID",
+      "language": "id",
+      "pv": 44,
+      "ip": 32
+    },
+    {
+      "id": "region_perlasslots",
+      "domain": "perlasslots.com",
+      "host": "216.128.173.106",
+      "country": "PH",
+      "language": "en-PH",
+      "pv": 70,
+      "ip": 51
+    },
+    {
+      "id": "region_alonslots",
+      "domain": "alonslots.com",
+      "host": "216.128.173.106",
+      "country": "PH",
+      "language": "en-PH",
+      "pv": 74,
+      "ip": 54
+    },
+    {
+      "id": "region_mutyaslots",
+      "domain": "mutyaslots.com",
+      "host": "216.128.173.106",
+      "country": "PH",
+      "language": "en-PH",
+      "pv": 75,
+      "ip": 57
+    },
+    {
+      "id": "region_harayabet",
+      "domain": "harayabet.com",
+      "host": "216.128.173.106",
+      "country": "PH",
+      "language": "en-PH",
+      "pv": 76,
+      "ip": 52
+    },
+    {
+      "id": "region_luzonslots",
+      "domain": "luzonslots.com",
+      "host": "216.128.173.106",
+      "country": "PH",
+      "language": "en-PH",
+      "pv": 76,
+      "ip": 49
+    },
+    {
+      "id": "region_davaoslots",
+      "domain": "davaoslots.com",
+      "host": "216.128.173.106",
+      "country": "PH",
+      "language": "en-PH",
+      "pv": 77,
+      "ip": 52
+    },
+    {
+      "id": "region_khulnaslots",
+      "domain": "khulnaslots.com",
+      "host": "216.128.173.106",
+      "country": "BD",
+      "language": "bn-BD",
+      "pv": 71,
+      "ip": 50
+    },
+    {
+      "id": "region_akashslots",
+      "domain": "akashslots.com",
+      "host": "216.128.173.106",
+      "country": "BD",
+      "language": "bn-BD",
+      "pv": 75,
+      "ip": 57
+    },
+    {
+      "id": "region_shiulibet",
+      "domain": "shiulibet.com",
+      "host": "216.128.173.106",
+      "country": "BD",
+      "language": "bn-BD",
+      "pv": 76,
+      "ip": 55
+    },
+    {
+      "id": "region_polashbet",
+      "domain": "polashbet.com",
+      "host": "216.128.173.106",
+      "country": "BD",
+      "language": "bn-BD",
+      "pv": 78,
+      "ip": 58
+    },
+    {
+      "id": "region_bokulbet",
+      "domain": "bokulbet.com",
+      "host": "216.128.173.106",
+      "country": "BD",
+      "language": "bn-BD",
+      "pv": 79,
+      "ip": 53
+    },
+    {
+      "id": "region_fagunslots",
+      "domain": "fagunslots.com",
+      "host": "216.128.173.106",
+      "country": "BD",
+      "language": "bn-BD",
+      "pv": 79,
+      "ip": 60
+    },
+    {
+      "id": "bench_b1_nexo",
+      "domain": "nexopg.com.br",
+      "host": "216.128.173.106",
+      "country": "BR",
+      "language": "pt-BR",
+      "pv": 38,
+      "ip": 16
+    },
+    {
+      "id": "bench_b2_trevo",
+      "domain": "trevopg777.com.br",
+      "host": "216.128.173.106",
+      "country": "BR",
+      "language": "pt-BR",
+      "pv": 41,
+      "ip": 34
+    },
+    {
+      "id": "bench_b1_arco",
+      "domain": "arcopg.com.br",
+      "host": "216.128.173.106",
+      "country": "BR",
+      "language": "pt-BR",
+      "pv": 42,
+      "ip": 17
+    },
+    {
+      "id": "bench_b1_brisa",
+      "domain": "brisa777.com.br",
+      "host": "216.128.173.106",
+      "country": "BR",
+      "language": "pt-BR",
+      "pv": 45,
+      "ip": 36
+    },
+    {
+      "id": "bench_b2_viva",
+      "domain": "vivapg777.com.br",
+      "host": "216.128.173.106",
+      "country": "BR",
+      "language": "pt-BR",
+      "pv": 51,
+      "ip": 41
+    },
+    {
+      "id": "bench_b1_vela",
+      "domain": "velapg.com.br",
+      "host": "216.128.173.106",
+      "country": "BR",
+      "language": "pt-BR",
+      "pv": 53,
+      "ip": 42
+    }
+  ]
+}
