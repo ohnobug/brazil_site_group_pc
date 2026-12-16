@@ -10,3 +10,17 @@
 @media(min-width:1640px){.cp-float{display:block!important}}
 @media(max-width:600px){.cp-entry{max-width:160px!important;padding:4px!important}.cp-entry-link{font-size:11px!important;padding:7px!important}.cp-banner{margin:12px auto!important;border-radius:6px!important}}
 .cp-entry-link:focus-visible,.cp-float-link:focus-visible,.cp-close:focus-visible,.cp-banner a:focus-visible{outline:3px solid #f6cb54!important;outline-offset:3px!important}
+.cp-wide-hidden{display:none!important}
+.cp-dual{top:28vh!important;width:148px!important;padding:30px 9px 12px!important;overflow:hidden!important}
+.cp-dual.cp-left{left:10px!important;right:auto!important}.cp-dual.cp-right{right:10px!important;left:auto!important}
+.cp-side-art{height:130px!important;margin:8px -9px 10px!important;background-size:auto 100%!important;background-position:right center!important;background-repeat:no-repeat!important}
+.cp-dual strong{display:block!important;font:600 15px/1.45 system-ui,sans-serif!important;margin:8px 0!important;color:#fff!important}
+.cp-dual .cp-float-link{background:#f9dc91!important;color:#142335!important;border-radius:6px!important;padding:9px 4px!important;font-size:12px!important;text-decoration:none!important}
+.cp-shine{position:relative!important;box-shadow:0 0 0 2px #e5ba5b,0 4px 24px #ad822644!important;animation:cp-glow 3.8s ease-in-out infinite!important}
+.cp-shine:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 35%,#ffffff2e 49%,transparent 63%);transform:translateX(-120%);animation:cp-sweep 5.5s ease-in-out infinite}
+.cp-shine:hover,.cp-shine:hover:after{animation-play-state:paused!important}
+.cp-in-article{margin-block:26px!important;max-width:860px!important}
+@keyframes cp-glow{0%,100%{box-shadow:0 0 0 2px #e5ba5b,0 4px 20px #ad822622}50%{box-shadow:0 0 0 2px #fff0b0,0 4px 30px #dba73d66}}
+@keyframes cp-sweep{0%,35%{transform:translateX(-120%)}70%,100%{transform:translateX(120%)}}
+@media(min-width:1640px){body.cp-sides-mode{padding-inline:170px!important}}
+@media(prefers-reduced-motion:reduce){.cp-shine,.cp-shine:after{animation:none!important}}
