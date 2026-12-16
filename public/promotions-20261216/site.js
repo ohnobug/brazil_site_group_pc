@@ -9,7 +9,8 @@ const variant=hash%20===0?'sides':hash%20===1?'shine':'article';
 document.documentElement.dataset.promotionVariant=variant;
 root.classList.add('cp-banner','cp-'+variant);
 function link(className,text){const a=campaign.cloneNode(false);a.className=className;a.textContent=text;return a}
-const main=document.querySelector('main,[role="main"],.main-content,.page-content')||document.body;
+function visible(node){if(!node||node.closest('details:not([open]),[hidden],[inert]'))return false;for(let p=node;p;p=p.parentElement){const s=getComputedStyle(p);if(s.display==='none'||s.visibility==='hidden')return false}return !!node.getClientRects().length}
+const main=[...document.querySelectorAll('main,[role="main"],.main-content,.page-content')].find(visible)||document.body;
 const creative='brand-20261216-v1';
 const brands={ID:'K234.TOP',PH:'A45.APP',BD:'600VIP.COM',BR:'H456.COM'};
 const brand=brands[root.dataset.countryPromotion];
@@ -17,7 +18,7 @@ root.dataset.creative=creative;
 document.documentElement.dataset.promotionCountry=root.dataset.countryPromotion;
 const pending=[];
 function flush(){if(window.umami&&typeof window.umami.track==='function'){while(pending.length){const [name,data]=pending.shift();try{window.umami.track(name,data)}catch{}}return true}return false}
-function track(name,placement){if(pending.length<100)pending.push([name,{country:root.dataset.countryPromotion,brand,creative,variant,placement}]);flush()}
+function track(name,placement){if(pending.length<100)pending.push([name,{country:root.dataset.countryPromotion,brand,creative,layout:'visible-intro-v2',variant,placement}]);flush()}
 let flushAttempts=0;const flushTimer=setInterval(()=>{if(flush()||++flushAttempts>=60)clearInterval(flushTimer)},500);
 document.addEventListener('click',e=>{const a=e.target instanceof Element?e.target.closest('a'):null;if(a&&a.href===campaign.href&&a.rel.includes('sponsored'))track('promotion_click',a.closest('.cp-entry')?'header':a.closest('.cp-float')?'side':root.dataset.promotionPlacement||'content')},{passive:true,capture:true});
 const viewIO='IntersectionObserver' in window?new IntersectionObserver(entries=>{for(const e of entries){if(e.isIntersecting){track('promotion_view',e.target.dataset.promotionPlacement);viewIO.unobserve(e.target)}}},{threshold:.5}):null;
@@ -29,9 +30,9 @@ function entry(){
  const label=document.createElement('small');label.textContent=copy.ad+' · '+copy.notice;box.append(label);nav.append(box);observe(box,'header');
 }
 function inlineArticle(){
- const article=document.querySelector('main .prose,.article-body,.article-content,.content-body,.post-content,[itemprop="articleBody"]')||[...main.querySelectorAll('article')].find(a=>a.querySelectorAll('p').length>=3&&a.textContent.trim().length>1200);
+ const article=[...main.querySelectorAll('.prose,.article-body,.article-content,.content-body,.post-content,[itemprop="articleBody"]')].find(visible)||[...main.querySelectorAll('article')].find(a=>visible(a)&&a.querySelectorAll('p').length>=3&&a.textContent.trim().length>1200);
  const paragraphs=article?[...article.querySelectorAll('p')].filter(p=>p.textContent.trim().length>50):[];
- const heading=article?main.querySelector('.article-heading,.article-head,.entry-header'):null;
+ const heading=article?[...main.querySelectorAll('.article-heading,.article-head,.entry-header')].find(visible):null;
  if(heading){heading.after(root);root.classList.add('cp-in-article');observe(root,'article_intro')}
  else if(paragraphs.length){paragraphs[0].after(root);root.classList.add('cp-in-article');observe(root,'article_intro')}
  else if(article&&article.textContent.trim().length>1200){article.append(root);observe(root,'article_end')}

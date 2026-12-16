@@ -20,7 +20,8 @@ with sync_playwright() as p:
     width=1800 if v=='sides' else 390
     paragraph='A useful explanation with enough context for a reader to understand the subject before following a reference. '
     content='<header class="article-heading"><h1>Article title</h1></header><div class="reading-layout"><article class="prose">'+''.join('<p>'+paragraph*2+'</p>' for _ in range(5))+'</article></div>' if kind=='article' else '<section class="hero"><h1>Homepage</h1><p>'+paragraph+'</p></section><section class="cards">'+''.join('<article class="story"><p>'+paragraph+'</p></article>' for _ in range(3))+'</section>'
-    fixture='<html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{margin:0;padding:16px}main{max-width:900px;margin:auto}header nav{display:flex;flex-wrap:wrap}p{line-height:1.6}</style></head><body><header><nav><a href="/">Home</a></nav></header><main>'+content+'</main>'+fragment+'</body></html>'
+    folded='<details class="cms"><summary>Archived text</summary><div class="prose">'+''.join('<p>'+paragraph*3+'</p>' for _ in range(5))+'</div></details>' if kind=='home' else ''
+    fixture='<html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{margin:0;padding:16px}main{max-width:900px;margin:auto}header nav{display:flex;flex-wrap:wrap}p{line-height:1.6}</style></head><body><header><nav><a href="/">Home</a></nav></header><main>'+content+folded+'</main>'+fragment+'</body></html>'
     page=b.new_page(viewport={'width':width,'height':1000})
     def route(r):
      if 'site.js' in r.request.url:r.fulfill(content_type='application/javascript',body=script)
@@ -32,7 +33,7 @@ with sync_playwright() as p:
     page.goto('http://'+host+'/',wait_until='networkidle')
     page.evaluate("document.querySelector('header nav').addEventListener('click',e=>e.stopPropagation());window.umami={track:(name,data)=>window.records.push({name,data})}")
     page.wait_for_timeout(650)
-    if kind=='home':assert page.evaluate("document.querySelector('#country-promotion').closest('article')===null")
+    if kind=='home':assert page.evaluate("document.querySelector('#country-promotion').closest('article,details:not([open])')===null")
     else:assert page.evaluate("document.querySelector('#country-promotion').previousElementSibling.classList.contains('article-heading')")
     page.locator('.cp-entry a').click()
     if v!='sides':page.locator('#country-promotion a').click()
