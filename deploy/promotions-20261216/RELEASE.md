@@ -16,6 +16,6 @@
 
 隔离分支 codex/country-promotions-20261216。初始基线 fa0bf2e，标签 checkpoint/country-promotions-20261216 已推送。巴西最新配置基线 f92052c，标签 checkpoint/country-promotions-brazil-20261216 已推送。第三台主机配置基线 f417b7b，标签 checkpoint/country-promotions-217-20261216 已推送。baseline 保存三台主机的镜像和容器 ID，以及改动前的网关配置。两台旧网关为 nginx:1.28-alpine，新网关为 nginx:alpine，部署沿用原容器和镜像。
 
-实现提交范围在 fa0bf2e 之后到 3178f929。代码撤销命令为 `git revert --no-edit fa0bf2e..3178f929`，只在确认该范围仍全部属于本任务后执行。恢复线上广告需先停止并禁用 country-promotions.path 和 country-promotions.timer，避免维护任务重新写入。对当前网关仅移除本次添加的 promotions-20261216 include 行及 /_country-promotion/ location，不整文件覆盖，以保留其他任务后续发布。通过 nginx -t 后热重载，保留所有文章、图片、报表、数据库和采集记录。公开素材可以保留，以免旧缓存页面出现断图。
+实现提交范围在 fa0bf2e 之后到 1cabadba。代码撤销命令为 `git revert --no-edit fa0bf2e..1cabadba`，只在确认该范围仍全部属于本任务后执行。恢复线上广告需先停止并禁用 country-promotions.path 和 country-promotions.timer，避免维护任务重新写入。对当前网关仅移除本次添加的 promotions-20261216 include 行及 /_country-promotion/ location，不整文件覆盖，以保留其他任务后续发布。通过 nginx -t 后热重载，保留所有文章、图片、报表、数据库和采集记录。公开素材可以保留，以免旧缓存页面出现断图。
 
 源站备份在 /opt/brazil-site-group/backups/promotions-20261216，新服务器在 /opt/br-id100/backups/promotions-20261216。它们保存原配置、应用记录及全量核验记录。用户提供的连接凭据未写入项目或发布文件。
