@@ -9,7 +9,8 @@ const main=document.querySelector('main, [role="main"], .main-content, .page-con
 if(main)main.prepend(root);
 root.classList.add('cp-banner');
 function link(className,text){const a=campaign.cloneNode(false);a.className=className;a.textContent=text;return a}
-const nav=document.querySelector('header nav, header .actions, header, .site-header, nav');
+let nav=document.querySelector('header nav, header .actions, header, .site-header, nav');
+if(!nav){nav=document.createElement('nav');nav.style.cssText='display:flex;justify-content:flex-end;max-width:1080px;margin:8px auto';root.before(nav)}
 if(nav){const box=document.createElement('div');box.className='cp-entry';box.append(link('cp-entry-link',copy.entry));const label=document.createElement('small');label.textContent=copy.ad+' · '+copy.notice;box.append(label);nav.append(box)}
 const bottom=root.cloneNode(true);bottom.removeAttribute('data-country-promotion');bottom.removeAttribute('id');bottom.classList.add('cp-bottom');
 if(main&&main.querySelector('article'))main.append(bottom);

@@ -32,6 +32,8 @@ with (ROOT/'promotions-20261216/keeper.lock').open('a') as lk:
    mapped={codes[regions[n.removeprefix('www.')]] for n in names if n.removeprefix('www.') in regions and regions[n.removeprefix('www.')] in codes}
    if len(mapped)!=1 or 'proxy_pass ' not in block:continue
    code=next(iter(mapped));modified=block
+   if '# country-promotion-server' not in modified:
+    modified=re.sub(r'(server_name\s+[^;]+;)', r'\1\n    include /etc/nginx/conf.d/promotions-20261216/'+code+'.inc; # country-promotion-server',modified,count=1)
    if '/promotions-20261216/'+code+'.inc;' not in modified:
     modified=re.sub(r'(location\s+/\s*\{)',r'\1\n        include /etc/nginx/conf.d/promotions-20261216/'+code+'.inc;',modified,count=1)
    if 'location ^~ /_country-promotion/' not in modified:
