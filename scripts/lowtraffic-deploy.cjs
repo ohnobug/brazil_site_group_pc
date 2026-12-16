@@ -4,12 +4,14 @@ const root=path.resolve(__dirname,'..'),host='216.128.173.106';
 const action=process.argv[2];const release=execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim();
 function run(code,timeout=600000){try{let out=ssh(host,code,timeout);fs.writeFileSync(folder+'/remote-'+action+'-'+Date.now()+'.log',out);console.log(out.slice(-5000))}catch(e){console.error(String(e.message).slice(-1800));process.exitCode=1}}
 if(action==='upload'){
- const files={};for(const name of ['server.py','site.css','profiles.json','Dockerfile'])files['frontend/'+name]=fs.readFileSync(root+'/lowtraffic/frontend/'+name).toString('base64');
- for(const [src,dest] of [['deploy/lowtraffic-20261216/selection.json','selection.json'],['deploy/lowtraffic-20261216/routes.py','routes.py'],['scripts/lowtraffic-native.py','native.py']])files[dest]=fs.readFileSync(root+'/'+src).toString('base64');
+ const files={};for(const name of ['server.py','site.css','profiles.json','legacy.json','Dockerfile'])files['frontend/'+name]=fs.readFileSync(root+'/lowtraffic/frontend/'+name).toString('base64');
+ for(const [src,dest] of [['deploy/lowtraffic-20261216/selection.json','selection.json'],['deploy/lowtraffic-20261216/routes.py','routes-candidate.py'],['scripts/lowtraffic-native.py','native.py']])files[dest]=fs.readFileSync(root+'/'+src).toString('base64');
  files['publication-packet.json']=fs.readFileSync(folder+'/publication-packet.json').toString('base64');
  const encoded=zlib.gzipSync(Buffer.from(JSON.stringify(files))).toString('base64');
  run(`import base64,gzip,json,pathlib,subprocess,urllib.request,concurrent.futures
 root=pathlib.Path('/opt/brazil-site-group/lowtraffic-20261216');root.mkdir(exist_ok=True)
+if (root/'release.json').exists():
+ old=json.loads((root/'release.json').read_text());history=root/'release-history';history.mkdir(exist_ok=True);(history/(old['gitCommit']+'.json')).write_text(json.dumps(old,indent=2))
 packet=json.loads(gzip.decompress(base64.b64decode('${encoded}')))
 for name,data in packet.items():
  p=root/name;p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(base64.b64decode(data));p.chmod(0o600 if name=='publication-packet.json' else 0o644)
@@ -35,17 +37,17 @@ r=subprocess.run(['docker','build','-t',image,str(root/'frontend')],capture_outp
 if r.returncode:raise RuntimeError((r.stdout+r.stderr)[-1700:])
 sites=json.loads((root/'selection.json').read_text())['sites'];services={}
 for s in sites:
- name='lt16-'+s['domain'].split('.')[0]
+ name='lt16-'+s['domain'].split('.')[0]+'-r2'
  services[name]={'image':image,'container_name':name,'restart':'unless-stopped','init':True,'read_only':True,'mem_limit':'96m','cpus':0.4,'pids_limit':64,'cap_drop':['ALL'],'security_opt':['no-new-privileges:true'],'tmpfs':['/tmp:rw,nosuid,noexec,size=16m'],'environment':{'SITE_DOMAIN':s['domain'],'API_BASE':'http://api:8000','LEGACY_BASE':'http://pc:3000'},'networks':['platform'],'logging':{'driver':'json-file','options':{'max-size':'5m','max-file':'2'}},'healthcheck':{'test':['CMD','python','-c',"import urllib.request;assert urllib.request.urlopen('http://127.0.0.1:8080/healthz',timeout=4).status==200"],'interval':'30s','timeout':'5s','retries':3,'start_period':'10s'}}
 (root/'compose.json').write_text(json.dumps({'services':services,'networks':{'platform':{'external':True,'name':'brazil-production'}}},indent=2))
 (root/'release.json').write_text(json.dumps({'gitCommit':'${release}','image':image,'imageId':subprocess.check_output(['docker','image','inspect','--format','{{.Id}}',image],text=True).strip()}))
-r=subprocess.run(['docker','compose','-p','lowtraffic-20261216','-f',str(root/'compose.json'),'up','-d'],capture_output=True,text=True)
+r=subprocess.run(['docker','compose','-p','lowtraffic-20261216-r2','-f',str(root/'compose.json'),'up','-d'],capture_output=True,text=True)
 if r.returncode:raise RuntimeError((r.stdout+r.stderr)[-1600:])
 print((root/'release.json').read_text());print('Started',len(services),'isolated frontends')`);
 }else if(action==='stage'){
  run(`import json,subprocess,concurrent.futures,pathlib,urllib.request
 root=pathlib.Path('/opt/brazil-site-group/lowtraffic-20261216');sites=json.loads((root/'selection.json').read_text())['sites']
-names=['lt16-'+s['domain'].split('.')[0] for s in sites];cs=json.loads(subprocess.check_output(['docker','inspect',*names]));opener=urllib.request.build_opener(urllib.request.ProxyHandler({}))
+names=['lt16-'+s['domain'].split('.')[0]+'-r2' for s in sites];cs=json.loads(subprocess.check_output(['docker','inspect',*names]));opener=urllib.request.build_opener(urllib.request.ProxyHandler({}))
 def check(c):
  assert c['State']['Running'];domain=next(e.split('=',1)[1] for e in c['Config']['Env'] if e.startswith('SITE_DOMAIN='));ip=next(iter(c['NetworkSettings']['Networks'].values()))['IPAddress']
  request=urllib.request.Request('http://'+ip+':8080/',headers={'Host':domain})
@@ -62,8 +64,9 @@ r=subprocess.run(['docker','exec','-i','brazil-site-group-production-api-1','/ap
 if r.returncode:raise RuntimeError((r.stdout+r.stderr)[-1900:])
 print(r.stdout[-4500:])`);
 }else if(action==='activate'){
- run(`import pathlib,subprocess,json
+ run(`import pathlib,subprocess,json,os
 root=pathlib.Path('/opt/brazil-site-group/lowtraffic-20261216')
+os.replace(root/'routes-candidate.py',root/'routes.py')
 r=subprocess.run(['python3',str(root/'routes.py'),'apply'],capture_output=True,text=True)
 if r.returncode:raise RuntimeError(r.stdout+r.stderr)
 print(r.stdout)
@@ -101,7 +104,7 @@ def verify(s):
  for a in own:
   path='/articles/'+a['slug'];text=get(domain,path);assert html.escape(a['title'],quote=True) in text and 'data-editorial-release="20261216"' in text and 'https://'+domain+path in text
   assert 'https://'+domain+path in new and path in home
- legacy=[u for u in sorted(old) if '/articles/' in u][:2]
+ legacy=[u for u in sorted(old) if u.split(domain,1)[1] not in ['/','/about','/privacy','/safer-play','/sobre','/privacidade','/tentang','/privasi-situs']][:2]
  for url in legacy:
   text=get(domain,url.split(domain,1)[1]);assert 'data-editorial-release="20261216"' in text
  get(domain,'/_editorial20261216/site.css')

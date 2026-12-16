@@ -3,7 +3,7 @@ import fcntl,hashlib,json,os,re,subprocess,sys
 from pathlib import Path
 ROOT=Path('/opt/brazil-site-group');FOLDER=ROOT/'lowtraffic-20261216'
 selection=json.loads((FOLDER/'selection.json').read_text())
-domains={s['domain']:'lt16-'+s['domain'].split('.')[0] for s in selection['sites']}
+domains={s['domain']:'lt16-'+s['domain'].split('.')[0]+'-r2' for s in selection['sites']}
 path=ROOT/'nginx/managed.conf';edge='brazil-site-group-production-nginx-1'
 mode=sys.argv[1] if len(sys.argv)>1 else 'apply'
 def sections(text):
@@ -21,7 +21,7 @@ with (ROOT/'nginx/promotions-20261216/keeper.lock').open('a') as lock:
   match=re.search(r'\bserver_name\s+([^;]+);',block)
   if not match or match[1].strip() not in domains or not re.search(r'\blisten\s+443\s+ssl\b',block):continue
   domain=match[1].strip();seen.add(domain);current=re.search(r'set\s+\$upstream\s+([^;]+);',block)
-  assert current and current[1] in ['pc:3000',domains[domain]+':8080'],'Unexpected upstream: '+domain
+  assert current and current[1] in ['pc:3000',domains[domain]+':8080',domains[domain].removesuffix('-r2')+':8080'],'Unexpected upstream: '+domain
   target='pc:3000' if mode=='rollback' else domains[domain]+':8080'
   updated=block[:current.start(1)]+target+block[current.end(1):]
   if updated!=block:edits.append((start,end,updated))

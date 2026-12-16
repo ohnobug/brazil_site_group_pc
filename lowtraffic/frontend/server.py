@@ -4,6 +4,7 @@ from pathlib import Path
 from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
 ROOT=Path(__file__).parent
 PROFILES=json.loads((ROOT/'profiles.json').read_text(encoding='utf8'))
+LEGACY=json.loads((ROOT/'legacy.json').read_text(encoding='utf8'))
 esc=lambda x:html.escape(str(x),quote=True)
 plain=lambda x:html.unescape(re.sub('<[^>]+>',' ',x))
 class NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -27,10 +28,15 @@ def content(p):
             if status!=200:raise RuntimeError('Public API unavailable')
             data=json.loads(raw)
         assert data['site']['id']==p['id'] and data['site']['domain']==p['domain']
+        original=LEGACY[p['id']];known={e['id']:e for e in original['entries']}
+        data['articles']=[a for a in data['articles'] if a['id']!=original['marker'] and known.get(a['id'],{}).get('kind')!='home']
+        for a in data['articles']:
+            entry=known.get(a['id']);a['_path']=entry['path'] if entry else '/articles/'+urllib.parse.quote(a['slug'],safe='')
+            a['_noindex']=not entry['indexable'] if entry else False
         data['articles'].sort(key=lambda a:(a.get('publishedAt') or a.get('updatedAt') or ''),reverse=True)
         cache[p['domain']]=(time.monotonic()+45,data)
         return data
-def href(a):return '/articles/'+urllib.parse.quote(a['slug'],safe='')
+def href(a):return a.get('_path','/articles/'+urllib.parse.quote(a['slug'],safe=''))
 def category(a,d):return next((c['name'] for c in d['categories'] if c['id']==a.get('categoryId')),'')
 def image(a):
     m=re.search(r'<img\b[^>]*\bsrc=["\']([^"\']+)',a['body'],re.I)
@@ -60,7 +66,7 @@ def render(p,path):
     d=content(p);d['_ui']=p['ui'];ui=p['ui'];parsed=urllib.parse.urlsplit(path);route=urllib.parse.unquote(parsed.path).rstrip('/') or '/';args=urllib.parse.parse_qs(parsed.query)
     if route=='/robots.txt':return 200,'text/plain; charset=utf-8',('User-agent: *\nAllow: /\nSitemap: https://'+p['domain']+'/sitemap.xml\n').encode()
     if route=='/sitemap.xml':
-        paths=['/','/library']+['/category/'+c['slug'] for c in d['categories']]+[href(a) for a in d['articles']]
+        paths=['/','/library']+['/category/'+c['slug'] for c in d['categories']]+[href(a) for a in d['articles'] if not a.get('_noindex')]
         try:
             status,_,raw=request(os.environ.get('LEGACY_BASE','http://pc:3000')+'/sitemap.xml',p['domain'])
             if status==200:paths += [urllib.parse.urlsplit(html.unescape(u)).path for u in re.findall(r'<loc>(.*?)</loc>',raw.decode()) if urllib.parse.urlsplit(html.unescape(u)).hostname==p['domain']]
@@ -68,15 +74,19 @@ def render(p,path):
         xml='<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+esc('https://'+p['domain']+v)+'</loc></url>' for v in dict.fromkeys(paths))+'</urlset>'
         return 200,'application/xml; charset=utf-8',xml.encode()
     if route=='/':return 200,'text/html; charset=utf-8',layout(p,d,d['site']['name']+' · '+ui['headline'],ui['intro'],home(p,d))
-    a=next((a for a in d['articles'] if route=='/articles/'+a['slug']),None)
+    a=next((a for a in d['articles'] if route==urllib.parse.unquote(href(a)).rstrip('/') or route=='/articles/'+a['slug']),None)
     if a:
+        canonical_path=href(a)
+        if route!=urllib.parse.unquote(canonical_path).rstrip('/'):
+            return 301,'text/plain; charset=utf-8',b'Moved to the original article address',{'Location':canonical_path}
         toc=[]
         def heading(m):
             ident='section-'+str(len(toc)+1);toc.append('<a href="#'+ident+'">'+plain(m[1])+'</a>');return '<h2 id="'+ident+'">'+m[1]+'</h2>'
-        prose=re.sub(r'<h2\b[^>]*>(.*?)</h2>',heading,a['body'],flags=re.S|re.I)
+        article_body=re.sub(r'<(/?)h1\b',r'<\1h2',a['body'],flags=re.I)
+        prose=re.sub(r'<h2\b[^>]*>(.*?)</h2>',heading,article_body,flags=re.S|re.I)
         related=[v for v in d['articles'] if v['id']!=a['id'] and v.get('categoryId')==a.get('categoryId')][:3]
         body='<nav class="breadcrumb"><a href="/">'+esc(d['site']['name'])+'</a><span>/</span><a href="/category/'+esc(next((c['slug'] for c in d['categories'] if c['id']==a.get('categoryId')),''))+'">'+esc(category(a,d))+'</a></nav><header class="article-heading"><span class="eyebrow">'+esc(category(a,d))+'</span><h1>'+esc(a['title'])+'</h1><p>'+esc(a.get('summary',''))+'</p><time datetime="'+esc(a['updatedAt'])+'">'+esc(a['updatedAt'][:10])+'</time></header><div class="reading-layout"><article class="prose">'+prose+'</article><aside class="toc"><h2>'+esc(ui['onPage'])+'</h2>'+''.join(toc)+'</aside></div><section class="latest related"><div class="section-heading"><h2>'+esc(ui['more'])+'</h2></div><div class="story-grid">'+''.join(card(v,d) for v in related)+'</div></section>'
-        return 200,'text/html; charset=utf-8',layout(p,d,a['title']+' · '+d['site']['name'],a.get('summary',''),body,route,article=a)
+        return 200,'text/html; charset=utf-8',layout(p,d,a['title']+' · '+d['site']['name'],a.get('summary',''),body,canonical_path,noindex=a.get('_noindex',False),article=a)
     if route in ['/library','/search','/guides','/games'] or route.startswith(('/category/','/topics/')):
         items=d['articles'];title=ui['all'];noindex=False
         if route.startswith(('/category/','/topics/')):

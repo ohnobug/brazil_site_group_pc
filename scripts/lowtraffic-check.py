@@ -1,5 +1,5 @@
 """Meaningful pre-release content, responsive and routing checks with real articles."""
-import importlib.util,json,os,re,threading,hashlib
+import importlib.util,json,os,re,threading,hashlib,html
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 ROOT=Path(__file__).resolve().parents[1];REPORT=Path('E:/brazil_site_group/reports/lowtraffic-editorial-20261216')
@@ -32,12 +32,21 @@ def preview_request(url,host=None):
  return original_request(url,host)
 m.request=preview_request
 checks=[]
+canonical_checks=0
 for p in m.PROFILES.values():
  status,mime,body=m.render(p,'/');text=body.decode();assert status==200 and len(re.findall(r'<h1\b',text))==1 and '<html lang="'+p['language']+'"' in text
  for d in drafts:
   if d['article']['siteId']==p['id']:
    a=d['article'];assert '/articles/'+a['slug'] in text
    status,_,body=m.render(p,'/articles/'+a['slug']);assert status==200 and a['title'] in body.decode() and 'rel="canonical"' in body.decode()
+ for a in m.content(p)['articles']:
+  if a['id'].startswith('lt16_'):continue
+  status,_,body=m.render(p,m.href(a))[:3];assert status==200
+  text=body.decode();assert 'href="https://'+p['domain']+html.escape(m.href(a),quote=True)+'"' in text
+  assert ('content="noindex, follow"' in text)==a['_noindex']
+  if m.href(a)!='/articles/'+a['slug']:
+   result=m.render(p,'/articles/'+a['slug']);assert result[0]==301 and result[3]['Location']==m.href(a)
+  canonical_checks+=1
  checks.append({'domain':p['domain'],'home':200,'newArticles':2,'language':p['language'],'layout':p['layout']})
 server=m.Server(('127.0.0.1',3390),m.Handler);threading.Thread(target=server.serve_forever,daemon=True).start()
 screens=REPORT/'screenshots';screens.mkdir(exist_ok=True)
@@ -63,4 +72,4 @@ with sync_playwright() as p:
  browser.close()
 server.shutdown()
 (REPORT/'preflight.json').write_text(json.dumps({'structural':checks,'duplicatePairs':dupes,'visual':visual},ensure_ascii=False,indent=2),encoding='utf8')
-print(json.dumps({'sites':len(checks),'approvedArticles':len(drafts),'duplicatePairs':len(dupes),'responsiveScreenshots':len(visual),'brokenImages':sum(len(v['images']) for v in visual)}))
+print(json.dumps({'sites':len(checks),'approvedArticles':len(drafts),'duplicatePairs':len(dupes),'oldCanonicalChecks':canonical_checks,'responsiveScreenshots':len(visual),'brokenImages':sum(len(v['images']) for v in visual)}))
