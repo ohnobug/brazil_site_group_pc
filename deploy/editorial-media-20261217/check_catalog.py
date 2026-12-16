@@ -19,8 +19,11 @@ for entry in json.load(sys.stdin):
     stats['lead'] = 1
     assets = set()
     for r in data['articles']:
+        if r.get('_cover'):
+            assert r['_cover'] in server.card(r,data)
+            assets.add(r['_cover'])
         if server.image(r):
-            assert '_cover' not in r
+            assert r.get('_cover') or server.image(r).startswith('https://imagens.ebc.com.br/')
             stats['kept'] += 1
             continue
         assert r['_cover'] in server.card(r,data)

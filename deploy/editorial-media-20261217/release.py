@@ -4,7 +4,7 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 
 root = Path(__file__).resolve().parent
-old = {'lowtraffic':'lowtraffic-editorial:0cfa7a2fe626','lowtraffic50':'lowtraffic50-editorial:9db21282d228'}
+old = {'lowtraffic':'lowtraffic-editorial:media-20261217-v1','lowtraffic50':'lowtraffic50-editorial:media-20261217-v1'}
 previous_code = {'lowtraffic':'80c2b27186eb2dda5a1548ec977e310d28585fa5c6a4f7cfd54129d6b34be426',
                  'lowtraffic50':'632258e6eef0e1bb4ae7ee1544929e9f8a4b42404062f557a01d087ab3f66e7e'}
 
@@ -38,7 +38,10 @@ def verify(env):
                 return run('curl','-fsS','--resolve',h+':443:127.0.0.1','--max-time','16','-A','SiteOwner-LinkCheck/1.0','https://'+h+path)
             doc = get('/')
             assert 'editorial-image lead' in doc and 'class="type-art"' not in doc and 'country-promotion' in doc
-            assert 'editorial-image' in get('/_editorial20261216/site.css?v=20261217')
+            assert 'editorial-image' in get('/_editorial20261216/site.css?v=20261217b')
+            assert '/_reading-art/20261217b/' in doc
+            uri=doc.split('class="editorial-image lead"><img src="',1)[1].split('"',1)[0]
+            assert uri.startswith('/_reading-art/20261217b/') and get(uri).startswith('<svg')
             return h
         except Exception:
             if t==7:raise RuntimeError('Origin verification failed '+h)
@@ -55,7 +58,7 @@ def process(name, action):
     targets=[v['container_name'] for v in services.values()]
     envs=[v['environment'] for v in services.values()]
     tag=old[name]
-    candidate=name+'-editorial:media-20261217-v1'
+    candidate=name+'-editorial:media-20261217-v2'
     snapshot=root/(name+'-before.json')
     validated=root/(name+'-verified.json')
     if action=='stage':
@@ -69,11 +72,15 @@ def process(name, action):
         src=folder/'frontend'
         assert digest(src/'server.py')==previous_code[name]
         current=run('docker','exec',targets[0],'sha256sum','/app/server.py','/app/site.css').splitlines()
-        assert current[0].startswith(previous_code[name]) and current[1].startswith(digest(src/'site.css'))
+        last=root.parent/'editorial-images-20261217'
+        deployed=json.loads((last/'deployed.json').read_text())['releases'][name]
+        assert before==deployed['current']['image'] and set(deployed['sites'])=={e['SITE_DOMAIN'] for e in envs}
+        css=hashlib.sha256((src/'site.css').read_bytes()+bytes([10])+(last/'editorial_media.css').read_bytes()).hexdigest()
+        assert current[0].startswith(digest(last/(name+'.py'))) and current[1].startswith(css)
         for file,info in json.loads((root/'sources.json').read_text()).items():
             assert digest(root/'assets'/file)==info['sha256']
         (root/'site.css').write_bytes((src/'site.css').read_bytes()+b'\n'+(root/'editorial_media.css').read_bytes())
-        (root/'Dockerfile').write_text('FROM '+tag+'\nCOPY '+name+'.py /app/server.py\nCOPY site.css editorial_media.py check_catalog.py /app/\nCOPY assets/ /app/assets/\n')
+        (root/'Dockerfile').write_text('FROM '+tag+'\nCOPY '+name+'.py /app/server.py\nCOPY site.css editorial_media.py illustrations.py check_catalog.py /app/\nCOPY assets/ /app/assets/\n')
         run('docker','build','--pull=false','-t',candidate,str(root))
         network=c['networks']['platform']['name']
         result=json.loads(run('docker','run','--rm','--read-only','--network',network,'--cap-drop=ALL','--memory=300m','-i',candidate,

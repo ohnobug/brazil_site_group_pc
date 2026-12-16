@@ -37,7 +37,7 @@ def content(p):
             entry=known.get(a['id']);a['_path']=entry['path'] if entry else '/articles/'+urllib.parse.quote(a['slug'],safe='')
             a['_noindex']=not entry['indexable'] if entry else False
         data['articles'].sort(key=lambda a:(a.get('publishedAt') or a.get('updatedAt') or ''),reverse=True)
-        if media:media.assign(data['articles'],p['domain'],image)
+        if media:media.assign(data['articles'],p,data['categories'])
         cache[p['domain']]=(time.monotonic()+45,data)
         return data
 def href(a):return a.get('_path','/articles/'+urllib.parse.quote(a['slug'],safe=''))
@@ -60,7 +60,7 @@ def layout(p,d,title,description,body,path='/',noindex=False,article=None):
     if article:schema.update(headline=article['title'],dateModified=article['updatedAt'],datePublished=article.get('publishedAt',article['updatedAt']),mainEntityOfPage=canonical)
     out='<!doctype html><html lang="'+esc(p['language'])+'"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(title[:120])+'</title><meta name="description" content="'+esc(description[:155])+'"><meta name="robots" content="'+('noindex, follow' if noindex else 'index, follow')+'"><link rel="canonical" href="'+esc(canonical)+'"><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(description[:200])+'"><meta property="og:url" content="'+esc(canonical)+'"><meta name="theme-color" content="'+p['paper']+'"><link rel="stylesheet" href="/_editorial20261216/site.css?v=1"><script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False).replace('<','\\u003c')+'</script>'+tracker+'</head><body class="layout-'+str(p['layout'])+'" data-editorial-release="20261216" style="--accent:'+p['accent']+';--paper:'+p['paper']+';--ink:'+p['ink']+';--wash:'+p['wash']+'"><a class="skip" href="#main">'+esc(ui['skip'])+'</a><div class="country-strip"><span>'+esc(ui['country'])+'</span><span>'+esc(ui['edition'])+'</span></div><header class="masthead"><a class="brand" href="/"><span class="brand-symbol" aria-hidden="true">'+esc(site['name'][:1])+'</span><span>'+esc(site['name'])+'</span></a><nav aria-label="'+esc(ui['menu'])+'"><a href="/library">'+esc(ui['all'])+'</a>'+nav+'</nav><form action="/search" class="search"><input name="q" type="search" aria-label="'+esc(ui['search'])+'" placeholder="'+esc(ui['search'])+'" maxlength="100"><button aria-label="'+esc(ui['search'])+'">⌕</button></form></header><main id="main">'+body+'</main><aside class="editorial-note"><strong>'+esc(ui['noteTitle'])+'</strong><p>'+esc(ui['note'])+'</p></aside><footer><a class="footer-brand" href="/">'+esc(site['name'])+'</a><p>'+esc(ui['country'])+' · '+esc(ui['edition'])+'</p><nav><a href="/library">'+esc(ui['all'])+'</a><a href="/sitemap.xml">Sitemap</a></nav></footer>'+site.get('analyticsCode','')+'</body></html>'
     if media:
-        out=out.replace('site.css?v=1','site.css?v=20261217',1)
+        out=out.replace('site.css?v=1','site.css?v=20261217b',1)
         if article and article.get('_cover'):
             out=out.replace('</head>','<meta property="og:image" content="https://'+p['domain']+article['_cover']+'"></head>',1)
     return out.encode()
@@ -95,7 +95,7 @@ def render(p,path):
             ident='section-'+str(len(toc)+1);toc.append('<a href="#'+ident+'">'+plain(m[1])+'</a>');return '<h2 id="'+ident+'">'+m[1]+'</h2>'
         article_body=re.sub(r'<(/?)h1\b',r'<\1h2',a['body'],flags=re.I)
         prose=re.sub(r'<h2\b[^>]*>(.*?)</h2>',heading,article_body,flags=re.S|re.I)
-        if media and a.get('_cover'):
+        if media and a.get('_cover') and not image(a):
             prose=media.picture(a,image,'detail')+prose
         related=[v for v in d['articles'] if v['id']!=a['id'] and v.get('categoryId')==a.get('categoryId')][:3]
         body='<nav class="breadcrumb"><a href="/">'+esc(d['site']['name'])+'</a><span>/</span><a href="/category/'+esc(next((c['slug'] for c in d['categories'] if c['id']==a.get('categoryId')),''))+'">'+esc(category(a,d))+'</a></nav><header class="article-heading"><span class="eyebrow">'+esc(category(a,d))+'</span><h1>'+esc(a['title'])+'</h1><p>'+esc(a.get('summary',''))+'</p><time datetime="'+esc(a['updatedAt'])+'">'+esc(a['updatedAt'][:10])+'</time></header><div class="reading-layout"><article class="prose">'+prose+'</article><aside class="toc"><h2>'+esc(ui['onPage'])+'</h2>'+''.join(toc)+'</aside></div><section class="latest related"><div class="section-heading"><h2>'+esc(ui['more'])+'</h2></div><div class="story-grid">'+''.join(card(v,d) for v in related)+'</div></section>'
