@@ -1,0 +1,13 @@
+.editorial-image{isolation:isolate;overflow:hidden;position:relative;display:block;width:100%;height:100%;background:var(--wash)}
+.editorial-image.game:before{content:"";position:absolute;inset:-26px;background:linear-gradient(#10203d40,#15203761),var(--art) center/cover;filter:blur(17px);z-index:-1}
+.editorial-image img,.prose .editorial-image img{width:100%;height:100%;object-fit:cover;display:block;margin:0}
+.editorial-image.game img{object-fit:contain}
+.editorial-image.lead{position:absolute;bottom:0;left:0;height:clamp(150px,14vw,218px)}
+.hero-feature:has(.editorial-image.lead){padding-bottom:calc(clamp(150px,14vw,218px) + 26px)}
+.editorial-image.detail{height:auto;aspect-ratio:2/1;max-height:370px;margin:0 auto 30px;border-radius:8px}
+.cover:has(.editorial-image){position:relative}
+.cover>.editorial-image{position:absolute;inset:0}
+@media(max-width:640px){.editorial-image.detail{aspect-ratio:1.6}}
+.editorial-image.compact:before{content:"";position:absolute;inset:-20px;background:linear-gradient(#11253a40,#11253a40),var(--art) center/cover;filter:blur(16px);z-index:-1}
+.editorial-image.compact:is(.lead,.detail) img{object-fit:contain}
+.editorial-image.compact.detail{height:clamp(155px,26vw,235px)}
