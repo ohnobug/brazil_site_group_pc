@@ -26,7 +26,9 @@ with sync_playwright() as p:
     def route(r):
      if 'site.js' in r.request.url:r.fulfill(content_type='application/javascript',body=script)
      elif 'site.css' in r.request.url:r.fulfill(content_type='text/css',body=css)
-     elif '.webp' in r.request.url:r.fulfill(content_type='image/webp',body=(ROOT/'public/promotions-20261216'/(country.lower()+'.webp')).read_bytes())
+     elif '/_country-promotion/' in r.request.url:
+      name=r.request.url.split('/_country-promotion/')[1].split('?')[0]
+      r.fulfill(content_type='image/gif' if name.endswith('.gif') else 'image/webp',body=(ROOT/'public/promotions-20261216'/name).read_bytes())
      else:r.fulfill(content_type='text/html',body=fixture)
     page.route('**/*',route)
     page.add_init_script("window.records=[];document.addEventListener('click',e=>e.preventDefault(),true)")
@@ -40,11 +42,11 @@ with sync_playwright() as p:
     else:page.locator('.cp-right .cp-float-link').click()
     records=page.evaluate('window.records');clicks=[r for r in records if r['name']=='promotion_click'];views=[r for r in records if r['name']=='promotion_view']
     assert len(clicks)==2 and views,(country,kind,v,records)
-    assert all(r['data']['creative']=='brand-20261216-v1' and r['data']['brand'] for r in records)
+    assert all((r['data']['creative'].startswith('flux-') or r['data']['creative']=='brand-20261216-v1') and r['data']['brand'] for r in records)
     assert page.locator('#country-promotion a').get_attribute('href')==markets[country]['url']
     assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
     results.append({'country':country,'page':kind,'variant':v,'mockClicks':len(clicks),'mockViews':len(views),'overflow':False});page.close()
  b.close()
-report=Path('E:/brazil_site_group/reports/promotion-refresh-20261216');report.mkdir(exist_ok=True)
+report=Path('E:/brazil_site_group/reports/promotion-more-slots-20261216');report.mkdir(exist_ok=True)
 (report/'behavior-check.json').write_text(json.dumps({'cases':results,'liveEventsSent':0},indent=2),encoding='utf8')
 print(json.dumps({'cases':len(results),'allPassed':True,'liveEventsSent':0}))
