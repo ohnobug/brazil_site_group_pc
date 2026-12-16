@@ -34,3 +34,7 @@
 192.168.204.206 的 A100 初次报 CUDA unknown error，nvidia-smi 无设备，PCI 仍可见 A100 直通设备。Flux 陷入重启，已停止。GPU 软复位未成功，驱动卸载等待未结束。用户明确允许整机正常重启；2026-12-16 14:30 UTC 通过 systemctl reboot 发出请求。SSH/Flux 尚未核验恢复，未使用强制断电。用户随后要求先继续生图，因此广告制作改走可用能力。
 
 GPU 服务器重启前 53 个运行容器的镜像、状态、暂停状态和重启策略保存在 /home/alex/launch_models/large_models/checkpoints/promotion-flux-20261216/gpu-recovery-plan.json。恢复时核对 boot ID、A100、容器运行数；保留两个原暂停容器的暂停状态，并核对唯一无自动重启策略的 markproject-thumb-fill-5mb-20261216。Qwen4 按用户要求保持停止。GPU 恢复未完成，不能报告其他服务已恢复。
+
+## 最终恢复状态
+
+SSH 和 A100 最终恢复，Flux 容器和接口健康，Qwen4 保持停止。原始故障过程及恢复限制保留在上文，最终核验及逐容器检查详见 VERIFIED.md。首批 8 站发布已经完成，607 站待后续批次。

@@ -1,7 +1,7 @@
 {
   "approved": true,
-  "state": "User chose a mix of all three actual-game-cover directions, each site independently designed.",
-  "batchPaused": false,
+  "state": "First eight sites published and verified. Remaining 607 sites deferred by user request.",
+  "batchPaused": true,
   "rejectedDraftSites": 23,
   "publishedPerSiteCreatives": 0,
   "userQuote": "三种混用，各站继续分别设计",
@@ -11,5 +11,5 @@
   "selectedSites": 8,
   "userPartialQuote": "你先上一部分",
   "remainingSitesPending": 607,
-  "gpuRecoveryPending": true
+  "gpuRecoveryPending": false
 }
