@@ -21,3 +21,13 @@ git revert --no-edit 54dc1e5d03bc394ea3c57def311940a9e08c1ec2 cc1b2c04410ddaa9c9
 ```
 
 每台主机的备份目录保存了 14 个广告文件的原版本及 Nginx 镜像。工具 rollback 仅还原这些广告文件，并检查没有后续广告版本覆盖；不会恢复 managed.conf，不影响文章、图片库、数据库、前 24 站和后续 50 站改版。日常调整素材应继续保留已验证的可见性修复。
+
+## 素材与提示词文件
+
+内置 imagegen 生成，生成后复制到当前项目，原始生成文件保留。WebP 只进行了质量 92 的格式编码。
+
+- [印尼 PNG](C:/Users/22815/.codex/worktrees/promotion-refresh-20261216/pc/public/promotions-20261216/id.png) · [WebP](C:/Users/22815/.codex/worktrees/promotion-refresh-20261216/pc/public/promotions-20261216/id.webp)
+- [菲律宾 PNG](C:/Users/22815/.codex/worktrees/promotion-refresh-20261216/pc/public/promotions-20261216/ph.png) · [WebP](C:/Users/22815/.codex/worktrees/promotion-refresh-20261216/pc/public/promotions-20261216/ph.webp)
+- [孟加拉 PNG](C:/Users/22815/.codex/worktrees/promotion-refresh-20261216/pc/public/promotions-20261216/bd.png) · [WebP](C:/Users/22815/.codex/worktrees/promotion-refresh-20261216/pc/public/promotions-20261216/bd.webp)
+- [巴西 PNG](C:/Users/22815/.codex/worktrees/promotion-refresh-20261216/pc/public/promotions-20261216/br.png) · [WebP](C:/Users/22815/.codex/worktrees/promotion-refresh-20261216/pc/public/promotions-20261216/br.webp)
+- [完整提示词与参考图记录](C:/Users/22815/.codex/worktrees/promotion-refresh-20261216/pc/public/promotions-20261216/prompts-brand-refresh.json)
