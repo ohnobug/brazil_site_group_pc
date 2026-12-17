@@ -9,6 +9,22 @@ const own=(q,n=document)=>n.querySelector(q), all=(q,n=document)=>[...n.querySel
 const main=own('main'),front=own('.ed-front'),home=['/','/index.html'].includes(location.pathname);
 if(!main||main.dataset.illustrated)return;
 main.dataset.illustrated='true';
+// The independent header module supplies its own editorial selection and rendering.
+if(host==='embunreel.com'){
+ const prepare=()=>{
+  all('.er-guide-image img,.er-cover,.er-article-cover',main).forEach((im,i)=>{
+   const n=im.src.match(/slots-gallery-20261217\/(\d+)\.webp/);
+   if(!n)return;
+   const original=im.src;
+   im.loading=i<4?'eager':'lazy';
+   im.onerror=()=>{im.onerror=null;im.removeAttribute('srcset');im.src=original};
+   im.sizes='(max-width: 640px) 45vw, 295px';
+   im.srcset=base+'224-'+n[1]+'.webp 224w, '+base+'384-'+n[1]+'.webp 384w';
+  });
+ };
+ if(document.readyState==='complete')prepare();else addEventListener('DOMContentLoaded',prepare,{once:true});
+ return;
+}
 const slug=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,'').replace(/[^a-z0-9]+/g,'-');
 const hash=s=>[...s].reduce((h,c)=>(Math.imul(h,31)+c.charCodeAt(0))>>>0,2);
 const games=__GAMES__;

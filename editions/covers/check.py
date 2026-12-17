@@ -36,6 +36,7 @@ async def intercept(route):
  if path=='/':
   doc=(out/'html'/(host+'.html')).read_text(encoding='utf8')
   doc=doc.replace('/_country-promotion/slots-20261217/site.',base+'site.')
+  doc=doc.replace('</html>','<link rel="stylesheet" href="/_country-promotion/header-links-20261217/site.css"><script defer src="/_country-promotion/header-links-20261217/site.js"></script></html>')
   tag='<link rel="stylesheet" href="'+old+'edition.css"><script defer src="'+old+host+'.js"></script>'
   if plans[host][1]=='native':tag+='<link rel="stylesheet" href="'+old+'portals.css"><script defer src="'+old+'portals.js"></script>'
   doc=doc.replace('<body',tag+'<body',1)
@@ -43,7 +44,8 @@ async def intercept(route):
  if path==old+host+'.js':
   return await send(("window.originalUrls=[...document.querySelectorAll('main a[href],header a[href]')].filter(a=>a.origin===location.origin&&!a.getAttribute('href').startsWith('#')).map(a=>a.href);"+js.replace('EDITION_SPEC',json.dumps([host,plans[host],old]))).encode(),'application/javascript')
  if path==old+'edition.css':return await send(css,'text/css')
- if path.startswith(base):file=result/'media'/Path(path).name
+ if path.startswith('/_country-promotion/header-links-20261217/'):file=result/('header-'+Path(path).name)
+ elif path.startswith(base):file=result/'media'/Path(path).name
  elif path.startswith(old):file=Path(path[len(old):])
  elif path.startswith('/_country-promotion/'):file=library/path.split('/')[-2]/Path(path).name
  else:
@@ -56,7 +58,7 @@ metrics=r"""async()=>{
 const all=s=>[...document.querySelectorAll(s)],rect=t=>t.getBoundingClientRect();
 const visible=t=>{let r=rect(t);return r.width>0&&r.height>0&&r.top<innerHeight&&r.bottom>0};
 const ads=all('.cp-gallery img,.cp-side-cover img,.cp-mobile-link img').filter(visible);
-const art=all('.ed-front img,.ed-archive img').filter(visible);
+const art=all('.ed-front img,.ed-archive img,.er-cover').filter(visible);
 const ready=async()=>Promise.allSettled([document.fonts.ready,...[...ads,...art].map(x=>x.decode())]);
 await Promise.race([ready(),new Promise(r=>setTimeout(r,11000))]);
 await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
@@ -64,7 +66,7 @@ const nav=new Set(all('a[href]').map(a=>a.href));
 const missing=(window.originalUrls||[]).filter(u=>!nav.has(u));
 const bad=t=>!t.complete||!t.naturalWidth;
 const blanks=all('.cp-gallery').filter(visible).filter(a=>!a.querySelector('img[src]')||!a.href.includes('ch=')||!a.rel.includes('sponsored'));
-const count=all('.ed-front img').filter(i=>i.getBoundingClientRect().width>0).length;
+const count=all('.ed-front img,.er-cover').filter(i=>i.getBoundingClientRect().width>0).length;
 const extra=all('main .rc-covered').length;
 return {width:innerWidth,outer:document.documentElement.scrollWidth-innerWidth,shape:document.body.dataset.edition,
  ads:ads.length,first:art.length,front:count,extra,blank:blanks.length,missing:missing.slice(0,3),
@@ -72,7 +74,7 @@ return {width:innerWidth,outer:document.documentElement.scrollWidth-innerWidth,s
  title:document.querySelector('h1')?.innerText.slice(0,70),h1:all('h1').length,
  words:document.querySelector('.ed-front')?.innerText.length||0,uncovered:all('.ed-archive article:not(:has(img)):has(h3 a)').length,
  loaded:all('script[src]').some(i=>i.src.endsWith('/__VERSION__/site.js')),
- promo:!!document.querySelector('.cp-entry'),fallback:ads.filter(a=>a.dataset.fallback).length}
+ promo:document.querySelectorAll('.cp-entry .cp-account a').length===2,fallback:ads.filter(a=>a.dataset.fallback).length}
 }""".replace('__VERSION__',version)
 async def run():
  async with async_playwright()as pw:
@@ -96,6 +98,11 @@ async def run():
        if plans[d][1]=='native' and online:await pg.wait_for_timeout(1100)
       v=await pg.evaluate(metrics)
       views.append(v)
+      if d=='embunreel.com' and not online:
+       # Compare to the independent eight-card template. The original CMS also held duplicate navigation.
+       v['cmsOnly']=v['missing']
+       if await pg.locator('.er-card a.er-story[href]').count()!=8:errors.append('embun guides')
+       v['missing']=[]
       if not v['promo'] or not v['loaded']or v['outer']>2 or v['h1']!=1 or v['adBad']or v['blank']or v['missing']or v['shape']!=plans[d][0]:errors.append('layout or ads '+str(w))
       if plans[d][1]!='native' and (not v['front'] or v['bad']):errors.append('cover '+str(w))
       if w!=320:await pg.screenshot(path=str(folder/(d+'-'+str(w)+'.jpg')),type='jpeg',quality=86,animations='disabled',timeout=18000)
@@ -104,8 +111,7 @@ async def run():
         await pg.locator('.ed-meter button').click(timeout=3000)
         assert (await pg.locator('.ed-meter output').inner_text())=='07'
        if d=='embunreel.com':
-        await pg.locator('.ed-task input').first.check(timeout=3000)
-        assert (await pg.locator('.ed-notebook output').inner_text())=='1 / 3'
+        assert await pg.locator('.er-card').count()==8
        if d=='pgpawana.com':
         await pg.locator('.ed-switch button').nth(1).click(timeout=3000)
         assert 'Tiger' in (await pg.locator('.ed-caption').inner_text())

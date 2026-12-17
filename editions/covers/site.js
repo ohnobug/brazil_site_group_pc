@@ -23,7 +23,7 @@ const slot=offset=>(start+pageSeed+offset*73)%count;
 const samples=__SAMPLES__;
 const reduced='/_country-promotion/__RELEASE__/';
 function adImage(img,offset,small=false){
- const id=slot(offset);
+ const id=host==='embunreel.com'&&['/','/index.html'].includes(location.pathname)&&offset<3?[360,113,333][offset]:slot(offset);
  img.dataset.slot=String(id);
  if(offset<3){
    img.style.background='center / cover no-repeat url("data:image/webp;base64,'+samples[id%samples.length]+'")';
@@ -87,7 +87,7 @@ function decorate(anchor,format,offset){
   const img=document.createElement('img');
   img.alt='';img.width=520;img.height=407;
   // Start the two visible mobile images immediately. The third is desktop-only.
-  if(size===3 && i===2 && matchMedia('(max-width:580px)').matches){
+  if(size===3 && i===2 && host!=='embunreel.com' && matchMedia('(max-width:580px)').matches){
     const desktop=matchMedia('(min-width:581px)');
     const enable=()=>{ if(desktop.matches){adImage(img,offset+i);desktop.removeEventListener('change',enable)} };
     desktop.addEventListener('change',enable);

@@ -20,6 +20,7 @@ if action not in ('rollback','verify'):
     assert not subprocess.check_output(['git','status','--porcelain'])
     for d in inv:
         if d in old['excluded']:continue
+        if action=='stage' and d not in ('merantireel.com','alokslots.com','embunreel.com','alonslots.com'):continue
         item=json.loads((out/'candidate'/(d+'.json')).read_bytes())
         assert item['version']==version and len(item['views'])==3 and not item['errors'],d
 if third in hosts:

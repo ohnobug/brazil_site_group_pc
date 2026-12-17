@@ -24,7 +24,7 @@ def check(d):
         try:
             page=fetch(d)
             if d in old['excluded']:return b'/revista.css' in page and b'_country-promotion' not in page
-            if all(page.count(('/_country-promotion/'+version+'/'+part).encode())==1 for part in ['site.js','site.css']) and b'data-country-promotion=' in page and b'sponsored nofollow' in page and (old['home']+'/'+d+'.js').encode() in page:return True
+            if all(page.count(('/_country-promotion/'+version+'/'+part).encode())==1 for part in ['site.js','site.css']) and page.count(b'header-links-20261217/site.')==2 and b'data-country-promotion=' in page and b'sponsored nofollow' in page and (old['home']+'/'+d+'.js').encode() in page:return True
         except subprocess.SubprocessError:pass
         time.sleep(1)
     return False
@@ -33,7 +33,7 @@ def probe():
         assert sha(fetch(domains[0],'/_country-promotion/'+version+'/'+key))==hashes[key],key
 def changed(raw):
     prior=(old['ads']+'/site.').encode()
-    assert raw.count(prior)==2
+    assert raw.count(prior)==2 and raw.count(b'header-links-20261217/site.')==2
     updated=raw.replace(prior,(version+'/site.').encode())
     # Preserve the fallback if JavaScript is unavailable. Avoid a large GIF download.
     updated,n=re.subn(rb'(/festival-20261217/[a-z]+-[a-z]+-wide)\.gif',rb'\1-a.webp',updated)
