@@ -37,6 +37,8 @@ def execute(host,action):
     previous={k:v for k,v in last['files'].items() if k.endswith('.inc')}
     domains={r['domain']:codes[country[r['domain']]] for r in json.loads((base/'reports/promotions-20261216'/(host+'.json')).read_bytes())['verified'] if r['ok']}
     assert len(previous)==8 and len(domains)==last['sites']
+    # TelaMundo is served separately by the ad-free magazine release (004f8845).
+    domains.pop('telamundo.com.br',None)
     payload=dict(host=host,folder=folder,edge=edge,commit=commit,action=action,hashes=hashes,version=version,
         prior=prior,previous=previous,domains=domains,markets=markets,packet={k:base64.b64encode(v).decode() for k,v in files.items()} if action=='stage' else {})
     program=gzip.compress(('globals().update('+repr(payload)+')\n'+remote).encode(),compresslevel=1)
