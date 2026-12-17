@@ -11,7 +11,8 @@ version='slots-gallery-20261217'
 hosts={'46.250.237.49':('/opt/brazil-site-group/nginx','brazil-site-group-nginx-1'),
        '216.128.173.106':('/opt/brazil-site-group/nginx','brazil-site-group-production-nginx-1'),
        '217.216.112.216':('/opt/br-id100/conf','br-id100-edge')}
-targets=sys.argv[3:] or list(hosts)
+header='--header' in sys.argv[3:]
+targets=[arg for arg in sys.argv[3:] if arg!='--header'] or list(hosts)
 assert all(h in hosts for h in targets)
 commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=base,text=True).strip()
 prior='8ebac81be9642d1b20adbe90774337c78ae1fb90'
@@ -21,25 +22,35 @@ country=json.loads((cfg/'domains.json').read_bytes())
 codes={'巴西':'BR','印度尼西亚':'ID','菲律宾':'PH','孟加拉国':'BD'}
 files={p.name:p.read_bytes() for p in (base/'public'/version).glob('*.webp')}
 assert len(files)==417
-for name in ('site.css','site.js'):files[name]=(base/'public/promotions-20261216'/name).read_bytes()
+if header:
+    version='header-links-20261217'
+    prior='4537b1d067e01617d1596e927a2f8345f6e4acbf'
+    files={}
+for name in ('site.css','site.js'):
+    files[name]=(base/'public'/(version if header else 'promotions-20261216')/name).read_bytes()
 hashes={k:hashlib.sha256(v).hexdigest() for k,v in files.items()}
 remote=(base/'scripts/slots-gallery-edge.py').read_text(encoding='utf8')
 if mode in ('release','stage','activate'):
-    assert len(json.loads((out/'qa.json').read_bytes()))==50
+    if header:
+        for sample in ['embunreel.com','araraemjogo.com','agilaslots.com','taraslotsbd.com']:
+            checks=json.loads((out/'candidate'/(sample+'.json')).read_bytes())
+            assert len(checks)==5 and all(all(test['visible']) and test['overflow']<=2 and len(test['links'])==2 for test in checks)
+    else:assert len(json.loads((out/'qa.json').read_bytes()))==50
     assert not subprocess.check_output(['git','status','--porcelain'],cwd=base)
 third='217.216.112.216'
 if third in targets:
     secret=getpass.getpass('Deployment credential (hidden): ')
 def execute(host,action):
     folder,edge=hosts[host]
-    last=json.loads((out.parent/'festival-20261217'/('deploy-'+host+'.json')).read_bytes())
+    prior_file=out.parent/'behance-covers-20261217'/('activate-'+host+'.json') if header else out.parent/'festival-20261217'/('deploy-'+host+'.json')
+    last=json.loads(prior_file.read_bytes())
     assert last['release']==prior
     previous={k:v for k,v in last['files'].items() if k.endswith('.inc')}
     domains={r['domain']:codes[country[r['domain']]] for r in json.loads((base/'reports/promotions-20261216'/(host+'.json')).read_bytes())['verified'] if r['ok']}
     assert len(previous)==8 and len(domains)==last['sites']
     # TelaMundo is served separately by the ad-free magazine release (004f8845).
     domains.pop('telamundo.com.br',None)
-    payload=dict(host=host,folder=folder,edge=edge,commit=commit,action=action,hashes=hashes,version=version,
+    payload=dict(host=host,folder=folder,edge=edge,commit=commit,action=action,hashes=hashes,version=version,header=header,
         prior=prior,previous=previous,domains=domains,markets=markets,packet={k:base64.b64encode(v).decode() for k,v in files.items()} if action=='stage' else {})
     program=gzip.compress(('globals().update('+repr(payload)+')\n'+remote).encode(),compresslevel=1)
     command='python3 -c "import gzip,sys;exec(gzip.decompress(sys.stdin.buffer.read()))"'

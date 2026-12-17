@@ -24,9 +24,15 @@ def check(domain):
         except Exception:pass
         time.sleep(1)
     return domain,False
+def update_include(b):
+    if header:
+        assert b.count(b'</script></html>')==1 and b'slots-gallery-20261217/site.js' in b
+        return b.replace(b'</script></html>',b'</script><link rel="stylesheet" href="/_country-promotion/header-links-20261217/site.css"><script src="/_country-promotion/header-links-20261217/site.js" defer></script></html>')
+    assert b.count(b'festival-20261217/site.')==2
+    return b.replace(b'festival-20261217/site.',version.encode()+b'/site.')
 def probe():
     d=next(iter(domains))
-    for f in ['site.js','site.css','0.webp','416.webp']:
+    for f in (['site.js','site.css'] if header else ['site.js','site.css','0.webp','416.webp']):
         assert sha(local(d,'/_country-promotion/'+version+'/'+f))==hashes[f],f
 def report(v):
     put(backup/(action+'.json'),json.dumps(v,indent=2).encode(),0o600)
@@ -45,9 +51,8 @@ with (root/'keeper.lock').open('a') as lock:
         if record.exists():assert json.loads(record.read_bytes())==before
         else:put(record,json.dumps(before,indent=2).encode(),0o600)
         for k,b in inc.items():
-            assert b.count(b'festival-20261217/site.')==2
             put(backup/k,b,0o600)
-            put(backup/'candidate'/k,b.replace(b'festival-20261217/site.',version.encode()+b'/site.'))
+            put(backup/'candidate'/k,update_include(b))
         for k,data in packet.items():
             assert Path(k).name==k
             path=root/'assets'/version/k
@@ -63,7 +68,7 @@ with (root/'keeper.lock').open('a') as lock:
         assert saved['container']==before['container'] and saved['imageId']==before['imageId']
         candidate={k:(backup/'candidate'/k).read_bytes() for k in inc}
         expected={k:sha(v) for k,v in candidate.items()}
-        assert all(sha((backup/k).read_bytes())==previous[k] and candidate[k]==(backup/k).read_bytes().replace(b'festival-20261217/site.',version.encode()+b'/site.') for k in inc)
+        assert all(sha((backup/k).read_bytes())==previous[k] and candidate[k]==update_include((backup/k).read_bytes()) for k in inc)
         if action=='verify':
             assert current==expected
             probe()
