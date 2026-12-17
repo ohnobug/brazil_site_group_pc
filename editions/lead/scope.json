@@ -1,0 +1,68 @@
+{
+  "sites": 615,
+  "hosts": {
+    "46.250.237.49": {
+      "image": "nginx:1.28-alpine",
+      "imageId": "sha256:a8b39bd9cf0f83869a2162827a0caf6137ddf759d50a171451b335cecc87d236",
+      "edge": "brazil-site-group-nginx-1",
+      "container": "9622ccee82c0bf3119c3864fc1f41581adddc77f5c94e2f9a8b7d4933bb471f0",
+      "revision": "fc7a0ddf10a639564c4ea02b0d05f0d820964ada",
+      "version": "covers-20261217-b0c53d2256",
+      "map": "99060132e8f6e91469874bcca1b2c56fc9edf0ce34ecd6d1d3d64a3c000cddae",
+      "after": {
+        "PH-server.inc": "e46900f088efc44c8743d12616a5662c9556a6c7f06bbec44a64744e63a0743b",
+        "BR-server.inc": "51971f50d69549532b7ddc13557847292c040671b37b3b7b10c1325631750361",
+        "BD.inc": "179886ce18f9be94c0e7249d0effffea0c5cf5c1f862af06eaacb9cdefba3b9f",
+        "ID.inc": "d16671c226226683410644c542c58dededc2ddc90d5a7e80f1b668c61910bf9f",
+        "BD-server.inc": "c9866371141ce47a9a48e29b43433056d15fb0218abefa7c5d636975653d8f47",
+        "PH.inc": "ea3ac4cfd2179b6022d86c837dc6f3d96860dfd2059b9b97d51ec8f634ba5c8e",
+        "BR.inc": "d21021221b036d6c2d1ec27deaf9693a82b169cf6bb495f63fda4263f48609e6",
+        "ID-server.inc": "3c1946b781258d9089897182880711429ce69cf6dbaf31797c376578ade51e74"
+      }
+    },
+    "217.216.112.216": {
+      "image": "nginx:alpine",
+      "imageId": "sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8",
+      "edge": "br-id100-edge",
+      "container": "029f7543027d8a6cdcaa231c8ad578beb6a04685d5bae5d51453e607599d9e3d",
+      "revision": "fc7a0ddf10a639564c4ea02b0d05f0d820964ada",
+      "version": "covers-20261217-b0c53d2256",
+      "map": "2a773a4a6e33e5ee1f5d06e88e7ead67697d1dce308dc580e26b14eef04e9008",
+      "after": {
+        "ID.inc": "d16671c226226683410644c542c58dededc2ddc90d5a7e80f1b668c61910bf9f",
+        "ID-server.inc": "3c1946b781258d9089897182880711429ce69cf6dbaf31797c376578ade51e74",
+        "PH.inc": "ea3ac4cfd2179b6022d86c837dc6f3d96860dfd2059b9b97d51ec8f634ba5c8e",
+        "PH-server.inc": "e46900f088efc44c8743d12616a5662c9556a6c7f06bbec44a64744e63a0743b",
+        "BD.inc": "179886ce18f9be94c0e7249d0effffea0c5cf5c1f862af06eaacb9cdefba3b9f",
+        "BD-server.inc": "c9866371141ce47a9a48e29b43433056d15fb0218abefa7c5d636975653d8f47",
+        "BR.inc": "d21021221b036d6c2d1ec27deaf9693a82b169cf6bb495f63fda4263f48609e6",
+        "BR-server.inc": "51971f50d69549532b7ddc13557847292c040671b37b3b7b10c1325631750361"
+      }
+    },
+    "216.128.173.106": {
+      "image": "nginx:1.28-alpine",
+      "imageId": "sha256:a8b39bd9cf0f83869a2162827a0caf6137ddf759d50a171451b335cecc87d236",
+      "edge": "brazil-site-group-production-nginx-1",
+      "container": "5e6892ad0b28ba34867596529558fdc3fcc32cd137f3234b3f2d3671a50e4a52",
+      "revision": "fc7a0ddf10a639564c4ea02b0d05f0d820964ada",
+      "version": "covers-20261217-b0c53d2256",
+      "map": "201025ca0840d8ad78527d62e494f3d04db7e980395b83b6562a55a288c1b60a",
+      "after": {
+        "PH.inc": "ea3ac4cfd2179b6022d86c837dc6f3d96860dfd2059b9b97d51ec8f634ba5c8e",
+        "BR-server.inc": "51971f50d69549532b7ddc13557847292c040671b37b3b7b10c1325631750361",
+        "BD.inc": "179886ce18f9be94c0e7249d0effffea0c5cf5c1f862af06eaacb9cdefba3b9f",
+        "PH-server.inc": "e46900f088efc44c8743d12616a5662c9556a6c7f06bbec44a64744e63a0743b",
+        "BR.inc": "9656cd05b426468bf1271dd358ee9d4e00df69bec219fae3f42d1d9522cc5163",
+        "ID.inc": "d16671c226226683410644c542c58dededc2ddc90d5a7e80f1b668c61910bf9f",
+        "ID-server.inc": "3c1946b781258d9089897182880711429ce69cf6dbaf31797c376578ade51e74",
+        "BD-server.inc": "c9866371141ce47a9a48e29b43433056d15fb0218abefa7c5d636975653d8f47"
+      }
+    }
+  },
+  "excluded": [
+    "telamundo.com.br"
+  ],
+  "other": [
+    "br-leituras-20261217"
+  ]
+}
