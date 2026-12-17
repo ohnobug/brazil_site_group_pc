@@ -11,9 +11,9 @@ css=Path('dist/edition.css').read_bytes()
 js=Path('edition.js').read_text(encoding='utf8')
 ads=Path('../public/promotions-20261216')
 base='/_country-promotion/ed-qa/'
-log=out/'qa';log.mkdir(exist_ok=True)
-smoke='--smoke' in sys.argv
 online='--online' in sys.argv
+log=out/('live' if online else 'qa');log.mkdir(exist_ok=True)
+smoke='--smoke' in sys.argv
 targets=[s for s in sys.argv[2:] if s in plans] or (list(dict.fromkeys(examples+samples)) if smoke else list(dict.fromkeys(examples+samples+list(plans))))
 if '--retry' in sys.argv:targets=[s for s in targets if not (log/(s+'.json')).exists() or any(t['errors'] for t in json.loads((log/(s+'.json')).read_text(encoding='utf8')))]
 async def intercept(route):

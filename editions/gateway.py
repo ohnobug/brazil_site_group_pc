@@ -23,7 +23,7 @@ def state():
 root=Path(folder)
 promo=root/'promotions-20261216'
 backup=root.parent/'backups'/version
-mapping=root/('00-'+version+'.conf')
+mapping=root/('01-'+version+'.conf')
 asset='/_country-promotion/'+version+'/'
 files={s:promo/s for s in inc}
 files['map']=mapping
