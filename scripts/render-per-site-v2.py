@@ -3,7 +3,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 from PIL import Image
 import base64,hashlib,html,io,json,random,sys,time
-ROOT=Path(__file__).resolve().parents[1];ASSETS=ROOT/'public/per-site-ads-20261216';OUT=Path('E:/brazil_site_group/reports/per-site-ads-20261216');READY=OUT/'ready-v2'
+ROOT=Path(__file__).resolve().parents[1];ASSETS=ROOT/'public/per-site-ads-20261216';OUT=Path('E:/brazil_site_group/reports/promotion-enter-20261217');READY=ROOT/'public/slots-20261217/sites'
 SITES=json.loads((ROOT/'deploy/per-site-ads-20261216/sites.json').read_text(encoding='utf8'));COPY=json.loads((ROOT/'deploy/per-site-ads-20261216/copy.json').read_text(encoding='utf8'))
 args=dict(a[2:].split('=',1) for a in sys.argv[1:] if '=' in a);shard=int(args.get('shard','0'));shards=int(args.get('shards','1'));limit=int(args.get('limit','8'))
 TOKENS={'ID':('#061a44','#ffd259','#143dac'),'PH':('#071934','#ffd561','#1d45bd'),'BD':('#052a1c','#f5c865','#0e6040'),'BR':('#260a1d','#f0bf61','#a12739')}
@@ -18,7 +18,7 @@ def make(site,fmt,frame):
  chosen=rng.sample(covers,min(3,len(covers)));chosen=(chosen*3)[:3]
  if fmt=='mobile':chosen=chosen[1:]+chosen[:1]
  if frame=='b':chosen=chosen[-1:]+chosen[:-1]
- logo=references/('wordmark.png' if c=='ID' else 'logo.png');title=copy['headlines'][(site['id']//3)%len(copy['headlines'])];cta=copy['buttons'][site['seed']%2];notice=copy['notice'];side='right' if right else 'left';artside='left' if right else 'right';radius=[3,6,12,20][site['seed']%4]
+ logo=references/('wordmark.png' if c=='ID' else 'logo.png');title=copy['headlines'][(site['id']//3)%len(copy['headlines'])];cta=copy['buttons'][site['seed']%len(copy['buttons'])];notice=copy['notice'];side='right' if right else 'left';artside='left' if right else 'right';radius=[3,6,12,20][site['seed']%4]
  # Every layout carries actual local-language copy, independent of the raw art-generation stage.
  css='''*{box-sizing:border-box}html,body{width:100%;height:100%;margin:0;overflow:hidden}body{position:relative;font-family:Arial,"Nirmala UI",sans-serif;color:#fff;background:VAR_DARK}.art,.shade,.logo,.headline,.cta,.notice,.cards,.plane{position:absolute}.logo{object-fit:contain;object-position:left center;z-index:5}.art{object-fit:cover}.headline{z-index:3;line-height:1.08;font-weight:800;margin:0;text-wrap:balance}.cta{z-index:4;display:flex;align-items:center;justify-content:center;font-weight:800;line-height:1.1;border:0;border-radius:VAR_RADIUSpx;background:VAR_ACCENT;color:#10203a}.notice{z-index:5;line-height:1.15}.cards{z-index:2;display:flex;align-items:center}.cards img{object-fit:cover;border-radius:8px;box-shadow:0 12px 26px #0003}.plane{z-index:1}.shade{z-index:1;inset:0;pointer-events:none}'''.replace('VAR_DARK',dark).replace('VAR_ACCENT',accent).replace('VAR_RADIUS',str(radius))
  if not mobile:css+=f'.logo{{{side}:38px;top:23px;width:250px;height:66px}}.headline{{{side}:38px;top:114px;width:465px;max-height:134px;font-size:{42+site["seed"]%5}px}}.cta{{{side}:38px;top:285px;min-width:285px;max-width:465px;height:61px;padding:0 22px;font-size:25px}}.notice{{{side}:40px;bottom:14px;font-size:14px;max-width:500px}}'
@@ -44,14 +44,21 @@ def make(site,fmt,frame):
   css+='.plane{background:'+accent+'}.headline{color:#10203a}.cta{background:'+dark+';color:#fff}.notice{color:#10203a}'
   if not mobile:css+=f'.art{{{artside}:0;top:0;width:58%;height:100%;object-position:center {10+site["seed"]%19}%}}.plane{{{side}:0;top:102px;bottom:0;width:535px}}.headline{{font-size:43px}}'
   else:css+='.art{left:0;top:104px;width:100%;height:365px;object-position:center 14%}.plane{left:0;right:0;top:447px;bottom:0}.headline{top:461px;bottom:auto;font-size:34px;max-height:78px}.cta{left:30px;right:30px;bottom:62px;height:60px;font-size:27px}.notice{font-size:20px;bottom:7px}'
+ if not mobile:
+  css+='.headline{top:142px;width:max-content;max-width:465px}.cta{top:248px;font-size:29px}'
+  if right:css+='.logo{object-position:right center}'
  if frame=='b':css+='.art{filter:brightness(1.12)}.cta{filter:brightness(1.08)}'
  # Slightly different visual framing and spacing are part of the site-specific design, not an identifier watermark.
+ if family!='feature' or not mobile:
+  css+='.headline{font-size:'+str(55 if not mobile else 56)+'px}'
+ css+='.cta{white-space:nowrap}.headline{line-height:1.18}'
+ if c=='BD':css+='.cta{line-height:1.35}'
  css+=f'.logo{{filter:drop-shadow(0 {site["seed"]%3}px 3px #0003)}}'
  body=art+'<img class="logo" src="'+uri(logo)+'"><h1 class="headline">'+html.escape(title)+'</h1><div class="cta">'+html.escape(cta)+'</div><small class="notice">'+html.escape(notice)+'</small>'
  production={'domain':site['domain'],'country':c,'countryName':copy['countryName'],'language':copy['language'],'brand':copy['brand'],'family':family,'pcLayout':site['pcLayout'],'mobileLayout':site['mobileLayout'],'headline':title,'cta':cta,'notice':notice,'sourceGames':[p.name for p in chosen],'productionPrompt':f"Independently compose a {fmt} campaign for adult viewers in {copy['countryName']}, language {copy['language']}. Use the actual brand logo and approved {family} direction. Exact text: {title}; CTA: {cta}; disclosure: {notice}. No fabricated bonuses or results. Mobile and desktop must have independent compositions."}
  return '<!doctype html><html lang="'+copy['language']+'"><head><meta charset="utf-8"><style>'+css+'</style></head><body>'+body+'</body></html>',w,h,production
 def render(site,page):
- folder=READY/site['host']/site['domain'];folder.mkdir(parents=True,exist_ok=True);metadata={'revision':'per-site-v2-20261216','domain':site['domain'],'host':site['host'],'country':site['country'],'brand':COPY[site['country']]['brand'],'assets':{},'formats':{}}
+ folder=READY/site['host']/site['domain'];folder.mkdir(parents=True,exist_ok=True);metadata={'revision':'slots-20261217','domain':site['domain'],'host':site['host'],'country':site['country'],'brand':COPY[site['country']]['brand'],'assets':{},'formats':{}}
  for fmt in ['pc','mobile']:
   images=[]
   for frame in ['a','b']:
@@ -79,4 +86,12 @@ def main():
    if '--force' in sys.argv or not (READY/site['host']/site['domain']/'creative.json').exists():render(site,page)
    done+=1;(OUT/('render-v2-status-'+str(shard)+'.json')).write_text(json.dumps({'shard':shard,'done':done,'total':len(sites),'updated':time.time()},indent=2),encoding='utf8')
   browser.close()
+ if shards==1:
+  for host in {s['host'] for s in sites}:
+   items={}
+   for site in sites:
+    if site['host']!=host:continue
+    item=json.loads((READY/host/site['domain']/'creative.json').read_text(encoding='utf8'))['formats']['pc']
+    items[site['domain']]={k:item[k] for k in ('family','brand','country','headline')}
+   (READY/host/'manifest.json').write_text(json.dumps(items,ensure_ascii=False),encoding='utf8')
 if __name__=='__main__':main()

@@ -32,3 +32,6 @@
 .cp-tall img{aspect-ratio:3/4!important}
 
 .cp-site-extra{width:min(1080px,100%)!important}.cp-site-banner img,.cp-site-extra img{aspect-ratio:3/1!important}.cp-site-extra.cp-tall img{aspect-ratio:1!important}.cp-site-extra.cp-sidebar{width:100%!important}html[data-per-site-ad] .cp-side-art{height:148px!important;background-size:contain!important;background-position:center!important}@media(max-width:760px){.cp-site-banner img,.cp-site-extra img{aspect-ratio:1!important}}
+
+.cp-dual .cp-side-art{display:block!important;background-size:contain!important;background-position:center!important}
+@media(max-width:760px){.cp-banner picture img,.cp-wide picture img{aspect-ratio:1!important}}
