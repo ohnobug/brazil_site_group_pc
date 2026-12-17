@@ -15,6 +15,9 @@ online='--online' in sys.argv
 log=out/('candidate' if '--candidate' in sys.argv else 'live' if online else 'qa');log.mkdir(exist_ok=True)
 smoke='--smoke' in sys.argv
 targets=[s for s in sys.argv[2:] if s in plans] or (list(dict.fromkeys(examples+samples)) if smoke else list(dict.fromkeys(examples+samples+list(plans))))
+# The independent, ad-free magazine has its own content and navigation checks in tela/check.py.
+if online:
+    targets=[d for d in targets if d!='telamundo.com.br']
 if '--retry' in sys.argv:targets=[s for s in targets if not (log/(s+'.json')).exists() or any(t['errors'] for t in json.loads((log/(s+'.json')).read_text(encoding='utf8')))]
 async def intercept(route):
     req=route.request;u=urlsplit(req.url);path=u.path;host=u.hostname
