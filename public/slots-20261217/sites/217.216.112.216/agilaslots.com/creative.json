@@ -1,0 +1,73 @@
+{
+  "revision": "slots-20261217",
+  "domain": "agilaslots.com",
+  "host": "217.216.112.216",
+  "country": "PH",
+  "brand": "A45.APP",
+  "assets": {
+    "pc.gif": {
+      "sha256": "06291859c17dbbb2dde7a68e44ee28d21c5a9912da05fe7e99414410d1387be8",
+      "bytes": 246702
+    },
+    "pc-a.webp": {
+      "sha256": "c341535e7f1b06d655cecf190786d5d2d4fc43111790df7afb5543ceac3607ab",
+      "bytes": 70820
+    },
+    "mobile.gif": {
+      "sha256": "c277b8372fefbb830e5b391c43a9695815768843bf666a879aa12f38f5679b26",
+      "bytes": 229959
+    },
+    "mobile-a.webp": {
+      "sha256": "2e05b131b76dec81b57154ad79415f6ec4e64e618f0e41acea9a8d7369658e90",
+      "bytes": 69520
+    }
+  },
+  "formats": {
+    "pc": {
+      "domain": "agilaslots.com",
+      "country": "PH",
+      "countryName": "Philippines",
+      "language": "en-PH",
+      "brand": "A45.APP",
+      "family": "gallery",
+      "pcLayout": 4,
+      "mobileLayout": 0,
+      "headline": "Slot Games",
+      "cta": "CLICK TO ENTER",
+      "notice": "21+ · Advertisement · External platform",
+      "sourceGames": [
+        "game-4.jpg",
+        "game-3.jpg",
+        "game-1.jpg"
+      ],
+      "productionPrompt": "Independently compose a pc campaign for adult viewers in Philippines, language en-PH. Use the actual brand logo and approved gallery direction. Exact text: Slot Games; CTA: CLICK TO ENTER; disclosure: 21+ · Advertisement · External platform. No fabricated bonuses or results. Mobile and desktop must have independent compositions.",
+      "width": 1200,
+      "height": 400,
+      "frames": 2,
+      "frameDurationMs": 1200
+    },
+    "mobile": {
+      "domain": "agilaslots.com",
+      "country": "PH",
+      "countryName": "Philippines",
+      "language": "en-PH",
+      "brand": "A45.APP",
+      "family": "gallery",
+      "pcLayout": 4,
+      "mobileLayout": 0,
+      "headline": "Slot Games",
+      "cta": "CLICK TO ENTER",
+      "notice": "21+ · Advertisement · External platform",
+      "sourceGames": [
+        "game-3.jpg",
+        "game-1.jpg",
+        "game-4.jpg"
+      ],
+      "productionPrompt": "Independently compose a mobile campaign for adult viewers in Philippines, language en-PH. Use the actual brand logo and approved gallery direction. Exact text: Slot Games; CTA: CLICK TO ENTER; disclosure: 21+ · Advertisement · External platform. No fabricated bonuses or results. Mobile and desktop must have independent compositions.",
+      "width": 640,
+      "height": 640,
+      "frames": 2,
+      "frameDurationMs": 1200
+    }
+  }
+}

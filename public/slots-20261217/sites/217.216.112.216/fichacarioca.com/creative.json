@@ -1,0 +1,73 @@
+{
+  "revision": "slots-20261217",
+  "domain": "fichacarioca.com",
+  "host": "217.216.112.216",
+  "country": "BR",
+  "brand": "H456.COM",
+  "assets": {
+    "pc.gif": {
+      "sha256": "3bba862963dc365d67d16327d44af7cbef70c2988a2f7546f81c864f25906570",
+      "bytes": 373031
+    },
+    "pc-a.webp": {
+      "sha256": "55d837447e5d857ca3bd5f28069a886dd7220ef7ab6ddbc9f504979c6b99b4c0",
+      "bytes": 102062
+    },
+    "mobile.gif": {
+      "sha256": "ae09c80347dc5e16af30b7e95a99833c303d8b171df3ad4e84e3a2ed7b3b9c7d",
+      "bytes": 262200
+    },
+    "mobile-a.webp": {
+      "sha256": "43e9322cc962b6e2dd0d5035b1e922bf90c1992ccbdad278abf7242252954a1d",
+      "bytes": 82320
+    }
+  },
+  "formats": {
+    "pc": {
+      "domain": "fichacarioca.com",
+      "country": "BR",
+      "countryName": "Brazil",
+      "language": "pt-BR",
+      "brand": "H456.COM",
+      "family": "hero",
+      "pcLayout": 3,
+      "mobileLayout": 3,
+      "headline": "Caça-níqueis",
+      "cta": "CLIQUE PARA ENTRAR",
+      "notice": "21+ · Publicidade · Plataforma externa",
+      "sourceGames": [
+        "game-3.jpg",
+        "game-2.jpg",
+        "game-4.jpg"
+      ],
+      "productionPrompt": "Independently compose a pc campaign for adult viewers in Brazil, language pt-BR. Use the actual brand logo and approved hero direction. Exact text: Caça-níqueis; CTA: CLIQUE PARA ENTRAR; disclosure: 21+ · Publicidade · Plataforma externa. No fabricated bonuses or results. Mobile and desktop must have independent compositions.",
+      "width": 1200,
+      "height": 400,
+      "frames": 2,
+      "frameDurationMs": 1200
+    },
+    "mobile": {
+      "domain": "fichacarioca.com",
+      "country": "BR",
+      "countryName": "Brazil",
+      "language": "pt-BR",
+      "brand": "H456.COM",
+      "family": "hero",
+      "pcLayout": 3,
+      "mobileLayout": 3,
+      "headline": "Caça-níqueis",
+      "cta": "CLIQUE PARA ENTRAR",
+      "notice": "21+ · Publicidade · Plataforma externa",
+      "sourceGames": [
+        "game-2.jpg",
+        "game-4.jpg",
+        "game-3.jpg"
+      ],
+      "productionPrompt": "Independently compose a mobile campaign for adult viewers in Brazil, language pt-BR. Use the actual brand logo and approved hero direction. Exact text: Caça-níqueis; CTA: CLIQUE PARA ENTRAR; disclosure: 21+ · Publicidade · Plataforma externa. No fabricated bonuses or results. Mobile and desktop must have independent compositions.",
+      "width": 640,
+      "height": 640,
+      "frames": 2,
+      "frameDurationMs": 1200
+    }
+  }
+}

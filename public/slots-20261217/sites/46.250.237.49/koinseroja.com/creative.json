@@ -1,0 +1,73 @@
+{
+  "revision": "slots-20261217",
+  "domain": "koinseroja.com",
+  "host": "46.250.237.49",
+  "country": "ID",
+  "brand": "K234.BET",
+  "assets": {
+    "pc.gif": {
+      "sha256": "3bd5319d2472de4964291ad9b001d1a5397243d675575a63ae681aa184d9fd57",
+      "bytes": 459948
+    },
+    "pc-a.webp": {
+      "sha256": "179a21b784ce35e796840b75384d7b1150a7b54ef3269c852b0e1de037f55535",
+      "bytes": 133664
+    },
+    "mobile.gif": {
+      "sha256": "25e81c9bca5a651e1a0d086070e5ffdc6a8eadb49bc680b812cb2c2c28254541",
+      "bytes": 348058
+    },
+    "mobile-a.webp": {
+      "sha256": "65b487b45a5d65f11d691570e4f59b4ad3ec280372b8c92f5ee6e581ba5f7b5f",
+      "bytes": 109958
+    }
+  },
+  "formats": {
+    "pc": {
+      "domain": "koinseroja.com",
+      "country": "ID",
+      "countryName": "Indonesia",
+      "language": "id-ID",
+      "brand": "K234.BET",
+      "family": "hero",
+      "pcLayout": 0,
+      "mobileLayout": 0,
+      "headline": "Permainan Slot",
+      "cta": "KLIK UNTUK MASUK",
+      "notice": "21+ · Iklan · Platform eksternal",
+      "sourceGames": [
+        "id-hero-v2.png",
+        "logo.png",
+        "id-hero-v2.png"
+      ],
+      "productionPrompt": "Independently compose a pc campaign for adult viewers in Indonesia, language id-ID. Use the actual brand logo and approved hero direction. Exact text: Permainan Slot; CTA: KLIK UNTUK MASUK; disclosure: 21+ · Iklan · Platform eksternal. No fabricated bonuses or results. Mobile and desktop must have independent compositions.",
+      "width": 1200,
+      "height": 400,
+      "frames": 2,
+      "frameDurationMs": 1200
+    },
+    "mobile": {
+      "domain": "koinseroja.com",
+      "country": "ID",
+      "countryName": "Indonesia",
+      "language": "id-ID",
+      "brand": "K234.BET",
+      "family": "hero",
+      "pcLayout": 0,
+      "mobileLayout": 0,
+      "headline": "Permainan Slot",
+      "cta": "KLIK UNTUK MASUK",
+      "notice": "21+ · Iklan · Platform eksternal",
+      "sourceGames": [
+        "logo.png",
+        "id-hero-v2.png",
+        "id-hero-v2.png"
+      ],
+      "productionPrompt": "Independently compose a mobile campaign for adult viewers in Indonesia, language id-ID. Use the actual brand logo and approved hero direction. Exact text: Permainan Slot; CTA: KLIK UNTUK MASUK; disclosure: 21+ · Iklan · Platform eksternal. No fabricated bonuses or results. Mobile and desktop must have independent compositions.",
+      "width": 640,
+      "height": 640,
+      "frames": 2,
+      "frameDurationMs": 1200
+    }
+  }
+}

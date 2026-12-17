@@ -1,0 +1,73 @@
+{
+  "revision": "slots-20261217",
+  "domain": "akashslotsbd.com",
+  "host": "217.216.112.216",
+  "country": "BD",
+  "brand": "600VIP.COM",
+  "assets": {
+    "pc.gif": {
+      "sha256": "5acf2ec7c3431e0a41d5d1640fcd94a36acb9ec9bc7804f3110decaa6b0651fb",
+      "bytes": 216630
+    },
+    "pc-a.webp": {
+      "sha256": "98f09f2910c4594ff36c7fbc3e05adc6bf3d16f24c6794a5b0d808a751e8d0d9",
+      "bytes": 69016
+    },
+    "mobile.gif": {
+      "sha256": "a4ec106e69eff1f7ce1fc70e4c09430b3d6b9764bd2e0ab4ea25a413ef8697b1",
+      "bytes": 204761
+    },
+    "mobile-a.webp": {
+      "sha256": "7f0eec5e027cd3599e89ff62aa558ae3d21d69e641d80ea4cc07cf31eb255e06",
+      "bytes": 69968
+    }
+  },
+  "formats": {
+    "pc": {
+      "domain": "akashslotsbd.com",
+      "country": "BD",
+      "countryName": "Bangladesh",
+      "language": "bn-BD",
+      "brand": "600VIP.COM",
+      "family": "gallery",
+      "pcLayout": 7,
+      "mobileLayout": 3,
+      "headline": "স্লট গেম",
+      "cta": "প্রবেশ করতে ক্লিক করুন",
+      "notice": "১৮+ · বিজ্ঞাপন · বাহ্যিক প্ল্যাটফর্ম",
+      "sourceGames": [
+        "game-4.jpg",
+        "game-5.jpg",
+        "game-0.jpg"
+      ],
+      "productionPrompt": "Independently compose a pc campaign for adult viewers in Bangladesh, language bn-BD. Use the actual brand logo and approved gallery direction. Exact text: স্লট গেম; CTA: প্রবেশ করতে ক্লিক করুন; disclosure: ১৮+ · বিজ্ঞাপন · বাহ্যিক প্ল্যাটফর্ম. No fabricated bonuses or results. Mobile and desktop must have independent compositions.",
+      "width": 1200,
+      "height": 400,
+      "frames": 2,
+      "frameDurationMs": 1200
+    },
+    "mobile": {
+      "domain": "akashslotsbd.com",
+      "country": "BD",
+      "countryName": "Bangladesh",
+      "language": "bn-BD",
+      "brand": "600VIP.COM",
+      "family": "gallery",
+      "pcLayout": 7,
+      "mobileLayout": 3,
+      "headline": "স্লট গেম",
+      "cta": "প্রবেশ করতে ক্লিক করুন",
+      "notice": "১৮+ · বিজ্ঞাপন · বাহ্যিক প্ল্যাটফর্ম",
+      "sourceGames": [
+        "game-5.jpg",
+        "game-0.jpg",
+        "game-4.jpg"
+      ],
+      "productionPrompt": "Independently compose a mobile campaign for adult viewers in Bangladesh, language bn-BD. Use the actual brand logo and approved gallery direction. Exact text: স্লট গেম; CTA: প্রবেশ করতে ক্লিক করুন; disclosure: ১৮+ · বিজ্ঞাপন · বাহ্যিক প্ল্যাটফর্ম. No fabricated bonuses or results. Mobile and desktop must have independent compositions.",
+      "width": 640,
+      "height": 640,
+      "frames": 2,
+      "frameDurationMs": 1200
+    }
+  }
+}
