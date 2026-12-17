@@ -29,14 +29,14 @@
       "version": "covers-20261217-b0c53d2256",
       "map": "2a773a4a6e33e5ee1f5d06e88e7ead67697d1dce308dc580e26b14eef04e9008",
       "after": {
-        "ID.inc": "ca74bbe449a08963320da55679f60e44d138f846b7bc484ea9b09dbbaca3e1f9",
-        "ID-server.inc": "212c1a1b435d8436ff010866b77ba2d15137e72f7610419cc3646cc26c315b46",
-        "PH.inc": "b98df50549b5e686f2588d91a80d428b04f3a96fb2dea3cdfcb5cff56143b400",
-        "PH-server.inc": "edeae9b2219559d108ad76a85c148ca147fd0b53c5e125758afa599886f545ea",
-        "BD.inc": "2001b5cca0db2276af292e420b1ed0ca68ea366d32bf194acabdf29f72aa265c",
-        "BD-server.inc": "306c015647bea636cbaee28cf7afdad569f9b87d74afcac21d327141547acb7e",
+        "ID.inc": "d16671c226226683410644c542c58dededc2ddc90d5a7e80f1b668c61910bf9f",
+        "ID-server.inc": "3c1946b781258d9089897182880711429ce69cf6dbaf31797c376578ade51e74",
+        "PH.inc": "ea3ac4cfd2179b6022d86c837dc6f3d96860dfd2059b9b97d51ec8f634ba5c8e",
+        "PH-server.inc": "e46900f088efc44c8743d12616a5662c9556a6c7f06bbec44a64744e63a0743b",
+        "BD.inc": "179886ce18f9be94c0e7249d0effffea0c5cf5c1f862af06eaacb9cdefba3b9f",
+        "BD-server.inc": "c9866371141ce47a9a48e29b43433056d15fb0218abefa7c5d636975653d8f47",
         "BR.inc": "9656cd05b426468bf1271dd358ee9d4e00df69bec219fae3f42d1d9522cc5163",
-        "BR-server.inc": "e17a5b404dc97b706938aeed014179bd4bebb7d3e1dfb174f659d9649fde2047"
+        "BR-server.inc": "51971f50d69549532b7ddc13557847292c040671b37b3b7b10c1325631750361"
       }
     },
     "216.128.173.106": {
@@ -64,5 +64,9 @@
   ],
   "other": [
     "br-leituras-20261217"
-  ]
+  ],
+  "reading_maps": {
+    "217.216.112.216": "a96bbfdb916c2bce562e71bd7f8e8549d9455e1c061e6f62b77a9f4736995d1c",
+    "216.128.173.106": "c2d03dc0061914ba4a20f12e342efbad9a8ec550c7afb39e05b9ae20b21c5f06"
+  }
 }
