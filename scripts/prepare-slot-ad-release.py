@@ -9,7 +9,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 hosts = {'46.250.237.49':('brazil-site-group','nginx','brazil-site-group-nginx-1'),
          '216.128.173.106':('brazil-site-group','nginx','brazil-site-group-production-nginx-1'),
          '217.216.112.216':('br-id100','conf','br-id100-edge')}
-version='zodiac-20261217'
+version='festival-20261217'
 commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=BASE,text=True).strip()
 promotions=BASE/'deploy/promotions-20261216'
 art=BASE/'public'/version
@@ -28,10 +28,16 @@ for host,(folder,conf,edge) in hosts.items():
         if f.is_file() and f.name!='creative.json':
             mapping[prefix+'sites/'+f.relative_to(art/'sites'/host).as_posix()]=f
     assert sum(k.endswith('.inc') for k in mapping)==8
-    hashes={n:hashlib.sha256(p.read_bytes()).hexdigest() for n,p in mapping.items()}
-    bundle=base64.b64encode(zlib.compress(json.dumps({k:base64.b64encode(v.read_bytes()).decode() for k,v in mapping.items()}).encode())).decode()
+    # Preserve the independent edition header filter already deployed on the gateways.
+    extra=b"\nsub_filter '<body' '$edition_header<body';\n"
+    def payload(k,p):return p.read_bytes()+(extra if k.endswith('.inc') else b'')
+    hashes={n:hashlib.sha256(payload(n,p)).hexdigest() for n,p in mapping.items()}
+    # Reuse the staged, public common images from the first gateway over TLS.
+    mirror=host=='217.216.112.216'
+    def direct(k):return not mirror or '/sites/' in k or not k.endswith(('.gif','.webp'))
+    bundle=base64.b64encode(zlib.compress(json.dumps({k:base64.b64encode(payload(k,v)).decode() for k,v in mapping.items() if direct(k)}).encode())).decode()
     for action in ['stage','deploy','rollback','verify']:
-        program=''.join(name+'='+repr(val)+'\n' for name,val in dict(host=host,folder=folder,conf=conf,edge=edge,version=version,commit=commit,action=action,hashes=hashes,domains=domains,markets=markets,packet=bundle if action=='stage' else '').items())
+        program=''.join(name+'='+repr(val)+'\n' for name,val in dict(host=host,extra=extra,folder=folder,conf=conf,edge=edge,version=version,commit=commit,action=action,hashes=hashes,domains=domains,markets=markets,packet=bundle if action=='stage' else '').items())
         program+=r'''
 import base64,concurrent.futures,fcntl,hashlib,json,os,subprocess,zlib
 from pathlib import Path
@@ -68,8 +74,14 @@ with (root/'keeper.lock').open('a') as lock:
     before=gateway_hash()
     snapshot=dict(host=host,previous=last['release'],image=info['Config']['Image'],imageId=info['Image'],container=info['Id'],gateway=before)
     record=backup/'before.json'
+    previous=dict(last['files'])
+    for k in inc:
+        original=(base/'backups/slots-20261217/candidate'/k).read_bytes()
+        assert hashlib.sha256(original).hexdigest()==previous[k]
+        previous[k]=hashlib.sha256(original+extra).hexdigest()
+    snapshot['inc']={k:previous[k] for k in inc}
     if action=='stage':
-        assert all(sha(root/k)==v for k,v in last['files'].items())
+        assert all(sha(root/k)==v for k,v in previous.items())
         backup.mkdir(exist_ok=True,mode=0o700)
         assert not (backup/'deploy.json').exists()
         if record.exists():assert json.loads(record.read_bytes())==snapshot
@@ -77,11 +89,37 @@ with (root/'keeper.lock').open('a') as lock:
         data=json.loads(zlib.decompress(base64.b64decode(packet)))
         for k in inc:
             write(backup/k,(root/k).read_bytes(),0o600)
+        missing=set(hashes)-set(data)
+        if missing:
+            import http.client,socket,ssl,threading
+            tls=ssl.create_default_context()
+            local=threading.local()
+            def fetch(k):
+                assert k.startswith('assets/'+version+'/') and k.endswith(('.gif','.webp')) and '..' not in k
+                target=root/k
+                if target.is_file() and sha(target)==hashes[k]:return
+                for attempt in range(3):
+                    try:
+                        if not getattr(local,'conn',None):
+                            conn=http.client.HTTPSConnection('perlasslots.com',context=tls,timeout=21)
+                            conn._create_connection=lambda addr,*a,**kw:socket.create_connection(('216.128.173.106',443),timeout=21)
+                            local.conn=conn
+                        local.conn.request('GET','/_country-promotion/'+k[len('assets/'):])
+                        res=local.conn.getresponse()
+                        content=res.read()
+                        assert res.status==200 and hashlib.sha256(content).hexdigest()==hashes[k],k
+                        write(target,content)
+                        return
+                    except Exception:
+                        local.conn=None
+                        if attempt==2:raise
+            with concurrent.futures.ThreadPoolExecutor(10) as pool:list(pool.map(fetch,sorted(missing)))
         for k,v in data.items():
             target=backup/'candidate'/k if k in inc else root/k
             assert target.resolve().is_relative_to((backup if k in inc else root).resolve())
             write(target,base64.b64decode(v))
             assert sha(target)==hashes[k]
+        assert all(sha(root/k)==v for k,v in hashes.items() if k not in inc)
         execute('docker','exec',edge,'nginx','-t')
     else:
         prior=json.loads(record.read_bytes())
@@ -94,7 +132,7 @@ with (root/'keeper.lock').open('a') as lock:
             print(json.dumps(dict(host=host,passed=sum(results.values()),total=len(results),failed=[d for d,v in results.items() if not v],results=results)))
             raise SystemExit
         assert action in ('deploy','rollback')
-        old={k:last['files'][k] for k in inc}
+        old={k:prior['inc'][k] for k in inc}
         wanted,expected=(hashes,old) if action=='deploy' else (old,hashes)
         source=backup/'candidate' if action=='deploy' else backup
         assert all(sha(root/k)==expected[k] and sha(source/k)==wanted[k] for k in inc)

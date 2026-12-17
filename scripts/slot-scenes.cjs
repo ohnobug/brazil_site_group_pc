@@ -3,7 +3,7 @@
 const fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process')
 const {chromium}=require(process.env.PLAYWRIGHT_PATH||'playwright')
 const root=path.resolve(__dirname,'..')
-const source=path.join(root,'public/slot-scenes-20261217'), output=path.join(root,'public/zodiac-20261217')
+const source=path.join(root,'public/slot-scenes-20261217'), output=path.join(root,'public/festival-20261217')
 const report=path.resolve(process.argv[2]), proofs=path.join(report,'proofs')
 const read=file=>JSON.parse(fs.readFileSync(path.join(root,file),'utf8'))
 const selected=read('deploy/per-site-ads-20261216/selected.json'), copy=read('deploy/per-site-ads-20261216/copy.json')
@@ -11,8 +11,8 @@ const theme={
  'koinseroja.com':'ox','agilaslots.com':'elephant','agosslots.com':'dog','perlasslots.com':'rabbit',
  'khulnaslots.com':'goat','akashslots.com':'dragon','akashslotsbd.com':'monkey','fichacarioca.com':'tiger'
 }
-const zodiac=["rat","ox","tiger","rabbit","dragon","snake","horse","goat","monkey","rooster","dog","pig"]
-const colors={ox:'#003530',rabbit:'#10124d',tiger:'#471025',elephant:'#300532',dragon:'#002838',snake:'#1d2813',pig:'#4b0a19',rat:'#001c39',horse:'#231828',monkey:'#162b16',rooster:'#350e24',goat:'#0b1543',dog:'#06234a'}
+const zodiac=["rat","ox","tiger","rabbit","dragon","snake","horse","goat","monkey","rooster","dog","pig","panda","leopard","lion","elephant"]
+const colors={panda:'#240053',leopard:'#0d124e',lion:'#410632',ox:'#003530',rabbit:'#10124d',tiger:'#471025',elephant:'#300532',dragon:'#002838',snake:'#1d2813',pig:'#4b0a19',rat:'#001c39',horse:'#231828',monkey:'#162b16',rooster:'#350e24',goat:'#0b1543',dog:'#06234a'}
 function input(file){return 'data:image/png;base64,'+fs.readFileSync(file).toString('base64')}
 function video(args){cp.execFileSync('ffmpeg',['-loglevel','error','-nostdin','-y',...args],{windowsHide:true})}
 const dims={wide:[1200,400],square:[640,640],tall:[480,640],icon:[144,144]}
@@ -21,9 +21,10 @@ async function make(page,code,scene,fmt,site,folder,stem){
  const [w,h]=dims[fmt],dark=colors[scene],name=site?site.domain+'-'+stem:stem
  const art=wide?(['ox','rabbit'].includes(scene)?scene+'wide':scene):scene+'mob'
  const img=input(path.join(source,art+'.png'))
- const mark=site?'<img src="'+input(path.join(root,'public/per-site-ads-20261216/references',code,code==='ID'?'wordmark.png':'logo.png'))+'">':data.brand
+ const mark=site?'<img src="'+input(path.join(root,'public/per-site-ads-20261216/references',code,code==='ID'?'wordmark.png':'logo.png'))+'">':'<span>'+data.brand+'</span>'
  const headline=data.headlines[0],cta=data.buttons[0]
  const focus={ox:'54% 32%',rabbit:'60% 36%',tiger:'63% 35%',elephant:'59% 37%',rat:'53% 36%',pig:'55% 38%',rooster:'52% 33%'}[scene]||'50% 35%'
+ const tone=['rabbit','pig','lion','horse','rooster','tiger'].includes(scene)?['#9b112b','#ff531f','#ffeb65','#ffb235']:['panda','leopard','goat','rat','dog'].includes(scene)?['#4b127e','#842cee','#73faff','#1dc4ff']:['#064a43','#13925f','#fff69b','#83ff9a']
  const style=`
  *{box-sizing:border-box}body{width:100vw;height:100vh;margin:0;color:white;overflow:hidden;background:${dark};font-family:Arial,"Nirmala UI",sans-serif}
  .scene,.shade{position:absolute;width:100%;height:100%;inset:0;object-fit:cover}
@@ -51,24 +52,36 @@ async function make(page,code,scene,fmt,site,folder,stem){
  .cta{top:505px;height:72px;padding:0 20px;font-size:${tall?25:30}px;min-width:64%}
  small{top:598px;font-size:${tall?17:19}px}
  ${scene==='elephant'&&tall?'.scene{object-position:52% center}':''}
- `}`
+ `}
+ .brand,h1{font-family:"Segoe UI Black","Arial Black","Nirmala UI",sans-serif;font-weight:900;letter-spacing:-.025em;isolation:isolate}
+ .brand{font-style:italic;font-size:${wide?68:46}px;color:#fff2ae;text-shadow:0 3px #ba4602,0 7px #571432,0 9px 12px #000c;transform:${wide?'':'translateX(-50%)'} rotate(-3deg)}
+ .brand:not(:has(img)),h1{color:transparent;text-shadow:none}.brand span,h1 span{display:block;position:relative;background:linear-gradient(#fff 12%,#fffbd6 33%,#ffcf40 51%,#ffa629 55%,#fff57e 84%);background-clip:text;color:transparent;text-shadow:none}
+ .brand:not(:has(img)):before,h1:before{content:attr(data-word);position:absolute;inset:0;z-index:-1;color:transparent;-webkit-text-stroke:7px ${tone[0]};text-shadow:0 6px 0 ${tone[0]},0 9px 0 #381026,0 11px 13px #100223d9}
+ h1{font-style:${code==='BD'?'normal':'italic'};font-size:${wide?66:tall?47:53}px;transform:${wide?'':'translateX(-50%)'} rotate(-3deg)}h1 span{background-image:linear-gradient(#fff 22%,#fffddd 43%,${tone[2]} 59%,${tone[3]} 80%,#fffbee 91%)}h1{padding-inline:10px;overflow:visible}
+ .brand{padding-inline:10px;width:max-content}
+ .brand:has(img){width:${wide?290:235}px}
+ .brand:not(:has(img)):before,h1:before{padding-inline:10px}
+ .cta{border-radius:40px;border:3px solid #fff79b;color:white;background:linear-gradient(${tone[1]},${tone[0]});box-shadow:0 4px #e38716,0 7px 1px #4a1406,0 9px 24px #180329;text-shadow:0 2px 3px #30052a}
+ .lit .cta{color:#381630;text-shadow:none}
+ ${wide?'.brand{left:36px;top:29px}h1{left:36px;top:126px}.cta{top:242px}':'.brand{top:343px;transform:translateX(-50%) rotate(-2deg)}h1{top:412px;transform:translateX(-50%) rotate(-2deg)}'}
+ `
  await page.setViewportSize({width:w,height:h})
- await page.setContent('<!DOCTYPE html><html lang="'+data.language+'"><meta charset="utf-8"><style>'+style+'</style><body><img class="scene" src="'+img+'">'+(icon?'':'<div class="shade"></div><div class="brand">'+mark+'</div><h1>'+headline+'</h1><div class="cta">'+cta+'</div><small>'+data.notice+'</small>'))
+ await page.setContent('<!DOCTYPE html><html lang="'+data.language+'"><meta charset="utf-8"><style>'+style+'</style><body><img class="scene" src="'+img+'">'+(icon?'':'<div class="shade"></div><div class="brand" data-word="'+data.brand+'">'+mark+'</div><h1 data-word="'+headline+'"><span>'+headline+'</span></h1><div class="cta">'+cta+'</div><small>'+data.notice+'</small>'))
  await page.evaluate(async()=>{await document.fonts.ready;await Promise.all([...document.images].map(x=>x.decode()))})
  if(!icon){
-  if(!wide)await page.addStyleTag({content:'.scene{object-position:center 34%;transform-origin:center 34%;transform:scale('+(['rat','goat','snake','horse','monkey','rooster','pig'].includes(scene)?(tall?1.18:1.30):(tall?1:1.11))+')}'})
+  if(!wide&&!['panda','leopard','lion'].includes(scene))await page.addStyleTag({content:'.scene{object-position:center 34%;transform-origin:center 34%;transform:scale('+(['rat','goat','snake','horse','monkey','rooster','pig'].includes(scene)?(tall?1.18:1.30):(tall?1:1.11))+')}'})
   const fits=await page.evaluate(({wide,code})=>{
    for(const sel of ['h1','.cta','.brand','small']){
     const el=document.querySelector(sel)
-    const max=wide?(code==='BR'?391:code==='BD'?397:415):innerWidth-44
+    const max=wide?(code==='BR'?433:code==='BD'?440:456):innerWidth-44
     for(let s=parseFloat(getComputedStyle(el).fontSize);s>=15&&(el.getBoundingClientRect().width>max||el.scrollWidth>max);s--){el.style.fontSize=s+'px'}
    }
    const boxes=['.brand','h1','.cta','small'].map(sel=>document.querySelector(sel).getBoundingClientRect())
    return boxes.every((box,i)=>box.left>=0&&box.right<=innerWidth+1&&box.bottom<=innerHeight&&(!i||box.top>boxes[i-1].bottom))
   },{wide,code})
-  if(!fits)throw Error('Overlap: '+name)
+  if(!fits)throw Error('Overlap: '+name+' '+await page.evaluate(()=>['.brand','h1','.cta','small'].map(k=>{let r=document.querySelector(k).getBoundingClientRect();return [r.top,r.bottom]})))
  }
- if(icon)await page.addStyleTag({content:'.scene{transform-origin:'+focus+';transform:scale('+(1.5)+')}'})
+ if(icon&&!['panda','leopard','lion'].includes(scene))await page.addStyleTag({content:'.scene{transform-origin:'+focus+';transform:scale('+(1.5)+')}'})
  const tmp=path.join(proofs,name+'-')
  await page.screenshot({path:tmp+'0.png'})
  video(['-i',tmp+'0.png','-c:v','libwebp','-quality','93',path.join(folder,stem+'-a.webp')])
@@ -99,7 +112,7 @@ async function run(){
   const shard=Number(process.argv[3]||0),count=Number(process.argv[4]||1)
   for(let j=shard;j<jobs.length;j+=count){
    const job=jobs[j]
-   if(process.env.ONLY_SCENE&&process.env.ONLY_SCENE!==job[1])continue
+   if(process.env.ONLY_SCENE&&!process.env.ONLY_SCENE.split(',').includes(job[1]))continue
    await make(page,...job)
    if(j%16<count)console.log(j,job[1])
   }

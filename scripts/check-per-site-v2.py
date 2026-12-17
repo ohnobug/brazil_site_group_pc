@@ -2,12 +2,12 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 from PIL import Image
 import json
-ROOT=Path(__file__).resolve().parents[1];OUT=Path('E:/brazil_site_group/reports/fullbleed-slot-art-20261217');READY=ROOT/'public/zodiac-20261217/sites';selected=json.loads((ROOT/'deploy/per-site-ads-20261216/selected.json').read_text(encoding='utf8'));markets=json.loads((ROOT/'deploy/promotions-20261216/markets.json').read_text(encoding='utf8'));lookup={s['domain']:s for s in selected};catalog={}
+ROOT=Path(__file__).resolve().parents[1];OUT=Path('E:/brazil_site_group/reports/festival-20261217');READY=ROOT/'public/festival-20261217/sites';selected=json.loads((ROOT/'deploy/per-site-ads-20261216/selected.json').read_text(encoding='utf8'));markets=json.loads((ROOT/'deploy/promotions-20261216/markets.json').read_text(encoding='utf8'));lookup={s['domain']:s for s in selected};catalog={}
 for host in {s['host'] for s in selected}:catalog.update(json.loads((READY/host/'manifest.json').read_text(encoding='utf8')))
 for s in selected:
  for fmt in ['pc','mobile']:
   with Image.open(READY/s['host']/s['domain']/(fmt+'.gif')) as im:assert im.n_frames==2 and im.info['duration']==1200
-for gif in (ROOT/'public/zodiac-20261217').rglob('*.gif'):
+for gif in (ROOT/'public/festival-20261217').rglob('*.gif'):
  with Image.open(gif) as im:
   assert im.n_frames==2 and im.info['duration']==1200,gif
   im.seek(1); im.load()
@@ -27,9 +27,9 @@ with sync_playwright() as p:
     errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
     def route(r):
      url=r.request.url
-     if '/zodiac-20261217/sites/manifest.json' in url:r.fulfill(content_type='application/json',body=json.dumps(catalog));return
-     if '/zodiac-20261217/sites/' in url:
-      suffix=url.split('/zodiac-20261217/sites/')[1].split('?')[0];domain,name=suffix.split('/');file=READY/lookup[domain]['host']/domain/name;r.fulfill(content_type='image/gif' if name.endswith('.gif') else 'image/webp',body=file.read_bytes());return
+     if '/festival-20261217/sites/manifest.json' in url:r.fulfill(content_type='application/json',body=json.dumps(catalog));return
+     if '/festival-20261217/sites/' in url:
+      suffix=url.split('/festival-20261217/sites/')[1].split('?')[0];domain,name=suffix.split('/');file=READY/lookup[domain]['host']/domain/name;r.fulfill(content_type='image/gif' if name.endswith('.gif') else 'image/webp',body=file.read_bytes());return
      if '/_country-promotion/' in url:
       name=url.split('/_country-promotion/')[1].split('?')[0];file=ROOT/'public/promotions-20261216'/Path(name).name if name.endswith(('.js','.css')) else ROOT/'public'/name;r.fulfill(content_type='application/javascript' if name.endswith('.js') else 'text/css' if name.endswith('.css') else 'image/gif' if name.endswith('.gif') else 'image/webp',body=file.read_bytes());return
      r.fulfill(content_type='text/html',body=fixture)

@@ -4,7 +4,7 @@ if(!root||window.countryPromotionReady)return;
 window.countryPromotionReady=true;
 const campaign=root.querySelector('a'),copy=JSON.parse(root.dataset.copy);
 const host=location.hostname.replace(/^www\./,'').toLowerCase();
-const base='/_country-promotion/zodiac-20261217/';
+const base='/_country-promotion/festival-20261217/';
 const siteBase=base+'sites';
 const filipino=root.dataset.countryPromotion==='PH'&&/^(fil|tl)(-|$)/i.test(document.documentElement.lang);
 if(filipino){
@@ -25,11 +25,11 @@ const main=[...document.querySelectorAll('main,[role="main"],.main-content,.page
 const brands={ID:'K234.BET',PH:'A45.APP',BD:'600VIP.COM',BR:'H456.COM'};
 const brand=siteCreative?.brand||brands[root.dataset.countryPromotion];
 const countryCode=filipino?'fil':root.dataset.countryPromotion.toLowerCase();
-const animals=['rat','ox','tiger','rabbit','dragon','snake','horse','goat','monkey','rooster','dog','pig'];
+const animals=['rat','ox','tiger','rabbit','dragon','snake','horse','goat','monkey','rooster','dog','pig','panda','leopard','lion','elephant'];
 const first=siteCreative?.scene||animals[hash%animals.length];
 const creative=siteCreative?'site-v2-'+host+'-zodiac-'+first:'zodiac-'+first+'-wide';
 const other=animals.filter(k=>k!==first);
-const nextAnimal=offset=>other[(Math.floor(hash/12)+offset)%other.length];
+const nextAnimal=offset=>other[(Math.floor(hash/animals.length)+offset)%other.length];
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const art=(animal,format,still=false,custom=false)=>{
  const ext=still?'-a.webp':'.gif';
@@ -64,7 +64,7 @@ window.countryPromotionAssetsReady=true;
 document.documentElement.dataset.promotionCountry=root.dataset.countryPromotion;
 const pending=[];
 function flush(){if(window.umami&&typeof window.umami.track==='function'){while(pending.length){const [name,data]=pending.shift();try{window.umami.track(name,data)}catch{}}return true}return false}
-function track(name,placement,asset=creative){if(pending.length<100)pending.push([name,{country:root.dataset.countryPromotion,brand,creative:asset,copyVersion:'zodiac-20261217',layout:siteCreative?'per-site-v2-'+siteCreative.family:'expanded-slots-v3',variant,placement}]);flush()}
+function track(name,placement,asset=creative){if(pending.length<100)pending.push([name,{country:root.dataset.countryPromotion,brand,creative:asset,copyVersion:'festival-20261217',layout:siteCreative?'per-site-v2-'+siteCreative.family:'expanded-slots-v3',variant,placement}]);flush()}
 let flushAttempts=0;const flushTimer=setInterval(()=>{if(flush()||++flushAttempts>=60)clearInterval(flushTimer)},500);
 document.addEventListener('click',e=>{const a=e.target instanceof Element?e.target.closest('a'):null;if(a&&a.href===campaign.href&&a.rel.includes('sponsored')){const unit=a.closest('[data-promotion-placement]');track('promotion_click',unit?.dataset.promotionPlacement||'content',unit?.dataset.adCreative||creative)}},{passive:true,capture:true});
 const viewIO='IntersectionObserver' in window?new IntersectionObserver(entries=>{for(const e of entries){if(e.isIntersecting){track('promotion_view',e.target.dataset.promotionPlacement,e.target.dataset.adCreative||creative);viewIO.unobserve(e.target)}}},{threshold:.5}):null;
