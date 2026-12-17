@@ -9,7 +9,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 hosts = {'46.250.237.49':('brazil-site-group','nginx','brazil-site-group-nginx-1'),
          '216.128.173.106':('brazil-site-group','nginx','brazil-site-group-production-nginx-1'),
          '217.216.112.216':('br-id100','conf','br-id100-edge')}
-version='slots-20261217'
+version='zodiac-20261217'
 commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=BASE,text=True).strip()
 promotions=BASE/'deploy/promotions-20261216'
 art=BASE/'public'/version
@@ -39,8 +39,8 @@ base=Path('/opt')/folder
 gateway=base/conf
 root=gateway/'promotions-20261216'
 backup=base/'backups'/version
-last=json.loads((base/'backups/per-site-v2-20261216/deploy-result.json').read_bytes())
-assert last['release']=='2435472b744a5eb7a919c410f59ee5293107a5f6'
+last=json.loads((base/'backups/slots-20261217/deploy.json').read_bytes())
+assert last['release']=='fbdcc93222bd23ef7e6b69a0b7ff1729170f9709'
 inc=[k for k in hashes if k.endswith('.inc')]
 def sha(f):return hashlib.sha256(f.read_bytes()).hexdigest()
 def write(p,content,mode=0o644):
@@ -69,7 +69,7 @@ with (root/'keeper.lock').open('a') as lock:
     snapshot=dict(host=host,previous=last['release'],image=info['Config']['Image'],imageId=info['Image'],container=info['Id'],gateway=before)
     record=backup/'before.json'
     if action=='stage':
-        assert all(sha(root/k)==v['after'] for k,v in last['files'].items())
+        assert all(sha(root/k)==v for k,v in last['files'].items())
         backup.mkdir(exist_ok=True,mode=0o700)
         assert not (backup/'deploy.json').exists()
         if record.exists():assert json.loads(record.read_bytes())==snapshot
@@ -94,7 +94,7 @@ with (root/'keeper.lock').open('a') as lock:
             print(json.dumps(dict(host=host,passed=sum(results.values()),total=len(results),failed=[d for d,v in results.items() if not v],results=results)))
             raise SystemExit
         assert action in ('deploy','rollback')
-        old={k:last['files'][k]['after'] for k in inc}
+        old={k:last['files'][k] for k in inc}
         wanted,expected=(hashes,old) if action=='deploy' else (old,hashes)
         source=backup/'candidate' if action=='deploy' else backup
         assert all(sha(root/k)==expected[k] and sha(source/k)==wanted[k] for k in inc)

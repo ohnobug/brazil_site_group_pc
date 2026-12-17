@@ -35,3 +35,9 @@
 
 .cp-dual .cp-side-art{display:block!important;background-size:contain!important;background-position:center!important}
 @media(max-width:760px){.cp-banner picture img,.cp-wide picture img{aspect-ratio:1!important}}
+
+.cp-mobile-link span{min-width:0;line-height:1.3!important;text-align:left}
+.cp-mobile-link b{display:block!important;font:700 12px/1.35 system-ui,sans-serif!important;color:white!important;margin:3px 0!important}
+.cp-mobile-link strong{margin-top:1px!important}
+.cp-mobile-link img{flex:none!important}
+.cp-dual .cp-side-art,html[data-per-site-ad] .cp-dual .cp-side-art{margin:6px auto!important;width:100%!important;aspect-ratio:3/4;height:auto!important;background-size:100% 100%!important}
