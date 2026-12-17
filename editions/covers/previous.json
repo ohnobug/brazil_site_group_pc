@@ -1,0 +1,66 @@
+{
+  "home": "editions-20261217-62a8ba71eb",
+  "code": "301d0f15a3277d3bdb78b92088c01ccea0edea1c",
+  "ads": "slots-gallery-20261217",
+  "adCode": "26fc46b0ba34b42307b8f9c52bfa8d5c803c7b75",
+  "sites": 614,
+  "excluded": [
+    "telamundo.com.br"
+  ],
+  "gateways": {
+    "216.128.173.106": {
+      "edge": "brazil-site-group-production-nginx-1",
+      "image": "nginx:1.28-alpine",
+      "imageId": "sha256:a8b39bd9cf0f83869a2162827a0caf6137ddf759d50a171451b335cecc87d236",
+      "container": "5e6892ad0b28ba34867596529558fdc3fcc32cd137f3234b3f2d3671a50e4a52",
+      "version": "4537b1d067e01617d1596e927a2f8345f6e4acbf",
+      "includes": {
+        "ID.inc": "1d6c430716e35b0b5442690448b33ba9445d94acd1ce7d5c8d0f951dda3e6b19",
+        "ID-server.inc": "94a47002a97dd96d09071559bdd00ce2e3acc4050cabe113de9d2bda1c010d08",
+        "PH.inc": "299ab8b2ead1454b9271591e1d09d3eab1358eac47650720266d16f132ee5b8e",
+        "PH-server.inc": "6ac9c7ce5bed9685f6a7b677a69dfaed4eeabbe48ca6c3ba2712c5e08511957c",
+        "BD.inc": "9175a7baa060697db8120cd938453658e47892b6875ce3361d0a5a6c8795cd77",
+        "BD-server.inc": "3524b1a2efaaa7ee225985a6aad9548b25ca969753a54508e534adcc306b61f4",
+        "BR.inc": "9feb4721fa4bd11511dbdc899c7a5fd9a1b68918e75a146bbfe63bab9a223e76",
+        "BR-server.inc": "30a8c57469073dc7a27a7c9531c9d8d03cd6589d5612d44a8a755adbf927953e"
+      },
+      "map": "201025ca0840d8ad78527d62e494f3d04db7e980395b83b6562a55a288c1b60a"
+    },
+    "217.216.112.216": {
+      "edge": "br-id100-edge",
+      "image": "nginx:alpine",
+      "imageId": "sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8",
+      "container": "029f7543027d8a6cdcaa231c8ad578beb6a04685d5bae5d51453e607599d9e3d",
+      "version": "4537b1d067e01617d1596e927a2f8345f6e4acbf",
+      "includes": {
+        "ID.inc": "1d6c430716e35b0b5442690448b33ba9445d94acd1ce7d5c8d0f951dda3e6b19",
+        "ID-server.inc": "94a47002a97dd96d09071559bdd00ce2e3acc4050cabe113de9d2bda1c010d08",
+        "PH.inc": "299ab8b2ead1454b9271591e1d09d3eab1358eac47650720266d16f132ee5b8e",
+        "PH-server.inc": "6ac9c7ce5bed9685f6a7b677a69dfaed4eeabbe48ca6c3ba2712c5e08511957c",
+        "BD.inc": "9175a7baa060697db8120cd938453658e47892b6875ce3361d0a5a6c8795cd77",
+        "BD-server.inc": "3524b1a2efaaa7ee225985a6aad9548b25ca969753a54508e534adcc306b61f4",
+        "BR.inc": "9feb4721fa4bd11511dbdc899c7a5fd9a1b68918e75a146bbfe63bab9a223e76",
+        "BR-server.inc": "30a8c57469073dc7a27a7c9531c9d8d03cd6589d5612d44a8a755adbf927953e"
+      },
+      "map": "2a773a4a6e33e5ee1f5d06e88e7ead67697d1dce308dc580e26b14eef04e9008"
+    },
+    "46.250.237.49": {
+      "edge": "brazil-site-group-nginx-1",
+      "image": "nginx:1.28-alpine",
+      "imageId": "sha256:a8b39bd9cf0f83869a2162827a0caf6137ddf759d50a171451b335cecc87d236",
+      "container": "9622ccee82c0bf3119c3864fc1f41581adddc77f5c94e2f9a8b7d4933bb471f0",
+      "version": "4537b1d067e01617d1596e927a2f8345f6e4acbf",
+      "includes": {
+        "ID.inc": "1d6c430716e35b0b5442690448b33ba9445d94acd1ce7d5c8d0f951dda3e6b19",
+        "ID-server.inc": "94a47002a97dd96d09071559bdd00ce2e3acc4050cabe113de9d2bda1c010d08",
+        "PH.inc": "299ab8b2ead1454b9271591e1d09d3eab1358eac47650720266d16f132ee5b8e",
+        "PH-server.inc": "6ac9c7ce5bed9685f6a7b677a69dfaed4eeabbe48ca6c3ba2712c5e08511957c",
+        "BD.inc": "9175a7baa060697db8120cd938453658e47892b6875ce3361d0a5a6c8795cd77",
+        "BD-server.inc": "3524b1a2efaaa7ee225985a6aad9548b25ca969753a54508e534adcc306b61f4",
+        "BR.inc": "9feb4721fa4bd11511dbdc899c7a5fd9a1b68918e75a146bbfe63bab9a223e76",
+        "BR-server.inc": "30a8c57469073dc7a27a7c9531c9d8d03cd6589d5612d44a8a755adbf927953e"
+      },
+      "map": "99060132e8f6e91469874bcca1b2c56fc9edf0ce34ecd6d1d3d64a3c000cddae"
+    }
+  }
+}
