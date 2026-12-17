@@ -27,6 +27,17 @@ def connect(host,data):
 def one(host):
     items=[d for d,a in inv.items()if a['host']==host]
     folder=out/mode;folder.mkdir(parents=True,exist_ok=True)
+    def reading(rollback=False):
+        c=config['hosts'][host]
+        payload=dict(host=host,edge=c['edge'],container=c['container'],before=config['reading_maps'][host],version=(out/'version.txt').read_text().strip(),rollback=rollback,
+                     revision=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),folder='/opt/br-id100/conf' if host==third else '/opt/brazil-site-group/nginx')
+        program='globals().update('+repr(payload)+')'+chr(10)+Path('lead/reading.py').read_text(encoding='utf8')
+        record=json.loads(''.join(connect(host,program)))
+        (out/(('restore-' if rollback else '')+'reading-'+host+'.json')).write_text(json.dumps(record))
+        print(host,'reading',record['credits'],record['pages'],flush=True)
+    if mode=='reading':
+        reading();return
+    if mode=='rollback' and host in config.get('reading_maps',{}):reading(True)
     if mode in ('stage','activate','verify','rollback','publish','release'):
         version=(out/'version.txt').read_text().strip()
         names=['site.css','site.js']+[p.name for p in Path('lead/assets').glob('*.webp')]
@@ -46,9 +57,11 @@ def one(host):
             print(host,op,version,record.get('passed',''),record.get('failed',[])[:5],flush=True)
             assert not record.get('failed')
         if mode!='release':return
+        if host in config.get('reading_maps',{}):reading()
         folder=out/'crawl-after';folder.mkdir(exist_ok=True)
     if mode.startswith('crawl') or mode=='release':
         if folder.name=='crawl-after':items=[d for d in items if d not in ('brasilgiro.com','mapadosslots.com.br')]
+        if mode=='crawl-verify-br':items=[d for d in items if inv[d]['country']=='巴西' and d not in ('brasilgiro.com','mapadosslots.com.br') and any(x[1] in ['pgsoft.com','pragmaticplay.com'] for x in json.loads((out/'crawl-after'/(d+'.json')).read_bytes())['links'])]
         if mode.startswith('crawl-large'):items=[d for d in items if d in ('mapadosslots.com.br','brasilgiro.com')]
         items=[d for d in items if not (folder/(d+'.json')).exists()]
         if not items:return
