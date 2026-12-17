@@ -2,7 +2,10 @@ import json,re,hashlib,subprocess,fcntl,tempfile,os,sys
 from pathlib import Path
 ROOT=Path(sys.argv[1]);EDGE=sys.argv[2]
 config=json.loads((ROOT/'promotions-20261216/config.json').read_text())
-regions=config['regions'];codes={'巴西':'BR','印度尼西亚':'ID','菲律宾':'PH','孟加拉国':'BD'}
+regions=config['regions']
+# TelaMundo is an independent, ad-free Portuguese game magazine.
+regions.pop('telamundo.com.br', None)
+codes={'巴西':'BR','印度尼西亚':'ID','菲律宾':'PH','孟加拉国':'BD'}
 def blocks(s):
  for m in re.finditer(r'(?m)^server\s*\{',s):
   start=m.start();i=m.end();depth=1;quote=None;esc=False
