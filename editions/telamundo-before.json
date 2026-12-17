@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-17",
+  "domain": "telamundo.com.br",
+  "edge": "brazil-site-group-production-nginx-1",
+  "container": "brazil-telamundo-editor",
+  "image": "brazil-telamundo-patchy:84bc2d00105004009b9fae5332235940c75f0405",
+  "imageId": "sha256:4bfe6beae31f04ea03907c44b4dd5e40f732cc7fe52adc9c7680c4a9bd43a7a3",
+  "restart": "unless-stopped",
+  "edition": "editions-20261217-62a8ba71eb",
+  "portalMap": "201025ca0840d8ad",
+  "analytics": "4aec39e6-f0a2-571e-bd8a-59b2c539c2af"
+}
