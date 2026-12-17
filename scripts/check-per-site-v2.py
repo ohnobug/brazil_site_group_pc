@@ -15,7 +15,7 @@ for gif in (ROOT/'public/zodiac-20261217').rglob('*.gif'):
 results=[]
 with sync_playwright() as p:
  b=p.chromium.launch(channel='chrome',headless=True)
- for site in selected+[{'domain':k+'.test','country':('PH' if k=='fil' else k.upper())} for k in ('ph','fil','bd','br','id')]:
+ for site in selected+[{'domain':'ph15.test','country':'PH'}]+[{'domain':k+'.test','country':('PH' if k=='fil' else k.upper())} for k in ('ph','fil','bd','br','id')]:
   for width in [390,1440]:
    for kind in (['home','article'] if site['domain'] in lookup else ['home']):
     country=site['country'];fragment=(ROOT/'deploy/promotions-20261216'/(country+'.inc')).read_text(encoding='utf8').split("sub_filter '</html>' '",1)[1].rsplit("';",1)[0]
@@ -24,6 +24,7 @@ with sync_playwright() as p:
     fixture='<html><head><meta charset="utf-8"><style>body{margin:0;padding:16px}main{max-width:1000px;margin:auto}p{line-height:1.7}nav{display:flex;flex-wrap:wrap}</style></head><body><header><nav>Navigation</nav></header><main>'+content+'</main>'+fragment+'</body></html>'
     if site['domain']=='fil.test':fixture=fixture.replace('<html>','<html lang="fil-PH">')
     page=b.new_page(viewport={'width':width,'height':900})
+    errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
     def route(r):
      url=r.request.url
      if '/zodiac-20261217/sites/manifest.json' in url:r.fulfill(content_type='application/json',body=json.dumps(catalog));return
@@ -43,7 +44,7 @@ with sync_playwright() as p:
      page.locator('#country-promotion a').click();assert any(e['n']=='promotion_click' and e['d']['creative'].startswith('site-v2-') for e in page.evaluate('events'))
      page.emulate_media(reduced_motion='reduce');page.wait_for_function('(suffix)=>document.querySelector("#country-promotion img").currentSrc.endsWith(suffix)',arg='/'+('mobile' if width==390 else 'pc')+'-a.webp')
     else:
-     prefix=site['domain'].split('.')[0]
+     prefix='ph' if site['domain']=='ph15.test' else site['domain'].split('.')[0]
      assert prefix+'-'+page.locator('#country-promotion').get_attribute('data-animal')+('-square.gif' if width==390 else '-wide.gif') in image.evaluate('(n)=>n.currentSrc')
      assert not page.locator('html').get_attribute('data-per-site-ad')
     copy=json.loads((ROOT/'deploy/per-site-ads-20261216/copy.json').read_text(encoding='utf8'))['FIL' if site['domain']=='fil.test' else country]
@@ -56,6 +57,14 @@ with sync_playwright() as p:
     assert page.locator('#country-promotion a').get_attribute('href')==markets[country]['url']
     assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
     assert not page.locator('details:not([open]) #country-promotion').count()
+    if site['domain']=='ph15.test':
+     page.set_viewport_size({'width':1800,'height':950})
+     sides=page.locator('.cp-side-art')
+     assert sides.count()==2 and sides.first.is_visible() and sides.last.is_visible()
+     urls=sides.evaluate_all('(nodes)=>nodes.map(n=>n.style.backgroundImage)')
+     assert len(set(urls))==2 and all('-tall.gif' in v for v in urls)
+     assert page.locator('#country-promotion').is_hidden()
+    assert not errors,errors
     results.append({'domain':site['domain'],'country':country,'width':width,'page':kind,'passed':True});page.close()
  b.close()
 (OUT/'browser-v2-tests.json').write_text(json.dumps(results,indent=2),encoding='utf8');print(json.dumps({'cases':len(results),'allPassed':True,'liveEvents':0}))

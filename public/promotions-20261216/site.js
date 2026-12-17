@@ -122,9 +122,9 @@ for(const side of ['left','right']){
  const close=document.createElement('button');close.type='button';close.className='cp-close';close.setAttribute('aria-label',copy.close);close.textContent='×';
  close.addEventListener('click',()=>{track('promotion_close',side);floating.remove();try{sessionStorage.setItem(key,'1')}catch{}});
  const label=document.createElement('small');label.textContent=copy.ad+' · '+copy.notice;
- const art=link('cp-side-art','');art.setAttribute('aria-label',copy.alt);art.style.backgroundImage='url("'+art(nextAnimal(side==='left'?4:5),'tall',reduced)+'")';
+ const sideArt=link('cp-side-art','');sideArt.setAttribute('aria-label',copy.alt);sideArt.style.backgroundImage='url("'+art(nextAnimal(side==='left'?4:5),'tall',reduced)+'")';
  const title=document.createElement('strong');title.textContent=copy.alt.split('—')[0].trim();
- floating.append(close,label,art,title,link('cp-float-link',copy.entry));document.body.append(floating);observe(floating,'side-'+side);sides.push(floating);
+ floating.append(close,label,sideArt,title,link('cp-float-link',copy.entry));document.body.append(floating);observe(floating,'side-'+side);sides.push(floating);
 }
 function fitSides(){
  const wide=matchMedia('(min-width:1640px)').matches;
