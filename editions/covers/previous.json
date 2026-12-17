@@ -13,16 +13,16 @@
       "image": "nginx:1.28-alpine",
       "imageId": "sha256:a8b39bd9cf0f83869a2162827a0caf6137ddf759d50a171451b335cecc87d236",
       "container": "5e6892ad0b28ba34867596529558fdc3fcc32cd137f3234b3f2d3671a50e4a52",
-      "version": "4537b1d067e01617d1596e927a2f8345f6e4acbf",
+      "version": "8a9bf66b91317496326eef163cb3706f3d90855a",
       "includes": {
-        "ID.inc": "1d6c430716e35b0b5442690448b33ba9445d94acd1ce7d5c8d0f951dda3e6b19",
-        "ID-server.inc": "94a47002a97dd96d09071559bdd00ce2e3acc4050cabe113de9d2bda1c010d08",
-        "PH.inc": "299ab8b2ead1454b9271591e1d09d3eab1358eac47650720266d16f132ee5b8e",
-        "PH-server.inc": "6ac9c7ce5bed9685f6a7b677a69dfaed4eeabbe48ca6c3ba2712c5e08511957c",
-        "BD.inc": "9175a7baa060697db8120cd938453658e47892b6875ce3361d0a5a6c8795cd77",
-        "BD-server.inc": "3524b1a2efaaa7ee225985a6aad9548b25ca969753a54508e534adcc306b61f4",
-        "BR.inc": "9feb4721fa4bd11511dbdc899c7a5fd9a1b68918e75a146bbfe63bab9a223e76",
-        "BR-server.inc": "30a8c57469073dc7a27a7c9531c9d8d03cd6589d5612d44a8a755adbf927953e"
+        "ID.inc": "c74b831298aeeb7e27d0380446c8ad17202ba64930e86dddaa3d295c3dfbe533",
+        "ID-server.inc": "f939a6025fe31ae9e19e72ce355a0ded233658868495ab4fd09c6bae55003cd0",
+        "PH.inc": "0d465539de924e882c7e6a7b0a7753a7fc8e16bf8b41c08827cbdf83fccdd83e",
+        "PH-server.inc": "19f20a5c55e4f0e914a768205a84cc40f923ac4f765de4e9645be7d3998fac05",
+        "BD.inc": "8da1811e0da238b0bb3c7335ada5985428f9995dd6cc1069943ad4a7059f3a9c",
+        "BD-server.inc": "31dfd78ecec662fc427353356e8bd066cf2e1a826f084435ca6c1575522076f9",
+        "BR.inc": "02c5748de38bf53baab7ff956b7613b6770286a9358832c69f76261a5e0e8655",
+        "BR-server.inc": "a1679a29c8c3d29c3f2e6f4c741b2f6c301386b373ced3a0e9892ec56c390bf9"
       },
       "map": "201025ca0840d8ad78527d62e494f3d04db7e980395b83b6562a55a288c1b60a"
     },
@@ -31,16 +31,16 @@
       "image": "nginx:alpine",
       "imageId": "sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8",
       "container": "029f7543027d8a6cdcaa231c8ad578beb6a04685d5bae5d51453e607599d9e3d",
-      "version": "4537b1d067e01617d1596e927a2f8345f6e4acbf",
+      "version": "8a9bf66b91317496326eef163cb3706f3d90855a",
       "includes": {
-        "ID.inc": "1d6c430716e35b0b5442690448b33ba9445d94acd1ce7d5c8d0f951dda3e6b19",
-        "ID-server.inc": "94a47002a97dd96d09071559bdd00ce2e3acc4050cabe113de9d2bda1c010d08",
-        "PH.inc": "299ab8b2ead1454b9271591e1d09d3eab1358eac47650720266d16f132ee5b8e",
-        "PH-server.inc": "6ac9c7ce5bed9685f6a7b677a69dfaed4eeabbe48ca6c3ba2712c5e08511957c",
-        "BD.inc": "9175a7baa060697db8120cd938453658e47892b6875ce3361d0a5a6c8795cd77",
-        "BD-server.inc": "3524b1a2efaaa7ee225985a6aad9548b25ca969753a54508e534adcc306b61f4",
-        "BR.inc": "9feb4721fa4bd11511dbdc899c7a5fd9a1b68918e75a146bbfe63bab9a223e76",
-        "BR-server.inc": "30a8c57469073dc7a27a7c9531c9d8d03cd6589d5612d44a8a755adbf927953e"
+        "ID.inc": "c74b831298aeeb7e27d0380446c8ad17202ba64930e86dddaa3d295c3dfbe533",
+        "ID-server.inc": "f939a6025fe31ae9e19e72ce355a0ded233658868495ab4fd09c6bae55003cd0",
+        "PH.inc": "0d465539de924e882c7e6a7b0a7753a7fc8e16bf8b41c08827cbdf83fccdd83e",
+        "PH-server.inc": "19f20a5c55e4f0e914a768205a84cc40f923ac4f765de4e9645be7d3998fac05",
+        "BD.inc": "8da1811e0da238b0bb3c7335ada5985428f9995dd6cc1069943ad4a7059f3a9c",
+        "BD-server.inc": "31dfd78ecec662fc427353356e8bd066cf2e1a826f084435ca6c1575522076f9",
+        "BR.inc": "02c5748de38bf53baab7ff956b7613b6770286a9358832c69f76261a5e0e8655",
+        "BR-server.inc": "a1679a29c8c3d29c3f2e6f4c741b2f6c301386b373ced3a0e9892ec56c390bf9"
       },
       "map": "2a773a4a6e33e5ee1f5d06e88e7ead67697d1dce308dc580e26b14eef04e9008"
     },
@@ -49,18 +49,19 @@
       "image": "nginx:1.28-alpine",
       "imageId": "sha256:a8b39bd9cf0f83869a2162827a0caf6137ddf759d50a171451b335cecc87d236",
       "container": "9622ccee82c0bf3119c3864fc1f41581adddc77f5c94e2f9a8b7d4933bb471f0",
-      "version": "4537b1d067e01617d1596e927a2f8345f6e4acbf",
+      "version": "8a9bf66b91317496326eef163cb3706f3d90855a",
       "includes": {
-        "ID.inc": "1d6c430716e35b0b5442690448b33ba9445d94acd1ce7d5c8d0f951dda3e6b19",
-        "ID-server.inc": "94a47002a97dd96d09071559bdd00ce2e3acc4050cabe113de9d2bda1c010d08",
-        "PH.inc": "299ab8b2ead1454b9271591e1d09d3eab1358eac47650720266d16f132ee5b8e",
-        "PH-server.inc": "6ac9c7ce5bed9685f6a7b677a69dfaed4eeabbe48ca6c3ba2712c5e08511957c",
-        "BD.inc": "9175a7baa060697db8120cd938453658e47892b6875ce3361d0a5a6c8795cd77",
-        "BD-server.inc": "3524b1a2efaaa7ee225985a6aad9548b25ca969753a54508e534adcc306b61f4",
-        "BR.inc": "9feb4721fa4bd11511dbdc899c7a5fd9a1b68918e75a146bbfe63bab9a223e76",
-        "BR-server.inc": "30a8c57469073dc7a27a7c9531c9d8d03cd6589d5612d44a8a755adbf927953e"
+        "ID.inc": "c74b831298aeeb7e27d0380446c8ad17202ba64930e86dddaa3d295c3dfbe533",
+        "ID-server.inc": "f939a6025fe31ae9e19e72ce355a0ded233658868495ab4fd09c6bae55003cd0",
+        "PH.inc": "0d465539de924e882c7e6a7b0a7753a7fc8e16bf8b41c08827cbdf83fccdd83e",
+        "PH-server.inc": "19f20a5c55e4f0e914a768205a84cc40f923ac4f765de4e9645be7d3998fac05",
+        "BD.inc": "8da1811e0da238b0bb3c7335ada5985428f9995dd6cc1069943ad4a7059f3a9c",
+        "BD-server.inc": "31dfd78ecec662fc427353356e8bd066cf2e1a826f084435ca6c1575522076f9",
+        "BR.inc": "02c5748de38bf53baab7ff956b7613b6770286a9358832c69f76261a5e0e8655",
+        "BR-server.inc": "a1679a29c8c3d29c3f2e6f4c741b2f6c301386b373ced3a0e9892ec56c390bf9"
       },
       "map": "99060132e8f6e91469874bcca1b2c56fc9edf0ce34ecd6d1d3d64a3c000cddae"
     }
-  }
+  },
+  "header": "header-links-20261217"
 }
