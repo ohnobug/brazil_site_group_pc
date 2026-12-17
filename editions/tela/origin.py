@@ -48,6 +48,8 @@ def test(journal=True):
     for path in ['/','/contact','/index.html','/patchy.html'] if journal else ['/']:
         page=origin(path)
         assert b'_country-promotion' not in page and b'?ch=' not in page and b'y6s7.' not in page, path
+        if journal and path=='/contact':
+            assert '独立图片编辑器'.encode() not in page and b'/contact/send' in page
         if journal and path!='/contact':
             assert b'/revista.css' in page and before['analytics'].encode() in page
             assert sha(page)==sha((release/'site/index.html').read_bytes())
@@ -82,6 +84,14 @@ def stage():
     assert inspect(version)['Image']==inspect(edge)['Image']
     assert cmd('docker','exec',edge,'wget','-qO-','http://'+version+':8080/')==(release/'site/index.html').read_bytes()
 
+def contact_brand(block):
+    for route in (b'/contact',b'/contact/send'):
+        location=b'location = '+route+b' { '
+        assert block.count(location)==1 and block.count(location+b'proxy_set_header Accept-Encoding')==0
+        sub='proxy_set_header Accept-Encoding ""; sub_filter_once off; sub_filter "TelaMundo · 独立图片编辑器" "TelaMundo"; '.encode()
+        block=block.replace(location,location+sub)
+    return block
+
 if mode=='deploy':stage()
 with (promo/'keeper.lock').open('a') as lock:
     fcntl.flock(lock,fcntl.LOCK_EX)
@@ -101,6 +111,7 @@ with (promo/'keeper.lock').open('a') as lock:
         cleaned=re.sub(rb'(?m)^ +location \^~ /_country-promotion/ .*\n',b'',cleaned)
         assert b'promotion' not in cleaned and b'location = /contact ' in cleaned
         changed=cleaned.replace(b'brazil-telamundo-editor:80',(version+':8080').encode())
+        changed=contact_brand(changed)
         backup.mkdir(mode=0o700,parents=True,exist_ok=True)
         assert not (backup/'installed.json').exists()
         for name,b in [('before.conf',old),('ad-free-editor.conf',cleaned),('after.conf',changed),('config.json',cfg),('ensure_promotions.py',script),('before.json',json.dumps(before).encode())]:
@@ -112,6 +123,10 @@ with (promo/'keeper.lock').open('a') as lock:
         assert old==(backup/'after.conf').read_bytes()
         assert domain not in json.loads(cfg)['regions']
         assert inspect(editor)['Image']==before['imageId']
+        if mode=='contact':
+            changed=contact_brand(old)
+            updated,newkeeper=cfg,script
+            write(backup/'pre-contact.conf',old,0o600)
         if mode=='rollback':
             # Do not reactivate the former ad placements on a code rollback.
             cmd('docker','start',editor)
@@ -130,7 +145,7 @@ with (promo/'keeper.lock').open('a') as lock:
                 write(keeper,newkeeper,perm)
             write(conf,new)
             reload()
-            test(mode=='deploy')
+            test(mode!='rollback')
         except BaseException:
             if conf.read_bytes()==new:write(conf,source)
             if regions.read_bytes()==updated:write(regions,cfg,cfgperm)
@@ -141,6 +156,9 @@ with (promo/'keeper.lock').open('a') as lock:
     info=dict(mode=mode,domain=domain,version=version,image=inspect(version)['Image'],backup=str(backup),
         blockHash=sha(section(conf.read_bytes())),adFree=domain not in json.loads(regions.read_bytes())['regions'],
         timestamp=int(time.time()),assets=len(list((release/'site').iterdir())))
+    if mode=='contact':
+        write(backup/'after.conf',changed,0o600)
+        write(backup/'contact.json',json.dumps(info).encode(),0o600)
     if mode=='deploy':write(backup/'installed.json',json.dumps(info).encode(),0o600)
     if mode=='verify' and inspect(editor)['State']['Running']:
         assert all(b'brazil-telamundo-editor:80' not in p.read_bytes() for p in conf.parent.glob('*.conf'))

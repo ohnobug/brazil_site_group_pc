@@ -30,6 +30,7 @@ with sync_playwright() as pw:
         response=pg.goto(base+path,timeout=30000)
         assert response.status==200 and pg.url==base+path,(pg.url,response.status)
         assert pg.evaluate("Array.from(document.links).every(a=>a.origin===location.origin)")
+        assert '独立图片编辑器' not in pg.content()
         assert not any(x in pg.content().lower() for x in ['_country-promotion','?ch=','data-country-promotion','y6s7.','patchy.js','apostas'])
     def check():
         pg.evaluate("document.fonts.ready")

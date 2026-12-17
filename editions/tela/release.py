@@ -1,4 +1,4 @@
-"""Run from editions with python tela/release.py OUTPUT deploy|verify|rollback."""
+"""Run from editions with python tela/release.py OUTPUT deploy|verify|contact|rollback."""
 import base64
 import hashlib
 import json
@@ -8,7 +8,7 @@ from pathlib import Path
 
 out = Path(sys.argv[1])
 mode = sys.argv[2]
-assert mode in ('deploy','verify','rollback')
+assert mode in ('deploy','verify','contact','rollback')
 before=json.loads(Path('telamundo-before.json').read_bytes())
 files={p.name:base64.b64encode(p.read_bytes() if p.suffix in ('.webp','.woff2') else p.read_bytes().replace(b'\r\n',b'\n')).decode() for p in sorted(Path('tela/site').iterdir()) if p.is_file()}
 for p in [Path('tela/nginx.conf'),Path('../deploy/promotions-20261216/ensure_promotions.py')]:
