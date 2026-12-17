@@ -12,14 +12,19 @@ js=Path('edition.js').read_text(encoding='utf8')
 ads=Path('../public/promotions-20261216')
 base='/_country-promotion/ed-qa/'
 online='--online' in sys.argv
-log=out/('live' if online else 'qa');log.mkdir(exist_ok=True)
+log=out/('candidate' if '--candidate' in sys.argv else 'live' if online else 'qa');log.mkdir(exist_ok=True)
 smoke='--smoke' in sys.argv
 targets=[s for s in sys.argv[2:] if s in plans] or (list(dict.fromkeys(examples+samples)) if smoke else list(dict.fromkeys(examples+samples+list(plans))))
 if '--retry' in sys.argv:targets=[s for s in targets if not (log/(s+'.json')).exists() or any(t['errors'] for t in json.loads((log/(s+'.json')).read_text(encoding='utf8')))]
 async def intercept(route):
     req=route.request;u=urlsplit(req.url);path=u.path;host=u.hostname
     async def send(body,typ):await route.fulfill(body=body,content_type=typ)
+    if online and req.resource_type in ('image','font','media') and host not in plans:return await route.continue_()
     if host not in plans or '/api/send' in path or '/cdn-cgi/' in path or 'statistics.js' in path:return await send(b'','text/javascript')
+    if online and '--candidate' in sys.argv and '/_country-promotion/editions-' in path and path.endswith(('.js','.css')):
+        r=await route.fetch()
+        body=await r.body()
+        return await route.fulfill(response=r,body=body+b'\n'+Path('portals.'+path.rsplit('.',1)[1]).read_bytes())
     if online:return await route.continue_()
     if path=='/':
         html=(out/'html'/(host+'.html')).read_text(encoding='utf8')
@@ -60,7 +65,8 @@ async def verify(page,d,width,height,errors):
     await page.set_viewport_size({'width':width,'height':height})
     if width==1440:
         await page.goto('https://'+d+'/',wait_until='domcontentloaded',timeout=22000)
-        await page.wait_for_function("window.countryPromotionAssetsReady||document.querySelector('.cp-entry')",timeout=6000)
+        await page.locator('body[data-edition]').wait_for(state='attached',timeout=6000)
+        await page.locator('.cp-entry').first.wait_for(state='attached',timeout=6500)
     await page.evaluate('''async()=>{await document.fonts.ready;await Promise.all([...document.querySelectorAll('.ed-front img,.ed-header img')].map(t=>t.decode().catch(()=>{})));await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))}''')
     data=await page.evaluate(check)
     if data.get('shape')!=plans[d][0]:errors.append('shape')
@@ -70,6 +76,8 @@ async def verify(page,d,width,height,errors):
     if data['bad'] or data['empty']:errors.append('media')
     if data['h1']!=1:errors.append('h1')
     if plans[d][1]!='native' and (data['panel']<1 or (width<600 and not data['menu'])):errors.append('access')
+    if online and plans[d][1]=='native':
+        await page.wait_for_timeout(1600 if width==1440 else 550)
     if width!=320:
         await page.screenshot(path=str(log/(d+'-'+str(width)+'.jpg')),type='jpeg',quality=85,animations='disabled',timeout=12000)
     if width==390 and d in examples:
