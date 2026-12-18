@@ -39,6 +39,8 @@ def verify(d):
             assert h.count('data-country-promotion=')==1 and 'data-country-promotion="'+c+'"'in h,'region'
             assert h.count('data-market-layout="'+c+'"')==int(mode!='rollback'),'layout'
             assert h.count(version+'/display.')==2*int(mode!='rollback'),'assets'
+            if stage==4:
+                assert h.count('data-selection-theme="1"')==int(sel and mode!='restore-theme'),'theme'
             if mode!='rollback'and sel:
                 assert h.count('data-mk-selection=')==1,'selection'
                 assert not re.search(r'\bPIX\b|R\$|\.com\.br|ব্রাজিল',re.search(r'<main\b.*?</main>',h,re.S)[0],re.I),'foreign content'
