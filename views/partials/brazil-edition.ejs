@@ -1,2 +1,3 @@
 <% const badgeMarket = typeof market !== 'undefined' ? market : (typeof data !== 'undefined' && data.site ? data.site : { flag:'🇧🇷', badgeTitle:'Edição Brasil', languageLabel:'Português (Brasil)', countryName:'Brasil' }); %>
-<div class="brazil-edition market-context" aria-label="<%= badgeMarket.countryName || 'Brasil' %>"><span aria-hidden="true"><%= badgeMarket.flag || '🇧🇷' %></span><span><strong><%= badgeMarket.badgeTitle || 'Edição Brasil' %></strong><span class="brazil-edition-divider" aria-hidden="true"> · </span><%= badgeMarket.languageLabel || 'Português (Brasil)' %></span></div>
+<div class="brazil-edition" aria-label="<%= badgeMarket.countryName || 'Brasil' %>"><span aria-hidden="true"><%= badgeMarket.flag || '🇧🇷' %></span><span><strong><%= badgeMarket.badgeTitle || 'Edição Brasil' %></strong><span class="brazil-edition-divider" aria-hidden="true"> · </span><%= badgeMarket.languageLabel || 'Português (Brasil)' %></span></div>
+

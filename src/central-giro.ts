@@ -6,7 +6,7 @@ import home from './generated/central-home.json';
 import copy from './generated/central-copy.json';
 import { localAssetPath, marketFor, safeAdvertisementHref } from './market';
 
-type Entry = { title: string; href: string; image: string; summary?: string; body?: string[]; info?: string; members?: string; videoUrl?: string; kind?: string; publishedAt?: string };
+type Entry = { title: string; href: string; image: string; summary?: string; body?: string[]; info?: string; members?: string; videoUrl?: string; kind?: string; publishedAt?: string; hasOriginalImage?: boolean };
 const normalize = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const escapeXml = (value: string) => value.replace(/[<>&"']/g, c => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', '"': '&quot;', "'": '&apos;' }[c]!));
 const summaries: Record<string, string> = {
@@ -55,7 +55,7 @@ export const centralSitemapPaths = () => ['/', '/explorar', '/explorar?tipo=mang
 export function renderCentralGiro(req: Request, res: Response, data: PublicContent): boolean {
   if (data.site.domain !== 'centraldogiro.com') return false;
   const siteMangas: Entry[] = [...managedComics(data), ...mangas];
-  const publishedNews: Entry[] = data.articles.filter(item => item.language === 'pt-BR').map(item => ({ title: item.title, href: '/articles/' + encodeURIComponent(item.slug), image: localAssetPath(item.image || item.imageUrl), summary: item.summary, kind: 'Notícia', publishedAt: item.publishedAt }));
+  const publishedNews: Entry[] = data.articles.filter(item => item.language === 'pt-BR').map(item => ({ title: item.title, href: '/articles/' + encodeURIComponent(item.slug), image: localAssetPath(item.image || item.imageUrl), hasOriginalImage: Boolean(item.image || item.imageUrl), summary: item.summary, kind: 'Notícia', publishedAt: item.publishedAt }));
   const newsEntries: Entry[] = publishedNews.length ? publishedNews : home.news.map((item, i) => ({ ...item, title: copy.news[i]?.[0] || item.title, summary: copy.news[i]?.[1], publishedAt: '2026-11-29T12:00:00Z' }));
   const path = req.path.replace(/\/$/, '') || '/';
   if (path === '/api/content') { res.json(data); return true; }
@@ -100,4 +100,5 @@ export function centralGiroMiddleware(content: { read(host: string): Promise<Pub
     }
   };
 }
+
 
