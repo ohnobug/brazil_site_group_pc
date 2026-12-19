@@ -12,6 +12,7 @@ import { universoGiroMiddleware } from './universo-giro';
 import { mapaSlotsMiddleware } from './mapa-slots';
 import { searchPolicy } from './seo';
 import { exploraGifsMiddleware } from './explora-gifs';
+import { marketFor, safeAdvertisementHref } from './market';
 
 export async function createApp() {
   const app = await NestFactory.create<NestExpressApplication>(AppModule, { logger: ['error', 'warn'] });
@@ -19,6 +20,8 @@ export async function createApp() {
   app.useStaticAssets(join(process.cwd(), 'public'), { maxAge: '1h', index: false });
   app.setBaseViewsDir(join(process.cwd(), 'views'));
   app.setViewEngine('ejs');
+  app.getHttpAdapter().getInstance().locals.marketFor = marketFor;
+  app.getHttpAdapter().getInstance().locals.safeAdvertisementHref = safeAdvertisementHref;
   app.use((_req: unknown, res: { setHeader: (key: string, value: string) => void }, next: () => void) => {
     res.setHeader('X-Content-Type-Options', 'nosniff');
     res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');

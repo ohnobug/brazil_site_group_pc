@@ -1,10 +1,12 @@
+<% const pageMarket = marketFor(data.site.language, data.site.domain); %>
 <!doctype html>
-<html lang="pt-BR">
+<html lang="<%= pageMarket.htmlLang %>">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <title><%= title %></title><meta name="description" content="<%= description %>">
   <meta name="theme-color" content="#05052d"><link rel="canonical" href="<%= canonical %>">
-  <meta property="og:site_name" content="Farol dos Slots"><meta property="og:title" content="<%= title %>"><meta property="og:description" content="<%= description %>"><meta property="og:url" content="<%= canonical %>"><meta property="og:type" content="<%= article ? 'article' : 'website' %>"><meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Farol dos Slots"><meta property="og:title" content="<%= title %>"><meta property="og:description" content="<%= description %>"><meta property="og:url" content="<%= canonical %>"><meta property="og:type" content="<%= article ? 'article' : 'website' %>"><meta property="og:locale" content="<%= pageMarket.ogLocale %>"><meta name="geo.region" content="<%= pageMarket.countryCode %>"><meta name="geo.placename" content="<%= pageMarket.countryName %>">
+  <link rel="alternate" hreflang="<%= pageMarket.htmlLang %>" href="<%= canonical %>"><link rel="alternate" hreflang="x-default" href="<%= canonical %>">
   <% if (noindex) { %><meta name="robots" content="noindex,follow"><% } %>
   <link rel="icon" type="image/svg+xml" href="/farol/favicon.svg">
   <link rel="stylesheet" href="/farol/reference.css?v=1"><link rel="stylesheet" href="/farol/site.css?v=1">

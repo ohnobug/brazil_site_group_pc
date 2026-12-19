@@ -1,12 +1,15 @@
 <!DOCTYPE html>
-<html lang="<%= automotive ? 'pt-BR' : site.language %>">
+<% const pageMarket = typeof market !== 'undefined' ? market : marketFor(site.language, site.domain); %>
+<html lang="<%= pageMarket.htmlLang %>">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title><%= title %></title>
   <meta name="description" content="<%= description %>">
   <meta name="theme-color" content="#ff6400">
-  <meta property="og:locale" content="pt_BR">
+  <meta property="og:locale" content="<%= pageMarket.ogLocale %>">
+  <meta name="geo.region" content="<%= pageMarket.countryCode %>">
+  <meta name="geo.placename" content="<%= pageMarket.countryName %>">
   <meta property="og:site_name" content="<%= automotive ? 'BrasilGiro' : site.name %>">
   <meta property="og:title" content="<%= title %>">
   <meta property="og:description" content="<%= description %>">
@@ -15,6 +18,8 @@
   <% if (automotive) { %><meta property="og:image" content="https://<%= site.domain %>/images/feature-1.webp"><% } %>
   <% if (noindex) { %><meta name="robots" content="noindex,follow"><% } %>
   <link rel="canonical" href="<%= canonical %>">
+  <link rel="alternate" hreflang="<%= pageMarket.htmlLang %>" href="<%= canonical %>">
+  <link rel="alternate" hreflang="x-default" href="<%= canonical %>">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/css/site.css?v=1">
   <% if (automotive) { %><link rel="stylesheet" href="/css/event.css?v=1"><% } %>

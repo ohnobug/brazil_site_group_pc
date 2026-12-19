@@ -1,10 +1,12 @@
+<% const pageMarket = marketFor(data.site.language, data.site.domain); %>
 <!doctype html>
-<html lang="pt-BR">
+<html lang="<%= pageMarket.htmlLang %>">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <title><%= title %></title><meta name="description" content="<%= description %>"><meta name="theme-color" content="#132851">
   <link rel="canonical" href="<%= canonical %>"><link rel="icon" href="/universo/favicon.svg" type="image/svg+xml">
-  <meta property="og:site_name" content="Universo Giro"><meta property="og:title" content="<%= title %>"><meta property="og:description" content="<%= description %>"><meta property="og:url" content="<%= canonical %>"><meta property="og:type" content="<%= story ? 'article' : 'website' %>"><meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Universo Giro"><meta property="og:title" content="<%= title %>"><meta property="og:description" content="<%= description %>"><meta property="og:url" content="<%= canonical %>"><meta property="og:type" content="<%= story ? 'article' : 'website' %>"><meta property="og:locale" content="<%= pageMarket.ogLocale %>"><meta name="geo.region" content="<%= pageMarket.countryCode %>"><meta name="geo.placename" content="<%= pageMarket.countryName %>">
+  <link rel="alternate" hreflang="<%= pageMarket.htmlLang %>" href="<%= canonical %>"><link rel="alternate" hreflang="x-default" href="<%= canonical %>">
   <% if (story?.image || isHome) { %><meta property="og:image" content="https://universogiro.com.br<%= story?.image || reference.articles[0].image %>"><% } %>
   <% if (noindex) { %><meta name="robots" content="noindex,follow"><% } %>
   <link rel="stylesheet" href="/universo/site.css?v=1"><script src="/universo/site.js?v=1" defer></script><script src="/js/site.js?v=1" defer></script>

@@ -6,6 +6,7 @@ import { readFileSync } from 'node:fs';
 import { ContentService } from './content.service';
 import { managedBooks } from './managed-catalogs';
 import type { PublicAd, PublicContent } from '../shared/types/content';
+import { marketFor, safeAdvertisementHref } from './market';
 
 interface Book { id: string; title: string; author: string; category: string; categorySlug: string; summary: string; cover: string }
 const books: Book[] = JSON.parse(readFileSync(join(process.cwd(), 'views/jogos/data/catalog.json'), 'utf8'));
@@ -15,17 +16,19 @@ const normalize = (value: string) => value.normalize('NFD').replace(/[\u0300-\u0
 const slug = (value: string) => normalize(value).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const query = (req: Request, key: string) => typeof req.query[key] === 'string' ? String(req.query[key]).slice(0,100) : '';
 
-function renderAds(ads: PublicAd[], placement: string): string {
+function renderAds(ads: PublicAd[], placement: string, data: PublicContent): string {
+  const market = marketFor(data.site.language, data.site.domain);
   return ads.filter(ad=>ad.placement===placement).sort((a,b)=>a.sortOrder-b.sortOrder).map(ad=>{
     if(ad.kind==='code') return `<aside class="ad-slot" aria-label="Publicidade">${ad.code}</aside>`;
     if(!/^https?:\/\//i.test(ad.imageUrl) && !ad.imageUrl.startsWith('/')) return '';
     const image=`<img src="${escape(ad.imageUrl)}" alt="${escape(ad.name||'Publicidade')}" loading="lazy">`;
-    return `<aside class="ad-slot" aria-label="Publicidade">${/^https?:\/\//i.test(ad.linkUrl)?`<a href="${escape(ad.linkUrl)}" target="_blank" rel="sponsored noopener">${image}</a>`:image}</aside>`;
+    const href = safeAdvertisementHref(ad.linkUrl, market, data.site.domain);
+    return `<aside class="ad-slot" aria-label="Publicidade">${href?`<a href="${escape(href)}" target="_blank" rel="sponsored noopener">${image}</a>`:image}</aside>`;
   }).join('');
 }
 function model(data: PublicContent, req: Request) {
   const combined = [...managedBooks(data), ...books];
-  return {data, literary:true, books: combined, categories: [...new Set([...categories, ...combined.map(book => book.category).filter(Boolean)])], slug, year:new Date().getUTCFullYear(), title:'Jogos Radar — Livros, romances e histórias para descobrir', description:'Descubra romances, fantasia, aventuras e autores em destaque. Explore os rankings e encontre sua próxima história no Jogos Radar.', canonical:`https://${data.site.domain}${req.path}`, ads:(placement:string)=>renderAds(data.ads||[],placement)};
+  return {data, literary:true, market:marketFor(data.site.language, data.site.domain), books: combined, categories: [...new Set([...categories, ...combined.map(book => book.category).filter(Boolean)])], slug, year:new Date().getUTCFullYear(), title:'Jogos Radar — Livros, romances e histórias para descobrir', description:'Descubra romances, fantasia, aventuras e autores em destaque. Explore os rankings e encontre sua próxima história no Jogos Radar.', canonical:`https://${data.site.domain}${req.path}`, ads:(placement:string)=>renderAds(data.ads||[],placement,data)};
 }
 
 /** Register before Nest's shared routes. Only the Jogos Radar host is handled here. */

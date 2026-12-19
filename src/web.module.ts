@@ -5,6 +5,7 @@ import catalog from './generated/catalog.json';
 import { managedCars } from './managed-catalogs';
 import type { PublicContent } from '../shared/types/content';
 import { descriptionText, robotsTxt } from './seo';
+import { marketFor } from './market';
 
 export const isAutomotive = (data: PublicContent) => data.site.domain === 'brasilgiro.com';
 const normalize = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -18,8 +19,9 @@ class WebController {
   private async model(req: Request) {
     const data = await this.content.read(req.headers.host || '');
     const automotive = isAutomotive(data);
-    return { ...data, automotive, catalog: { ...catalog, cars: [...managedCars(data), ...catalog.cars] }, title: automotive ? 'BrasilGiro — carros, lançamentos, avaliações e notícias' : data.site.name,
-      description: descriptionText(automotive ? 'Seu próximo carro começa aqui. Notícias, lançamentos, avaliações, fotos e novidades do mundo automotivo em português.' : data.site.description || `Publicações e novas descobertas no ${data.site.name}. Explore os conteúdos do portal em português.`),
+    const market = marketFor(data.site.language, data.site.domain);
+    return { ...data, automotive, market, catalog: { ...catalog, cars: [...managedCars(data), ...catalog.cars] }, title: automotive ? 'BrasilGiro — carros, lançamentos, avaliações e notícias' : data.site.name,
+      description: descriptionText(automotive ? 'Seu próximo carro começa aqui. Notícias, lançamentos, avaliações, fotos e novidades do mundo automotivo em português.' : data.site.description || `Publicações e novas descobertas no ${data.site.name}. ${market.homeDescription}`),
       noindex: req.path === '/buscar' || !!Object.keys(req.query).find(k => ['q','categoria','marca','tipo','eletrico'].includes(k)) || (!automotive && req.path === '/' && !data.articles.length),
       canonical: `https://${data.site.domain}${req.path}`, pathname: req.path, q: query(req, 'q'), category: query(req, 'categoria'), brand: query(req, 'marca'), type: query(req, 'tipo'), electric: query(req, 'eletrico'),
       active: 'Início', articles: data.articles, editorials: automotive ? catalog.editorials : [],
