@@ -1,0 +1,52 @@
+{
+  "asia": {
+    "id": "5e6892ad0b28ba34867596529558fdc3fcc32cd137f3234b3f2d3671a50e4a52",
+    "image": "nginx:1.28-alpine",
+    "imageId": "sha256:a8b39bd9cf0f83869a2162827a0caf6137ddf759d50a171451b335cecc87d236",
+    "sha": {
+      "00-slot-search-20261216.conf": "ce0221702d342fe25d50a9436b0508d0e79ea1bac8db3fd6041559bd2cd8606b",
+      "01-editions-20261217-62a8ba71eb.conf": "830f7cba96b2e96a27c83d78a8adb5bc58b0da66a21541e059efe2993c28b65d",
+      "02-br-leituras-20261217.conf": "515c3285a900e0487c021f70daa8456f277dcb838e7c6b1c10ea189c9cb2fa3d",
+      "03-local-edition-20261218.conf": "695e07a97f5d99a173220288d25baa99aac3ae2b740dde64d9fee65b7e5d1651",
+      "04-local-search-20261218.conf": "a2231359d891eb79d3cef7d00e4c06e75cc93de7f06275ba10a0980d3ad3279a",
+      "05-home-selection-20261218.conf": "e5bfc58db61956fc6c6642e4f3c70c8e12b440cdf20aea3afc71b0acb53c2f44",
+      "06-country-discovery-20261219.conf": "ed69a19a37d3c859bbaa4444673b1bb6420e308557b4ad5a37aaeb5059bf8bf3",
+      "managed.conf": "e33f0d5d516d09fa4882358bbcf4b654064a892bfd07b50b8592c99d47736bb3",
+      "regional140.conf": "648341bfe6388d0a2a0e42297041d7b397ff428379ca40fde4596e4771280f26",
+      "www-security.conf": "a9ad134caaa6dca36130e00800b1db75fe82131e89591b77b60ccb9f7c959c17"
+    },
+    "started": "2026-11-30T06:12:22.863423541Z"
+  },
+  "br": {
+    "id": "9622ccee82c0bf3119c3864fc1f41581adddc77f5c94e2f9a8b7d4933bb471f0",
+    "image": "nginx:1.28-alpine",
+    "imageId": "sha256:a8b39bd9cf0f83869a2162827a0caf6137ddf759d50a171451b335cecc87d236",
+    "sha": {
+      "00-slot-search-20261216.conf": "4f72ad35f71d14ba070959dd12e4f7d8dc0a0fbf3478b1c0c90aa503909353c2",
+      "01-editions-20261217-62a8ba71eb.conf": "9c9390842de8e1cc388e2b62db7e58cff8a6b0f1baac01aa22188c97fa3797b8",
+      "03-local-edition-20261218.conf": "212cb21102b1ff37d301a6c253d59cbfec89d98b83610bef41905a076462c4fc",
+      "04-local-search-20261218.conf": "83a57665f59be5f727399738d20fb274f2ec70614d0d748f310fc4cf3a5965a3",
+      "06-country-discovery-20261219.conf": "4613a2b7c3da31d3c0cd6f6c268b2c8973799681dee6aab1e0dd1ac42d0d3aa4",
+      "managed.conf": "9585cb720b8ca5e9ff615ad9f6dbfdb2bbf52d4b8492af5c5f7d9d5abfb91709",
+      "regional140.conf": "4bf804a002fecabffc7e58526db240f62e01b6573b016f94ae18254ade350aab"
+    },
+    "started": "2026-11-30T04:05:25.436977201Z"
+  },
+  "new": {
+    "id": "029f7543027d8a6cdcaa231c8ad578beb6a04685d5bae5d51453e607599d9e3d",
+    "image": "nginx:alpine",
+    "imageId": "sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8",
+    "sha": {
+      "00-slot-search-20261216.conf": "f8c1764459807c985036f3265215687167b426a4541ed094311f9afdd4b0c94c",
+      "01-editions-20261217-62a8ba71eb.conf": "591b01f5b94a58763538a8327365280c5dcafccae1d5e934db1273efd03c9ebb",
+      "02-br-leituras-20261217.conf": "9935efcfbbc1d0e895a76f327628e916fa55c78d7255774099019dbe8c711284",
+      "03-local-edition-20261218.conf": "c99acc97d0394c2600d23e5af396bfc0be4197d4f760fa7c9073f22fb6ac918e",
+      "04-local-search-20261218.conf": "e7345733995d40adb49efe40ea4839d8f44d83778ed24214d6304774f5595dc8",
+      "06-country-discovery-20261219.conf": "d8d4d9fbee87bf17cb0aa26d50b7452d4602fd3883ca6e8ee42cd68f112e3b49",
+      "default.conf": "3956d3d8d51c844ec93a8769b8b5084851f4bb21cc06005f42e4aa39b05f8176",
+      "sites.conf": "03af7fbe30967787af810f23928c21af8f31df2db979d78e23f2faa96656d057",
+      "slots200.conf": "c33d2c4435206e9d87225c03c0d4740b1edcc0abad902469b5a8198e7f9d1dbe"
+    },
+    "started": "2026-12-15T09:59:25.498522781Z"
+  }
+}
