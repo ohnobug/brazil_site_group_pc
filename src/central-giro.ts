@@ -4,6 +4,7 @@ import type { Request, Response, NextFunction } from 'express';
 import type { PublicContent } from '../shared/types/content';
 import home from './generated/central-home.json';
 import copy from './generated/central-copy.json';
+import { localAssetPath } from './market';
 
 type Entry = { title: string; href: string; image: string; summary?: string; body?: string[]; info?: string; members?: string; videoUrl?: string; kind?: string; publishedAt?: string };
 const normalize = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -54,7 +55,7 @@ export const centralSitemapPaths = () => ['/', '/explorar', '/explorar?tipo=mang
 export function renderCentralGiro(req: Request, res: Response, data: PublicContent): boolean {
   if (data.site.domain !== 'centraldogiro.com') return false;
   const siteMangas: Entry[] = [...managedComics(data), ...mangas];
-  const publishedNews: Entry[] = data.articles.filter(item => item.language === 'pt-BR').map(item => ({ title: item.title, href: '/articles/' + encodeURIComponent(item.slug), image: '', summary: item.summary, kind: 'Notícia', publishedAt: item.publishedAt }));
+  const publishedNews: Entry[] = data.articles.filter(item => item.language === 'pt-BR').map(item => ({ title: item.title, href: '/articles/' + encodeURIComponent(item.slug), image: localAssetPath(item.image || item.imageUrl), summary: item.summary, kind: 'Notícia', publishedAt: item.publishedAt }));
   const newsEntries: Entry[] = publishedNews.length ? publishedNews : home.news.map((item, i) => ({ ...item, title: copy.news[i]?.[0] || item.title, summary: copy.news[i]?.[1], publishedAt: '2026-11-29T12:00:00Z' }));
   const path = req.path.replace(/\/$/, '') || '/';
   if (path === '/api/content') { res.json(data); return true; }
@@ -74,7 +75,7 @@ export function renderCentralGiro(req: Request, res: Response, data: PublicConte
   else if (guides[path]) { page = 'info'; title = guides[path]!.title; paragraphs = guides[path]!.paragraphs; }
   else if (path === '/discussoes') { page = 'discussions'; title = 'Conversas sobre anime'; }
   else if (path.startsWith('/discussoes/')) { const topic = copy.discussions.find(item => path === '/discussoes/' + item[3]); if (topic) { page = 'info'; title = topic[0]!; paragraphs = ['Uma boa conversa começa com pontos de vista diferentes. Ao pensar neste tema, considere sua própria experiência com animes, os gêneros que prefere e as histórias que mais chamaram sua atenção.', 'Explore as resenhas e as recomendações do portal para conhecer outras perspectivas. Compare estilos, épocas e propostas antes de escolher a próxima obra para sua lista.']; } else page = 'error'; }
-  else if (path.startsWith('/articles/')) { const article = data.articles.find(a => path === '/articles/' + a.slug); if (article) { page = 'published'; selected = {title:article.title, href:path, image:'', summary:article.summary, body:[article.body]}; title = article.title; } else page = 'error'; }
+  else if (path.startsWith('/articles/')) { const article = data.articles.find(a => path === '/articles/' + a.slug); if (article) { page = 'published'; selected = {title:article.title, href:path, image:localAssetPath(article.image || article.imageUrl), summary:article.summary, body:[article.body]}; title = article.title; } else page = 'error'; }
   else if (path !== '/') { selected = [...allAnime, ...siteMangas, ...editorial, ...home.trailers].find(item => item.href === path); if (selected) { page = 'detail'; title = selected.title; } else page = 'error'; }
   if (page === 'error') { res.status(404); title = 'Página não encontrada'; noindex = true; }
   res.render('central/layout', { data, home, copy, navigation, newsEntries, newsDate: (date: string) => new Date(date).toLocaleDateString('pt-BR', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'America/Sao_Paulo' }), page, title: title + ' · Central do Giro', heading: title, description: selected?.summary || 'Descubra animes e mangás, explore notícias e recomendações e organize sua próxima história no Central do Giro, em português do Brasil.', canonical: 'https://centraldogiro.com' + (path === '/buscar' ? '/explorar' : path) + (['/explorar','/buscar'].includes(path) && type === 'manga' ? '?tipo=manga' : ''), q, type, items, selected, paragraphs, noindex, year: new Date().getUTCFullYear(), json: (value: unknown) => JSON.stringify(value).replace(/</g, '\\u003c') });

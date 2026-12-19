@@ -2,6 +2,7 @@ import { robotsTxt } from './seo';
 import type { Request, Response, NextFunction } from 'express';
 import type { PublicContent } from '../shared/types/content';
 import reference from './generated/mapa-home.json';
+import { localAssetPath } from './market';
 
 const DOMAIN = 'mapadosslots.com.br';
 const normalize = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -27,7 +28,7 @@ export function mapaSlotsMiddleware(content: {domain:(host: string)=>string; rea
       const data = await content.read(req.headers.host || '');
       const path = req.path.replace(/\/$/, '') || '/';
       const q = typeof req.query.q === 'string' ? req.query.q.slice(0,120) : '';
-      const published = data.articles.map(a => ({path:'/articles/'+encodeURIComponent(a.slug),title:a.title,category:data.categories.find(c=>c.id===a.categoryId)?.slug || 'noticias',image:'',source:'',capturedAt:a.publishedAt,summary:a.summary,body:a.body,published:true}));
+      const published = data.articles.map(a => ({path:'/articles/'+encodeURIComponent(a.slug),title:a.title,category:data.categories.find(c=>c.id===a.categoryId)?.slug || 'noticias',image:localAssetPath(a.image || a.imageUrl),source:'',capturedAt:a.publishedAt,summary:a.summary,body:a.body,published:true}));
       const all = [...published, ...reference.articles.map(a=>({...a,summary:'',body:'',published:false}))];
       const categories = [...reference.categories, ...data.categories.filter(c=>!reference.categories.some(r=>r.slug===c.slug)).map(c=>({path:'/category/'+encodeURIComponent(c.slug),title:c.name,slug:c.slug}))];
       if (path === '/api/content') return res.json(data);

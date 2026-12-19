@@ -5,7 +5,7 @@ import catalog from './generated/catalog.json';
 import { managedCars } from './managed-catalogs';
 import type { PublicContent } from '../shared/types/content';
 import { descriptionText, robotsTxt } from './seo';
-import { marketFor } from './market';
+import { localAssetPath, marketFor } from './market';
 
 export const isAutomotive = (data: PublicContent) => data.site.domain === 'brasilgiro.com';
 const normalize = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -20,7 +20,8 @@ class WebController {
     const data = await this.content.read(req.headers.host || '');
     const automotive = isAutomotive(data);
     const market = marketFor(data.site.language, data.site.domain);
-    return { ...data, automotive, market, catalog: { ...catalog, cars: [...managedCars(data), ...catalog.cars] }, title: automotive ? 'BrasilGiro — carros, lançamentos, avaliações e notícias' : data.site.name,
+    const imageForArticle = (article: { image?: string; imageUrl?: string } | undefined) => localAssetPath(article?.image || article?.imageUrl);
+    return { ...data, automotive, market, fallbackImage: '/images/editorial-fallback.svg', imageForArticle, catalog: { ...catalog, cars: [...managedCars(data), ...catalog.cars] }, title: automotive ? 'BrasilGiro — carros, lançamentos, avaliações e notícias' : data.site.name,
       description: descriptionText(automotive ? 'Seu próximo carro começa aqui. Notícias, lançamentos, avaliações, fotos e novidades do mundo automotivo em português.' : data.site.description || `Publicações e novas descobertas no ${data.site.name}. ${market.homeDescription}`),
       noindex: req.path === '/buscar' || !!Object.keys(req.query).find(k => ['q','categoria','marca','tipo','eletrico'].includes(k)) || (!automotive && req.path === '/' && !data.articles.length),
       canonical: `https://${data.site.domain}${req.path}`, pathname: req.path, q: query(req, 'q'), category: query(req, 'categoria'), brand: query(req, 'marca'), type: query(req, 'tipo'), electric: query(req, 'eletrico'),
@@ -70,7 +71,7 @@ class WebController {
     const article = published || editorial;
     if (!article) return this.notFound(res, m);
     const categoryName = published ? m.categories.find(c => c.id === published.categoryId)?.name : editorial?.category;
-    return res.render('article', { ...m, title: `${article.title} · ${m.site.name}`, description: descriptionText(article.summary), article, categoryName, sourceUrl: editorial && !published ? editorial.sourceUrl : '', image: editorial && !published ? editorial.image : '' });
+    return res.render('article', { ...m, title: `${article.title} · ${m.site.name}`, description: descriptionText(article.summary), article, categoryName, sourceUrl: editorial && !published ? editorial.sourceUrl : '', image: m.imageForArticle(article) });
   }
 
   @Get(['sobre', 'privacidade']) async info(@Req() req: Request, @Res() res: Response) {

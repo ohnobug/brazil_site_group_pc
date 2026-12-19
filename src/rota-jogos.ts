@@ -2,6 +2,7 @@ import { robotsTxt } from './seo';
 import type { Request, Response, NextFunction } from 'express';
 import type { PublicContent } from '../shared/types/content';
 import reference from './generated/rota-home.json';
+import { localAssetPath } from './market';
 
 const DOMAIN = 'rotadosjogos.com.br';
 const normalize = (text: string) => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -27,7 +28,7 @@ export function rotaJogosMiddleware(content: {domain:(host:string)=>string; read
       const data = await content.read(req.headers.host || '');
       const path = req.path.replace(/\/$/,'') || '/';
       const q = typeof req.query.q === 'string' ? req.query.q.slice(0,120) : '';
-      const published = data.articles.map(a => ({path:'/articles/'+encodeURIComponent(a.slug), title:a.title, category:data.categories.find(c=>c.id===a.categoryId)?.slug || 'noticias', image:'', published:true}));
+      const published = data.articles.map(a => ({path:'/articles/'+encodeURIComponent(a.slug), title:a.title, category:data.categories.find(c=>c.id===a.categoryId)?.slug || 'noticias', image:localAssetPath(a.image || a.imageUrl), published:true}));
       const all = [...published, ...reference.articles.map(a=>({...a,published:false}))];
       const category = reference.categories.find(c=>c.path===path) || data.categories.map(c=>({path:'/category/'+encodeURIComponent(c.slug), title:c.name, slug:c.slug})).find(c=>c.path===path);
       const resource = reference.pages.find(p=>p.path===path);
@@ -56,7 +57,7 @@ export function rotaJogosMiddleware(content: {domain:(host:string)=>string; read
         items=all.filter(a=>['minhas-financas','onde-investir','conteudos'].includes(a.category));
       } else if (path !== '/') {page='error';heading='Página não encontrada';res.status(404);}
       const description = article?.summary || (editorial ? 'Chamada editorial de referência: '+editorial.title : 'Notícias, economia, mercados e finanças no Rota dos Jogos.');
-      return res.render('rota/layout', {data,reference,page,heading,items,paragraphs,article,editorial,resource,q,
+      return res.render('rota/layout', {data,reference,page,heading,items,paragraphs,article,articleImage:article ? localAssetPath(article.image || article.imageUrl) : '',editorial,resource,q,
         title:page==='home'?'Rota dos Jogos — Informação, economia e mercados':heading+' | Rota dos Jogos',
         description,canonical:'https://'+DOMAIN+path,isHome:page==='home',noindex:page==='search'||page==='error'||page==='editorial'||(page==='category'&&!items.length),
         json:(value:unknown)=>JSON.stringify(value).replace(/</g,'\\u003c')});

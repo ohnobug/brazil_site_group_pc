@@ -1,3 +1,6 @@
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+
 export type MarketCode = 'BR' | 'ID' | 'PH' | 'BD';
 
 export interface Market {
@@ -58,4 +61,13 @@ export function safeAdvertisementHref(value: string | undefined, market: Market,
     if (host === siteDomain.toLowerCase() || host === adTargets[market.code]) return url.href;
   } catch { /* invalid links are rendered without a click target */ }
   return '';
+}
+
+/** Only serve images from this application's public directory. */
+export function localAssetPath(value: unknown, fallback = '/images/editorial-fallback.svg'): string {
+  if (typeof value !== 'string') return fallback;
+  const path = value.trim();
+  if (!path.startsWith('/') || path.startsWith('//')) return fallback;
+  const pathname = path.split(/[?#]/, 1)[0];
+  return existsSync(join(process.cwd(), 'public', pathname.slice(1))) ? path : fallback;
 }

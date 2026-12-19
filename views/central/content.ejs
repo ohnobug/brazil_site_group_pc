@@ -6,6 +6,6 @@
 <% } else if(page==='info'){ %><article class="cg-detail-text" style="max-width:760px"><% paragraphs.forEach(paragraph=>{ %><p style="font-size:14px;line-height:1.9;margin-bottom:18px"><%= paragraph %></p><% }) %><p><a href="/explorar">Explorar o catálogo →</a></p></article>
 <% } else if(page==='recommendations'){ %><%- include('recommendations') %>
 <% } else if(page==='discussions'){ %><p class="cg-notice">Ideias e perguntas para explorar diferentes perspectivas sobre anime.</p><% copy.discussions.forEach(item=>{ %><article class="cg-discussion"><h2 style="font-size:14px"><a href="/discussoes/<%= item[3] %>"><%= item[0] %></a></h2><p><a href="/discussoes/<%= item[3] %>">Explorar o tema →</a></p></article><% }) %>
-<% } else if(page==='published'){ %><article class="cg-published"><p class="cg-notice"><%= selected.summary %></p><%- selected.body[0] %></article>
+<% } else if(page==='published'){ %><article class="cg-published"><img class="cg-directory-image" src="<%= selected.image || '/images/editorial-fallback.svg' %>" alt="<%= selected.title %>" width="200" height="280" decoding="async"><p class="cg-notice"><%= selected.summary %></p><%- selected.body[0] %></article>
 <% } else { %><p class="cg-empty">A página que você procura não está disponível. <a href="/">Voltar ao início.</a></p><% } %>
 </div>

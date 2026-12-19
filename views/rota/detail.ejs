@@ -2,7 +2,7 @@
 <%- include('../partials/ads',{ads:data.ads,placement:'article_top'}) %>
 <% if (article) { %>
 <p class="rota-byline">Por Rota dos Jogos · <time datetime="<%= article.publishedAt %>"><%= new Date(article.publishedAt).toLocaleDateString('pt-BR',{timeZone:'America/Sao_Paulo'}) %></time></p>
-<p class="rota-summary"><%= article.summary %></p><div class="rota-article-body"><%- article.body %></div>
+<p class="rota-summary"><%= article.summary %></p><img class="rota-detail-image" src="<%= articleImage || '/images/editorial-fallback.svg' %>" alt="<%= article.title %>" fetchpriority="high" decoding="async"><div class="rota-article-body"><%- article.body %></div>
 <script type="application/ld+json"><%- json({'@context':'https://schema.org','@type':'NewsArticle',headline:article.title,datePublished:article.publishedAt,description:article.summary,mainEntityOfPage:canonical,publisher:{'@type':'Organization',name:'Rota dos Jogos'}}) %></script>
 <% } else { %>
 <p class="rota-byline">Seleção editorial · Edição de referência de 30 de novembro de 2026</p>

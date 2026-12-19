@@ -6,7 +6,7 @@ import { readFileSync } from 'node:fs';
 import { ContentService } from './content.service';
 import { managedBooks } from './managed-catalogs';
 import type { PublicAd, PublicContent } from '../shared/types/content';
-import { marketFor, safeAdvertisementHref } from './market';
+import { localAssetPath, marketFor, safeAdvertisementHref } from './market';
 
 interface Book { id: string; title: string; author: string; category: string; categorySlug: string; summary: string; cover: string }
 const books: Book[] = JSON.parse(readFileSync(join(process.cwd(), 'views/jogos/data/catalog.json'), 'utf8'));
@@ -20,8 +20,7 @@ function renderAds(ads: PublicAd[], placement: string, data: PublicContent): str
   const market = marketFor(data.site.language, data.site.domain);
   return ads.filter(ad=>ad.placement===placement).sort((a,b)=>a.sortOrder-b.sortOrder).map(ad=>{
     if(ad.kind==='code') return `<aside class="ad-slot" aria-label="Publicidade">${ad.code}</aside>`;
-    if(!/^https?:\/\//i.test(ad.imageUrl) && !ad.imageUrl.startsWith('/')) return '';
-    const image=`<img src="${escape(ad.imageUrl)}" alt="${escape(ad.name||'Publicidade')}" loading="lazy">`;
+    const image=`<img src="${escape(localAssetPath(ad.imageUrl))}" alt="${escape(ad.name||'Publicidade')}" loading="lazy">`;
     const href = safeAdvertisementHref(ad.linkUrl, market, data.site.domain);
     return `<aside class="ad-slot" aria-label="Publicidade">${href?`<a href="${escape(href)}" target="_blank" rel="sponsored noopener">${image}</a>`:image}</aside>`;
   }).join('');
@@ -44,7 +43,7 @@ export function registerJogosRadar(app: NestExpressApplication) {
       const data=await content.read(req.headers.host||'');
       const m=model(data,req);
       const books = m.books;
-      const render=(view:string,extra:object={})=>res.set('Cache-Control','no-store').render('jogos/'+view,{...m,...extra});
+      const render=(view:string,extra:object={})=>res.set('Cache-Control','no-store').render('jogos/'+view,{...m,localAssetPath,...extra});
       if(req.path==='/') return render('home');
       if(['/catalogo','/buscar'].includes(req.path)) {
         const q=query(req,'q'),category=query(req,'categoria'),author=query(req,'autor');

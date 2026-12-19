@@ -2,6 +2,7 @@ import { robotsTxt } from './seo';
 import type { Request, Response, NextFunction } from 'express';
 import type { PublicContent } from '../shared/types/content';
 import reference from './generated/universo-home.json';
+import { localAssetPath } from './market';
 
 const DOMAIN = 'universogiro.com.br';
 const normalize = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -39,7 +40,7 @@ export function universoGiroMiddleware(content: { domain:(host:string)=>string; 
       if (path === '/api/content') return res.json(data);
       const q = typeof req.query.q === 'string' ? req.query.q.slice(0,120) : '';
       const published: Story[] = data.articles.map(a=>({ path:'/articles/'+encodeURIComponent(a.slug),title:a.title,summary:a.summary,
-        category:data.categories.find(c=>c.id===a.categoryId)?.slug || 'noticias',image:'',date:a.publishedAt,kind:'published',body:a.body }));
+        category:data.categories.find(c=>c.id===a.categoryId)?.slug || 'noticias',image:localAssetPath(a.image || a.imageUrl),date:a.publishedAt,kind:'published',body:a.body }));
       const stories: Story[] = [...published, ...reference.articles, ...reference.videos];
       const localCategory = data.categories.find(c=>path==='/category/'+encodeURIComponent(c.slug));
       let page = 'home', heading = 'O seu universo é o basquete';
