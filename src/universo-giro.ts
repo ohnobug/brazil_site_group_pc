@@ -72,7 +72,7 @@ export function universoGiroMiddleware(content: { domain:(host:string)=>string; 
         return res.type('application/xml').send('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+[...new Set(urls)].map(p=>`<url><loc>${xml('https://'+DOMAIN+p)}</loc></url>`).join('')+'</urlset>');
       } else if (path !== '/') {page='error';heading='Página não encontrada';res.status(404);}
       const description=story?.summary || 'Notícias de basquete, vídeos, equipes e resultados da NBA em português no Universo Giro. Um portal independente para a torcida brasileira.';
-      return res.render('universo/layout', {data,reference,navigation,path,page,heading,items,paragraphs,story,team,player,game,q,published,marketFor,safeAdvertisementHref,localAssetPath,fallbackImage:'/images/editorial-fallback.svg',
+      return res.render('universo/layout', {data,reference,navigation,path,page,heading,items,paragraphs,story,team,player,game,q,published,pageMarket:marketFor(data.site.language,data.site.domain),marketFor,safeAdvertisementHref,localAssetPath,fallbackImage:'/images/editorial-fallback.svg',
         title:page==='home'?'Universo Giro — Basquete, NBA e a paixão brasileira':heading+' | Universo Giro',description,
         canonical:'https://'+DOMAIN+path,isHome:page==='home',noindex:path==='/buscar'||page==='error'||(page==='story'&&story?.kind!=='published')||(page==='listing'&&!items.length),
         teamByAbbr:(abbr:string)=>reference.teams.find(t=>t.abbr===abbr),

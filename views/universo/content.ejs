@@ -1,3 +1,4 @@
+<% const pageMarket = marketFor(data.site.language, data.site.domain); %>
 <% if(page==='listing'){ %>
   <form class="search-form" action="/buscar" method="get" role="search"><label for="ug-search">Encontre notícias, jogadores e melhores momentos</label><div><input id="ug-search" name="q" value="<%= q %>" placeholder="Buscar no Universo Giro" type="search" maxlength="120"><button type="submit">Buscar</button></div></form>
   <p class="results-count"><%= items.length %> <%= items.length===1?'resultado':'resultados' %><% if(q){ %> para “<%= q %>”<% } %></p>
@@ -28,3 +29,4 @@
   <p class="page-intro">Maiores pontuações entre os líderes de equipe registrados na rodada de <%= reference.gamesDate %>. Fonte: NBA.com; edição de <%= reference.edition %>.</p><div class="table-scroll"><table class="stats-table"><caption>Pontos, rebotes e assistências dos destaques da rodada</caption><thead><tr><th scope="col">Jogador</th><th scope="col">Equipe</th><th scope="col">PTS</th><th scope="col">REB</th><th scope="col">AST</th></tr></thead><tbody><% reference.leaders.forEach(p=> { %><tr><th scope="row"><a href="<%= p.path %>"><img src="<%= p.image %>" alt="" width="64" height="48"><%= p.name %></a></th><td><%= p.abbr %></td><td><%= p.points %></td><td><%= p.rebounds %></td><td><%= p.assists %></td></tr><% }) %></tbody></table></div><a class="ug-button" href="https://www.nba.com/stats" target="_blank" rel="noopener noreferrer">Todas as estatísticas na NBA ↗</a>
 <% } else if(page==='error'){ %><div class="empty-state"><p>A página que você procura não está disponível.</p><a class="ug-button" href="/">Voltar ao início</a></div>
 <% } else { %><div class="reading-page article-body"><% paragraphs.forEach(p=> { %><p><%= p %></p><% }) %></div><% } %>
+

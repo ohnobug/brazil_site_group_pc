@@ -1,1 +1,3 @@
+<% const pageMarket = marketFor(data.site.language, data.site.domain); %>
 <% const visibleAds=(data.ads||[]).filter(ad=>ad.placement===placement).sort((a,b)=>a.sortOrder-b.sortOrder); if(visibleAds.length){ %><aside class="cg-ads" aria-label="Publicidade"><small>Publicidade</small><% visibleAds.forEach(ad=>{ const href=safeAdvertisementHref(ad.linkUrl, pageMarket, data.site.domain); %><% if(ad.kind==='image'){ %><% if(href){ %><a href="<%= href %>" rel="sponsored noopener noreferrer"><% } %><img src="<%= ad.imageUrl %>" alt="<%= ad.name %>" loading="lazy"><% if(href){ %></a><% } %><% } else { %><div class="cg-trusted" data-code="<%= ad.code %>"></div><% } %><% }) %></aside><% } %>
+

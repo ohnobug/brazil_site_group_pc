@@ -1,3 +1,4 @@
+<% const pageMarket = marketFor(data.site.language, data.site.domain); %>
 <% if(page==='listing'){ %>
 <form class="mapa-search" action="/buscar" method="get" role="search"><label for="mapa-query">Buscar jogos e notícias</label><div><input id="mapa-query" name="q" value="<%= q %>" maxlength="120" type="search" placeholder="Jogos, guias e notícias"><button type="submit">Buscar</button></div></form>
 <p class="mapa-count"><%= items.length %> resultados<% if(q){ %>: “<%= q %>”<% } %></p>
@@ -14,3 +15,4 @@
 </article>
 <% }else if(page==='error'){ %><div class="mapa-empty"><p>A página que você procura não está disponível.</p><a class="mapa-button" href="/">Voltar ao início</a></div>
 <% }else{ %><div class="mapa-prose"><% paragraphs.forEach(p=>{ %><p><%= p %></p><% }) %></div><% } %>
+
