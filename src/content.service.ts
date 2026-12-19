@@ -1,5 +1,6 @@
 import { Injectable, NotFoundException, ServiceUnavailableException } from '@nestjs/common';
 import type { PublicContent } from '../shared/types/content';
+import { localizeHtmlImages } from './market';
 
 @Injectable()
 export class ContentService {
@@ -25,7 +26,10 @@ export class ContentService {
     const request = this.fetch(domain).then(value => {
       if (this.cache.size >= 1000) this.cache.delete(this.cache.keys().next().value!);
       this.cache.set(domain, { value, expires: Date.now() + (process.env.NODE_ENV === 'production' ? 60_000 : 0) });
-      return value;
+      return {
+        ...value,
+        articles: value.articles.map(article => ({ ...article, body: localizeHtmlImages(article.body) })),
+      };
     }).finally(() => this.pending.delete(domain));
     this.pending.set(domain, request);
     return request;

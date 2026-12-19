@@ -71,3 +71,17 @@ export function localAssetPath(value: unknown, fallback = '/images/editorial-fal
   const pathname = path.split(/[?#]/, 1)[0];
   return existsSync(join(process.cwd(), 'public', pathname.slice(1))) ? path : fallback;
 }
+
+/** Replace remote or missing article-body images with the local editorial asset. */
+export function localizeHtmlImages(value: unknown, fallback = '/images/editorial-fallback.svg'): string {
+  if (typeof value !== 'string' || !value) return typeof value === 'string' ? value : '';
+  return value.replace(/(<img\b[^>]*\bsrc\s*=\s*["'])([^"']+)(["'][^>]*>)/gi, (_match, before: string, source: string, after: string) => {
+    return before + localAssetPath(source, fallback) + after;
+  }).replace(/(<img\b[^>]*\bsrcset\s*=\s*["'])([^"']+)(["'][^>]*>)/gi, (_match, before: string, sourceSet: string, after: string) => {
+    const localSet = sourceSet.split(',').map(item => {
+      const [source, descriptor] = item.trim().split(/\s+/, 2);
+      return [localAssetPath(source, fallback), descriptor].filter(Boolean).join(' ');
+    }).join(', ');
+    return before + localSet + after;
+  });
+}
