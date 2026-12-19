@@ -8,7 +8,17 @@ pin=load(here/'country-baseline-20261219.json')
 edits=load('changes.json')
 def selected(rows,stage):
     if stage==0:return {}
-    if stage==2:return rows
+    if stage==3:return rows
+    if stage in (1,2):
+        # Reconstruct the first production build for a byte-exact upgrade guard.
+        rows={u:dict(p) for u,p in rows.items()}
+        for u,p in rows.items():
+            src,dst=p['body']
+            if u.endswith('/') and src in ('</div>\n<footer','</p></details>','</h3></div></a></div></section>','</div>\n\n</main>'):
+                start=dst.index('<section data-country-note=')
+                note=dst[start:dst.index('</section>',start)+10]
+                p['body']=['</footer>','</footer>'+note]
+        if stage==2:return rows
     groups={}
     for u,p in rows.items():
         group=p['region'],u.split('/',1)[1].split('/')[0],'</head>'in p['head'][0]
@@ -36,7 +46,7 @@ def publish(k,mode,stage,rev):
         item={'raw':p['raw'],'changed':u in changed}
         if u in changed:
             item.update({s:p[s]for s in ('lang','region','title')})
-            item.update({s:p[s][1]for s in ('head','body')})
+            item.update({s:changed[u][s][1]for s in ('head','body')})
         pages[u]=item
     data=dict(pin=pin[k],mode=mode,stage=stage,before=before,after=after,version=version,pages=pages,revision=rev)
     packet=base64.b64encode(gzip.compress(json.dumps(data,ensure_ascii=False).encode(),3)).decode()
@@ -50,7 +60,7 @@ def publish(k,mode,stage,rev):
 if __name__=='__main__':
     mode=sys.argv[1]
     stage=int(sys.argv[2])
-    assert stage in (1,2) and mode in ('check','apply','verify','rollback')
+    assert stage in (1,2,3) and mode in ('check','apply','verify','rollback')
     revision=subprocess.check_output(['git','rev-parse','HEAD'],cwd=here).decode().strip()
     for k in sys.argv[3:] or keys:
         assert k in keys

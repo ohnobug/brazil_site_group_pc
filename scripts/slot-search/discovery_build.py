@@ -119,6 +119,20 @@ def build():
                 note=target[:-len(source)]
                 source='</p></aside>' if '</p></aside>' in a else '</footer>'
                 target=source+note
+                if source=='</footer>':
+                    if r=='ID':
+                        # The existing main replacement consumes </main> and the next
+                        # filter uses <footer. Keep its full reading panel in between.
+                        source='</div>\n<footer'
+                        panel=b.split('</main></div>\n',1)[1].split('<footer',1)[0]
+                        assert panel.startswith('<section data-slot-reading=') and '<script'not in panel
+                        target='</div>\n'+note+panel+'<footer'
+                    else:
+                        source={'girodoce.com':'</p></details>',
+                                'slotsdebossa.com':'</h3></div></a></div></section>',
+                                'faroldoslots.com.br':'</div>\n\n</main>'}[d]
+                        assert source in b
+                        target=source+note
         else:
             t=inner[url]
             brand=html.unescape(m['title']).split(' | ')[-1].split(' · ')[-1]
