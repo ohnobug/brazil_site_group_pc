@@ -2,6 +2,7 @@ import type { Request, Response, NextFunction } from 'express';
 import type { PublicContent } from '../shared/types/content';
 import seedGifs from './generated/explora-gifs.json';
 import { descriptionText, robotsTxt } from './seo';
+import { localAssetPath, marketFor, safeAdvertisementHref } from './market';
 
 const DOMAIN = 'exploraslots.com';
 const PAGE_SIZE = 12;
@@ -86,7 +87,7 @@ export function exploraGifsMiddleware(content:{domain:(host:string)=>string;read
       if(page==='listing'&&path==='/gifs'&&pageNumber===1)return res.redirect(301,'/');
       if(path==='/'&&pageNumber>1)return res.redirect(301,'/gifs?page='+pageNumber);
       const canonical='https://'+DOMAIN+(page==='listing'&&!tag&&path!=='/buscar'?(pageNumber>1?'/gifs?page='+pageNumber:'/'):path+(page==='listing'&&pageNumber>1?'?page='+pageNumber:''));
-      return res.render('explora/layout',{data,page,heading,description:descriptionText(description),title:(page==='listing'&&!tag&&path!=='/buscar'?'GIFs e reações em português':heading)+(pageNumber>1&&page==='listing'?' — Página '+pageNumber:'')+' | Explora Slots',canonical,noindex,
+      return res.render('explora/layout',{data,page,heading,description:descriptionText(description),title:(page==='listing'&&!tag&&path!=='/buscar'?'GIFs e reações em português':heading)+(pageNumber>1&&page==='listing'?' — Página '+pageNumber:'')+' | Explora Slots',canonical,noindex,marketFor,safeAdvertisementHref,localAssetPath,fallbackImage:'/images/editorial-fallback.svg',
         items:page==='listing'?items.slice((pageNumber-1)*PAGE_SIZE,pageNumber*PAGE_SIZE):items,selected,article,tags,tag,labels,paragraphs,q,total,pages,pageNumber,pageHref,pagination,
         related:selected?gifs.filter(g=>g.id!==selected.id&&g.tags.some(t=>selected.tags.includes(t))).slice(0,8):[],
         json:(value:unknown)=>JSON.stringify(value).replace(/</g,'\\u003c')});

@@ -2,6 +2,7 @@ import { robotsTxt } from './seo';
 import type { Request, Response, NextFunction } from 'express';
 import type { PublicContent } from '../shared/types/content';
 import home from './generated/farol-home.json';
+import { localAssetPath, marketFor, safeAdvertisementHref } from './market';
 
 const DOMAIN = 'faroldoslots.com.br';
 const escapeXml = (value: string) => value.replace(/[<>&"']/g, c => ({ '<':'&lt;', '>':'&gt;', '&':'&amp;', '"':'&quot;', "'":'&apos;' }[c]!));
@@ -40,7 +41,7 @@ export function farolSlotsMiddleware(content: { domain(host: string): string; re
       else if (!['/', '/br/brazil', '/cassinos'].includes(path)) { page = 'error'; heading = 'Página não encontrada'; }
       if (page === 'error') res.status(404);
       return res.render('farol/layout', {
-        data, home, page, heading, paragraphs, article, offer, offers, q,
+        data, home, page, heading, paragraphs, article, offer, offers, q, marketFor, safeAdvertisementHref, localAssetPath, fallbackImage:'/images/editorial-fallback.svg',
         title: heading + ' | Farol dos Slots',
         description: article?.summary || 'Compare cassinos, bônus e condições de ofertas no Farol dos Slots. Guia informativo para maiores de 18 anos.',
         canonical: 'https://' + DOMAIN + (['/br/brazil','/cassinos'].includes(path) ? '/' : path),

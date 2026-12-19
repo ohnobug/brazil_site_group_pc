@@ -2,7 +2,7 @@ import { robotsTxt } from './seo';
 import type { Request, Response, NextFunction } from 'express';
 import type { PublicContent } from '../shared/types/content';
 import reference from './generated/mapa-home.json';
-import { localAssetPath } from './market';
+import { localAssetPath, marketFor, safeAdvertisementHref } from './market';
 
 const DOMAIN = 'mapadosslots.com.br';
 const normalize = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -48,7 +48,7 @@ export function mapaSlotsMiddleware(content: {domain:(host: string)=>string; rea
       else if (policies[path]) {page='info';heading=policies[path]!.title;paragraphs=policies[path]!.paragraphs;}
       else if (path !== '/') {page='error';heading='Página não encontrada';res.status(404);}
       const description = story?.summary || story?.title || 'Notícias de games, análises, guias, vídeos e jogos em destaque para o público brasileiro no Mapa dos Slots.';
-      return res.render('mapa/layout', {data,reference,page,heading,items,paragraphs,story,q,categories,published,
+      return res.render('mapa/layout', {data,reference,page,heading,items,paragraphs,story,q,categories,published,marketFor,safeAdvertisementHref,localAssetPath,fallbackImage:'/images/editorial-fallback.svg',
         title:page==='home'?'Mapa dos Slots — Notícias, games e guias':heading+' | Mapa dos Slots', description,
         isHome:page==='home', noindex:path==='/buscar'||page==='error'||(page==='story'&&!story?.published)||(page==='listing'&&!items.length),canonical:'https://'+DOMAIN+path,
         json:(v: unknown)=>JSON.stringify(v).replace(/</g,'\\u003c')});
