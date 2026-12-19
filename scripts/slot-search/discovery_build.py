@@ -113,6 +113,12 @@ def build():
             h,p,brand=homes[url]
             source=re.search(r'<footer\b[^>]*>',a)[0]
             target=homepage(b,h,p,lang)
+            # Existing regional reading indexes consume the opening footer token.
+            # Use an independent anchor, preserving all earlier inserts.
+            if m['k']=='asia' or (m['k']=='new' and r=='BR'):
+                note=target[:-len(source)]
+                source='</p></aside>' if '</p></aside>' in a else '</footer>'
+                target=source+note
         else:
             t=inner[url]
             brand=html.unescape(m['title']).split(' | ')[-1].split(' · ')[-1]
