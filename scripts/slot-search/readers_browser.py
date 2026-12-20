@@ -27,7 +27,7 @@ async def main(mode):
           state=await page.evaluate("""() => {
             const visible=e=>e.getBoundingClientRect().height>0;
             const h=[...document.querySelectorAll('h1')].filter(visible)[0];
-            const a=h?.closest('a') || document.querySelector('main a.mk-action,main .ed-front a.ed-action,main .reading-guide');
+            const a=h?.closest('a') || document.querySelector('main a.mk-action,main .ed-front a.ed-action,main .reading-guide,main .generic-intro a[href]');
             return {title:document.title,lang:document.documentElement.lang,h:h?.innerText,path:a?.pathname,layout:document.body.dataset.edition,marker:!!document.querySelector('[name=reading-path]'),overflow:document.documentElement.scrollWidth>innerWidth+2,broken:[...document.images].filter(i=>visible(i)&&i.getBoundingClientRect().top<innerHeight&&i.complete&&!i.naturalWidth).length,car:document.body.innerText.includes("Elétricos"),external:[...new Set([...document.links].filter(a=>/^https?:/.test(a.protocol)&&a.origin!==location.origin).map(a=>a.hostname))]}
           }""")
           state.update(u=u,width=width,errors=err,http=response.status)

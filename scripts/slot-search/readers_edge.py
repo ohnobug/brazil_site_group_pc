@@ -36,6 +36,10 @@ def verify(u):
                 assert html.unescape(re.search(r'<title>(.*?)</title>',s)[1])==p['title'],'title'
                 assert 'lang="'+p['lang']+'"' in s and 'href="https://'+u+'"'in s,'locale/canonical'
                 assert 'data-country-promotion="'+p['region']+'"'in s,'market'
+                if p['group']=='auto':
+                    assert s.count('Ler em português')==5 and not re.search('href="https?://[^/"]*pcauto',s)
+                    assert 'stats.brasilgiro.com'in s and 'Referência editorial e visual: PCauto' in s
+                    return None
                 assert html.unescape(re.search(r'<h1>(.*?)</h1>',s)[1])==p['h'],'h1'
                 assert 'Elétricos' not in s and 'href="/carros?' not in s,'navigation'
                 if p['group']=='inner':assert '← All guides' in s
