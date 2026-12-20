@@ -9,7 +9,7 @@ from readers_followup import auto_config,corrections
 edits=corrections(load('release2.json'))
 def selected(rows,stage):
     if stage==0:return {}
-    if stage==3:return rows
+    if stage>=3:return rows
     if stage==2:return {u:p for u,p in load("release2.json").items() if u in rows}
     rows={u:p for u,p in rows.items() if p["group"]!="auto"}
     groups={}
@@ -23,7 +23,7 @@ def pack(k,rows,stage):
     chosen=selected(rows,stage)
     files={conf:maps(chosen)if stage else None}
     if k=='asia':
-        if stage==3:files[conf]+=auto_config()[0]
+        if stage>=3:files[conf]+=auto_config(stage)[0]
         name='05-home-selection-20261218.conf'
         data=base64.b64decode(base[name])
         assert sha(data)==pin[k]['sha'][name]
@@ -49,7 +49,7 @@ def pack(k,rows,stage):
             for field in fields:
                 letter=field[0]
                 b+=f'sub_filter $rd20_{letter}s $rd20_{letter}t;\n'.encode()
-        if stage==3 and k=='asia' and r=='BR':b+=auto_config()[1]
+        if stage>=3 and k=='asia' and r=='BR':b+=auto_config(stage)[1]
         files[name]=b
     return files
 def publish(k,mode,stage,rev):
@@ -79,7 +79,7 @@ def publish(k,mode,stage,rev):
 if __name__=='__main__':
     mode=sys.argv[1]
     stage=int(sys.argv[2])
-    assert stage in (1,2,3) and mode in ('check','apply','verify','rollback')
+    assert stage in (1,2,3,4) and mode in ('check','apply','verify','rollback')
     revision=subprocess.check_output(['git','rev-parse','HEAD'],cwd=here).decode().strip()
     for k in sys.argv[3:] or keys:
         assert k in keys

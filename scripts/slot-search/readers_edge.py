@@ -39,6 +39,9 @@ def verify(u):
                 if p['group']=='auto':
                     assert s.count('Ler em português')==5 and not re.search('href="https?://[^/"]*pcauto',s)
                     assert 'stats.brasilgiro.com'in s and 'Referência editorial e visual: PCauto' in s
+                    if stage>=4:
+                        videos=run('curl','--noproxy','*','-ksSf','--max-time','16','--resolve',d+':443:127.0.0.1','https://'+u+'videos').decode()
+                        assert not re.search('href="https?://[^/"]*pcauto',videos) and 'href="/articles/' in videos
                     return None
                 assert html.unescape(re.search(r'<h1>(.*?)</h1>',s)[1])==p['h'],'h1'
                 assert 'Elétricos' not in s and 'href="/carros?' not in s,'navigation'

@@ -52,7 +52,7 @@ def corrections(out):
     out[u]=dict(k='asia',region='BR',lang='pt-BR',title=txt(x.xpath('//title')[0]),h=txt(x.xpath('//h1')[0]),group='auto',raw=sha256(b.encode()).hexdigest(),path=None,body=[src,dest],footer=[credit,'PCauto'],extra=[nav,'<a class="nav-item " href="#video-title"><span class="nav-icon">↘</span><span>Leituras</span></a>'])
     return out
 
-def auto_config():
+def auto_config(stage):
     # Leave the existing promotional destination and all other domains unchanged.
     rules=[
         ('href="https://www.pcauto.com.cn/', 'data-credit="www.pcauto.com.cn/'),
@@ -61,6 +61,8 @@ def auto_config():
         ('Assistir na PCauto (em chinês) ↗','Fonte em chinês · PCauto'),
         ('reportagem original da PCauto (em chinês) ↗','reportagem original da PCauto (em chinês)'),
     ]
+    if stage>=4:
+        rules.extend((a.replace('https://','http://'),b) for a,b in rules[:3])
     maps,filters=[],[]
     for i,(a,b) in enumerate(rules):
         var='$rd20_credit'+str(i)
