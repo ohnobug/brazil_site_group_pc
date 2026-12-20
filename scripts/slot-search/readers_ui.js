@@ -8,17 +8,31 @@
     const front = document.querySelector('main .ed-front, main .mk-feature');
     if (!front) return;
     const h = front.querySelector('h1');
-    if (!h || front.querySelector('input[type=checkbox],button.ed-action, input[type=search]')) return;
+    if (!h || front.querySelector('input[type=checkbox],button.ed-action')) return;
     const target = data.dataset.heading;
     const anchor = h.closest('a');
     const button = front.querySelector('a.mk-action,a.ed-action');
-    if (!anchor && !button) return;
+    const addLink = () => {
+      const link = document.createElement('a');
+      link.href = path;
+      link.className = 'reading-guide';
+      link.textContent = data.dataset.action + ' →';
+      link.title = target;
+      link.style.cssText = 'display:inline-block;color:inherit;text-decoration:underline;margin:.55em 0;font-size:1rem;line-height:1.45;font-weight:600';
+      (anchor || h).after(link);
+    };
+    if (!anchor && !button) {
+      h.textContent = target;
+      h.title = target;
+      addLink();
+      return;
+    }
     if (anchor && (anchor.origin !== location.origin || anchor.closest('[data-country-promotion]'))) return;
     const same = [...document.querySelectorAll('main a[href]')].filter(a => a.origin === location.origin && a.pathname === path);
-    if (!same.length) return;
+    if (!same.length) {addLink();return;}
     if (anchor && anchor.pathname !== path && anchor.querySelector('img')) {
       const match = same.map(a => a.querySelector('img')).find(i => i && i.getAttribute('src') && i.src.startsWith(location.origin + '/') && !/fallback|\.svg/.test(i.src));
-      if (!match) return;
+      if (!match) {addLink();return;}
       const picture = anchor.querySelector('img');
       picture.removeAttribute('srcset');
       picture.src = match.src;

@@ -13,7 +13,8 @@ def selected(rows,stage):
     for u,p in rows.items():
         group=p['region'],p['group'],'body'in p
         if group not in groups or len(rows[groups[group]]['head'][0])<len(p['head'][0]):groups[group]=u
-    return {u:rows[u] for u in sorted(groups.values())}
+    pilot=load('pilot.json')
+    return {u:pilot[u] for u in sorted(groups.values())}
 def pack(k,rows,stage):
     base=load(k+'-pin.json')['files']
     chosen=selected(rows,stage)
@@ -57,6 +58,7 @@ def publish(k,mode,stage,rev):
     for u,p in rows.items():
         item={'raw':p['raw'],'changed':u in changed}
         if u in changed:
+            p=changed[u]
             item.update({s:p[s]for s in ('lang','region','title','h','group','path')})
             item['headHash']=sha(p['head'][1].encode())
         pages[u]=item

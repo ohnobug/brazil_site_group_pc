@@ -44,6 +44,8 @@ def head(s,lang,title,desc,brand,lead=None):
             return m[1]+json.dumps(o,ensure_ascii=False).replace('<',r'\u003c')+'</script>'
         s=re.sub(r'(<script type="application/ld\+json">)(.*?)</script>',ld,s,flags=re.S)
         marker='<meta name="reading-path" content="'+esc(lead[1])+'" data-heading="'+esc(lead[0])+'">'
+        action='Basahin ang gabay' if lang=='fil-PH' else words[lang[-2:]][0]
+        marker=marker[:-1]+' data-action="'+action+'">'
         s=s.replace('</head>',marker+'<script>'+js+'</script></head>')
     return s
 
