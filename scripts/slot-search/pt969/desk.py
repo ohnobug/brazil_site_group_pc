@@ -63,7 +63,7 @@ def assess(j,seen):
  return status,a['words'],x['titulo'],'',x
 def atomic(file,txt):
  f=Path(file);tmp=f.with_suffix('.tmp'+str(os.getpid()))
- tmp.write_text(txt,'utf8')
+ tmp.write_text(txt,'utf8',newline='')
  try:tmp.replace(f)
  except PermissionError:pass
 def package(items):
