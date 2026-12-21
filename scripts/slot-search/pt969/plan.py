@@ -5,6 +5,7 @@ P=Path(__file__).parent
 load=lambda f:json.loads(Path(f).read_bytes())
 pin=load(P/'before.json')['sites']
 art=load(P/'art.json')
+for identifier,updates in load(P/'verified_art.json').items():art[identifier].update(updates)
 pool={
 'aviamasters':[522,702,85,948,510,934,669],'money-coming':[756,806,217,969,980,878,928,709],
 'super-ace':[794,909,426,554,837,784,834],'wild-bandito':[665,239,6,794,513,831,380,182,259],

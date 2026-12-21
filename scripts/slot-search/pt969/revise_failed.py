@@ -16,8 +16,12 @@ def next_edit(j):
   names=' e '.join(g[0]for g in j['games'])
   note=' / '.join(g[2]for g in j['games'])
   summary=f"""Redija uma pauta de revista brasileira sobre {title}. {context(j)}. A versão anterior foi rejeitada. Problemas que não podem voltar: {why}. Não repita exemplos ou ideias. Os dados de apoio que você pode usar se forem pertinentes são {note}. A segunda e a quinta partes podem incluir uma ilustração de outra obra para comparação (respectivamente {artinfo}). Essas obras não são capturas do assunto do artigo. Não obrigue o texto a virar uma aula de análise visual se o tema é outro. Não invente pesquisas, valores, instruções de aposta, promoções ou assinaturas. Sem citações de documentos. Se não há dados, aborde as lacunas com honestidade. Dê um título específico com estes nomes {names}, uma descrição de 120 caracteres e seis subtítulos com instruções editoriais muito concretas. A primeira parte deve responder à pergunta que o título levanta. A quarta parte deve mostrar um exemplo prático novo. A última parte resolve uma situação específica. Formato obrigatório de OITO LINHAS: título na primeira linha, resumo na segunda e as seis linhas seguintes no formato subtítulo|pergunta e dados concretos. Sem listas, numeração, rótulos ou markdown."""
-  z=[s.strip().replace('**','')for s in text(summary,680,.36).splitlines() if s.strip()]
-  if len(z)!=8 or not all('|'in t for t in z[2:]):raise ValueError('brief')
+  for attempt in range(2):
+   try:z=[s.strip().replace('**','')for s in text(summary,1100,.28+attempt*.05).splitlines() if s.strip()]
+   except ValueError:continue
+   if len(z)==8 and all('|'in t for t in z[2:]):break
+  else:raise ValueError('brief')
+  if not z:raise ValueError('brief')
   x=dict(titulo=z[0],resumo=z[1],secoes=[])
   save(redo/(k+'-brief.json'),z)
   for n,line in enumerate(z[2:]):

@@ -20,6 +20,19 @@ for file in ['batch.json','second.json']:
    live[x['id']]=x
 assert len(jobs)==len({j['id'] for j in jobs})==len({(j['site'],j['path'])for j in jobs})==969
 assert len(live)==10
+def verified_public(folder,d,x):
+ for w in (390,1366):
+  f=Path(folder)/(d.split('.')[0]+'-'+x['id']+'-'+str(w)+'.json')
+  try:a=load(f)
+  except (FileNotFoundError,json.JSONDecodeError):return False
+  if not a.get('ok') or a.get('digest')!=x['digest']:return False
+ return True
+def refresh_public():
+ for d,rows in load(P/'third.json').items():
+  for t,x in rows.items():
+   if verified_public('public3',d,x):live[x['id']]=x
+   else:live.pop(x['id'],None)
+refresh_public()
 lookup={j['id']:j for j in jobs}
 logging.basicConfig(format='%(asctime)s %(message)s',level=logging.INFO)
 log=logging.getLogger('scale')
@@ -63,9 +76,9 @@ def section(j,h,first,attempt):
  msg=f"""Redija em português do Brasil metade de uma reportagem de cultura visual para adultos sobre “{title}”. Tema central {names}. {context(j)}
 {opening}
 {role} Anotações, não copiar: {records}
-No máximo dois parágrafos de comparação sobre a seguinte ilustração de outro projeto. Escreva o nome exato {a['title']} no corpo. {a['desc']} Mencione apenas os elementos descritos. Não transfira esses detalhes para outra obra. Mantenha o assunto original no foco de todas as seções. Dê exemplos brasileiros concretos. Evite menções ao país sem necessidade. Não explique o idioma da redação. Se houver dois nomes no tema, trate dos dois por extenso na primeira seção.
+Use só um parágrafo de comparação sobre a seguinte ilustração de outro projeto. Escreva o nome exato {a['title']} no corpo. {a['desc']} Mencione apenas os elementos descritos. Não transfira esses detalhes para outra obra. Mantenha o assunto original no foco de todas as seções. Dê exemplos brasileiros concretos. Não force o texto para catalogação, desenho ou composição visual se isso não resolver a questão do título. Se a questão for uma busca de números, não invente números nem estratégias. Explique limites da informação e a evidência que falta. Evite menções ao país sem necessidade. Não explique o idioma da redação. Se houver dois nomes no tema, trate dos dois por extenso na primeira seção.
 Prosa clara, brasileira e natural. Não invente fatos ou experiências pessoais. Sem números de pagamentos, percentuais, regras de jogos, instruções para apostar, dicas, marcas adicionais, receitas de ganhos, anúncios, chamadas, links, estatísticas ou afirmações jurídicas. Evite metalinguagem, frases de efeito e conclusões genéricas. Não use “exercício hipotético”, “obra gráfica independente”, “este texto”, “seção”, “instruções”, “leitor brasileiro”, “semelhança verificável”. Não repita explicações ou palavras. Não escreva ponto e vírgula.
-Formato único. Cada subtítulo começa por ## em sua própria linha. Escreva TRÊS seções diferentes com quatro parágrafos separados, cada um com cerca de 65 palavras, aproximadamente 800 palavras no total. Nenhuma lista. Sem título geral. Comece com ##."""
+Formato único. Cada subtítulo começa por ## em sua própria linha. Escreva TRÊS seções diferentes com quatro parágrafos separados, cada um com cerca de 65 palavras, aproximadamente 800 palavras no total. Nenhuma lista. Sem título geral. Não recicle exemplos. Uma só descrição de cada ilustração. Comece com ##."""
  s=text(msg,1940,.52+.06*attempt)
  z=parse(s)
  for q in z:q['p']=[cleanpt(p)for p in q['p'] if gate(cleanpt(p)) and 18<=words(p)<=155 and p.endswith(('.','?','!','”','"','»'))]
@@ -162,6 +175,7 @@ def run():
  for j in jobs:
   k=j['id']
   if k in live or path(k,'review').exists():continue
+  if path(k+'-write','failed').exists() and not getdraft(k):continue
   if getdraft(k):work.put(j)
   else:todo.append(j)
  log.info('queued %d for writing %d for review %d live',len(todo),work.qsize(),len(live))
