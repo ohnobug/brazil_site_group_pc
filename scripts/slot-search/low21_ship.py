@@ -8,6 +8,7 @@ directory='promotions-20261216/'
 icon=directory+'assets/'+version+'/'
 conf='09-'+version+'.conf'
 pilot=set('pulsopg.com.br rangpurslots.com gintoslots.com jogopixelbr.com.br kasinokilau.com pgshimul.com pinangspin.com pgpagasa.com alokslots.com fichadeprata.com diwataslots.com pantaislots.com'.split())
+pilot.add('mapadosslots.com.br')
 def literal(v):
     assert not any(c in v for c in '\r\x00')
     s=v.replace('\\','\\\\').replace("'","\\'").replace('\n','\\n').replace('$','$'+'{uv21_dollar}')

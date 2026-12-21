@@ -35,6 +35,7 @@ def home(d,p,s,b,copy):
             if s.count(prefix)==b.count(prefix)==1 and b.index(prefix)>b.index('</h1>'):
                 anchor=prefix;break
     # One compact, visible worked example, inherited colours, no third-party calls.
+    if p['host']=='new':anchor='<footer'
     style='display:block;box-sizing:border-box;max-width:min(100%,70rem);width:100%;margin:1.25rem auto;padding:.85rem 1.1rem;border-inline-start:3px solid currentColor;background:color-mix(in srgb,currentColor 5%,transparent);grid-column:1/-1;flex:1 1 100%;text-align:start;font:inherit;font-size:1rem;line-height:1.6;letter-spacing:normal;overflow-wrap:anywhere;text-transform:none'
     example='<div data-reading-example="21" lang="'+p['lang']+'" style="'+style+'"><strong style="display:block;font:inherit;font-size:1.09em;font-weight:700;color:inherit;margin-bottom:.2em">'+html.escape(q)+'</strong>'+html.escape(ans)+'</div>'
     edits.append((anchor,example+anchor))
