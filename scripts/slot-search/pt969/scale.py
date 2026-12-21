@@ -28,10 +28,11 @@ def verified_public(folder,d,x):
   if not a.get('ok') or a.get('digest')!=x['digest']:return False
  return True
 def refresh_public():
- for d,rows in load(P/'third.json').items():
-  for t,x in rows.items():
-   if verified_public('public3',d,x):live[x['id']]=x
-   else:live.pop(x['id'],None)
+ for file,folder in [('third.json','public3'),('fourth.json','public4')]:
+  for d,rows in load(P/file).items():
+   for t,x in rows.items():
+    if verified_public(folder,d,x):live[x['id']]=x
+    else:live.pop(x['id'],None)
 refresh_public()
 lookup={j['id']:j for j in jobs}
 logging.basicConfig(format='%(asctime)s %(message)s',level=logging.INFO)
