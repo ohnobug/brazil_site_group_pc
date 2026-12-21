@@ -4,12 +4,15 @@ from pathlib import Path
 import psutil
 from html import escape as esc
 import unicodedata
+def passed_note(txt):
+ return bool(re.fullmatch(r'(?i)\s*(?:\*\*|__)?OK(?:\*\*|__)?[.!]?\s*',txt))
 def assess(j,seen):
  k=j['id']
  if k in live:
   x=live[k];return '已上线',x['words'],x['titulo'],'已核实手机、电脑',None
  last=R/'reruns'/(k+'.json')
- if last.exists()and load(last).get('result')=='review':
+ if last.exists() and (R/'reruns'/(k+'-part.json')).exists() and load(last).get('words') and passed_note(load(last).get('note','')):
+  if (R/'hold'/(k+'.txt')).exists():return '待退修',load(last)['words'],load(R/'reruns'/(k+'-part.json'))['titulo'],(R/'hold'/(k+'.txt')).read_text('utf8'),None
   x=load(R/'reruns'/(k+'-part.json'))
   ps={hashlib.sha256(norm(v).encode()).digest()for v in body(x)}
   if not issue(x,j)and not ps&seen:
@@ -29,8 +32,9 @@ def assess(j,seen):
  if not path(k,'review').exists():
   x=original(d)
   return '已起草待复核',words(' '.join(body(x))),x['titulo'],'需再次检查' if path(k+'-read','failed').exists() else '',None
- a=load(path(k,'review'));x=load(path(k,'revisions'));why=list(a['flags'])
+ a=load(path(k,'review'));x=load(path(k,'revisions'));why=[z for z in a['flags'] if not passed_note(z)]
  txt=' '.join(body(x));digest=hashlib.sha256(txt.encode()).hexdigest()
+ if (R/'hold'/(k+'.txt')).is_file():why.append((R/'hold'/(k+'.txt')).read_text('utf8'))
  if digest!=a['digest']:why.append('修改后须复核')
  if not why:
   ps={hashlib.sha256(norm(v).encode()).digest()for v in body(x)}
