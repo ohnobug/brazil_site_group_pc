@@ -100,7 +100,7 @@ def report():
    note=('按新图注核对 '+', '.join(corrections)+'。'+note).strip()
   extra=R/'followup'/(k+'.json')
   if extra.exists() and load(extra).get('error') and status not in ('已上线','已审待打包'):
-   note+='。本次补写未通过 '+load(extra)['error']
+   note+=('。早期补写未通过 ' if path(k,'review').exists() else '。本次补写未通过 ')+load(extra)['error']
   counts[status]+=1
   w.writerow([("'"+v if isinstance(v,str) and v[:1]in('=','+','-','@')else v)for v in [status,d,t,n,title,note,k]])
   if status=='已上线':
@@ -138,5 +138,7 @@ if __name__=='__main__':
   except psutil.NoSuchProcess:retrying=False
   try:editing=any('followup.py'in a for a in psutil.Process(int(Path('followup.pid').read_text().strip())).cmdline())
   except (psutil.NoSuchProcess,FileNotFoundError):editing=False
-  if not alive and not retrying and not editing:break
+  try:restoring=any('resume_incomplete.py' in a for a in psutil.Process(int(Path('resume.pid').read_text().strip())).cmdline())
+  except (psutil.NoSuchProcess,FileNotFoundError):restoring=False
+  if not alive and not retrying and not editing and not restoring:break
   time.sleep(35)

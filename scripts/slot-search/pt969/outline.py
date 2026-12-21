@@ -10,6 +10,14 @@ def short(s):
  return re.sub(r'\s+',' ',scrub(s).replace('*','')).strip()
 def good(s):
  return clean(s) and not re.search(r'(?i)[<>#*;{}\[\]]|\b(?:briefing|prompt|neste artigo|nesta seção|leitor brasileiro|instruções fornecidas|material fornecido|exercício hipotético|obra gráfica independente|aposte agora|clique aqui|jogue agora|eu não posso|parágrafo|telemóvel|ecrã|ficheiro|utilizador|conclusão geral|ganho garantido)\b',s)
+def canonical_titles(s,j):
+ # Correct only punctuation inside a complete, catalogued name.
+ for name in [g[0]for g in j['games']]+[art[str(z)]['title']for z in j['art']]:
+  if '’' in name or "'" in name:
+   bits=re.split("['’]",name)
+   pattern=r"(?<!\w)"+"['’]".join(map(re.escape,bits))+r"(?!\w)"
+   s=re.sub(pattern,lambda m:name,s)
+ return s
 def constraints(j):
  return """Português do Brasil. Sem referências inventadas, números comerciais, regras atribuídas a uma versão sem prova, conselhos de aposta, cadastro, transferência, instalação ou promoção. Sem links. Não use modelos de redação, nem comandos para o leitor, listas, roteiro de aula, palavras em inglês fora de nomes próprios ou dos termos explicados. Sem ponto e vírgula."""
 def outline(j,policy,diagnosis=''):
@@ -25,7 +33,7 @@ Exatamente OITO linhas sem numeração nem rótulos. Linha um título com os nom
  for n in range(3):
   try:raw=text(notes,1080,.35+.08*n)
   except ValueError:continue
-  a=[short(l.lstrip('# '))for l in raw.splitlines()if l.strip()]
+  a=[canonical_titles(short(l.lstrip('# ')),j)for l in raw.splitlines()if l.strip()]
   if len(a)!=8 or not 12<len(a[0])<=115 or not 55<=len(a[1])<=240:continue
   if not all('|'in v and 4<len(v.split('|')[0].strip())<=108 for v in a[2:]):continue
   if not all(v.casefold() in a[0].casefold()for v in names) or not good(' '.join(a[:2])):continue
@@ -67,7 +75,7 @@ Devolva apenas ## {labels[0]}, em linha própria, quatro parágrafos separados p
     except ValueError:continue
     if len(r)!=2:continue
     for h,s in zip(labels,r):
-     s['h']=h;s['p']=[short(l)for l in s['p']]
+     s['h']=h;s['p']=[canonical_titles(short(l),j)for l in s['p']]
     ps=body(dict(secoes=r));t=' '.join(ps)
     if not 435<=words(t)<=780 or not all(19<=words(l)<=165 and l.endswith(('.','?','!','”','"','»'))for l in ps):
      feedback='\nAjuste a extensão para oito parágrafos completos de 70 palavras cada.';continue
