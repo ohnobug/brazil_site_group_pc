@@ -42,8 +42,12 @@ def verify(domain,active):
             html=fetch(domain,path).decode()
             assert 'class="plate"' in html and 'noindex, follow' not in html and 'data-website-id' in html,path
         assert 'noindex, follow' in fetch(domain,next(iter(site['archive']))).decode()
-        for src in re.findall(r'<img src="(/_country-promotion/(?:covers-20261217|low-uv-repair-20261221)[^"]+)"',home)[:2]:
-            assert fetch(domain,src)[:4]==b'RIFF'
+        front=home.split('class="ed-front ',1)[1].split('</section>',1)[0]
+        pics=re.findall(r'<img src="(/[^"]+)"',front)
+        assert len(pics)==2
+        for src in pics:
+            raw=fetch(domain,src)
+            assert raw[:4]==b'RIFF' or b'<svg' in raw[:300]
     return [len(home),xml.count('<loc>')]
 def test(k,svc,domain,tag,path):
     key=domain.split('.')[0]

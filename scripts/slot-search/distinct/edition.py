@@ -13,9 +13,13 @@ PATHS = ['/' + item[0] + '.html' for item in STORIES]
 
 
 def asset(game):
-    if game in ('fortune-rabbit', 'fortune-tiger'):
-        return '/_country-promotion/low-uv-repair-20261221/game-'+game+'.webp'
-    return '/_country-promotion/covers-20261217-b0c53d2256/g-'+game+'.webp'
+    if game in ('fortune-rabbit','fortune-tiger','double-fortune'):
+        return '/_country-promotion/market-20261218-c870fb74ca/tile-'+game+'.webp'
+    # These are already served by each site's read-only editorial art library.
+    art = {'mahjong-ways-2':'mahjong-4-8','sugar-rush':'candy-0-4',
+           'wild-ace':'cards-0-0','plinko':'plinko-0-1','mines':'mines-1-8',
+           'fortune-gems':'gems-3-6','starlight-princess':'crown-5-0'}
+    return '/_reading-art/20261217b/'+art[game]+'.svg'
 
 
 def prepare(p, data):
@@ -35,7 +39,7 @@ def prepare(p, data):
             game, name, title, summary, body = STORIES[i]
             img = asset(game)
             item.update(title=title, summary=summary, _cover=img, _feature=True,
-                        body='<figure class="plate"><img width="240" src="'+img+'" alt="Capa de '+esc(name)+'"></figure>'+body,
+                        body='<figure class="plate"><img width="240" src="'+img+'" alt="Ilustração de '+esc(name)+'"></figure>'+body,
                         updatedAt=DATA['modified'])
     data['_by_path'] = by_path
     data['_features'] = all(by_path.get(t, {}).get('_feature') for t in PATHS)
@@ -56,6 +60,8 @@ def page_head(data, title, description):
 
 
 def presentation(markup):
+    if 'class="ed-front ' not in markup and 'class="edition-prose"' not in markup and 'class="edition-note"' not in markup:
+        return markup
     return markup.replace('</head>', '<style id="edicao-br">'+CSS+'</style></head>', 1)
 
 
@@ -103,7 +109,7 @@ def heading(data):
     elif MODE == 'acesso':
         inside = ('<input type="checkbox" id="ed-desaturar"><div class="ed-viva">'+
                   '<div class="ed-pair">'+cover(0)+cover(1)+'</div>'+
-                  intro('<label for="ed-desaturar">Ver capas em tons de cinza</label>')+'</div>')
+                  intro('<label for="ed-desaturar">Ver em tons de cinza</label>')+'</div>')
     else:
         raise ValueError(MODE)
     return '<section class="ed-front '+MODE+'">'+inside+'</section>'
