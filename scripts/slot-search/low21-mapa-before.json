@@ -1,0 +1,49 @@
+{
+  "edge": {
+    "id": "5e6892ad0b28ba34867596529558fdc3fcc32cd137f3234b3f2d3671a50e4a52",
+    "image": "nginx:1.28-alpine",
+    "imageId": "sha256:a8b39bd9cf0f83869a2162827a0caf6137ddf759d50a171451b335cecc87d236",
+    "started": "2026-11-30T06:12:22.863423541Z"
+  },
+  "home": "77239ee805e096b2ee4cde8cdd6559247c8d475bd362ecf8497af60ff341e412",
+  "mapconfig": "4cdaffad2f52e23c42d7db28e8600a27140afb8c23150a764ecc53cade850de6",
+  "pc": [
+    "/brazil-site-group-production-pc-1",
+    "46.250.237.49:8443/brazil-site-group/brazil-site-group-pc:42e961858f82bca972a5b51573d21788a437b4e3",
+    "sha256:9801e127b3b69a69280bf1a3a89195994b05f2e9b4818e3814dd85c83bb0e09a",
+    "af6666c870e17aa442fee6e3184793ed1b0ba78513cf2908e634222ed8a8f249"
+  ],
+  "prior": "e33f0d5d516d09fa4882358bbcf4b654064a892bfd07b50b8592c99d47736bb3",
+  "probe": [
+    {
+      "err": "ReadTimeout",
+      "ok": false
+    },
+    {
+      "http": 200,
+      "ms": 4421,
+      "ok": true
+    },
+    {
+      "http": 200,
+      "ms": 3016,
+      "ok": true
+    },
+    {
+      "http": 200,
+      "ms": 2328,
+      "ok": true
+    },
+    {
+      "http": 503,
+      "ms": 1219,
+      "ok": false
+    },
+    {
+      "http": 200,
+      "ms": 10875,
+      "ok": true
+    }
+  ],
+  "revision": "60f45a51129c1be88f5739d04b20b4be1bb1b1a9"
+}
