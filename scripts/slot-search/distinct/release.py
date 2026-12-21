@@ -180,7 +180,12 @@ with (root/'promotions-20261216/keeper.lock').open('a') as lock:
             assert c['Image']==(item['image'] if active else record['image'])
             if active:
                 assert sha(fetch(domain,'/'))==item['home'],domain
-                assert sha(fetch(domain,'/sitemap.xml'))==item['sitemap'],domain
+                for retry in range(3):
+                    if sha(fetch(domain,'/sitemap.xml'))==item['sitemap']:
+                        break
+                    time.sleep(1)
+                else:
+                    raise RuntimeError('Sitemap drift on '+domain)
             stats=switch(k,domain,service,cfg,cf,init['project'],tag if active else item['tag'],record['image'] if active else item['image'],active)
         result[k]=dict(rev=rev,domain=domain,image=container(k)['Image'],summary=stats)
         (release/(k+'.'+mode)).write_text(json.dumps(result[k]))
