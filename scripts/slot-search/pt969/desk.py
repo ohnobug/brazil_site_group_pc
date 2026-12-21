@@ -6,10 +6,25 @@ from html import escape as esc
 import unicodedata
 def passed_note(txt):
  return bool(re.fullmatch(r'(?i)\s*(?:\*\*|__)?OK(?:\*\*|__)?[.!]?\s*',txt))
+current_parts=set()
 def assess(j,seen):
  k=j['id']
  if k in live:
   x=live[k];return '已上线',x['words'],x['titulo'],'已核实手机、电脑',None
+ extra=R/'followup'/(k+'.json')
+ if extra.exists():
+  a=load(extra)
+  if a.get('article'):
+   x=a['article']
+   hold=R/'hold'/(k+'.txt')
+   ps={hashlib.sha256(norm(v).encode()).digest()for v in body(x)}
+   if hold.exists() and hold.read_text('utf8').strip()!=a['source']:return '待退修',a['words'],x['titulo'],'已更新退修记录，需重新审核',None
+   if not passed_note(a['review']) or issue(x,j) or ps&seen:
+    return '待退修',a['words'],x['titulo'],issue(x,j) or ('跨站重复段落' if ps&seen else a['review']),None
+   seen.update(ps)
+   f=path(k,'approved')
+   approved=f.exists() and load(f).get('sha256')==hashlib.sha256(extra.read_bytes()).hexdigest()
+   return '已审待打包' if approved else '待人工审读',a['words'],x['titulo'],'已重写，须复核原退修意见。'+a['source'],x
  last=R/'reruns'/(k+'.json')
  if last.exists() and (R/'reruns'/(k+'-part.json')).exists() and load(last).get('words') and passed_note(load(last).get('note','')):
   if (R/'hold'/(k+'.txt')).exists():return '待退修',load(last)['words'],load(R/'reruns'/(k+'-part.json'))['titulo'],(R/'hold'/(k+'.txt')).read_text('utf8'),None
@@ -26,9 +41,9 @@ def assess(j,seen):
  d=getdraft(k)
  if not d:
   if path(k+'-write','failed').exists():status='待重写'
-  elif (Path('parts')/(k+'-0.json')).exists()or path(k+'-0','parts').exists():status='半稿待补'
+  elif k in current_parts or (Path('parts')/(k+'-0.json')).exists()or path(k+'-0','parts').exists():status='半稿待补'
   else:status='待起草'
-  return status,0,j['topic'],'',None
+  return status,0,j['topic'],load(path(k+'-write','failed')).get('reason','') if status=='待重写' else '',None
  if not path(k,'review').exists():
   x=original(d)
   return '已起草待复核',words(' '.join(body(x))),x['titulo'],'需再次检查' if path(k+'-read','failed').exists() else '',None
@@ -68,6 +83,8 @@ def package(items):
  save(dest,packet)
 def report():
  refresh_public()
+ current_parts.clear()
+ current_parts.update(f.name[:12]for f in (R/'outlines').glob('*-0.json'))
  import io
  s=io.StringIO()
  w=csv.writer(s);w.writerow(['状态','站点','旧网址路径','正文词数','标题或选题','检查记录','编号'])
@@ -78,8 +95,11 @@ def report():
   k=j['id'];d=j['site'];t=j['path']
   status,n,title,note,x=assess(j,seen)
   corrections=[art[str(i)]['title']for i in j['art'] if str(i) in updated_art]
-  if corrections and status not in ('已上线','已审待打包'):
+  if corrections and status not in ('已上线','已审待打包','待起草'):
    note=('按新图注核对 '+', '.join(corrections)+'。'+note).strip()
+  extra=R/'followup'/(k+'.json')
+  if extra.exists() and load(extra).get('error') and status not in ('已上线','已审待打包'):
+   note+='。本次补写未通过 '+load(extra)['error']
   counts[status]+=1
   w.writerow([("'"+v if isinstance(v,str) and v[:1]in('=','+','-','@')else v)for v in [status,d,t,n,title,note,k]])
   if status=='已上线':
@@ -107,12 +127,14 @@ def report():
  package(candidates)
 if __name__=='__main__':
  pid=int(Path('scale.pid').read_text().strip())
- for _ in range(600):
+ while True:
   report()
   if '--once'in sys.argv:break
   try:alive=any('scale.py' in a for a in psutil.Process(pid).cmdline())
   except psutil.NoSuchProcess:alive=False
   try:retrying=any('revise_failed.py'in a for a in psutil.Process(int(Path('retry3.pid').read_text().strip())).cmdline())
   except psutil.NoSuchProcess:retrying=False
-  if not alive and not retrying:break
+  try:editing=any('followup.py'in a for a in psutil.Process(int(Path('followup.pid').read_text().strip())).cmdline())
+  except (psutil.NoSuchProcess,FileNotFoundError):editing=False
+  if not alive and not retrying and not editing:break
   time.sleep(35)

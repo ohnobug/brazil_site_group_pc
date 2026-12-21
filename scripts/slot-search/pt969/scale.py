@@ -54,6 +54,15 @@ def prior(j):
 def context(j):
  t=j['path']
  policies=[
+ ('atalho','Um atalho é um acesso a um destino, por exemplo um ícone que abre uma página. Não é uma captura de tela, arquivo de imagem nem cópia offline. Explique a diferença em relação a favorito e aplicativo sem supor menus do aparelho.'),
+ ('novembro|outubro|dezembro|boletim|resumo-|lancamentos','A data é a referência de um arquivo editorial, não a data de estreia de algum produto. Fale da leitura de um acervo daquele período. Não crie notícias, datas de lançamento, acontecimentos, atribuições ou listas de campeões.'),
+ ('historia|curiosidades|tematica|tema-','Trate do tema artístico, da leitura cultural e dos nomes. Não há cronologia documentada. Não substitua o tema por interpretação de números, regras ou prêmios.'),
+ ('gratis-demo|demonstracao|treino|demo-gratis','O termo demonstração remete a uma apresentação ou simulação. Não presuma que a versão em questão a ofereça, que use certas condições ou que replique resultados.'),
+ ('wild-|respin|cascata|formas-de-combinacao|simbolos|megaways','Comece com a definição simples do termo e seus limites. Separe usos comuns e mudanças possíveis entre edições. Nada sobre pagamentos, valores ou regras não verificadas.'),
+ ('rtp|volatilidade|frequencia|probabilidade','RTP é uma proporção teórica agregada. Volatilidade trata da dispersão. Uma média não determina um resultado individual e uma amostra menor não garante erro maior. Não há dados desta versão. Não invente medidas, cálculos, prêmios ou probabilidades.'),
+ ('jackpot|teto|maximo','Comece pela distinção entre o nome do prêmio, um limite nominal e o valor efetivo. Não invente valores, probabilidades ou garantias.'),
+ ('pix|deposit|saque|identidade|cpf','Trate da leitura de registros, privacidade e diferença entre um pedido, um aviso e uma confirmação documentada. Nada de instruções de movimentação de dinheiro, orientações financeiras, regras bancárias, prazos ou procedimentos de plataforma.'),
+ ('colecao|catalogo|hall|lobby|favoritos|busca','Diferencie o catálogo, os filtros e os dados de uma ficha individual. Use os termos do assunto para mostrar o que conta como evidência. Nada de listas inventadas, indicações de uso ou instruções para jogar.'),
  ('banca|premio|ganho|saque|deposit|recarga|saldo|aposta|cashback|ofert|bonus|benefici|promoc|pix|cpf|vip|comprovante|rollover|valendo','Diferencie promessa e condição verificável, texto de botão e confirmação. Alerte contra capturas recortadas. Não dê instruções financeiras, operacionais, de cadastro ou acesso.'),
  ('rtp|volatilidade|frequencia|taxa|probabilidade|ranking|oficia|numero','Trate da leitura crítica do indicador. Distingua média de resultado individual, período, versão, origem e ausência de dados. Sem estimativas, números, previsões ou recomendações.'),
  ('estudio|provedor|pragmatic|soft|spribe|gaming|tada','Trate de autoria, créditos, edição e nome completo. Não associe empresa a título sem fonte, separe título, catálogo, autoria e publicação.'),
@@ -67,46 +76,11 @@ def cleanpt(p):
  return re.sub(r'\s+',' ',p).strip()
 def gate(s):
  return (clean(s) and not re.search(r"(?i)https?://|[<>#*;\[\]{}]|(\w{4,})\1\1|\b(?:whatsoever|someone|specifically|despite|alone|thereinha|recognoscíveis|dependiendo|exclusively|naturally|segundo o enunciado|clique aqui|apostar agora|jogue agora|ganho garantido|instruções fornecidas|obra gráfica independente|exercício hipotético|material fornecido|parágrafo|briefing|prompt|leitor brasileiro|inteligência artificial|telemóvel|ecrã|ficheiro|utilizador)\b|\b\w{31,}",s))
-def section(j,h,first,attempt):
- a=art[str(j['art'][h])];title=j['topic'].split(': ficha de leitura')[0]
- records=' / '.join(g[0]+' — '+g[2] for g in j['games'])
- opening=('Abra respondendo ao assunto original, explique uma dúvida concreta e desenvolva duas situações diferentes. Mencione o Brasil em um exemplo realista uma vez.' if not h else 'Aprofunde o assunto com novas situações e finalize com uma pergunta resolvida. Não repita estes tópicos da primeira parte: '+str([q['h'] for q in first]))
- names=' e '.join(g[0]for g in j['games'])
- role=roles[j['site'].split('.')[0]]
- msg=f"""Redija em português do Brasil metade de uma reportagem de cultura visual para adultos sobre “{title}”. Tema central {names}. {context(j)}
-{opening}
-{role} Anotações, não copiar: {records}
-Use só um parágrafo de comparação sobre a seguinte ilustração de outro projeto. Escreva o nome exato {a['title']} no corpo. {a['desc']} Mencione apenas os elementos descritos. Não transfira esses detalhes para outra obra. Mantenha o assunto original no foco de todas as seções. Dê exemplos brasileiros concretos. Não force o texto para catalogação, desenho ou composição visual se isso não resolver a questão do título. Se a questão for uma busca de números, não invente números nem estratégias. Explique limites da informação e a evidência que falta. Evite menções ao país sem necessidade. Não explique o idioma da redação. Se houver dois nomes no tema, trate dos dois por extenso na primeira seção.
-Prosa clara, brasileira e natural. Não invente fatos ou experiências pessoais. Sem números de pagamentos, percentuais, regras de jogos, instruções para apostar, dicas, marcas adicionais, receitas de ganhos, anúncios, chamadas, links, estatísticas ou afirmações jurídicas. Evite metalinguagem, frases de efeito e conclusões genéricas. Não use “exercício hipotético”, “obra gráfica independente”, “este texto”, “seção”, “instruções”, “leitor brasileiro”, “semelhança verificável”. Não repita explicações ou palavras. Não escreva ponto e vírgula.
-Formato único. Cada subtítulo começa por ## em sua própria linha. Escreva TRÊS seções diferentes com quatro parágrafos separados, cada um com cerca de 65 palavras, aproximadamente 800 palavras no total. Nenhuma lista. Sem título geral. Não recicle exemplos. Uma só descrição de cada ilustração. Comece com ##."""
- s=text(msg,1940,.52+.06*attempt)
- z=parse(s)
- for q in z:q['p']=[cleanpt(p)for p in q['p'] if gate(cleanpt(p)) and 18<=words(p)<=155 and p.endswith(('.','?','!','”','"','»'))]
- z=[q for q in z if q['p'] and 4<len(q['h'])<=120]
- t=' '.join(body({'secoes':z}))
- if not (2<=len(z)<=4 and 548<=words(t)<=1150 and gate(t) and a['title']in t):return
- if not h and ('brasil'not in t.lower() or not all(norm(g[0])in norm(t) for g in j['games'])):return
- if h and words(t)+words(' '.join(body({'secoes':first})))<1220:return
- return z
 def draftone(j):
+ from outline import produce
  k=j['id']
  if getdraft(k):return
- x=dict(titulo=j['topic'],resumo='',secoes=[])
- for h in [0,1]:
-  f=path(k+'-'+str(h),'parts')
-  old=Path('parts')/(k+'-'+str(h)+'.json')
-  if not f.exists() and old.exists():
-   z=load(old);t=' '.join(body({'secoes':z}))
-   if gate(t) and words(t)>=625 and art[str(j['art'][h])]['title'] in t:save(f,z)
-  if not f.exists():
-   for n in range(3):
-    try:z=section(j,h,x['secoes'],n)
-    except ValueError:continue
-    if z:save(f,z);break
-  if not f.exists():raise ValueError('section '+str(h))
-  x['secoes'].extend(load(f))
- lead=body(x)[0]
- x['resumo']=next((lead[:m.end()]for m in re.finditer(r'[.!?](?= |$)',lead)if 70<=m.end()<=200),'')
+ x=produce(j,context(j))
  save(path(k,'drafts'),x)
  log.info('created %s %s',k,words(' '.join(body(x))))
 def reviewone(j):
@@ -142,7 +116,7 @@ def reviewone(j):
   msg=f"""Revise esta matéria em português brasileiro. Tema original {j['topic']}. Verifique se responde à questão do título, se há repetições, alegações falsas ou trechos que parecem instruções do autor, mistura de idiomas ou propaganda. Estas são ilustrações de outros projetos: {a}. Verifique se foram atribuídas corretamente. Responda APENAS OK se satisfatório ou liste até três erros concretos em 60 palavras.\n{txt}"""
   try:
    verdict=text(msg,300,.08)
-   if verdict.strip('.! ').upper()!='OK':flags.append(verdict[:550])
+   if not re.fullmatch(r'(?i)\s*(?:\*\*|__)?OK(?:\*\*|__)?[.!]?\s*',verdict):flags.append(verdict[:550])
   except ValueError:flags.append('review-incomplete')
  save(path(k,'revisions'),x)
  save(audit,dict(flags=flags,words=words(txt),digest=hashlib.sha256(txt.encode()).hexdigest()))
@@ -155,8 +129,8 @@ def runjob(j,stage):
    if getdraft(k):work.put(j)
   else:reviewone(j)
  except Exception as ex:
-  log.warning('held %s %s %s',stage,k,type(ex).__name__)
-  save(path(k+'-'+stage,'failed'),dict(reason=type(ex).__name__,stage=stage))
+  log.warning('held %s %s %s',stage,k,str(ex)[:55] if type(ex)==ValueError else type(ex).__name__)
+  save(path(k+'-'+stage,'failed'),dict(reason=str(ex)[:55] if type(ex)==ValueError else type(ex).__name__,stage=stage))
 def writer(j):
  k=j['id']
  with guard:inflight.add(k)
@@ -179,7 +153,7 @@ def run():
   if getdraft(k):work.put(j)
   else:todo.append(j)
  log.info('queued %d for writing %d for review %d live',len(todo),work.qsize(),len(live))
- # New titles run immediately. Unfinished halves are retried in parallel.
+ # Preserve priority and allow resumable outlines to finish.
  todo.sort(key=lambda j:(not (Path('parts')/(j['id']+'-0.json')).exists(),j['rank'],j['id']))
  with ThreadPoolExecutor(4)as edits,ThreadPoolExecutor(12)as writers:
   readers=[edits.submit(proofreader)for n in range(4)]
