@@ -28,7 +28,7 @@ def verified_public(folder,d,x):
   if not a.get('ok') or a.get('digest')!=x['digest']:return False
  return True
 def refresh_public():
- for file,folder in [('third.json','public3'),('fourth.json','public4')]:
+ for file,folder in [('third.json','public3'),('fourth.json','public4'),('fifth.json','public5')]:
   for d,rows in load(P/file).items():
    for t,x in rows.items():
     if verified_public(folder,d,x):live[x['id']]=x
