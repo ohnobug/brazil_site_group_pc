@@ -100,7 +100,7 @@ def report():
  seen={hashlib.sha256(norm(v).encode()).digest()for x in live.values()for v in body(x)}
  updated_art=load(P/'verified_art.json')
  counts=Counter();cards=[];reviews=[];candidates={};nwords=0
- latest={x['id']for rows in load(P/'fourteenth.json').values() for x in rows.values()}
+ latest={x['id']for rows in load(P/'fifteenth.json').values() for x in rows.values()}
  for j in jobs:
   k=j['id'];d=j['site'];t=j['path']
   status,n,title,note,x=assess(j,seen)
@@ -114,7 +114,7 @@ def report():
   w.writerow([("'"+v if isinstance(v,str) and v[:1]in('=','+','-','@')else v)for v in [status,d,t,n,title,note,k]])
   if status=='已上线':
    nwords+=n
-   folder=next(f for f in ['public14','public13','public12','public11','public10','public9','public8','public7','public6','public5','public4','public3','public2'] if verified_public(f,d,live[k]))
+   folder=next(f for f in ['public15','public14','public13','public12','public11','public10','public9','public8','public7','public6','public5','public4','public3','public2'] if verified_public(f,d,live[k]))
    prefix=folder+'/'+d.split('.')[0]+'-'+k+'-'
    cards.append((k in latest,f'<article><small>{esc(d)} · {n:,} 词</small><h3><a href="https://{d}{t}">{esc(title)}</a></h3><div class="view"><a href="{prefix}figure-1366.jpg"><img loading="lazy" src="{prefix}figure-1366.jpg" alt="电脑实拍"></a><a href="{prefix}figure-390.jpg"><img loading="lazy" src="{prefix}figure-390.jpg" alt="手机实拍"></a></div><p>查看首屏　<a href="{prefix}1366.jpg">电脑</a>　<a href="{prefix}390.jpg">手机</a></p></article>'))
   if status=='已审待打包':candidates[k]=x
@@ -130,7 +130,7 @@ def report():
  h1,h2,h3{line-height:1.3}header p{margin:0}article,details{background:white;padding:3%;margin:1em 0;border-radius:12px}.view{display:grid;grid-template-columns:3.2fr 1fr;gap:12px}img{width:100%}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;margin:15px 0}b{display:block;font-size:28px}section div{background:white;padding:.8em;border-radius:10px}article,details{overflow-wrap:anywhere}summary{cursor:pointer}details p{max-width:760px;margin:1em auto} @media(max-width:600px){.view{display:block}.view a+a img{width:70%;margin:16px 15%}}</style>'''
  page+=f'<header><small>PT-BR　/　5 个站点　/　{stamp} 本机时间</small><h1>巴西图文整改　{len(live)} / 969 已上线</h1><p>已有完整稿件文件 {full} 篇，含待退修和已上线内容。刷新查看最新快照。</p></header><section>'
  page+=''.join(f'<div>{q}<b>{counts[q]}</b></div>'for q in ('已上线','已审待打包','待人工审读','待退修','已起草待复核','半稿待补','待重写','待起草'))+'</section>'
- page+='<a href="969篇进度.csv">逐篇清单</a>　<a href="第十四批发布及回退.md">版本记录</a>'
+ page+='<a href="969篇进度.csv">逐篇清单</a>　<a href="第十五批发布及回退.md">版本记录</a>'
  if Path('第十批审核清单.csv').is_file():
   page+='　<a href="第十批审核清单.csv">第十批 7 篇复审</a>'
  page+=f'<h2>已上线 · {nwords:,} 个正文词，{len(live)*2} 张插图</h2><p>新批次排在前面。实拍拦截统计、外部脚本和广告请求。点击标题打开原网址，点击截图查看大图。</p>'+''.join(card for _,card in sorted(cards,key=lambda v:v[0],reverse=True))
