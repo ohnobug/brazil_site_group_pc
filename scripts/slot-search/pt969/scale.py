@@ -28,7 +28,7 @@ def verified_public(folder,d,x):
   if not a.get('ok') or a.get('digest')!=x['digest']:return False
  return True
 def refresh_public():
- for file,folder in [('third.json','public3'),('fourth.json','public4'),('fifth.json','public5'),('sixth.json','public6'),('seventh.json','public7'),('eighth.json','public8'),('ninth.json','public9'),('tenth.json','public10'),('eleventh.json','public11'),('twelfth.json','public12'),('thirteenth.json','public13'),('fourteenth.json','public14'),('fifteenth.json','public15'),('sixteenth.json','public16'),('seventeenth.json','public17'),('eighteenth.json','public18'),('nineteenth.json','public19'),('twentieth.json','public20'),('twentyfirst.json','public21')]:
+ for file,folder in [('third.json','public3'),('fourth.json','public4'),('fifth.json','public5'),('sixth.json','public6'),('seventh.json','public7'),('eighth.json','public8'),('ninth.json','public9'),('tenth.json','public10'),('eleventh.json','public11'),('twelfth.json','public12'),('thirteenth.json','public13'),('fourteenth.json','public14'),('fifteenth.json','public15'),('sixteenth.json','public16'),('seventeenth.json','public17'),('eighteenth.json','public18'),('nineteenth.json','public19'),('twentieth.json','public20'),('twentyfirst.json','public21'),('twentysecond.json','public22')]:
   for d,rows in load(P/file).items():
    for t,x in rows.items():
     if verified_public(folder,d,x):live[x['id']]=x
