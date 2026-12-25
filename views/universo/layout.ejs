@@ -12,7 +12,7 @@
   <noscript><style>.ug-header{position:static;height:auto}.ug-site{padding-top:0}.header-content{flex-wrap:wrap}.primary-nav{position:static;display:flex;overflow:auto;order:4;flex-basis:100%;padding:0;max-height:none}.primary-nav>a{flex-shrink:0}.menu-toggle,.hero-controls{display:none}</style></noscript>
   <% if (isHome) { %><link rel="preload" href="<%= reference.articles[0].image %>" as="image"><% } %>
 
-<%- include('../partials/seo', {seoName:'Universo Giro',seoImage:story?.image || (isHome ? reference.articles[0].image : '')}) %>
+<%- include('../partials/seo', {seoName:'Universo Giro',seoImage:story?.image || (isHome ? reference.articles[0].image : ''),seoLogo:'/universo/favicon.svg'}) %>
 <link rel="stylesheet" href="/css/brazil-edition.css?v=1"></head>
 <body class="ug-site" style="--arena-image:url('<%= reference.background %>')"><%- include('../partials/brazil-edition') %>
 <a class="skip-link" href="#main">Pular para o conteúdo</a>
