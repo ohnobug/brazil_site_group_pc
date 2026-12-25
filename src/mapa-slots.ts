@@ -1,10 +1,12 @@
-import { robotsTxt } from './seo';
+import { descriptionText, robotsTxt } from './seo';
 import type { Request, Response, NextFunction } from 'express';
 import type { PublicContent } from '../shared/types/content';
 import reference from './generated/mapa-home.json';
 
 const DOMAIN = 'mapadosslots.com.br';
 const normalize = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const clipTitle = (value: string, max = 58) => value.length <= max ? value : value.slice(0, max - 1).replace(/\s+\S*$/, '') + '…';
+const PAGE_SIZE = 24;
 const xml = (s: string) => s.replace(/[<>&"']/g, c => ({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&apos;'}[c]!));
 const policies: Record<string, {title: string; paragraphs: string[]}> = {
   '/sobre': {title:'Sobre o Mapa dos Slots', paragraphs:[
@@ -27,6 +29,7 @@ export function mapaSlotsMiddleware(content: {domain:(host: string)=>string; rea
       const data = await content.read(req.headers.host || '');
       const path = req.path.replace(/\/$/, '') || '/';
       const q = typeof req.query.q === 'string' ? req.query.q.slice(0,120) : '';
+      const pageParam = typeof req.query.pagina === 'string' && /^\d{1,5}$/.test(req.query.pagina) ? Math.max(1, Number(req.query.pagina)) : 1;
       const published = data.articles.map(a => ({path:'/articles/'+encodeURIComponent(a.slug),title:a.title,category:data.categories.find(c=>c.id===a.categoryId)?.slug || 'noticias',image:'',source:'',capturedAt:a.publishedAt,summary:a.summary,body:a.body,published:true}));
       const all = [...published, ...reference.articles.map(a=>({...a,summary:'',body:'',published:false}))];
       const categories = [...reference.categories, ...data.categories.filter(c=>!reference.categories.some(r=>r.slug===c.slug)).map(c=>({path:'/category/'+encodeURIComponent(c.slug),title:c.name,slug:c.slug}))];
@@ -46,10 +49,19 @@ export function mapaSlotsMiddleware(content: {domain:(host: string)=>string; rea
       else if (category) {page='listing';heading=category.title;items=all.filter(a=>a.category===category.slug);}
       else if (policies[path]) {page='info';heading=policies[path]!.title;paragraphs=policies[path]!.paragraphs;}
       else if (path !== '/') {page='error';heading='Página não encontrada';res.status(404);}
-      const description = story?.summary || story?.title || 'Notícias de games, análises, guias, vídeos e jogos em destaque para o público brasileiro no Mapa dos Slots.';
-      return res.render('mapa/layout', {data,reference,page,heading,items,paragraphs,story,q,categories,published,
-        title:page==='home'?'Mapa dos Slots — Notícias, games e guias':heading+' | Mapa dos Slots', description,
-        isHome:page==='home', noindex:path==='/buscar'||page==='error'||(page==='story'&&!story?.published)||(page==='listing'&&!items.length),canonical:'https://'+DOMAIN+path,
+      let pagination: { page: number; pages: number; href: (n: number) => string } | undefined;
+      if (page === 'listing') {
+        const pages = Math.max(1, Math.ceil(items.length / PAGE_SIZE));
+        if (pageParam > pages) { page = 'error'; heading = 'Página não encontrada'; res.status(404); }
+        else {
+          pagination = { page: pageParam, pages, href: (n: number) => path + (n > 1 ? '?pagina=' + n : '') };
+          items = items.slice((pageParam - 1) * PAGE_SIZE, pageParam * PAGE_SIZE);
+        }
+      }
+      const description = descriptionText(story?.summary || story?.title || 'Notícias de games, análises, guias, vídeos e jogos em destaque para o público brasileiro no Mapa dos Slots.');
+      return res.render('mapa/layout', {data,reference,page,heading,items,paragraphs,story,q,categories,published,pagination,
+        title:page==='home'?'Mapa dos Slots — Notícias, games e guias':clipTitle(heading)+' | Mapa dos Slots', description,
+        isHome:page==='home', noindex:path==='/buscar'||page==='error'||(page==='story'&&!story?.published)||(page==='listing'&&!items.length),canonical:'https://'+DOMAIN+path+(page==='listing'&&pagination&&pagination.page>1?'?pagina='+pagination.page:''),
         json:(v: unknown)=>JSON.stringify(v).replace(/</g,'\\u003c')});
     } catch (error) {
       const status = (error as {getStatus?:()=>number}).getStatus?.() || 503;
