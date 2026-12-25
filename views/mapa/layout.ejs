@@ -5,6 +5,7 @@
 <title><%= title %></title><meta name="description" content="<%= description %>"><link rel="canonical" href="<%= canonical %>">
 <meta name="theme-color" content="#f76341"><link rel="icon" href="/mapa/favicon.svg" type="image/svg+xml">
 <meta property="og:site_name" content="Mapa dos Slots"><meta property="og:title" content="<%= title %>"><meta property="og:description" content="<%= description %>"><meta property="og:url" content="<%= canonical %>"><meta property="og:type" content="<%= story ? 'article':'website' %>"><meta property="og:locale" content="pt_BR">
+<% const mog = (story && story.image) ? story.image : (items && items[0] && items[0].image) || ''; if (mog) { %><meta property="og:image" content="<%= /^https?:/.test(mog) ? mog : 'https://mapadosslots.com.br' + mog %>"><% } %>
 <% if(noindex){ %><meta name="robots" content="noindex,follow"><% } %>
 <link rel="stylesheet" href="/mapa/reference.css?v=1"><link rel="stylesheet" href="/mapa/site.css?v=1">
 <link rel="stylesheet" href="/mapa/layout.css?v=2">

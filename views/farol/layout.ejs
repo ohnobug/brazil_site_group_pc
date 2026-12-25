@@ -5,6 +5,7 @@
   <title><%= title %></title><meta name="description" content="<%= description %>">
   <meta name="theme-color" content="#112e38"><link rel="canonical" href="<%= canonical %>">
   <meta property="og:site_name" content="Farol dos Slots"><meta property="og:title" content="<%= title %>"><meta property="og:description" content="<%= description %>"><meta property="og:url" content="<%= canonical %>"><meta property="og:type" content="<%= article ? 'article' : 'website' %>"><meta property="og:locale" content="pt_BR">
+  <% if (offer && offer.image) { %><meta property="og:image" content="https://faroldoslots.com.br<%= offer.image %>"><% } %>
   <% if (noindex) { %><meta name="robots" content="noindex,follow"><% } %>
   <link rel="icon" type="image/svg+xml" href="/farol/favicon.svg">
   <link rel="stylesheet" href="/css/brazil-edition.css?v=1"><link rel="stylesheet" href="/farol/site.css?v=20261201-redesign">

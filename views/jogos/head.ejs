@@ -10,6 +10,7 @@
   <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
   <meta property="og:title" content="<%= title %>"><meta property="og:description" content="<%= description %>">
   <% if (canonical) { %><meta property="og:url" content="<%= canonical %>"><% } %>
+  <% const ogCover = (typeof book !== 'undefined' && book && book.cover) ? (/^https?:/.test(book.cover) ? book.cover : 'https://jogosradar.com' + book.cover) : ''; if (ogCover) { %><meta property="og:image" content="<%= ogCover %>"><% } %>
   <link rel="icon" href="/jogos/favicon.svg" type="image/svg+xml">
   <% if (literary) { %><link rel="stylesheet" href="/jogos/3901ab3.css"><link rel="stylesheet" href="/jogos/79e63da.css"><link rel="stylesheet" href="/jogos/f5066e1.css"><% } %>
   <link rel="stylesheet" href="/jogos/site.css?v=1">
