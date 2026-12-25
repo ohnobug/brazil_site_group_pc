@@ -1,4 +1,4 @@
-import { descriptionText, robotsTxt } from './seo';
+import { clipTitle, descriptionText, robotsTxt } from './seo';
 import type { NestExpressApplication } from '@nestjs/platform-express';
 import type { Request, Response, NextFunction } from 'express';
 import { join } from 'node:path';
@@ -52,7 +52,7 @@ export function registerJogosRadar(app: NestExpressApplication) {
       const bookMatch=req.path.match(/^\/livros\/([a-zA-Z0-9_-]+)\/?$/);
       if(bookMatch){const book=books.find(book=>(book.slug||book.id)===bookMatch[1]);if(book)return render('book',{book,title:`${clip(book.title)} — Jogos Radar`,description:descriptionText(book.summary||`Conheça ${book.title}, de ${book.author}: ${book.category} em português do Brasil. Descubra a obra e títulos parecidos no catálogo do Jogos Radar.`)});}
       const articleMatch=req.path.match(/^\/articles\/([^/]+)\/?$/);
-      if(articleMatch){const article=data.articles.find(article=>article.slug===decodeURIComponent(articleMatch[1]));if(article)return render('article',{article,title:`${article.title} — Jogos Radar`,description:article.summary});}
+      if(articleMatch){const article=data.articles.find(article=>article.slug===decodeURIComponent(articleMatch[1]));if(article)return render('article',{article,title:`${clipTitle(article.title)} — Jogos Radar`,description:article.summary});}
       if(['/autores','/sobre','/novidades','/privacidade','/estante'].includes(req.path)) return render('info',{route:req.path.slice(1),title:({'/autores':'Área do autor','/sobre':'Sobre nós','/novidades':'Novidades','/privacidade':'Privacidade','/estante':'Minha estante'}[req.path]||'Jogos Radar')+' — Jogos Radar',noindex:req.path==='/estante'});
       if(req.path==='/robots.txt') return res.type('text/plain').send(robotsTxt(data.site.domain));
       if(req.path==='/sitemap.xml') {

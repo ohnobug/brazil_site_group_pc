@@ -1,4 +1,4 @@
-import { descriptionText, robotsTxt } from './seo';
+import { clipTitle, descriptionText, robotsTxt } from './seo';
 import type { Request, Response, NextFunction } from 'express';
 import type { PublicContent } from '../shared/types/content';
 import sourceHome from './generated/farol-home.json';
@@ -70,7 +70,7 @@ export function farolSlotsMiddleware(content: { domain(host: string): string; re
         guideDirectory: home.guides.map(g => guidePage(g, home.offers, home.guides)),
         sourceUrl: referenceSources[path] || '',
         relatedOffers: home.offers.filter(x => x.slug !== offer?.slug).slice(0,4),
-        title: heading + ' | Farol dos Slots',
+        title: clipTitle(heading) + ' | Farol dos Slots',
         description: offer
           ? descriptionText(`${offer.name}: ${offer.bonus}. ${offer.facts.slice(0, 2).join('. ')}. Confira requisitos, prazos e limites antes de aceitar a oferta. Guia informativo para maiores de 18 anos.`)
           : (article?.summary || guide?.paragraphs[0] || 'Compare cassinos, bônus e condições de ofertas no Farol dos Slots. Guia informativo para maiores de 18 anos.').slice(0,155),

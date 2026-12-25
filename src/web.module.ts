@@ -5,7 +5,7 @@ import catalog from './generated/catalog.json';
 import modelMedia from './generated/brasilgiro-media.json';
 import { managedCars } from './managed-catalogs';
 import type { PublicContent } from '../shared/types/content';
-import { descriptionText, robotsTxt } from './seo';
+import { clipTitle, descriptionText, robotsTxt } from './seo';
 import { articleCover, automotiveCategories, automotiveStories, filterStories, paginateAuto } from './brasilgiro';
 
 export const isAutomotive = (data: PublicContent) => data.site.domain === 'brasilgiro.com';
@@ -89,7 +89,7 @@ class WebController {
     const m = await this.model(req);
     const story = m.stories.find(a => a.slug === slug && (a.kind === 'video' || /^https?:\/\/pcauto\.pcvideo\.com\.cn\//i.test(a.sourceUrl)));
     if (!story) return this.notFound(res, m);
-    return res.render('brasilgiro/story', { ...m, title: `${story.title} · BrasilGiro`, active: 'Vídeos', story, video: true, related: m.stories.filter(a => a.slug !== slug).slice(0,4) });
+    return res.render('brasilgiro/story', { ...m, title: `${clipTitle(story.title)} · BrasilGiro`, active: 'Vídeos', story, video: true, related: m.stories.filter(a => a.slug !== slug).slice(0,4) });
   }
 
   @Get('articles/:slug') async article(@Req() req: Request, @Param('slug') slug: string, @Res() res: Response) {
@@ -101,10 +101,10 @@ class WebController {
     if (m.automotive) {
       const story = m.stories.find(a => a.slug === slug)!;
       if (story.kind === 'video') return res.redirect(301, story.href);
-      return res.render('brasilgiro/story', { ...m, title: `${story.title} · BrasilGiro`, description: descriptionText(story.summary), active: 'Notícias', story, video: false, related: m.stories.filter(a => a.slug !== slug).slice(0,4) });
+      return res.render('brasilgiro/story', { ...m, title: `${clipTitle(story.title)} · BrasilGiro`, description: descriptionText(story.summary), active: 'Notícias', story, video: false, related: m.stories.filter(a => a.slug !== slug).slice(0,4) });
     }
     const categoryName = published ? m.categories.find(c => c.id === published.categoryId)?.name : editorial?.category;
-    return res.render('article', { ...m, title: `${article.title} · ${m.site.name}`, description: descriptionText(article.summary), article, categoryName, sourceUrl: editorial && !published ? editorial.sourceUrl : '', image: published ? articleCover(published) : (editorial?.image || '') });
+    return res.render('article', { ...m, title: `${clipTitle(article.title)} · ${m.site.name}`, description: descriptionText(article.summary), article, categoryName, sourceUrl: editorial && !published ? editorial.sourceUrl : '', image: published ? articleCover(published) : (editorial?.image || '') });
   }
 
   @Get(['sobre', 'privacidade']) async info(@Req() req: Request, @Res() res: Response) {

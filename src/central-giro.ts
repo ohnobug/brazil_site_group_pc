@@ -1,4 +1,4 @@
-import { descriptionText, robotsTxt } from './seo';
+import { clipTitle, descriptionText, robotsTxt } from './seo';
 import { managedComics } from './managed-catalogs';
 import type { Request, Response, NextFunction } from 'express';
 import type { PublicContent } from '../shared/types/content';
@@ -92,7 +92,7 @@ export function renderCentralGiro(req: Request, res: Response, data: PublicConte
     : paragraphs.length ? paragraphs[0]!
     : items.length ? `Explore ${items.length} títulos em destaque no Central do Giro: ${items.slice(0, 2).map(item => item.title).join(' e ')} e organize sua próxima história em português do Brasil.`
     : 'Descubra animes e mangás, explore notícias e recomendações e organize sua próxima história no Central do Giro, em português do Brasil.';
-  res.render('central/layout', { data, home: currentHome, seasonLabel, rankingSourceLabel: snapshot ? 'Dados: MyAnimeList' : 'Seleção editorial', catalogUpdatedAt: snapshot?.updatedAt || '', catalogUpdatedLabel: snapshot ? new Date(snapshot.updatedAt).toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo', dateStyle: 'short', timeStyle: 'short' }) : '', copy, navigation, newsEntries, newsDate: (date: string) => new Date(date).toLocaleDateString('pt-BR', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'America/Sao_Paulo' }), page, title: title + ' · Central do Giro', heading: title, description: descriptionText(pageDescription), canonical: 'https://centraldogiro.com' + (path === '/buscar' ? '/explorar' : path.startsWith('/anime/') && selected ? selected.href : path) + (['/explorar','/buscar'].includes(path) && type === 'manga' ? '?tipo=manga' : ''), q, type, items, selected, paragraphs, noindex, year: new Date().getUTCFullYear(), json: (value: unknown) => JSON.stringify(value).replace(/</g, '\\u003c') });
+  res.render('central/layout', { data, home: currentHome, seasonLabel, rankingSourceLabel: snapshot ? 'Dados: MyAnimeList' : 'Seleção editorial', catalogUpdatedAt: snapshot?.updatedAt || '', catalogUpdatedLabel: snapshot ? new Date(snapshot.updatedAt).toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo', dateStyle: 'short', timeStyle: 'short' }) : '', copy, navigation, newsEntries, newsDate: (date: string) => new Date(date).toLocaleDateString('pt-BR', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'America/Sao_Paulo' }), page, title: clipTitle(title) + ' · Central do Giro', heading: title, description: descriptionText(pageDescription), canonical: 'https://centraldogiro.com' + (path === '/buscar' ? '/explorar' : path.startsWith('/anime/') && selected ? selected.href : path) + (['/explorar','/buscar'].includes(path) && type === 'manga' ? '?tipo=manga' : ''), q, type, items, selected, paragraphs, noindex, year: new Date().getUTCFullYear(), json: (value: unknown) => JSON.stringify(value).replace(/</g, '\\u003c') });
   return true;
 }
 
