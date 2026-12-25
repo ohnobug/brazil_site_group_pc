@@ -12,6 +12,7 @@ import { universoGiroMiddleware } from './universo-giro';
 import { mapaSlotsMiddleware } from './mapa-slots';
 import { searchPolicy } from './seo';
 import { exploraGifsMiddleware } from './explora-gifs';
+import { serialReadingMiddleware } from './serial-reading';
 
 export async function createApp() {
   const app = await NestFactory.create<NestExpressApplication>(AppModule, { logger: ['error', 'warn'] });
@@ -25,7 +26,14 @@ export async function createApp() {
     res.setHeader('Cache-Control', 'no-store');
     next();
   });
+  // Canonical URLs never carry a trailing slash; keep crawlers on one variant.
+  app.use((req: { path: string; url: string }, res: { redirect(status: number, url: string): void }, next: () => void) => {
+    const { path, url } = req;
+    if (path.length > 1 && path.endsWith('/')) return res.redirect(301, path.replace(/\/+$/, '') + url.slice(path.length));
+    next();
+  });
   app.use(searchPolicy);
+  app.use(serialReadingMiddleware(app.get(ContentService)));
   app.use(exploraGifsMiddleware(app.get(ContentService)));
   registerJogosRadar(app);
   app.use(centralGiroMiddleware(app.get(ContentService)));
