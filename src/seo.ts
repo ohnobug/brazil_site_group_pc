@@ -12,6 +12,8 @@ export function searchPolicy(req: Request, res: Response, next: NextFunction) {
   next();
 }
 
+export const clipTitle = (value: string, max = 55) => value.length <= max ? value : value.slice(0, max - 1).replace(/\s+\S*$/, '') + '…';
+
 export function descriptionText(value: string): string {
   const plain = value.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
   if (plain.length <= 160) return plain;
