@@ -1,5 +1,5 @@
 import type { Request, Response, NextFunction } from 'express';
-import type { PublicContent } from '../shared/types/content';
+import type { PublicContent, PublicGif } from '../shared/types/content';
 import seedGifs from './generated/explora-gifs.json';
 import { descriptionText, robotsTxt } from './seo';
 
@@ -54,12 +54,14 @@ export function exploraGifsMiddleware(content:{domain:(host:string)=>string;read
       const tags=Object.entries(labels).filter(([id])=>gifs.some(g=>g.tags.includes(id))).map(([id,label])=>({id,label,count:gifs.filter(g=>g.tags.includes(id)).length}));
       const sourcePath=path.split('/');
       const tag=path.startsWith('/tags/')?tags.find(t=>path==='/tags/'+t.id):undefined;
-      const selected=path.startsWith('/gifs/')?gifs.find(g=>path==='/gifs/'+g.id):undefined;
+      const selectedRaw=path.startsWith('/gifs/')?gifs.find(g=>path==='/gifs/'+((g as PublicGif).slug||g.id)):undefined;
+      const gifDescription=(g:{title:string;description:string;tags:string[]})=>{const plain=(g.description||'').replace(/#[^\s#]+/g,' ').replace(/\s+/g,' ').trim();if(plain.length>=24)return descriptionText(plain);const tagNames=g.tags.map(t=>labels[t]).filter(Boolean).join(', ');return descriptionText(`GIF de ${g.title} para usar em conversas em português${tagNames?`, temas: ${tagNames}`:''}.`);};
+      const selected=selectedRaw?{...selectedRaw,description:gifDescription(selectedRaw)}:undefined;
       const article=data.articles.find(a=>path==='/articles/'+encodeURIComponent(a.slug));
       if(path==='/api/content')return res.json(data);
       if(path==='/robots.txt')return res.type('text/plain').send(robotsTxt(DOMAIN));
       if(path==='/sitemap.xml'){
-        const paths=['/',...Object.keys(policies),...tags.map(t=>'/tags/'+t.id),...gifs.map(g=>'/gifs/'+g.id),...Array.from({length:Math.max(0,Math.ceil(gifs.length/PAGE_SIZE)-1)},(_,i)=>'/gifs?page='+(i+2)),...data.articles.map(a=>'/articles/'+encodeURIComponent(a.slug))];
+        const paths=['/',...Object.keys(policies),...tags.map(t=>'/tags/'+t.id),...gifs.map(g=>'/gifs/'+((g as PublicGif).slug||g.id)),...Array.from({length:Math.max(0,Math.ceil(gifs.length/PAGE_SIZE)-1)},(_,i)=>'/gifs?page='+(i+2)),...data.articles.map(a=>'/articles/'+encodeURIComponent(a.slug))];
         return res.type('application/xml').send('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+paths.map(p=>'<url><loc>'+xml('https://'+DOMAIN+p)+'</loc></url>').join('')+'</urlset>');
       }
       let page='listing',heading='GIFs para cada reação',description='Explore GIFs engraçados, animais e reações para compartilhar. Encontre a imagem do seu momento no Explora Slots, em português do Brasil.';
