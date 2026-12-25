@@ -1,4 +1,4 @@
-import { robotsTxt } from './seo';
+import { descriptionText, robotsTxt } from './seo';
 import type { NestExpressApplication } from '@nestjs/platform-express';
 import type { Request, Response, NextFunction } from 'express';
 import { join } from 'node:path';
@@ -7,12 +7,13 @@ import { ContentService } from './content.service';
 import { managedBooks } from './managed-catalogs';
 import type { PublicAd, PublicContent } from '../shared/types/content';
 
-interface Book { id: string; title: string; author: string; category: string; categorySlug: string; summary: string; cover: string }
+interface Book { id: string; slug?: string; title: string; author: string; category: string; categorySlug: string; summary: string; cover: string }
 const books: Book[] = JSON.parse(readFileSync(join(process.cwd(), 'views/jogos/data/catalog.json'), 'utf8'));
 const categories: string[] = JSON.parse(readFileSync(join(process.cwd(), 'views/jogos/data/categories.json'), 'utf8'));
 const escape = (value: unknown) => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]!));
 const normalize = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const slug = (value: string) => normalize(value).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const clip = (value: string, max = 58) => value.length <= max ? value : value.slice(0, max - 1).replace(/\s+\S*$/, '') + '…';
 const query = (req: Request, key: string) => typeof req.query[key] === 'string' ? String(req.query[key]).slice(0,100) : '';
 
 function renderAds(ads: PublicAd[], placement: string): string {
@@ -49,13 +50,13 @@ export function registerJogosRadar(app: NestExpressApplication) {
         return render('catalog',{results,query:q,category,author,title:q?`Busca: ${q} — Jogos Radar`:'Catálogo de livros — Jogos Radar',canonical:category?`https://${data.site.domain}/catalogo?categoria=${encodeURIComponent(category)}`:`https://${data.site.domain}/catalogo`,noindex:req.path==='/buscar'||!!(q||author)||!results.length});
       }
       const bookMatch=req.path.match(/^\/livros\/([a-zA-Z0-9_-]+)\/?$/);
-      if(bookMatch){const book=books.find(book=>book.id===bookMatch[1]);if(book)return render('book',{book,title:`${book.title} — Jogos Radar`,description:book.summary});}
+      if(bookMatch){const book=books.find(book=>(book.slug||book.id)===bookMatch[1]);if(book)return render('book',{book,title:`${clip(book.title)} — Jogos Radar`,description:descriptionText(book.summary||`Conheça ${book.title}, de ${book.author}: ${book.category} em português do Brasil. Descubra a obra e títulos parecidos no catálogo do Jogos Radar.`)});}
       const articleMatch=req.path.match(/^\/articles\/([^/]+)\/?$/);
       if(articleMatch){const article=data.articles.find(article=>article.slug===decodeURIComponent(articleMatch[1]));if(article)return render('article',{article,title:`${article.title} — Jogos Radar`,description:article.summary});}
       if(['/autores','/sobre','/novidades','/privacidade','/estante'].includes(req.path)) return render('info',{route:req.path.slice(1),title:({'/autores':'Área do autor','/sobre':'Sobre nós','/novidades':'Novidades','/privacidade':'Privacidade','/estante':'Minha estante'}[req.path]||'Jogos Radar')+' — Jogos Radar',noindex:req.path==='/estante'});
       if(req.path==='/robots.txt') return res.type('text/plain').send(robotsTxt(data.site.domain));
       if(req.path==='/sitemap.xml') {
-        const paths=['/','/catalogo','/sobre',...books.map(book=>`/livros/${book.id}`),...data.articles.map(article=>`/articles/${encodeURIComponent(article.slug)}`)];
+        const paths=['/','/catalogo','/sobre',...books.map(book=>`/livros/${book.slug||book.id}`),...data.articles.map(article=>`/articles/${encodeURIComponent(article.slug)}`)];
         return res.type('application/xml').send(`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${paths.map(path=>`<url><loc>${escape(`https://${data.site.domain}${path}`)}</loc></url>`).join('')}</urlset>`);
       }
       return res.status(404).render('jogos/error',{...m,title:'Página não encontrada — Jogos Radar',status:404});
