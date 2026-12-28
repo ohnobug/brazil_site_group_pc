@@ -47,6 +47,8 @@ export function mapaSlotsMiddleware(content: {domain:(host: string)=>string; rea
     if (!['GET', 'HEAD'].includes(req.method) || req.path === '/healthz') return next();
     try { if (content.domain(req.headers.host || '') !== DOMAIN) return next(); } catch { return next(); }
     if (req.path.startsWith('/mapa/media/live/')) return mapaArticleMedia(req,res);
+    const earlyPath = req.path.replace(/\/$/, '') || '/';
+    if (earlyPath === '/robots.txt') return res.type('text/plain').send(robotsTxt(DOMAIN));
     try {
       const data = await content.read(req.headers.host || '');
       const path = req.path.replace(/\/$/, '') || '/';
@@ -72,7 +74,6 @@ export function mapaSlotsMiddleware(content: {domain:(host: string)=>string; rea
       if (alias) return res.redirect(301,alias.path);
       const categories = [...reference.categories, ...data.categories.filter(c=>!reference.categories.some(r=>r.slug===c.slug)).map(c=>({path:'/category/'+encodeURIComponent(c.slug),title:c.name,slug:c.slug}))];
       if (path === '/api/content') return res.json(data);
-      if (path === '/robots.txt') return res.type('text/plain').send(robotsTxt(DOMAIN));
       if (path === '/sitemap.xml') {
         const paths = ['/',...Object.keys(policies),...categories.filter(c=>indexable.some(a=>a.category===c.slug)).map(c=>c.path),...indexable.map(a=>a.path)];
         return res.type('application/xml').send('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+[...new Set(paths)].map(p=>`<url><loc>${xml('https://'+DOMAIN+p)}</loc></url>`).join('')+'</urlset>');
@@ -104,6 +105,9 @@ export function mapaSlotsMiddleware(content: {domain:(host: string)=>string; rea
         json:(v: unknown)=>JSON.stringify(v).replace(/</g,'\\u003c')});
     } catch (error) {
       const status = (error as {getStatus?:()=>number}).getStatus?.() || 503;
+      if ((req.path.replace(/\/$/, '') || '/') === '/sitemap.xml') {
+        return res.type('application/xml').send('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://'+DOMAIN+'/</loc></url><url><loc>https://'+DOMAIN+'/sobre</loc></url><url><loc>https://'+DOMAIN+'/privacidade</loc></url></urlset>');
+      }
       return res.status(status).type('html').send('<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="robots" content="noindex"><title>Mapa dos Slots</title><h1>Conteúdo temporariamente indisponível</h1><p>Tente novamente mais tarde.</p></html>');
     }
   };
