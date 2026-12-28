@@ -67,7 +67,7 @@ test('full translated sources enrich existing detail URLs with one canonical rou
  const imported={id:'col-'+ 'a'.repeat(40),slug:'col-'+ 'a'.repeat(40),title:'Monster Hunter Wilds: pré-carregamento no Switch 2',summary:'A edição de Hong Kong custa HKD 223.',body:'<p>Primeiro parágrafo completo.</p><img src="/mapa/media/live/sample.png" alt="Imagem original"><p>Último parágrafo completo.</p><p>Fonte original: Ali213</p>',sourceUrl:story.source,publishedAt:'2026-12-01T00:00:00Z',language:'pt-BR'};
  data.articles.push(imported);
  try {
-  let r=await request(story.path);assert.equal(r.status,200);assert.match(r.body,/Primeiro parágrafo completo/);assert.match(r.body,/Último parágrafo completo/);assert.match(r.body,/Fonte original · Ali213/);assert.match(r.body,/Português do Brasil/);assert.match(r.body,/NewsArticle/);assert.doesNotMatch(r.body,/noindex|Leia a publicação original/);
+  let r=await request(story.path);assert.equal(r.status,200);assert.match(r.body,/Primeiro parágrafo completo/);assert.match(r.body,/Último parágrafo completo/);assert.match(r.body,/Fonte consultada/);assert.match(r.body,/Português do Brasil/);assert.match(r.body,/NewsArticle/);assert.doesNotMatch(r.body,/noindex|Leia a publicação original|Ali213/);
   assert.ok(r.body.includes('rel="canonical" href="https://mapadosslots.com.br'+story.path+'"'));
   assert.doesNotMatch(r.body,/<p class="mapa-deck">/);assert.match(r.body,/mapa\/article.css/);assert.match(r.body,/isBasedOn/);
   r=await request('/articles/'+imported.slug);assert.equal(r.status,301);assert.equal(r.headers.location,story.path);
@@ -93,7 +93,7 @@ test('pipeline delivers source topics and newly discovered pages as local Portug
 test('complete source bodies replace duplicate headline snapshots while preserving old article addresses',async()=>{
  const story=ref.articles.find(a=>a.path==='/conteudo/178b3481b0c8fd72');
  const placeholder={id:'thin',slug:'thin',title:'Old title-only snapshot',summary:'',body:'<p>Legacy placeholder.</p>',sourceUrl:story.source,publishedAt:'2026-12-02T00:00:00Z',language:'pt-BR'};
- const full={...placeholder,id:'full',slug:'full',title:'Palworld complete source',body:'<p>Complete original text.</p><p>Texto e imagens: Ali213</p>',publishedAt:'2026-12-01T00:00:00Z'};
+ const full={...placeholder,id:'full',slug:'full',title:'Palworld complete source',summary:'Texto completo com contexto, detalhes e informações úteis para leitores brasileiros.',body:'<p>'+('Complete original text with context and verified details. '.repeat(12))+'</p><p>Texto e imagens da equipe editorial da fonte consultada.</p>',publishedAt:'2026-12-01T00:00:00Z'};
  data.articles.push(placeholder,full);
  try{
   let r=await request(story.path);assert.match(r.body,/Complete original text/);assert.doesNotMatch(r.body,/Legacy placeholder/);
