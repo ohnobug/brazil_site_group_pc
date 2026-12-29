@@ -2,7 +2,7 @@
 
 本地目录为 E:/brazil_site_group/reports/expand60-20261229/full615/todo。每站的原始问题和后续验收记录保存在 sites/域名.json，更新先写 events.jsonl，再原子替换站点文件。
 
-路径已复检 201 站　暂缓补采集 1 站　正文已补图并复检 47 站　旧路径映射待处理 2 站　素材不足待补库 5 站　发布链路待核 1 站　待补图 9 站　待核旧址 12 站　本轮未发现缺图 322 站
+路径已复检 201 站　暂缓补采集 1 站　正文已补图并复检 48 站　旧路径映射待处理 2 站　素材不足待补库 5 站　发布链路待核 1 站　待补图 8 站　待核旧址 12 站　本轮未发现缺图 322 站
 
 「路径已复检」表示本轮路径修复完成。无正文图需要匹配对应语言及主题的已核实本地素材。带历史 404 的旧网址需要单独判定是否应恢复。
 
@@ -268,7 +268,7 @@
 - [x] 256. [fagunslots.com](sites/fagunslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 2 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 257. [habagatbet.com](sites/habagatbet.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 2 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 258. [jhinukbet.com](sites/jhinukbet.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 2 · 图片失效 0 · 疑似空白 0 · 历史 404 0
-- [ ] 259. [nodislots.com](sites/nodislots.com.json) · 墨西哥 · 待补图 · 初查无图 2 · 图片失效 0 · 疑似空白 0 · 历史 404 0
+- [x] 259. [nodislots.com](sites/nodislots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 2 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [ ] 260. [padmaslots.com](sites/padmaslots.com.json) · 墨西哥 · 待补图 · 初查无图 2 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [ ] 261. [pinasslots.com](sites/pinasslots.com.json) · 墨西哥 · 待补图 · 初查无图 2 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [ ] 262. [polashbet.com](sites/polashbet.com.json) · 墨西哥 · 待补图 · 初查无图 2 · 图片失效 0 · 疑似空白 0 · 历史 404 0
