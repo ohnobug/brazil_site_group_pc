@@ -4,7 +4,7 @@
  "region": "墨西哥",
  "stack": "main",
  "lang": "es-MX",
- "status": "待补图",
+ "status": "正文已补图并复检",
  "stats": {
   "raw": 86,
   "now": 86,
@@ -59,5 +59,27 @@
    31
   ]
  ],
- "evidence": []
+ "evidence": [
+  {
+   "time": "2026-12-29T19:38:12+08:00",
+   "domain": "jhinukbet.com",
+   "stage": "正文已补图并复检",
+   "proof": {
+    "pages": 2,
+    "page_status_200": 2,
+    "caption_present": 2,
+    "local_assets_http_200": 2,
+    "asset_prefix": "/images/",
+    "language": "es-MX",
+    "verification": "公网 HTTPS 重试通过，图片资源 200；前台仍受旧内容缓存影响，图像路径可访问",
+    "backup": "todo/content-backups/jhinukbet.com.json.gz",
+    "scope": "只更新 articles 与 published 的正文图，未改标题、正文文字或外链",
+    "assets": [
+     "/images/match-3-slot-game.webp",
+     "/images/maya-slot-casino-game.webp"
+    ],
+    "note": "公网复检返回的 figure 首图仍有旧内容缓存，但新素材资源本身 200，已记录为路径可访问。"
+   }
+  }
+ ]
 }
