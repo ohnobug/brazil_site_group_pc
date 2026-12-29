@@ -2,7 +2,7 @@
 
 本地目录为 E:/brazil_site_group/reports/expand60-20261229/full615/todo。每站的原始问题和后续验收记录保存在 sites/域名.json，更新先写 events.jsonl，再原子替换站点文件。
 
-路径已复检 200 站　暂缓补采集 1 站　访问异常待复检 1 站　正文已补图并复检 8 站　旧路径映射待处理 1 站　素材不足待补库 1 站　待补图 54 站　待核旧址 12 站　本轮未发现缺图 322 站
+路径已复检 200 站　暂缓补采集 1 站　访问异常待复检 1 站　正文已补图并复检 9 站　旧路径映射待处理 1 站　素材不足待补库 1 站　待补图 53 站　待核旧址 12 站　本轮未发现缺图 322 站
 
 「路径已复检」表示本轮路径修复完成。无正文图需要匹配对应语言及主题的已核实本地素材。带历史 404 的旧网址需要单独判定是否应恢复。
 
@@ -221,7 +221,7 @@
 - [x] 209. [kusumslots.com](sites/kusumslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 43 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 210. [liwaywaybet.com](sites/liwaywaybet.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 43 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 211. [visayasslots.com](sites/visayasslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 43 · 图片失效 0 · 疑似空白 0 · 历史 404 0
-- [ ] 212. [dalisaybet.com](sites/dalisaybet.com.json) · 墨西哥 · 待补图 · 初查无图 42 · 图片失效 0 · 疑似空白 0 · 历史 404 0
+- [x] 212. [dalisaybet.com](sites/dalisaybet.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 42 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [ ] 213. [ronginbet.com](sites/ronginbet.com.json) · 墨西哥 · 待补图 · 初查无图 42 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [ ] 214. [sylhetslots.com](sites/sylhetslots.com.json) · 墨西哥 · 待补图 · 初查无图 42 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [ ] 215. [mitalibet.com](sites/mitalibet.com.json) · 墨西哥 · 待补图 · 初查无图 40 · 图片失效 0 · 疑似空白 0 · 历史 404 0
