@@ -1,0 +1,67 @@
+{
+ "seq": 268,
+ "domain": "brilhopg.com.br",
+ "region": "巴西",
+ "stack": "main",
+ "lang": "pt-BR",
+ "status": "待核旧址",
+ "stats": {
+  "raw": 118,
+  "now": 78,
+  "alias": 39,
+  "unique": 78,
+  "story": 52,
+  "plain": 52,
+  "probed": 52,
+  "依赖脚本补图": 52,
+  "code": 0,
+  "alt": 52,
+  "bad": 1
+ },
+ "problems": [],
+ "old404": [
+  [
+   "https://brilhopg.com.br/articles/inicio-da-biblioteca",
+   404
+  ]
+ ],
+ "samples": [
+  [
+   "/ajuda-online.html",
+   1366,
+   "动态封面",
+   1
+  ],
+  [
+   "/ajuda-online.html",
+   390,
+   "动态封面",
+   1
+  ],
+  [
+   "/colecao/ajuda",
+   390,
+   "无正文图",
+   0
+  ],
+  [
+   "/colecao/ajuda",
+   1366,
+   "无正文图",
+   0
+  ],
+  [
+   "/colecao/fichas-de-jogos",
+   1366,
+   "静态配图",
+   18
+  ],
+  [
+   "/colecao/fichas-de-jogos",
+   390,
+   "静态配图",
+   18
+  ]
+ ],
+ "evidence": []
+}

@@ -1,0 +1,136 @@
+{
+ "seq": 70,
+ "domain": "slotaksara.com",
+ "region": "印度尼西亚",
+ "stack": "s200",
+ "lang": "id-ID",
+ "status": "待修路径",
+ "stats": {
+  "raw": 60,
+  "now": 60,
+  "alias": 0,
+  "unique": 60,
+  "story": 52,
+  "plain": 25,
+  "probed": 52,
+  "已有配图": 15,
+  "code": 12,
+  "alt": 25,
+  "依赖脚本补图": 25,
+  "图片失效": 12
+ },
+ "problems": [
+  [
+   "图片失效",
+   "3 Coin Treasures — tema, simbol dan ritme permainan",
+   "https://slotaksara.com/jogos/3-coin-treasures/",
+   "https://slotaksara.com/media/3-coin-treasures.webp"
+  ],
+  [
+   "图片失效",
+   "Crazy 777 — secara rinci: mekanik, fitur dan pembacaan bertanggung jawab",
+   "https://slotaksara.com/jogos/crazy-777/",
+   "https://slotaksara.com/media/crazy-777.webp"
+  ],
+  [
+   "图片失效",
+   "Double Fortune — ficha lengkap, mekanik dan yang perlu diamati",
+   "https://slotaksara.com/jogos/double-fortune/",
+   "https://slotaksara.com/media/double-fortune.webp"
+  ],
+  [
+   "图片失效",
+   "Fortune Ox — tema, simbol dan ritme permainan",
+   "https://slotaksara.com/jogos/fortune-ox/",
+   "https://slotaksara.com/media/fortune-ox.webp"
+  ],
+  [
+   "图片失效",
+   "Fortune Tiger — secara rinci: mekanik, fitur dan pembacaan bertanggung jawab",
+   "https://slotaksara.com/jogos/fortune-tiger/",
+   "https://slotaksara.com/media/fortune-tiger.webp"
+  ],
+  [
+   "图片失效",
+   "Golden Empire — tema, simbol dan ritme permainan",
+   "https://slotaksara.com/jogos/golden-empire/",
+   "https://slotaksara.com/media/golden-empire.webp"
+  ],
+  [
+   "图片失效",
+   "Joker’s Jewels — tema, simbol dan ritme permainan",
+   "https://slotaksara.com/jogos/jokers-jewels/",
+   "https://slotaksara.com/media/jokers-jewels.webp"
+  ],
+  [
+   "图片失效",
+   "Leprechaun Riches — ficha lengkap, mekanik dan yang perlu diamati",
+   "https://slotaksara.com/jogos/leprechaun-riches/",
+   "https://slotaksara.com/media/leprechaun-riches.webp"
+  ],
+  [
+   "图片失效",
+   "Rio Fantasia — ficha lengkap, mekanik dan yang perlu diamati",
+   "https://slotaksara.com/jogos/rio-fantasia/",
+   "https://slotaksara.com/media/rio-fantasia.webp"
+  ],
+  [
+   "图片失效",
+   "Shaolin Soccer — secara rinci: mekanik, fitur dan pembacaan bertanggung jawab",
+   "https://slotaksara.com/jogos/shaolin-soccer/",
+   "https://slotaksara.com/media/shaolin-soccer.webp"
+  ],
+  [
+   "图片失效",
+   "Treasures of Aztec — secara rinci: mekanik, fitur dan pembacaan bertanggung jawab",
+   "https://slotaksara.com/jogos/treasures-of-aztec/",
+   "https://slotaksara.com/media/treasures-of-aztec.webp"
+  ],
+  [
+   "图片失效",
+   "Wild Bandito — tema, simbol dan ritme permainan",
+   "https://slotaksara.com/jogos/wild-bandito/",
+   "https://slotaksara.com/media/wild-bandito.webp"
+  ]
+ ],
+ "old404": [],
+ "samples": [
+  [
+   "/bandingkan-3-coin-treasures-vs-fortune-ox.html",
+   1366,
+   "静态配图",
+   4
+  ],
+  [
+   "/berapa-kali-angka-3-muncul-dari-a1-sampai-e5-cek-c4.html",
+   390,
+   "动态封面",
+   1
+  ],
+  [
+   "/berapa-kali-angka-3-muncul-dari-a1-sampai-e5-cek-c4.html",
+   1366,
+   "动态封面",
+   1
+  ],
+  [
+   "/bandingkan-3-coin-treasures-vs-fortune-ox.html",
+   390,
+   "静态配图",
+   4
+  ],
+  [
+   "/jogos/3-coin-treasures/",
+   1366,
+   "坏路径",
+   0
+  ],
+  [
+   "/jogos/3-coin-treasures/",
+   390,
+   "坏路径",
+   0
+  ]
+ ],
+ "evidence": []
+}

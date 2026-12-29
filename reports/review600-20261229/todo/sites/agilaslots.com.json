@@ -1,0 +1,136 @@
+{
+ "seq": 1,
+ "domain": "agilaslots.com",
+ "region": "墨西哥",
+ "stack": "s200",
+ "lang": "es-MX",
+ "status": "待修路径",
+ "stats": {
+  "raw": 60,
+  "now": 60,
+  "alias": 0,
+  "unique": 60,
+  "story": 52,
+  "plain": 25,
+  "probed": 52,
+  "依赖脚本补图": 25,
+  "code": 12,
+  "alt": 25,
+  "已有配图": 15,
+  "图片失效": 12
+ },
+ "problems": [
+  [
+   "图片失效",
+   "Ali Baba — ficha completa, mecánica y qué observar",
+   "https://agilaslots.com/jogos/ali-baba/",
+   "https://agilaslots.com/media/ali-baba.webp"
+  ],
+  [
+   "图片失效",
+   "Boxing King — tema, símbolos y el ritmo de la partida",
+   "https://agilaslots.com/jogos/boxing-king/",
+   "https://agilaslots.com/media/boxing-king.webp"
+  ],
+  [
+   "图片失效",
+   "Cash Mania — tema, símbolos y el ritmo de la partida",
+   "https://agilaslots.com/jogos/cash-mania/",
+   "https://agilaslots.com/media/cash-mania.webp"
+  ],
+  [
+   "图片失效",
+   "Ganesha Gold — ficha completa, mecánica y qué observar",
+   "https://agilaslots.com/jogos/ganesha-gold/",
+   "https://agilaslots.com/media/ganesha-gold.webp"
+  ],
+  [
+   "图片失效",
+   "Golden Empire — en detalle: mecánica, funciones y lectura responsable",
+   "https://agilaslots.com/jogos/golden-empire/",
+   "https://agilaslots.com/media/golden-empire.webp"
+  ],
+  [
+   "图片失效",
+   "Joker’s Jewels — en detalle: mecánica, funciones y lectura responsable",
+   "https://agilaslots.com/jogos/jokers-jewels/",
+   "https://agilaslots.com/media/jokers-jewels.webp"
+  ],
+  [
+   "图片失效",
+   "Mahjong Ways 2 — en detalle: mecánica, funciones y lectura responsable",
+   "https://agilaslots.com/jogos/mahjong-ways-2/",
+   "https://agilaslots.com/media/mahjong-ways-2.webp"
+  ],
+  [
+   "图片失效",
+   "Rio Fantasia — tema, símbolos y el ritmo de la partida",
+   "https://agilaslots.com/jogos/rio-fantasia/",
+   "https://agilaslots.com/media/rio-fantasia.webp"
+  ],
+  [
+   "图片失效",
+   "Starlight Princess 1000 — ficha completa, mecánica y qué observar",
+   "https://agilaslots.com/jogos/starlight-princess-1000/",
+   "https://agilaslots.com/media/starlight-princess-1000.webp"
+  ],
+  [
+   "图片失效",
+   "Super Ace — ficha completa, mecánica y qué observar",
+   "https://agilaslots.com/jogos/super-ace/",
+   "https://agilaslots.com/media/super-ace.webp"
+  ],
+  [
+   "图片失效",
+   "Touro Sortudo — tema, símbolos y el ritmo de la partida",
+   "https://agilaslots.com/jogos/touro-sortudo/",
+   "https://agilaslots.com/media/touro-sortudo.webp"
+  ],
+  [
+   "图片失效",
+   "Treasures of Aztec — en detalle: mecánica, funciones y lectura responsable",
+   "https://agilaslots.com/jogos/treasures-of-aztec/",
+   "https://agilaslots.com/media/treasures-of-aztec.webp"
+  ]
+ ],
+ "old404": [],
+ "samples": [
+  [
+   "/caida-en-la-columna-b-adonde-llega-el-6-de-b1.html",
+   1366,
+   "动态封面",
+   1
+  ],
+  [
+   "/caida-en-la-columna-b-adonde-llega-el-6-de-b1.html",
+   390,
+   "动态封面",
+   1
+  ],
+  [
+   "/comparar-ali-baba-vs-jokers-jewels.html",
+   390,
+   "静态配图",
+   4
+  ],
+  [
+   "/comparar-ali-baba-vs-jokers-jewels.html",
+   1366,
+   "静态配图",
+   4
+  ],
+  [
+   "/jogos/ali-baba/",
+   390,
+   "坏路径",
+   0
+  ],
+  [
+   "/jogos/ali-baba/",
+   1366,
+   "坏路径",
+   0
+  ]
+ ],
+ "evidence": []
+}

@@ -1,0 +1,55 @@
+{
+ "seq": 277,
+ "domain": "velapg.com.br",
+ "region": "巴西",
+ "stack": "main",
+ "lang": "pt-BR",
+ "status": "待核旧址",
+ "stats": {
+  "raw": 73,
+  "now": 60,
+  "alias": 12,
+  "unique": 60,
+  "story": 35,
+  "plain": 35,
+  "probed": 35,
+  "依赖脚本补图": 35,
+  "code": 0,
+  "alt": 35,
+  "bad": 1
+ },
+ "problems": [],
+ "old404": [
+  [
+   "https://velapg.com.br/articles/inicio-da-biblioteca",
+   404
+  ]
+ ],
+ "samples": [
+  [
+   "/ajuda-online.html",
+   1366,
+   "动态封面",
+   1
+  ],
+  [
+   "/ajuda-online.html",
+   390,
+   "动态封面",
+   1
+  ],
+  [
+   "/colecao/ajuda",
+   1366,
+   "无正文图",
+   0
+  ],
+  [
+   "/colecao/ajuda",
+   390,
+   "无正文图",
+   0
+  ]
+ ],
+ "evidence": []
+}
