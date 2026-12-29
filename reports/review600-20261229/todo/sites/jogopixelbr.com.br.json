@@ -4,7 +4,7 @@
  "region": "巴西",
  "stack": "main",
  "lang": "pt-BR",
- "status": "待补图",
+ "status": "旧路径映射待处理",
  "stats": {
   "raw": 131,
   "now": 91,
@@ -395,5 +395,16 @@
    1
   ]
  ],
- "evidence": []
+ "evidence": [
+  {
+   "time": "2026-12-29T16:30:16+08:00",
+   "domain": "jogopixelbr.com.br",
+   "stage": "旧路径映射待处理",
+   "proof": {
+    "reason": "审计 URL 使用 /jogo/短 slug，数据库为完整文章 slug，不能直接匹配更新",
+    "audit_rows": 31,
+    "scope": "未修改 articles/published"
+   }
+  }
+ ]
 }
