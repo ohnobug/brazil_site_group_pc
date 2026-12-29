@@ -4,7 +4,7 @@
  "region": "印度尼西亚",
  "stack": "s200",
  "lang": "id-ID",
- "status": "待修路径",
+ "status": "路径已复检",
  "stats": {
   "raw": 60,
   "now": 60,
@@ -132,5 +132,81 @@
    0
   ]
  ],
- "evidence": []
+ "evidence": [
+  {
+   "time": "2026-12-29T15:06:24+08:00",
+   "domain": "bayuslots.com",
+   "stage": "已备份并改路径",
+   "proof": {
+    "backup": "/opt/expand60-1229/review600/originals/bayuslots.com",
+    "files": 12,
+    "fresh": 12,
+    "server": 3,
+    "epoch": 1798527904
+   }
+  },
+  {
+   "time": "2026-12-29T15:06:24+08:00",
+   "domain": "bayuslots.com",
+   "stage": "源站通过待公网",
+   "proof": {
+    "pages": 12,
+    "assets": 15,
+    "release": "slots200-6e46ab55",
+    "server": 4,
+    "epoch": 1798527904
+   }
+  },
+  {
+   "time": "2026-12-29T15:06:24+08:00",
+   "domain": "bayuslots.com",
+   "stage": "路径已复检",
+   "proof": {
+    "status": 200,
+    "pages": 12,
+    "images": 12,
+    "js": 1,
+    "css": 1,
+    "server": 7,
+    "epoch": 1798527951
+   }
+  },
+  {
+   "time": "2026-12-29T15:06:27+08:00",
+   "domain": "bayuslots.com",
+   "stage": "已备份并改路径",
+   "proof": {
+    "backup": "/opt/expand60-1229/review600/originals/bayuslots.com",
+    "files": 12,
+    "fresh": 0,
+    "server": 32,
+    "epoch": 1798527973
+   }
+  },
+  {
+   "time": "2026-12-29T15:06:27+08:00",
+   "domain": "bayuslots.com",
+   "stage": "源站通过待公网",
+   "proof": {
+    "pages": 12,
+    "assets": 15,
+    "release": "slots200-6e46ab55",
+    "server": 33,
+    "epoch": 1798527973
+   }
+  },
+  {
+   "time": "2026-12-29T15:09:09+08:00",
+   "domain": "bayuslots.com",
+   "stage": "路径已复检",
+   "proof": {
+    "status": 200,
+    "pages": 12,
+    "images": 12,
+    "js": 1,
+    "css": 1,
+    "note": "首批公网验收，重复运行时文件未变化"
+   }
+  }
+ ]
 }

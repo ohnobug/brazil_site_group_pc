@@ -4,7 +4,7 @@
  "region": "巴西",
  "stack": "s200",
  "lang": "pt-BR",
- "status": "待修路径",
+ "status": "路径已复检",
  "stats": {
   "raw": 60,
   "now": 60,
@@ -132,5 +132,44 @@
    0
   ]
  ],
- "evidence": []
+ "evidence": [
+  {
+   "time": "2026-12-29T15:08:42+08:00",
+   "domain": "mangabaslots.com",
+   "stage": "已备份并改路径",
+   "proof": {
+    "backup": "/opt/expand60-1229/review600/originals/mangabaslots.com",
+    "files": 12,
+    "fresh": 12,
+    "server": 92,
+    "epoch": 1798527986
+   }
+  },
+  {
+   "time": "2026-12-29T15:08:42+08:00",
+   "domain": "mangabaslots.com",
+   "stage": "源站通过待公网",
+   "proof": {
+    "pages": 12,
+    "assets": 15,
+    "release": "slots200-6e46ab55",
+    "server": 93,
+    "epoch": 1798527986
+   }
+  },
+  {
+   "time": "2026-12-29T15:08:58+08:00",
+   "domain": "mangabaslots.com",
+   "stage": "路径已复检",
+   "proof": {
+    "status": 200,
+    "pages": 12,
+    "images": 12,
+    "js": 1,
+    "css": 1,
+    "server": 443,
+    "epoch": 1798528069
+   }
+  }
+ ]
 }

@@ -4,7 +4,7 @@
  "region": "巴西",
  "stack": "s200",
  "lang": "pt-BR",
- "status": "待修路径",
+ "status": "路径已复检",
  "stats": {
   "raw": 60,
   "now": 60,
@@ -132,5 +132,44 @@
    0
   ]
  ],
- "evidence": []
+ "evidence": [
+  {
+   "time": "2026-12-29T15:08:50+08:00",
+   "domain": "slotsdopalco.com",
+   "stage": "已备份并改路径",
+   "proof": {
+    "backup": "/opt/expand60-1229/review600/originals/slotsdopalco.com",
+    "files": 12,
+    "fresh": 12,
+    "server": 290,
+    "epoch": 1798528035
+   }
+  },
+  {
+   "time": "2026-12-29T15:08:51+08:00",
+   "domain": "slotsdopalco.com",
+   "stage": "源站通过待公网",
+   "proof": {
+    "pages": 12,
+    "assets": 15,
+    "release": "slots200-6e46ab55",
+    "server": 291,
+    "epoch": 1798528036
+   }
+  },
+  {
+   "time": "2026-12-29T15:09:02+08:00",
+   "domain": "slotsdopalco.com",
+   "stage": "路径已复检",
+   "proof": {
+    "status": 200,
+    "pages": 12,
+    "images": 12,
+    "js": 1,
+    "css": 1,
+    "server": 538,
+    "epoch": 1798528086
+   }
+  }
+ ]
 }

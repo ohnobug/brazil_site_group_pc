@@ -4,7 +4,7 @@
  "region": "墨西哥",
  "stack": "s200",
  "lang": "es-MX",
- "status": "待修路径",
+ "status": "路径已复检",
  "stats": {
   "raw": 60,
   "now": 60,
@@ -132,5 +132,44 @@
    0
   ]
  ],
- "evidence": []
+ "evidence": [
+  {
+   "time": "2026-12-29T15:06:27+08:00",
+   "domain": "dilawslots.com",
+   "stage": "已备份并改路径",
+   "proof": {
+    "backup": "/opt/expand60-1229/review600/originals/dilawslots.com",
+    "files": 12,
+    "fresh": 12,
+    "server": 54,
+    "epoch": 1798527977
+   }
+  },
+  {
+   "time": "2026-12-29T15:06:27+08:00",
+   "domain": "dilawslots.com",
+   "stage": "源站通过待公网",
+   "proof": {
+    "pages": 12,
+    "assets": 15,
+    "release": "slots200-mx20261223",
+    "server": 55,
+    "epoch": 1798527977
+   }
+  },
+  {
+   "time": "2026-12-29T15:08:57+08:00",
+   "domain": "dilawslots.com",
+   "stage": "路径已复检",
+   "proof": {
+    "status": 200,
+    "pages": 12,
+    "images": 12,
+    "js": 1,
+    "css": 1,
+    "server": 426,
+    "epoch": 1798528066
+   }
+  }
+ ]
 }
