@@ -4,7 +4,7 @@
  "region": "墨西哥",
  "stack": "main",
  "lang": "es-MX",
- "status": "待补图",
+ "status": "正文已补图并复检",
  "stats": {
   "raw": 60,
   "now": 60,
@@ -305,5 +305,21 @@
    1
   ]
  ],
- "evidence": []
+ "evidence": [
+  {
+   "time": "2026-12-29T16:13:46+08:00",
+   "domain": "liwaywaybet.com",
+   "stage": "正文已补图并复检",
+   "proof": {
+    "pages": 43,
+    "page_status_200": 43,
+    "caption_present": 43,
+    "local_assets_http_200": 43,
+    "asset_prefix": "/art-1229/",
+    "language": "es-MX",
+    "backup": "todo/content-backups/liwaywaybet.com.json.gz",
+    "scope": "只更新 articles 与 published 的正文图，未改标题、正文文字或外链"
+   }
+  }
+ ]
 }
