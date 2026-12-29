@@ -42,7 +42,50 @@ const policies: Record<string, {title: string; paragraphs: string[]}> = {
   ]},
 };
 
+// The content service reuses a snapshot until refresh. Rebuild the derived
+// collections only on a new snapshot, keeping request-specific data separate.
+function makeIndex(data: PublicContent) {
+  const sourceGroups = new Map<string, typeof data.articles>();
+  for (const article of data.articles) {
+    const key = sourceKey(article.sourceUrl || '') || 'article:' + article.slug;
+    const group = sourceGroups.get(key) || [];
+    group.push(article); sourceGroups.set(key, group);
+  }
+  const published = [...sourceGroups.values()].map(group => {
+    // A completed source translation supersedes old headline-only snapshots, without deleting them.
+    const a = group.find(article=>article.id==='col-'+createHash('sha256').update(data.site.id+':mapa-page:'+article.sourceUrl).digest('hex').slice(0,40)) || [...group].sort((left,right)=>plainText(right.body).length-plainText(left.body).length)[0]!;
+    const original = referenceBySource.get(sourceKey(a.sourceUrl || ''));
+    const first = group.reduce((old, article)=>article.publishedAt < old.publishedAt ? article : old);
+    const owned = a.id==='col-'+createHash('sha256').update(data.site.id+':mapa-page:'+a.sourceUrl).digest('hex').slice(0,40);
+    return {path:original?.path || (owned && a.sourceUrl?'/conteudo/'+createHash('sha256').update(a.sourceUrl).digest('hex').slice(0,16):'/articles/'+encodeURIComponent(first.slug)),alias:'/articles/'+encodeURIComponent(a.slug),aliases:group.map(article=>'/articles/'+encodeURIComponent(article.slug)),title:cleanSourceResidue(a.title),category:original?.category || data.categories.find(c=>c.id===a.categoryId)?.slug || 'noticias',image:'',source:a.sourceUrl || '',capturedAt:a.publishedAt,summary:cleanSourceResidue(a.summary),body:cleanSourceResidue(a.body),published:true};
+  });
+  const indexable = published.filter(indexableArticle);
+  const byPath = new Map(published.map(a=>[a.path,a]));
+  const all = [...published, ...reference.articles.filter(a=>!byPath.has(a.path)).map(a=>({...a,summary:'',body:'',published:false}))];
+  const records = data.articles.map(a => ({...a}));
+  const labels = data.categories.map(c => ({...c}));
+  const siteId = data.site.id;
+  const current = () => siteId === data.site.id &&
+    labels.length === data.categories.length && labels.every((c,i) =>
+      c.id === data.categories[i].id && c.slug === data.categories[i].slug) &&
+    records.length === data.articles.length && records.every((a,i) => {
+      const b = data.articles[i];
+      return a.id === b.id && a.slug === b.slug && a.categoryId === b.categoryId &&
+        a.sourceUrl === b.sourceUrl && a.publishedAt === b.publishedAt &&
+        a.title === b.title && a.summary === b.summary && a.body === b.body;
+    });
+  return { published, indexable, all, current };
+}
+
 export function mapaSlotsMiddleware(content: {domain:(host: string)=>string; read:(host: string)=>Promise<PublicContent>; mapaPage?:(host:string,key:string)=>Promise<MapaPage|null>}) {
+  const snapshots = new WeakMap<PublicContent, ReturnType<typeof makeIndex>>();
+  const getIndex = (data: PublicContent) => {
+    const hit = snapshots.get(data);
+    if (hit?.current()) return hit;
+    const built = makeIndex(data);
+    snapshots.set(data, built);
+    return built;
+  };
   return async (req: Request, res: Response, next: NextFunction) => {
     if (!['GET', 'HEAD'].includes(req.method) || req.path === '/healthz') return next();
     try { if (content.domain(req.headers.host || '') !== DOMAIN) return next(); } catch { return next(); }
@@ -53,23 +96,7 @@ export function mapaSlotsMiddleware(content: {domain:(host: string)=>string; rea
       const data = await content.read(req.headers.host || '');
       const path = req.path.replace(/\/$/, '') || '/';
       const q = typeof req.query.q === 'string' ? req.query.q.slice(0,120) : '';
-      const sourceGroups = new Map<string, typeof data.articles>();
-      for (const article of data.articles) {
-        const key = sourceKey(article.sourceUrl || '') || 'article:' + article.slug;
-        const group = sourceGroups.get(key) || [];
-        group.push(article); sourceGroups.set(key, group);
-      }
-      const published = [...sourceGroups.values()].map(group => {
-        // A completed source translation supersedes old headline-only snapshots, without deleting them.
-        const a = group.find(article=>article.id==='col-'+createHash('sha256').update(data.site.id+':mapa-page:'+article.sourceUrl).digest('hex').slice(0,40)) || [...group].sort((left,right)=>plainText(right.body).length-plainText(left.body).length)[0]!;
-        const original = referenceBySource.get(sourceKey(a.sourceUrl || ''));
-        const first = group.reduce((old, article)=>article.publishedAt < old.publishedAt ? article : old);
-        const owned = a.id==='col-'+createHash('sha256').update(data.site.id+':mapa-page:'+a.sourceUrl).digest('hex').slice(0,40);
-        return {path:original?.path || (owned && a.sourceUrl?'/conteudo/'+createHash('sha256').update(a.sourceUrl).digest('hex').slice(0,16):'/articles/'+encodeURIComponent(first.slug)),alias:'/articles/'+encodeURIComponent(a.slug),aliases:group.map(article=>'/articles/'+encodeURIComponent(article.slug)),title:cleanSourceResidue(a.title),category:original?.category || data.categories.find(c=>c.id===a.categoryId)?.slug || 'noticias',image:'',source:a.sourceUrl || '',capturedAt:a.publishedAt,summary:cleanSourceResidue(a.summary),body:cleanSourceResidue(a.body),published:true};
-      });
-      const indexable = published.filter(indexableArticle);
-      const byPath = new Map(published.map(a=>[a.path,a]));
-      const all = [...published, ...reference.articles.filter(a=>!byPath.has(a.path)).map(a=>({...a,summary:'',body:'',published:false}))];
+      const { published, indexable, all } = getIndex(data);
       const alias = published.find(a=>a.aliases.includes(path) && a.path!==path);
       if (alias) return res.redirect(301,alias.path);
       const categories = [...reference.categories, ...data.categories.filter(c=>!reference.categories.some(r=>r.slug===c.slug)).map(c=>({path:'/category/'+encodeURIComponent(c.slug),title:c.name,slug:c.slug}))];
