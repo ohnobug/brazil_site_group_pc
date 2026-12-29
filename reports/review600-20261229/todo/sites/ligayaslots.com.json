@@ -4,7 +4,7 @@
  "region": "墨西哥",
  "stack": "main",
  "lang": "es-MX",
- "status": "待补图",
+ "status": "素材不足待补库",
  "stats": {
   "raw": 60,
   "now": 60,
@@ -179,5 +179,16 @@
    1
   ]
  ],
- "evidence": []
+ "evidence": [
+  {
+   "time": "2026-12-29T17:17:44+08:00",
+   "domain": "ligayaslots.com",
+   "stage": "素材不足待补库",
+   "proof": {
+    "reason": "站点未发现可用本地正文素材，不用 logo 或广告图冒充封面",
+    "missing_pages": 22,
+    "scope": "未修改 articles/published"
+   }
+  }
+ ]
 }
