@@ -4,7 +4,7 @@
  "region": "巴西",
  "stack": "main",
  "lang": "pt-BR",
- "status": "待补图",
+ "status": "正文已补图并复检",
  "stats": {
   "raw": 378,
   "now": 367,
@@ -1305,5 +1305,20 @@
    1
   ]
  ],
- "evidence": []
+ "evidence": [
+  {
+   "time": "2026-12-29T15:58:10+08:00",
+   "domain": "jogosradar.com",
+   "stage": "正文已补图并复检",
+   "proof": {
+    "pages": 202,
+    "page_status_200": 202,
+    "caption_present": 202,
+    "local_assets_http_200": 202,
+    "asset_prefix": "/jogos/assets/",
+    "backup": "todo/content-backups/jogosradar.com.json.gz",
+    "scope": "只更新 articles 与 published 的正文图，未改标题、正文文字或外链"
+   }
+  }
+ ]
 }
