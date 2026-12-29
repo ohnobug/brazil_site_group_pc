@@ -4,7 +4,7 @@
  "region": "墨西哥",
  "stack": "main",
  "lang": "es-MX",
- "status": "素材不足待补库",
+ "status": "正文已补图并复检",
  "stats": {
   "raw": 60,
   "now": 60,
@@ -296,6 +296,25 @@
     "reason": "站内与共享本地素材均无可用正文图片，不用 logo 或广告图冒充封面",
     "missing_pages": 40,
     "scope": "未修改 articles/published"
+   }
+  },
+  {
+   "time": "2026-12-29T23:12:29+08:00",
+   "domain": "mitalibet.com",
+   "stage": "正文已补图并复检",
+   "proof": {
+    "new_articles": 3,
+    "verification": "新增 3 篇西语老虎机知识与责任游戏文章，页面与 sitemap 公网 200，3 张图片使用站内 /art-1229/ 本地素材。",
+    "backups": [
+     "todo/content-backups/mitalibet-content-20261229.json.gz",
+     "todo/content-backups/mitalibet-content-20261229-3.json.gz"
+    ],
+    "scope": "新增文章未改旧文章，未添加外链推广，保留来源说明和责任提示",
+    "page_urls": [
+     "/articles/como-leer-rtp-volatilidad-y-varianza-en-tragamonedas",
+     "/articles/lista-verificacion-antes-de-jugar-una-tragamonedas",
+     "/articles/como-interpretar-simbolos-especiales-y-funciones-de-una-tragamonedas"
+    ]
    }
   }
  ]
