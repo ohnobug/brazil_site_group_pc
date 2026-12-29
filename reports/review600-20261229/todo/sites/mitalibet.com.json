@@ -4,7 +4,7 @@
  "region": "墨西哥",
  "stack": "main",
  "lang": "es-MX",
- "status": "待补图",
+ "status": "素材不足待补库",
  "stats": {
   "raw": 60,
   "now": 60,
@@ -287,5 +287,16 @@
    1
   ]
  ],
- "evidence": []
+ "evidence": [
+  {
+   "time": "2026-12-29T16:25:04+08:00",
+   "domain": "mitalibet.com",
+   "stage": "素材不足待补库",
+   "proof": {
+    "reason": "站内与共享本地素材均无可用正文图片，不用 logo 或广告图冒充封面",
+    "missing_pages": 40,
+    "scope": "未修改 articles/published"
+   }
+  }
+ ]
 }
