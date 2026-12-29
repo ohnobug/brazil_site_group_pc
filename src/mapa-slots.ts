@@ -93,16 +93,19 @@ export function mapaSlotsMiddleware(content: {domain:(host: string)=>string; rea
     const earlyPath = req.path.replace(/\/$/, '') || '/';
     if (earlyPath === '/robots.txt') return res.type('text/plain').send(robotsTxt(DOMAIN));
     try {
-      // Detail pages use the single-page API and never fetch the full archive snapshot.
-      const keyMatch = earlyPath.match(/^\/conteudo\/([a-f0-9]{16})$/);
-      if (keyMatch && content.mapaPage) {
-        const detail = await content.mapaPage(req.headers.host || '', keyMatch[1]);
-        if (!detail) return res.status(404).type('html').send('<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Página não encontrada</title><h1>Página não encontrada</h1><p>O conteúdo solicitado não está disponível.</p><a href="/">Voltar ao início</a></html>');
-        const data: PublicContent = {site: {id:DOMAIN,name:'Mapa dos Slots',domain:DOMAIN,language:'pt-BR',description:'Notícias, guias e jogos em português do Brasil.'}, articles:[], categories:[], ads:[]};
-        const story = detail.article ? {path:detail.path,title:cleanSourceResidue(detail.article.title),category:detail.category,image:'',source:detail.source,capturedAt:detail.article.publishedAt,summary:cleanSourceResidue(detail.article.summary),body:cleanSourceResidue(detail.article.body),published:true} : {path:detail.path,title:detail.title || 'Conteúdo em preparação',category:detail.category,image:'',source:detail.source,capturedAt:new Date((detail.checkedAt || Date.now()/1000)*1000).toISOString(),summary:'',body:'',published:false};
-        const categories = reference.categories;
-        return res.render('mapa/layout', {data,reference,page:'story',heading:story.title,items:[],paragraphs:[],story,q:'',categories,published:story.published?[story]:[],pipelineState:detail.state,title:story.title+' | Mapa dos Slots',description:story.summary || story.title,isHome:false,noindex:!story.published,canonical:'https://'+DOMAIN+detail.path,json:(v: unknown)=>JSON.stringify(v).replace(/</g,'\\u003c')});
-      }      const data = await content.read(req.headers.host || '');
+      // Detail pages use the single-page API before the full snapshot. In production
+      // this keeps a large archive from being serialized for one article request.
+      const detailKey = earlyPath.match(/^\/conteudo\/([a-f0-9]{16})$/);
+      if (detailKey && content.mapaPage) {
+        const detail = await content.mapaPage(req.headers.host || '', detailKey[1]);
+        if (detail && process.env.NODE_ENV === 'production') {
+          const data: PublicContent = {site: {id:DOMAIN,name:'Mapa dos Slots',domain:DOMAIN,language:'pt-BR',description:'Notícias, guias e jogos em português do Brasil.'}, articles:[], categories:[], ads:[]};
+          const story = detail.article ? {path:detail.path,title:cleanSourceResidue(detail.article.title),category:detail.category,image:'',source:detail.source,capturedAt:detail.article.publishedAt,summary:cleanSourceResidue(detail.article.summary),body:cleanSourceResidue(detail.article.body),published:true} : {path:detail.path,title:detail.title || 'Conteúdo em preparação',category:detail.category,image:'',source:detail.source,capturedAt:new Date((detail.checkedAt || Date.now()/1000)*1000).toISOString(),summary:'',body:'',published:false};
+          const categories = reference.categories;
+          return res.render('mapa/layout', {data,reference,page:'story',heading:story.title,items:[],paragraphs:[],story,q:'',categories,published:story.published?[story]:[],pipelineState:detail.state,title:story.title+' | Mapa dos Slots',description:story.summary || story.title,isHome:false,noindex:!story.published,canonical:'https://'+DOMAIN+detail.path,json:(v: unknown)=>JSON.stringify(v).replace(/</g,'\u003c')});
+        }
+      }
+      const data = await content.read(req.headers.host || '');
       const path = req.path.replace(/\/$/, '') || '/';
       const q = typeof req.query.q === 'string' ? req.query.q.slice(0,120) : '';
       const { published, indexable, all } = getIndex(data);
