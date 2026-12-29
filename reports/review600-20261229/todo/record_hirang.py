@@ -1,4 +1,0 @@
-import json,datetime
-from pathlib import Path
-base=Path(r'E:\brazil_site_group\reports\expand60-20261229\full615\todo');p=base/'sites'/'hirangbet.com.json';j=json.loads(p.read_text(encoding='utf8'))
-ev={'time':datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).isoformat(timespec='seconds'),'domain':'hirangbet.com','stage':'正文已补图并复检','proof':{'pages':12,'page_status_200':12,'caption_present':12,'local_assets_http_200':12,'asset_prefix':'/art-1229/','language':'es-MX','verification':'公网 HTTPS 重试全部通过','backup':'todo/content-backups/hirangbet.com.json.gz','scope':'只更新 articles 与 published 的正文图，未改标题、正文文字或外链'}};j['status']='正文已补图并复检';j['evidence'].append(ev);p.write_text(json.dumps(j,ensure_ascii=False,indent=1),encoding='utf8');(base/'events.jsonl').open('a',encoding='utf8').write(json.dumps(ev,ensure_ascii=False)+'\n')
