@@ -22,7 +22,7 @@ def remote(i,cmd,content=b''):
   return out
 def db(i,sql):
  cont=['brazil-site-group-production-mysql-1','brazil-site-group-mysql-1'][i]
- return remote(i,'docker exec -i '+cont+''' sh -c 'MYSQL_PWD="$MYSQL_ROOT_PASSWORD" exec mysql --default-character-set=utf8mb4 --batch --raw --skip-column-names -uroot "$MYSQL_DATABASE"' ''',sql).decode()
+ return remote(i,'gzip -dc | docker exec -i '+cont+''' sh -c 'MYSQL_PWD="$MYSQL_ROOT_PASSWORD" exec mysql --default-character-set=utf8mb4 --batch --raw --skip-column-names -uroot "$MYSQL_DATABASE"' ''',gzip.compress(sql.encode(),compresslevel=3)).decode()
 def pull(label):
  f=label+'.jsonl'
  data=gzip.decompress(remote(0,'gzip -c /opt/brazil-traffic-report/audits/expand60-1229/'+f))

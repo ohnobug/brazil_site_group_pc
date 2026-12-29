@@ -12,20 +12,21 @@ def ops(i,mode,apply=False):
  sql=[];ids=[];cache=[]
  for d,s in batch.items():
   g=s['stack']
-  if g not in [['main'],['harbor','b100']][i]:continue
+  if g not in [['main','pixel'],['harbor','b100']][i]:continue
   if (mode=='pilot')!=(d in pilot):continue
   sid,en,locale,ordinal,num,kw,cat,language,sample,status,count=sites[d]
-  assert en=='1' and s['locale'].startswith(language) and locale==language and status=='ready'
+  assert en=='1' and s['locale'].startswith(language) and locale==language and (status=='ready' or (g=='pixel' and status=='published'))
   cat=next((c for c in details.get(d,'').split(',') if c.endswith(('_guide','_guides'))),'')
   if g=='b100':cat=''
   sql.append("START TRANSACTION;")
   sql.append("SET @s=(SELECT id FROM sites WHERE domain="+quote(d)+" AND id="+quote(sid)+" AND enabled=1 AND data->>'$.language'="+quote(language)+" FOR UPDATE);")
   sql.append("SELECT IF(COALESCE(MAX(ordinal),0)="+ordinal+",@s,NULL) INTO @ok FROM articles WHERE site_id=@s;")
   for j,a in enumerate(s['items']):
+   if a['topic']<0:continue
    t=datetime.now(timezone.utc).isoformat(timespec="microseconds")
    if sample.endswith('Z'):t=t.replace('+00:00','Z')
    item={k:a[k] for k in ['id','slug','body','title','summary']}
-   item.update(siteId=sid,status=status,language=language,categoryId=cat,sourceUrl=make_path(d,a['path']),updatedAt=t)
+   item.update(siteId=sid,status=status,language=language,categoryId=None if g=='pixel' else cat,sourceUrl=make_path(d,a['path']),updatedAt=t)
    js=lambda z:quote(json.dumps(z,ensure_ascii=False,separators=(',',':')))
    ord1=int(ordinal)+j+1
    prefix=quote(a['id'])+',@ok,'+quote(a['slug'])+','
