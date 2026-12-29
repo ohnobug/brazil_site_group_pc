@@ -4,7 +4,7 @@
  "region": "巴西",
  "stack": "main",
  "lang": "pt-BR",
- "status": "待补图",
+ "status": "正文已补图并复检",
  "stats": {
   "raw": 292,
   "now": 292,
@@ -71,5 +71,23 @@
    1
   ]
  ],
- "evidence": []
+ "evidence": [
+  {
+   "time": "2026-12-29T19:48:10+08:00",
+   "domain": "centraldogiro.com",
+   "stage": "正文已补图并复检",
+   "proof": {
+    "pages": 4,
+    "page_status_200": 4,
+    "caption_present": 4,
+    "local_assets_http_200": 4,
+    "asset_prefix": "/anime-media/",
+    "language": "pt-BR",
+    "verification": "生产镜像 central-guide-6617cfb9 上线，四个静态指南页面公网 200",
+    "production_image": "brazil-site-group-pc:central-guide-6617cfb9",
+    "scope": "只在静态指南模板增加已有本地 anime-media 首图，未改数据库文章、标题或外链",
+    "rollback": "git revert 6617cfb9"
+   }
+  }
+ ]
 }
