@@ -23,10 +23,11 @@ def update():
  with (base/'TODO.tmp').open('w',encoding='utf-8-sig',newline='') as f:
   w=csv.writer(f);w.writerow(['序号','域名','市场','状态','内容页','初查无图','初查图片404','疑似空白','历史网址404','最近记录','记录文件'])
   for j in states:
-   d=j['domain'];n=collections.Counter(j['stats']);st=j['status'];link='sites/'+d+'.json';done=st in ('路径已复检','本轮未发现缺图')
+   d=j['domain'];n=collections.Counter(j['stats']);st=j['status'];link='sites/'+d+'.json';done=st in ('路径已复检','本轮未发现缺图','正文已补图并复检')
    lines.append('- ['+('x' if done else ' ')+'] '+str(j['seq'])+'. ['+d+']('+link+') · '+j['region']+' · '+st+' · 初查无图 '+str(n['无正文图'])+' · 图片失效 '+str(n['图片失效'])+' · 疑似空白 '+str(n['疑似空白'])+' · 历史 404 '+str(n['bad']))
    w.writerow([j['seq'],d,j['region'],st,n['story'],n['无正文图'],n['图片失效'],n['疑似空白'],n['bad'],j['evidence'][-1]['time'] if j['evidence'] else '',link])
  os.replace(base/'TODO.tmp',base/'TODO.csv')
  atomic(base/'TODO.md','\n'.join(lines)+'\n')
  print(c,flush=True)
 if __name__=='__main__':update()
+

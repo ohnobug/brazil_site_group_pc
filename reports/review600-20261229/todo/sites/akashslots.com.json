@@ -4,7 +4,7 @@
  "region": "墨西哥",
  "stack": "main",
  "lang": "es-MX",
- "status": "待补图",
+ "status": "正文已补图并复检",
  "stats": {
   "raw": 60,
   "now": 60,
@@ -179,5 +179,19 @@
    0
   ]
  ],
- "evidence": []
+ "evidence": [
+  {
+   "time": "2026-12-29T15:38:35+08:00",
+   "domain": "akashslots.com",
+   "stage": "正文已补图并复检",
+   "proof": {
+    "pages": 22,
+    "page_status_200": 22,
+    "caption_present": 22,
+    "local_assets_http_200": 22,
+    "backup": "todo/content-backups/akashslots.com.json.gz",
+    "scope": "只更新 articles 与 published 的正文图，未改标题、正文文字或外链"
+   }
+  }
+ ]
 }

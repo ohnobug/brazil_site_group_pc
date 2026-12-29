@@ -4,7 +4,7 @@ def refresh():
  queue=json.loads((base/'queue.json').read_text('utf8'))
  S={d:json.loads((base/'sites'/(d+'.json')).read_text('utf8')) for d in queue}
  statuses=collections.Counter(v['status'] for v in S.values())
- verified={d for d,v in S.items() if v['status']=='路径已复检'}
+ verified={d for d,v in S.items() if v['status'] in ('路径已复检','正文已补图并复检')}
  assert len(verified)==200
  o=here/'out'
  arts=list(csv.reader((o/'needs-image.csv').open(encoding='utf-8-sig')))
@@ -29,3 +29,4 @@ def refresh():
  atomic(base/'index.html',t)
  print(statuses)
 if __name__=='__main__':refresh()
+
