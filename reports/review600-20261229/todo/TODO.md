@@ -237,7 +237,7 @@
 - [ ] 225. [meghnaslots.com](sites/meghnaslots.com.json) · 墨西哥 · 待补图 · 初查无图 23 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [ ] 226. [perlasslots.com](sites/perlasslots.com.json) · 墨西哥 · 待补图 · 初查无图 23 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [ ] 227. [sobujslots.com](sites/sobujslots.com.json) · 墨西哥 · 待补图 · 初查无图 23 · 图片失效 0 · 疑似空白 0 · 历史 404 0
-- [ ] 228. [akashslots.com](sites/akashslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 22 · 图片失效 0 · 疑似空白 0 · 历史 404 0
+- [x] 228. [akashslots.com](sites/akashslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 22 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [ ] 229. [alonslots.com](sites/alonslots.com.json) · 墨西哥 · 待补图 · 初查无图 22 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [ ] 230. [bijoyslots.com](sites/bijoyslots.com.json) · 墨西哥 · 待补图 · 初查无图 22 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [ ] 231. [bokulbet.com](sites/bokulbet.com.json) · 墨西哥 · 待补图 · 初查无图 22 · 图片失效 0 · 疑似空白 0 · 历史 404 0
