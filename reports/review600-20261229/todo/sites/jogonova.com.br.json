@@ -4,7 +4,7 @@
  "region": "巴西",
  "stack": "main",
  "lang": "pt-BR",
- "status": "待补图",
+ "status": "素材不足待补库",
  "stats": {
   "raw": 3224,
   "now": 2997,
@@ -388,5 +388,16 @@
    0
   ]
  ],
- "evidence": []
+ "evidence": [
+  {
+   "time": "2026-12-29T16:02:16+08:00",
+   "domain": "jogonova.com.br",
+   "stage": "素材不足待补库",
+   "proof": {
+    "reason": "站内当前只有 logo 和样式资源，没有可用文章本地图库，不用 logo 冒充封面",
+    "missing_pages": 59,
+    "scope": "未修改 articles/published"
+   }
+  }
+ ]
 }
