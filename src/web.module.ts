@@ -123,7 +123,8 @@ class WebController {
       return res.render('brasilgiro/story', { ...m, title: `${story.title} · BrasilGiro`, description: descriptionText(story.summary), active: 'Notícias', story, video: false, related: m.stories.filter(a => a.slug !== slug).slice(0,4) });
     }
     const categoryName = published ? m.categories.find(c => c.id === published.categoryId)?.name : editorial?.category;
-title: `${clipTitle(article.title)} · ${m.site.name}`  }
+    return res.render('article', { ...m, title: `${clipTitle(article.title)} · ${m.site.name}`, description: descriptionText(article.summary), article, categoryName, sourceUrl: editorial && !published ? editorial.sourceUrl : '', image: editorial && !published ? editorial.image : '' });
+  }
 
   @Get(['sobre', 'privacidade']) async info(@Req() req: Request, @Res() res: Response) {
     const m = await this.model(req);

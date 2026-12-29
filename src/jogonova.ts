@@ -33,10 +33,16 @@ export function jogoNovaMiddleware(content:ContentService){
   if(domain!==PIXELTELA_DOMAIN||['/healthz','/api/content'].includes(req.path))return next();
   try{
    const data=await content.read(req.headers.host||'');
+   const guides=data.articles.filter(a=>a.language==='pt-BR' && /^(?:editorial-pixeltelabr-com-|lt20261225-ptb-|ex60_)/.test(a.id) && /^[a-z0-9-]+$/.test(a.slug));
    const path=req.path.replace(/\/$/,'')||'/';
    if(req.path!==path&&req.path!=='/')return res.redirect(301,path+(req.url.includes('?')?req.url.slice(req.url.indexOf('?')):''));
    if(path==='/robots.txt')return res.type('text/plain').send(robotsTxt(domain));
-   if(path==='/sitemap.xml')return res.type('application/xml').send('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+['/',...gameCategories.filter(c=>c.id!=='todos').map(c=>'/categoria/'+c.id),...Object.keys(policies)].map(p=>'<url><loc>'+xml('https://'+domain+p)+'</loc></url>').join('')+'</urlset>');
+   if(path==='/sitemap.xml')return res.type('application/xml').send('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+['/',...gameCategories.filter(c=>c.id!=='todos').map(c=>'/categoria/'+c.id),...Object.keys(policies),...guides.map(a=>'/articles/'+a.slug)].map(p=>'<url><loc>'+xml('https://'+domain+p)+'</loc></url>').join('')+'</urlset>');
+   const guide=guides.find(a=>path==='/articles/'+a.slug);
+   if(guide){
+    const blocks=Array.from(guide.body.matchAll(/<(p|h2)>([\s\S]*?)<\/\1>/gi)).filter(m=>!/(href|src)=/i.test(m[2])).map(m=>({tag:m[1],text:m[2].replace(/<[^>]+>/g,'')}));
+    return res.render('jogonova/guide',{data,guide,blocks,guides,canonical:'https://'+domain+path});
+   }
    const q=typeof req.query.q==='string'?req.query.q.trim().slice(0,100):'';
    const category=gameCategories.find(c=>path==='/categoria/'+c.id&&c.id!=='todos');
    const selected=jogoNovaGames.find(g=>path==='/jogo/'+g.id);
@@ -51,7 +57,7 @@ export function jogoNovaMiddleware(content:ContentService){
    else if(path!=='/'){page='error';heading='Esse jogo saiu de cena.';res.status(404);noindex=true;}
    const description='Descubra jogos no Poki com a seleção da PixelTela BR em português do Brasil. Explore aventuras, carros, esportes e puzzles e abra sua próxima partida.';
    const featured=['subway-surfers','drive-mad','monkey-mart','level-devil','drift-boss','stickman-hook','retro-bowl','blocky-blast-puzzle','penalty-shooters-2','tic-tac-toe-3'].map(id=>jogoNovaGames.find(g=>g.id===id)!);
-   return res.render('jogonova/page',{data,page,heading,description,title:(path==='/'?'PixelTela BR — Jogos online, diversão sem pausa':heading+' | PixelTela BR'),canonical:'https://'+domain+path,noindex,path,q,category,items,body,categories:gameCategories,games:jogoNovaGames,featured,json:(v:unknown)=>JSON.stringify(v).replace(/</g,'\\u003c')});
+   return res.render('jogonova/page',{data,guides,page,heading,description,title:(path==='/'?'PixelTela BR — Jogos online, diversão sem pausa':heading+' | PixelTela BR'),canonical:'https://'+domain+path,noindex,path,q,category,items,body,categories:gameCategories,games:jogoNovaGames,featured,json:(v:unknown)=>JSON.stringify(v).replace(/</g,'\\u003c')});
   }catch(error){const status=(error as {getStatus?:()=>number}).getStatus?.()||503;return res.status(status).type('html').send('<!doctype html><html lang="pt-BR"><meta name="robots" content="noindex"><title>PixelTela BR</title><h1>Voltamos em instantes</h1><p>Não foi possível carregar os jogos. Tente novamente mais tarde.</p></html>');}
  };
 }
