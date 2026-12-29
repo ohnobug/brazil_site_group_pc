@@ -41,7 +41,8 @@ export function jogoNovaMiddleware(content:ContentService){
    const guide=guides.find(a=>path==='/articles/'+a.slug);
    if(guide){
     const blocks=Array.from(guide.body.matchAll(/<(p|h2)>([\s\S]*?)<\/\1>/gi)).filter(m=>!/(href|src)=/i.test(m[2])).map(m=>({tag:m[1],text:m[2].replace(/<[^>]+>/g,'')}));
-    return res.render('jogonova/guide',{data,guide,blocks,guides,canonical:'https://'+domain+path});
+    const localImages=Array.from(guide.body.matchAll(/<figure>\s*<img\s+src="(\/jogonova\/thumbs\/[a-z0-9-]+\.webp)"(?:\s+width="(\d{2,4})")?(?:\s+height="(\d{2,4})")?\s+alt="([^"]{1,240})"[^>]*>\s*<figcaption>([^<]{0,240})<\/figcaption>\s*<\/figure>/gi)).map(m=>({src:m[1],width:m[2]||'384',height:m[3]||'300',alt:m[4],caption:m[5]}));
+    return res.render('jogonova/guide',{data,guide,blocks,localImages,guides,canonical:'https://'+domain+path});
    }
    const q=typeof req.query.q==='string'?req.query.q.trim().slice(0,100):'';
    const category=gameCategories.find(c=>path==='/categoria/'+c.id&&c.id!=='todos');

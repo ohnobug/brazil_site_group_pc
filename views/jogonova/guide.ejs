@@ -17,6 +17,7 @@ h1,h2{line-height:1.15;letter-spacing:-.035em}h1{font-size:clamp(1.8rem,4vw,2.6r
 <h1><%= guide.title %></h1>
 <% if(guide.id.startsWith('ex60_')){ %><p><%= guide.summary %></p><%- guide.body %>
 <% }else{ for(const b of blocks){ if(b.tag==='h2'){ %><h2><%= b.text %></h2><% }else{ %><p><%= b.text %></p><% } } } %></article>
+<% if(localImages && localImages.length){ %><% for(const image of localImages){ %><figure style="margin:1.5rem 0"><img src="<%= image.src %>" width="<%= image.width %>" height="<%= image.height %>" alt="<%= image.alt %>" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:14px"><figcaption><%= image.caption %></figcaption></figure><% } %><% } %>
 <aside><h2>Continue lendo</h2><ul><% const i=guides.indexOf(guide); for(const a of guides.concat(guides).slice(i+1,i+5)){ %><li><a href="/articles/<%= a.slug %>"><%= a.title %></a></li><% } %></ul></aside></main>
 <% if(data.site.umami){ %><span id="site-tracker" hidden data-config="<%= JSON.stringify(data.site.umami) %>"></span><script defer src="/js/site.js"></script><% } %>
 </body></html>
