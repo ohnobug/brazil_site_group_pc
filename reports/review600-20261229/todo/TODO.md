@@ -2,7 +2,7 @@
 
 本地目录为 E:/brazil_site_group/reports/expand60-20261229/full615/todo。每站的原始问题和后续验收记录保存在 sites/域名.json，更新先写 events.jsonl，再原子替换站点文件。
 
-路径已复检 200 站　暂缓补采集 1 站　访问异常待复检 1 站　正文已补图并复检 2 站　待补图 62 站　待核旧址 12 站　本轮未发现缺图 322 站
+路径已复检 200 站　暂缓补采集 1 站　访问异常待复检 1 站　正文已补图并复检 2 站　旧路径映射待处理 1 站　待补图 61 站　待核旧址 12 站　本轮未发现缺图 322 站
 
 「路径已复检」表示本轮路径修复完成。无正文图需要匹配对应语言及主题的已核实本地素材。带历史 404 的旧网址需要单独判定是否应恢复。
 
@@ -213,7 +213,7 @@
 - [ ] 201. [brasilgiro.com](sites/brasilgiro.com.json) · 巴西 · 暂缓补采集 · 初查无图 1952 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [ ] 202. [mapadosslots.com.br](sites/mapadosslots.com.br.json) · 巴西 · 访问异常待复检 · 初查无图 515 · 图片失效 0 · 疑似空白 2 · 历史 404 0
 - [x] 203. [jogosradar.com](sites/jogosradar.com.json) · 巴西 · 正文已补图并复检 · 初查无图 202 · 图片失效 0 · 疑似空白 0 · 历史 404 11
-- [ ] 204. [faroldoslots.com.br](sites/faroldoslots.com.br.json) · 巴西 · 待补图 · 初查无图 143 · 图片失效 0 · 疑似空白 0 · 历史 404 0
+- [ ] 204. [faroldoslots.com.br](sites/faroldoslots.com.br.json) · 巴西 · 旧路径映射待处理 · 初查无图 143 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [ ] 205. [jogonova.com.br](sites/jogonova.com.br.json) · 巴西 · 待补图 · 初查无图 59 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [ ] 206. [mindanaoslots.com](sites/mindanaoslots.com.json) · 墨西哥 · 待补图 · 初查无图 44 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [ ] 207. [hirayaslots.com](sites/hirayaslots.com.json) · 墨西哥 · 待补图 · 初查无图 43 · 图片失效 0 · 疑似空白 0 · 历史 404 0
