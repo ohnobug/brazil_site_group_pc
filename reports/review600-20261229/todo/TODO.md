@@ -2,7 +2,7 @@
 
 本地目录为 E:/brazil_site_group/reports/expand60-20261229/full615/todo。每站的原始问题和后续验收记录保存在 sites/域名.json，更新先写 events.jsonl，再原子替换站点文件。
 
-路径已复检 200 站　暂缓补采集 1 站　访问异常待复检 1 站　正文已补图并复检 26 站　旧路径映射待处理 2 站　素材不足待补库 3 站　发布链路待核 1 站　待补图 32 站　待核旧址 12 站　本轮未发现缺图 322 站
+路径已复检 200 站　暂缓补采集 1 站　访问异常待复检 1 站　正文已补图并复检 26 站　旧路径映射待处理 2 站　素材不足待补库 4 站　发布链路待核 1 站　待补图 31 站　待核旧址 12 站　本轮未发现缺图 322 站
 
 「路径已复检」表示本轮路径修复完成。无正文图需要匹配对应语言及主题的已核实本地素材。带历史 404 的旧网址需要单独判定是否应恢复。
 
@@ -244,7 +244,7 @@
 - [x] 232. [hiyasslots.com](sites/hiyasslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 22 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [ ] 233. [ligayaslots.com](sites/ligayaslots.com.json) · 墨西哥 · 素材不足待补库 · 初查无图 22 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 234. [mutyaslots.com](sites/mutyaslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 22 · 图片失效 0 · 疑似空白 0 · 历史 404 0
-- [ ] 235. [shiulibet.com](sites/shiulibet.com.json) · 墨西哥 · 待补图 · 初查无图 22 · 图片失效 0 · 疑似空白 0 · 历史 404 0
+- [ ] 235. [shiulibet.com](sites/shiulibet.com.json) · 墨西哥 · 素材不足待补库 · 初查无图 22 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [ ] 236. [shonarbet.com](sites/shonarbet.com.json) · 墨西哥 · 待补图 · 初查无图 22 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [ ] 237. [silakbobet.com](sites/silakbobet.com.json) · 墨西哥 · 待补图 · 初查无图 22 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [ ] 238. [bituinslots.com](sites/bituinslots.com.json) · 墨西哥 · 待补图 · 初查无图 21 · 图片失效 0 · 疑似空白 0 · 历史 404 0
