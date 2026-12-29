@@ -4,7 +4,7 @@
  "region": "墨西哥",
  "stack": "main",
  "lang": "es-MX",
- "status": "待补图",
+ "status": "正文已补图并复检",
  "stats": {
   "raw": 60,
   "now": 60,
@@ -161,5 +161,22 @@
    0
   ]
  ],
- "evidence": []
+ "evidence": [
+  {
+   "time": "2026-12-29T18:43:06+08:00",
+   "domain": "himigbet.com",
+   "stage": "正文已补图并复检",
+   "proof": {
+    "pages": 19,
+    "page_status_200": 19,
+    "caption_present": 19,
+    "local_assets_http_200": 19,
+    "asset_prefix": "/art-1229/",
+    "language": "es-MX",
+    "verification": "公网 HTTPS 重试后全部通过",
+    "backup": "todo/content-backups/himigbet.com.json.gz",
+    "scope": "只更新 articles 与 published 的正文图，未改标题、正文文字或外链"
+   }
+  }
+ ]
 }
