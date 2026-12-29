@@ -2,7 +2,7 @@
 
 本地目录为 E:/brazil_site_group/reports/expand60-20261229/full615/todo。每站的原始问题和后续验收记录保存在 sites/域名.json，更新先写 events.jsonl，再原子替换站点文件。
 
-路径已复检 200 站　暂缓补采集 1 站　访问异常待复检 1 站　正文已补图并复检 19 站　旧路径映射待处理 2 站　素材不足待补库 2 站　发布链路待核 1 站　待补图 40 站　待核旧址 12 站　本轮未发现缺图 322 站
+路径已复检 200 站　暂缓补采集 1 站　访问异常待复检 1 站　正文已补图并复检 20 站　旧路径映射待处理 2 站　素材不足待补库 2 站　发布链路待核 1 站　待补图 39 站　待核旧址 12 站　本轮未发现缺图 322 站
 
 「路径已复检」表示本轮路径修复完成。无正文图需要匹配对应语言及主题的已核实本地素材。带历史 404 的旧网址需要单独判定是否应恢复。
 
@@ -235,7 +235,7 @@
 - [x] 223. [jhilikbet.com](sites/jhilikbet.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 23 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 224. [luzonslots.com](sites/luzonslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 23 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 225. [meghnaslots.com](sites/meghnaslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 23 · 图片失效 0 · 疑似空白 0 · 历史 404 0
-- [ ] 226. [perlasslots.com](sites/perlasslots.com.json) · 墨西哥 · 待补图 · 初查无图 23 · 图片失效 0 · 疑似空白 0 · 历史 404 0
+- [x] 226. [perlasslots.com](sites/perlasslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 23 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [ ] 227. [sobujslots.com](sites/sobujslots.com.json) · 墨西哥 · 待补图 · 初查无图 23 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 228. [akashslots.com](sites/akashslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 22 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [ ] 229. [alonslots.com](sites/alonslots.com.json) · 墨西哥 · 待补图 · 初查无图 22 · 图片失效 0 · 疑似空白 0 · 历史 404 0
