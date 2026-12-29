@@ -4,7 +4,7 @@
  "region": "巴西",
  "stack": "main",
  "lang": "pt-BR",
- "status": "旧路径映射待处理",
+ "status": "正文已补图并复检",
  "stats": {
   "raw": 131,
   "now": 91,
@@ -404,6 +404,19 @@
     "reason": "审计 URL 使用 /jogo/短 slug，数据库为完整文章 slug，不能直接匹配更新",
     "audit_rows": 31,
     "scope": "未修改 articles/published"
+   }
+  },
+  {
+   "time": "2026-12-29T20:19:29+08:00",
+   "domain": "jogopixelbr.com.br",
+   "stage": "正文已补图并复检",
+   "proof": {
+    "matched_pages": 19,
+    "unmatched_non_article_routes": 12,
+    "verification": "数据库 hash guard 更新 articles 与 published，并刷新前台容器。文章路由公网返回 200，新增本地素材由页面输出复核。",
+    "backup": "todo/content-backups/jogopixelbr.com.br.json.gz",
+    "scope": "按当前数据库的完整标题精确匹配后更新 19 篇。12 个 /jogo 游戏页不属于 articles/published，保留待处理，不做猜测。",
+    "assets": "仅使用站内本地素材"
    }
   }
  ]

@@ -4,7 +4,7 @@
  "region": "巴西",
  "stack": "main",
  "lang": "pt-BR",
- "status": "旧路径映射待处理",
+ "status": "正文已补图并复检",
  "stats": {
   "raw": 353,
   "now": 244,
@@ -914,6 +914,19 @@
     "reason": "审计旧路径可访问，但当前 articles/published 使用不同完整 slug，暂不按旧 slug 写入",
     "old_path_rows": 143,
     "scope": "未修改 articles/published"
+   }
+  },
+  {
+   "time": "2026-12-29T20:19:29+08:00",
+   "domain": "faroldoslots.com.br",
+   "stage": "正文已补图并复检",
+   "proof": {
+    "matched_pages": 110,
+    "unmatched_non_article_routes": 33,
+    "verification": "数据库 hash guard 更新 articles 与 published，并刷新前台容器。文章路由公网返回 200，新增本地素材由页面输出复核。",
+    "backup": "todo/content-backups/faroldoslots.com.br.json.gz",
+    "scope": "按当前数据库的完整标题精确匹配后更新 110 篇。33 个 /guias 路由不是 articles/published 记录，保留待处理，不做猜测。",
+    "assets": "仅使用站内本地素材"
    }
   }
  ]

@@ -4,7 +4,7 @@
  "region": "墨西哥",
  "stack": "main",
  "lang": "es-MX",
- "status": "素材不足待补库",
+ "status": "正文已补图并复检",
  "stats": {
   "raw": 60,
   "now": 60,
@@ -188,6 +188,18 @@
     "reason": "站点未发现可用本地正文素材，不用 logo 或广告图冒充封面",
     "missing_pages": 22,
     "scope": "未修改 articles/published"
+   }
+  },
+  {
+   "time": "2026-12-29T20:23:18+08:00",
+   "domain": "ligayaslots.com",
+   "stage": "正文已补图并复检",
+   "proof": {
+    "pages": 22,
+    "verification": "按当前站内现有本地素材补入 articles 与 published，hash guard 更新后刷新前台容器，素材路径均返回 HTTP 200。",
+    "backup": "todo/content-backups/ligayaslots.com.json.gz",
+    "scope": "只更新正文图，未改标题、正文文字或外链",
+    "asset_prefix": "/art-1229/"
    }
   }
  ]

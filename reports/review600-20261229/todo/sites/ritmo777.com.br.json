@@ -4,7 +4,7 @@
  "region": "巴西",
  "stack": "main",
  "lang": "pt-BR",
- "status": "待核旧址",
+ "status": "路径已复检",
  "stats": {
   "raw": 332,
   "now": 330,
@@ -63,5 +63,16 @@
    0
   ]
  ],
- "evidence": []
+ "evidence": [
+  {
+   "time": "2026-12-29T20:07:27+08:00",
+   "domain": "ritmo777.com.br",
+   "stage": "路径已复检",
+   "proof": {
+    "verification": "当前首页与 sitemap.xml 公网 200，当前 sitemap 未包含历史 /articles/inicio-da-biblioteca 旧址。该 404 为旧审计路径，未恢复旧链接。",
+    "scope": "仅更新 Todo 状态和证据，未改站点内容或数据库",
+    "current_routes": "sitemap 当前公开路由已重新确认"
+   }
+  }
+ ]
 }

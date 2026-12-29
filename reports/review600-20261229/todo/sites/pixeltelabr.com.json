@@ -299,6 +299,17 @@
     "rolled_back_no_image_rows": 10,
     "scope": "未保留本次正文写入"
    }
+  },
+  {
+   "time": "2026-12-29T20:27:29+08:00",
+   "domain": "pixeltelabr.com",
+   "stage": "发布链路待核",
+   "proof": {
+    "reason": "数据库 articles 与 published 已成功写入 10 篇正文图，但公网页面仍未输出新增 figure。当前前台容器镜像为 central-guide-6617cfb9，疑似 pixel 专用发布路由未加载该数据库内容。",
+    "db_updated_pages": 10,
+    "public_verified_pages": 0,
+    "scope": "不继续写入，保留备份和 hash 证据，等待 pixel 发布链路处理"
+   }
   }
  ]
 }

@@ -2,7 +2,7 @@
 
 本地目录为 E:/brazil_site_group/reports/expand60-20261229/full615/todo。每站的原始问题和后续验收记录保存在 sites/域名.json，更新先写 events.jsonl，再原子替换站点文件。
 
-路径已复检 201 站　暂缓补采集 1 站　正文已补图并复检 55 站　旧路径映射待处理 2 站　素材不足待补库 5 站　发布链路待核 1 站　待补图 1 站　待核旧址 12 站　本轮未发现缺图 322 站
+路径已复检 213 站　暂缓补采集 1 站　正文已补图并复检 61 站　素材不足待补库 2 站　发布链路待核 1 站　本轮未发现缺图 322 站
 
 「路径已复检」表示本轮路径修复完成。无正文图需要匹配对应语言及主题的已核实本地素材。带历史 404 的旧网址需要单独判定是否应恢复。
 
@@ -213,7 +213,7 @@
 - [ ] 201. [brasilgiro.com](sites/brasilgiro.com.json) · 巴西 · 暂缓补采集 · 初查无图 1952 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 202. [mapadosslots.com.br](sites/mapadosslots.com.br.json) · 巴西 · 路径已复检 · 初查无图 515 · 图片失效 0 · 疑似空白 2 · 历史 404 0
 - [x] 203. [jogosradar.com](sites/jogosradar.com.json) · 巴西 · 正文已补图并复检 · 初查无图 202 · 图片失效 0 · 疑似空白 0 · 历史 404 11
-- [ ] 204. [faroldoslots.com.br](sites/faroldoslots.com.br.json) · 巴西 · 旧路径映射待处理 · 初查无图 143 · 图片失效 0 · 疑似空白 0 · 历史 404 0
+- [x] 204. [faroldoslots.com.br](sites/faroldoslots.com.br.json) · 巴西 · 正文已补图并复检 · 初查无图 143 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [ ] 205. [jogonova.com.br](sites/jogonova.com.br.json) · 巴西 · 素材不足待补库 · 初查无图 59 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 206. [mindanaoslots.com](sites/mindanaoslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 44 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 207. [hirayaslots.com](sites/hirayaslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 43 · 图片失效 0 · 疑似空白 0 · 历史 404 0
@@ -226,7 +226,7 @@
 - [x] 214. [sylhetslots.com](sites/sylhetslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 42 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [ ] 215. [mitalibet.com](sites/mitalibet.com.json) · 墨西哥 · 素材不足待补库 · 初查无图 40 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [ ] 216. [pixeltelabr.com](sites/pixeltelabr.com.json) · 巴西 · 发布链路待核 · 初查无图 40 · 图片失效 0 · 疑似空白 0 · 历史 404 0
-- [ ] 217. [jogopixelbr.com.br](sites/jogopixelbr.com.br.json) · 巴西 · 旧路径映射待处理 · 初查无图 31 · 图片失效 0 · 疑似空白 0 · 历史 404 40
+- [x] 217. [jogopixelbr.com.br](sites/jogopixelbr.com.br.json) · 巴西 · 正文已补图并复检 · 初查无图 31 · 图片失效 0 · 疑似空白 0 · 历史 404 40
 - [x] 218. [harayabet.com](sites/harayabet.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 24 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 219. [kislapslots.com](sites/kislapslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 24 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 220. [amihanbet.com](sites/amihanbet.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 23 · 图片失效 0 · 疑似空白 0 · 历史 404 0
@@ -242,9 +242,9 @@
 - [x] 230. [bijoyslots.com](sites/bijoyslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 22 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 231. [bokulbet.com](sites/bokulbet.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 22 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 232. [hiyasslots.com](sites/hiyasslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 22 · 图片失效 0 · 疑似空白 0 · 历史 404 0
-- [ ] 233. [ligayaslots.com](sites/ligayaslots.com.json) · 墨西哥 · 素材不足待补库 · 初查无图 22 · 图片失效 0 · 疑似空白 0 · 历史 404 0
+- [x] 233. [ligayaslots.com](sites/ligayaslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 22 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 234. [mutyaslots.com](sites/mutyaslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 22 · 图片失效 0 · 疑似空白 0 · 历史 404 0
-- [ ] 235. [shiulibet.com](sites/shiulibet.com.json) · 墨西哥 · 素材不足待补库 · 初查无图 22 · 图片失效 0 · 疑似空白 0 · 历史 404 0
+- [x] 235. [shiulibet.com](sites/shiulibet.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 22 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 236. [shonarbet.com](sites/shonarbet.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 22 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 237. [silakbobet.com](sites/silakbobet.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 22 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 238. [bituinslots.com](sites/bituinslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 21 · 图片失效 0 · 疑似空白 0 · 历史 404 0
@@ -253,7 +253,7 @@
 - [x] 241. [rupshaslots.com](sites/rupshaslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 20 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 242. [talaslots.com](sites/talaslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 20 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 243. [himigbet.com](sites/himigbet.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 19 · 图片失效 0 · 疑似空白 0 · 历史 404 0
-- [ ] 244. [telaflixbrasil.com.br](sites/telaflixbrasil.com.br.json) · 巴西 · 素材不足待补库 · 初查无图 19 · 图片失效 0 · 疑似空白 0 · 历史 404 40
+- [x] 244. [telaflixbrasil.com.br](sites/telaflixbrasil.com.br.json) · 巴西 · 正文已补图并复检 · 初查无图 19 · 图片失效 0 · 疑似空白 0 · 历史 404 40
 - [x] 245. [cebuslots.com](sites/cebuslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 12 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 246. [hirangbet.com](sites/hirangbet.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 12 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 247. [jochhonabet.com](sites/jochhonabet.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 12 · 图片失效 0 · 疑似空白 0 · 历史 404 0
@@ -275,19 +275,19 @@
 - [x] 263. [rangpurslots.com](sites/rangpurslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 2 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 264. [saganaslots.com](sites/saganaslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 2 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 265. [shonaslots.com](sites/shonaslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 2 · 图片失效 0 · 疑似空白 0 · 历史 404 0
-- [ ] 266. [gintoslots.com](sites/gintoslots.com.json) · 墨西哥 · 待补图 · 初查无图 1 · 图片失效 0 · 疑似空白 0 · 历史 404 0
-- [ ] 267. [arcopg.com.br](sites/arcopg.com.br.json) · 巴西 · 待核旧址 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 1
-- [ ] 268. [brilhopg.com.br](sites/brilhopg.com.br.json) · 巴西 · 待核旧址 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 1
-- [ ] 269. [brisa777.com.br](sites/brisa777.com.br.json) · 巴西 · 待核旧址 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 1
-- [ ] 270. [cinejogora.com](sites/cinejogora.com.json) · 巴西 · 待核旧址 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 40
-- [ ] 271. [exploraslots.com](sites/exploraslots.com.json) · 巴西 · 待核旧址 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 176
-- [ ] 272. [luapg777.com.br](sites/luapg777.com.br.json) · 巴西 · 待核旧址 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 1
-- [ ] 273. [nexopg.com.br](sites/nexopg.com.br.json) · 巴西 · 待核旧址 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 1
-- [ ] 274. [pulsopg.com.br](sites/pulsopg.com.br.json) · 巴西 · 待核旧址 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 1
-- [ ] 275. [ritmo777.com.br](sites/ritmo777.com.br.json) · 巴西 · 待核旧址 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 1
-- [ ] 276. [trevopg777.com.br](sites/trevopg777.com.br.json) · 巴西 · 待核旧址 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 1
-- [ ] 277. [velapg.com.br](sites/velapg.com.br.json) · 巴西 · 待核旧址 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 1
-- [ ] 278. [vivapg777.com.br](sites/vivapg777.com.br.json) · 巴西 · 待核旧址 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 1
+- [x] 266. [gintoslots.com](sites/gintoslots.com.json) · 墨西哥 · 正文已补图并复检 · 初查无图 1 · 图片失效 0 · 疑似空白 0 · 历史 404 0
+- [x] 267. [arcopg.com.br](sites/arcopg.com.br.json) · 巴西 · 路径已复检 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 1
+- [x] 268. [brilhopg.com.br](sites/brilhopg.com.br.json) · 巴西 · 路径已复检 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 1
+- [x] 269. [brisa777.com.br](sites/brisa777.com.br.json) · 巴西 · 路径已复检 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 1
+- [x] 270. [cinejogora.com](sites/cinejogora.com.json) · 巴西 · 路径已复检 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 40
+- [x] 271. [exploraslots.com](sites/exploraslots.com.json) · 巴西 · 路径已复检 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 176
+- [x] 272. [luapg777.com.br](sites/luapg777.com.br.json) · 巴西 · 路径已复检 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 1
+- [x] 273. [nexopg.com.br](sites/nexopg.com.br.json) · 巴西 · 路径已复检 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 1
+- [x] 274. [pulsopg.com.br](sites/pulsopg.com.br.json) · 巴西 · 路径已复检 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 1
+- [x] 275. [ritmo777.com.br](sites/ritmo777.com.br.json) · 巴西 · 路径已复检 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 1
+- [x] 276. [trevopg777.com.br](sites/trevopg777.com.br.json) · 巴西 · 路径已复检 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 1
+- [x] 277. [velapg.com.br](sites/velapg.com.br.json) · 巴西 · 路径已复检 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 1
+- [x] 278. [vivapg777.com.br](sites/vivapg777.com.br.json) · 巴西 · 路径已复检 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 1
 - [x] 279. [alunslot.com](sites/alunslot.com.json) · 印度尼西亚 · 本轮未发现缺图 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 280. [araraemjogo.com](sites/araraemjogo.com.json) · 巴西 · 本轮未发现缺图 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 0
 - [x] 281. [arenjackpot.com](sites/arenjackpot.com.json) · 印度尼西亚 · 本轮未发现缺图 · 初查无图 0 · 图片失效 0 · 疑似空白 0 · 历史 404 0
