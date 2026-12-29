@@ -4,7 +4,7 @@
  "region": "巴西",
  "stack": "main",
  "lang": "pt-BR",
- "status": "待补图",
+ "status": "路径已复检",
  "stats": {
   "raw": 33320,
   "now": 16444,
@@ -3138,5 +3138,31 @@
    0
   ]
  ],
- "evidence": []
+ "evidence": [
+  {
+   "time": "2026-12-29T15:45:22+08:00",
+   "domain": "mapadosslots.com.br",
+   "stage": "访问异常待复检",
+   "proof": {
+    "reason": "用户反馈站点访问不了，当前不执行补图写入",
+    "probe": "服务器端抽查曾短暂返回 200，但可用性不稳定",
+    "scope": "未修改 articles/published"
+   }
+  },
+  {
+   "time": "2026-12-29T18:27:35+08:00",
+   "domain": "mapadosslots.com.br",
+   "stage": "路径已复检",
+   "proof": {
+    "public_home_status": 200,
+    "public_detail_status": 200,
+    "detail_response_bytes": 124683,
+    "detail_response_time_ms": 80,
+    "production_image": "brazil-site-group-pc:mapa-light-7aefcb28",
+    "fix": "文章详情先走单页接口，避免整站快照读取",
+    "scope": "只改前台读取路径，未修改 articles、published 或正文图片",
+    "rollback": "git revert 7aefcb28"
+   }
+  }
+ ]
 }
