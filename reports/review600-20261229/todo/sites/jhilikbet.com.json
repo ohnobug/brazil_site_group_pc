@@ -4,7 +4,7 @@
  "region": "墨西哥",
  "stack": "main",
  "lang": "es-MX",
- "status": "待补图",
+ "status": "正文已补图并复检",
  "stats": {
   "raw": 60,
   "now": 60,
@@ -185,5 +185,22 @@
    2
   ]
  ],
- "evidence": []
+ "evidence": [
+  {
+   "time": "2026-12-29T16:50:35+08:00",
+   "domain": "jhilikbet.com",
+   "stage": "正文已补图并复检",
+   "proof": {
+    "pages": 23,
+    "page_status_200": 23,
+    "caption_present": 23,
+    "local_assets_http_200": 23,
+    "asset_prefix": "/art-1229/",
+    "language": "es-MX",
+    "verification": "公网 HTTPS 四次重试全部通过",
+    "backup": "todo/content-backups/jhilikbet.com.json.gz",
+    "scope": "只更新 articles 与 published 的正文图，未改标题、正文文字或外链"
+   }
+  }
+ ]
 }
