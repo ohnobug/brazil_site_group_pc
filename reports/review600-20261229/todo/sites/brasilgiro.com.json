@@ -4,7 +4,7 @@
  "region": "巴西",
  "stack": "main",
  "lang": "pt-BR",
- "status": "待补图",
+ "status": "暂缓补采集",
  "stats": {
   "raw": 4991,
   "now": 4970,
@@ -11759,5 +11759,15 @@
    1
   ]
  ],
- "evidence": []
+ "evidence": [
+  {
+   "time": "2026-12-29T15:41:33+08:00",
+   "domain": "brasilgiro.com",
+   "stage": "暂缓补采集",
+   "proof": {
+    "reason": "用户要求先掠过该站，改为补采集，不执行本轮正文补图",
+    "scope": "未修改 articles/published"
+   }
+  }
+ ]
 }
