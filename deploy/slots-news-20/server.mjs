@@ -1,0 +1,101 @@
+import { createServer } from 'node:http';
+import { readFile } from 'node:fs/promises';
+import { join, relative } from 'node:path';
+import { normalize } from 'node:path/posix';
+import { fileURLToPath } from 'node:url';
+
+const root = fileURLToPath(new URL('.', import.meta.url));
+const profilesRoot = join(root, 'profiles');
+const mediaRoot = join(root, 'media');
+const PORT = Number(process.env.PORT || 8080);
+const cache = new Map();
+const esc = (value) => String(value).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[char]));
+const slug = (value) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const text = (value) => value.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+const date = (value) => new Intl.DateTimeFormat('pt-BR', { dateStyle: 'long', timeZone: 'America/Sao_Paulo' }).format(new Date(value));
+const jsonLd = (value) => JSON.stringify(value).replace(/</g, '\\u003c');
+
+async function profile(host) {
+  const domain = host.toLowerCase().replace(/^www\./, '').split(':')[0];
+  if (cache.has(domain)) return cache.get(domain);
+  const key = domain.replace(/\.com\.br$/, '');
+  const value = JSON.parse(await readFile(join(profilesRoot, `${key}.json`), 'utf8'));
+  if (value.site.domain !== domain) throw new Error('unknown host');
+  cache.set(domain, value);
+  return value;
+}
+
+function css(p) {
+  return `
+:root{--dark:${p.theme.dark};--light:${p.theme.light};--accent:${p.theme.accent};--ink:${p.theme.ink};--font:${p.theme.font},system-ui,sans-serif;--radius:${p.theme.layout%3===0?'2px':p.theme.layout%3===1?'12px':'22px'}}
+*{box-sizing:border-box}html{background:var(--light);color:var(--ink);font-family:var(--font);line-height:1.6}body{margin:0}a{color:inherit}img{display:block;max-width:100%}.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;background:#fff;padding:10px;z-index:5}.mast{background:var(--dark);color:#fff}.mast-inner,.wrap{width:min(1180px,calc(100% - 40px));margin:auto}.mast-inner{display:grid;grid-template-columns:auto 1fr minmax(190px,290px);align-items:center;gap:30px;min-height:84px}.brand{font-weight:800;letter-spacing:-.04em;text-decoration:none;font-size:clamp(20px,2.8vw,31px)}.brand small{display:block;color:color-mix(in srgb,#fff 68%,var(--accent));font-size:10px;letter-spacing:.14em;text-transform:uppercase}.nav{display:flex;gap:20px;justify-content:center;font-size:14px}.nav a{text-decoration:none;opacity:.86}.nav a:hover,.nav a:focus-visible{opacity:1;color:var(--accent)}.search{display:flex;border:1px solid #ffffff44;border-radius:999px;overflow:hidden}.search input{min-width:0;flex:1;padding:10px 14px;border:0;background:#ffffff12;color:#fff}.search button{border:0;background:var(--accent);color:#111;padding:0 16px;font-weight:700}.edition{font-size:12px;color:color-mix(in srgb,var(--ink) 60%,transparent);padding:12px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 13%,transparent)}main{padding:30px 0 70px}.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:stretch}.hero-copy{background:var(--dark);color:#fff;border-radius:var(--radius);padding:clamp(28px,5vw,60px);display:flex;flex-direction:column;justify-content:center}.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-size:11px;color:var(--accent);font-weight:800}.hero h1{font-size:clamp(38px,6vw,72px);line-height:1.05;letter-spacing:-.06em;margin:12px 0 18px;text-wrap:balance}.hero p{font-size:17px;color:#ffffffc4;max-width:58ch}.hero-art{width:100%;height:100%;min-height:340px;object-fit:cover;border-radius:var(--radius);background:var(--dark)}.notice{border-left:4px solid var(--accent);padding:16px 20px;background:#fff;margin:26px 0}.section-head{display:flex;justify-content:space-between;gap:20px;align-items:end;margin:50px 0 16px;border-bottom:2px solid var(--dark);padding-bottom:10px}.section-head h2{margin:0;font-size:26px;letter-spacing:-.04em}.section-head a{font-size:13px;color:var(--accent);font-weight:700}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.card{background:#fff;border:1px solid color-mix(in srgb,var(--ink) 14%,transparent);border-radius:var(--radius);overflow:hidden;text-decoration:none;display:flex;flex-direction:column;min-width:0;transition:transform .18s ease,box-shadow .18s ease}.card:hover{transform:translateY(-3px);box-shadow:0 12px 25px #17213d18}.card img{aspect-ratio:16/10;width:100%;object-fit:cover;background:var(--dark)}.card-copy{padding:18px}.card-copy h3{font-size:20px;line-height:1.25;margin:8px 0}.card-copy p{margin:0;color:color-mix(in srgb,var(--ink) 68%,transparent);font-size:14px}.card-copy time{font-size:11px;color:color-mix(in srgb,var(--ink) 56%,transparent)}.topic-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}.topic{padding:20px;background:var(--dark);color:#fff;border-radius:var(--radius);text-decoration:none}.topic h3{margin:6px 0;font-size:19px}.topic p{margin:0;color:#fffbd}.topic .eyebrow{color:var(--accent)}.footer{background:var(--dark);color:#fff;padding:38px 0}.footer-inner{display:flex;justify-content:space-between;gap:30px}.footer small{color:#ffffffa8}.footer a{color:#fff}.filters{display:flex;gap:10px;margin:25px 0;flex-wrap:wrap}.filters a{padding:8px 14px;border:1px solid color-mix(in srgb,var(--ink) 20%,transparent);border-radius:999px;text-decoration:none;font-size:13px}.filters a.active{background:var(--dark);color:#fff;border-color:var(--dark)}.page-title{max-width:800px}.page-title h1{font-size:clamp(34px,5vw,62px);line-height:1.1;margin:8px 0}.article-layout{display:grid;grid-template-columns:minmax(0,800px) 260px;gap:45px;align-items:start}.article{background:#fff;padding:clamp(22px,4vw,52px);border-radius:var(--radius)}.article h1{font-size:clamp(36px,5vw,58px);line-height:1.08;letter-spacing:-.05em;margin:10px 0}.lead{font-size:19px;color:color-mix(in srgb,var(--ink) 68%,transparent)}.article-cover{width:100%;margin:28px 0;border-radius:var(--radius)}.prose{font-size:17px}.prose h2{font-size:29px;line-height:1.2;margin-top:36px}.prose li{margin:8px 0}.aside{position:sticky;top:20px;border-top:3px solid var(--dark)}.aside a{display:block;text-decoration:none;padding:14px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 18%,transparent);font-size:14px}.aside small{display:block;color:var(--accent);font-weight:800}.crumb{font-size:13px;color:color-mix(in srgb,var(--ink) 65%,transparent);margin-bottom:20px}.empty{padding:70px 0}.error{max-width:640px;margin:auto;text-align:center}.legal{max-width:800px;background:#fff;padding:35px;border-radius:var(--radius)}.site-label{display:inline-flex;align-items:center;gap:8px;padding:5px 9px;background:color-mix(in srgb,var(--accent) 16%,transparent);border-radius:999px;font-size:11px;font-weight:800;color:var(--ink)}
+@media(max-width:800px){.mast-inner{grid-template-columns:1fr auto;gap:14px;padding:17px 0}.nav{grid-column:1/-1;justify-content:flex-start;overflow:auto;white-space:nowrap;order:3}.search{grid-column:1/-1;order:4}.hero{grid-template-columns:1fr}.hero-art{min-height:240px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.article-layout{grid-template-columns:1fr}.aside{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}.aside .eyebrow{grid-column:1/-1}.topic-row{grid-template-columns:1fr}}
+@media(max-width:520px){.mast-inner,.wrap{width:min(100% - 28px,1180px)}main{padding-top:20px}.grid{grid-template-columns:1fr}.hero h1{font-size:42px}.hero-copy{padding:28px 22px}.section-head{margin-top:38px}.footer-inner{display:block}.footer nav{margin-top:20px}.article{padding:20px 16px}.article h1{font-size:37px}.prose{font-size:16px}.aside{grid-template-columns:1fr}.topic-row{gap:10px}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
+`;
+}
+
+function layout(p, title, description, body, canonical, type = 'website') {
+  const s = p.site;
+  return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)}</title><meta name="description" content="${esc(description.slice(0, 158))}"><meta name="robots" content="index,follow"><link rel="canonical" href="${esc(canonical)}"><meta name="theme-color" content="${p.theme.dark}"><style>${css(p)}</style><script type="application/ld+json">${jsonLd({'@context':'https://schema.org','@type':type,name:title,description,inLanguage:'pt-BR',url:canonical,publisher:{'@type':'Organization',name:s.name}})}</script></head><body><a class="skip" href="#conteudo">Pular para o conteúdo</a><header class="mast"><div class="mast-inner"><a class="brand" href="/"><small>${esc(p.theme.section)}</small>${esc(s.name)}</a><nav class="nav" aria-label="Navegação principal"><a href="/">Início</a><a href="/noticias">Notícias</a><a href="/guias">Guias</a><a href="/avaliacoes">Avaliações</a><a href="/sobre">Sobre</a></nav><form class="search" action="/buscar" method="get"><input name="q" aria-label="Buscar no portal" placeholder="Buscar um assunto"><button>Buscar</button></form></div></header><div class="wrap"><div class="edition">Publicação independente em português do Brasil · conteúdo informativo para adultos</div><main id="conteudo">${body}</main></div><footer class="footer"><div class="wrap footer-inner"><div><a class="brand" href="/">${esc(s.name)}</a><p><small>${esc(s.description)}</small></p></div><nav aria-label="Links institucionais"><a href="/sobre">Sobre</a> · <a href="/privacidade">Privacidade</a> · <a href="/termos">Termos</a></nav></div></footer></body></html>`;
+}
+
+function articleCard(article) {
+  return `<a class="card" href="/artigo/${esc(article.slug)}"><img src="${esc(article.cover)}" alt="${esc(article.title)}" width="960" height="600" loading="lazy"><div class="card-copy"><time datetime="${esc(article.publishedAt)}">${date(article.publishedAt)}</time><h3>${esc(article.title)}</h3><p>${esc(article.summary)}</p></div></a>`;
+}
+
+function render(p, path, query) {
+  const s = p.site;
+  const articles = p.articles;
+  const canonical = `https://${s.domain}${path}`;
+  if (path === '/robots.txt') return { type: 'text/plain; charset=utf-8', body: `User-agent: *\nAllow: /\nDisallow: /buscar\nSitemap: https://${s.domain}/sitemap.xml\n` };
+  if (path === '/sitemap.xml') return { type: 'application/xml; charset=utf-8', body: `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['/','/noticias','/guias','/avaliacoes','/sobre','/privacidade','/termos',...articles.map((a) => `/artigo/${a.slug}`)].map((item) => `<url><loc>https://${s.domain}${item}</loc></url>`).join('')}</urlset>` };
+  if (path === '/') {
+    const lead = articles[0];
+    const body = `<section class="hero"><div class="hero-copy"><span class="eyebrow">${esc(p.theme.section)}</span><h1>Slots explicados com contexto e clareza</h1><p>${esc(s.description)}</p><a class="site-label" href="/artigo/${esc(lead.slug)}">Ler a análise em destaque →</a></div><img class="hero-art" src="${lead.cover}" alt="${esc(lead.title)}" width="960" height="600"></section><div class="notice"><strong>Nota editorial</strong><br>Este portal é independente. As páginas descrevem mecânicas e termos de jogos para fins informativos. Não oferecemos apostas, depósitos ou saques.</div><div class="section-head"><h2>Leituras recentes</h2><a href="/noticias">Ver todas →</a></div><section class="grid">${articles.slice(0, 6).map(articleCard).join('')}</section><div class="section-head"><h2>Comece por um tema</h2><a href="/guias">Explorar guias →</a></div><section class="topic-row">${['Mecânicas e símbolos','Conhecimento','Responsabilidade'].map((name, i) => `<a class="topic" href="/guias?tema=${encodeURIComponent(name)}"><span class="eyebrow">0${i + 1}</span><h3>${name}</h3><p>Termos e perguntas para uma leitura mais cuidadosa.</p></a>`).join('')}</section>`;
+    return { body: layout(p, `${s.name} · Slots, guias e avaliações`, s.description, body, canonical, 'WebSite') };
+  }
+  if (path === '/noticias' || path === '/guias' || path === '/avaliacoes' || path === '/buscar') {
+    const q = query.get('q')?.trim().toLowerCase() || '';
+    let items = articles;
+    if (path === '/avaliacoes') items = items.filter((a) => a.category === 'Avaliações');
+    if (path === '/guias') items = items.filter((a) => ['Guias', 'Conhecimento', 'Mecânicas', 'Responsabilidade'].includes(a.category));
+    if (q) items = items.filter((a) => `${a.title} ${a.summary} ${a.category}`.toLowerCase().includes(q));
+    const heading = path === '/noticias' ? 'Notícias e contexto' : path === '/avaliacoes' ? 'Avaliações editoriais' : path === '/buscar' ? `Resultados para “${q || 'todos os assuntos'}”` : 'Guias para entender slots';
+    const body = `<header class="page-title"><span class="eyebrow">${esc(p.theme.section)}</span><h1>${heading}</h1><p>Leituras em português do Brasil sobre mecânicas, fichas técnicas, vocabulário e responsabilidade.</p></header><div class="filters"><a class="active" href="${path}">Todos</a><a href="/guias?tema=Mecânicas">Mecânicas</a><a href="/guias?tema=Conhecimento">Conhecimento</a><a href="/avaliacoes">Avaliações</a></div><section class="grid">${items.map(articleCard).join('')}</section>`;
+    return { body: layout(p, `${heading} · ${s.name}`, s.description, body, canonical) };
+  }
+  if (path.startsWith('/artigo/')) {
+    const article = articles.find((item) => item.slug === path.slice('/artigo/'.length));
+    if (!article) return null;
+    const related = articles.filter((item) => item.slug !== article.slug && item.category === article.category).slice(0, 3);
+    const body = `<div class="article-layout"><article class="article"><div class="crumb"><a href="/">Início</a> / <a href="/noticias">Publicações</a> / ${esc(article.category)}</div><span class="eyebrow">${esc(article.category)}</span><h1>${esc(article.title)}</h1><p class="lead">${esc(article.summary)}</p><p><small>Equipe editorial · atualizado em ${date(article.publishedAt)}</small></p><img class="article-cover" src="${article.cover}" alt="${esc(article.title)}" width="960" height="600"> <div class="prose">${article.body}</div><p class="notice"><strong>Importante</strong><br>Resultados de jogos dependem de aleatoriedade e não podem ser previstos por esta publicação. Consulte as regras exibidas pelo serviço responsável e mantenha hábitos responsáveis.</p></article><aside class="aside"><span class="eyebrow">Continue lendo</span>${related.map((item) => `<a href="/artigo/${item.slug}"><small>${esc(item.category)}</small>${esc(item.title)}</a>`).join('')}</aside></div>`;
+    return { body: layout(p, `${article.title} · ${s.name}`, article.summary, body, canonical, 'Article') };
+  }
+  if (path === '/sobre' || path === '/privacidade' || path === '/termos') {
+    const title = path === '/sobre' ? `Sobre ${s.name}` : path === '/privacidade' ? 'Privacidade' : 'Termos de uso';
+    const body = `<article class="legal"><span class="eyebrow">${esc(s.name)}</span><h1>${title}</h1>${path === '/sobre' ? `<p>${esc(s.description)}</p><h2>Como trabalhamos</h2><p>Somos uma publicação independente. As fichas e análises organizam vocabulário, mecânicas e contexto para facilitar a leitura de jogos de slot. Não representamos estúdios, operadores ou marcas de terceiros.</p><h2>Escopo editorial</h2><p>As páginas podem ser atualizadas quando uma ficha pública muda. Quando uma informação não pode ser confirmada, ela é apresentada como contexto ou fica fora da publicação.</p>` : path === '/privacidade' ? `<p>Você pode ler o conteúdo sem criar uma conta. Registros técnicos e estatísticas de acesso podem ser processados para segurança, desempenho e melhoria editorial. Consulte as configurações do seu navegador para controlar preferências.</p>` : `<p>O conteúdo tem finalidade informativa. Não oferece apostas, depósitos, saques ou garantia de resultado. Regras, disponibilidade e informações de serviços externos devem ser verificadas diretamente nas páginas responsáveis.</p>`}</article>`;
+    return { body: layout(p, `${title} · ${s.name}`, s.description, body, canonical) };
+  }
+  return null;
+}
+
+const server = createServer(async (request, response) => {
+  try {
+    const p = await profile(request.headers.host || '');
+    const url = new URL(request.url || '/', `http://${request.headers.host || p.site.domain}`);
+    const path = normalize(url.pathname);
+    if (path.startsWith('/media/')) {
+      const file = normalize(join(mediaRoot, path.slice('/media/'.length)));
+      if (!file.startsWith(mediaRoot) || relative(mediaRoot, file).startsWith('..')) throw new Error('bad media path');
+      const body = await readFile(file);
+      response.writeHead(200, { 'Content-Type': 'image/svg+xml', 'Cache-Control': 'public, max-age=86400', 'X-Content-Type-Options': 'nosniff' });
+      return response.end(body);
+    }
+    const result = render(p, path, url.searchParams);
+    if (!result) { response.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' }); return response.end('Página não encontrada'); }
+    response.writeHead(200, { 'Content-Type': result.type || 'text/html; charset=utf-8', 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'strict-origin-when-cross-origin' });
+    response.end(result.body);
+  } catch { response.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' }); response.end('Página não encontrada'); }
+});
+server.listen(PORT, '0.0.0.0', () => console.log(`slots-news-20 listening on ${PORT}`));
