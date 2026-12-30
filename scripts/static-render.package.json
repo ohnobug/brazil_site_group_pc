@@ -1,0 +1,10 @@
+{
+  "name": "static-renderer",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run typecheck && node --test tests/static-render.test.mjs"
+  }
+}
