@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 112,
+    "domain": "spinruposhi.com",
+    "previous_group": "regional140",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Spin Ruposhi · Buscar la ronda anterior en el registro",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-4-entre-a1-y-d4-revisa-b3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 6 créditos en la línea de limón · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-6-o-mas-compara-f2-con-e6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 2 de la tragamonedas — ¿qué cambia en 2a? · caso de moneda · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-b3-a-d5-para-superar-la-suma-de-50",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild y Scatter en la tragamonedas — la línea de corona y la casilla 3a · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-b-caen-al-quitar-b2-b3-b4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "18 combinaciones de estrella en una tragamonedas de 243 formas · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-14-puntos-en-l-con-fila-3-y-columna-b-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 3 a 4 con tres Scatter · uva en 3c · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-d4-con-22-puntos-de-energia-por-donde-seguir-desde-a3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo estrella en 4a? · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-33-puntos-de-c1-a-c5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 5 símbolos de rubí y diamante cae en 3b · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-c2-y-b1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo estrella de 3a? · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-lineas-de-pago-sin-perseguir-perdidas-92f006ae36624604",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer líneas de pago sin perseguir pérdidas · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-verificacion-del-rng-en-la-ee8773b937e12bbe",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender verificación del RNG en la computadora · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-jackpot-progresivo-con-un-presupuesto-fijo-5ad072cbb034717a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar jackpot progresivo con un presupuesto fijo · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-cluster-pays-en-la-2ef6ab5ada8115ab",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre cluster pays en la computadora · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-volatilidad-de-00799870875f3350",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar volatilidad de forma responsable · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-tabla-de-pagos-antes-de-elegir-un-juego-fce961e7738cf37a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir tabla de pagos antes de elegir un juego · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-limite-de-tiempo-de-5ed450c695223084",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar límite de tiempo de juego con un límite de tiempo · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-activacion-de-giros-gratis-paso-6386697909bcb474",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre activación de giros gratis paso a paso · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-lineas-de-pago-con-un-07a746b01923c73a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre líneas de pago con un presupuesto fijo · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-porcentaje-de-retorno-rtp-en-la-c7a9ad1a90ea3039",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir porcentaje de retorno RTP en la computadora · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-limite-de-presupuesto-sin-4caee693b80610bc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre límite de presupuesto sin perseguir pérdidas · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-verificacion-del-rng-en-la-1d7a899fb59f2e0e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre verificación del RNG en la computadora · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-registro-del-presupuesto-cb39a4421d6de9af",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre registro del presupuesto antes de elegir un juego · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-frecuencia-de-pagos-sin-d6291971fd0e050b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre frecuencia de pagos sin perseguir pérdidas · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-cuando-detenerse-y-como-entender-sus-reglas-passo-a-passo-1829b840a1b17ee6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función cuándo detenerse y cómo entender sus reglas passo a passo · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-en-el-celular-356473871d0cd72a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función en el celular · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-en-la-computadora-2af88dbb6fbb8400",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función en la computadora · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-para-principiantes-5d3c2c9ccddb6021",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función para principiantes · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-passo-a-passo-4aa472606ba36d4e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función por qué el resultado no está garantizado con juego responsable passo a passo · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-passo-a-passo-16a42a106bf79b65",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función por qué el resultado no está garantizado con límite de presupuesto passo a passo · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-por-que-el-resultado-no-esta-garantizado-para-principiantes-passo-a-passo-566ab2b9a01b311b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función por qué el resultado no está garantizado para principiantes passo a passo · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-passo-a-passo-68119d37ffe1354d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función por qué el resultado no está garantizado sin perseguir pérdidas passo a passo · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-que-comparar-con-juego-responsable-passo-a-passo-c2e17245ffcafea4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función qué comparar con juego responsable passo a passo · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-que-comparar-con-limite-de-presupuesto-passo-a-passo-49b50932b0b4c908",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función qué comparar con límite de presupuesto passo a passo · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-que-comparar-para-principiantes-passo-a-passo-d56772e0e0913f34",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función qué comparar para principiantes passo a passo · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-que-comparar-sin-perseguir-perdidas-passo-a-passo-b9bf4a22862f785f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función qué comparar sin perseguir pérdidas passo a passo · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-que-conviene-entender-con-juego-responsable-passo-a-passo-260f79f84b5918fd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función qué conviene entender con juego responsable passo a passo · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-que-conviene-entender-con-limite-de-presupuesto-passo-a-passo-d9e87cab8c3abd4b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función qué conviene entender con límite de presupuesto passo a passo · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-que-conviene-entender-para-principiantes-passo-a-passo-e25a66de45d97aeb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función qué conviene entender para principiantes passo a passo · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-que-conviene-entender-sin-perseguir-perdidas-passo-a-passo-96ebb6d56be1f7ae",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función qué conviene entender sin perseguir pérdidas passo a passo · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-que-conviene-entender-y-como-entender-sus-reglas-passo-a-passo-60486084fe505e96",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función qué conviene entender y cómo entender sus reglas passo a passo · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-que-debe-conocer-el-jugador-39ce477222340764",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función que debe conocer el jugador · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-sin-perseguir-perdidas-b06ada1f71632b8d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función sin perseguir pérdidas · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-y-como-entender-sus-reglas-55cba943bcbdbe5f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función y cómo entender sus reglas · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-antes-de-elegir-un-juego-d885819450c38756",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono antes de elegir un juego · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-como-funciona-con-juego-responsable-passo-a-passo-0e66bb4d1c08166e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono cómo funciona con juego responsable passo a passo · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-como-funciona-con-limite-de-presupuesto-passo-a-passo-ba93528db743a636",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono cómo funciona con límite de presupuesto passo a passo · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-como-funciona-para-principiantes-passo-a-passo-c7c0d9ecdb65ed96",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono cómo funciona para principiantes passo a passo · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-como-funciona-sin-perseguir-perdidas-passo-a-passo-a1cf55103292ce82",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono cómo funciona sin perseguir pérdidas passo a passo · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-como-funciona-y-como-entender-sus-reglas-passo-a-passo-ce824d58eba4b98b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono cómo funciona y cómo entender sus reglas passo a passo · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-como-leer-las-reglas-con-juego-responsable-passo-a-passo-94bc1a030d739df3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono cómo leer las reglas con juego responsable passo a passo · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-como-leer-las-reglas-con-limite-de-presupuesto-passo-a-passo-0ea85c6f11da08a4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono cómo leer las reglas con límite de presupuesto passo a passo · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-como-leer-las-reglas-para-principiantes-passo-a-passo-7d4236f700be62ad",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono cómo leer las reglas para principiantes passo a passo · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-como-leer-las-reglas-sin-perseguir-perdidas-passo-a-passo-ffb64ea5531fcdfd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono cómo leer las reglas sin perseguir pérdidas passo a passo · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-con-juego-responsable-ed0411ed1be8a90b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono con juego responsable · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-con-limite-de-presupuesto-bf0f0adb26dbd73d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono con límite de presupuesto · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos sitios dicen cosas distintas sobre la misma función: ¿a cuál creer y cómo elegir? · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Tabla de pagos o página de reglas: cuál leer antes de juzgar un juego? · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/rtp",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué te dicen realmente el RTP y la volatilidad en la página de reglas de un juego · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Volatilidad alta o baja?: qué mide realmente esa palabra · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/bbf8767bab136bca",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Buscar juegos como Big Bass Bonanza: lo que puedes ver, no lo que te dicen · Spin Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

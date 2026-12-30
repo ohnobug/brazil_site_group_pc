@@ -1,0 +1,966 @@
+{
+  "item": {
+    "seq": 13,
+    "domain": "dilagslots.com",
+    "previous_group": "lt50-ph",
+    "previous_language": "en-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 104 URLs 全部 200，lang=es-MX 104/104，canonical 104/104，墨西哥信号 104/104，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 104,
+    "pages_200": 104,
+    "lang_es_mx": 104,
+    "canonical": 104,
+    "mx_signal": 104,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dilag Slots · Una mejor ruta entre los detalles.",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Todas las lecturas · Dilag Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juegos · Dilag Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías · Dilag Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/accounts",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Seguridad de la cuenta · Dilag Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/mobile",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías móviles · Dilag Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/offers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ofertas · Dilag Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/policies",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos y juego responsable · Dilag Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-b457d09cd841",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo distinguir las especificaciones de las slots de PG Soft: un…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-a82efb12e68c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Slots de PG Soft: lista de verificación para lectores primerizos…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/le-zeus",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Le Zeus de Hacksaw Gaming: ficha técnica archivada y veredicto d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-snake",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Snake de PG Soft: Wild apilado x10, respins, Bonus Bet y…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/captain-s-bounty",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Captain&#x27;s Bounty de PG Soft: resumen técnico y contexto de la fu…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/sweet-bonanza-xmas",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sweet Bonanza Xmas de Pragmatic Play — la edición navideña del j…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/big-bass-bonanza",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza: un desglose enfocado en la verificación del sl…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/the-dog-house",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "The Dog House de Pragmatic Play: Wilds pegajosos, multiplicadore…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/wild-west-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild West Gold de Pragmatic Play: funciones, ediciones y qué rev…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-dragon",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Dragon de PG Soft: identificar la edición antes de leer……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/questions-and-answers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas y respuestas sobre la plataforma iiikf — Guía de Dilag…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/finding-provider-support",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Encontrar el soporte del proveedor: navegando los canales de con…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/jungle-delight",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Jungle Delight de PG Soft: símbolos ordinarios, símbolos de func…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/mobile/checking-mobile-download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo verificar la seguridad de una descarga móvil · Dilag Slots…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/madame-destiny",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Slot Madame Destiny de Pragmatic Play — funciones, ediciones y q…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/buffalo-win",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Buffalo Win de PG Soft: mecánicas, datos archivados y lo que la……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/mahjong-ways",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mahjong Ways de PG Soft — Cómo distinguir el original de sus sec…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/betting-terms-and-personal-limits",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales · Dilag Slots · Dilag…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-ox",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Ox de PG Soft — especificaciones técnicas, función de re…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/how-to-compare-a-game-platform",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar una plataforma de juegos — Dilag Slots · Dilag Slo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-mouse",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Mouse de PG Soft: datos técnicos, análisis de funciones……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/wolf-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wolf Gold: tres Scatters, tres respins y una condición de jackpo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/chaos-crew",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Chaos Crew: leyendo 96.36%, 10,000× y las etiquetas de funciones…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/preparing-useful-feedback",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Escribir un reporte de comentarios reproducible: el ejemplo de l…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/songkran-splash",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Songkran Splash de PG Soft: lo que cubre la página archivada · D…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-rabbit",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Rabbit de PG Soft — resumen técnico y desglose de funcio…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/wild-bounty-showdown",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild Bounty Showdown de PG Soft: panorama del juego y funciones…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/gemstones-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Gemstones Gold de PG Soft: lo que cubre la página archivada · Di…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/aztec-gems",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Aztec Gems de Pragmatic Play: lo que cubre la página fuente arch…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/book-of-dead",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Book of Dead: lo que cubre la página fuente archivada · Dilag Sl…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fire-joker",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fire Joker de Play&#x27;n GO: lo que cubre la página fuente archivada…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/cocktail-nights",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cocktail Nights de PG Soft: lo que muestran la página archivada……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/caishen-wins",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Caishen Wins de PG Soft: lo que describen la página archivada y……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/ways-of-the-qilin",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ways of the Qilin de PG Soft: mecánicas de funciones y panorama……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-tiger",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Tiger de PG Soft: datos del juego y descripción de funci…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/sweet-bonanza",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sweet Bonanza: una guía del slot de Pragmatic Play · Dilag Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/lucky-neko",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lucky Neko de PG Soft: lo que cubre la página archivada y lo que…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/speed-winner",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Speed Winner de PG Soft: panorama técnico y funciones del juego…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/starlight-princess",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Starlight Princess: símbolos coincidentes, sumas de multiplicado…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/gates-of-olympus",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Gates of Olympus de Pragmatic Play: una lista de verificación ba…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/le-bandit",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Le Bandit: leyendo la ilustración, las etiquetas de funciones y……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/sugar-rush",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sugar Rush: grupos de dulces, posiciones marcadas y tiradas grat…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/ganesha-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ganesha Gold: el reinicio de la colección de Wild y el aumento d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fruit-party",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fruit Party de Pragmatic Play: lo que significan realmente Clust…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/mahjong-ways-2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mahjong Ways 2 de PG Soft — identificar la edición correcta ante…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Dilag Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Dilag Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/le-zeus",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Le Zeus de Hacksaw Gaming: ficha técnica archivada y veredicto d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-snake",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Snake de PG Soft: Wild apilado x10, respins, Bonus Bet y…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/captain-s-bounty",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Captain&#x27;s Bounty de PG Soft: resumen técnico y contexto de la fu…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/sweet-bonanza-xmas",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sweet Bonanza Xmas de Pragmatic Play — la edición navideña del j…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/big-bass-bonanza",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza: un desglose enfocado en la verificación del sl…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/the-dog-house",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "The Dog House de Pragmatic Play: Wilds pegajosos, multiplicadore…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/wild-west-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild West Gold de Pragmatic Play: funciones, ediciones y qué rev…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-dragon",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Dragon de PG Soft: identificar la edición antes de leer……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dilag Slots · Guías de juegos para México —… · Dilag Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/questions-and-answers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas y respuestas sobre la plataforma iiikf — Guía de Dilag…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/finding-provider-support",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Encontrar el soporte del proveedor: navegando los canales de con…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/jungle-delight",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Jungle Delight de PG Soft: símbolos ordinarios, símbolos de func…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/checking-mobile-download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo verificar la seguridad de una descarga móvil · Dilag Slots…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/madame-destiny",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Slot Madame Destiny de Pragmatic Play — funciones, ediciones y q…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/buffalo-win",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Buffalo Win de PG Soft: mecánicas, datos archivados y lo que la……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mahjong-ways",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mahjong Ways de PG Soft — Cómo distinguir el original de sus sec…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-terms-and-personal-limits",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales · Dilag Slots · Dilag…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-ox",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Ox de PG Soft — especificaciones técnicas, función de re…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/how-to-compare-a-game-platform",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar una plataforma de juegos — Dilag Slots · Dilag Slo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access-and-security",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso a la cuenta y seguridad en Dilag Slots · Dilag Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/understanding-offer-conditions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Entender las condiciones de las ofertas · Dilag Slots · Dilag Sl…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-mouse",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Mouse de PG Soft: datos técnicos, análisis de funciones……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-registration-checklist",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lista de verificación para el registro de cuenta · Dilag Slots ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/wolf-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wolf Gold: tres Scatters, tres respins y una condición de jackpo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/chaos-crew",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Chaos Crew: leyendo 96.36%, 10,000× y las etiquetas de funciones…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-and-visit-statistics",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dilag Slots: privacidad de los mensajes y el aviso de iiikf · Di…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/using-this-information-website",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dilag Slots: términos de la fuente, avisos y cierre de cuentas ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preparing-useful-feedback",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Escribir un reporte de comentarios reproducible: el ejemplo de l…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/songkran-splash",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Songkran Splash de PG Soft: lo que cubre la página archivada · D…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-rabbit",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Rabbit de PG Soft — resumen técnico y desglose de funcio…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/wild-bounty-showdown",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild Bounty Showdown de PG Soft: panorama del juego y funciones…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/gemstones-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Gemstones Gold de PG Soft: lo que cubre la página archivada · Di…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/aztec-gems",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Aztec Gems de Pragmatic Play: lo que cubre la página fuente arch…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/book-of-dead",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Book of Dead: lo que cubre la página fuente archivada · Dilag Sl…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fire-joker",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fire Joker de Play&#x27;n GO: lo que cubre la página fuente archivada…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cocktail-nights",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cocktail Nights de PG Soft: lo que muestran la página archivada……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caishen-wins",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Caishen Wins de PG Soft: lo que describen la página archivada y……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ways-of-the-qilin",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ways of the Qilin de PG Soft: mecánicas de funciones y panorama……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-tiger",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Tiger de PG Soft: datos del juego y descripción de funci…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/sweet-bonanza",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sweet Bonanza: una guía del slot de Pragmatic Play · Dilag Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/lucky-neko",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lucky Neko de PG Soft: lo que cubre la página archivada y lo que…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/speed-winner",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Speed Winner de PG Soft: panorama técnico y funciones del juego…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/starlight-princess",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Starlight Princess: símbolos coincidentes, sumas de multiplicado…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/gates-of-olympus",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Gates of Olympus de Pragmatic Play: una lista de verificación ba…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/le-bandit",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Le Bandit: leyendo la ilustración, las etiquetas de funciones y……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/sugar-rush",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sugar Rush: grupos de dulces, posiciones marcadas y tiradas grat…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ganesha-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ganesha Gold: el reinicio de la colección de Wild y el aumento d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fruit-party",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fruit Party de Pragmatic Play: lo que significan realmente Clust…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mahjong-ways-2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mahjong Ways 2 de PG Soft — identificar la edición correcta ante…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

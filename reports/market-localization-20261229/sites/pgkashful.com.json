@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 49,
+    "domain": "pgkashful.com",
+    "previous_group": "regional140",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pg Kashful · Antes de instalar en Android",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-8-entre-a1-y-d4-revisa-d4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 28 créditos en la línea de corona · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-4-o-mas-compara-b1-con-e5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 5 de la tragamonedas — ¿qué cambia en 5a? · caso de sol · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/la-ruta-mas-barata-a-d4-pasa-por-d3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo corona en 4a? · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-e1-y-b4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo sol de 4d? · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-c2-a-d3-para-superar-la-suma-de-26",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 3a — ¿sustituye a campana o a Scatter? · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-e-caen-al-quitar-e1-e3-e6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "8 combinaciones de llave en una tragamonedas de 243 formas · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-19-puntos-en-l-con-fila-5-y-columna-c-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 3 a 9 con tres Scatter · rubí en 4b · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-29-puntos-de-a5-a-e5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 1a a 1b con el símbolo limón · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-lectura-de-paytable-en-la-computadora-a89712c74b6e092e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar lectura de paytable en la computadora · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-jackpot-progresivo-en-el-celular-fa54c6b7cb532408",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar jackpot progresivo en el celular · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-proteccion-de-datos-sin-perseguir-406576cbad95be06",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante protección de datos sin perseguir pérdidas · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-compra-de-funciones-sin-fdbf651d8b8a39b1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre compra de funciones sin perseguir pérdidas · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-tragamonedas-en-linea-en-el-celular-7fcd1bcbc148d947",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante tragamonedas en línea en el celular · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-verificacion-del-rng-en-el-celular-c6c8cdae56b8718f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir verificación del RNG en el celular · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-simbolo-wild-de-forma-38290bf5faf5068a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar símbolo wild de forma responsable · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-metodos-de-pago-con-un-limite-de-4435d79d71f8729d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante métodos de pago con un límite de tiempo · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-c87ecd3d3cd6dddd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar tragamonedas de video sin perseguir pérdidas · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-por-que-el-resultado-no-esta-garantizado-para-principiantes-antes-de-definir-o-orcamento-1d850e90303f5ad2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo por qué el resultado no está garantizado para principiantes antes de definir o orçamento · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-antes-de-definir-o-orcamento-3a60d6f8fa10f6fd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo por qué el resultado no está garantizado sin perseguir pérdidas antes de definir o orçamento · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-que-comparar-con-juego-responsable-antes-de-definir-o-orcamento-6fafae93b9c76321",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo qué comparar con juego responsable antes de definir o orçamento · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-que-comparar-con-limite-de-presupuesto-antes-de-definir-o-orcamento-380b685daf3bc55d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo qué comparar con límite de presupuesto antes de definir o orçamento · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-que-comparar-para-principiantes-antes-de-definir-o-orcamento-79634ce1506193f6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo qué comparar para principiantes antes de definir o orçamento · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-que-comparar-sin-perseguir-perdidas-antes-de-definir-o-orcamento-4737392a2876f400",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo qué comparar sin perseguir pérdidas antes de definir o orçamento · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-que-conviene-entender-con-juego-responsable-antes-de-definir-o-orcamento-dff8d83937940cd1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo qué conviene entender con juego responsable antes de definir o orçamento · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-que-conviene-entender-con-limite-de-presupuesto-antes-de-definir-o-orcamento-3633983bb2799df7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo qué conviene entender con límite de presupuesto antes de definir o orçamento · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-que-conviene-entender-para-principiantes-antes-de-definir-o-orcamento-8beba9629039b4fa",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo qué conviene entender para principiantes antes de definir o orçamento · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-que-conviene-entender-sin-perseguir-perdidas-antes-de-definir-o-orcamento-af531a6da75b7426",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo qué conviene entender sin perseguir pérdidas antes de definir o orçamento · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-que-conviene-entender-y-como-entender-sus-reglas-antes-de-definir-o-orcamento-03d215d657b81d6e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo qué conviene entender y cómo entender sus reglas antes de definir o orçamento · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-que-debe-conocer-el-jugador-93c2042676a0a36c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo que debe conocer el jugador · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-sin-perseguir-perdidas-e5ebc806dc96c000",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo sin perseguir pérdidas · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-y-como-entender-sus-reglas-b884d4aebd288294",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo y cómo entender sus reglas · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-antes-de-elegir-un-juego-4aaa71ea90fd020a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto antes de elegir un juego · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-como-funciona-con-juego-responsable-2026-7eaf42b9a1e716a0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto cómo funciona con juego responsable 2026 · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-como-funciona-con-limite-de-presupuesto-2026-0ad248ecd5bd62a3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto cómo funciona con límite de presupuesto 2026 · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-como-funciona-para-principiantes-2026-c0a852dc31c95b86",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto cómo funciona para principiantes 2026 · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-como-funciona-sin-perseguir-perdidas-2026-df694a0178feed80",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto cómo funciona sin perseguir pérdidas 2026 · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-como-funciona-y-como-entender-sus-reglas-2026-35e226fbed2c76c6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto cómo funciona y cómo entender sus reglas 2026 · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-como-leer-las-reglas-con-juego-responsable-2026-f67454216e4cd6e0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto cómo leer las reglas con juego responsable 2026 · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-como-leer-las-reglas-con-limite-de-presupuesto-2026-6f125aa0b175fb4a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto cómo leer las reglas con límite de presupuesto 2026 · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-como-leer-las-reglas-para-principiantes-2026-006b079cfb944913",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto cómo leer las reglas para principiantes 2026 · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-como-leer-las-reglas-sin-perseguir-perdidas-2026-ef633a2295cf0bcd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto cómo leer las reglas sin perseguir pérdidas 2026 · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-con-juego-responsable-c6729ea22636868f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto con juego responsable · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-con-limite-de-presupuesto-ed49c0f87f99f2e4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto con límite de presupuesto · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-con-un-ejemplo-sencillo-ca501a9159393178",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto con un ejemplo sencillo · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-cuando-detenerse-con-juego-responsable-2026-c71ce49d7c3335ae",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto cuándo detenerse con juego responsable 2026 · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-cuando-detenerse-con-limite-de-presupuesto-2026-b2cb12e268856d15",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto cuándo detenerse con límite de presupuesto 2026 · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-cuando-detenerse-para-principiantes-2026-86805ec17623e2d8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto cuándo detenerse para principiantes 2026 · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-cuando-detenerse-sin-perseguir-perdidas-2026-5a52d97efe39ac61",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto cuándo detenerse sin perseguir pérdidas 2026 · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-cuando-detenerse-y-como-entender-sus-reglas-2026-b0baf90ab41e6d47",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto cuándo detenerse y cómo entender sus reglas 2026 · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-en-el-celular-29556758c39db8b8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto en el celular · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-en-la-computadora-d07ef8ebccc379b3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto en la computadora · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-para-principiantes-557881c7308bb66c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto para principiantes · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-2026-3986c097a6369fae",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto por qué el resultado no está garantizado con juego responsable 2026 · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-2026-bcda3f5d1e79c3bf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto por qué el resultado no está garantizado con límite de presupuesto 2026 · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-por-que-el-resultado-no-esta-garantizado-para-principiantes-2026-c5ff8d0c90459ae6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto por qué el resultado no está garantizado para principiantes 2026 · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos sitios, la misma función, opiniones opuestas: ¿a cuál creer y cómo elegir? · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Tabla de pagos o página de reglas: cuál leer antes de juzgar un juego? · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/rules",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Reglas distintas en juegos con el mismo nombre: dónde empieza el malentendido · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Volatilidad alta o baja: qué mide realmente esa palabra? · Pg Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

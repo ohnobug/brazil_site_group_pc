@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 5,
+    "domain": "bituinslots.com",
+    "previous_group": "lt50-ph",
+    "previous_language": "en-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Bituin Slots · Encuentra el significado detrás de los términos.",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Todas las lecturas · Bituin Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juegos · Bituin Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías · Bituin Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/accounts",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Seguridad de la cuenta · Bituin Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/mobile",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías móviles · Bituin Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/offers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ofertas · Bituin Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/payments",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de pagos · Bituin Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/policies",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos y juego responsable · Bituin Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-a-adonde-llega-el-9-de-a2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas de 243 formas — cómo contar las series de cereza en…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-8-entre-a1-y-e5-revisa-d4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 20 créditos en la línea de…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-4-o-mas-compara-d6-con-b6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 5 de la tragamonedas — ¿qué cambia en……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/la-ruta-mas-barata-a-d4-pasa-por-b4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con luna y llave — ¿dónde se corta la línea? · Bitu…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-d2-y-c1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo moneda…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-11-puntos-en-l-con-fila-1-y-columna-b-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 6 a 12 con tres Scatter · r…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-41-puntos-de-a5-a-f5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 4b a 4c con el símbolo moneda ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-3-3-hasta-f6-puedes-superar-53",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild y Scatter en la tragamonedas — la línea de rosa y la casill…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-juego-de-demostracion-de-forma-responsable-03532f36f809ce81",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar juego de demostración de forma responsable · Bituin…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-seguridad-de-la-b8414bdf4f9bda68",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar seguridad de la cuenta…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-cluster-pays-en-el-8d4d1ff2bf9d7a2f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar cluster pays en el celular ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-reglas-de-las-2ecf0e0b08dbfca9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar reglas de las tragamonedas p…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-registro-del-presupuesto-en-la-f75d392d47daaed1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante registro del presupuesto en la computadora…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-frecuencia-de-pagos-de-forma-responsable-15376ce4aa6eecdb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer frecuencia de pagos de forma responsable · Bituin Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-licencia-del-proveedor-antes-de-c1678ebc7f0caedc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar licencia del proveedor antes de eleg…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-limite-de-presupuesto-para-1670e97b75619b0a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir límite de presupuesto para principiantes ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-simbolo-scatter-con-un-presupuesto-fijo-3283242afb30b573",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar símbolo scatter con un presupuesto fijo · Bituin S…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-tragamonedas-de-video-sin-788f038d5498bcc1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar tragamonedas de video sin perseguir……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-4707383b1a7d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Códigos de pago PIX vs. recibos: lo que la fuente archivada real…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-762456386ca9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ganesha Gold vs Wild Bandito: cómo difieren en alcance las descr…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/betting-terms-and-personal-limits",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales: entender las mecánica…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/grimms-bounty-hansel-gretel",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Grimms&#x27; Bounty: Hansel &amp; Gretel — tarjeta de fuente y colección……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/about-this-information-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Bituin Slots · Bituin Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/preparing-useful-feedback",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preparar comentarios útiles · Bituin Slots · Bituin Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/finding-provider-support",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo encontrar el soporte del proveedor: preparar y enviar solic…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/questions-and-answers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre la página de preguntas frecuentes de……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/mobile/checking-mobile-download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Seguridad de descargas móviles: páginas del navegador, accesos d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/ganesha-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ganesha Gold de PG Soft: preguntas verificables sobre sus tirada…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/wild-bandito",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild Bandito: Gold Framed Symbols, el rodillo 3 y el multiplicad…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/big-bass-bonanza",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza: siguiendo los valores de los peces, la sustitu…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Bituin Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Bituin Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Bituin Slots · Guías de juegos para México · Bituin Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/payment-checks-and-transaction-records",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificaciones de pago y registros de transacciones: lo que cubr…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-terms-and-personal-limits",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales: entender las mecánica…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/grimms-bounty-hansel-gretel",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Grimms&#x27; Bounty: Hansel &amp; Gretel — tarjeta de fuente y colección……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/about-this-information-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Bituin Slots · Bituin Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preparing-useful-feedback",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preparar comentarios útiles · Bituin Slots · Bituin Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/finding-provider-support",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo encontrar el soporte del proveedor: preparar y enviar solic…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/questions-and-answers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre la página de preguntas frecuentes de……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/understanding-offer-conditions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Entender las condiciones de las ofertas · Bituin Slots · Bituin…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-and-visit-statistics",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidad y estadísticas de visitas en Bituin Slots: qué sucede…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access-and-security",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Seguridad de la cuenta: destinos conocidos, recuperación y soluc…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/safer-play-and-informed-reading",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juego más seguro: leer las imágenes de los juegos y establecer l…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/contact-and-help-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de contacto y ayuda para lectores de Bituin Slots —……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-registration-checklist",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lista de verificación para el registro de cuenta en Bituin Slots…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/checking-mobile-download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Seguridad de descargas móviles: páginas del navegador, accesos d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ganesha-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ganesha Gold de PG Soft: preguntas verificables sobre sus tirada…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/wild-bandito",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild Bandito: Gold Framed Symbols, el rodillo 3 y el multiplicad…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/using-this-information-website",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Usar este sitio de información: por qué la edición importa antes…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/big-bass-bonanza",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza: siguiendo los valores de los peces, la sustitu…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

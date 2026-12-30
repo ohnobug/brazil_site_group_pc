@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 114,
+    "domain": "spinshimul.com",
+    "previous_group": "regional140",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Spin Shimul · La diferencia entre dos tableros",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-b2-y-a4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo cereza de 4d? · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-2-2-hasta-f6-puedes-superar-33",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 3a — ¿sustituye a uva o a Scatter? · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-f-adonde-llega-el-5-de-f2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas de 1024 formas — cómo contar las series de corona en 5 rodillos · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-3-entre-a1-y-d4-revisa-b4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 20 créditos en la línea de rubí · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-7-o-mas-compara-a6-con-d4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 2 de la tragamonedas — ¿qué cambia en 2b? · caso de cereza · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-26-puntos-en-l-con-fila-3-y-columna-c-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 14 a 16 con tres Scatter · uva en 3c · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-e5-con-39-puntos-de-energia-por-donde-seguir-desde-b3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo campana en 4a? · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-39-puntos-de-a1-a-f1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 5 símbolos de moneda y estrella cae en 5b · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-licencia-del-proveedor-con-un-d35852a42b1f9d69",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar licencia del proveedor con un ejemplo sencillo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-lectura-de-paytable-con-un-limite-3bd787361ba11926",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir lectura de paytable con un límite de tiempo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-cluster-pays-paso-7f40f85aeb09e1a2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar cluster pays paso a paso · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-64c81e5861fea05f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar condiciones del bono con un ejemplo sencillo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-3ce5ba860511b991",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar historial de la sesión en la computadora · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-giros-gratis-en-el-celular-dd5600604ac97081",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer giros gratis en el celular · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-configuracion-de-limites-en-la-3ae6ecc7402a06bf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar configuración de límites en la computadora · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-simbolo-wild-para-principiantes-33e661237edc732a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar símbolo wild para principiantes · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-lineas-de-pago-en-el-celular-ad97331b1208711a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer líneas de pago en el celular · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-premio-progresivo-con-un-ejemplo-4a93713d9b27d820",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar premio progresivo con un ejemplo sencillo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-como-leer-las-reglas-con-limite-de-presupuesto-passo-a-passo-85b36b6d77eccedf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis cómo leer las reglas con límite de presupuesto passo a passo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-como-leer-las-reglas-para-principiantes-passo-a-passo-6fd77f23e968d999",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis cómo leer las reglas para principiantes passo a passo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-como-leer-las-reglas-sin-perseguir-perdidas-passo-a-passo-4a3163b9f4c8722b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis cómo leer las reglas sin perseguir pérdidas passo a passo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-con-juego-responsable-b9c3b2273937ead7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis con juego responsable · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-con-limite-de-presupuesto-23cc647fe68fd836",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis con límite de presupuesto · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-con-un-ejemplo-sencillo-a3b5d39753ee577a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis con un ejemplo sencillo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-cuando-detenerse-con-juego-responsable-passo-a-passo-fc5bafc0e1c04efb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis cuándo detenerse con juego responsable passo a passo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-cuando-detenerse-con-limite-de-presupuesto-passo-a-passo-a576d6a77b6fd84e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis cuándo detenerse con límite de presupuesto passo a passo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-cuando-detenerse-para-principiantes-passo-a-passo-e0d9520a44665f64",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis cuándo detenerse para principiantes passo a passo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-cuando-detenerse-sin-perseguir-perdidas-passo-a-passo-d9b8b22da0b02660",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis cuándo detenerse sin perseguir pérdidas passo a passo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-cuando-detenerse-y-como-entender-sus-reglas-passo-a-passo-bdd995c9e491b087",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis cuándo detenerse y cómo entender sus reglas passo a passo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-en-el-celular-fb93f6539d2668a5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis en el celular · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-en-la-computadora-bb964366fc71f22b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis en la computadora · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-para-principiantes-e3bd184507009297",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis para principiantes · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-passo-a-passo-c25c6ff4a751a67c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis por qué el resultado no está garantizado con juego responsable passo a passo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-passo-a-passo-28acccc40c535859",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis por qué el resultado no está garantizado con límite de presupuesto passo a passo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-por-que-el-resultado-no-esta-garantizado-para-principiantes-passo-a-passo-dbf09355d2cb8560",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis por qué el resultado no está garantizado para principiantes passo a passo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-passo-a-passo-ee831b37cbc5fa72",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis por qué el resultado no está garantizado sin perseguir pérdidas passo a passo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-que-comparar-con-juego-responsable-passo-a-passo-b0ae7e4b94ce9ed0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis qué comparar con juego responsable passo a passo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-que-comparar-con-limite-de-presupuesto-passo-a-passo-9360982b5bebf6f7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis qué comparar con límite de presupuesto passo a passo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-que-comparar-para-principiantes-passo-a-passo-c07884f7184208c7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis qué comparar para principiantes passo a passo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-que-comparar-sin-perseguir-perdidas-passo-a-passo-e1722337bdb63980",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis qué comparar sin perseguir pérdidas passo a passo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-que-conviene-entender-con-juego-responsable-passo-a-passo-f0ac52111154a1c5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis qué conviene entender con juego responsable passo a passo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-que-conviene-entender-con-limite-de-presupuesto-passo-a-passo-10e4620756df707d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis qué conviene entender con límite de presupuesto passo a passo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-que-conviene-entender-para-principiantes-passo-a-passo-e780ac57848b784a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis qué conviene entender para principiantes passo a passo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-que-conviene-entender-sin-perseguir-perdidas-passo-a-passo-554011b9f818150e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis qué conviene entender sin perseguir pérdidas passo a passo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-que-conviene-entender-y-como-entender-sus-reglas-passo-a-passo-df81aa41a62079dc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis qué conviene entender y cómo entender sus reglas passo a passo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-que-debe-conocer-el-jugador-c0ac52e89f534f50",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis que debe conocer el jugador · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-sin-perseguir-perdidas-79d692a943dc00ce",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis sin perseguir pérdidas · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-y-como-entender-sus-reglas-6cc97935e51e4245",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis y cómo entender sus reglas · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-antes-de-elegir-un-juego-aa0c7b552f60162a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo antes de elegir un juego · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-como-funciona-con-juego-responsable-passo-a-passo-8ba881bad8f1fcbd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo cómo funciona con juego responsable passo a passo · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Una reseña no basta: la regla sencilla para contrastar la misma afirmación en dos fuentes · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por dónde empezar a leer la tabla de pagos: ¿símbolos, líneas o valores? · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Por qué conviene entender la volatilidad antes de leer el ritmo de un juego? · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/b52b62be72cff4a7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Qué significa &quot;dividir la sesión&quot; en Double Fortune y qué afirmaciones son creíbles? · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/adceec9b39b4024a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "El símbolo doble de Double Fortune: cómo un símbolo cuenta como dos · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/6981f7f99c221d56",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "El sentido que se pierde en la traducción: cómo se lee mal la ficha de Double Fortune · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/62fcc5d14d2919c5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Mejora realmente la habilidad en el modo de práctica de Double Fortune? · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/4a5fa2702863e43f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "De los símbolos de la doble felicidad a Double Fortune: cómo reconocer los detalles de símbolos y diseño · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/166520f4af28967a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer por separado los dos tableros de Double Fortune de forma sencilla · Spin Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

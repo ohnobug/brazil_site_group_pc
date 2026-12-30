@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 115,
+    "domain": "spinshiuli.com",
+    "previous_group": "regional140",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Spin Shiuli · La pista escrita en lugar del sonido",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-6-entre-a1-y-e5-revisa-c4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 17 créditos en la línea de rosa · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-7-o-mas-compara-a5-con-d3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 3 de la tragamonedas — ¿qué cambia en 3a? · caso de rosa · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-d2-y-b4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo rubí de 2b? · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-c3-a-e5-para-superar-la-suma-de-56",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 4b — ¿sustituye a moneda o a Scatter? · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-a-caen-al-quitar-a1-a6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "36 combinaciones de estrella en una tragamonedas de 243 formas · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-21-puntos-en-l-con-fila-1-y-columna-d-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 9 a 15 con tres Scatter · sol en 4a · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-e5-con-33-puntos-de-energia-por-donde-seguir-desde-a3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con trébol y ancla — ¿dónde se corta la línea? · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-31-puntos-de-a5-a-f5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 4 símbolos de luna y uva cae en 2c · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-historial-de-la-sesion-en-el-e9fed8e97f080e64",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar historial de la sesión en el celular · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-tamano-de-la-apuesta-paso-a-paso-6e3a98caea23d53f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante tamaño de la apuesta paso a paso · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-pausa-durante-el-5e514796b9bc86a9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar pausa durante el juego con un presupuesto fijo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-limite-de-tiempo-de-juego-antes-1c2f4c95384a559c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar límite de tiempo de juego antes de elegir un juego · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-simbolo-wild-en-el-celular-bebc6c23c109f528",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante símbolo wild en el celular · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tamano-de-la-apuesta-de-forma-responsable-aa492da87ba212fa",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer tamaño de la apuesta de forma responsable · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-volatilidad-sin-7d5bed9ba5c7cf4b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar volatilidad sin perseguir pérdidas · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-cluster-pays-para-principiantes-50433a325ddf25cd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir cluster pays para principiantes · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-cluster-pays-con-un-limite-de-tiempo-940f9e42e4695239",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante cluster pays con un límite de tiempo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-simbolos-de-bono-sin-309dd35a0c2848ed",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre símbolos de bono sin perseguir pérdidas · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-lectura-de-paytable-con-un-80a1d74e745895ad",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender lectura de paytable con un presupuesto fijo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-giros-gratis-con-un-ejemplo-687930881d0e9108",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre giros gratis con un ejemplo sencillo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-tamano-de-la-apuesta-sin-2fed8d01fd657acb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar tamaño de la apuesta sin perseguir pérdidas · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-simbolos-de-bono-con-un-ejemplo-ebb6754e543ab252",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante símbolos de bono con un ejemplo sencillo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-como-funciona-con-limite-de-presupuesto-passo-a-passo-87e4399c4656ac93",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo cómo funciona con límite de presupuesto passo a passo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-como-funciona-para-principiantes-passo-a-passo-25dcb2994667a56f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo cómo funciona para principiantes passo a passo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-como-funciona-sin-perseguir-perdidas-passo-a-passo-e8a9909891ad5a3b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo cómo funciona sin perseguir pérdidas passo a passo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-como-funciona-y-como-entender-sus-reglas-passo-a-passo-c39ff41374d7b6a5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo cómo funciona y cómo entender sus reglas passo a passo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-como-leer-las-reglas-con-juego-responsable-passo-a-passo-1eee9831d56d9531",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo cómo leer las reglas con juego responsable passo a passo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-como-leer-las-reglas-con-limite-de-presupuesto-passo-a-passo-beda0bbb336665f2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo cómo leer las reglas con límite de presupuesto passo a passo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-como-leer-las-reglas-para-principiantes-passo-a-passo-d4c2b18efa817f9c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo cómo leer las reglas para principiantes passo a passo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-como-leer-las-reglas-sin-perseguir-perdidas-passo-a-passo-d0c0450497ae165a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo cómo leer las reglas sin perseguir pérdidas passo a passo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-con-juego-responsable-ebd875a926f7bfbd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo con juego responsable · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-con-limite-de-presupuesto-0aaf3497786cf2eb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo con límite de presupuesto · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-con-un-ejemplo-sencillo-4cff3d48bb5727c4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo con un ejemplo sencillo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-cuando-detenerse-con-juego-responsable-passo-a-passo-aa2d192c03370c9b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo cuándo detenerse con juego responsable passo a passo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-cuando-detenerse-con-limite-de-presupuesto-passo-a-passo-78706c44021d4b7c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo cuándo detenerse con límite de presupuesto passo a passo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-cuando-detenerse-para-principiantes-passo-a-passo-9532fa8ee79c6fcc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo cuándo detenerse para principiantes passo a passo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-cuando-detenerse-sin-perseguir-perdidas-passo-a-passo-afb12a3dd3d1b1db",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo cuándo detenerse sin perseguir pérdidas passo a passo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-cuando-detenerse-y-como-entender-sus-reglas-passo-a-passo-955fc1cd9a81d78e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo cuándo detenerse y cómo entender sus reglas passo a passo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-en-el-celular-a2737e5a93430684",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo en el celular · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-en-la-computadora-703e98506e525915",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo en la computadora · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-para-principiantes-98698e1977528835",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo para principiantes · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-passo-a-passo-0341ecbde013bb44",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo por qué el resultado no está garantizado con juego responsable passo a passo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-passo-a-passo-9bba8de4c796397c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo por qué el resultado no está garantizado con límite de presupuesto passo a passo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-por-que-el-resultado-no-esta-garantizado-para-principiantes-passo-a-passo-0dc4a7d9293bbf05",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo por qué el resultado no está garantizado para principiantes passo a passo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-passo-a-passo-2d6c5755dddf2f8f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo por qué el resultado no está garantizado sin perseguir pérdidas passo a passo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-que-comparar-con-juego-responsable-passo-a-passo-119fc52c6a8f5b44",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo qué comparar con juego responsable passo a passo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-que-comparar-con-limite-de-presupuesto-passo-a-passo-e5929f9e4dea1342",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo qué comparar con límite de presupuesto passo a passo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-que-comparar-para-principiantes-passo-a-passo-3302379610c5e398",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo qué comparar para principiantes passo a passo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-que-comparar-sin-perseguir-perdidas-passo-a-passo-4a81e7b37b1abb3a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo qué comparar sin perseguir pérdidas passo a passo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-que-conviene-entender-con-juego-responsable-passo-a-passo-f00a8883591c1ae6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo qué conviene entender con juego responsable passo a passo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-que-conviene-entender-con-limite-de-presupuesto-passo-a-passo-811eeca2b291d106",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo qué conviene entender con límite de presupuesto passo a passo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-que-conviene-entender-para-principiantes-passo-a-passo-49395cb088753951",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo qué conviene entender para principiantes passo a passo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-que-conviene-entender-sin-perseguir-perdidas-passo-a-passo-809b00ba958c91d1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo qué conviene entender sin perseguir pérdidas passo a passo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-que-conviene-entender-y-como-entender-sus-reglas-passo-a-passo-edd97dd907edfdfe",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo qué conviene entender y cómo entender sus reglas passo a passo · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos sitios dicen cosas distintas sobre la misma función: ¿a cuál creer y cómo elegir? · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Tabla de pagos o página de reglas: cuál leer antes de evaluar un juego? · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Volatilidad alta o baja: ¿qué mide realmente esta palabra? · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/8ebc2398f18758c8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué dice realmente la lista de &quot;juegos como Fortune Gems&quot; y qué oculta · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/5fd648b6373ee6d5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Qué se puede concluir de que te haya gustado Fortune Dragon? · Spin Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

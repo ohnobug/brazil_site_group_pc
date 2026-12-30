@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 45,
+    "domain": "pgdakila.com",
+    "previous_group": "regional140",
+    "previous_language": "fil-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pg Dakila · Juegos en la palma de la mano",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-6-entre-a1-y-f6-revisa-b6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 28 créditos en la línea de campana · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-c2-y-b5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo rosa de 4d? · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-f6-con-34-puntos-de-energia-por-donde-seguir-desde-a2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo campana en 5b? · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-33-puntos-de-d1-a-d5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 5 símbolos de moneda y uva cae en 4c · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-5-o-mas-compara-a2-con-a5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 2 de la tragamonedas — ¿qué cambia en 2b? · caso de limón · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-b4-a-c5-para-superar-la-suma-de-27",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild y Scatter en la tragamonedas — la línea de estrella y la casilla 3a · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-b-caen-al-quitar-b5-b6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "18 combinaciones de sol en una tragamonedas de 243 formas · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-22-puntos-en-l-con-fila-4-y-columna-e-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 10 a 13 con tres Scatter · rosa en 2a · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-soporte-al-cliente-en-el-celular-26817045bad7a0cd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer soporte al cliente en el celular · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-juego-de-demostracion-de-forma-da05aaba4158d888",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar juego de demostración de forma responsable · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-d8278c6b5f7b384b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar volatilidad de la tragamonedas antes de elegir un juego · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-pausa-durante-el-4aaaccee00e5e7b7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar pausa durante el juego de forma responsable · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-simbolo-wild-antes-de-elegir-un-8dd253ed1ffc4efe",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir símbolo wild antes de elegir un juego · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-como-funciona-con-juego-responsable-antes-de-definir-o-orcamento-74952df895b901ae",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función cómo funciona con juego responsable antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-como-funciona-con-limite-de-presupuesto-antes-de-definir-o-orcamento-15e68bed8aa37bf5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función cómo funciona con límite de presupuesto antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-como-funciona-para-principiantes-antes-de-definir-o-orcamento-132b2dbc6dde6be2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función cómo funciona para principiantes antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-como-funciona-sin-perseguir-perdidas-antes-de-definir-o-orcamento-ee18f0aebe7c0597",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función cómo funciona sin perseguir pérdidas antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-como-funciona-y-como-entender-sus-reglas-antes-de-definir-o-orcamento-be0115e1d2dbfe8d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función cómo funciona y cómo entender sus reglas antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-como-leer-las-reglas-con-juego-responsable-antes-de-definir-o-orcamento-8e892d33fd969f7a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función cómo leer las reglas con juego responsable antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-como-leer-las-reglas-con-limite-de-presupuesto-antes-de-definir-o-orcamento-559af4a8be76e3cc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función cómo leer las reglas con límite de presupuesto antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-como-leer-las-reglas-para-principiantes-antes-de-definir-o-orcamento-420dff26fe47c669",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función cómo leer las reglas para principiantes antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-como-leer-las-reglas-sin-perseguir-perdidas-antes-de-definir-o-orcamento-ba8ce6afee0178ec",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función cómo leer las reglas sin perseguir pérdidas antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-con-juego-responsable-1d8ca29cb6f2cda5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función con juego responsable · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-con-limite-de-presupuesto-bcea9b5c1c74c373",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función con límite de presupuesto · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-con-un-ejemplo-sencillo-ad130fa92cab3698",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función con un ejemplo sencillo · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-cuando-detenerse-con-juego-responsable-antes-de-definir-o-orcamento-f39bc1872d83b775",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función cuándo detenerse con juego responsable antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-cuando-detenerse-con-limite-de-presupuesto-antes-de-definir-o-orcamento-6543bea6a2d5984d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función cuándo detenerse con límite de presupuesto antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-cuando-detenerse-para-principiantes-antes-de-definir-o-orcamento-4bc5d4af56380811",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función cuándo detenerse para principiantes antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-cuando-detenerse-sin-perseguir-perdidas-antes-de-definir-o-orcamento-926795db2718b6ce",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función cuándo detenerse sin perseguir pérdidas antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-cuando-detenerse-y-como-entender-sus-reglas-antes-de-definir-o-orcamento-f11d3d86af7babca",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función cuándo detenerse y cómo entender sus reglas antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-en-el-celular-eb1a755309db8951",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función en el celular · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-en-la-computadora-a3b66fc81683b9f6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función en la computadora · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-para-principiantes-d337438019895bb3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función para principiantes · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-antes-de-definir-o-orcamento-a24506a39fa92100",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función por qué el resultado no está garantizado con juego responsable antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-antes-de-definir-o-orcamento-c0196c25dd04ea3d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función por qué el resultado no está garantizado con límite de presupuesto antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-por-que-el-resultado-no-esta-garantizado-para-principiantes-antes-de-definir-o-orcamento-0d99e76aa2e122c9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función por qué el resultado no está garantizado para principiantes antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-antes-de-definir-o-orcamento-d132bc727468ef9d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función por qué el resultado no está garantizado sin perseguir pérdidas antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-que-comparar-con-juego-responsable-antes-de-definir-o-orcamento-d0edc9e712f17e4a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función qué comparar con juego responsable antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-que-comparar-con-limite-de-presupuesto-antes-de-definir-o-orcamento-baf05b73ab31aee8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función qué comparar con límite de presupuesto antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-que-comparar-para-principiantes-antes-de-definir-o-orcamento-ffa2938365f312f4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función qué comparar para principiantes antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-que-comparar-sin-perseguir-perdidas-antes-de-definir-o-orcamento-86a8508cc9b650b3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función qué comparar sin perseguir pérdidas antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-que-conviene-entender-con-juego-responsable-antes-de-definir-o-orcamento-4815ad5d3525a495",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función qué conviene entender con juego responsable antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-que-conviene-entender-con-limite-de-presupuesto-antes-de-definir-o-orcamento-60e1d9468ad66696",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función qué conviene entender con límite de presupuesto antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-que-conviene-entender-para-principiantes-antes-de-definir-o-orcamento-9c82134c2fbc2ca6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función qué conviene entender para principiantes antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-que-conviene-entender-sin-perseguir-perdidas-antes-de-definir-o-orcamento-8d93fc73aac0bc85",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función qué conviene entender sin perseguir pérdidas antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-que-conviene-entender-y-como-entender-sus-reglas-antes-de-definir-o-orcamento-973a8d72b8aa8481",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función qué conviene entender y cómo entender sus reglas antes de definir o orçamento · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos sitios dicen cosas distintas sobre la misma función: ¿a quién creerle? · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Paytable o pantalla de reglas: ¿qué lees primero antes de juzgar un juego? · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Volatilidad alta o baja? Qué mide realmente ese término · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/df9678a922ad81aa",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Confías en el &amp;quot;4,000x&amp;quot; de Shaolin Soccer? Ve la verdad detrás del anuncio · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/ddbccac23d3db48a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "El &quot;600x&quot; y el &quot;95,75%&quot; de Hip Hop Panda: ¿qué dicen realmente estos números? · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/d541821fe02c1025",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Totem Wonders sin silencio: qué se puede leer realmente en la página del juego · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/a550b428df2a3a41",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía de campo de Fortune Horse: qué puedes ver tú mismo en la pantalla y qué conviene mantener en privado · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/98a95fc9765dead1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild West Gold: cómo revisar el juego sin iniciar sesión · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/73c80b7cf9239341",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer el RTP y la volatilidad de las slots antes de elegir un juego · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/5722d6e8e4733209",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Qué abre el atajo en la pantalla de inicio? · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/4fa06bc19453e0db",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Por qué Hip Hop Panda aparece al inicio de la lista? · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/3d1af91ea798c11b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Quién desarrolla realmente Aviator? Una forma de analizar al publisher · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/0a477468bee88756",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dragon Tiger Luck: ¿qué significa realmente el 96.94% de RTP y la baja volatilidad? · Pg Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

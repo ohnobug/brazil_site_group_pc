@@ -1,0 +1,966 @@
+{
+  "item": {
+    "seq": 14,
+    "domain": "fagunslots.com",
+    "previous_group": "lt50-bd",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 104 URLs 全部 200，lang=es-MX 104/104，canonical 104/104，墨西哥信号 104/104，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 104,
+    "pages_200": 104,
+    "lang_es_mx": 104,
+    "canonical": 104,
+    "mx_signal": 104,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fagun Slots · Lee con conocimiento, avanza con comprensión.",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Todas las lecturas · Fagun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juegos · Fagun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías · Fagun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/accounts",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Seguridad de la cuenta · Fagun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/mobile",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías móviles · Fagun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/offers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ofertas · Fagun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/policies",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos y juego responsable · Fagun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-2dd15e6cee1d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía archivada de Fagun Slots y verificación del operador: dónde…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-c18e92533824",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Diferencias entre el juego base y las funciones en la ficha del……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/book-of-dead",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Book of Dead: la slot de tema egipcio de Play&#x27;n GO — RTP, volati…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fire-joker",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fire Joker: la clásica slot de frutas de Play&#x27;n GO — rueda de mu…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/mobile/download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificación de la seguridad de la descarga móvil · Fagun Slots…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/frequently-asked-questions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes · Fagun Slots · Fagun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/speed-winner",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Speed Winner: la slot de carreras de PG Soft — revisión comparat…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/jungle-delight",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Jungle Delight: el papel de los símbolos ordinarios y de función…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/songkran-splash",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Songkran Splash: la slot del festival Songkran de PG Soft — orde…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/mahjong-ways",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mahjong Ways — ficha del juego de tragamonedas de PG Soft y dife…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-dragon",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Dragon: la slot de rodillos multiplicadores de PG Soft —…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/big-bass-bonanza",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza: función de bono, estadísticas y verificación d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/starlight-princess",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Starlight Princess: la slot de anime de Pragmatic Play — análisi…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/reader-feedback-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo enviar comentarios efectivos · Fagun Slots · Fagun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/cocktail-nights",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cocktail Nights: el juego de tragamonedas de cócteles de PG Soft…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/mahjong-ways-2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mahjong Ways 2 — la slot de mahjong de PG Soft: cuadrícula, func…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/sweet-bonanza-xmas",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sweet Bonanza Xmas: la versión navideña de Pragmatic Play — info…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/chaos-crew",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Chaos Crew: reseña del juego de tragamonedas de banda caótica de…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/online-help",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Buscar la ayuda del proveedor · Fagun Slots · Fagun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/le-zeus",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Le Zeus: la slot de temática mitológica olímpica de Hacksaw Gami…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/wild-bounty-showdown",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild Bounty Showdown: la slot del oeste de PG Soft — multiplicad…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-rabbit",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Rabbit: la slot de PG Soft — funciones, clasificación y……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/gemstones-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Gemstones Gold: la tragamonedas de gemas de PG Soft — cuadrícula…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/buffalo-win",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Buffalo Win — el juego de tragamonedas de PG Soft: característic…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/madame-destiny",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Madame Destiny: el papel de los símbolos comunes y de caracterís…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/ganesha-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ganesha Gold: la regla real del aumento de multiplicador por col…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/wild-west-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild West Gold: la slot del oeste de Pragmatic Play — diseño, ca…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-snake",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Snake — reseña del juego de tragamonedas lunar dorado de…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/aztec-gems",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Aztec Gems: reseña informativa del juego de tragamonedas de temá…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/betting-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Condiciones de apuestas y límites personales · Guía del catálogo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/gates-of-olympus",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Gates of Olympus — la tragamonedas con cascada de Pragmatic Play…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/captain-s-bounty",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Captain&#x27;s Bounty: la tragamonedas de piratas de PG Soft — anális…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/platform-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar una plataforma de juegos · Fagun Slots · Fagun Slo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-ox",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Ox — la slot del zodíaco de PG Soft: explicación de func…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/caishen-wins",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Caishen Wins: el juego de slots de la fortuna china de PG Soft —…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/sweet-bonanza",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sweet Bonanza — ficha del juego de tragamonedas de Pragmatic Pla…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/ways-of-the-qilin",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ways of the Qilin: el juego de tragamonedas con cascada de la mi…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/le-bandit",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Le Bandit: la slot de casino francés de Hacksaw Gaming — detalle…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fruit-party",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fruit Party: cuadrícula de Cluster Pays, multiplicadores aleator…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/lucky-neko",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lucky Neko — información y lista de verificación de la slot de P…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/sugar-rush",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sugar Rush — el slot de agrupaciones de Pragmatic Play: función……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-mouse",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Mouse: reseña detallada del juego de slots 3×3 de PG Sof…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/wolf-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Reseña del juego de slots Wolf Gold: análisis del tema western d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/the-dog-house",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "the Dog House: una lectura posible errónea sobre el multiplicado…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-tiger",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Tiger: guía para entender la diferencia entre la descrip…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Fagun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Fagun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/book-of-dead",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Book of Dead: la slot de tema egipcio de Play&#x27;n GO — RTP, volati…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fire-joker",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fire Joker: la clásica slot de frutas de Play&#x27;n GO — rueda de mu…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificación de la seguridad de la descarga móvil · Fagun Slots…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/frequently-asked-questions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes · Fagun Slots · Fagun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/speed-winner",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Speed Winner: la slot de carreras de PG Soft — revisión comparat…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/jungle-delight",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Jungle Delight: el papel de los símbolos ordinarios y de función…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/songkran-splash",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Songkran Splash: la slot del festival Songkran de PG Soft — orde…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mahjong-ways",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mahjong Ways — ficha del juego de tragamonedas de PG Soft y dife…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-dragon",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Dragon: la slot de rodillos multiplicadores de PG Soft —…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/big-bass-bonanza",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza: función de bono, estadísticas y verificación d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/starlight-princess",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Starlight Princess: la slot de anime de Pragmatic Play — análisi…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reader-feedback-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo enviar comentarios efectivos · Fagun Slots · Fagun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cocktail-nights",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cocktail Nights: el juego de tragamonedas de cócteles de PG Soft…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mahjong-ways-2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mahjong Ways 2 — la slot de mahjong de PG Soft: cuadrícula, func…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso y seguridad de la cuenta · Fagun Slots · Fagun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/sweet-bonanza-xmas",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sweet Bonanza Xmas: la versión navideña de Pragmatic Play — info…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/offer-terms",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía para entender las condiciones de las ofertas · Fagun Slots…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/chaos-crew",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Chaos Crew: reseña del juego de tragamonedas de banda caótica de…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fagun Slots · plataforma 6777brl — guía informativa… · Fagun Slo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-registration-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lista de verificación para el registro de cuenta · Fagun Slots ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/online-help",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Buscar la ayuda del proveedor · Fagun Slots · Fagun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/le-zeus",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Le Zeus: la slot de temática mitológica olímpica de Hacksaw Gami…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/wild-bounty-showdown",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild Bounty Showdown: la slot del oeste de PG Soft — multiplicad…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-rabbit",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Rabbit: la slot de PG Soft — funciones, clasificación y……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/gemstones-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Gemstones Gold: la tragamonedas de gemas de PG Soft — cuadrícula…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/buffalo-win",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Buffalo Win — el juego de tragamonedas de PG Soft: característic…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/madame-destiny",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Madame Destiny: el papel de los símbolos comunes y de caracterís…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ganesha-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ganesha Gold: la regla real del aumento de multiplicador por col…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/wild-west-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild West Gold: la slot del oeste de Pragmatic Play — diseño, ca…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-snake",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Snake — reseña del juego de tragamonedas lunar dorado de…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/aztec-gems",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Aztec Gems: reseña informativa del juego de tragamonedas de temá…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Condiciones de apuestas y límites personales · Guía del catálogo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/gates-of-olympus",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Gates of Olympus — la tragamonedas con cascada de Pragmatic Play…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/captain-s-bounty",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Captain&#x27;s Bounty: la tragamonedas de piratas de PG Soft — anális…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/platform-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar una plataforma de juegos · Fagun Slots · Fagun Slo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-ox",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Ox — la slot del zodíaco de PG Soft: explicación de func…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caishen-wins",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Caishen Wins: el juego de slots de la fortuna china de PG Soft —…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/sweet-bonanza",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sweet Bonanza — ficha del juego de tragamonedas de Pragmatic Pla…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ways-of-the-qilin",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ways of the Qilin: el juego de tragamonedas con cascada de la mi…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/le-bandit",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Le Bandit: la slot de casino francés de Hacksaw Gaming — detalle…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fruit-party",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fruit Party: cuadrícula de Cluster Pays, multiplicadores aleator…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/lucky-neko",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lucky Neko — información y lista de verificación de la slot de P…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/sugar-rush",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sugar Rush — el slot de agrupaciones de Pragmatic Play: función……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-mouse",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Mouse: reseña detallada del juego de slots 3×3 de PG Sof…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/wolf-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Reseña del juego de slots Wolf Gold: análisis del tema western d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fagun Slots: el documento de privacidad de cambios, contacto y 6…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/terms-of-use",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de uso de Fagun Slots y explicación de un documento arc…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/the-dog-house",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "the Dog House: una lectura posible errónea sobre el multiplicado…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-tiger",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Tiger: guía para entender la diferencia entre la descrip…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

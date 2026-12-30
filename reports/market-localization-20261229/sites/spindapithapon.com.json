@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 101,
+    "domain": "spindapithapon.com",
+    "previous_group": "regional140",
+    "previous_language": "fil-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Spin Dapithapon · Big Bass con poca luz",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-e-adonde-llega-el-3-de-e2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "16 combinaciones de estrella en una tragamonedas de 243 formas · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-7-entre-a1-y-d4-revisa-d4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 31 créditos en la línea de ancla · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-7-o-mas-compara-a4-con-c4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 3 de la tragamonedas — ¿qué cambia en 3b? · caso de corona · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-b3-y-a1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo llave de 1c? · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-a2-a-c4-para-superar-la-suma-de-44",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild y Scatter en la tragamonedas — la línea de concha y la casilla 2c · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-f6-con-26-puntos-de-energia-por-donde-seguir-desde-c2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con diamante y luna — ¿dónde se corta la línea? · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-36-puntos-de-e1-a-e5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 3 símbolos de uva y sol cae en 2c · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-8-puntos-en-l-con-fila-4-y-columna-b-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 8 a 10 con tres Scatter · llave en 1b · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-licencia-del-proveedor-con-un-limite-7c238b976fe5f6ca",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender licencia del proveedor con un límite de tiempo · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-simbolo-wild-antes-de-elegir-feaed35f55e35d5a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre símbolo wild antes de elegir un juego · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-funcion-de-bono-con-un-889ba3889015ace0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar función de bono con un ejemplo sencillo · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-jackpot-progresivo-paso-a-paso-39941e8ff7bb3f95",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer jackpot progresivo paso a paso · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-saldo-de-juego-8fb718f85f64cb82",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar saldo de juego con un ejemplo sencillo · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-que-comparar-sin-perseguir-perdidas-em-linguagem-simples-5c703a1ea9df4cb0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas qué comparar sin perseguir pérdidas em linguagem simples · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-que-conviene-entender-con-juego-responsable-em-linguagem-simples-9ff577b8241e9304",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas qué conviene entender con juego responsable em linguagem simples · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-que-conviene-entender-con-limite-de-presupuesto-em-linguagem-simples-2a3c188e40871e76",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas qué conviene entender con límite de presupuesto em linguagem simples · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-que-conviene-entender-para-principiantes-em-linguagem-simples-f4a505da4070046e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas qué conviene entender para principiantes em linguagem simples · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-que-conviene-entender-sin-perseguir-perdidas-em-linguagem-simples-370dc3a8553b0d0c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas qué conviene entender sin perseguir pérdidas em linguagem simples · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-que-conviene-entender-y-como-entender-sus-reglas-em-linguagem-simples-31c5370282949292",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas qué conviene entender y cómo entender sus reglas em linguagem simples · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-que-debe-conocer-el-jugador-63eec45550a1783e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas que debe conocer el jugador · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-sin-perseguir-perdidas-20f8f07c2a4841a0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas sin perseguir pérdidas · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-y-como-entender-sus-reglas-af115e2a7a65fdb5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas y cómo entender sus reglas · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-antes-de-elegir-un-juego-2a635c0bf6098da6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego antes de elegir un juego · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-como-funciona-con-juego-responsable-lista-de-verificacao-2370d1c20b0cfe62",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego cómo funciona con juego responsable lista de verificação · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-como-funciona-con-limite-de-presupuesto-lista-de-verificacao-0dbe8d157558f9b8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego cómo funciona con límite de presupuesto lista de verificação · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-como-funciona-para-principiantes-lista-de-verificacao-82801a209423a975",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego cómo funciona para principiantes lista de verificação · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-como-funciona-sin-perseguir-perdidas-lista-de-verificacao-bd98ba115a70a2a1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego cómo funciona sin perseguir pérdidas lista de verificação · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-como-funciona-y-como-entender-sus-reglas-lista-de-verificacao-18f7174c33029439",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego cómo funciona y cómo entender sus reglas lista de verificação · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-como-leer-las-reglas-con-juego-responsable-lista-de-verificacao-4632e5255dad3c88",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego cómo leer las reglas con juego responsable lista de verificação · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-como-leer-las-reglas-con-limite-de-presupuesto-lista-de-verificacao-f839b433c29a70cd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego cómo leer las reglas con límite de presupuesto lista de verificação · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-como-leer-las-reglas-para-principiantes-lista-de-verificacao-a24aa79b8b151ba8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego cómo leer las reglas para principiantes lista de verificação · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-como-leer-las-reglas-sin-perseguir-perdidas-lista-de-verificacao-a088b60d449b36e2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego cómo leer las reglas sin perseguir pérdidas lista de verificação · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-con-juego-responsable-c6a03f1830566610",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego con juego responsable · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-con-limite-de-presupuesto-64d7d72bb5707d86",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego con límite de presupuesto · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-con-un-ejemplo-sencillo-528b4530be6c053d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego con un ejemplo sencillo · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-cuando-detenerse-con-juego-responsable-lista-de-verificacao-7de4b9568e5740ba",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego cuándo detenerse con juego responsable lista de verificação · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-cuando-detenerse-con-limite-de-presupuesto-lista-de-verificacao-0230f14e934228f6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego cuándo detenerse con límite de presupuesto lista de verificação · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-cuando-detenerse-para-principiantes-lista-de-verificacao-1b66fb04953fee97",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego cuándo detenerse para principiantes lista de verificação · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-cuando-detenerse-sin-perseguir-perdidas-lista-de-verificacao-7f4e8fa895688485",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego cuándo detenerse sin perseguir pérdidas lista de verificação · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-cuando-detenerse-y-como-entender-sus-reglas-lista-de-verificacao-4ec8f751c6eddfca",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego cuándo detenerse y cómo entender sus reglas lista de verificação · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-en-el-celular-029a6aeb229bedee",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego en el celular · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-en-la-computadora-aff1673ce75fc063",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego en la computadora · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-para-principiantes-406c711c99be4e6f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego para principiantes · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-lista-de-verificacao-e39cb8373c817ebf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego por qué el resultado no está garantizado con juego responsable lista de verificação · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-lista-de-verificacao-fb6fdbbb72378d62",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego por qué el resultado no está garantizado con límite de presupuesto lista de verificação · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos sitios dicen cosas distintas sobre la misma función: ¿a quién creer? · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Paytable o pantalla de reglas: qué leer primero antes de juzgar un juego? · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Volatilidad alta o baja? Qué mide realmente ese término · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/f047da2203db43dd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Es falso el claim de &quot;2,100x max win&quot;? Cómo verificar la trivia de Big Bass Bonanza · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/bbf8767bab136bca",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ejercicio de lectura: los números detrás de la lista de &quot;juegos que deberías probar&quot; · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/a8c717f716508bc2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "La letra pequeña de Big Bass Bonanza que debes leer antes de jugar · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/8ebc2398f18758c8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer con criterio las listas de &quot;juegos similares a Fortune Gems&quot; · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/886a3fc21ccd7b82",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza sin sonido: ¿se leen los valores de los peces en la pantalla? · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/5fd648b6373ee6d5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acostumbra tu vista a &quot;max win&quot; y al RTP: un ejercicio con la lista de juegos · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/31b3a85228b2432a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza: cómo leer la pantalla del juego en sí, no los anuncios · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/1944acf5d9c59024",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lee antes de tocar: ¿qué tan real es el “bono en Big Bass Bonanza”? · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/0d531093d94bb297",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Realmente puedes leer Big Bass Bonanza en la pantalla pequeña de un celular? · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/09609acc8882786f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Cuándo funcionan realmente los peces en Big Bass Bonanza? · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/0103290b653ccd74",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza en una pantalla pequeña: no ver los detalles es el verdadero riesgo · Spin Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

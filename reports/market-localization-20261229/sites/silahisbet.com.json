@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 94,
+    "domain": "silahisbet.com",
+    "previous_group": "lt50-ph",
+    "previous_language": "en-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-22-puntos-de-b1-a-b4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 1b a 1c con el… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-e-adonde-llega-el-4-de-e3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "128 combinaciones de rubí en una tragamonedas de 1024… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-9-entre-a1-y-d4-revisa-c4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 11 créditos en… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-6-o-mas-compara-e6-con-c5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 5 de la tragamonedas — ¿qué… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-f1-y-c3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-4-puntos-en-l-con-fila-5-y-columna-e-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 8 a 15 con tres… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-f6-con-33-puntos-de-energia-por-donde-seguir-desde-c3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con trébol y concha — ¿dónde se corta la… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-3-3-hasta-f6-puedes-superar-50",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild y Scatter en la tragamonedas — la línea de luna… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/wild-bounty-showdown",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild Bounty Showdown de PG Soft: funciones, diseño y… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/le-zeus",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Le Zeus de Hacksaw Gaming: especificaciones… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-rabbit",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Rabbit de PG Soft — especificaciones… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/speed-winner",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Speed Winner de PG Soft: tema de carreras, función de… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/songkran-splash",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Songkran Splash de PG Soft: estructura de rodillos,… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/gemstones-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Gemstones Gold de PG Soft: rodillos en cascada,… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-snake",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Snake de PG Soft: Wild apilado x10, respins,… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/aztec-gems",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Aztec Gems de Pragmatic Play: datos archivados de la… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/captain-s-bounty",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Captain&#39;s Bounty de PG Soft: datos técnicos, símbolos… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/book-of-dead",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Book of Dead de Play&#39;n GO: tema egipcio, wild… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fire-joker",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fire Joker de Play&#39;n GO: lo que cubre la página de… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cocktail-nights",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cocktail Nights de PG Soft: mecánica de cascada,… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caishen-wins",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Caishen Wins de PG Soft: rodillos en cascada, tiradas… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/sweet-bonanza-xmas",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sweet Bonanza Xmas: la edición navideña de Pragmatic… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ways-of-the-qilin",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ways of the Qilin de PG Soft: mecánica del… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/le-bandit",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Le Bandit de Hacksaw Gaming — temática de casino… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-registration-checklist",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lista de verificación para el registro de cuenta ·… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/madame-destiny",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Madame Destiny de Pragmatic Play: funciones,… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/wild-west-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild West Gold de Pragmatic Play: una lista de… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-terms-and-personal-limits",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales: cómo leer… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mahjong-ways",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mahjong Ways de PG Soft — resumen técnico y detalles… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ganesha-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ganesha Gold de PG Soft: funciones, tiradas gratis y… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/checking-mobile-download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificar la seguridad de las descargas móviles ·… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access-and-security",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía de acceso a la cuenta y seguridad para usuarios… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-ox",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Ox de PG Soft — resumen técnico y desglose de… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Silahis Bet · Guías de juegos para México — Cómo… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/questions-and-answers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía de preguntas y respuestas de la plataforma rei99 · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/finding-provider-support",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo encontrar la atención del proveedor: guía de la… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/jungle-delight",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Jungle Delight de PG Soft: resumen técnico y… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-dragon",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Dragon de PG Soft — Cómo se combinan los… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/buffalo-win",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Buffalo Win de PG Soft: la lista de verificación del… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/big-bass-bonanza",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza: cómo funcionan los símbolos… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/the-dog-house",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "The Dog House de Pragmatic Play: cómo la interfaz… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/starlight-princess",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Starlight Princess de Pragmatic Play — mecánicas de… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/gates-of-olympus",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Gates of Olympus: rodillos en cascada,… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/how-to-compare-a-game-platform",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar una plataforma de juegos — Lectura de… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mahjong-ways-2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mahjong Ways 2 de PG Soft: funciones, disposición y… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-mouse",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Mouse de PG Soft: identificar la edición… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/understanding-offer-conditions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo entender las condiciones de las ofertas ·… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/sugar-rush",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sugar Rush de Pragmatic Play — Una guía del lector… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/wolf-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Reiniciar a tres: los símbolos Money de Wolf Gold y… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/sweet-bonanza",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sweet Bonanza en rei99: cifras de la fuente, cascadas… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/lucky-neko",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lectura de Lucky Neko: incrementos del gato, una… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/chaos-crew",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Chaos Crew en rei99: seis campos de datos, arte de… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-and-visit-statistics",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Silahis Bet: comentarios almacenados y el aviso de… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/using-this-information-website",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Silahis Bet: fondos propios, bonos y los términos de… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preparing-useful-feedback",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué dice la página de comentarios de rei99 sobre… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fruit-party",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fruit Party o Fruit Party 2: cómo identificar la… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-tiger",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Tiger: la condición de victoria con todos los… · Silahis Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

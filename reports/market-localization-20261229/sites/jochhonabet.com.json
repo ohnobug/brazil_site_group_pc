@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 26,
+    "domain": "jochhonabet.com",
+    "previous_group": "lt50-bd",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Jochhona Bet · Entiende los detalles y avanza con claridad.",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Todas las lecturas · Jochhona Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juegos · Jochhona Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/collections",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Colecciones · Jochhona Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías · Jochhona Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/accounts",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Seguridad de la cuenta · Jochhona Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/mobile",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías móviles · Jochhona Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/offers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ofertas · Jochhona Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/policies",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos y juego responsable · Jochhona Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-6-o-mas-compara-f4-con-c5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 2 de la tragamonedas — ¿qué cambia en……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-b4-y-a2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo llave……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-a-caen-al-quitar-a1-a3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas de 243 formas — cómo contar las series de moneda en…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-9-puntos-en-l-con-fila-6-y-columna-b-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 14 a 16 con tres Scatter ·……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-f6-con-33-puntos-de-energia-por-donde-seguir-desde-b4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con rosa y moneda — ¿dónde se corta la línea? · Joc…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-24-puntos-de-a4-a-d4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 2b a 2c con el símbolo luna · Jo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-2-2-hasta-f6-puedes-superar-31",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 2b — ¿sustituye a trébol o a Scatter? ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-5-de-las-16-casillas-empieza-en-b2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 32 créditos en la línea de…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-compra-de-funciones-en-6e4fcbf0f39aea21",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar compra de funciones en el ce…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-tamano-de-la-apuesta-en-la-computadora-db05d4f6535a9c36",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir tamaño de la apuesta en la computadora · Jo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-proteccion-de-datos-con-un-7d39366363fc5b89",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre protección de datos con un ejempl…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-lectura-de-08bd20fb1ad02122",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar lectura de paytable co…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-soporte-al-cliente-en-el-celular-e543a4fffe6dc914",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre soporte al cliente en el celular · Jo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-limite-de-presupuesto-paso-a-paso-127695b7e093c7b3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar límite de presupuesto paso a paso · Jochhona…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-paso-a-paso-4fe969421ba481c2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer símbolo wild paso a paso · Jochhona Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-simbolo-wild-con-un-ejemplo-sencillo-f87711358f97c021",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar símbolo wild con un ejemplo sencillo · Jochho…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-84d0da3bcce7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Interfaz de los juegos de slots de PG Soft y requisitos de cuent…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-612678e1bb7b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Garantiza el RTP tus ganancias? La condición ausente oculta en……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fruity-candy",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fruity Candy: reglas, funciones y lista de verificación del jueg…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/ninja-raccoon-frenzy",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ninja Raccoon Frenzy: características y estructura de la slot de…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/mobile/mobile-access",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso desde el móvil y ajustes del dispositivo · Jochhona Bet ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/collections/slot-guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Colección de juegos de slots · Jochhona Bet · Jochhona Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Catálogo de juegos y orden de evaluación de un resultado · Jochh…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/wild-bounty-showdown",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild Bounty Showdown: un malentendido común sobre el aumento del…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/totem-wonders",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Totem Wonders: características e información del juego de slots……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/betting-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales · Jochhona Bet · Jochh…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/sweet-bonanza-1000",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sweet Bonanza 1000: el juego de tragamonedas de la serie de Prag…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/aviator",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Aviator, el juego crash: estructura de la ronda, límites y juego…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/anubis-wrath",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Anubis Wrath: guía de la slot de alta volatilidad de PG Soft · J…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/about-the-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Jochhona Bet · Jochhona Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Jochhona Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Jochhona Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Jochhona Bet · Cómo leer correctamente el RTP y la… · Jochhona B…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fruity-candy",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fruity Candy: reglas, funciones y lista de verificación del jueg…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/offer-terms",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía para entender los términos de las ofertas · Jochhona Bet ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ninja-raccoon-frenzy",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ninja Raccoon Frenzy: características y estructura de la slot de…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mobile-access",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso desde el móvil y ajustes del dispositivo · Jochhona Bet ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/slot-guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Colección de juegos de slots · Jochhona Bet · Jochhona Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Catálogo de juegos y orden de evaluación de un resultado · Jochh…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/wild-bounty-showdown",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild Bounty Showdown: un malentendido común sobre el aumento del…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/totem-wonders",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Totem Wonders: características e información del juego de slots……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso y seguridad de la cuenta · Jochhona Bet · Jochhona Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales · Jochhona Bet · Jochh…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/sweet-bonanza-1000",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sweet Bonanza 1000: el juego de tragamonedas de la serie de Prag…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/aviator",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Aviator, el juego crash: estructura de la ronda, límites y juego…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/anubis-wrath",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Anubis Wrath: guía de la slot de alta volatilidad de PG Soft · J…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/about-the-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Jochhona Bet · Jochhona Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidad y estadísticas de visitas · Jochhona Bet · Jochhona B…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/safer-play",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juego consciente e información para leer con criterio · Jochhona…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/contact-and-help",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de contacto y ayuda · Jochhona Bet · Jochhona Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/terms-of-use",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de uso de Jochhona Bet: alcance de la publicación, fuen…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

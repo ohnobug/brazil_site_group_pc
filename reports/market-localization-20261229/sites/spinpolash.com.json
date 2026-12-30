@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 111,
+    "domain": "spinpolash.com",
+    "previous_group": "regional140",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Spin Polash · Big Bass en pantalla pequeña",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-6-o-mas-compara-d1-con-b3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 4 de la tragamonedas — ¿qué cambia en 4a? · caso de luna · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/la-ruta-mas-barata-a-e5-pasa-por-b3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo campana en 3c? · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-e1-y-d4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo sol de 1e? · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-d-caen-al-quitar-d2-d5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "12 combinaciones de sol en una tragamonedas de 1024 formas · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-5-de-las-25-casillas-empieza-en-d1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 30 créditos en la línea de moneda · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-19-puntos-en-l-con-fila-5-y-columna-b-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 4 a 7 con tres Scatter · trébol en 2b · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-34-puntos-de-a1-a-f6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 3 símbolos de rosa y trébol cae en 1c · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-d4-a-f6-para-superar-la-suma-de-67",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild y Scatter en la tragamonedas — la línea de luna y la casilla 2c · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-activacion-de-giros-gratis-con-un-d6e3369dc74b48c0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir activación de giros gratis con un límite de tiempo · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-porcentaje-de-retorno-rtp-para-056adc9597918726",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar porcentaje de retorno RTP para principiantes · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-rtp-del-juego-en-el-celular-9150a9aabe47067d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar RTP del juego en el celular · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-juego-95934b9e0a114512",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar juego de demostración con un ejemplo sencillo · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-maquina-tragamonedas-clasica-de-3e00e11d0aa0ea55",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir máquina tragamonedas clásica de forma responsable · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-saldo-de-juego-en-el-celular-a51efa9079edbe2e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre saldo de juego en el celular · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-limite-de-presupuesto-e89c7db77b2b84d1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar límite de presupuesto con un ejemplo sencillo · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-maquina-e232af47173acacd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar máquina tragamonedas clásica con un presupuesto fijo · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-rtp-del-juego-paso-a-paso-b6dd70aee20fb62d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender RTP del juego paso a paso · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-tragamonedas-de-video-paso-a-paso-191195a39b4e82f5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre tragamonedas de video paso a paso · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-historial-de-la-sesion-con-un-49318f750450f658",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir historial de la sesión con un ejemplo sencillo · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-tamano-de-la-apuesta-antes-de-elegir-1dc4b0df7c935b07",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender tamaño de la apuesta antes de elegir un juego · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-premio-progresivo-en-el-celular-d6bb485a9ab36a92",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar premio progresivo en el celular · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-configuracion-de-limites-antes-de-56599375fbbb2124",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir configuración de límites antes de elegir un juego · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-lista-de-verificacao-c7644fc68e97e9eb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays por qué el resultado no está garantizado con límite de presupuesto lista de verificação · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-por-que-el-resultado-no-esta-garantizado-para-principiantes-lista-de-verificacao-8eb9443a5175cf42",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays por qué el resultado no está garantizado para principiantes lista de verificação · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-lista-de-verificacao-3de585e7f2e20ad5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays por qué el resultado no está garantizado sin perseguir pérdidas lista de verificação · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-que-comparar-con-juego-responsable-lista-de-verificacao-785a679c3221ae2a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays qué comparar con juego responsable lista de verificação · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-que-comparar-con-limite-de-presupuesto-lista-de-verificacao-8f71913cb1fa0884",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays qué comparar con límite de presupuesto lista de verificação · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-que-comparar-para-principiantes-lista-de-verificacao-e400252cbcc92c76",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays qué comparar para principiantes lista de verificação · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-que-comparar-sin-perseguir-perdidas-lista-de-verificacao-fe5f7242d33cc63d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays qué comparar sin perseguir pérdidas lista de verificação · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-que-conviene-entender-con-juego-responsable-lista-de-verificacao-5c50ebc3fc7c811d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays qué conviene entender con juego responsable lista de verificação · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-que-conviene-entender-con-limite-de-presupuesto-lista-de-verificacao-0cfe07fa2fcce58d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays qué conviene entender con límite de presupuesto lista de verificação · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-que-conviene-entender-para-principiantes-lista-de-verificacao-5c36164926264efb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays qué conviene entender para principiantes lista de verificação · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-que-conviene-entender-sin-perseguir-perdidas-lista-de-verificacao-d01fc1f22477dac4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays qué conviene entender sin perseguir pérdidas lista de verificação · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-que-conviene-entender-y-como-entender-sus-reglas-lista-de-verificacao-38049e0508eb4f58",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays qué conviene entender y cómo entender sus reglas lista de verificação · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-que-debe-conocer-el-jugador-2999a07cbea0ea62",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays que debe conocer el jugador · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-sin-perseguir-perdidas-f98f0c91167f0dff",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays sin perseguir pérdidas · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-y-como-entender-sus-reglas-fc67b8764654a921",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays y cómo entender sus reglas · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-antes-de-elegir-un-juego-8972ff1469371d1a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función antes de elegir un juego · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-como-funciona-con-juego-responsable-passo-a-passo-7847cd18b151ce5b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función cómo funciona con juego responsable passo a passo · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-como-funciona-con-limite-de-presupuesto-passo-a-passo-eb30c1a8ba849c3f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función cómo funciona con límite de presupuesto passo a passo · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-como-funciona-para-principiantes-passo-a-passo-8b99e4e44661912d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función cómo funciona para principiantes passo a passo · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-como-funciona-sin-perseguir-perdidas-passo-a-passo-0202442f505d69f1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función cómo funciona sin perseguir pérdidas passo a passo · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-como-funciona-y-como-entender-sus-reglas-passo-a-passo-d3c69e0cd381b4a9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función cómo funciona y cómo entender sus reglas passo a passo · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-como-leer-las-reglas-con-juego-responsable-passo-a-passo-699c2b484711f8af",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función cómo leer las reglas con juego responsable passo a passo · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-como-leer-las-reglas-con-limite-de-presupuesto-passo-a-passo-cececba4f618a791",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función cómo leer las reglas con límite de presupuesto passo a passo · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-como-leer-las-reglas-para-principiantes-passo-a-passo-5da7c970a6217969",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función cómo leer las reglas para principiantes passo a passo · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-como-leer-las-reglas-sin-perseguir-perdidas-passo-a-passo-4cf1747bfe378630",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función cómo leer las reglas sin perseguir pérdidas passo a passo · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-con-juego-responsable-97981a4614f688e7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función con juego responsable · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-con-limite-de-presupuesto-b9ae75c288d8763a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función con límite de presupuesto · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-con-un-ejemplo-sencillo-71d16412f21b24ca",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función con un ejemplo sencillo · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-cuando-detenerse-con-juego-responsable-passo-a-passo-3d90307545844af2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función cuándo detenerse con juego responsable passo a passo · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-cuando-detenerse-con-limite-de-presupuesto-passo-a-passo-a76209703d741f2b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función cuándo detenerse con límite de presupuesto passo a passo · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-cuando-detenerse-para-principiantes-passo-a-passo-0ae2db59fa7f68c3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función cuándo detenerse para principiantes passo a passo · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-compra-de-funcion-cuando-detenerse-sin-perseguir-perdidas-passo-a-passo-f0595a728e077615",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar compra de función cuándo detenerse sin perseguir pérdidas passo a passo · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/compare",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Una diferencia de versión cambia por completo el cálculo de la comparación de juegos · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos sitios dicen cosas distintas sobre la misma función: ¿a cuál creer y cómo elegir? · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Tabla de pagos o página de reglas: qué leer primero antes de juzgar un juego? · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Volatilidad alta o baja: qué mide realmente esa palabra? · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/31b3a85228b2432a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué información verificar por ti mismo al volver a Big Bass Bonanza · Spin Polash",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

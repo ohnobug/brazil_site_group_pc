@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 118,
+    "domain": "sylhetslots.com",
+    "previous_group": "lt50-bd",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-7-o-mas-compara-d1-con-b4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 4 de la tragamonedas — ¿qué… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-a2-y-c3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-19-puntos-en-l-con-fila-4-y-columna-d-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 4 a 11 con tres… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-f6-con-34-puntos-de-energia-por-donde-seguir-desde-a1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con luna y ancla — ¿dónde se corta la… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-22-puntos-de-d1-a-a4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 5 símbolos de… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-3-3-hasta-e5-puedes-superar-60",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 4b — ¿sustituye a rubí o a… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-d-caen-al-quitar-d2-d3-d4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "12 combinaciones de diamante en una tragamonedas de… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-7-de-las-36-casillas-empieza-en-e1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 18 créditos en… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-rtp-del-juego-en-la-computadora-ec9ec2faa23ed6d7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar RTP del juego en la… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-pausa-durante-el-juego-con-un-limite-dc4a87e1c9d23d4f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender pausa durante el juego con un… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-pausa-durante-el-juego-antes-de-elegir-un-juego-f7d4ea405417b3cf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer pausa durante el juego antes de elegir un… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-compra-de-funciones-en-el-celular-77fe8101d3319f31",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir compra de funciones en el… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-volatilidad-paso-a-paso-4d2503097aea1bf0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar volatilidad paso a paso · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-86866e3e402742ae",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-configuracion-de-limites-paso-a-655c1b4deea48e70",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar configuración de límites… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-saldo-de-juego-paso-a-paso-05064845c9777860",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar saldo de juego paso a paso · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-maquina-tragamonedas-clasica-en-62dff5d0b5facf37",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar máquina tragamonedas… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-simbolo-wild-en-la-computadora-a797f96c8c1e986c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar símbolo wild en la computadora · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-saldo-de-juego-para-principiantes-3ff80ab8211b8a11",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar saldo de juego para principiantes · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-funcion-de-bono-en-la-919bb29817bbf43d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre función de bono en la… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-proteccion-de-b40e8eef4e3f31d9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar protección… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-simbolo-wild-para-principiantes-7561b515ffbb9b56",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar símbolo wild para principiantes · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-maquina-tragamonedas-clasica-para-755473217e4194f2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir máquina tragamonedas clásica… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-simbolos-de-bono-en-la-computadora-c66275d36ef504ef",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender símbolos de bono en la… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-juego-de-demostracion-para-principiantes-a9a69dc177f56794",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar juego de demostración para… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-licencia-del-proveedor-con-un-ejemplo-sencillo-4d3b9bbe97668dd7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar licencia del proveedor con un ejemplo… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-proteccion-de-datos-antes-de-elegir-un-juego-8ac224d9a2e31e88",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar protección de datos antes de elegir un… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-soporte-al-cliente-con-un-ejemplo-sencillo-f456a39ca3baf1b1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar soporte al cliente con un ejemplo… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-reglas-de-las-tragamonedas-8ebc95deda021d4c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre reglas de las… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-seguridad-de-la-cuenta-853e0631b5371ce9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar seguridad de la… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-reglas-de-las-tragamonedas-en-la-420b505900e5bfc5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir reglas de las tragamonedas… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-volatilidad-antes-de-elegir-un-juego-73611446b8e0e084",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante volatilidad antes de elegir un… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-licencia-del-proveedor-con-un-840434d81ec26bc7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar licencia del proveedor con… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-simbolo-scatter-antes-de-elegir-un-e6e5f491ca86be83",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender símbolo scatter antes de… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-seguridad-de-la-cuenta-con-un-0354b881c7ef6f21",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre seguridad de la cuenta con… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-simbolo-scatter-antes-de-elegir-ee853b79eb1fb25a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar símbolo scatter antes de… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-volatilidad-en-el-celular-c3f6456eb3648b71",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar volatilidad en el celular · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-maquina-6cbea9c25057acaa",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar máquina… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-frecuencia-de-pagos-en-el-celular-3819bd9db2ec0078",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar frecuencia de pagos en el celular · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/payment-methods",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificación de pagos y registro de transacciones ·… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fruit-party",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fruit Party: reglas de funciones y RTP verificado del… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "888iwc: guía de la plataforma de juegos para lectores… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/journey-to-the-wealth",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Journey To the Wealth: reglas y características del… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/anubis-wrath",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Anubis Wrath: estructura de la tragamonedas de video… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Seguridad en la descarga móvil · Sylhet Slots · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/offer-terms",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía para entender los términos de las ofertas ·… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/about-the-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Sylhet Slots · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reader-feedback-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo escribir comentarios útiles · Sylhet Slots · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidad y estadísticas de visitas · Sylhet Slots · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/safer-play",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juego consciente y comprensión de la información ·… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/contact-and-help",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de contacto y ayuda · Sylhet Slots · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso y seguridad de la cuenta · Sylhet Slots · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/support-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Buscar la asistencia del proveedor · Sylhet Slots · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/terms-of-use",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de uso de este sitio web informativo ·… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Condiciones de apuestas y límites personales · Sylhet… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/frequently-asked-questions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes · Sylhet Slots · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-registration-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lista de verificación para el registro de cuenta ·… · Sylhet Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

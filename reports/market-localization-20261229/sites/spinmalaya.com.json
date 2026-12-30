@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 107,
+    "domain": "spinmalaya.com",
+    "previous_group": "regional140",
+    "previous_language": "fil-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Spin Malaya · ¿Al centro o al borde del Plinko?",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-6-entre-a1-y-e5-revisa-d5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 35 créditos en la línea de cereza · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-5-o-mas-compara-a4-con-e5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 2 de la tragamonedas — ¿qué cambia en 2a? · caso de uva · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/la-ruta-mas-barata-a-f6-pasa-por-c1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con sol y concha — ¿dónde se corta la línea? · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-a2-y-d5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo limón de 5d? · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-f-caen-al-quitar-f3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "12 combinaciones de llave en una tragamonedas de 1024 formas · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-c3-a-e5-para-superar-la-suma-de-50",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 4b — ¿sustituye a luna o a Scatter? · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-8-puntos-en-l-con-fila-5-y-columna-b-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 6 a 8 con tres Scatter · llave en 2b · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-23-puntos-de-b1-a-b4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 2a a 2b con el símbolo diamante · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-historial-de-la-sesion-c2b5c257f4d837c5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar historial de la sesión antes de elegir un juego · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-metodos-de-pago-1c99b13369e4b052",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar métodos de pago con un ejemplo sencillo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-simbolo-wild-para-3440e7d36fb3f4b0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar símbolo wild para principiantes · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-ead8f9082b669f77",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar volatilidad de la tragamonedas con un presupuesto fijo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-proteccion-de-datos-con-un-presupuesto-fijo-50d5d8dc9f5947a1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar protección de datos con un presupuesto fijo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-nivel-de-riesgo-para-74eb892b57caecbe",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre nivel de riesgo para principiantes · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-configuracion-de-limites-en-el-celular-c52ecdbb5402122e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer configuración de límites en el celular · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-f2171d0490bd6f09",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar frecuencia de pagos antes de elegir un juego · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-licencia-del-proveedor-en-la-computadora-c178de6324df1098",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar licencia del proveedor en la computadora · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-metodos-de-pago-antes-de-elegir-un-juego-3dd74bcccb3d3fdc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar métodos de pago antes de elegir un juego · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-sin-perseguir-perdidas-cfafa73301d031ec",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo sin perseguir pérdidas · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-y-como-entender-sus-reglas-c15b226d1db3fd04",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo y cómo entender sus reglas · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-antes-de-elegir-un-juego-027d808d46faf3df",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea antes de elegir un juego · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-como-funciona-con-juego-responsable-passo-a-passo-f0816d3e3245292f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea cómo funciona con juego responsable passo a passo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-como-funciona-con-limite-de-presupuesto-passo-a-passo-33d09be19249b322",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea cómo funciona con límite de presupuesto passo a passo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-como-funciona-para-principiantes-passo-a-passo-1aeea8cf837b4d53",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea cómo funciona para principiantes passo a passo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-como-funciona-sin-perseguir-perdidas-passo-a-passo-6ad58e982e4dc995",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea cómo funciona sin perseguir pérdidas passo a passo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-como-funciona-y-como-entender-sus-reglas-passo-a-passo-22255a84ec105a7d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea cómo funciona y cómo entender sus reglas passo a passo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-como-leer-las-reglas-con-juego-responsable-passo-a-passo-0bf461b558816011",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea cómo leer las reglas con juego responsable passo a passo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-como-leer-las-reglas-con-limite-de-presupuesto-passo-a-passo-c9b8f91f53cf39c9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea cómo leer las reglas con límite de presupuesto passo a passo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-como-leer-las-reglas-para-principiantes-passo-a-passo-c26a878dcc0e5176",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea cómo leer las reglas para principiantes passo a passo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-como-leer-las-reglas-sin-perseguir-perdidas-passo-a-passo-81d3ab63978458c0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea cómo leer las reglas sin perseguir pérdidas passo a passo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-con-juego-responsable-4f9709ab5597a24c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea con juego responsable · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-con-limite-de-presupuesto-e40390ae7d5d3a1d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea con límite de presupuesto · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-con-un-ejemplo-sencillo-71a296a7044b0e8c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea con un ejemplo sencillo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-cuando-detenerse-con-juego-responsable-passo-a-passo-34e8bd076f969c16",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea cuándo detenerse con juego responsable passo a passo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-cuando-detenerse-con-limite-de-presupuesto-passo-a-passo-800b6fa33d61f4e5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea cuándo detenerse con límite de presupuesto passo a passo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-cuando-detenerse-para-principiantes-passo-a-passo-abbcbd6bf2be9af8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea cuándo detenerse para principiantes passo a passo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-cuando-detenerse-sin-perseguir-perdidas-passo-a-passo-70dc8396c11a60e1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea cuándo detenerse sin perseguir pérdidas passo a passo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-cuando-detenerse-y-como-entender-sus-reglas-passo-a-passo-b5846c3f49ae9ba1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea cuándo detenerse y cómo entender sus reglas passo a passo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-en-el-celular-7f36bd2c03703962",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea en el celular · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-en-la-computadora-461117b20e26c836",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea en la computadora · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-para-principiantes-d9df4eb6b9f91e4f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea para principiantes · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-passo-a-passo-45457358c443d800",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea por qué el resultado no está garantizado con juego responsable passo a passo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-passo-a-passo-e6cad5ac61306bc7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea por qué el resultado no está garantizado con límite de presupuesto passo a passo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-por-que-el-resultado-no-esta-garantizado-para-principiantes-passo-a-passo-8938051add499cea",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea por qué el resultado no está garantizado para principiantes passo a passo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-passo-a-passo-dde77b069ac4890a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea por qué el resultado no está garantizado sin perseguir pérdidas passo a passo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-que-comparar-con-juego-responsable-passo-a-passo-cf0972397f4bd03f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea qué comparar con juego responsable passo a passo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-que-comparar-con-limite-de-presupuesto-passo-a-passo-e1b35768e8e2c079",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea qué comparar con límite de presupuesto passo a passo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-que-comparar-para-principiantes-passo-a-passo-c1273a63d4463fe2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea qué comparar para principiantes passo a passo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-que-comparar-sin-perseguir-perdidas-passo-a-passo-272f876b87047e9d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea qué comparar sin perseguir pérdidas passo a passo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-que-conviene-entender-con-juego-responsable-passo-a-passo-7320f599fcbb652f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea qué conviene entender con juego responsable passo a passo · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos sitios dicen cosas distintas sobre la misma función: ¿a quién creerle? · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Paytable o pantalla de reglas: qué lees primero antes de juzgar un juego? · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Alta o baja volatilidad: qué mide realmente ese término? · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/d9a1843fe67af4d8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "No es «cuánto paga más» la verdadera pregunta en Mines y Plinko: es «con qué rapidez cambia» · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/d670b7a8fbe850e1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo reconocer un juego realmente de tipo &amp;quot;Plinko&amp;quot; en la demo o en la versión real · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/a78d943be6b5c086",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Plinko en el celular: cómo evaluar los caminos hacia el centro del tablero · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/895d44c03254db86",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Plinko de Spribe: por qué la bola suele caer en el centro y el pago sigue siendo 0x · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/67de0aabeb6f3274",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué Plinko tiene un max win bajo aunque su RTP es más alto que el de Fruit Party · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/0be4087c17bf0b35",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Es real la promesa de Plinko «sin lag» en el celular? Análisis de un escenario · Spin Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

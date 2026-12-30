@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 42,
+    "domain": "perlasslots.com",
+    "previous_group": "lt50-ph",
+    "previous_language": "en-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Perlas Slots · Empieza por los detalles que importan.",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Todas las lecturas · Perlas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juegos · Perlas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías · Perlas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/accounts",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Seguridad de la cuenta · Perlas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/mobile",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías móviles · Perlas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/offers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ofertas · Perlas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/payments",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de pagos · Perlas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/policies",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos y juego responsable · Perlas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-4-o-mas-compara-b6-con-f5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 4 de la tragamonedas — ¿qué cambia en……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-7-de-las-36-casillas-empieza-en-c1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 21 créditos en la línea de…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-f6-con-46-puntos-de-energia-por-donde-seguir-desde-a1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con luna y estrella — ¿dónde se corta la línea? · P…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-37-puntos-de-a5-a-f5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 4 símbolos de luna y sol cae……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-d1-y-e4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo luna d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-c3-a-e5-para-superar-la-suma-de-42",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 2b — ¿sustituye a limón o a Scatter? ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-d-caen-al-quitar-d5-d6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "36 combinaciones de uva en una tragamonedas de 243 formas · Perl…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-21-puntos-en-l-con-fila-2-y-columna-b-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 9 a 12 con tres Scatter · r…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-tabla-de-pagos-con-un-b0d760fc06e5ab3b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre tabla de pagos con un presupuesto fij…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-saldo-de-juego-sin-perseguir-perdidas-a7fece6588077455",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar saldo de juego sin perseguir pérdidas · Perlas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-maquina-tragamonedas-clasica-con-un-ejemplo-a4338c54621e31a5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar máquina tragamonedas clásica con un ejemplo sencill…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-maquina-fe5b66fc04d4f9d5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar máquina tragamonedas c…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-reglas-de-las-010b496a53379ff9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar reglas de las tragamonedas a…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-saldo-de-juego-en-el-celular-c6fb0c461d7b9f92",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir saldo de juego en el celular · Perlas…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-juego-de-demostracion-en-el-celular-fe85f0f09f137407",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar juego de demostración en el celular · Perlas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-simbolo-scatter-de-forma-78d062540caa855b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar símbolo scatter de forma responsable ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-tragamonedas-de-video-sin-4f0a9a42c84af2af",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir tragamonedas de video sin perseguir pé…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-proteccion-de-datos-antes-de-elegir-b0ac553420e84c26",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante protección de datos antes de elegir un jue…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-cluster-pays-de-forma-responsable-a8150b5ddcee7064",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante cluster pays de forma responsable · Perlas…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-lectura-de-paytable-para-principiantes-655a60e13c5c7897",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante lectura de paytable para principiantes · P…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-92f2b759f6d6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Canales de soporte de 35c explicados: qué requiere cuenta y qué……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-9378200a5d4b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Antes de confiar en un bono de casino: tres condiciones que suel…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/flirting-scholar",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Flirting Scholar de PG Soft: perfil del juego, funciones y datos…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/forbidden-alchemy",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Forbidden Alchemy: mecánicas de la tragamonedas, términos clave……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/farmstead-fortune",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Farmstead Fortune: especificaciones de la fuente, funciones de b…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/about-this-information-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Perlas Slots · Perlas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/preparing-useful-feedback",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preparar comentarios útiles: la guía de la fuente y nuestro form…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/finding-provider-support",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo encontrar la atención del proveedor: cómo llegar al canal d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/questions-and-answers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas sobre cuenta, pagos y ofertas en la FAQ de 35c captura…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/mobile/checking-mobile-download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificar la seguridad de las descargas móviles · Perlas Slots ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/betting-terms-and-personal-limits",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales: lo que describe el ar…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Perlas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Perlas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/flirting-scholar",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Flirting Scholar de PG Soft: perfil del juego, funciones y datos…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/forbidden-alchemy",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Forbidden Alchemy: mecánicas de la tragamonedas, términos clave……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Perlas Slots · Guías de juegos para México — Cómo… · Perlas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/farmstead-fortune",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Farmstead Fortune: especificaciones de la fuente, funciones de b…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/contact-and-help-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de contacto y ayuda de Perlas Slots · Perlas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/about-this-information-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Perlas Slots · Perlas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preparing-useful-feedback",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preparar comentarios útiles: la guía de la fuente y nuestro form…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/finding-provider-support",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo encontrar la atención del proveedor: cómo llegar al canal d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/questions-and-answers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas sobre cuenta, pagos y ofertas en la FAQ de 35c captura…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/payment-checks-and-transaction-records",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Registros de pagos y PIX: lectura de la guía capturada de 35c ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/checking-mobile-download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificar la seguridad de las descargas móviles · Perlas Slots ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-terms-and-personal-limits",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales: lo que describe el ar…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access-and-security",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso a la cuenta y seguridad en 35c: lo que cubre la guía de i…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-registration-checklist",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lista de verificación para el registro de cuenta · Perlas Slots…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-and-visit-statistics",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidad y estadísticas de visitas · Perlas Slots · Perlas Slo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/using-this-information-website",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Uso de este sitio de información · Perlas Slots · Perlas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/safer-play-and-informed-reading",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juego más seguro y lectura informada: una lista de verificación……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/understanding-offer-conditions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Descifrar las condiciones del bono: una guía práctica de rollove…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

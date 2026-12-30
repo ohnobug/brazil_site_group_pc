@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 18,
+    "domain": "himigbet.com",
+    "previous_group": "lt50-ph",
+    "previous_language": "en-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Himig Bet · Empieza por los detalles que importan.",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Todas las lecturas · Himig Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juegos · Himig Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías · Himig Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/accounts",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Seguridad de la cuenta · Himig Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/mobile",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías móviles · Himig Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/offers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ofertas · Himig Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/payments",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de pagos · Himig Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/policies",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos y juego responsable · Himig Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-f-adonde-llega-el-9-de-f1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas de 1024 formas — cómo contar las series de moneda e…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-4-o-mas-compara-d1-con-e4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 2 de la tragamonedas — ¿qué cambia en……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-b4-y-c5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo ancla……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-9-de-las-36-casillas-empieza-en-f1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 13 créditos en la línea de…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-4-puntos-en-l-con-fila-5-y-columna-c-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 6 a 13 con tres Scatter · e…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-f6-con-41-puntos-de-energia-por-donde-seguir-desde-a1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo uva en……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-25-puntos-de-c1-a-c4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 4b a 4c con el símbolo diamante…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-2-2-hasta-e5-puedes-superar-29",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 3b — ¿sustituye a estrella o a Scatter?…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-reglas-de-las-tragamonedas-de-b1e06c8e7e952aab",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar reglas de las tragamonedas de forma re…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-tragamonedas-en-linea-antes-de-9774a5b910496a8b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar tragamonedas en línea antes de elegir……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-simbolo-wild-para-principiantes-91cbe73459a9a90b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir símbolo wild para principiantes · Himig Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-volatilidad-en-el-celular-0bfee052207f64f3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre volatilidad en el celular · Himig Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-condiciones-del-bono-sin-perseguir-9d68506dc1223bf1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante condiciones del bono sin perseguir pérdida…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-690399d23ef749d6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar condiciones……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-licencia-del-proveedor-para-principiantes-d80281c2202c9c95",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer licencia del proveedor para principiantes · Himig Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-proteccion-de-e9510b21389ef41d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar protección de datos en…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-maquina-tragamonedas-clasica-en-1a9fbdf28a660df9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre máquina tragamonedas clásica en el ce…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-activacion-de-giros-gratis-con-un-ceba434fa0217de7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar activación de giros gratis con un ejem…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-e728a92ee56a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo reportar un error de contenido en Himig Bet sin mezclar pro…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-f7edda747990",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Antes de confiar en la afirmación de una plataforma: qué verific…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/battleground-royale",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Battleground Royale de PG Soft: transformación Wild, tiradas gra…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/lucky-piggy",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lucky Piggy de PG Soft: datos clave y funciones explicadas · Him…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/about-this-information-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Himig Bet · Himig Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/mobile/checking-mobile-download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso por navegador móvil y verificación de accesos directos ·……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/betting-terms-and-personal-limits",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales: una guía de conceptos…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/preparing-useful-feedback",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preparar comentarios útiles para Himig Bet · Himig Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/finding-provider-support",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Encontrar soporte del proveedor: cómo la página de ayuda archiva…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/questions-and-answers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas y respuestas sobre Himig Bet · Himig Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/gates-of-olympus",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Gates of Olympus: rodillos con cascada, Scatters y símbolos mult…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/jungle-delight",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Jungle Delight: diseño, símbolos pegajosos y la descripción del……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Himig Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Himig Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/payment-checks-and-transaction-records",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificaciones de pagos y registros de transacciones: lo que cub…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Himig Bet · Guías de juegos para México · Himig Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/battleground-royale",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Battleground Royale de PG Soft: transformación Wild, tiradas gra…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/lucky-piggy",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lucky Piggy de PG Soft: datos clave y funciones explicadas · Him…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/understanding-offer-conditions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Promociones de t111: cinco verificaciones, cuatro riesgos de reg…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access-and-security",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Notas de inicio de sesión de t111: recuperación de contraseña, c…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/about-this-information-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Himig Bet · Himig Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/checking-mobile-download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso por navegador móvil y verificación de accesos directos ·……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-terms-and-personal-limits",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales: una guía de conceptos…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preparing-useful-feedback",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preparar comentarios útiles para Himig Bet · Himig Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/finding-provider-support",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Encontrar soporte del proveedor: cómo la página de ayuda archiva…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/using-this-information-website",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Uso de este sitio de información · Himig Bet · Himig Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-and-visit-statistics",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidad y estadísticas de visitas en Himig Bet · Himig Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/contact-and-help-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de contacto y ayuda para Himig Bet · Himig Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/safer-play-and-informed-reading",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juego más seguro y lectura informada · Himig Bet · Himig Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/questions-and-answers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas y respuestas sobre Himig Bet · Himig Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-registration-checklist",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lista de verificación del registro de cuenta: datos de contacto,…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/gates-of-olympus",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Gates of Olympus: rodillos con cascada, Scatters y símbolos mult…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/jungle-delight",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Jungle Delight: diseño, símbolos pegajosos y la descripción del……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 12,
+    "domain": "dhakaslots.com",
+    "previous_group": "lt50-bd",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dhaka Slots · Del cuestionamiento al entendimiento.",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Todas las lecturas · Dhaka Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juegos · Dhaka Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/collections",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Colecciones · Dhaka Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías · Dhaka Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/accounts",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Seguridad de la cuenta · Dhaka Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/mobile",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías móviles · Dhaka Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/offers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ofertas · Dhaka Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/payments",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de pagos · Dhaka Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/policies",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos y juego responsable · Dhaka Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-4-de-las-16-casillas-empieza-en-b3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 28 créditos en la línea de…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-b3-y-e1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo rubí d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-23-puntos-en-l-con-fila-5-y-columna-e-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 8 a 14 con tres Scatter · r…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-d4-con-28-puntos-de-energia-por-donde-seguir-desde-a2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con estrella y sol — ¿dónde se corta la línea? · Dh…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-30-puntos-de-a3-a-e3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 2b a 2c con el símbolo llave · D…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-2-2-hasta-f6-puedes-superar-30",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 2b — ¿sustituye a rubí o a Scatter? · D…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-503600707cc8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Categoría en vivo y juego en vivo: ¿cuál es la diferencia entre……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-1844b6191b1c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Ox y Fortune Tiger: guía de diferencias estructurales y……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/card-games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tipos e información de juegos de cartas · Guía de Dhaka Slots ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/collections/slot-guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Colección de juegos de slot · Dhaka Slots · Dhaka Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/collections/fishing-games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Características y tipos de los juegos de pesca — artículo inform…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/mobile/mobile-access",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificación de seguridad en la descarga móvil · Guía de instala…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-tiger",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Tiger: información detallada y explicación de las funcio…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-mouse",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Mouse: información completa y análisis del juego de trag…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/collections/sports-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mercados de apuestas deportivas y cómo crear una boleta · Dhaka……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-rabbit",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Rabbit: el juego de tragamonedas de PG Soft — caracterís…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/suggestions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo enviar sugerencias y reportar problemas · Dhaka Slots · Dha…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/questions-and-answers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas y respuestas · Dhaka Slots · Dhaka Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-ox",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Ox: explicación detallada de la función de respin y fich…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/collections/crash-games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo funcionan los crash games y la secuencia que determina el r…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/live-game-guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tipos y reglas de los juegos en vivo · Dhaka Slots · Dhaka Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/collections/tournament-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Reglas y condiciones de los torneos · Dhaka Slots · Dhaka Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/collections/mini-games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Introducción a los mini juegos · Dhaka Slots · Dhaka Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/customer-support-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo informar sobre información incorrecta en un artículo de Dha…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Dhaka Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Dhaka Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lee por separado la política de privacidad de Dhaka Slots y 8020…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/card-games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tipos e información de juegos de cartas · Guía de Dhaka Slots ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/slot-guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Colección de juegos de slot · Dhaka Slots · Dhaka Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fishing-games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Características y tipos de los juegos de pesca — artículo inform…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mobile-access",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificación de seguridad en la descarga móvil · Guía de instala…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-tiger",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Tiger: información detallada y explicación de las funcio…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/daily-offer-terms",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo verificar los términos de la oferta diaria · Dhaka Slots ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-mouse",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Mouse: información completa y análisis del juego de trag…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/sports-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mercados de apuestas deportivas y cómo crear una boleta · Dhaka……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-rabbit",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Rabbit: el juego de tragamonedas de PG Soft — caracterís…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "La app y la plataforma 8020bet: guía para lectores en… · Dhaka S…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/payment-methods",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "El método de pago PIX de 8020bet: análisis de la página de orige…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suggestions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo enviar sugerencias y reportar problemas · Dhaka Slots · Dha…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-registration-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lista de verificación para el registro de cuenta · Dhaka Slots ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/questions-and-answers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas y respuestas · Dhaka Slots · Dhaka Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-ox",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Ox: explicación detallada de la función de respin y fich…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/crash-games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo funcionan los crash games y la secuencia que determina el r…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/live-game-guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tipos y reglas de los juegos en vivo · Dhaka Slots · Dhaka Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/promotion-terms",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lee los términos de las promociones · Dhaka Slots · Dhaka Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso y seguridad de la cuenta de 8020bet · Dhaka Slots · Dhaka…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/tournament-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Reglas y condiciones de los torneos · Dhaka Slots · Dhaka Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mini-games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Introducción a los mini juegos · Dhaka Slots · Dhaka Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/terms-of-use",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de uso de Dhaka Slots: guía de preguntas para verificar…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/customer-support-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo informar sobre información incorrecta en un artículo de Dha…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 43,
+    "domain": "pgbokul.com",
+    "previous_group": "regional140",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pg Bokul · ¿Por qué camino cae la bola en Plinko?",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-c-adonde-llega-el-3-de-c1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "108 combinaciones de uva en una tragamonedas de 1024 formas · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-6-entre-a1-y-e5-revisa-c5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 13 créditos en la línea de luna · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/la-ruta-mas-barata-a-d4-pasa-por-c4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo moneda en 5a? · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-d6-y-e5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo llave de 3b? · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-5-o-mas-compara-d3-con-b3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 3 de la tragamonedas — ¿qué cambia en 3b? · caso de luna · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-b1-a-d3-para-superar-la-suma-de-46",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 3a — ¿sustituye a sol o a Scatter? · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-23-puntos-en-l-con-fila-4-y-columna-a-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 3 a 6 con tres Scatter · uva en 4b · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-19-puntos-de-c1-a-c4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 5a a 5b con el símbolo diamante · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-rtp-del-juego-paso-a-c2368103736a9119",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar RTP del juego paso a paso · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-simbolos-de-bono-paso-a-paso-4d0ac10af32e4f29",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre símbolos de bono paso a paso · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-licencia-del-proveedor-con-un-f1f59a760a13d9e9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar licencia del proveedor con un límite de tiempo · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-reglas-de-las-tragamonedas-en-el-6df76e8b0554335d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar reglas de las tragamonedas en el celular · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-funcion-de-bono-para-principiantes-51d7a3505f2c9438",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir función de bono para principiantes · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-como-funciona-con-juego-responsable-8a10f01a566582e0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: cómo funciona con juego responsable · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-como-funciona-con-limite-de-presupuesto-1c183827af87384d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: cómo funciona con límite de presupuesto · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-como-funciona-para-principiantes-33c531ffbd49d6cb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: cómo funciona para principiantes · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-como-funciona-sin-perseguir-perdidas-eed994958453a295",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: cómo funciona sin perseguir pérdidas · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-como-funciona-y-como-entender-sus-reglas-9d520c0147532804",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: cómo funciona y cómo entender sus reglas · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-como-leer-las-reglas-con-juego-responsable-a1cd96cbc631d13c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: cómo leer las reglas con juego responsable · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-como-leer-las-reglas-con-limite-de-presupuesto-2cbbb71cc49acdda",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: cómo leer las reglas con límite de presupuesto · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-como-leer-las-reglas-para-principiantes-a7bbef32b528bb87",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: cómo leer las reglas para principiantes · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-como-leer-las-reglas-sin-perseguir-perdidas-73154924d3b56b01",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: cómo leer las reglas sin perseguir pérdidas · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-como-leer-las-reglas-y-como-entender-sus-reglas-b0f5af53e52f97fa",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: cómo leer las reglas y cómo entender sus reglas · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-cuando-detenerse-con-juego-responsable-2024a5eb000a844b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: cuándo detenerse con juego responsable · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-cuando-detenerse-con-limite-de-presupuesto-06c6f802163a833e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: cuándo detenerse con límite de presupuesto · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-cuando-detenerse-para-principiantes-e09e6ef7e6d36baa",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: cuándo detenerse para principiantes · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-cuando-detenerse-sin-perseguir-perdidas-9b3f09d0bbe29668",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: cuándo detenerse sin perseguir pérdidas · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-cuando-detenerse-y-como-entender-sus-reglas-9249b2c21bd9e48b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: cuándo detenerse y cómo entender sus reglas · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-49c55cfdeef7c03a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: por qué el resultado no está garantizado con juego responsable · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-508ff1d04e4ac3aa",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: por qué el resultado no está garantizado con límite de presupuesto · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-por-que-el-resultado-no-esta-garantizado-para-principiantes-d8e3b9310286efd5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: por qué el resultado no está garantizado para principiantes · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-f8ddbf0abc1efe8e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: por qué el resultado no está garantizado sin perseguir pérdidas · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-por-que-el-resultado-no-esta-garantizado-y-como-entender-sus-reglas-c35ecdf558779f9d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: por qué el resultado no está garantizado y cómo entender sus reglas · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-que-comparar-con-juego-responsable-78a54a081e992165",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: qué comparar con juego responsable · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-que-comparar-con-limite-de-presupuesto-a2b862ac9917b420",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: qué comparar con límite de presupuesto · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-que-comparar-para-principiantes-7c57fde789722aab",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: qué comparar para principiantes · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-que-comparar-sin-perseguir-perdidas-5ee11de21e39aea7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: qué comparar sin perseguir pérdidas · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-que-comparar-y-como-entender-sus-reglas-0255071a7697867f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: qué comparar y cómo entender sus reglas · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-que-conviene-entender-con-juego-responsable-1082a2371cb5bc96",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: qué conviene entender con juego responsable · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-que-conviene-entender-con-limite-de-presupuesto-e398c351ce466809",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: qué conviene entender con límite de presupuesto · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-que-conviene-entender-para-principiantes-3c98ed19323da220",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: qué conviene entender para principiantes · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-que-conviene-entender-sin-perseguir-perdidas-652a6beb3f33da6d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: qué conviene entender sin perseguir pérdidas · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cluster-pays-que-conviene-entender-y-como-entender-sus-reglas-e44b23b79ab9a436",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cluster pays: qué conviene entender y cómo entender sus reglas · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-cluster-pays-antes-de-elegir-un-juego-dc11c205b820c5e9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir cluster pays antes de elegir un juego · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-cluster-pays-como-funciona-con-juego-responsable-2026-ad6f46fb689d5dd8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir cluster pays cómo funciona con juego responsable 2026 · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Una reseña no basta: una regla sencilla para contrastar la misma afirmación en dos fuentes · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por dónde empezar a leer una paytable: ¿símbolos, líneas o valores? · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Por qué conviene entender la volatilidad antes de leer el ritmo de un juego? · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/fdad611a6aba4eaa",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Qué tan creíble es el consejo de dividir el presupuesto en Plinko? · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/d9a1843fe67af4d8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "La diferencia entre Mines y Plinko: análisis de una sesión ficticia · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/d670b7a8fbe850e1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "La condición que no se menciona en las comparaciones publicitarias de juegos tipo Plinko · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/a78d943be6b5c086",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Buscar Plinko en una pantalla pequeña: la verdadera pregunta está en entender la trayectoria de la bola · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/895d44c03254db86",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Es realmente neutral el juego si la bola de Plinko cae dos veces en la misma casilla? · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/8905070d21a521bd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cash Mania y Plinko lado a lado: en qué se diferencian, explicado con un ejemplo hipotético · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/7f781315cb302e91",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dónde caerá la bola de Plinko: una técnica para observar en cinco segundos · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/67de0aabeb6f3274",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "La diferencia entre Fruit Party y Plinko: cómo funciona cada uno · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/4b9c950308b5ba9b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿La bola de Plinko realmente conoce el destino? Ruta, casilla y mitos verificados · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/3036ed7ce0ac4388",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "La verdad que se pierde en la traducción: cómo las guías de Plinko en español confunden al lector · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/0be4087c17bf0b35",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lo que se ve y lo que no en la primera y la última pantalla de Plinko · Pg Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

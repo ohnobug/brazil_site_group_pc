@@ -1,0 +1,786 @@
+{
+  "item": {
+    "seq": 65,
+    "domain": "rangpurslots.com",
+    "previous_group": "lt50-bd",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 84 URLs 全部 200，lang=es-MX 84/84，canonical 84/84，墨西哥信号 84/84，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 84,
+    "pages_200": 84,
+    "lang_es_mx": 84,
+    "canonical": 84,
+    "mx_signal": 84,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Rangpur Slots · Entiende los detalles y avanza con claridad.",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Todas las lecturas · Rangpur Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juegos · Rangpur Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías · Rangpur Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/accounts",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Seguridad de la cuenta · Rangpur Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/mobile",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías móviles · Rangpur Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/offers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ofertas · Rangpur Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/policies",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos y juego responsable · Rangpur Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-4c681c3a827b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de ofertas y de la cuenta del operador: guía para leerl…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-8527b6e3f845",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Qué condiciones verificar antes de confiar en las afirmaciones……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/gates-of-olympus",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Gates of Olympus — el juego de slots de Pragmatic Play: cascada,…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/the-dog-house",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "The Dog House: características del juego de tragamonedas de Prag…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-snake",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Snake: la serie lunar de PG Soft — cómo funcionan los sí…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/starlight-princess",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Starlight Princess — la slot de cascada de Pragmatic Play: regla…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/frequently-asked-questions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes · Rangpur Slots · Rangpur Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/caishen-wins",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Caishen Wins: el juego de tragamonedas de la fortuna china de PG…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/aztec-gems",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Aztec Gems: la slot de temática azteca de Pragmatic Play — RTP,……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fruit-party",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fruit Party: la slot de clusters de Pragmatic Play — cuadrícula,…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/sugar-rush",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sugar Rush: la slot de clúster de Pragmatic Play — característic…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-ox",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Ox: el juego de tragamonedas del zodíaco chino de PG Sof…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/lucky-neko",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lucky Neko: la slot con cascada de PG Soft — características, re…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/le-zeus",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Le Zeus: el juego de temática olímpica de Hacksaw Gaming — datos…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-rabbit",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Rabbit: análisis informativo del juego de tragamonedas d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/online-help",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Canales de ayuda y rutas de solución de 88uut · Rangpur Slots ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/jungle-delight",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Jungle Delight: reglas y lista de verificación de las funciones……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/mobile/download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificación de la seguridad de la descarga móvil · Rangpur Slot…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-dragon",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Dragon: la slot de dragón de PG Soft — funciones, datos……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/songkran-splash",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Songkran Splash: el video slot de temática de Songkran de PG Sof…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/betting-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Condiciones de apuestas y límites personales · Rangpur Slots · R…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/ganesha-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ganesha Gold — ficha técnica y análisis de funciones de la slot……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/mahjong-ways",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mahjong Ways — funciones y secuencia de evaluación de resultados…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/big-bass-bonanza",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza: características, versiones y verificación de l…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/book-of-dead",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Book of Dead: la slot egipcia de Play&#x27;n GO — símbolos comunes y……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/ways-of-the-qilin",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ways of the Qilin: el juego de tragamonedas de tema mitológico c…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fire-joker",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fire Joker: el slot clásico de frutas de Play&#x27;n GO — descripción…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/platform-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar una plataforma de juegos · Rangpur Slots · Rangpur…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/reader-feedback-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo redactar un comentario eficaz · Rangpur Slots · Rangpur Slo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/sweet-bonanza",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sweet Bonanza: datos técnicos, funciones y diferencias entre ver…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/le-bandit",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Le Bandit: la slot de temática noir de Hacksaw Gaming — descripc…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-tiger",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Tiger: características y datos técnicos del juego de tra…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/chaos-crew",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Chaos Crew: la slot de Hacksaw Gaming — datos archivados, funcio…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-mouse",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Mouse: funciones y datos técnicos del juego de slots 3×3…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/wolf-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Reseña del juego de slots Wolf Gold: análisis del tema western d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Rangpur Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Rangpur Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lee por separado la política de privacidad de Rangpur Slots y 88…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/terms-of-use",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lee por separado los términos de uso de Rangpur Slots y 88uut.co…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/gates-of-olympus",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Gates of Olympus — el juego de slots de Pragmatic Play: cascada,…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/the-dog-house",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "The Dog House: características del juego de tragamonedas de Prag…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-registration-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lista de verificación para el registro de una cuenta · Rangpur S…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-snake",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Snake: la serie lunar de PG Soft — cómo funcionan los sí…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/starlight-princess",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Starlight Princess — la slot de cascada de Pragmatic Play: regla…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/frequently-asked-questions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes · Rangpur Slots · Rangpur Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso y seguridad de la cuenta · Rangpur Slots · Rangpur Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caishen-wins",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Caishen Wins: el juego de tragamonedas de la fortuna china de PG…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/aztec-gems",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Aztec Gems: la slot de temática azteca de Pragmatic Play — RTP,……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fruit-party",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fruit Party: la slot de clusters de Pragmatic Play — cuadrícula,…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/sugar-rush",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sugar Rush: la slot de clúster de Pragmatic Play — característic…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-ox",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Ox: el juego de tragamonedas del zodíaco chino de PG Sof…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/lucky-neko",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lucky Neko: la slot con cascada de PG Soft — características, re…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Plataforma 88uut: interfaz y estructura de ofertas de… · Rangpur…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/le-zeus",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Le Zeus: el juego de temática olímpica de Hacksaw Gaming — datos…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-rabbit",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Rabbit: análisis informativo del juego de tragamonedas d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/online-help",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Canales de ayuda y rutas de solución de 88uut · Rangpur Slots ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/jungle-delight",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Jungle Delight: reglas y lista de verificación de las funciones……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificación de la seguridad de la descarga móvil · Rangpur Slot…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-dragon",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Dragon: la slot de dragón de PG Soft — funciones, datos……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/songkran-splash",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Songkran Splash: el video slot de temática de Songkran de PG Sof…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Condiciones de apuestas y límites personales · Rangpur Slots · R…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ganesha-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ganesha Gold — ficha técnica y análisis de funciones de la slot……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mahjong-ways",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mahjong Ways — funciones y secuencia de evaluación de resultados…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/big-bass-bonanza",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza: características, versiones y verificación de l…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/book-of-dead",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Book of Dead: la slot egipcia de Play&#x27;n GO — símbolos comunes y……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ways-of-the-qilin",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ways of the Qilin: el juego de tragamonedas de tema mitológico c…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fire-joker",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fire Joker: el slot clásico de frutas de Play&#x27;n GO — descripción…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/platform-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar una plataforma de juegos · Rangpur Slots · Rangpur…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reader-feedback-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo redactar un comentario eficaz · Rangpur Slots · Rangpur Slo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/sweet-bonanza",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sweet Bonanza: datos técnicos, funciones y diferencias entre ver…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/le-bandit",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Le Bandit: la slot de temática noir de Hacksaw Gaming — descripc…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-tiger",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Tiger: características y datos técnicos del juego de tra…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/offer-terms",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía para entender los términos de las ofertas · Rangpur Slots ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/chaos-crew",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Chaos Crew: la slot de Hacksaw Gaming — datos archivados, funcio…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-mouse",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Mouse: funciones y datos técnicos del juego de slots 3×3…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/wolf-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Reseña del juego de slots Wolf Gold: análisis del tema western d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

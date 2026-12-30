@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 68,
+    "domain": "reeldakila.com",
+    "previous_group": "regional140",
+    "previous_language": "fil-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Reel Dakila · ¿Cuándo termina un giro?",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-23-puntos-en-l-con-fila-1-y-columna-a-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 4 a 9 con tres Scatter · sol en 3a · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-e-adonde-llega-el-1-de-e1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "6 combinaciones de cereza en una tragamonedas de 243 formas · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-5-entre-a1-y-f6-revisa-d6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 4 créditos en la línea de sol · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-5-o-mas-compara-e3-con-c6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 3 de la tragamonedas — ¿qué cambia en 3c? · caso de ancla · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/la-ruta-mas-barata-a-f6-pasa-por-c6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con luna y limón — ¿dónde se corta la línea? · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-d2-y-c3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo llave de 1e? · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-a5-a-b6-para-superar-la-suma-de-25",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 3b — ¿sustituye a corona o a Scatter? · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-37-puntos-de-a4-a-f4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 4b a 4c con el símbolo rubí · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-jackpot-progresivo-en-el-celular-1faaf8cf660fd5f4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre jackpot progresivo en el celular · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-tragamonedas-en-linea-en-el-celular-0700c75e4d177d88",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar tragamonedas en línea en el celular · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-volatilidad-con-un-ejemplo-7a1bd537a49d0c31",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre volatilidad con un ejemplo sencillo · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-seguridad-de-la-cuenta-de-forma-dd91c9512a0f0dbf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir seguridad de la cuenta de forma responsable · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-85b476f21a6cf150",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar frecuencia de pagos en la computadora · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-historial-de-la-sesion-paso-a-paso-95bdf1e443e73f4c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar historial de la sesión paso a paso · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-cluster-pays-en-el-celular-724f5ddf541ac363",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre cluster pays en el celular · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-condiciones-del-bf987b172bb4711d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar condiciones del bono antes de elegir un juego · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-frecuencia-de-pagos-de-forma-responsable-91296903e42a0cc2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar frecuencia de pagos de forma responsable · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-simbolo-wild-paso-a-paso-6b0b8bda8b2a5f1b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir símbolo wild paso a paso · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-juego-de-demostracion-con-un-ad2625dc0f181422",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre juego de demostración con un ejemplo sencillo · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-jackpot-progresivo-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-2026-325370965508535d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar jackpot progresivo por qué el resultado no está garantizado con límite de presupuesto 2026 · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-jackpot-progresivo-por-que-el-resultado-no-esta-garantizado-para-principiantes-2026-4d49f433f4e515f0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar jackpot progresivo por qué el resultado no está garantizado para principiantes 2026 · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-jackpot-progresivo-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-2026-544e930b4bd8840b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar jackpot progresivo por qué el resultado no está garantizado sin perseguir pérdidas 2026 · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-jackpot-progresivo-que-comparar-con-juego-responsable-2026-d3450750aa2885c7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar jackpot progresivo qué comparar con juego responsable 2026 · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-jackpot-progresivo-que-comparar-con-limite-de-presupuesto-2026-fbcd7e545c3ed8c4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar jackpot progresivo qué comparar con límite de presupuesto 2026 · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-jackpot-progresivo-que-comparar-para-principiantes-2026-fe386952dff0fd53",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar jackpot progresivo qué comparar para principiantes 2026 · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-jackpot-progresivo-que-comparar-sin-perseguir-perdidas-2026-ca5b01504c4b75fb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar jackpot progresivo qué comparar sin perseguir pérdidas 2026 · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-jackpot-progresivo-que-conviene-entender-con-juego-responsable-2026-db731beafb823825",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar jackpot progresivo qué conviene entender con juego responsable 2026 · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-jackpot-progresivo-que-conviene-entender-con-limite-de-presupuesto-2026-a49bc557b867038c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar jackpot progresivo qué conviene entender con límite de presupuesto 2026 · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-jackpot-progresivo-que-conviene-entender-para-principiantes-2026-c1f7ca18d922bb74",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar jackpot progresivo qué conviene entender para principiantes 2026 · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-jackpot-progresivo-que-conviene-entender-sin-perseguir-perdidas-2026-307bec141a517fa9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar jackpot progresivo qué conviene entender sin perseguir pérdidas 2026 · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-jackpot-progresivo-que-conviene-entender-y-como-entender-sus-reglas-2026-318d58ff85577dc1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar jackpot progresivo qué conviene entender y cómo entender sus reglas 2026 · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-jackpot-progresivo-que-debe-conocer-el-jugador-840b2dafca176e80",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar jackpot progresivo que debe conocer el jugador · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-jackpot-progresivo-sin-perseguir-perdidas-c960278122167c2a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar jackpot progresivo sin perseguir pérdidas · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-jackpot-progresivo-y-como-entender-sus-reglas-b8cc89e7d1bff932",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar jackpot progresivo y cómo entender sus reglas · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-antes-de-elegir-un-juego-b990db28108670ae",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto antes de elegir un juego · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-como-funciona-con-juego-responsable-explicacao-completa-a89e9e5666734abe",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto cómo funciona con juego responsable explicação completa · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-como-funciona-con-limite-de-presupuesto-explicacao-completa-ed61e64d0bacbecd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto cómo funciona con límite de presupuesto explicação completa · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-como-funciona-para-principiantes-explicacao-completa-358115b804557470",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto cómo funciona para principiantes explicação completa · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-como-funciona-sin-perseguir-perdidas-explicacao-completa-87269b1834d0e1b8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto cómo funciona sin perseguir pérdidas explicação completa · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-como-funciona-y-como-entender-sus-reglas-explicacao-completa-206e472699799b23",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto cómo funciona y cómo entender sus reglas explicação completa · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-como-leer-las-reglas-con-juego-responsable-explicacao-completa-f24ba4c046454469",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto cómo leer las reglas con juego responsable explicação completa · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-como-leer-las-reglas-con-limite-de-presupuesto-explicacao-completa-cfd4cc18d987eeda",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto cómo leer las reglas con límite de presupuesto explicação completa · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-como-leer-las-reglas-para-principiantes-explicacao-completa-586b1a42a591884d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto cómo leer las reglas para principiantes explicação completa · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-como-leer-las-reglas-sin-perseguir-perdidas-explicacao-completa-7d5bca3cfec785b9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto cómo leer las reglas sin perseguir pérdidas explicação completa · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-con-juego-responsable-ab139693a47df6c8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto con juego responsable · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-con-limite-de-presupuesto-83ef36cea33b618e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto con límite de presupuesto · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-con-un-ejemplo-sencillo-b924f7479cfdb523",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto con un ejemplo sencillo · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-cuando-detenerse-con-juego-responsable-explicacao-completa-5715f3945338be42",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto cuándo detenerse con juego responsable explicação completa · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-cuando-detenerse-con-limite-de-presupuesto-explicacao-completa-2c2a63c1fe43f9e8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto cuándo detenerse con límite de presupuesto explicação completa · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-cuando-detenerse-para-principiantes-explicacao-completa-cf88309cce87d3fd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto cuándo detenerse para principiantes explicação completa · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-cuando-detenerse-sin-perseguir-perdidas-explicacao-completa-f5e51fc29a409f12",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto cuándo detenerse sin perseguir pérdidas explicação completa · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué una sola reseña no basta: cómo contrastar una afirmación en dos fuentes · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer la paytable sin adivinar: símbolo, líneas y valor en una sola pantalla · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Por qué importa la volatilidad antes de juzgar la velocidad de juego? · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/c3963d3ee2a5e207",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer con criterio el contenido de Fortune Rabbit y Super Ace · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/aa27c56071c4c77d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Rabbit no tiene &quot;hora de pago&quot;: cómo comprobarlo tú mismo · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/a9be9565ad5c76f7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Uso de la &#x27;guía de bankroll&#x27; de Fortune Rabbit: un ejercicio de lectura con respuesta · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/5aae36e6cf014a32",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Rabbit: por qué importa recordar la forma 3-4-3 de la cuadrícula · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/44b1fb575224af03",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Los &#x27;consejos&#x27; no hacen que ganes con más frecuencia en Fortune Rabbit · Reel Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

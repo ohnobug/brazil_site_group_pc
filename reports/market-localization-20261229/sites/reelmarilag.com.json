@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 77,
+    "domain": "reelmarilag.com",
+    "previous_group": "regional140",
+    "previous_language": "fil-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Reel Marilag · Cuando se corta la conexión",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-e-caen-al-quitar-e2-e4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "3 combinaciones de diamante en una tragamonedas de 1024 formas · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-7-o-mas-compara-b1-con-e5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 5 de la tragamonedas — ¿qué cambia en 5a? · caso de llave · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/la-ruta-mas-barata-a-f6-pasa-por-c5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con estrella y rubí — ¿dónde se corta la línea? · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-a1-y-c2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo diamante de 5b? · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-11-de-las-36-casillas-empieza-en-c1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 10 créditos en la línea de cereza · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-11-puntos-en-l-con-fila-2-y-columna-b-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 4 a 6 con tres Scatter · luna en 2b · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-27-puntos-de-d1-a-d4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 4 símbolos de ancla y sol cae en 1c · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-2-2-hasta-f6-puedes-superar-23",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild y Scatter en la tragamonedas — la línea de luna y la casilla 4a · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-maquina-tragamonedas-clasica-con-un-d75f29804be967c7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender máquina tragamonedas clásica con un ejemplo sencillo · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-simbolo-wild-con-un-presupuesto-fijo-7a1d7e2a7c3acd90",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar símbolo wild con un presupuesto fijo · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-lineas-de-pago-paso-a-paso-64facafcca9121fc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar líneas de pago paso a paso · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-jackpot-progresivo-con-un-ejemplo-d05419dc9467e204",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante jackpot progresivo con un ejemplo sencillo · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-cluster-pays-sin-perseguir-perdidas-81bb34894d850529",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer cluster pays sin perseguir pérdidas · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-cuando-detenerse-con-limite-de-presupuesto-explicacao-completa-b361442706c1b8d2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo cuándo detenerse con límite de presupuesto explicação completa · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-cuando-detenerse-para-principiantes-explicacao-completa-1777355df22e26be",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo cuándo detenerse para principiantes explicação completa · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-cuando-detenerse-sin-perseguir-perdidas-explicacao-completa-2f0a110829098a89",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo cuándo detenerse sin perseguir pérdidas explicação completa · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-cuando-detenerse-y-como-entender-sus-reglas-explicacao-completa-8102fd5b429170f2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo cuándo detenerse y cómo entender sus reglas explicação completa · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-en-el-celular-76887670c2415294",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo en el celular · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-en-la-computadora-622560f95e036f7f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo en la computadora · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-para-principiantes-07eed622ae09f8a8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo para principiantes · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-explicacao-completa-42d849d880a1b9e5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo por qué el resultado no está garantizado con juego responsable explicação completa · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-explicacao-completa-d42c64efb4685788",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo por qué el resultado no está garantizado con límite de presupuesto explicação completa · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-por-que-el-resultado-no-esta-garantizado-para-principiantes-explicacao-completa-e44d32707e766739",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo por qué el resultado no está garantizado para principiantes explicação completa · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-explicacao-completa-2ad0832e4609bf00",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo por qué el resultado no está garantizado sin perseguir pérdidas explicação completa · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-que-comparar-con-juego-responsable-explicacao-completa-d1c3d6c1fe23e564",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo qué comparar con juego responsable explicação completa · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-que-comparar-con-limite-de-presupuesto-explicacao-completa-f231fc092915dbe4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo qué comparar con límite de presupuesto explicação completa · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-que-comparar-para-principiantes-explicacao-completa-f11db11a6f75932b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo qué comparar para principiantes explicação completa · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-que-comparar-sin-perseguir-perdidas-explicacao-completa-579b7e8bda7f4a84",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo qué comparar sin perseguir pérdidas explicação completa · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-que-conviene-entender-con-juego-responsable-explicacao-completa-867f1a367a4d9746",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo qué conviene entender con juego responsable explicação completa · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-que-conviene-entender-con-limite-de-presupuesto-explicacao-completa-0573c244acbab586",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo qué conviene entender con límite de presupuesto explicação completa · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-que-conviene-entender-para-principiantes-explicacao-completa-4d98b813e851f650",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo qué conviene entender para principiantes explicação completa · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-que-conviene-entender-sin-perseguir-perdidas-explicacao-completa-1091379d56eac441",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo qué conviene entender sin perseguir pérdidas explicação completa · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-que-conviene-entender-y-como-entender-sus-reglas-explicacao-completa-b2037e5ecf58b530",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo qué conviene entender y cómo entender sus reglas explicação completa · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-que-debe-conocer-el-jugador-45b4d7098b366d47",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo que debe conocer el jugador · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-sin-perseguir-perdidas-1f5ec68b3e146b05",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo sin perseguir pérdidas · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-y-como-entender-sus-reglas-7abbd95f8f6f38a5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo y cómo entender sus reglas · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-en-linea-antes-de-elegir-un-juego-e1c7ec2927769fd2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas en línea antes de elegir un juego · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-en-linea-como-funciona-con-juego-responsable-2026-b4a4b0b9bef9c4bf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas en línea cómo funciona con juego responsable 2026 · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-en-linea-como-funciona-con-limite-de-presupuesto-2026-c3170441a788454f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas en línea cómo funciona con límite de presupuesto 2026 · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-en-linea-como-funciona-para-principiantes-2026-6a5ddb08ef44cf98",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas en línea cómo funciona para principiantes 2026 · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-en-linea-como-funciona-sin-perseguir-perdidas-2026-6fd790c62de99d17",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas en línea cómo funciona sin perseguir pérdidas 2026 · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-en-linea-como-funciona-y-como-entender-sus-reglas-2026-3366ae2c4d0f96d9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas en línea cómo funciona y cómo entender sus reglas 2026 · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-en-linea-como-leer-las-reglas-con-juego-responsable-2026-7a85952b4d68b364",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas en línea cómo leer las reglas con juego responsable 2026 · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-en-linea-como-leer-las-reglas-con-limite-de-presupuesto-2026-20d9eec720457739",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas en línea cómo leer las reglas con límite de presupuesto 2026 · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-en-linea-como-leer-las-reglas-para-principiantes-2026-0f20c42908395a63",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas en línea cómo leer las reglas para principiantes 2026 · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos sitios dicen cosas distintas sobre la misma función: ¿a quién creerle? · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Paytable o pantalla de reglas: qué lees primero antes de juzgar un juego? · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Volatilidad alta o baja? Qué mide realmente ese término · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/f047da2203db43dd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza con señal débil: ¿qué es lo real en tu pantalla? · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/bbf8767bab136bca",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza y los juegos &quot;similares&quot;: qué se puede verificar realmente de forma gratuita · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/a8c717f716508bc2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo saber el resultado de Big Bass Bonanza cuando se corta la sesión · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/8ebc2398f18758c8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo verificar el &quot;RTP 97%&quot; en una lista de juegos similares a Fortune Gems · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/886a3fc21ccd7b82",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer el resultado de Big Bass Bonanza cuando falla la conexión · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/5fd648b6373ee6d5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué no basta con &quot;si te gustó esto, prueba el otro&quot; al elegir una slot · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/31b3a85228b2432a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza: cómo verificar los datos sin una cuenta · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/1944acf5d9c59024",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza: cómo verificar lo real detrás de las ofertas de bono · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/0d531093d94bb297",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza en el celular: qué es lo que realmente cambia en una pantalla pequeña · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/09609acc8882786f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza: ejercicio para leer rumores y buscar respuestas · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/0103290b653ccd74",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza: cómo leer la pantalla del juego cuando los resultados no coinciden · Reel Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

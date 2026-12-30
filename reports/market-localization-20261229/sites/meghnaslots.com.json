@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 34,
+    "domain": "meghnaslots.com",
+    "previous_group": "lt50-bd",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Meghna Slots · Del cuestionamiento al entendimiento.",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Todas las lecturas · Meghna Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juegos · Meghna Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías · Meghna Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/accounts",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Seguridad de la cuenta · Meghna Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/mobile",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías móviles · Meghna Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/offers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ofertas · Meghna Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/payments",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de pagos · Meghna Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/policies",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos y juego responsable · Meghna Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-a-adonde-llega-el-4-de-a2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "8 combinaciones de campana en una tragamonedas de 1024 formas ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-1-entre-a1-y-e5-revisa-e5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 29 créditos en la línea de…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-6-o-mas-compara-a3-con-f5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 3 de la tragamonedas — ¿qué cambia en……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/la-ruta-mas-barata-a-d4-pasa-por-c2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo rubí en…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-f5-y-d1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo campan…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-4-puntos-en-l-con-fila-5-y-columna-a-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 9 a 13 con tres Scatter · m…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-25-puntos-de-b1-a-b5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 3a a 3b con el símbolo cereza ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-3-3-hasta-f6-puedes-superar-51",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild y Scatter en la tragamonedas — la línea de diamante y la ca…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-reglas-de-las-tragamonedas-antes-de-elegir-un-92940d17ec07a716",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar reglas de las tragamonedas antes de elegir un jueg…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-configuracion-de-limites-antes-de-9d290f5eef9c1126",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender configuración de límites antes de elegir……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-configuracion-de-limites-con-un-4f6e7a97a5f277dd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre configuración de límites con un presu…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-proteccion-de-datos-sin-perseguir-perdidas-4023f312a160e3d9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer protección de datos sin perseguir pérdidas · Meghna Sl…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-configuracion-de-fff005abe566c83d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar configuración de límit…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-metodos-de-pago-en-el-celular-d505292bfe1bd3e7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar métodos de pago en el celular · Meghna Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-saldo-de-juego-sin-perseguir-f3649bd9377e9949",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre saldo de juego sin perseguir pérd…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-juego-de-demostracion-para-9a449919bc1efeba",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir juego de demostración para principiantes ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-giros-gratis-paso-a-paso-9fd1cb33ee344116",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar giros gratis paso a paso · Meghna Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-volatilidad-de-la-tragamonedas-ab6ea935f19a30c1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar volatilidad de la tragamonedas antes d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-juego-de-demostracion-paso-a-paso-fa14e3af6dcca272",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre juego de demostración paso a paso · M…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-pausa-durante-el-juego-284011b52a1fdb94",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar pausa durante el juego antes…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-5713ca45e7b9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Crédito de bono y requisito de apuesta: dos conceptos distintos……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-b0b95f4fd8fe",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía práctica para identificar el canal de ayuda correcto ante p…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/sugar-rush",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sugar Rush: datos publicados por Pragmatic Play, mecánicas confi…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/destiny-of-sun-moon",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Destiny of Sun &amp; Moon: la slot de PG Soft — datos publicados y a…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/pinata-wins",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pinata Wins: el juego de tragamonedas con temática festiva de PG…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/mobile/download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Navegador móvil y accesos directos · Meghna Slots · Meghna Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/frequently-asked-questions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes · Meghna Slots · Meghna Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/support-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo encontrar la asistencia del proveedor · Meghna Slots · Megh…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/about-the-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Meghna Slots · Meghna Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/reader-feedback-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo escribir una opinión útil · Meghna Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/betting-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cuotas decimales: cómo se calcula la probabilidad implícita y el…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Meghna Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Meghna Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/sugar-rush",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sugar Rush: datos publicados por Pragmatic Play, mecánicas confi…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/offer-terms",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía para entender los términos de las ofertas · Meghna Slots ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/destiny-of-sun-moon",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Destiny of Sun &amp; Moon: la slot de PG Soft — datos publicados y a…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso y seguridad de la cuenta · Meghna Slots · Meghna Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pinata-wins",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pinata Wins: el juego de tragamonedas con temática festiva de PG…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Plataforma 95y: guía de juegos y pagos para lectores… · Meghna S…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/contact-and-help",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Meghna Slots: información de contacto y ayuda · Meghna Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Navegador móvil y accesos directos · Meghna Slots · Meghna Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/frequently-asked-questions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes · Meghna Slots · Meghna Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/safer-play",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juego consciente y lectura informada · Meghna Slots · Meghna Slo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/support-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo encontrar la asistencia del proveedor · Meghna Slots · Megh…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidad y estadísticas de visitas · Meghna Slots · Meghna Slo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/about-the-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Meghna Slots · Meghna Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/terms-of-use",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "El uso de este sitio informativo · Meghna Slots · Meghna Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reader-feedback-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo escribir una opinión útil · Meghna Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/payment-methods",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificación de pagos y registro de transacciones · Meghna Slots…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cuotas decimales: cómo se calcula la probabilidad implícita y el…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-registration-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lista de verificación del registro de cuenta · Meghna Slots · Me…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

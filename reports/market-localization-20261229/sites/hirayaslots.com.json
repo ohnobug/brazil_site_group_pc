@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 20,
+    "domain": "hirayaslots.com",
+    "previous_group": "lt50-ph",
+    "previous_language": "en-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-4-de-las-16-casillas-empieza-en-a2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 31 créditos en… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-d4-con-24-puntos-de-energia-por-donde-seguir-desde-c3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-31-puntos-de-a2-a-e2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 1b a 1c con el… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-e-adonde-llega-el-2-de-e1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas de 243 formas — cómo contar las series… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-5-o-mas-compara-a3-con-d5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 4 de la tragamonedas — ¿qué… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-a1-y-b4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-10-puntos-en-l-con-fila-1-y-columna-d-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 7 a 12 con tres… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-2-2-hasta-e5-puedes-superar-25",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild y Scatter en la tragamonedas — la línea de sol y… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-soporte-al-cliente-en-la-b2e94634037d5c47",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar soporte al cliente en la… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-proteccion-de-datos-paso-a-paso-8cd65aecdfa8f725",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir protección de datos paso a… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-seguridad-de-la-cuenta-con-un-ejemplo-sencillo-a4553a45c1ab1f69",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar seguridad de la cuenta con un ejemplo… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-eleccion-de-juegos-antes-de-279a65cdea8f2db1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre elección de juegos antes… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-soporte-al-cliente-antes-de-elegir-un-juego-74d86c897d1ddd45",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar soporte al cliente antes de elegir un… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-eleccion-de-juegos-con-un-ejemplo-1c17a7ca481e0ff4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir elección de juegos con un… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-simbolo-scatter-con-un-presupuesto-c11d78116b4c150a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante símbolo scatter con un… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-lectura-de-paytable-paso-a-paso-639f5cb59be9f0c8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir lectura de paytable paso a… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-cluster-cf79e22fc4bfcf8a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-juego-de-demostracion-antes-094f983ffd1276fe",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre juego de demostración… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-limite-de-presupuesto-con-un-ejemplo-sencillo-d747ee2b3e43fbb8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar límite de presupuesto con un ejemplo… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-saldo-de-juego-en-el-celular-f1f5e1fd7b1d8f83",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar saldo de juego en el celular · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-porcentaje-de-retorno-rtp-en-24c6cde9bcaf6b18",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre porcentaje de retorno… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-volatilidad-con-un-limite-de-tiempo-a2b0a452ec1b7aff",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar volatilidad con un límite de tiempo · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-lectura-de-paytable-paso-a-paso-cead5cb7a8a3d189",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar lectura de paytable paso a paso · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-metodos-de-pago-para-principiantes-7eeb66b5f26ffbab",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir métodos de pago para principiantes · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-reglas-de-las-tragamonedas-paso-a-06d125ea0779016d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender reglas de las tragamonedas… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-tabla-de-pagos-antes-de-elegir-un-juego-7746726f7da27590",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar tabla de pagos antes de elegir un juego · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-historial-de-la-sesion-paso-a-paso-e4470545d90103cb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender historial de la sesión paso a… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-proteccion-de-datos-en-el-9b2eb8b1025d66ec",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre protección de datos en… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-activacion-de-giros-gratis-antes-de-0d16eee6f72c39b8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender activación de giros gratis… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-volatilidad-antes-de-elegir-un-d2619a26f686989a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar volatilidad antes de elegir… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-jackpot-progresivo-antes-de-elegir-un-juego-4602849fda041952",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer jackpot progresivo antes de elegir un juego · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-historial-de-la-sesion-en-la-d187eb671d354611",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir historial de la sesión en la… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-soporte-al-cliente-antes-de-elegir-un-0620cf153bccdaf8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir soporte al cliente antes de… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-simbolo-wild-con-2340d8ce861d89e5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar símbolo… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-juego-de-demostracion-sin-perseguir-61f08fd40f381078",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar juego de demostración sin… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-verificacion-del-rng-sin-perseguir-bf5625627a87913d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante verificación del RNG sin… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-lectura-de-paytable-con-un-ejemplo-fc883ace00ae55aa",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender lectura de paytable con un… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-simbolo-wild-en-9e7bef89fb2d9881",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar símbolo… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-frecuencia-de-pagos-en-la-ca8eab582cab4ef7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre frecuencia de pagos en… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/gem-saviour-sword",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Gem Saviour Sword de PG Soft: perfil del juego,… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/genie-s-3-wishes",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Genie&#39;s 3 Wishes: perfil de la tragamonedas de PG… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/grimms-bounty-hansel-gretel",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Grimms&#39; Bounty: Hansel &amp; Gretel: descripción general… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Resumen de la plataforma 5678k: funciones, pagos y… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-terms-and-personal-limits",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "El archivo de apuestas de 5678k: cuotas decimales,… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/safer-play-and-informed-reading",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juego más seguro y lectura informada · Hiraya Slots · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/checking-mobile-download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo verificar la seguridad de las descargas móviles… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-registration-checklist",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lista de registro de cuenta: qué preparar antes de… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/about-this-information-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Hiraya Slots · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-and-visit-statistics",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidad y estadísticas de visitas · Hiraya Slots · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preparing-useful-feedback",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preparar comentarios útiles para Hiraya Slots · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/finding-provider-support",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo encontrar el soporte del proveedor: cómo llegar… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/payment-checks-and-transaction-records",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Registros de pago PIX: las instrucciones de caja… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/understanding-offer-conditions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Condiciones de las ofertas: el monedero de bono, el… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/contact-and-help-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de contacto y ayuda para cuentas de… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access-and-security",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso a la cuenta: contraseñas, códigos de… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/questions-and-answers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas y respuestas: cómo distinguir la plataforma… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/using-this-information-website",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Usar este sitio de información: confirma la edición… · Hiraya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

@@ -1,0 +1,804 @@
+{
+  "item": {
+    "seq": 25,
+    "domain": "jhinukbet.com",
+    "previous_group": "lt50-bd",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 86 URLs 全部 200，lang=es-MX 86/86，canonical 86/86，墨西哥信号 86/86，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 86,
+    "pages_200": 86,
+    "lang_es_mx": 86,
+    "canonical": 86,
+    "mx_signal": 86,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Jhinuk Bet · Del significado de las palabras a la esencia del te…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Todas las lecturas · Jhinuk Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juegos · Jhinuk Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías · Jhinuk Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/accounts",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Seguridad de la cuenta · Jhinuk Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/mobile",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías móviles · Jhinuk Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/offers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ofertas · Jhinuk Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/policies",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos y juego responsable · Jhinuk Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-16ccea0f6aa8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ambigüedad en las descripciones de juegos de slots: métodos prác…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-8f76b5a1eb11",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Terminología de las slots frente a la paytable real: diferencias…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/frequently-asked-questions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes · Jhinuk Bet · Jhinuk Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/betting-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales · Jhinuk Bet · Jhinuk…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-ox",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Ox — la función de respin hasta ganar y la ficha técnica…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/wild-bandito",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild Bandito: la slot western con cascada de PG Soft — caracterí…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-dragon",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Dragon — la slot de multiplicadores en rodillos de PG So…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/gates-of-olympus",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Gates of Olympus: la slot de Pragmatic Play — lo que se puede ve…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/reader-feedback-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo escribir comentarios útiles · Jhinuk Bet · Jhinuk Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-mouse",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Mouse: la slot 3×3 de PG Soft — función, estadísticas y……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/online-help",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Canales de soporte del proveedor y guía de contacto · Jhinuk Bet…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/butterfly-blossom",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Butterfly Blossom: la slot de PG Soft — reglas verificables y af…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/golden-empire",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Golden Empire: qué puede y qué no puede demostrar la imagen de o…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/mobile/download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificación de la seguridad en las descargas móviles · Jhinuk B…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-gems",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Gems: lista de verificación y análisis de característica…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/madame-destiny",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Madame Destiny: las diferencias que pueden existir entre la fuen…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-rabbit",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Rabbit: el juego de tragamonedas de PG Soft — caracterís…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/wild-west-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild West Gold: la slot del oeste de Pragmatic Play — caracterís…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-snake",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Snake: la serpiente dorada de PG Soft — funciones, datos…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/the-dog-house",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "The Dog House: guía de características e información del juego d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/big-bass-bonanza",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza: características, terminología y datos del jueg…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/ganesha-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ganesha Gold: características del juego de tragamonedas de PG So…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/mahjong-ways",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mahjong Ways — ficha del juego de tragamonedas de PG Soft: casca…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/platform-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar una plataforma de juegos · Jhinuk Bet · Jhinuk Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/starlight-princess",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Starlight Princess: la tragamonedas de cascada con temática de a…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-tiger",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Tiger: reglas, funciones y lista de verificación del lec…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/super-ace",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Super Ace: orden de determinación del resultado, características…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/treasures-of-aztec",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Treasures of Aztec: diferencias entre la información del juego d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/sweet-bonanza",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sweet Bonanza: el juego de slots de Pragmatic Play — característ…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fruit-party",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fruit Party: la slot de clústeres de Pragmatic Play — caracterís…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/sugar-rush",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sugar Rush: el juego de slots de clusters de Pragmatic Play — me…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/pinata-wins",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pinata Wins — análisis de datos y características del juego de s…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/lucky-neko",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lucky Neko: guía de la tragamonedas con cascada de PG Soft y reg…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/boxing-king",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Boxing King: símbolos comunes y símbolos de función — comparació…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/money-coming",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Money Coming: qué versión y qué estudio — identifícalo antes de……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/dragon-hatch",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dragon Hatch: la conexión entre la cuadrícula 5×5, la cascada y……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Jhinuk Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Jhinuk Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lee por separado la política de privacidad de Jhinuk Bet y de 94…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/frequently-asked-questions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes · Jhinuk Bet · Jhinuk Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales · Jhinuk Bet · Jhinuk…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-ox",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Ox — la función de respin hasta ganar y la ficha técnica…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/wild-bandito",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild Bandito: la slot western con cascada de PG Soft — caracterí…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-dragon",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Dragon — la slot de multiplicadores en rodillos de PG So…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/gates-of-olympus",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Gates of Olympus: la slot de Pragmatic Play — lo que se puede ve…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reader-feedback-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo escribir comentarios útiles · Jhinuk Bet · Jhinuk Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso y seguridad de la cuenta · Jhinuk Bet · Jhinuk Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/offer-terms",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía para entender las condiciones de las ofertas · Jhinuk Bet ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-mouse",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Mouse: la slot 3×3 de PG Soft — función, estadísticas y……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Jhinuk Bet · Bonos y estructura de pagos de la… · Jhinuk Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-registration-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lista de verificación para el registro de cuenta · Jhinuk Bet ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/online-help",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Canales de soporte del proveedor y guía de contacto · Jhinuk Bet…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/butterfly-blossom",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Butterfly Blossom: la slot de PG Soft — reglas verificables y af…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/golden-empire",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Golden Empire: qué puede y qué no puede demostrar la imagen de o…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificación de la seguridad en las descargas móviles · Jhinuk B…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-gems",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Gems: lista de verificación y análisis de característica…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/madame-destiny",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Madame Destiny: las diferencias que pueden existir entre la fuen…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-rabbit",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Rabbit: el juego de tragamonedas de PG Soft — caracterís…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/wild-west-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild West Gold: la slot del oeste de Pragmatic Play — caracterís…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-snake",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Snake: la serpiente dorada de PG Soft — funciones, datos…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/the-dog-house",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "The Dog House: guía de características e información del juego d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/big-bass-bonanza",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza: características, terminología y datos del jueg…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ganesha-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ganesha Gold: características del juego de tragamonedas de PG So…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mahjong-ways",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mahjong Ways — ficha del juego de tragamonedas de PG Soft: casca…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/platform-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar una plataforma de juegos · Jhinuk Bet · Jhinuk Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/starlight-princess",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Starlight Princess: la tragamonedas de cascada con temática de a…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-tiger",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Tiger: reglas, funciones y lista de verificación del lec…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/super-ace",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Super Ace: orden de determinación del resultado, características…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/treasures-of-aztec",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Treasures of Aztec: diferencias entre la información del juego d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/sweet-bonanza",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sweet Bonanza: el juego de slots de Pragmatic Play — característ…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fruit-party",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fruit Party: la slot de clústeres de Pragmatic Play — caracterís…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/sugar-rush",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sugar Rush: el juego de slots de clusters de Pragmatic Play — me…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pinata-wins",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pinata Wins — análisis de datos y características del juego de s…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/lucky-neko",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lucky Neko: guía de la tragamonedas con cascada de PG Soft y reg…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/boxing-king",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Boxing King: símbolos comunes y símbolos de función — comparació…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/money-coming",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Money Coming: qué versión y qué estudio — identifícalo antes de……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/terms-of-use",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Jhinuk Bet sitio web informativo: lectura de la política de uso……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/dragon-hatch",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dragon Hatch: la conexión entre la cuadrícula 5×5, la cascada y……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

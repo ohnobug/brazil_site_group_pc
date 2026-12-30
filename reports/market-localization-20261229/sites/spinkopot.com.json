@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 105,
+    "domain": "spinkopot.com",
+    "previous_group": "regional140",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Spin Kopot · El mismo tema en juegos distintos",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-1-entre-a1-y-f6-revisa-a6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 15 créditos en la línea de diamante · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-b2-a-d4-para-superar-la-suma-de-37",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 2a — ¿sustituye a moneda o a Scatter? · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-b-caen-al-quitar-b2-b4-b5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas de 1024 formas — cómo contar las series de campana en 4 rodillos · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-33-puntos-de-d1-a-d6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 5a a 5b con el símbolo corona · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-4-o-mas-compara-d1-con-b6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 4 de la tragamonedas — ¿qué cambia en 4c? · caso de moneda · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-d4-y-e2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo campana de 3d? · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-7-puntos-en-l-con-fila-3-y-columna-c-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 13 a 14 con tres Scatter · estrella en 2b · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-d4-con-24-puntos-de-energia-por-donde-seguir-desde-a1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo limón en 5b? · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-frecuencia-de-9098ae852f6ff30f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar frecuencia de pagos sin perseguir pérdidas · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-frecuencia-de-pagos-con-un-42820065d0c82c6c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir frecuencia de pagos con un presupuesto fijo · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-condiciones-del-bono-con-un-limite-de9ba7175e92e85d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender condiciones del bono con un límite de tiempo · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-porcentaje-de-retorno-rtp-sin-d32126534f7a3a06",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar porcentaje de retorno RTP sin perseguir pérdidas · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-licencia-del-proveedor-sin-perseguir-9d695ddb3ea54534",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar licencia del proveedor sin perseguir pérdidas · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-porcentaje-de-retorno-rtp-antes-de-elegir-un-juego-77839c6b8e81e6ce",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer porcentaje de retorno RTP antes de elegir un juego · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-nivel-de-riesgo-sin-fe8d44ed2cbc7389",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar nivel de riesgo sin perseguir pérdidas · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-metodos-de-pago-en-la-01b3bff5f00ac8bd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar métodos de pago en la computadora · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-porcentaje-de-retorno-rtp-con-un-d9b7672bdadb7af5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante porcentaje de retorno RTP con un límite de tiempo · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-verificacion-del-rng-de-forma-8616d5d1c9e4f5cc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir verificación del RNG de forma responsable · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-como-leer-las-reglas-para-principiantes-em-linguagem-simples-539eae72b3344d0a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild cómo leer las reglas para principiantes em linguagem simples · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-como-leer-las-reglas-sin-perseguir-perdidas-em-linguagem-simples-d76e76eedfe5aa77",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild cómo leer las reglas sin perseguir pérdidas em linguagem simples · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-con-juego-responsable-d14a128b73dc82a8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild con juego responsable · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-con-limite-de-presupuesto-c7cebd4ef1c0072e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild con límite de presupuesto · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-con-un-ejemplo-sencillo-28bbc78260cc71bb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild con un ejemplo sencillo · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-cuando-detenerse-con-juego-responsable-em-linguagem-simples-a1e0be72bb8c6634",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild cuándo detenerse con juego responsable em linguagem simples · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-cuando-detenerse-con-limite-de-presupuesto-em-linguagem-simples-d9c5063ab82696a9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild cuándo detenerse con límite de presupuesto em linguagem simples · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-cuando-detenerse-para-principiantes-em-linguagem-simples-8da5409861a7eaed",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild cuándo detenerse para principiantes em linguagem simples · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-cuando-detenerse-sin-perseguir-perdidas-em-linguagem-simples-f8a00ed3ccc048b1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild cuándo detenerse sin perseguir pérdidas em linguagem simples · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-cuando-detenerse-y-como-entender-sus-reglas-em-linguagem-simples-83212d66e7edd355",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild cuándo detenerse y cómo entender sus reglas em linguagem simples · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-en-el-celular-841f8e188f700937",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild en el celular · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-en-la-computadora-243a90d60b16c593",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild en la computadora · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-para-principiantes-6254946f0ef08ffc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild para principiantes · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-em-linguagem-simples-12cd70cd18aef30d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild por qué el resultado no está garantizado con juego responsable em linguagem simples · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-em-linguagem-simples-478b341b7ba49cdc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild por qué el resultado no está garantizado con límite de presupuesto em linguagem simples · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-por-que-el-resultado-no-esta-garantizado-para-principiantes-em-linguagem-simples-920334061f32b8be",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild por qué el resultado no está garantizado para principiantes em linguagem simples · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-em-linguagem-simples-79a0d16061d6967f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild por qué el resultado no está garantizado sin perseguir pérdidas em linguagem simples · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-que-comparar-con-juego-responsable-em-linguagem-simples-0fc4d563d1cd0a4c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild qué comparar con juego responsable em linguagem simples · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-que-comparar-con-limite-de-presupuesto-em-linguagem-simples-21d27726ac1bfe62",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild qué comparar con límite de presupuesto em linguagem simples · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-que-comparar-para-principiantes-em-linguagem-simples-7f98a2550b3025c0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild qué comparar para principiantes em linguagem simples · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-que-comparar-sin-perseguir-perdidas-em-linguagem-simples-3d026aa82088418c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild qué comparar sin perseguir pérdidas em linguagem simples · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-que-conviene-entender-con-juego-responsable-em-linguagem-simples-e99500a83f262cef",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild qué conviene entender con juego responsable em linguagem simples · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-que-conviene-entender-con-limite-de-presupuesto-em-linguagem-simples-506eceb99751dd2c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild qué conviene entender con límite de presupuesto em linguagem simples · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-que-conviene-entender-para-principiantes-em-linguagem-simples-bbea8cc7b48ed2f7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild qué conviene entender para principiantes em linguagem simples · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-que-conviene-entender-sin-perseguir-perdidas-em-linguagem-simples-e219aed55f2ed70b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild qué conviene entender sin perseguir pérdidas em linguagem simples · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-que-conviene-entender-y-como-entender-sus-reglas-em-linguagem-simples-f9b17c62f4f0a39b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild qué conviene entender y cómo entender sus reglas em linguagem simples · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-que-debe-conocer-el-jugador-25b0ac07566c767c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild que debe conocer el jugador · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-sin-perseguir-perdidas-4eb7bba21a809c18",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild sin perseguir pérdidas · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-y-como-entender-sus-reglas-2f520b8b95b9ab5d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild y cómo entender sus reglas · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-antes-de-elegir-un-juego-08bd0a3e9a801f63",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo antes de elegir un juego · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-como-funciona-con-juego-responsable-lista-de-verificacao-a4cc0ad9d7bb34bc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo cómo funciona con juego responsable lista de verificação · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-como-funciona-con-limite-de-presupuesto-lista-de-verificacao-325ae0206f34cdb9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo cómo funciona con límite de presupuesto lista de verificação · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos sitios, las mismas funciones, versiones distintas: ¿a cuál creer y cómo elegir? · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Tabla de pagos o página de reglas? ¿Cuál leer primero antes de evaluar un juego? · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Volatilidad alta o baja?: qué mide realmente esa palabra? · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/ceffe3181d0c372c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué se ve en las slots de PG Soft y Pragmatic Play al leerlas sin sonido · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/65074681f0e62e7e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer un anuncio de tragamonedas rápidas: compara Samba con Shaolin Soccer · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/37e7a061d188955a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juegos de TaDa Gaming y Spribe de la primera pantalla a la última: qué diferencias saltan a la vista · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/16fd685a5be220d1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Starlight Princess 1000 y Dice de Spribe: en qué se diferencian realmente dos estilos · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/11308bb116df7409",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer la línea de calificación del catálogo de slots: ¿el RTP del 97% garantiza realmente un juego &amp;#x27;suave&amp;#x27;? · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/04a8f2c1312e69f4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "PG Soft y TaDa Gaming: sus juegos se ven iguales, ¿pero funcionan igual? · Spin Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

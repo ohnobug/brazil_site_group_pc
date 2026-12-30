@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 29,
+    "domain": "kusumslots.com",
+    "previous_group": "lt50-bd",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-b-adonde-llega-el-5-de-b2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "6 combinaciones de ancla en una tragamonedas de 243… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-4-o-mas-compara-f3-con-f6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 1 de la tragamonedas — ¿qué… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/la-ruta-mas-barata-a-d4-pasa-por-b2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-c1-y-b2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-3-de-las-16-casillas-empieza-en-c3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 12 créditos en… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-8-puntos-en-l-con-fila-6-y-columna-b-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 12 a 18 con tres… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-35-puntos-de-a2-a-e2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 3 símbolos de… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-3-3-hasta-d4-puedes-superar-45",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 3b — ¿sustituye a trébol o a… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-funcion-de-bono-en-el-celular-4e1ff0ed9d7b5bbc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar función de bono en el… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-volatilidad-de-la-6793fcb26a0dd72a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar volatilidad… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-lectura-de-paytable-sin-perseguir-23ebf764b9e83eb5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir lectura de paytable sin… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-tabla-de-pagos-en-el-celular-b15aea8b9a1e969a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar tabla de pagos en el celular · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-limite-9c4bf155c64900ec",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-limite-de-presupuesto-para-d87257284fbecace",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar límite de presupuesto… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-pausa-durante-el-juego-antes-de-06faee26853c7f4e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir pausa durante el juego… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-rtp-del-juego-con-un-presupuesto-fijo-bd87eee36da2a281",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar RTP del juego con un presupuesto fijo · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-rtp-del-juego-paso-a-paso-bccab73cf1231567",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre RTP del juego paso a… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-maquina-tragamonedas-clasica-en-26920adfbb5a93dc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar máquina tragamonedas… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-tamano-de-la-apuesta-sin-perseguir-perdidas-028720ee1c12c2a5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar tamaño de la apuesta sin perseguir… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-lectura-de-paytable-antes-de-elegir-un-juego-a62694ceeaf909bd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer lectura de paytable antes de elegir un juego · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-limite-de-tiempo-de-juego-80d374edb3327fc3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre límite de tiempo de… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-proteccion-de-datos-3cd7741d376fcc08",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar protección de… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-simbolos-de-bono-de-forma-4f667f3f7f73dffc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar símbolos de bono de forma… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-metodos-de-pago-52c79dfacb3a5ce6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar métodos de… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-seguridad-de-la-cuenta-antes-450043205df27312",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre seguridad de la cuenta… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-jackpot-progresivo-paso-a-paso-4dc42d68b01b838f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar jackpot progresivo paso a… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-licencia-del-proveedor-con-un-4fe041d16b22cb00",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar licencia del proveedor con un… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-reglas-de-las-tragamonedas-para-principiantes-e6cdd921612c69e3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar reglas de las tragamonedas para… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-simbolo-wild-para-principiantes-c9d38f2f40540442",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre símbolo wild para… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-reglas-de-las-tragamonedas-e9f757bd9c01d333",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre reglas de las… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-historial-de-la-sesion-con-un-539eea1dddafd237",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar historial de la sesión… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-proteccion-de-datos-para-principiantes-08c4d468045b3084",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir protección de datos para… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-simbolo-scatter-5910f982bb8a7ea6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar símbolo… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-funcion-de-bono-en-la-computadora-80be8cb2fcf49a03",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante función de bono en la computadora · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tamano-de-la-apuesta-con-un-limite-de-tiempo-654b28d6c784058f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer tamaño de la apuesta con un límite de tiempo · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tabla-de-pagos-sin-perseguir-perdidas-be6fbcec5d56576b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer tabla de pagos sin perseguir pérdidas · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-eleccion-de-juegos-de-forma-responsable-2d7f682aea487f47",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar elección de juegos de forma… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-juego-de-demostracion-sin-f0b6f04555573a91",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar juego de demostración sin… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-limite-de-tiempo-de-juego-de-forma-responsable-955ee010f1a35b8a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar límite de tiempo de juego de forma… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Kusum Slots · Guía de la plataforma 522bet y sus… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/shark-bounty",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Shark Bounty: la tragamonedas de video de PG Soft —… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/payment-methods",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificación de pagos y registro de transacciones ·… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/offer-terms",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía para entender los términos de las ofertas ·… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/the-dog-house",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "The Dog House: la tragamonedas de video de Pragmatic… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/dragon-hatch",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dragon Hatch: información y comparación del video… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/frequently-asked-questions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes y respuestas — guía informativa… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reader-feedback-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo enviar comentarios útiles · Kusum Slots · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidad y estadísticas de visitas · Kusum Slots · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/safer-play",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juego consciente y lectura informada · Kusum Slots · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/contact-and-help",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de contacto y ayuda · Kusum Slots · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificación de seguridad de las descargas en el… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/terms-of-use",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de uso · Kusum Slots, sitio web informativo · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/about-the-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Kusum Slots · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/support-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Los canales de atención de 522bet: cómo distinguir lo… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Comparación entre apuestas simples y múltiples y su… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso a la cuenta y seguridad · Kusum Slots · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-registration-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lista de verificación para el registro de cuenta ·… · Kusum Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

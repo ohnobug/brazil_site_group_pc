@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 98,
+    "domain": "spinbokul.com",
+    "previous_group": "regional140",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Spin Bokul · Cómo reconocer los símbolos dobles",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-3-entre-a1-y-f6-revisa-a5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 17 créditos en la línea de moneda · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-6-o-mas-compara-d1-con-b5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 2 de la tragamonedas — ¿qué cambia en 2a? · caso de llave · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/la-ruta-mas-barata-a-e5-pasa-por-d3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con ancla y concha — ¿dónde se corta la línea? · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-b1-y-c3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo corona de 1b? · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-f-caen-al-quitar-f4-f5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "24 combinaciones de cereza en una tragamonedas de 243 formas · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-13-puntos-en-l-con-fila-2-y-columna-d-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 8 a 12 con tres Scatter · cereza en 1c · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-25-puntos-de-a4-a-d4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 5 símbolos de rubí y estrella cae en 5c · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-2-2-hasta-f6-puedes-superar-34",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild y Scatter en la tragamonedas — la línea de ancla y la casilla 2b · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-funcion-e09de25b4ccccdb9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar función de bono con un presupuesto fijo · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-frecuencia-de-pagos-con-un-presupuesto-fijo-64c1437c6e8ee82e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar frecuencia de pagos con un presupuesto fijo · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-reglas-de-las-1a7ed8f28ebece5d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar reglas de las tragamonedas con un ejemplo sencillo · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-lineas-de-pago-en-la-computadora-b650d86fd82c3e5c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar líneas de pago en la computadora · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-proteccion-de-datos-paso-a-paso-575d0ebca18711fc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar protección de datos paso a paso · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-como-leer-las-reglas-con-juego-responsable-lista-de-verificacao-ea366eb5aef3857d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto cómo leer las reglas con juego responsable lista de verificação · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-como-leer-las-reglas-con-limite-de-presupuesto-lista-de-verificacao-8d48a3614f181bfa",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto cómo leer las reglas con límite de presupuesto lista de verificação · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-como-leer-las-reglas-para-principiantes-lista-de-verificacao-1aa61c17d59d2da3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto cómo leer las reglas para principiantes lista de verificação · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-como-leer-las-reglas-sin-perseguir-perdidas-lista-de-verificacao-5c0dc057af0685c5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto cómo leer las reglas sin perseguir pérdidas lista de verificação · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-con-juego-responsable-b80bad78f3c95adb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto con juego responsable · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-con-limite-de-presupuesto-3985ec0aed9022c4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto con límite de presupuesto · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-con-un-ejemplo-sencillo-3881808f0f844fa5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto con un ejemplo sencillo · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-cuando-detenerse-con-juego-responsable-lista-de-verificacao-e1da9239e5f2d61c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto cuándo detenerse con juego responsable lista de verificação · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-cuando-detenerse-con-limite-de-presupuesto-lista-de-verificacao-e20e8b170d0d90e7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto cuándo detenerse con límite de presupuesto lista de verificação · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-cuando-detenerse-para-principiantes-lista-de-verificacao-a6c41c2ccf6ae00b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto cuándo detenerse para principiantes lista de verificação · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-cuando-detenerse-sin-perseguir-perdidas-lista-de-verificacao-d1c146d8566daf89",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto cuándo detenerse sin perseguir pérdidas lista de verificação · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-cuando-detenerse-y-como-entender-sus-reglas-lista-de-verificacao-5d76a912a202ea02",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto cuándo detenerse y cómo entender sus reglas lista de verificação · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-en-el-celular-457d40eddf593179",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto en el celular · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-en-la-computadora-cd3a3ed10d65d642",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto en la computadora · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-para-principiantes-31d75fb585d3780c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto para principiantes · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-lista-de-verificacao-68848081e1e65948",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto por qué el resultado no está garantizado con juego responsable lista de verificação · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-lista-de-verificacao-c9322d3ee18d84c5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto por qué el resultado no está garantizado con límite de presupuesto lista de verificação · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-por-que-el-resultado-no-esta-garantizado-para-principiantes-lista-de-verificacao-4a8f9ea6b47e1fce",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto por qué el resultado no está garantizado para principiantes lista de verificação · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-lista-de-verificacao-fef449eaecdf5111",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto por qué el resultado no está garantizado sin perseguir pérdidas lista de verificação · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-que-comparar-con-juego-responsable-lista-de-verificacao-7a2f8e794a4f5c2b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto qué comparar con juego responsable lista de verificação · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-que-comparar-con-limite-de-presupuesto-lista-de-verificacao-b018aea7b03991c9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto qué comparar con límite de presupuesto lista de verificação · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-que-comparar-para-principiantes-lista-de-verificacao-5686591ef63fb18c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto qué comparar para principiantes lista de verificação · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-que-comparar-sin-perseguir-perdidas-lista-de-verificacao-48478b6d97a7a585",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto qué comparar sin perseguir pérdidas lista de verificação · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-que-conviene-entender-con-juego-responsable-lista-de-verificacao-e4c298acbe3890ee",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto qué conviene entender con juego responsable lista de verificação · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-que-conviene-entender-con-limite-de-presupuesto-lista-de-verificacao-079c16c4b14f62d7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto qué conviene entender con límite de presupuesto lista de verificação · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-que-conviene-entender-para-principiantes-lista-de-verificacao-a28b6168d7058e04",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto qué conviene entender para principiantes lista de verificação · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-que-conviene-entender-sin-perseguir-perdidas-lista-de-verificacao-79d9508be2ecfa00",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto qué conviene entender sin perseguir pérdidas lista de verificação · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-que-conviene-entender-y-como-entender-sus-reglas-lista-de-verificacao-fada0f29e955d0df",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto qué conviene entender y cómo entender sus reglas lista de verificação · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-que-debe-conocer-el-jugador-f4fad6ce43a36985",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto que debe conocer el jugador · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-sin-perseguir-perdidas-0b07a16749a632fc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto sin perseguir pérdidas · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-y-como-entender-sus-reglas-24d709a5e7bec57e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer límite de presupuesto y cómo entender sus reglas · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-lineas-de-pago-antes-de-elegir-un-juego-adcb74dcf9f9a111",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer líneas de pago antes de elegir un juego · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Una reseña no basta: una regla sencilla para cruzar la misma afirmación en dos fuentes · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Por dónde empezar a leer una paytable: símbolos, líneas o valores? · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Por qué conviene conocer la volatilidad antes de entender el ritmo de un juego? · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/f03ab0a7f73b43e9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificar las afirmaciones del chat de grupo: qué puedes comprobar tú mismo en Double Fortune · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/e66b84f3ec5406f2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Double Fortune con red débil: qué significa realmente el símbolo doble · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/b52b62be72cff4a7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "La lógica de dividir un presupuesto grande: el cálculo de los cortes de sesión en Double Fortune · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/adceec9b39b4024a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo un símbolo de Double Fortune cuenta como dos: el cálculo interno y sus límites · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/a16009a3b26ae8e4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Cómo funcionan realmente los símbolos dobles de Double Fortune? Explicado con un ejemplo real · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/8f09ae9fcbc674f5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Práctica para leer Double Fortune en la lista de un lobby: 8.º en RTP pero 1.º en premio máximo · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/722963c57983ff0a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué verificar antes de encontrar Double Fortune · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/6981f7f99c221d56",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer la pantalla de Double Fortune: qué significan realmente el símbolo doble y el scatter · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/62fcc5d14d2919c5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué enseña y qué no enseña el modo de práctica de Double Fortune · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/4a5fa2702863e43f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos lecturas de la doble fortuna: la historia de Wang Anshi frente al diseño de Double Fortune · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/166520f4af28967a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer los rodillos de Double Fortune: lo que ves en pantalla y lo que ocurre en las reglas · Spin Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

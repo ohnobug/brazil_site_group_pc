@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 36,
+    "domain": "mindanaoslots.com",
+    "previous_group": "lt50-ph",
+    "previous_language": "en-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-7-o-mas-compara-e1-con-d5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 1 de la tragamonedas — ¿qué… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-d5-y-c3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-d5-a-e6-para-superar-la-suma-de-32",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 4b — ¿sustituye a limón o a… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-c-caen-al-quitar-c3-c4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas de 243 formas — cómo contar las series… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-4-de-las-16-casillas-empieza-en-b4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 31 créditos en… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-14-puntos-en-l-con-fila-2-y-columna-c-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 3 a 9 con tres… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-d4-con-24-puntos-de-energia-por-donde-seguir-desde-c1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-21-puntos-de-c1-a-c4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 4a a 4b con el… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-saldo-de-juego-de-forma-responsable-0e977bd16df80857",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender saldo de juego de forma… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-tabla-de-pagos-con-un-presupuesto-fijo-dfa6616bc695b050",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante tabla de pagos con un… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-tragamonedas-en-linea-con-un-1babe8ecaaabf1c7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir tragamonedas en línea con un… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-60ee0842a46b6c4f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-eleccion-de-juegos-antes-de-dcfd21256dad7374",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar elección de juegos antes de… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-condiciones-del-bono-antes-de-elegir-un-juego-7206c22246f21b76",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar condiciones del bono antes de elegir un… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-condiciones-del-bono-con-un-limite-de-tiempo-f4935dba1b0b7b38",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar condiciones del bono con un límite de… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-premio-progresivo-de-forma-responsable-f5a0c003145d2fce",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer premio progresivo de forma responsable · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-juego-de-demostracion-paso-a-paso-f610d483cb88a32d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar juego de demostración paso… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-volatilidad-para-principiantes-0e204431ecea6c06",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar volatilidad para principiantes · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-volatilidad-de-la-d00e365c8a24071c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre volatilidad de la… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-porcentaje-de-retorno-a27e1064e573f830",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar porcentaje de… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-rtp-del-af26b25d828f4421",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-simbolo-scatter-con-un-ejemplo-14435cc45d82153a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre símbolo scatter con un… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-saldo-de-juego-antes-de-e8e8d980264301de",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre saldo de juego antes… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-premio-progresivo-en-el-celular-6125dddbf7bf32a4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer premio progresivo en el celular · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-historial-de-la-sesion-paso-a-paso-d196a86406df551f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir historial de la sesión paso a paso · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-juego-de-demostracion-con-un-ejemplo-dc5fc9a444d8a646",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir juego de demostración con un… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-tragamonedas-en-linea-en-la-fc5dd6eea591a95a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre tragamonedas en línea… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-tragamonedas-de-video-paso-a-455ea69429b09cba",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre tragamonedas de video… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-jackpot-progresivo-paso-a-paso-d4faea33682dbd67",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir jackpot progresivo paso a… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-seguridad-de-la-cuenta-en-la-computadora-76def0e1d96ac970",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar seguridad de la cuenta en la computadora · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-volatilidad-de-la-8ad772290267dd6c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar volatilidad de la… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-metodos-de-pago-paso-a-paso-10fbdd0a7c77bc0f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar métodos de pago paso a paso · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-proteccion-de-datos-con-un-ea219495fca2b730",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir protección de datos con un… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-eleccion-de-juegos-f9578a6eaf65067d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar elección de… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-giros-gratis-con-un-limite-de-tiempo-ce9c22e8738e9342",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar giros gratis con un límite de tiempo · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-saldo-de-juego-con-un-4b1ad02cf929065f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar saldo de juego con un… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-compra-de-funciones-con-un-ejemplo-e898fa6020af4109",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir compra de funciones con un… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-metodos-de-pago-503058d77cc58bba",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar métodos de… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-simbolo-wild-paso-52b645e8bfecf673",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar símbolo… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mindanao Slots · Guías de juegos para México · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/gem-saviour-sword",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Gem Saviour Sword: especificaciones, funciones y cómo… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/payment-checks-and-transaction-records",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "La nota de PIX de 777rr: etiquetas de depósito, CPF y… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-terms-and-personal-limits",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales: entender… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preparing-useful-feedback",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo preparar comentarios útiles para guías de slots · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/safer-play-and-informed-reading",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juego más seguro y lectura informada · Mindanao Slots · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/understanding-offer-conditions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Entender las condiciones de las ofertas · Mindanao… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/contact-and-help-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de contacto y ayuda · Mindanao Slots · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-registration-checklist",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lista de verificación para el registro de cuenta ·… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/checking-mobile-download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificar la seguridad de las descargas móviles ·… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/finding-provider-support",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Encontrar soporte del proveedor: lo que revela una… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/using-this-information-website",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Uso de este sitio de información · Mindanao Slots · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/questions-and-answers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas y respuestas sobre mecánicas de slots: una… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/about-this-information-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Mindanao Slots · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/chocolate-deluxe",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Chocolate Deluxe de PG Soft: una guía de la página… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access-and-security",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso a la cuenta y seguridad: lo que muestra la… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-and-visit-statistics",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidad y estadísticas de visitas en Mindanao… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/dragon-legend",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dragon Legend de PG Soft: una lista de verificación… · Mindanao Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

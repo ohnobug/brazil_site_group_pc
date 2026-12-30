@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 69,
+    "domain": "reeldapithapon.com",
+    "previous_group": "regional140",
+    "previous_language": "fil-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Reel Dapithapon · ¿Qué muestra el modo demo?",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-d-adonde-llega-el-4-de-d1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "8 combinaciones de cereza en una tragamonedas de 1024 formas · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-3-entre-a1-y-f6-revisa-a6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 17 créditos en la línea de uva · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-5-o-mas-compara-f5-con-e4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 1 de la tragamonedas — ¿qué cambia en 1c? · caso de moneda · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-d1-a-e2-para-superar-la-suma-de-24",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild y Scatter en la tragamonedas — la línea de rubí y la casilla 4a · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-20-puntos-en-l-con-fila-2-y-columna-f-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 8 a 15 con tres Scatter · corona en 2c · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-25-puntos-de-a2-a-e2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 3a a 3b con el símbolo sol · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/la-ruta-mas-barata-a-e5-pasa-por-e1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con corona y moneda — ¿dónde se corta la línea? · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-c2-y-a4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo uva de 2a? · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-tamano-de-la-apuesta-con-un-7a96bc73bb4349bd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir tamaño de la apuesta con un presupuesto fijo · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-volatilidad-con-un-39552826bd5dd961",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar volatilidad con un límite de tiempo · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-funcion-de-bono-antes-059fafd785eacc95",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar función de bono antes de elegir un juego · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-tabla-5432a0b59f2059f8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar tabla de pagos sin perseguir pérdidas · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funciones-para-principiantes-3ebacdf6f77719cd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer compra de funciones para principiantes · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-cluster-pays-con-001fbbd0388611de",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar cluster pays con un presupuesto fijo · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-limite-de-tiempo-de-juego-con-un-6644c026266dbfc1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir límite de tiempo de juego con un presupuesto fijo · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-rtp-del-juego-para-principiantes-e2f3d0dd406adf85",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar RTP del juego para principiantes · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-juego-de-demostracion-sin-perseguir-perdidas-505f840b4c8a9deb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar juego de demostración sin perseguir pérdidas · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-rtp-del-juego-con-un-limite-de-tiempo-ae32e47a0535ea60",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar RTP del juego con un límite de tiempo · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-cuando-detenerse-y-como-entender-sus-reglas-explicacao-completa-44369a17bf8f2cbf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto cuándo detenerse y cómo entender sus reglas explicação completa · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-en-el-celular-1a0c3dd5af0b40f3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto en el celular · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-en-la-computadora-0a8f5e817a8dd114",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto en la computadora · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-para-principiantes-d4e84229eb6a7a46",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto para principiantes · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-explicacao-completa-d27ddec695af9044",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto por qué el resultado no está garantizado con juego responsable explicação completa · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-explicacao-completa-e96519849f38d936",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto por qué el resultado no está garantizado con límite de presupuesto explicação completa · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-por-que-el-resultado-no-esta-garantizado-para-principiantes-explicacao-completa-58ff81d13f4e3df3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto por qué el resultado no está garantizado para principiantes explicação completa · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-explicacao-completa-84f8f153ffdde871",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto por qué el resultado no está garantizado sin perseguir pérdidas explicação completa · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-que-comparar-con-juego-responsable-explicacao-completa-6d7056de53c29b6a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto qué comparar con juego responsable explicação completa · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-que-comparar-con-limite-de-presupuesto-explicacao-completa-31452c8b5e998cf4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto qué comparar con límite de presupuesto explicação completa · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-que-comparar-para-principiantes-explicacao-completa-d48036c6df36f660",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto qué comparar para principiantes explicação completa · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-que-comparar-sin-perseguir-perdidas-explicacao-completa-e09f0e9f5227837a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto qué comparar sin perseguir pérdidas explicação completa · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-que-conviene-entender-con-juego-responsable-explicacao-completa-d8ab0e3a7dc0d8d8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto qué conviene entender con juego responsable explicação completa · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-que-conviene-entender-con-limite-de-presupuesto-explicacao-completa-902240a4b0508313",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto qué conviene entender con límite de presupuesto explicação completa · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-que-conviene-entender-para-principiantes-explicacao-completa-46ffdfff42e43bda",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto qué conviene entender para principiantes explicação completa · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-que-conviene-entender-sin-perseguir-perdidas-explicacao-completa-e3881b336347e738",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto qué conviene entender sin perseguir pérdidas explicação completa · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-que-conviene-entender-y-como-entender-sus-reglas-explicacao-completa-9087e58f17914523",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto qué conviene entender y cómo entender sus reglas explicação completa · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-que-debe-conocer-el-jugador-fe7c56fec791b02a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto que debe conocer el jugador · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-sin-perseguir-perdidas-329872230b800ecf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto sin perseguir pérdidas · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-limite-de-presupuesto-y-como-entender-sus-reglas-465ae06c961db33f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar límite de presupuesto y cómo entender sus reglas · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-antes-de-elegir-un-juego-c95d5c8ed7d5246e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago antes de elegir un juego · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-como-funciona-con-juego-responsable-antes-de-definir-o-orcamento-61ebc1484d73dffd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago cómo funciona con juego responsable antes de definir o orçamento · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-como-funciona-con-limite-de-presupuesto-antes-de-definir-o-orcamento-eea56b8867415fb5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago cómo funciona con límite de presupuesto antes de definir o orçamento · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-como-funciona-para-principiantes-antes-de-definir-o-orcamento-3bf80003db5ceec1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago cómo funciona para principiantes antes de definir o orçamento · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-como-funciona-sin-perseguir-perdidas-antes-de-definir-o-orcamento-d377412f38d8f353",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago cómo funciona sin perseguir pérdidas antes de definir o orçamento · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-como-funciona-y-como-entender-sus-reglas-antes-de-definir-o-orcamento-cd218cf548cb637d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago cómo funciona y cómo entender sus reglas antes de definir o orçamento · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-como-leer-las-reglas-con-juego-responsable-antes-de-definir-o-orcamento-a3cc1c5787b71573",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago cómo leer las reglas con juego responsable antes de definir o orçamento · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-como-leer-las-reglas-con-limite-de-presupuesto-antes-de-definir-o-orcamento-508a81f29489b65a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago cómo leer las reglas con límite de presupuesto antes de definir o orçamento · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-como-leer-las-reglas-para-principiantes-antes-de-definir-o-orcamento-ec52317195336de0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago cómo leer las reglas para principiantes antes de definir o orçamento · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-como-leer-las-reglas-sin-perseguir-perdidas-antes-de-definir-o-orcamento-8275f48b674969a8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago cómo leer las reglas sin perseguir pérdidas antes de definir o orçamento · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-con-juego-responsable-77f6b6931e20b639",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago con juego responsable · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-con-limite-de-presupuesto-9d0cfb4e28c12c92",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago con límite de presupuesto · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué una sola reseña no basta: cómo contrastar la afirmación en dos fuentes · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer la paytable sin adivinar: símbolos, líneas y valores en una sola pantalla · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Por qué importa la volatilidad antes de juzgar la velocidad del juego? · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/e8fe3f01fc5f59b3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué no hay que creer en un Fortune Rabbit &#x27;caliente&#x27;: pruébalo en la versión demo · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/88828c0db3f51337",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Una sola sesión de demo de Fortune Rabbit o Money Coming: ¿qué se puede afirmar realmente? · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/6f1274df0fa0c563",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "No es una &#x27;hora de suerte&#x27; la que gana en Fortune Rabbit — revisa el RNG, no el reloj · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/6c3b78efc7c2607e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Rabbit en celular: ¿qué se ve realmente en el modo demo? · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/5ce24276f8885a0f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer la pantalla demo de Fortune Rabbit: qué información es real y qué no · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/352736dece280c68",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo ver en la demo de Fortune Rabbit el juego real en el celular · Reel Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

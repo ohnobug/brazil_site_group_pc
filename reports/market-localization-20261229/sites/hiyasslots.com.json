@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 22,
+    "domain": "hiyasslots.com",
+    "previous_group": "lt50-ph",
+    "previous_language": "en-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Hiyas Slots · Lee más allá de la primera impresión.",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Todas las lecturas · Hiyas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juegos · Hiyas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías · Hiyas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/accounts",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Seguridad de la cuenta · Hiyas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/mobile",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías móviles · Hiyas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/offers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ofertas · Hiyas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/payments",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de pagos · Hiyas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/policies",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos y juego responsable · Hiyas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-d-adonde-llega-el-3-de-d1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas de 243 formas — cómo contar las series de sol en 3……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-5-o-mas-compara-e4-con-c4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 2 de la tragamonedas — ¿qué cambia en……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-b5-y-c2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo concha…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-5-de-las-25-casillas-empieza-en-a2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 27 créditos en la línea de…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-22-puntos-en-l-con-fila-5-y-columna-b-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 11 a 14 con tres Scatter ·……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-35-puntos-de-e1-a-e5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 1a a 1b con el símbolo sol · Hiy…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-3-3-hasta-d4-puedes-superar-47",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild y Scatter en la tragamonedas — la línea de trébol y la casi…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-f6-con-35-puntos-de-energia-por-donde-seguir-desde-b4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo uva en……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-eleccion-de-juegos-en-el-celular-bb5080c17a571d74",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante elección de juegos en el celular · Hiyas S…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-limite-de-presupuesto-paso-a-paso-d06f7ff2ba19fbbb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante límite de presupuesto paso a paso · Hiyas…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-tragamonedas-en-linea-con-un-5c84853eea147b71",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir tragamonedas en línea con un límite de…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-registro-del-presupuesto-sin-perseguir-perdidas-0e743d22e4e371c6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer registro del presupuesto sin perseguir pérdidas · Hiya…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-giros-39adbca7c52c3055",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar giros gratis…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-licencia-del-proveedor-a58543e3dc2c8f7e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar licencia del proveedor con u…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-tabla-de-pagos-sin-perseguir-45dcbc30710dc38f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir tabla de pagos sin perseguir pérdidas…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-licencia-del-proveedor-con-un-4e31689460c3c67f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante licencia del proveedor con un presupuesto……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-porcentaje-de-retorno-rtp-con-007016157e642cc0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar porcentaje de retorno RTP con un pre…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-tragamonedas-en-linea-antes-8049df58698b46a7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre tragamonedas en línea antes de el…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-licencia-del-proveedor-con-un-d675e69daad9d4f1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender licencia del proveedor con un presupuesto…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-tiempo-de-juego-para-principiantes-c2cf3803ad043696",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer límite de tiempo de juego para principiantes · Hiyas S…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-05f06d1812ea",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo escribir comentarios útiles sobre una plataforma de juegos……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-e4f834e32c61",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer la descripción de un juego de slots sin confundir pala…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/anubis-wrath",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Anubis Wrath: cómo funcionan los símbolos ordinarios y los de fu…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/bigger-bass-bonanza",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Bigger Bass Bonanza de Pragmatic Play: cómo la interfaz del jueg…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/hip-hop-panda",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía de la slot Hip Hop Panda: la mecánica Chain Combo de PG Sof…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/questions-and-answers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas y respuestas · Hiyas Slots · Hiyas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/about-this-information-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Hiyas Slots · Hiyas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/preparing-useful-feedback",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo preparar comentarios útiles · Hiyas Slots · Hiyas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/betting-terms-and-personal-limits",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales · Hiyas Slots · Hiyas…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/mobile/checking-mobile-download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Seguridad de acceso móvil: revisa la dirección, la solicitud y e…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/finding-provider-support",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar las descripciones del juego base y de las funcione…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Hiyas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Hiyas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Hiyas Slots · Guías de juegos para México · Hiyas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/anubis-wrath",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Anubis Wrath: cómo funcionan los símbolos ordinarios y los de fu…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/bigger-bass-bonanza",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Bigger Bass Bonanza de Pragmatic Play: cómo la interfaz del jueg…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/hip-hop-panda",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía de la slot Hip Hop Panda: la mecánica Chain Combo de PG Sof…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/payment-checks-and-transaction-records",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "PIX de 55sim: pasos de depósito, retiros con CPF propio y límite…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/questions-and-answers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas y respuestas · Hiyas Slots · Hiyas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/about-this-information-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Hiyas Slots · Hiyas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preparing-useful-feedback",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo preparar comentarios útiles · Hiyas Slots · Hiyas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-and-visit-statistics",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidad y estadísticas de visitas · Hiyas Slots · Hiyas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/safer-play-and-informed-reading",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juego más seguro y lectura informada · Hiyas Slots · Hiyas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/contact-and-help-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de contacto y ayuda de Hiyas Slots · Hiyas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-terms-and-personal-limits",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales · Hiyas Slots · Hiyas…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/understanding-offer-conditions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo entender las condiciones de las ofertas · Hiyas Slots · Hiy…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-registration-checklist",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lista de verificación para el registro de cuenta · Hiyas Slots ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/checking-mobile-download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Seguridad de acceso móvil: revisa la dirección, la solicitud y e…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access-and-security",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso a la cuenta y seguridad: lee la fuente con cuidado antes……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/finding-provider-support",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar las descripciones del juego base y de las funcione…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/using-this-information-website",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar este sitio de información · Hiyas Slots · Hiyas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

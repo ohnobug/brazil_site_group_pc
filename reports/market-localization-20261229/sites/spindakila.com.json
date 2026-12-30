@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 100,
+    "domain": "spindakila.com",
+    "previous_group": "regional140",
+    "previous_language": "fil-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Spin Dakila · ¿Por qué vuelven a caer los símbolos?",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-9-entre-a1-y-e5-revisa-c4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 16 créditos en la línea de diamante · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-b4-a-c5-para-superar-la-suma-de-22",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 3c — ¿sustituye a diamante o a Scatter? · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-f6-con-52-puntos-de-energia-por-donde-seguir-desde-a1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo sol en 3a? · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-f-adonde-llega-el-6-de-f2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "3 combinaciones de rosa en una tragamonedas de 243 formas · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-7-o-mas-compara-f1-con-f6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 1 de la tragamonedas — ¿qué cambia en 1c? · caso de corona · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-e1-y-a6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo trébol de 2b? · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-21-puntos-en-l-con-fila-4-y-columna-e-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 12 a 16 con tres Scatter · diamante en 3c · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-28-puntos-de-d1-a-d4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 1a a 1b con el símbolo concha · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-cluster-ef8c480e1d497f8c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar cluster pays antes de elegir un juego · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-tragamonedas-de-video-para-1ec6b06a84e76e1a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre tragamonedas de video para principiantes · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-verificacion-del-rng-en-la-computadora-14dca4876c662013",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir verificación del RNG en la computadora · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-jackpot-progresivo-con-un-ejemplo-34a005306b5c7fa5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir jackpot progresivo con un ejemplo sencillo · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-cluster-pays-en-el-celular-b5b6e8277f2e77e0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir cluster pays en el celular · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-lineas-de-pago-que-conviene-entender-y-como-entender-sus-reglas-em-linguagem-simples-2b7a09e8bf73d775",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer líneas de pago qué conviene entender y cómo entender sus reglas em linguagem simples · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-lineas-de-pago-que-debe-conocer-el-jugador-3514c3c2465b8974",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer líneas de pago que debe conocer el jugador · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-lineas-de-pago-sin-perseguir-perdidas-fcf51de124c2e006",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer líneas de pago sin perseguir pérdidas · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-lineas-de-pago-y-como-entender-sus-reglas-c7fa5629c9532082",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer líneas de pago y cómo entender sus reglas · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-antes-de-elegir-un-juego-91df0c2aa45feb6f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas antes de elegir un juego · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-como-funciona-con-juego-responsable-em-linguagem-simples-60dd9c425e2c8d19",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas cómo funciona con juego responsable em linguagem simples · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-como-funciona-con-limite-de-presupuesto-em-linguagem-simples-aee123382883b2c1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas cómo funciona con límite de presupuesto em linguagem simples · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-como-funciona-para-principiantes-em-linguagem-simples-8f2409048fb3c082",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas cómo funciona para principiantes em linguagem simples · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-como-funciona-sin-perseguir-perdidas-em-linguagem-simples-c14199062f7dbbd2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas cómo funciona sin perseguir pérdidas em linguagem simples · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-como-funciona-y-como-entender-sus-reglas-em-linguagem-simples-7161b9e9a9c86aa2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas cómo funciona y cómo entender sus reglas em linguagem simples · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-como-leer-las-reglas-con-juego-responsable-em-linguagem-simples-ba1d73cf75fdae48",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas cómo leer las reglas con juego responsable em linguagem simples · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-como-leer-las-reglas-con-limite-de-presupuesto-em-linguagem-simples-30cffbe34078f3fb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas cómo leer las reglas con límite de presupuesto em linguagem simples · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-como-leer-las-reglas-para-principiantes-em-linguagem-simples-be0ed718571c1005",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas cómo leer las reglas para principiantes em linguagem simples · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-como-leer-las-reglas-sin-perseguir-perdidas-em-linguagem-simples-3c2350505bc4cc3f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas cómo leer las reglas sin perseguir pérdidas em linguagem simples · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-con-juego-responsable-cf742ff20efc9d34",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas con juego responsable · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-con-limite-de-presupuesto-bf89a66d98614bc6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas con límite de presupuesto · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-con-un-ejemplo-sencillo-282ef24154f03e53",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas con un ejemplo sencillo · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-cuando-detenerse-con-juego-responsable-em-linguagem-simples-a6dbb24f00c03d6b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas cuándo detenerse con juego responsable em linguagem simples · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-cuando-detenerse-con-limite-de-presupuesto-em-linguagem-simples-02471071cae6a807",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas cuándo detenerse con límite de presupuesto em linguagem simples · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-cuando-detenerse-para-principiantes-em-linguagem-simples-4b3c830e025317cb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas cuándo detenerse para principiantes em linguagem simples · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-cuando-detenerse-sin-perseguir-perdidas-em-linguagem-simples-773a14d860748fdd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas cuándo detenerse sin perseguir pérdidas em linguagem simples · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-cuando-detenerse-y-como-entender-sus-reglas-em-linguagem-simples-a05e18ffcb5c16f0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas cuándo detenerse y cómo entender sus reglas em linguagem simples · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-en-el-celular-69968250b0eaf385",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas en el celular · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-en-la-computadora-cf9f666c10c82583",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas en la computadora · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-para-principiantes-af685ae78e81bb68",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas para principiantes · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-em-linguagem-simples-0aab0aaf79aaa1ae",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas por qué el resultado no está garantizado con juego responsable em linguagem simples · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-em-linguagem-simples-b108848ee38676d0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas por qué el resultado no está garantizado con límite de presupuesto em linguagem simples · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-por-que-el-resultado-no-esta-garantizado-para-principiantes-em-linguagem-simples-89b5b64cdf2ed089",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas por qué el resultado no está garantizado para principiantes em linguagem simples · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-em-linguagem-simples-6a49d95492fb663b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas por qué el resultado no está garantizado sin perseguir pérdidas em linguagem simples · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-que-comparar-con-juego-responsable-em-linguagem-simples-747b7f0f17f34023",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas qué comparar con juego responsable em linguagem simples · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-que-comparar-con-limite-de-presupuesto-em-linguagem-simples-c4ad2e4831af4de9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas qué comparar con límite de presupuesto em linguagem simples · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-maquina-tragamonedas-que-comparar-para-principiantes-em-linguagem-simples-33b88b2447716575",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer máquina tragamonedas qué comparar para principiantes em linguagem simples · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué una sola reseña no basta: cómo contrastar una afirmación en dos fuentes · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer la paytable sin adivinar: símbolo, líneas y valor en una sola pantalla · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Por qué importa la volatilidad antes de juzgar el ritmo de juego? · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/dd3ac83a07c667c5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Hay que leer las reglas del bonus de Gates of Olympus en el celular? Un detalle que siempre se pasa por alto · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/c3d06340bbd7f25d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué un giro en Gates of Olympus no termina de inmediato · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/a825be3d169b68d5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Cascada en Gates of Olympus: un giro nuevo o sigue formando parte del mismo? · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/9b00417f83512b92",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Gates of Olympus: qué ocurre con los huecos y qué hay de cierto en las tablas de apuestas · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/7e1243ad13dc6833",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Gates of Olympus: cómo funciona la caída de símbolos desde la primera pantalla hasta la última · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/62ad4a505446a82a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Vuelve a leer los antiguos &amp;#x27;tips&amp;#x27; de Gates of Olympus: ejercicio para poner a prueba los consejos · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/56d52ce3a38b8d7d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Cuándo se convierte en Wild la ficha dorada en Mahjong Ways 2? El orden correcto de los eventos · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/485858ce57bdf9ac",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Por qué el orbe de 100x en Gates of Olympus no paga de inmediato? Una explicación · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/3bcd15cebc3e7a02",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sweet Bonanza: cómo verificar el RTP y la mecánica antes de creer en las afirmaciones · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/2787e3a2b7757e85",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Gates of Olympus free spins: ¿es fiable la demo frente al juego real? · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/1d49cfa7efe5c4bd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "&quot;¡El premio es más grande si juegas Aviamasters!&quot; — ¿qué tan cierto es este reclamo? · Spin Dakila",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

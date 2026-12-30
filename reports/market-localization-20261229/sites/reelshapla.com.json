@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 81,
+    "domain": "reelshapla.com",
+    "previous_group": "regional140",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Reel Shapla · ¿Cuántas veces quedan?",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-6-o-mas-compara-c6-con-f6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 4 de la tragamonedas — ¿qué cambia en 4c? · caso de limón · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-a-caen-al-quitar-a1-a4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas de 1024 formas — cómo contar las series de uva en 5 rodillos · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-f1-y-e3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo diamante de 2d? · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-4-de-las-16-casillas-empieza-en-a3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 24 créditos en la línea de uva · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-21-puntos-en-l-con-fila-3-y-columna-a-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 7 a 12 con tres Scatter · diamante en 1b · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-d4-con-14-puntos-de-energia-por-donde-seguir-desde-b1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con concha y cereza — ¿dónde se corta la línea? · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-23-puntos-de-d1-a-d4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 3 símbolos de ancla y llave cae en 1c · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-2-2-hasta-e5-puedes-superar-21",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 2c — ¿sustituye a llave o a Scatter? · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-saldo-b63b317e3bcf3b30",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar saldo de juego con un presupuesto fijo · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-condiciones-del-bono-en-el-b19bdfc5b8a47375",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar condiciones del bono en el celular · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-eleccion-de-juegos-con-un-c03521ab609a2354",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir elección de juegos con un presupuesto fijo · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-reglas-de-las-tragamonedas-paso-a-paso-a88deb5159dbb6db",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar reglas de las tragamonedas paso a paso · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-funcion-de-bono-con-un-presupuesto-fijo-b5f5cb1bf374ea0b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar función de bono con un presupuesto fijo · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-cluster-pays-que-conviene-entender-para-principiantes-lista-de-verificacao-fb390269f0bedceb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer cluster pays qué conviene entender para principiantes lista de verificação · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-cluster-pays-que-conviene-entender-sin-perseguir-perdidas-lista-de-verificacao-428e6cb231634ab5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer cluster pays qué conviene entender sin perseguir pérdidas lista de verificação · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-cluster-pays-que-conviene-entender-y-como-entender-sus-reglas-lista-de-verificacao-71d0c3ad0cdd8976",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer cluster pays qué conviene entender y cómo entender sus reglas lista de verificação · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-cluster-pays-que-debe-conocer-el-jugador-e635027caf4972a4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer cluster pays que debe conocer el jugador · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-cluster-pays-sin-perseguir-perdidas-26415b3c9ed00e24",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer cluster pays sin perseguir pérdidas · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-cluster-pays-y-como-entender-sus-reglas-70c869abd35a4a1a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer cluster pays y cómo entender sus reglas · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funcion-antes-de-elegir-un-juego-ae398b810f204e5a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer compra de función antes de elegir un juego · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funcion-como-funciona-con-juego-responsable-passo-a-passo-6de3ff990624ab33",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer compra de función cómo funciona con juego responsable passo a passo · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funcion-como-funciona-con-limite-de-presupuesto-passo-a-passo-21d2032c180c89ba",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer compra de función cómo funciona con límite de presupuesto passo a passo · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funcion-como-funciona-para-principiantes-passo-a-passo-2103a7dbfbede51d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer compra de función cómo funciona para principiantes passo a passo · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funcion-como-funciona-sin-perseguir-perdidas-passo-a-passo-08a66dfe8f1f794e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer compra de función cómo funciona sin perseguir pérdidas passo a passo · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funcion-como-funciona-y-como-entender-sus-reglas-passo-a-passo-cf937377b7e76600",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer compra de función cómo funciona y cómo entender sus reglas passo a passo · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funcion-como-leer-las-reglas-con-juego-responsable-passo-a-passo-cdc4924dc7800dd4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer compra de función cómo leer las reglas con juego responsable passo a passo · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funcion-como-leer-las-reglas-con-limite-de-presupuesto-passo-a-passo-7dabcaa5fdb8c7e7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer compra de función cómo leer las reglas con límite de presupuesto passo a passo · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funcion-como-leer-las-reglas-para-principiantes-passo-a-passo-4029f72172ea9c5d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer compra de función cómo leer las reglas para principiantes passo a passo · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funcion-como-leer-las-reglas-sin-perseguir-perdidas-passo-a-passo-ff9e2bbcb65a8fcd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer compra de función cómo leer las reglas sin perseguir pérdidas passo a passo · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funcion-con-juego-responsable-d023210b0963c957",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer compra de función con juego responsable · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funcion-con-limite-de-presupuesto-aa2b2057e05ac9c1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer compra de función con límite de presupuesto · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funcion-con-un-ejemplo-sencillo-6b50ece3896fd579",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer compra de función con un ejemplo sencillo · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funcion-cuando-detenerse-con-juego-responsable-passo-a-passo-714b7db174407d78",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer compra de función cuándo detenerse con juego responsable passo a passo · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funcion-cuando-detenerse-con-limite-de-presupuesto-passo-a-passo-8ba9c87fb4c2ee1d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer compra de función cuándo detenerse con límite de presupuesto passo a passo · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funcion-cuando-detenerse-para-principiantes-passo-a-passo-1e0c0d5d3d7423d6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer compra de función cuándo detenerse para principiantes passo a passo · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funcion-cuando-detenerse-sin-perseguir-perdidas-passo-a-passo-41152f5652234855",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer compra de función cuándo detenerse sin perseguir pérdidas passo a passo · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funcion-cuando-detenerse-y-como-entender-sus-reglas-passo-a-passo-51f219f21cc15d79",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer compra de función cuándo detenerse y cómo entender sus reglas passo a passo · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funcion-en-el-celular-081abd71da92aee6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer compra de función en el celular · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funcion-en-la-computadora-6f50b94b0c95c761",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer compra de función en la computadora · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funcion-para-principiantes-4451fa5a16be6caf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer compra de función para principiantes · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funcion-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-passo-a-passo-0e7e6b00d89d9611",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer compra de función por qué el resultado no está garantizado con juego responsable passo a passo · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funcion-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-passo-a-passo-350a9b0c2dd8eba1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer compra de función por qué el resultado no está garantizado con límite de presupuesto passo a passo · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funcion-por-que-el-resultado-no-esta-garantizado-para-principiantes-passo-a-passo-adb114e3c0818e8a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer compra de función por qué el resultado no está garantizado para principiantes passo a passo · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funcion-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-passo-a-passo-c67851465a7b5e88",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer compra de función por qué el resultado no está garantizado sin perseguir pérdidas passo a passo · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-compra-de-funcion-que-comparar-con-juego-responsable-passo-a-passo-6b072a492181be58",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer compra de función qué comparar con juego responsable passo a passo · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos sitios, la misma función, versiones distintas: ¿a cuál creer y cómo elegir? · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Tabla de pagos o página de reglas: qué leer antes de juzgar un juego? · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Volatilidad alta o baja: qué mide realmente esta palabra? · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/f047da2203db43dd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Qué dice realmente lo que se ve en la pantalla de Big Bass Bonanza? · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/bbf8767bab136bca",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer el contador de &#x27;free spins restantes&#x27; de Big Bass Bonanza y el conteo en juegos con cascada · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/a8c717f716508bc2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Qué tan creíble es la lista de verificación promocional de Big Bass Bonanza? · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/8ebc2398f18758c8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lo que el RTP y el tope de victoria no dicen: cómo leer el lenguaje publicitario de las listas de juegos · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/886a3fc21ccd7b82",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza: el bono de pesca, el total otorgado y el conteo restante por separado · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/5fd648b6373ee6d5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué dice y qué no dice la etiqueta de RTP en una lista de slots · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/31b3a85228b2432a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué conclusiones se pueden extraer de una ronda de Big Bass Bonanza · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/1944acf5d9c59024",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué significa realmente &quot;el bono aplica en Big Bass Bonanza&quot; · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/0d531093d94bb297",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza en el celular: cómo verificar por ti mismo los números poco claros en pantalla · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/09609acc8882786f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Qué números sí significan algo en la pantalla de Big Bass Bonanza? · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/0103290b653ccd74",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "El error que la mayoría comete antes de volver con poco saldo a Big Bass Bonanza · Reel Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

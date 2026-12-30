@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 39,
+    "domain": "nodislots.com",
+    "previous_group": "lt50-bd",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Nodi Slots · Lee los datos junto con su contexto.",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Todas las lecturas · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juegos · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/collections",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Colecciones · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/accounts",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Seguridad de la cuenta · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/mobile",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías móviles · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/offers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ofertas · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/payments",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de pagos · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/policies",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos y juego responsable · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-c-adonde-llega-el-2-de-c1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "144 combinaciones de estrella en una tragamonedas de 1024 formas…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-7-o-mas-compara-a1-con-e4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 3 de la tragamonedas — ¿qué cambia en……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-34-puntos-de-a1-a-e1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 3a a 3b con el símbolo estrella…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-3-3-hasta-f6-puedes-superar-59",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild y Scatter en la tragamonedas — la línea de cereza y la casi…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-a1-y-d6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo corona…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-11-puntos-en-l-con-fila-4-y-columna-c-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 13 a 20 con tres Scatter ·……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-bd5820f01bab",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Al leer los términos de una plataforma de juegos son reglas igu…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-e62eea495ab4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Es tu primera lectura? Una lista de verificación realista antes…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-mouse",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Mouse: guía completa de la slot de baja volatilidad de P…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/mobile/mobile-access",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía de descarga e instalación de la app móvil · Nodi Slots · No…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-rabbit",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Rabbit: reseña detallada del juego de slots de conejo de…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/questions-and-answers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas y respuestas · Nodi Slots · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-tiger",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Tiger: características y estructura del juego de tragamo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-ox",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Ox: el juego de tragamonedas con temática de buey de PG……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/collections/crash-games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Reglas y estrategias de los crash games: análisis de la informac…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/suggestions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo enviar sugerencias y reportar problemas · Nodi Slots · Nodi…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/collections/mini-games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Introducción a los mini juegos · Nodi Slots · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/card-games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tipos de juegos de cartas · Nodi Slots · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/collections/slot-guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Colección de juegos de slots · Nodi Slots · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/collections/fishing-games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Características y tipos de los juegos de pesca · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/live-game-guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tipos y reglas de los juegos en vivo · Nodi Slots · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/collections/tournament-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Reglas y condiciones de los torneos · Nodi Slots · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/collections/sports-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía para entender los tipos de apuestas deportivas · Informació…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/customer-support-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía para enviar comentarios y correcciones a Nodi Slots · Nodi…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lee por separado la política de privacidad de Nodi Slots y de 6r…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/terms-of-use",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lee por separado los términos de uso de Nodi Slots y 6r6rbet.com…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-mouse",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Mouse: guía completa de la slot de baja volatilidad de P…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mobile-access",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía de descarga e instalación de la app móvil · Nodi Slots · No…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-rabbit",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Rabbit: reseña detallada del juego de slots de conejo de…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/questions-and-answers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas y respuestas · Nodi Slots · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-tiger",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Tiger: características y estructura del juego de tragamo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-ox",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Ox: el juego de tragamonedas con temática de buey de PG……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/crash-games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Reglas y estrategias de los crash games: análisis de la informac…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suggestions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo enviar sugerencias y reportar problemas · Nodi Slots · Nodi…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mini-games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Introducción a los mini juegos · Nodi Slots · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Plataforma y app 6r6r — guía informativa completa… · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/card-games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tipos de juegos de cartas · Nodi Slots · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/slot-guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Colección de juegos de slots · Nodi Slots · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fishing-games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Características y tipos de los juegos de pesca · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/payment-methods",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificación de pagos y registro de transacciones · Nodi Slots ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso y seguridad de la cuenta · Nodi Slots · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-registration-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lista de verificación para el registro de cuenta · Nodi Slots ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/daily-offer-terms",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificación de los términos de la oferta diaria · Nodi Slots ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/live-game-guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tipos y reglas de los juegos en vivo · Nodi Slots · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/promotion-terms",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de las promociones · Nodi Slots · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/tournament-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Reglas y condiciones de los torneos · Nodi Slots · Nodi Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/sports-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía para entender los tipos de apuestas deportivas · Informació…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/customer-support-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía para enviar comentarios y correcciones a Nodi Slots · Nodi…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

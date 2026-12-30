@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 84,
+    "domain": "reelsilayan.com",
+    "previous_group": "regional140",
+    "previous_language": "fil-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Reel Silayan · ¿Qué significa la curva?",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-e-adonde-llega-el-9-de-e3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas de 243 formas — cómo contar las series de rosa en 5 rodillos · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-4-o-mas-compara-d1-con-e2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 3 de la tragamonedas — ¿qué cambia en 3c? · caso de concha · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-d4-y-e6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo uva de 2e? · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-b3-a-d5-para-superar-la-suma-de-47",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 4a — ¿sustituye a uva o a Scatter? · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-7-de-las-36-casillas-empieza-en-d1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 7 créditos en la línea de trébol · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-10-puntos-en-l-con-fila-2-y-columna-d-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 13 a 17 con tres Scatter · luna en 1b · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-d4-con-18-puntos-de-energia-por-donde-seguir-desde-b3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con ancla y estrella — ¿dónde se corta la línea? · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-22-puntos-de-a1-a-a4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 5b a 5c con el símbolo diamante · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-activacion-de-giros-gratis-con-un-d42a0a2e8a151fd6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir activación de giros gratis con un límite de tiempo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-simbolos-de-bono-bcc769c015c588bf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar símbolos de bono sin perseguir pérdidas · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-giros-gratis-en-la-computadora-413fea0f8f1d6d5b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar giros gratis en la computadora · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-pausa-durante-el-juego-en-el-celular-d13d3e39f2aec541",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender pausa durante el juego en el celular · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-maquina-79b2e086fd874a00",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar máquina tragamonedas clásica en la computadora · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-giros-gratis-cuando-detenerse-sin-perseguir-perdidas-passo-a-passo-de9befa17726dccc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer giros gratis cuándo detenerse sin perseguir pérdidas passo a passo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-giros-gratis-cuando-detenerse-y-como-entender-sus-reglas-passo-a-passo-239424796f44523f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer giros gratis cuándo detenerse y cómo entender sus reglas passo a passo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-giros-gratis-en-el-celular-95c33b819f2af7f5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer giros gratis en el celular · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-giros-gratis-en-la-computadora-3108e14880c9e296",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer giros gratis en la computadora · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-giros-gratis-para-principiantes-f1bd47fc5d404076",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer giros gratis para principiantes · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-giros-gratis-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-passo-a-passo-9923589e4bafa651",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer giros gratis por qué el resultado no está garantizado con juego responsable passo a passo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-giros-gratis-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-passo-a-passo-0e4d09918c365dc8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer giros gratis por qué el resultado no está garantizado con límite de presupuesto passo a passo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-giros-gratis-por-que-el-resultado-no-esta-garantizado-para-principiantes-passo-a-passo-727acc0361c83319",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer giros gratis por qué el resultado no está garantizado para principiantes passo a passo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-giros-gratis-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-passo-a-passo-ad345836de124531",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer giros gratis por qué el resultado no está garantizado sin perseguir pérdidas passo a passo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-giros-gratis-que-comparar-con-juego-responsable-passo-a-passo-1473e7efb12faa28",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer giros gratis qué comparar con juego responsable passo a passo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-giros-gratis-que-comparar-con-limite-de-presupuesto-passo-a-passo-b8dd29a50b105c0f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer giros gratis qué comparar con límite de presupuesto passo a passo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-giros-gratis-que-comparar-para-principiantes-passo-a-passo-ea509168ffe9aca5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer giros gratis qué comparar para principiantes passo a passo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-giros-gratis-que-comparar-sin-perseguir-perdidas-passo-a-passo-33b7813a9cf60153",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer giros gratis qué comparar sin perseguir pérdidas passo a passo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-giros-gratis-que-conviene-entender-con-juego-responsable-passo-a-passo-ff7669951aab9a51",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer giros gratis qué conviene entender con juego responsable passo a passo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-giros-gratis-que-conviene-entender-con-limite-de-presupuesto-passo-a-passo-2956f4036334381d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer giros gratis qué conviene entender con límite de presupuesto passo a passo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-giros-gratis-que-conviene-entender-para-principiantes-passo-a-passo-903c293c089eca99",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer giros gratis qué conviene entender para principiantes passo a passo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-giros-gratis-que-conviene-entender-sin-perseguir-perdidas-passo-a-passo-c11a129d7a2155d9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer giros gratis qué conviene entender sin perseguir pérdidas passo a passo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-giros-gratis-que-conviene-entender-y-como-entender-sus-reglas-passo-a-passo-31da6487fae896f6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer giros gratis qué conviene entender y cómo entender sus reglas passo a passo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-giros-gratis-que-debe-conocer-el-jugador-7ecadcdfcc00e540",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer giros gratis que debe conocer el jugador · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-giros-gratis-sin-perseguir-perdidas-05df838c3c4fb174",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer giros gratis sin perseguir pérdidas · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-giros-gratis-y-como-entender-sus-reglas-6a709a41952751eb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer giros gratis y cómo entender sus reglas · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-jackpot-progresivo-antes-de-elegir-un-juego-a527eb5099d64673",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer jackpot progresivo antes de elegir un juego · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-jackpot-progresivo-como-funciona-con-juego-responsable-passo-a-passo-bcba7b1ff22efff6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer jackpot progresivo cómo funciona con juego responsable passo a passo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-jackpot-progresivo-como-funciona-con-limite-de-presupuesto-passo-a-passo-710e70f02ef761c1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer jackpot progresivo cómo funciona con límite de presupuesto passo a passo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-jackpot-progresivo-como-funciona-para-principiantes-passo-a-passo-ff5d8635dfc079cb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer jackpot progresivo cómo funciona para principiantes passo a passo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-jackpot-progresivo-como-funciona-sin-perseguir-perdidas-passo-a-passo-dd8d95d75ad9c226",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer jackpot progresivo cómo funciona sin perseguir pérdidas passo a passo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-jackpot-progresivo-como-funciona-y-como-entender-sus-reglas-passo-a-passo-9186f371b74bfdab",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer jackpot progresivo cómo funciona y cómo entender sus reglas passo a passo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-jackpot-progresivo-como-leer-las-reglas-con-juego-responsable-passo-a-passo-f9e8b32042bf5ab5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer jackpot progresivo cómo leer las reglas con juego responsable passo a passo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-jackpot-progresivo-como-leer-las-reglas-con-limite-de-presupuesto-passo-a-passo-47cd93baac98df65",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer jackpot progresivo cómo leer las reglas con límite de presupuesto passo a passo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-jackpot-progresivo-como-leer-las-reglas-para-principiantes-passo-a-passo-c4b77653311c0ab9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer jackpot progresivo cómo leer las reglas para principiantes passo a passo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-jackpot-progresivo-como-leer-las-reglas-sin-perseguir-perdidas-passo-a-passo-0c2b8abb0521dcb2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer jackpot progresivo cómo leer las reglas sin perseguir pérdidas passo a passo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-jackpot-progresivo-con-juego-responsable-b704595c392c3a7e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer jackpot progresivo con juego responsable · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué una sola reseña no basta: cómo contrastar la afirmación con dos fuentes · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer la paytable sin adivinar: símbolos, líneas y valores en una sola pantalla · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Por qué importa la volatilidad antes de juzgar la velocidad de juego? · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/ffb800467a95c9e5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué no puedes predecir el próximo vuelo de Aviator aunque tengas un registro · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/fd7bdfcd8c7d0069",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué aprendes en Aviator sin apostar todavía · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/ed94c4675153d333",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Demo de Aviator: practicar la lectura del juego, no adivinar el vuelo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/d04b340966f90b7b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué se traba Aviator con señal débil y cómo saber si el problema es la red o el teléfono · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/76f5025f8dab59eb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cash out y auto cash out en Aviator: dos interpretaciones de la decisión · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/51cf0a7a373ca61a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer el 97% de RTP de Aviator sin engañarte a ti mismo · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/3c78c735fc95f397",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Aviator en móvil: cómo leer la curva y si el resultado es confiable · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/2b82c9485cf37ff9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer una ronda de Aviator: para la mente prudente · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/18f813d5de2f46fa",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Simulación de Aviator: qué dicen de verdad 100 rondas y qué no · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/0ea2e9622aa37dc5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo funciona una ronda de Aviator: la clave está en la secuencia de eventos · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/09f05420cda2e0bb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "La curva de Aviator: récord de rondas pasadas, no una predicción de la siguiente · Reel Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

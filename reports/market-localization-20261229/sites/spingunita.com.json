@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 102,
+    "domain": "spingunita.com",
+    "previous_group": "regional140",
+    "previous_language": "fil-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Spin Gunita · Volver al giro anterior",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-6-o-mas-compara-a3-con-e2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 3 de la tragamonedas — ¿qué cambia en 3a? · caso de cereza · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-b1-y-e2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo sol de 5b? · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-a3-a-c5-para-superar-la-suma-de-48",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 2a — ¿sustituye a ancla o a Scatter? · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-b-caen-al-quitar-b3-b6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "27 combinaciones de rubí en una tragamonedas de 243 formas · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-7-de-las-25-casillas-empieza-en-e2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 20 créditos en la línea de sol · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-18-puntos-en-l-con-fila-6-y-columna-a-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 10 a 14 con tres Scatter · llave en 3c · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-20-puntos-de-a1-a-a4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 4 símbolos de trébol y estrella cae en 4c · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-d4-con-38-puntos-de-energia-por-donde-seguir-desde-b1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con trébol y rosa — ¿dónde se corta la línea? · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-proteccion-de-datos-de-forma-827c56db56166dbb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre protección de datos de forma responsable · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-volatilidad-de-la-6945a510f27f2a15",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar volatilidad de la tragamonedas paso a paso · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-simbolos-de-bono-en-la-computadora-c653cc56faf76406",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar símbolos de bono en la computadora · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-maquina-tragamonedas-clasica-en-ae59b194c5acd52d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir máquina tragamonedas clásica en la computadora · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-tabla-de-pagos-de-forma-e229551071a0ff99",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar tabla de pagos de forma responsable · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-funcion-de-bono-40f374e7e372b388",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar función de bono con un presupuesto fijo · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-simbolos-de-bono-para-f887322b68c6301d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar símbolos de bono para principiantes · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-juego-de-demostracion-con-un-presupuesto-fijo-265a89034721718d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer juego de demostración con un presupuesto fijo · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-licencia-del-proveedor-6c0ab8056bfaf20e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar licencia del proveedor en el celular · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-juego-de-demostracion-con-un-limite-4128658145fc9d64",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante juego de demostración con un límite de tiempo · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-saldo-de-juego-de-forma-responsable-b6dcfd1664477894",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante saldo de juego de forma responsable · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-soporte-al-cliente-antes-de-elegir-un-b04af3b88f0463ff",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante soporte al cliente antes de elegir un juego · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-metodos-de-pago-paso-a-paso-c5a666bf729fa626",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar métodos de pago paso a paso · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-por-que-el-resultado-no-esta-garantizado-para-principiantes-lista-de-verificacao-6e4c2cf7d57e21f4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego por qué el resultado no está garantizado para principiantes lista de verificação · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-lista-de-verificacao-b4ab00ac9fe7b093",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego por qué el resultado no está garantizado sin perseguir pérdidas lista de verificação · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-que-comparar-con-juego-responsable-lista-de-verificacao-ca200227ce563029",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego qué comparar con juego responsable lista de verificação · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-que-comparar-con-limite-de-presupuesto-lista-de-verificacao-e46517cfb773a56d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego qué comparar con límite de presupuesto lista de verificação · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-que-comparar-para-principiantes-lista-de-verificacao-1ea040a4512a9c7d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego qué comparar para principiantes lista de verificação · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-que-comparar-sin-perseguir-perdidas-lista-de-verificacao-752d9fb410b1d0c6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego qué comparar sin perseguir pérdidas lista de verificação · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-que-conviene-entender-con-juego-responsable-lista-de-verificacao-b3fd9554f71c6724",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego qué conviene entender con juego responsable lista de verificação · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-que-conviene-entender-con-limite-de-presupuesto-lista-de-verificacao-b70409c6430c0ea9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego qué conviene entender con límite de presupuesto lista de verificação · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-que-conviene-entender-para-principiantes-lista-de-verificacao-612d6b811da4d972",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego qué conviene entender para principiantes lista de verificação · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-que-conviene-entender-sin-perseguir-perdidas-lista-de-verificacao-e063301fdaf0365d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego qué conviene entender sin perseguir pérdidas lista de verificação · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-que-conviene-entender-y-como-entender-sus-reglas-lista-de-verificacao-e4bb3dae57722a7b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego qué conviene entender y cómo entender sus reglas lista de verificação · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-que-debe-conocer-el-jugador-e658eecedad06749",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego que debe conocer el jugador · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-sin-perseguir-perdidas-f00cdba8244de5f8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego sin perseguir pérdidas · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-y-como-entender-sus-reglas-d7f4e01eb1f34613",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer RTP del juego y cómo entender sus reglas · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-saldo-de-juego-antes-de-elegir-un-juego-0941b9d6f001a0cd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer saldo de juego antes de elegir un juego · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-saldo-de-juego-como-funciona-con-juego-responsable-em-linguagem-simples-057d244b7c234fd8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer saldo de juego cómo funciona con juego responsable em linguagem simples · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-saldo-de-juego-como-funciona-con-limite-de-presupuesto-em-linguagem-simples-56a22dfca2ffeb64",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer saldo de juego cómo funciona con límite de presupuesto em linguagem simples · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-saldo-de-juego-como-funciona-para-principiantes-em-linguagem-simples-79c06c8110ed0106",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer saldo de juego cómo funciona para principiantes em linguagem simples · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-saldo-de-juego-como-funciona-sin-perseguir-perdidas-em-linguagem-simples-632ae33eaa2a4951",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer saldo de juego cómo funciona sin perseguir pérdidas em linguagem simples · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-saldo-de-juego-como-funciona-y-como-entender-sus-reglas-em-linguagem-simples-b3ad29fddcedb274",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer saldo de juego cómo funciona y cómo entender sus reglas em linguagem simples · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-saldo-de-juego-como-leer-las-reglas-con-juego-responsable-em-linguagem-simples-3202f4973fae81eb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer saldo de juego cómo leer las reglas con juego responsable em linguagem simples · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-saldo-de-juego-como-leer-las-reglas-con-limite-de-presupuesto-em-linguagem-simples-b1b5d97bd64c47d0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer saldo de juego cómo leer las reglas con límite de presupuesto em linguagem simples · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-saldo-de-juego-como-leer-las-reglas-para-principiantes-em-linguagem-simples-733b3260fd8d46b6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer saldo de juego cómo leer las reglas para principiantes em linguagem simples · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-saldo-de-juego-como-leer-las-reglas-sin-perseguir-perdidas-em-linguagem-simples-6a3887afc88b3cd1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer saldo de juego cómo leer las reglas sin perseguir pérdidas em linguagem simples · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-saldo-de-juego-con-juego-responsable-c6fdb5df47e847cb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer saldo de juego con juego responsable · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-saldo-de-juego-con-limite-de-presupuesto-e11a31c226d50c89",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer saldo de juego con límite de presupuesto · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-saldo-de-juego-con-un-ejemplo-sencillo-65a0034551f14651",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer saldo de juego con un ejemplo sencillo · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-saldo-de-juego-cuando-detenerse-con-juego-responsable-em-linguagem-simples-8f0467d817b69fc1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer saldo de juego cuándo detenerse con juego responsable em linguagem simples · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-saldo-de-juego-cuando-detenerse-con-limite-de-presupuesto-em-linguagem-simples-7e32fce93fe55b5a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer saldo de juego cuándo detenerse con límite de presupuesto em linguagem simples · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-saldo-de-juego-cuando-detenerse-para-principiantes-em-linguagem-simples-ab0fb71092495a50",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer saldo de juego cuándo detenerse para principiantes em linguagem simples · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-saldo-de-juego-cuando-detenerse-sin-perseguir-perdidas-em-linguagem-simples-ebe9cd57e9d5f0ff",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer saldo de juego cuándo detenerse sin perseguir pérdidas em linguagem simples · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-saldo-de-juego-cuando-detenerse-y-como-entender-sus-reglas-em-linguagem-simples-86a81c32e7bfaaf0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer saldo de juego cuándo detenerse y cómo entender sus reglas em linguagem simples · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos sitios dicen cosas distintas sobre la misma función: ¿a quién creerle? · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Paytable o rules screen: ¿qué lees primero antes de juzgar un juego? · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/rtp",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer el RTP en la paytable: no es una predicción, sino una descripción de la política · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Alta o baja volatilidad: ¿qué mide realmente ese término? · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/bbf8767bab136bca",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Si Big Bass Bonanza funciona bien en la demo, ¿por qué sigue siendo distinto en el juego real? · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/8ebc2398f18758c8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "El RTP no es una garantía: cómo leer la verdadera diferencia entre Fortune Gems y juegos similares · Spin Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

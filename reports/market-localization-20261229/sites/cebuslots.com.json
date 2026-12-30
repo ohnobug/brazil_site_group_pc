@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 8,
+    "domain": "cebuslots.com",
+    "previous_group": "lt50-ph",
+    "previous_language": "en-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cebu Slots · Una mejor ruta entre los detalles.",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Todas las lecturas · Cebu Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juegos · Cebu Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/collections",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Colecciones · Cebu Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías · Cebu Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/accounts",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Seguridad de la cuenta · Cebu Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/mobile",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías móviles · Cebu Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/offers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ofertas · Cebu Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/policies",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos y juego responsable · Cebu Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-4-o-mas-compara-d3-con-f1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 2 de la tragamonedas — ¿qué cambia en……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/la-ruta-mas-barata-a-e5-pasa-por-c2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con luna y concha — ¿dónde se corta la línea? · Ceb…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-b2-y-c1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo limón……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-e-caen-al-quitar-e3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas de 243 formas — cómo contar las series de rubí en 4…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-4-de-las-16-casillas-empieza-en-c1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 5 créditos en la línea de……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-9-puntos-en-l-con-fila-6-y-columna-a-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 11 a 17 con tres Scatter ·……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-31-puntos-de-a1-a-d1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 4b a 4c con el símbolo campana ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-3-3-hasta-d4-puedes-superar-33",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 3c — ¿sustituye a campana o a Scatter?…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-volatilidad-paso-a-paso-f7439edcf2620721",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar volatilidad paso a paso · Cebu Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-eleccion-de-juegos-en-el-celular-13c6adce811365c0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar elección de juegos en el celular · Cebu Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-lectura-de-paytable-para-principiantes-571e714e45b3c6db",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir lectura de paytable para principiantes · Ce…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-reglas-de-las-tragamonedas-con-un-626d348cb5446be6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir reglas de las tragamonedas con un ejemplo s…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-nivel-de-riesgo-en-la-computadora-dda81c5f5e6c62d8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante nivel de riesgo en la computadora · Cebu S…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-simbolo-scatter-con-un-c225c8e8b5f2e2d3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar símbolo scatter con un presu…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-cluster-pays-con-un-limite-de-0ba352ec7a56ab96",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir cluster pays con un límite de tiempo ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-premio-progresivo-con-un-ejemplo-3c97440a0b824712",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir premio progresivo con un ejemplo senci…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-6ebcb357fa11",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo distinguir títulos de slots similares usando la tarjeta de……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-f2b58cd623b8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Una lista de verificación para lectores primerizos de las descri…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/collections/slot-game-library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Biblioteca de juegos de slots: títulos destacados y cómo leer ca…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/the-dog-house-megaways",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "The Dog House Megaways: RTP, contexto de la serie y lo que dice……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/game-library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía de la biblioteca de juegos: slots destacados de PG Soft y P…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/hip-hop-panda",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Hip Hop Panda: descripción general de la slot de PG Soft y sus f…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/mobile/mobile-access-and-device-settings",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso móvil y configuración del dispositivo para la plataforma……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/grimms-bounty-hansel-gretel",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Grimms&#x27; Bounty: Hansel &amp; Gretel — Cómo evalúa resultados la slot…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/aviator",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Aviator de Spribe: mecánicas de juego crash, auto cash-out y jue…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/betting-terms-and-personal-limits",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales: una guía de 66vip · C…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/muay-thai-champion",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Muay Thai Champion de PG Soft — Guía de información del juego ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/prosperity-fortune-tree",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Prosperity Fortune Tree: secciones de la página, mecánicas del j…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/about-this-information-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Cebu Slots · Cebu Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/dragon-hatch",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dragon Hatch: leer los dragones, la cuadrícula y las reglas de c…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Cebu Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Cebu Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/slot-game-library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Biblioteca de juegos de slots: títulos destacados y cómo leer ca…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/understanding-offer-conditions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo entender las condiciones de las ofertas · Cebu Slots · Cebu…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/the-dog-house-megaways",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "The Dog House Megaways: RTP, contexto de la serie y lo que dice……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/game-library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía de la biblioteca de juegos: slots destacados de PG Soft y P…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "66vip Cassino: biblioteca de juegos, pagos con PIX y… · Cebu Slo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/hip-hop-panda",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Hip Hop Panda: descripción general de la slot de PG Soft y sus f…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access-and-security",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso a la cuenta y seguridad · Cebu Slots · Cebu Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mobile-access-and-device-settings",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso móvil y configuración del dispositivo para la plataforma……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/grimms-bounty-hansel-gretel",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Grimms&#x27; Bounty: Hansel &amp; Gretel — Cómo evalúa resultados la slot…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/aviator",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Aviator de Spribe: mecánicas de juego crash, auto cash-out y jue…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-terms-and-personal-limits",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales: una guía de 66vip · C…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/safer-play-and-informed-reading",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juego más seguro y lectura informada · Cebu Slots · Cebu Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/muay-thai-champion",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Muay Thai Champion de PG Soft — Guía de información del juego ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/prosperity-fortune-tree",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Prosperity Fortune Tree: secciones de la página, mecánicas del j…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/about-this-information-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Cebu Slots · Cebu Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-and-visit-statistics",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidad y estadísticas de visitas en Cebu Slots: lo que los l…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/dragon-hatch",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dragon Hatch: leer los dragones, la cuadrícula y las reglas de c…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/contact-and-help-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de contacto y ayuda: cómo enviar un mensaje editoria…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/using-this-information-website",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Uso de este sitio web informativo · Cebu Slots · Cebu Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

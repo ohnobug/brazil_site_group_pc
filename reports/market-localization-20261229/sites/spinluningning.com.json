@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 106,
+    "domain": "spinluningning.com",
+    "previous_group": "regional140",
+    "previous_language": "fil-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Spin Luningning · Mismo tema, reglas distintas",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-5-o-mas-compara-e4-con-e1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 3 de la tragamonedas — ¿qué cambia en 3c? · caso de trébol · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-e2-y-b1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo cereza de 2a? · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-d-caen-al-quitar-d1-d2-d4-d6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "16 combinaciones de concha en una tragamonedas de 1024 formas · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-9-de-las-36-casillas-empieza-en-d2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 29 créditos en la línea de uva · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-11-puntos-en-l-con-fila-6-y-columna-f-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 4 a 9 con tres Scatter · trébol en 3c · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-d4-con-30-puntos-de-energia-por-donde-seguir-desde-b3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo campana en 4b? · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-26-puntos-de-e1-a-a5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 4 símbolos de luna y sol cae en 1c · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-2-2-hasta-d4-puedes-superar-32",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 2b — ¿sustituye a llave o a Scatter? · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-verificacion-del-rng-sin-perseguir-perdidas-41cd8f1d56d49bf8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar verificación del RNG sin perseguir pérdidas · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-historial-de-la-sesion-en-la-computadora-f995d91042f7450d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer historial de la sesión en la computadora · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-verificacion-del-rng-antes-de-d063d8c13f337752",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir verificación del RNG antes de elegir un juego · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-lectura-de-paytable-paso-a-paso-e88bfaadc7f1d091",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar lectura de paytable paso a paso · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-juego-de-demostracion-paso-a-paso-c0e79d151fd83ec7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender juego de demostración paso a paso · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-soporte-al-cliente-antes-de-ec5d085253a7c80e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir soporte al cliente antes de elegir un juego · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-como-funciona-para-principiantes-lista-de-verificacao-d107d04a53549a40",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo cómo funciona para principiantes lista de verificação · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-como-funciona-sin-perseguir-perdidas-lista-de-verificacao-add8c46b422ca3a9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo cómo funciona sin perseguir pérdidas lista de verificação · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-como-funciona-y-como-entender-sus-reglas-lista-de-verificacao-faeaf5b508c26442",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo cómo funciona y cómo entender sus reglas lista de verificação · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-como-leer-las-reglas-con-juego-responsable-lista-de-verificacao-8c7ff3647cc425a2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo cómo leer las reglas con juego responsable lista de verificação · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-como-leer-las-reglas-con-limite-de-presupuesto-lista-de-verificacao-e1b30bd7e194caf1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo cómo leer las reglas con límite de presupuesto lista de verificação · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-como-leer-las-reglas-para-principiantes-lista-de-verificacao-5ceb4b27d686684c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo cómo leer las reglas para principiantes lista de verificação · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-como-leer-las-reglas-sin-perseguir-perdidas-lista-de-verificacao-d1a7283bc7878d4b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo cómo leer las reglas sin perseguir pérdidas lista de verificação · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-con-juego-responsable-53a799168280baa3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo con juego responsable · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-con-limite-de-presupuesto-102d4b60ecd439c4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo con límite de presupuesto · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-con-un-ejemplo-sencillo-ec737d0fd87a2c65",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo con un ejemplo sencillo · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-cuando-detenerse-con-juego-responsable-lista-de-verificacao-629976de836c3f9d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo cuándo detenerse con juego responsable lista de verificação · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-cuando-detenerse-con-limite-de-presupuesto-lista-de-verificacao-a7007573d320e7f8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo cuándo detenerse con límite de presupuesto lista de verificação · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-cuando-detenerse-para-principiantes-lista-de-verificacao-af2beb30c91110eb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo cuándo detenerse para principiantes lista de verificação · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-cuando-detenerse-sin-perseguir-perdidas-lista-de-verificacao-5c846bdde845de4e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo cuándo detenerse sin perseguir pérdidas lista de verificação · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-cuando-detenerse-y-como-entender-sus-reglas-lista-de-verificacao-1818beccdfaa4261",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo cuándo detenerse y cómo entender sus reglas lista de verificação · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-en-el-celular-1774532aabec283d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo en el celular · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-en-la-computadora-fa65b8e2d2f06354",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo en la computadora · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-para-principiantes-ea0fe21873afb059",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo para principiantes · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-lista-de-verificacao-f94715a5ef45619a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo por qué el resultado no está garantizado con juego responsable lista de verificação · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-lista-de-verificacao-73f37d6c256e6692",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo por qué el resultado no está garantizado con límite de presupuesto lista de verificação · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-por-que-el-resultado-no-esta-garantizado-para-principiantes-lista-de-verificacao-b6d377916f6c201b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo por qué el resultado no está garantizado para principiantes lista de verificação · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-lista-de-verificacao-29f52bef4b4301f4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo por qué el resultado no está garantizado sin perseguir pérdidas lista de verificação · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-que-comparar-con-juego-responsable-lista-de-verificacao-6062eae06774a64a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo qué comparar con juego responsable lista de verificação · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-que-comparar-con-limite-de-presupuesto-lista-de-verificacao-b22782fe7dfab7f2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo qué comparar con límite de presupuesto lista de verificação · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-que-comparar-para-principiantes-lista-de-verificacao-02fbb16fd0d35c05",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo qué comparar para principiantes lista de verificação · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-que-comparar-sin-perseguir-perdidas-lista-de-verificacao-b77902ba98ee044d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo qué comparar sin perseguir pérdidas lista de verificação · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-que-conviene-entender-con-juego-responsable-lista-de-verificacao-1a1b06f86afd9d17",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo qué conviene entender con juego responsable lista de verificação · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-que-conviene-entender-con-limite-de-presupuesto-lista-de-verificacao-29be31524cf66acd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo qué conviene entender con límite de presupuesto lista de verificação · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-que-conviene-entender-para-principiantes-lista-de-verificacao-f066e106a7b95ed5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo qué conviene entender para principiantes lista de verificação · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-que-conviene-entender-sin-perseguir-perdidas-lista-de-verificacao-c975b627893ff88f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo qué conviene entender sin perseguir pérdidas lista de verificação · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-que-conviene-entender-y-como-entender-sus-reglas-lista-de-verificacao-7d6858bcb4d1c988",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo qué conviene entender y cómo entender sus reglas lista de verificação · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-demo-que-debe-conocer-el-jugador-02f3006d29042c91",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas demo que debe conocer el jugador · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos sitios dicen cosas distintas sobre la misma función: ¿a quién creer? · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Paytable o pantalla de reglas: qué lees primero antes de juzgar un juego? · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/versions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué dos juegos con el mismo tema visual tienen reglas distintas · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Volatilidad alta o baja? Qué mide realmente ese término · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/dec6646e0fe36159",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué los símbolos multiplicadores no funcionan igual en Pragmatic Play · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/ceffe3181d0c372c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo PG Soft y Pragmatic Play reconocen de forma distinta el símbolo especial · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/baf715040b166470",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Detrás del &amp;quot;símbolo Samba&amp;quot;: cómo leer las afirmaciones audaces de TaDa Gaming · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/9ab54242c98c19ba",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer la hoja de información de un juego de TaDa Gaming sin dejarse engañar · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/65074681f0e62e7e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Un spin rápido no es una victoria rápida: cómo evaluar la velocidad real del juego · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/37e7a061d188955a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo difieren los &quot;special symbols&quot; de TaDa Gaming y Spribe dentro del propio juego · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/21b96a79c8c15504",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Starlight Princess 1000 vs Samba: cómo difieren los símbolos especiales de dos estudios · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/16fd685a5be220d1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué significan algunos iconos en los juegos de Pragmatic Play y Spribe · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/04a8f2c1312e69f4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo el wild y el multiplicador cambian el ritmo del juego: PG Soft frente a TaDa Gaming · Spin Luningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

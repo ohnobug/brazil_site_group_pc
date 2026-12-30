@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 109,
+    "domain": "spinmarilag.com",
+    "previous_group": "regional140",
+    "previous_language": "fil-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Spin Marilag · Detalles de la imagen de Big Bass",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-f-adonde-llega-el-3-de-f2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "3 combinaciones de luna en una tragamonedas de 243 formas · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-5-entre-a1-y-d4-revisa-a3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 7 créditos en la línea de sol · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-6-o-mas-compara-b4-con-a3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 5 de la tragamonedas — ¿qué cambia en 5b? · caso de moneda · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-d2-y-c5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo rubí de 4e? · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-6-puntos-en-l-con-fila-2-y-columna-b-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 5 a 12 con tres Scatter · luna en 3a · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-e5-con-31-puntos-de-energia-por-donde-seguir-desde-c1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con sol y diamante — ¿dónde se corta la línea? · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-33-puntos-de-a5-a-f5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 4 símbolos de moneda y campana cae en 3c · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-d2-a-f4-para-superar-la-suma-de-53",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 4c — ¿sustituye a rosa o a Scatter? · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-jackpot-progresivo-en-el-celular-c91ef8eae33ed24f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir jackpot progresivo en el celular · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-activacion-de-giros-gratis-paso-a-paso-07a03d8bb7d23060",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir activación de giros gratis paso a paso · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-premio-progresivo-de-forma-responsable-f3708e4aca03a290",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar premio progresivo de forma responsable · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-simbolo-scatter-de-forma-responsable-09ad85fd51d95873",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir símbolo scatter de forma responsable · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-lineas-de-pago-en-el-celular-668a5071042dea48",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre líneas de pago en el celular · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-condiciones-del-bono-para-483a546d625a5305",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar condiciones del bono para principiantes · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-verificacion-del-rng-con-un-ef335a71606011d8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar verificación del RNG con un límite de tiempo · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-pausa-durante-el-juego-antes-de-593cbab1ba6baeba",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre pausa durante el juego antes de elegir un juego · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-seguridad-de-la-cuenta-con-un-limite-2285bb5c79d7f4a0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir seguridad de la cuenta con un límite de tiempo · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-metodos-de-pago-con-un-ejemplo-347709025abd9164",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar métodos de pago con un ejemplo sencillo · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-configuracion-de-limites-5dd7d7891ab30a11",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre configuración de límites antes de elegir un juego · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-limite-de-presupuesto-con-un-8c340111f43f6ca7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar límite de presupuesto con un límite de tiempo · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-soporte-al-cliente-en-el-celular-d8dde070fe467c4c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar soporte al cliente en el celular · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-que-comparar-con-juego-responsable-em-linguagem-simples-7cdee559c9796072",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego qué comparar con juego responsable em linguagem simples · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-que-comparar-con-limite-de-presupuesto-em-linguagem-simples-bfcc337cb19304b8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego qué comparar con límite de presupuesto em linguagem simples · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-que-comparar-para-principiantes-em-linguagem-simples-601eb82f8713e1fd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego qué comparar para principiantes em linguagem simples · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-que-comparar-sin-perseguir-perdidas-em-linguagem-simples-bd345bee5810f7f4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego qué comparar sin perseguir pérdidas em linguagem simples · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-que-conviene-entender-con-juego-responsable-em-linguagem-simples-91923ff4d7975439",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego qué conviene entender con juego responsable em linguagem simples · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-que-conviene-entender-con-limite-de-presupuesto-em-linguagem-simples-cb0e0cf68415c7ae",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego qué conviene entender con límite de presupuesto em linguagem simples · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-que-conviene-entender-para-principiantes-em-linguagem-simples-794baa9937eb2d47",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego qué conviene entender para principiantes em linguagem simples · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-que-conviene-entender-sin-perseguir-perdidas-em-linguagem-simples-19f3878d6e8a80c9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego qué conviene entender sin perseguir pérdidas em linguagem simples · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-que-conviene-entender-y-como-entender-sus-reglas-em-linguagem-simples-a2c2b3f1ea951889",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego qué conviene entender y cómo entender sus reglas em linguagem simples · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-que-debe-conocer-el-jugador-644213ca119c6288",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego que debe conocer el jugador · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-sin-perseguir-perdidas-cb79e293eaa51857",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego sin perseguir pérdidas · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-y-como-entender-sus-reglas-14347838dfa27f77",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego y cómo entender sus reglas · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-como-funciona-con-juego-responsable-234c45737578e8ae",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: cómo funciona con juego responsable · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-como-funciona-con-limite-de-presupuesto-25eee106d267f150",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: cómo funciona con límite de presupuesto · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-como-funciona-para-principiantes-ccf944d82ce754da",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: cómo funciona para principiantes · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-como-funciona-sin-perseguir-perdidas-111bddb52457b818",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: cómo funciona sin perseguir pérdidas · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-como-funciona-y-como-entender-sus-reglas-31c208d9716fcd98",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: cómo funciona y cómo entender sus reglas · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-como-leer-las-reglas-con-juego-responsable-6dab69d406299c2d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: cómo leer las reglas con juego responsable · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-como-leer-las-reglas-con-limite-de-presupuesto-a0ea04e18e4368fc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: cómo leer las reglas con límite de presupuesto · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-como-leer-las-reglas-para-principiantes-c380ae5248a9dabd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: cómo leer las reglas para principiantes · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-como-leer-las-reglas-sin-perseguir-perdidas-2b2ad017d077d1f7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: cómo leer las reglas sin perseguir pérdidas · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-como-leer-las-reglas-y-como-entender-sus-reglas-c7addd3f53051299",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: cómo leer las reglas y cómo entender sus reglas · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-cuando-detenerse-con-juego-responsable-0385eadf59fba52d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: cuándo detenerse con juego responsable · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-cuando-detenerse-con-limite-de-presupuesto-79e7c140a8ba2db7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: cuándo detenerse con límite de presupuesto · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-cuando-detenerse-para-principiantes-7e68e62c2b39916d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: cuándo detenerse para principiantes · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-cuando-detenerse-sin-perseguir-perdidas-e2583e6086466a17",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: cuándo detenerse sin perseguir pérdidas · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-cuando-detenerse-y-como-entender-sus-reglas-5cc95fdd68c04855",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: cuándo detenerse y cómo entender sus reglas · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-ebfff8bbc3c6c733",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: por qué el resultado no está garantizado con juego responsable · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-2180e45f95bc1595",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: por qué el resultado no está garantizado con límite de presupuesto · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-por-que-el-resultado-no-esta-garantizado-para-principiantes-6b92362cf0e968b7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: por qué el resultado no está garantizado para principiantes · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-253605916cb96c7f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: por qué el resultado no está garantizado sin perseguir pérdidas · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-por-que-el-resultado-no-esta-garantizado-y-como-entender-sus-reglas-fa3ee6a19c7a7fc4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: por qué el resultado no está garantizado y cómo entender sus reglas · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué una sola reseña no basta: cómo contrastar la afirmación en dos fuentes · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer la paytable sin adivinar: símbolo, líneas y valor en una sola pantalla · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Por qué importa la volatilidad antes de juzgar la velocidad del juego? · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/a8c717f716508bc2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Es incorrecto pensar que basta con una lista de verificación antes de jugar a Big Bass Bonanza · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/886a3fc21ccd7b82",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza o Starlight Princess: ¿Cuál funciona mejor con internet lento? · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/0103290b653ccd74",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza con saldo pequeño: qué es cierto y qué es simple discurso de venta · Spin Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

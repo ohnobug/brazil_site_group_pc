@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 117,
+    "domain": "spinsulyap.com",
+    "previous_group": "regional140",
+    "previous_language": "fil-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Spin Sulyap · Marcas detrás del conejo",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-e-caen-al-quitar-e6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "8 combinaciones de trébol en una tragamonedas de 243 formas · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-6-de-las-16-casillas-empieza-en-a2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 12 créditos en la línea de limón · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-14-puntos-en-l-con-fila-4-y-columna-d-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 3 a 5 con tres Scatter · ancla en 3c · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-7-o-mas-compara-e2-con-a4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 3 de la tragamonedas — ¿qué cambia en 3c? · caso de estrella · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-e5-y-b1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo corona de 4b? · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-d5-a-e6-para-superar-la-suma-de-28",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild y Scatter en la tragamonedas — la línea de limón y la casilla 3b · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-d4-con-25-puntos-de-energia-por-donde-seguir-desde-a2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo cereza en 5a? · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-41-puntos-de-c1-a-c6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 5b a 5c con el símbolo ancla · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-licencia-del-proveedor-con-un-limite-fab8f4fd562de646",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir licencia del proveedor con un límite de tiempo · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-giros-gratis-en-el-celular-7def4d1a354bd696",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir giros gratis en el celular · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-limite-de-tiempo-de-juego-con-04296acf8e064f9e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar límite de tiempo de juego con un presupuesto fijo · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-eleccion-de-juegos-en-dc33e0526a8dcccb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar elección de juegos en el celular · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-proteccion-de-datos-para-ba77f0f5a468adee",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar protección de datos para principiantes · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-que-conviene-entender-con-juego-responsable-lista-de-verificacao-2e4ebd870468d413",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto qué conviene entender con juego responsable lista de verificação · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-que-conviene-entender-con-limite-de-presupuesto-lista-de-verificacao-a1ac7ad275d91809",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto qué conviene entender con límite de presupuesto lista de verificação · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-que-conviene-entender-para-principiantes-lista-de-verificacao-4803288323d00c6d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto qué conviene entender para principiantes lista de verificação · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-que-conviene-entender-sin-perseguir-perdidas-lista-de-verificacao-d3f60500a74eb2a7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto qué conviene entender sin perseguir pérdidas lista de verificação · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-que-conviene-entender-y-como-entender-sus-reglas-lista-de-verificacao-75c2b089c2a699e0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto qué conviene entender y cómo entender sus reglas lista de verificação · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-que-debe-conocer-el-jugador-46006cb14948195a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto que debe conocer el jugador · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-sin-perseguir-perdidas-8f556c0871789d13",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto sin perseguir pérdidas · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-y-como-entender-sus-reglas-cd0c08219d566eb1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto y cómo entender sus reglas · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-lineas-de-pago-antes-de-elegir-un-juego-2997e728ab8bc36b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar líneas de pago antes de elegir un juego · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-lineas-de-pago-como-funciona-con-juego-responsable-em-linguagem-simples-a863eaf0ca8e99a3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar líneas de pago cómo funciona con juego responsable em linguagem simples · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-lineas-de-pago-como-funciona-con-limite-de-presupuesto-em-linguagem-simples-c7fa5a2adfcb92dc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar líneas de pago cómo funciona con límite de presupuesto em linguagem simples · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-lineas-de-pago-como-funciona-para-principiantes-em-linguagem-simples-9f0f284f6ad3a22a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar líneas de pago cómo funciona para principiantes em linguagem simples · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-lineas-de-pago-como-funciona-sin-perseguir-perdidas-em-linguagem-simples-035d8e26dc27734e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar líneas de pago cómo funciona sin perseguir pérdidas em linguagem simples · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-lineas-de-pago-como-funciona-y-como-entender-sus-reglas-em-linguagem-simples-dbce9ce2faf578d9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar líneas de pago cómo funciona y cómo entender sus reglas em linguagem simples · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-lineas-de-pago-como-leer-las-reglas-con-juego-responsable-em-linguagem-simples-c81eb49a1946bbf1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar líneas de pago cómo leer las reglas con juego responsable em linguagem simples · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-lineas-de-pago-como-leer-las-reglas-con-limite-de-presupuesto-em-linguagem-simples-66c513830c5dc940",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar líneas de pago cómo leer las reglas con límite de presupuesto em linguagem simples · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-lineas-de-pago-como-leer-las-reglas-para-principiantes-em-linguagem-simples-1c41c170d7489aa0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar líneas de pago cómo leer las reglas para principiantes em linguagem simples · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-lineas-de-pago-como-leer-las-reglas-sin-perseguir-perdidas-em-linguagem-simples-b18c492c62bdca18",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar líneas de pago cómo leer las reglas sin perseguir pérdidas em linguagem simples · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-lineas-de-pago-con-juego-responsable-25d0e47d77f54586",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar líneas de pago con juego responsable · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-lineas-de-pago-con-limite-de-presupuesto-86600b6d53114cd1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar líneas de pago con límite de presupuesto · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-lineas-de-pago-con-un-ejemplo-sencillo-414cdeddf11376cd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar líneas de pago con un ejemplo sencillo · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-lineas-de-pago-cuando-detenerse-con-juego-responsable-em-linguagem-simples-ca42737225fd1e96",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar líneas de pago cuándo detenerse con juego responsable em linguagem simples · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-lineas-de-pago-cuando-detenerse-con-limite-de-presupuesto-em-linguagem-simples-e10bfaec98143505",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar líneas de pago cuándo detenerse con límite de presupuesto em linguagem simples · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-lineas-de-pago-cuando-detenerse-para-principiantes-em-linguagem-simples-5a561016f6aa8738",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar líneas de pago cuándo detenerse para principiantes em linguagem simples · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-lineas-de-pago-cuando-detenerse-sin-perseguir-perdidas-em-linguagem-simples-d28d06b570db7510",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar líneas de pago cuándo detenerse sin perseguir pérdidas em linguagem simples · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-lineas-de-pago-cuando-detenerse-y-como-entender-sus-reglas-em-linguagem-simples-e737553033193309",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar líneas de pago cuándo detenerse y cómo entender sus reglas em linguagem simples · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-lineas-de-pago-en-el-celular-cf946c54065de3a4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar líneas de pago en el celular · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-lineas-de-pago-en-la-computadora-d07e26edbe75ae00",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar líneas de pago en la computadora · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-lineas-de-pago-para-principiantes-e1a74502a3e30108",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar líneas de pago para principiantes · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-lineas-de-pago-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-em-linguagem-simples-2173be2576ab106e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar líneas de pago por qué el resultado no está garantizado con juego responsable em linguagem simples · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-lineas-de-pago-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-em-linguagem-simples-6c2ad1adda70e8d3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar líneas de pago por qué el resultado no está garantizado con límite de presupuesto em linguagem simples · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-lineas-de-pago-por-que-el-resultado-no-esta-garantizado-para-principiantes-em-linguagem-simples-808cbc9ce9a7a596",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar líneas de pago por qué el resultado no está garantizado para principiantes em linguagem simples · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos sitios dicen cosas distintas sobre la misma función: ¿a quién creer? · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Paytable o pantalla de reglas: qué lees primero antes de juzgar un juego? · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Volatilidad alta o baja? Qué es lo que realmente mide ese término · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/e8fe3f01fc5f59b3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Rabbit: cómo leer la tabla de símbolos sin dejarse engañar por el espectáculo · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/c3963d3ee2a5e207",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Rabbit y Super Ace: la diferencia no es solo el RTP, sino el ritmo del juego · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/aa27c56071c4c77d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer la pantalla de Fortune Rabbit: descubre de dónde viene realmente el mito del &quot;timing&quot; · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/a9be9565ad5c76f7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "&quot;Necesitas 100 tiradas&quot; en Fortune Rabbit: ¿es matemática o marketing? · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/88828c0db3f51337",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Rabbit vs Money Coming: cómo leer los números antes de elegir · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/6f1274df0fa0c563",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer la tabla de Fortune Rabbit antes de creer cualquier &#x27;tip&#x27; · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/6c3b78efc7c2607e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Te equivocaste con el Prize Symbol de Fortune Rabbit? Cómo verificarlo sin cuenta · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/5ce24276f8885a0f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Conejo o Wild? Conviene leer el icono de Fortune Rabbit, no adivinarlo · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/5aae36e6cf014a32",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Rabbit sin sonido: cómo leer la cuadrícula y los Prize Symbols · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/44b1fb575224af03",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué no es cierto el “tip garantizado” en Fortune Rabbit · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/352736dece280c68",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ejercicio de lectura: ¿es creíble la página de descarga de Fortune Rabbit? · Spin Sulyap",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

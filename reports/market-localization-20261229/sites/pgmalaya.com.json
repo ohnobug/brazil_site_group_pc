@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 52,
+    "domain": "pgmalaya.com",
+    "previous_group": "regional140",
+    "previous_language": "fil-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pg Malaya · Antes de instalar la app en Android",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-a-caen-al-quitar-a3-a5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "24 combinaciones de estrella en una tragamonedas de 1024 formas · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-2-2-hasta-e5-puedes-superar-27",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 2b — ¿sustituye a moneda o a Scatter? · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-9-entre-a1-y-e5-revisa-c5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 9 créditos en la línea de trébol · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-7-o-mas-compara-a4-con-f6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 2 de la tragamonedas — ¿qué cambia en 2a? · caso de estrella · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-c3-y-a2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo llave de 3d? · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-15-puntos-en-l-con-fila-5-y-columna-a-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 5 a 6 con tres Scatter · trébol en 3a · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-f6-con-41-puntos-de-energia-por-donde-seguir-desde-b3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con trébol y cereza — ¿dónde se corta la línea? · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-38-puntos-de-a2-a-f2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 4 símbolos de corona y rubí cae en 2b · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-funcion-813fd2f084db6c00",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar función de bono con un límite de tiempo · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-1df897644afeb3a0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar activación de giros gratis antes de elegir un juego · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-soporte-al-cliente-con-un-limite-de-b8ae0b7b9c4f9cde",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir soporte al cliente con un límite de tiempo · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-nivel-de-riesgo-con-un-presupuesto-fijo-a5a532ac78c652c6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar nivel de riesgo con un presupuesto fijo · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-470ebcc847efa971",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar registro del presupuesto con un ejemplo sencillo · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-metodos-de-pago-con-un-ejemplo-sencillo-ebd67c0e09f84054",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer métodos de pago con un ejemplo sencillo · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-porcentaje-de-retorno-rtp-sin-2b468872dfba8c15",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir porcentaje de retorno RTP sin perseguir pérdidas · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-maquina-tragamonedas-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-explicacao-completa-6027bb01e2092460",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir máquina tragamonedas por qué el resultado no está garantizado con límite de presupuesto explicação completa · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-maquina-tragamonedas-por-que-el-resultado-no-esta-garantizado-para-principiantes-explicacao-completa-400592a713a8b418",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir máquina tragamonedas por qué el resultado no está garantizado para principiantes explicação completa · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-maquina-tragamonedas-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-explicacao-completa-795114f5dd913f6b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir máquina tragamonedas por qué el resultado no está garantizado sin perseguir pérdidas explicação completa · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-maquina-tragamonedas-que-comparar-con-juego-responsable-explicacao-completa-fa0036c49838b8ab",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir máquina tragamonedas qué comparar con juego responsable explicação completa · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-maquina-tragamonedas-que-comparar-con-limite-de-presupuesto-explicacao-completa-6d018ce463958e51",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir máquina tragamonedas qué comparar con límite de presupuesto explicação completa · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-maquina-tragamonedas-que-comparar-para-principiantes-explicacao-completa-30bbadd6a751fc8d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir máquina tragamonedas qué comparar para principiantes explicação completa · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-maquina-tragamonedas-que-comparar-sin-perseguir-perdidas-explicacao-completa-014716c8c9ce2b5f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir máquina tragamonedas qué comparar sin perseguir pérdidas explicação completa · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-maquina-tragamonedas-que-conviene-entender-con-juego-responsable-explicacao-completa-61680bf9c8917cdd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir máquina tragamonedas qué conviene entender con juego responsable explicação completa · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-maquina-tragamonedas-que-conviene-entender-con-limite-de-presupuesto-explicacao-completa-cd59deec960247cf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir máquina tragamonedas qué conviene entender con límite de presupuesto explicação completa · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-maquina-tragamonedas-que-conviene-entender-para-principiantes-explicacao-completa-1e9f6f1f0b894a37",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir máquina tragamonedas qué conviene entender para principiantes explicação completa · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-maquina-tragamonedas-que-conviene-entender-sin-perseguir-perdidas-explicacao-completa-ce062a7cbfa20961",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir máquina tragamonedas qué conviene entender sin perseguir pérdidas explicação completa · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-maquina-tragamonedas-que-conviene-entender-y-como-entender-sus-reglas-explicacao-completa-82ca3e2af05b71d5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir máquina tragamonedas qué conviene entender y cómo entender sus reglas explicação completa · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-maquina-tragamonedas-que-debe-conocer-el-jugador-533d5d0a63007c08",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir máquina tragamonedas que debe conocer el jugador · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-maquina-tragamonedas-sin-perseguir-perdidas-a027a192f900c6ec",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir máquina tragamonedas sin perseguir pérdidas · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-maquina-tragamonedas-y-como-entender-sus-reglas-f213f4b5c2bbe240",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir máquina tragamonedas y cómo entender sus reglas · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-antes-de-elegir-un-juego-5707902bf6a0b810",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego antes de elegir un juego · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-como-funciona-con-juego-responsable-2026-89dbecce347dc8b7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego cómo funciona con juego responsable 2026 · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-como-funciona-con-limite-de-presupuesto-2026-6ed3e36729372555",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego cómo funciona con límite de presupuesto 2026 · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-como-funciona-para-principiantes-2026-138d921ed4c801b1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego cómo funciona para principiantes 2026 · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-como-funciona-sin-perseguir-perdidas-2026-291ca4ad19abd7ba",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego cómo funciona sin perseguir pérdidas 2026 · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-como-funciona-y-como-entender-sus-reglas-2026-9012807e60840745",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego cómo funciona y cómo entender sus reglas 2026 · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-como-leer-las-reglas-con-juego-responsable-2026-283d0973b2066613",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego cómo leer las reglas con juego responsable 2026 · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-como-leer-las-reglas-con-limite-de-presupuesto-2026-6fd3dd519f01c936",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego cómo leer las reglas con límite de presupuesto 2026 · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-como-leer-las-reglas-para-principiantes-2026-e10c3f1437c0f6dc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego cómo leer las reglas para principiantes 2026 · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-como-leer-las-reglas-sin-perseguir-perdidas-2026-72fe87f54c7f8159",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego cómo leer las reglas sin perseguir pérdidas 2026 · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-con-juego-responsable-4f507dee70c50a69",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego con juego responsable · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-con-limite-de-presupuesto-9df5d2a0c72baeba",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego con límite de presupuesto · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-con-un-ejemplo-sencillo-dfdd421a0b2cc6b8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego con un ejemplo sencillo · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-cuando-detenerse-con-juego-responsable-2026-3bde143ed3628243",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego cuándo detenerse con juego responsable 2026 · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-cuando-detenerse-con-limite-de-presupuesto-2026-ef6865124211d2bf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego cuándo detenerse con límite de presupuesto 2026 · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-cuando-detenerse-para-principiantes-2026-0f30bec818366370",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego cuándo detenerse para principiantes 2026 · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-cuando-detenerse-sin-perseguir-perdidas-2026-1053eb0589d7fbe1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego cuándo detenerse sin perseguir pérdidas 2026 · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-cuando-detenerse-y-como-entender-sus-reglas-2026-32383d40669c84d0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego cuándo detenerse y cómo entender sus reglas 2026 · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-en-el-celular-aedf105d8f51d658",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego en el celular · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-en-la-computadora-cd05dc639b11b988",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego en la computadora · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-para-principiantes-5866c0eb538377d2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego para principiantes · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-2026-94092a2eef324f7d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego por qué el resultado no está garantizado con juego responsable 2026 · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-2026-8ec5390664b36a32",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego por qué el resultado no está garantizado con límite de presupuesto 2026 · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué una sola reseña no basta: cómo contrastar una afirmación en dos fuentes · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer la paytable sin adivinar: símbolos, líneas y valores en una sola pantalla · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Por qué importa la volatilidad antes de juzgar la velocidad de juego? · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/f0913fa453e092ad",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "De la primera pantalla a la última respuesta: qué puedes concluir de un solo ticket de soporte · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/ebd4e0872ff26c74",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lo que se puede y no se puede afirmar a partir de un APK antes de instalarlo · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/ad55dffed13ea094",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ejercicio de lectura de las FAQ: qué se ve en la app y cuáles son las reglas reales · Pg Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

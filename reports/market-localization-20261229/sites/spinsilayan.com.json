@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 116,
+    "domain": "spinsilayan.com",
+    "previous_group": "regional140",
+    "previous_language": "fil-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Spin Silayan · Girar la pantalla en Big Bass",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-8-entre-a1-y-e5-revisa-e5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 17 créditos en la línea de campana · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-4-o-mas-compara-a1-con-a6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 5 de la tragamonedas — ¿qué cambia en 5a? · caso de diamante · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/la-ruta-mas-barata-a-e5-pasa-por-c4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo limón en 3a? · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-c5-y-b6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo rubí de 5b? · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-21-puntos-en-l-con-fila-1-y-columna-b-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 14 a 16 con tres Scatter · uva en 3b · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-29-puntos-de-a4-a-f4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 4 símbolos de concha y diamante cae en 2b · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-e-adonde-llega-el-1-de-e3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "108 combinaciones de trébol en una tragamonedas de 243 formas · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-c3-a-e5-para-superar-la-suma-de-46",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 4a — ¿sustituye a llave o a Scatter? · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-tragamonedas-de-video-en-el-celular-5c54060bfbb6e254",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar tragamonedas de video en el celular · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-soporte-al-cliente-para-principiantes-f3e3ffea3d1ae1c9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar soporte al cliente para principiantes · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-lineas-da0ca434ca19f950",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar líneas de pago en el celular · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-tragamonedas-de-video-con-un-limite-e0e0b9c5b51bc8fe",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante tragamonedas de video con un límite de tiempo · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-porcentaje-de-retorno-rtp-antes-29c31ea0f136589f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir porcentaje de retorno RTP antes de elegir un juego · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-limite-de-tiempo-de-a6d6724784b21002",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar límite de tiempo de juego en el celular · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-historial-de-la-sesion-con-b63a90e5ef7c64b8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre historial de la sesión con un ejemplo sencillo · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-jackpot-progresivo-para-principiantes-bf66e7ffa2dab541",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante jackpot progresivo para principiantes · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-juego-de-demostracion-paso-a-paso-1e00807c6d574676",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante juego de demostración paso a paso · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-licencia-del-proveedor-para-b0cfba96664affd7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre licencia del proveedor para principiantes · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-volatilidad-paso-a-paso-aa37bffe50f9dbf2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre volatilidad paso a paso · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-cluster-pays-paso-a-paso-1c7da00f5a831f19",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar cluster pays paso a paso · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-que-debe-conocer-el-jugador-d01ca99f827f43d2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo que debe conocer el jugador · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-sin-perseguir-perdidas-55dc58082ac2a72e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo sin perseguir pérdidas · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-jackpot-progresivo-y-como-entender-sus-reglas-9dea6b93e94df65b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar jackpot progresivo y cómo entender sus reglas · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-antes-de-elegir-un-juego-f547a6885606ac72",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto antes de elegir un juego · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-como-funciona-con-juego-responsable-lista-de-verificacao-c94de0632c1924be",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto cómo funciona con juego responsable lista de verificação · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-como-funciona-con-limite-de-presupuesto-lista-de-verificacao-e6b5e76855d1e654",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto cómo funciona con límite de presupuesto lista de verificação · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-como-funciona-para-principiantes-lista-de-verificacao-7b6b74ede90ebf1c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto cómo funciona para principiantes lista de verificação · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-como-funciona-sin-perseguir-perdidas-lista-de-verificacao-d50683c3c6022648",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto cómo funciona sin perseguir pérdidas lista de verificação · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-como-funciona-y-como-entender-sus-reglas-lista-de-verificacao-23f864cca9d55bf8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto cómo funciona y cómo entender sus reglas lista de verificação · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-como-leer-las-reglas-con-juego-responsable-lista-de-verificacao-c453a205d52efb07",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto cómo leer las reglas con juego responsable lista de verificação · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-como-leer-las-reglas-con-limite-de-presupuesto-lista-de-verificacao-09536a177166d803",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto cómo leer las reglas con límite de presupuesto lista de verificação · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-como-leer-las-reglas-para-principiantes-lista-de-verificacao-cfd1e01014bb7362",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto cómo leer las reglas para principiantes lista de verificação · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-como-leer-las-reglas-sin-perseguir-perdidas-lista-de-verificacao-d194eeb7ca8dca62",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto cómo leer las reglas sin perseguir pérdidas lista de verificação · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-con-juego-responsable-dc44e26650e6c5f0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto con juego responsable · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-con-limite-de-presupuesto-cae83dfab02f7de8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto con límite de presupuesto · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-con-un-ejemplo-sencillo-de255879013f955b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto con un ejemplo sencillo · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-cuando-detenerse-con-juego-responsable-lista-de-verificacao-822050b65ac85dca",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto cuándo detenerse con juego responsable lista de verificação · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-cuando-detenerse-con-limite-de-presupuesto-lista-de-verificacao-411e8278b41dddf9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto cuándo detenerse con límite de presupuesto lista de verificação · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-cuando-detenerse-para-principiantes-lista-de-verificacao-ad9c578e6ddcfb33",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto cuándo detenerse para principiantes lista de verificação · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-cuando-detenerse-sin-perseguir-perdidas-lista-de-verificacao-c021c89dfc56b5a4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto cuándo detenerse sin perseguir pérdidas lista de verificação · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-cuando-detenerse-y-como-entender-sus-reglas-lista-de-verificacao-f9eb0ef0cf72a8eb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto cuándo detenerse y cómo entender sus reglas lista de verificação · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-en-el-celular-d97077d3dc708d24",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto en el celular · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-en-la-computadora-43551a2d7bb8ad66",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto en la computadora · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-para-principiantes-8f7c134e5142aea3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto para principiantes · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-lista-de-verificacao-b7ffd3ef3f158c57",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto por qué el resultado no está garantizado con juego responsable lista de verificação · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-lista-de-verificacao-1fefc43443cfc0cc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto por qué el resultado no está garantizado con límite de presupuesto lista de verificação · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-por-que-el-resultado-no-esta-garantizado-para-principiantes-lista-de-verificacao-25276539a505f9d3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto por qué el resultado no está garantizado para principiantes lista de verificação · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-lista-de-verificacao-e23980e7e3025f78",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto por qué el resultado no está garantizado sin perseguir pérdidas lista de verificação · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-que-comparar-con-juego-responsable-lista-de-verificacao-7627ee22e7074458",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto qué comparar con juego responsable lista de verificação · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-que-comparar-con-limite-de-presupuesto-lista-de-verificacao-a0a3c326eb45ed62",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto qué comparar con límite de presupuesto lista de verificação · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-que-comparar-para-principiantes-lista-de-verificacao-109ac58180843a18",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto qué comparar para principiantes lista de verificação · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-limite-de-presupuesto-que-comparar-sin-perseguir-perdidas-lista-de-verificacao-382a97b07af98dc6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar límite de presupuesto qué comparar sin perseguir pérdidas lista de verificação · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos sitios dicen cosas distintas sobre la misma función: ¿a quién creer? · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Paytable o pantalla de reglas: qué lees primero antes de juzgar un juego? · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Volatilidad alta o baja? Qué mide realmente ese término · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/f047da2203db43dd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza en la pantalla de un celular: ¿de verdad parece un arcade? · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/31b3a85228b2432a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Probemos girar la pantalla mientras juegas a Big Bass Bonanza · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/1944acf5d9c59024",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "La pantalla de demo de Big Bass Bonanza: qué puedes decir realmente a partir de una prueba · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/09609acc8882786f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza: por qué el bonus no &quot;llega&quot; después de una racha de pérdidas · Spin Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

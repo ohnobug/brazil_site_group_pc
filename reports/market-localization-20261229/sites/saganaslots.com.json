@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 89,
+    "domain": "saganaslots.com",
+    "previous_group": "lt50-ph",
+    "previous_language": "en-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sagana Slots · Lee más allá de la primera impresión.",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Todas las lecturas · Sagana Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juegos · Sagana Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/collections",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Colecciones · Sagana Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías · Sagana Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/accounts",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Seguridad de la cuenta · Sagana Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/mobile",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías móviles · Sagana Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/offers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ofertas · Sagana Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/payments",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de pagos · Sagana Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/policies",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos y juego responsable · Sagana Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-5-o-mas-compara-c5-con-b4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 5 de la tragamonedas — ¿qué cambia en……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-f4-y-a1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo estrel…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-b-caen-al-quitar-b4-b5-b6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "6 combinaciones de cereza en una tragamonedas de 1024 formas · S…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-5-de-las-25-casillas-empieza-en-c4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 13 créditos en la línea de…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-28-puntos-de-a1-a-e1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 1a a 1b con el símbolo rosa · Sa…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-3-3-hasta-d4-puedes-superar-41",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild y Scatter en la tragamonedas — la línea de uva y la casilla…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-f5c5ca1e2c24",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lo que las páginas archivadas de origen te dicen sobre minijuego…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-695bf4f45a9b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Qué ofrece realmente la app de 6r? Separar la mecánica de los j…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/collections/fishing-game-features",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Funciones de los juegos de pesca: una lista de verificación para…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-rabbit",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Rabbit de PG Soft: detalles del juego, funciones y cómo……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-ox",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Ox de PG Soft: diseño de rodillos, funciones y cómo func…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/collections/understanding-sports-markets",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Entender los mercados deportivos — lo que muestra la página de 6…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/card-game-formats",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Formatos de juegos de cartas en la plataforma de origen: un reco…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/collections/slot-game-library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Biblioteca de juegos de slots en Sagana Slots: lo que muestra la…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/mobile/checking-mobile-download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificar la seguridad de la descarga móvil de la app 6r · Sagan…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/live-game-formats-and-rules",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Formatos y reglas de los juegos en vivo, según la fuente archiva…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/questions-and-answers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas y respuestas sobre la plataforma 6r: un recorrido secc…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/collections/crash-game-mechanics",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mecánicas de los juegos crash explicadas desde una página de col…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/collections/tournament-rules-and-conditions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Reglas y condiciones de torneos: cómo funcionan las competicione…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/collections/mini-game-introductions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mini Games en Sagana Slots: rondas cortas, riesgo ajustable · Sa…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-mouse",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Mouse de PG Soft: detalles de la edición, reglas de func…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/suggestions-and-issue-reporting",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sugerencias y reporte de problemas — Sagana Slots · Sagana Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-tiger",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Tiger de PG Soft: cómo distinguir el original de los imi…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/preparing-a-support-request",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Reporta un error de página a Sagana Slots sin compartir datos de…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Sagana Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Sagana Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fishing-game-features",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Funciones de los juegos de pesca: una lista de verificación para…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Panorama de la plataforma 6r: app, categorías de… · Sagana Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-rabbit",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Rabbit de PG Soft: detalles del juego, funciones y cómo……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-ox",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Ox de PG Soft: diseño de rodillos, funciones y cómo func…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/understanding-sports-markets",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Entender los mercados deportivos — lo que muestra la página de 6…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/card-game-formats",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Formatos de juegos de cartas en la plataforma de origen: un reco…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/slot-game-library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Biblioteca de juegos de slots en Sagana Slots: lo que muestra la…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/checking-mobile-download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificar la seguridad de la descarga móvil de la app 6r · Sagan…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/payment-checks-and-transaction-records",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificaciones de pago y registros de transacciones · Sagana Slo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-registration-checklist",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lista de verificación para el registro de cuenta · Sagana Slots…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/live-game-formats-and-rules",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Formatos y reglas de los juegos en vivo, según la fuente archiva…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/questions-and-answers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas y respuestas sobre la plataforma 6r: un recorrido secc…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access-and-security",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso a la cuenta y seguridad: lo que cubre la página de inicio…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/crash-game-mechanics",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mecánicas de los juegos crash explicadas desde una página de col…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reading-promotion-terms",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer los términos de las promociones: lo que muestra la pág…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/tournament-rules-and-conditions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Reglas y condiciones de torneos: cómo funcionan las competicione…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mini-game-introductions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mini Games en Sagana Slots: rondas cortas, riesgo ajustable · Sa…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-mouse",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Mouse de PG Soft: detalles de la edición, reglas de func…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suggestions-and-issue-reporting",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sugerencias y reporte de problemas — Sagana Slots · Sagana Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/checking-daily-offer-conditions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "El archivo del Daily Gift de 6r: tiempos, condiciones de CPF y c…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-and-visit-statistics",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidad y estadísticas de visitas · Sagana Slots · Sagana Slo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/using-this-information-website",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Uso de este sitio de información · Sagana Slots · Sagana Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-tiger",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Tiger de PG Soft: cómo distinguir el original de los imi…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preparing-a-support-request",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Reporta un error de página a Sagana Slots sin compartir datos de…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 76,
+    "domain": "reelmaningning.com",
+    "previous_group": "regional140",
+    "previous_language": "fil-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Reel Maningning · Busque los giros restantes",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-6-o-mas-compara-d1-con-d5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 1 de la tragamonedas — ¿qué cambia en 1b? · caso de trébol · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-b1-y-f4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo concha de 2d? · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-a5-a-b6-para-superar-la-suma-de-28",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 2a — ¿sustituye a rubí o a Scatter? · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-e-caen-al-quitar-e4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "48 combinaciones de diamante en una tragamonedas de 1024 formas · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-11-puntos-en-l-con-fila-3-y-columna-b-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 12 a 18 con tres Scatter · cereza en 2a · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-7-entre-a1-y-d4-revisa-d3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 34 créditos en la línea de diamante · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-e5-con-34-puntos-de-energia-por-donde-seguir-desde-d3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con diamante y sol — ¿dónde se corta la línea? · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-32-puntos-de-c1-a-c5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 4 símbolos de sol y trébol cae en 3c · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-compra-de-funciones-con-un-limite-de-b7af4d53f5f5584b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante compra de funciones con un límite de tiempo · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-lectura-de-paytable-en-la-computadora-e299bb6147673033",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender lectura de paytable en la computadora · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-maquina-tragamonedas-clasica-en-la-da096a14b0657c8d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar máquina tragamonedas clásica en la computadora · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-eleccion-de-juegos-antes-de-76f561342fa6f0c1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar elección de juegos antes de elegir un juego · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-simbolos-de-bono-en-la-0af6d3fee583939b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar símbolos de bono en la computadora · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-en-la-computadora-4fd5daadb42800f1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild en la computadora · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-para-principiantes-aef9c7c10c7bab18",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild para principiantes · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-antes-de-definir-o-orcamento-954e558e43b09e62",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild por qué el resultado no está garantizado con juego responsable antes de definir o orçamento · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-antes-de-definir-o-orcamento-8f36726eb6b80064",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild por qué el resultado no está garantizado con límite de presupuesto antes de definir o orçamento · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-por-que-el-resultado-no-esta-garantizado-para-principiantes-antes-de-definir-o-orcamento-82c1376d446c9e01",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild por qué el resultado no está garantizado para principiantes antes de definir o orçamento · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-antes-de-definir-o-orcamento-847061514d9bc2d2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild por qué el resultado no está garantizado sin perseguir pérdidas antes de definir o orçamento · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-que-comparar-con-juego-responsable-antes-de-definir-o-orcamento-ab013383475b30c2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild qué comparar con juego responsable antes de definir o orçamento · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-que-comparar-con-limite-de-presupuesto-antes-de-definir-o-orcamento-9a9954b829804d22",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild qué comparar con límite de presupuesto antes de definir o orçamento · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-que-comparar-para-principiantes-antes-de-definir-o-orcamento-475acb1f15789df3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild qué comparar para principiantes antes de definir o orçamento · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-que-comparar-sin-perseguir-perdidas-antes-de-definir-o-orcamento-e1097b2fb553b1ac",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild qué comparar sin perseguir pérdidas antes de definir o orçamento · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-que-conviene-entender-con-juego-responsable-antes-de-definir-o-orcamento-38c7e58a34be70e8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild qué conviene entender con juego responsable antes de definir o orçamento · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-que-conviene-entender-con-limite-de-presupuesto-antes-de-definir-o-orcamento-4b8b06fd43b0d1fa",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild qué conviene entender con límite de presupuesto antes de definir o orçamento · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-que-conviene-entender-para-principiantes-antes-de-definir-o-orcamento-8683ecf623a2eee4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild qué conviene entender para principiantes antes de definir o orçamento · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-que-conviene-entender-sin-perseguir-perdidas-antes-de-definir-o-orcamento-5b0cebab8482d423",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild qué conviene entender sin perseguir pérdidas antes de definir o orçamento · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-que-conviene-entender-y-como-entender-sus-reglas-antes-de-definir-o-orcamento-02811b1e7f07c9ab",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild qué conviene entender y cómo entender sus reglas antes de definir o orçamento · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-que-debe-conocer-el-jugador-75f6123ea2c099d6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild que debe conocer el jugador · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-sin-perseguir-perdidas-9ae0eaaa9c8eb150",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild sin perseguir pérdidas · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-y-como-entender-sus-reglas-4983bef596546be2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild y cómo entender sus reglas · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-antes-de-elegir-un-juego-fbdc2fc8c1ffb803",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo antes de elegir un juego · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-como-funciona-con-juego-responsable-explicacao-completa-dec9ece1be17033a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo cómo funciona con juego responsable explicação completa · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-como-funciona-con-limite-de-presupuesto-explicacao-completa-00b3153111019241",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo cómo funciona con límite de presupuesto explicação completa · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-como-funciona-para-principiantes-explicacao-completa-920e989ebad47a45",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo cómo funciona para principiantes explicação completa · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-como-funciona-sin-perseguir-perdidas-explicacao-completa-547006da6d9d8765",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo cómo funciona sin perseguir pérdidas explicação completa · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-como-funciona-y-como-entender-sus-reglas-explicacao-completa-abbb5287cabb5999",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo cómo funciona y cómo entender sus reglas explicação completa · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-como-leer-las-reglas-con-juego-responsable-explicacao-completa-f7094b8d11531882",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo cómo leer las reglas con juego responsable explicação completa · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-como-leer-las-reglas-con-limite-de-presupuesto-explicacao-completa-f56ae9973a26e62d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo cómo leer las reglas con límite de presupuesto explicação completa · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-como-leer-las-reglas-para-principiantes-explicacao-completa-f9eca7535e27d10a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo cómo leer las reglas para principiantes explicação completa · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-como-leer-las-reglas-sin-perseguir-perdidas-explicacao-completa-c20a8918fa869a6f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo cómo leer las reglas sin perseguir pérdidas explicação completa · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-con-juego-responsable-e1c86cfa6ec6b1da",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo con juego responsable · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-con-limite-de-presupuesto-bc9be3079d8205a4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo con límite de presupuesto · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-con-un-ejemplo-sencillo-0f92bc13f32782cc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo con un ejemplo sencillo · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-tragamonedas-demo-cuando-detenerse-con-juego-responsable-explicacao-completa-584e94aaef30a9db",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar tragamonedas demo cuándo detenerse con juego responsable explicação completa · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos sitios dicen cosas distintas sobre la misma función: ¿a quién creerle? · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Paytable o pantalla de reglas: qué lees primero antes de juzgar un juego? · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Alta o baja volatilidad? ¿Qué mide realmente ese término? · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/f047da2203db43dd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "El icono del pescador de Big Bass Bonanza: qué dicen realmente la bomba y el pez · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/bbf8767bab136bca",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué las tiradas consecutivas en Big Bass Bonanza no son un simple patrón · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/a8c717f716508bc2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer los giros restantes de Big Bass Bonanza sin adivinar · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/8ebc2398f18758c8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿De dónde proviene el &quot;RTP 97%&quot; en las listas de juegos similares a Fortune Gems? · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/886a3fc21ccd7b82",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué el &quot;2,100x&quot; de Big Bass Bonanza está mal sin contexto · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/5fd648b6373ee6d5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Gems, Fortune Dragon, Fortune Tiger: nombres parecidos, mecánicas distintas · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/31b3a85228b2432a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza no está &quot;caliente&quot; ni &quot;frío&quot;: qué significa realmente la volatilidad · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/1944acf5d9c59024",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer los términos del bono antes de usarlo en Big Bass Bonanza · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/0d531093d94bb297",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos pantallas de Big Bass Bonanza que se contradicen: ¿cuál es correcta en el conteo de tiradas? · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/09609acc8882786f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué el jackpot &quot;ya vencido&quot; en Big Bass Bonanza es un error: verificación sin cuenta · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/0103290b653ccd74",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza: qué puedes observar antes de empezar · Reel Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

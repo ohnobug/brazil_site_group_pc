@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 30,
+    "domain": "ligayaslots.com",
+    "previous_group": "lt50-ph",
+    "previous_language": "en-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ligaya Slots · Empieza por los detalles que importan.",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Todas las lecturas · Ligaya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juegos · Ligaya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías · Ligaya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/accounts",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Seguridad de la cuenta · Ligaya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/mobile",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías móviles · Ligaya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/offers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ofertas · Ligaya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/payments",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de pagos · Ligaya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/policies",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos y juego responsable · Ligaya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-c-adonde-llega-el-4-de-c2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas de 243 formas — cómo contar las series de ancla en……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-5-o-mas-compara-e1-con-f6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 3 de la tragamonedas — ¿qué cambia en……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-a4-y-e1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo moneda…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-7-de-las-36-casillas-empieza-en-a2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 19 créditos en la línea de…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-25-puntos-en-l-con-fila-5-y-columna-d-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 8 a 12 con tres Scatter · d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-e5-con-35-puntos-de-energia-por-donde-seguir-desde-b1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con luna y moneda — ¿dónde se corta la línea? · Lig…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-28-puntos-de-a2-a-d2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 5 símbolos de sol y trébol ca…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-2-2-hasta-d4-puedes-superar-26",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 2a — ¿sustituye a trébol o a Scatter? ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-reglas-de-las-tragamonedas-sin-93c0a237d10dc8b6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante reglas de las tragamonedas sin perseguir p…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-limite-de-tiempo-de-juego-con-un-presupuesto-06e9dac22c173307",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar límite de tiempo de juego con un presupuesto fijo ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-juego-de-demostracion-sin-f265710967d281e1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir juego de demostración sin perseguir pé…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-compra-de-funciones-con-un-presupuesto-ca179ae45f558be0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir compra de funciones con un presupuesto fijo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-rtp-del-juego-con-un-ejemplo-sencillo-3f61a5487edde3af",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante RTP del juego con un ejemplo sencillo · Li…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-tabla-de-pagos-de-forma-34adbf5b98be6c85",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre tabla de pagos de forma responsable ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-nivel-de-riesgo-en-la-5041639b840c71c3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre nivel de riesgo en la computadora…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-verificacion-del-rng-sin-d80990d3db343937",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar verificación del RNG sin perseguir pér…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-reglas-de-las-tragamonedas-en-la-computadora-1b4d9104fa09bb06",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer reglas de las tragamonedas en la computadora · Ligaya…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-metodos-de-pago-para-5f2745654a6393d8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre métodos de pago para principiantes ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-simbolos-de-bono-para-principiantes-15bf27f6a2c76de9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar símbolos de bono para principiantes · Ligaya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-tragamonedas-de-video-con-un-presupuesto-fijo-251d549ebcdc1737",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar tragamonedas de video con un presupuesto fijo · Li…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-01de89dc54a3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Límites de sesión frente a requisitos de cuenta: lo que realment…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-528e3d5a58ca",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Antes de confiar en las afirmaciones de un sitio de juegos: qué……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/flirting-scholar",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Flirting Scholar: lo que muestra la ilustración promocional y lo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/gem-saviour",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Gem Saviour: perfil de volatilidad y variables publicadas compar…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/legend-of-perseus",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Legend of Perseus: cifras de la fuente, colección de multiplicad…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/mobile/checking-mobile-download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comprobar la seguridad de las descargas móviles del proveed…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/about-this-information-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre esta guía informativa · Ligaya Slots · Ligaya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/preparing-useful-feedback",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preparar comentarios útiles · Ligaya Slots · Ligaya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/finding-provider-support",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Encontrar el soporte del proveedor: una guía paso a paso para re…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/questions-and-answers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas y respuestas sobre el presupuesto, las estrategias y l…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/betting-terms-and-personal-limits",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales: leer cuotas, RTP y ci…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Ligaya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Ligaya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Gestión de bankroll en 34bet: cálculos simples y… · Ligaya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/flirting-scholar",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Flirting Scholar: lo que muestra la ilustración promocional y lo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/gem-saviour",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Gem Saviour: perfil de volatilidad y variables publicadas compar…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/legend-of-perseus",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Legend of Perseus: cifras de la fuente, colección de multiplicad…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/checking-mobile-download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comprobar la seguridad de las descargas móviles del proveed…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-registration-checklist",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lista de verificación para el registro de cuenta · Ligaya Slots…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/contact-and-help-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de contacto y ayuda de Ligaya Slots · Ligaya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/about-this-information-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre esta guía informativa · Ligaya Slots · Ligaya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preparing-useful-feedback",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preparar comentarios útiles · Ligaya Slots · Ligaya Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/finding-provider-support",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Encontrar el soporte del proveedor: una guía paso a paso para re…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/questions-and-answers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas y respuestas sobre el presupuesto, las estrategias y l…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/payment-checks-and-transaction-records",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificaciones de pago y registros de transacciones · Ligaya Slo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-terms-and-personal-limits",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales: leer cuotas, RTP y ci…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/understanding-offer-conditions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo entender las condiciones de una oferta: el ejemplo de rollo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access-and-security",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso y seguridad de la cuenta: tres precauciones y una revisió…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/safer-play-and-informed-reading",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juego más seguro y lectura informada · Ligaya Slots · Ligaya Slo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-and-visit-statistics",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidad y estadísticas de visitas en Ligaya Slots: qué rastre…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/using-this-information-website",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar Ligaya Slots: leer artículos de juegos sin confundirlo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

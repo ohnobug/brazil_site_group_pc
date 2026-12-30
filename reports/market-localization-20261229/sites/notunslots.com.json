@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 40,
+    "domain": "notunslots.com",
+    "previous_group": "lt50-bd",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Notun Slots · Infórmate más allá del titular.",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Todas las lecturas · Notun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juegos · Notun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/collections",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Colecciones · Notun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías · Notun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/accounts",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Seguridad de la cuenta · Notun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/mobile",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías móviles · Notun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/offers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ofertas · Notun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/policies",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos y juego responsable · Notun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-d-adonde-llega-el-5-de-d1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas de 243 formas — cómo contar las series de ancla en……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-6-o-mas-compara-e1-con-e4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 1 de la tragamonedas — ¿qué cambia en……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-d4-y-c2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo luna d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-4-de-las-16-casillas-empieza-en-c3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 32 créditos en la línea de…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-19-puntos-en-l-con-fila-4-y-columna-e-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 13 a 17 con tres Scatter ·……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-d4-con-18-puntos-de-energia-por-donde-seguir-desde-c2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con moneda y campana — ¿dónde se corta la línea? ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-24-puntos-de-a1-a-a4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 4 símbolos de trébol y corona…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-3-3-hasta-e5-puedes-superar-48",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild y Scatter en la tragamonedas — la línea de sol y la casilla…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-volatilidad-paso-a-paso-b1a516f3c6a66d9c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir volatilidad paso a paso · Notun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-registro-del-presupuesto-de-forma-876702d5baa4378d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir registro del presupuesto de forma resp…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-nivel-de-riesgo-con-un-limite-de-ba3079d0a6337a17",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender nivel de riesgo con un límite de tiempo ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-seguridad-de-la-cuenta-para-6dfd013ef28d647e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar seguridad de la cuenta para principi…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-limite-de-tiempo-de-juego-con-un-limite-de-11564ef67f7abc39",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar límite de tiempo de juego con un límite de tiempo ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-metodos-de-pago-paso-a-f70d3eb9e60761af",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar métodos de pago paso a paso…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-maquina-tragamonedas-clasica-con-7096910b02595096",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir máquina tragamonedas clásica con un pr…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-tragamonedas-en-linea-antes-de-0c156477f8c30dde",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar tragamonedas en línea antes de elegi…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-a85ef9fbc8a7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Datos de slots archivados frente al servicio actual: cómo leer M…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-84f69c2cc097",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Páginas archivadas de inicio de sesión y ayuda de xt7: guía info…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/mask-carnival",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mask Carnival: evaluación del orden de resultados, funciones y R…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/collections/slot-guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Colección de juegos de slots · Notun Slots · Notun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/the-dog-house-megaways",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "The Dog House Megaways: introducción a la slot Megaways de Pragm…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Catálogo de juegos · Notun Slots · Notun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/medusa",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Medusa: características, funciones y estadísticas de la tragamon…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/betting-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales · Notun Slots · Notun…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/mobile/mobile-access",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso móvil y ajustes del dispositivo · Notun Slots · Notun Slo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/destiny-of-sun-moon",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Destiny of Sun &amp; Moon — características e información de la trag…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fortune-dragon",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Dragon: ficha de información y análisis de funciones del…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/flirting-scholar",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Flirting Scholar: características, estadísticas y preguntas frec…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/aviator",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Aviator, juego de crash: cómo funciona, cuándo retirar y pregunt…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/about-the-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Notun Slots · Notun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Notun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Notun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Notun Slots · Guía para verificar la información de… · Notun Slo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía de acceso y seguridad de la cuenta de xt7 · Notun Slots · N…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/offer-terms",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía para entender los términos de las ofertas · Notun Slots · N…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mask-carnival",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mask Carnival: evaluación del orden de resultados, funciones y R…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/slot-guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Colección de juegos de slots · Notun Slots · Notun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/the-dog-house-megaways",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "The Dog House Megaways: introducción a la slot Megaways de Pragm…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Catálogo de juegos · Notun Slots · Notun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/medusa",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Medusa: características, funciones y estadísticas de la tragamon…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales · Notun Slots · Notun…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mobile-access",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso móvil y ajustes del dispositivo · Notun Slots · Notun Slo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/destiny-of-sun-moon",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Destiny of Sun &amp; Moon — características e información de la trag…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-dragon",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Dragon: ficha de información y análisis de funciones del…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/flirting-scholar",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Flirting Scholar: características, estadísticas y preguntas frec…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/aviator",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Aviator, juego de crash: cómo funciona, cuándo retirar y pregunt…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/about-the-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Notun Slots · Notun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidad y estadísticas de visitas · Notun Slots · Notun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/safer-play",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juego consciente y lectura informada · Notun Slots · Notun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/contact-and-help",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de contacto y ayuda · Notun Slots · Notun Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/terms-of-use",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de uso de este sitio informativo · Notun Slots · Notun…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

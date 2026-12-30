@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 113,
+    "domain": "spinshapla.com",
+    "previous_group": "regional140",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Spin Shapla · Los pequeños símbolos bajo el agua",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-25-puntos-de-d1-a-a4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 3 símbolos de cereza y uva cae en 3b · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-c-adonde-llega-el-3-de-c2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "24 combinaciones de campana en una tragamonedas de 243 formas · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-4-entre-a1-y-f6-revisa-d6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 29 créditos en la línea de cereza · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-4-o-mas-compara-a3-con-e2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 1 de la tragamonedas — ¿qué cambia en 1a? · caso de estrella · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-d6-y-c2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo campana de 2e? · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-b1-a-d3-para-superar-la-suma-de-53",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 4c — ¿sustituye a ancla o a Scatter? · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-6-puntos-en-l-con-fila-2-y-columna-a-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 9 a 14 con tres Scatter · rubí en 1a · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-e5-con-45-puntos-de-energia-por-donde-seguir-desde-c2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo campana en 4c? · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-de-la-tragamonedas-paso-a-paso-7ac9846262920dc4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer volatilidad de la tragamonedas paso a paso · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-condiciones-del-f5c98d9ca9c226f2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar condiciones del bono para principiantes · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-configuracion-de-29896ee0c29c8a2c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar configuración de límites en el celular · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-verificacion-del-rng-en-el-celular-675598bb4a08bae5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir verificación del RNG en el celular · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-frecuencia-de-pagos-con-un-412f2081d14e270b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir frecuencia de pagos con un ejemplo sencillo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-registro-del-presupuesto-con-un-cef12b6a684ff88f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir registro del presupuesto con un límite de tiempo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-de-video-de-forma-responsable-17e5bfdf6d1d995a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer tragamonedas de video de forma responsable · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-condiciones-del-bono-con-un-3b51c72402203c20",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar condiciones del bono con un presupuesto fijo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-reglas-de-las-tragamonedas-de-forma-0ce7ef8779c508f1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante reglas de las tragamonedas de forma responsable · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-lectura-de-paytable-paso-a-paso-d7149731a8317763",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar lectura de paytable paso a paso · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-24443415e33e815a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar tragamonedas de video de forma responsable · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-tabla-de-pagos-con-un-99e8aa605181a12b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar tabla de pagos con un presupuesto fijo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-reglas-de-las-tragamonedas-con-un-98fdf76a83ca0f24",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir reglas de las tragamonedas con un presupuesto fijo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-rtp-del-juego-en-la-computadora-55b7292ff37e696d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar RTP del juego en la computadora · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-con-un-ejemplo-sencillo-5ac9f054501452f5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono con un ejemplo sencillo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-cuando-detenerse-con-juego-responsable-passo-a-passo-40a1d4317467c448",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono cuándo detenerse con juego responsable passo a passo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-cuando-detenerse-con-limite-de-presupuesto-passo-a-passo-f6cbd75a71028467",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono cuándo detenerse con límite de presupuesto passo a passo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-cuando-detenerse-para-principiantes-passo-a-passo-4d4b4b8567a7943c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono cuándo detenerse para principiantes passo a passo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-cuando-detenerse-sin-perseguir-perdidas-passo-a-passo-a9a8cb3fd325e991",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono cuándo detenerse sin perseguir pérdidas passo a passo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-cuando-detenerse-y-como-entender-sus-reglas-passo-a-passo-94ced4a8dabf8dec",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono cuándo detenerse y cómo entender sus reglas passo a passo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-en-el-celular-5217b75494e79c78",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono en el celular · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-en-la-computadora-e7c31defdbb6dc56",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono en la computadora · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-para-principiantes-dbb46136b018ccf8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono para principiantes · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-passo-a-passo-262f14d392b35f81",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono por qué el resultado no está garantizado con juego responsable passo a passo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-passo-a-passo-8a6da7cf99fe0a3e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono por qué el resultado no está garantizado con límite de presupuesto passo a passo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-por-que-el-resultado-no-esta-garantizado-para-principiantes-passo-a-passo-d0fc3c62ef6d4c37",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono por qué el resultado no está garantizado para principiantes passo a passo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-passo-a-passo-068ba48b23e7ec90",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono por qué el resultado no está garantizado sin perseguir pérdidas passo a passo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-que-comparar-con-juego-responsable-passo-a-passo-03268f391488c188",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono qué comparar con juego responsable passo a passo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-que-comparar-con-limite-de-presupuesto-passo-a-passo-eadc84aeb6e5fc15",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono qué comparar con límite de presupuesto passo a passo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-que-comparar-para-principiantes-passo-a-passo-068a4ff90b0b7d11",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono qué comparar para principiantes passo a passo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-que-comparar-sin-perseguir-perdidas-passo-a-passo-66f4eadaf8ee4cd6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono qué comparar sin perseguir pérdidas passo a passo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-que-conviene-entender-con-juego-responsable-passo-a-passo-b8eb2c5f7add3cc0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono qué conviene entender con juego responsable passo a passo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-que-conviene-entender-con-limite-de-presupuesto-passo-a-passo-181282628bdec40f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono qué conviene entender con límite de presupuesto passo a passo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-que-conviene-entender-para-principiantes-passo-a-passo-856a7934b1ac0f09",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono qué conviene entender para principiantes passo a passo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-que-conviene-entender-sin-perseguir-perdidas-passo-a-passo-387342d135b6d4d4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono qué conviene entender sin perseguir pérdidas passo a passo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-que-conviene-entender-y-como-entender-sus-reglas-passo-a-passo-bc2a86cc53480968",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono qué conviene entender y cómo entender sus reglas passo a passo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-que-debe-conocer-el-jugador-85a5ff5f56cbd6d8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono que debe conocer el jugador · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-sin-perseguir-perdidas-d48fbbb3a552bd1c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono sin perseguir pérdidas · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-funcion-de-bono-y-como-entender-sus-reglas-ae8072c0aa145812",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar función de bono y cómo entender sus reglas · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-antes-de-elegir-un-juego-03dccbce1c59bf52",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis antes de elegir un juego · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-como-funciona-con-juego-responsable-passo-a-passo-6d0b32e77899fe4b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis cómo funciona con juego responsable passo a passo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-como-funciona-con-limite-de-presupuesto-passo-a-passo-25dc7e5e6fb61d1a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis cómo funciona con límite de presupuesto passo a passo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-como-funciona-para-principiantes-passo-a-passo-2e381cf0ba603c44",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis cómo funciona para principiantes passo a passo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-como-funciona-sin-perseguir-perdidas-passo-a-passo-fa0387dcffc4127f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis cómo funciona sin perseguir pérdidas passo a passo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-como-funciona-y-como-entender-sus-reglas-passo-a-passo-d72a0a6165c51b6b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis cómo funciona y cómo entender sus reglas passo a passo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-giros-gratis-como-leer-las-reglas-con-juego-responsable-passo-a-passo-b35adae965461663",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar giros gratis cómo leer las reglas con juego responsable passo a passo · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos sitios dicen cosas distintas sobre la misma función: ¿a cuál creer y cómo elegir? · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/offers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Práctica de lectura de los términos de una oferta hipotética: qué número importa de verdad · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Tabla de pagos o página de reglas: cuál leer antes de juzgar un juego? · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Volatilidad alta o baja: qué mide realmente esa palabra? · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/a8c717f716508bc2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Confundir casualidad con patrón en los símbolos brillantes de Big Bass Bonanza · Spin Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

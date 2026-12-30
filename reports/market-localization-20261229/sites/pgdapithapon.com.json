@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 46,
+    "domain": "pgdapithapon.com",
+    "previous_group": "regional140",
+    "previous_language": "fil-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pg Dapithapon · ¿Quién creó el juego?",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-24-puntos-de-a3-a-d3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 1a a 1b con el símbolo llave · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-a-adonde-llega-el-7-de-a3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "18 combinaciones de cereza en una tragamonedas de 243 formas · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-2-entre-a1-y-e5-revisa-c5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 32 créditos en la línea de uva · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-4-o-mas-compara-b6-con-e6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 5 de la tragamonedas — ¿qué cambia en 5c? · caso de luna · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-b2-y-a3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo uva de 2d? · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-b1-a-c2-para-superar-la-suma-de-26",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild y Scatter en la tragamonedas — la línea de luna y la casilla 4b · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-19-puntos-en-l-con-fila-5-y-columna-d-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 14 a 18 con tres Scatter · limón en 2c · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-f6-con-38-puntos-de-energia-por-donde-seguir-desde-b2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con corona y rubí — ¿dónde se corta la línea? · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-maquina-tragamonedas-clasica-d6eba289250c3a85",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar máquina tragamonedas clásica paso a paso · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-eleccion-de-juegos-con-un-ejemplo-ed7e662228fedc26",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir elección de juegos con un ejemplo sencillo · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-licencia-del-proveedor-con-un-5a81fe36745da633",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre licencia del proveedor con un ejemplo sencillo · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-cluster-pays-en-el-celular-d49976ad3c8c8bd7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar cluster pays en el celular · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-lineas-de-pago-con-un-limite-de-699134744685bf5a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre líneas de pago con un límite de tiempo · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-juego-de-demostracion-con-un-ejemplo-0313dbe3866679a1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante juego de demostración con un ejemplo sencillo · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-volatilidad-en-la-computadora-ab14a8ddaa2b6d7c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender volatilidad en la computadora · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-soporte-al-cliente-en-el-0d65d33e22a73b25",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre soporte al cliente en el celular · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-juego-764a5706f852dd0d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar juego de demostración con un presupuesto fijo · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-jackpot-progresivo-sin-perseguir-7e2e347c3004477f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre jackpot progresivo sin perseguir pérdidas · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-que-debe-conocer-el-jugador-48baee79807d9bc3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función que debe conocer el jugador · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-sin-perseguir-perdidas-6bfc8b3fdee7a474",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función sin perseguir pérdidas · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-compra-de-funcion-y-como-entender-sus-reglas-ad987fc9f34e66e4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir compra de función y cómo entender sus reglas · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-antes-de-elegir-un-juego-3689e21aaee84c51",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono antes de elegir un juego · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-como-funciona-con-juego-responsable-antes-de-definir-o-orcamento-68731865d8f15e69",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono cómo funciona con juego responsable antes de definir o orçamento · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-como-funciona-con-limite-de-presupuesto-antes-de-definir-o-orcamento-c47e49cfad862faf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono cómo funciona con límite de presupuesto antes de definir o orçamento · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-como-funciona-para-principiantes-antes-de-definir-o-orcamento-584971359d0ddeaf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono cómo funciona para principiantes antes de definir o orçamento · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-como-funciona-sin-perseguir-perdidas-antes-de-definir-o-orcamento-f618fbaa6e86c8eb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono cómo funciona sin perseguir pérdidas antes de definir o orçamento · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-como-funciona-y-como-entender-sus-reglas-antes-de-definir-o-orcamento-75fce9e5917be988",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono cómo funciona y cómo entender sus reglas antes de definir o orçamento · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-como-leer-las-reglas-con-juego-responsable-antes-de-definir-o-orcamento-a45a37a7a4dead16",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono cómo leer las reglas con juego responsable antes de definir o orçamento · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-como-leer-las-reglas-con-limite-de-presupuesto-antes-de-definir-o-orcamento-ca6857fa8b365f73",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono cómo leer las reglas con límite de presupuesto antes de definir o orçamento · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-como-leer-las-reglas-para-principiantes-antes-de-definir-o-orcamento-0fb3046fc5bca50b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono cómo leer las reglas para principiantes antes de definir o orçamento · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-como-leer-las-reglas-sin-perseguir-perdidas-antes-de-definir-o-orcamento-b713f5f02dd6f805",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono cómo leer las reglas sin perseguir pérdidas antes de definir o orçamento · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-con-juego-responsable-d2532281ba434211",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono con juego responsable · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-con-limite-de-presupuesto-97599e747bc66aa6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono con límite de presupuesto · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-con-un-ejemplo-sencillo-93f3989fbcf843a3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono con un ejemplo sencillo · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-cuando-detenerse-con-juego-responsable-antes-de-definir-o-orcamento-3c4c14c1d9749449",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono cuándo detenerse con juego responsable antes de definir o orçamento · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-cuando-detenerse-con-limite-de-presupuesto-antes-de-definir-o-orcamento-8922812e483baffc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono cuándo detenerse con límite de presupuesto antes de definir o orçamento · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-cuando-detenerse-para-principiantes-antes-de-definir-o-orcamento-74f14e54be04a827",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono cuándo detenerse para principiantes antes de definir o orçamento · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-cuando-detenerse-sin-perseguir-perdidas-antes-de-definir-o-orcamento-588b2ea1d12e39a6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono cuándo detenerse sin perseguir pérdidas antes de definir o orçamento · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-cuando-detenerse-y-como-entender-sus-reglas-antes-de-definir-o-orcamento-4e44e6e36ce52483",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono cuándo detenerse y cómo entender sus reglas antes de definir o orçamento · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-en-el-celular-09a18a34e5f461cc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono en el celular · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-en-la-computadora-89b376a443e7e08f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono en la computadora · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-para-principiantes-e45315de9b574c56",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono para principiantes · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-antes-de-definir-o-orcamento-a3b6baab895a19a3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono por qué el resultado no está garantizado con juego responsable antes de definir o orçamento · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-antes-de-definir-o-orcamento-3dfe96916be527df",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono por qué el resultado no está garantizado con límite de presupuesto antes de definir o orçamento · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-por-que-el-resultado-no-esta-garantizado-para-principiantes-antes-de-definir-o-orcamento-22f5158af017eeba",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono por qué el resultado no está garantizado para principiantes antes de definir o orçamento · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-antes-de-definir-o-orcamento-15b3ee1900ad5b03",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono por qué el resultado no está garantizado sin perseguir pérdidas antes de definir o orçamento · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-que-comparar-con-juego-responsable-antes-de-definir-o-orcamento-b1491b2b219f5e3b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono qué comparar con juego responsable antes de definir o orçamento · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-que-comparar-con-limite-de-presupuesto-antes-de-definir-o-orcamento-bfadf455a9b587e8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono qué comparar con límite de presupuesto antes de definir o orçamento · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-que-comparar-para-principiantes-antes-de-definir-o-orcamento-6f7472174ce6bec1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono qué comparar para principiantes antes de definir o orçamento · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-que-comparar-sin-perseguir-perdidas-antes-de-definir-o-orcamento-c4b7a366ff1fc124",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono qué comparar sin perseguir pérdidas antes de definir o orçamento · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos sitios dicen cosas distintas sobre la misma función: ¿a quién creer? · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Paytable o pantalla de reglas: ¿qué lees primero antes de juzgar un juego? · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Alta o baja volatilidad: ¿qué mide realmente ese término? · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/baf715040b166470",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Qué se puede decir sobre TaDa Gaming a partir de un juego? · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/65074681f0e62e7e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo evaluar un &quot;juego rápido&quot;: el caso de 12 giros por minuto · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/31da8525937bffe7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Qué puedes concluir a partir de un simple ícono &quot;PP&quot; en la pantalla? · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/21b96a79c8c15504",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo saber si Pragmatic Play o TaDa Gaming creó la slot que estás jugando · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/16fd685a5be220d1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer el RTP y el estilo de Pragmatic Play frente a Spribe · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/04a8f2c1312e69f4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "PG Soft y TaDa Gaming: lo que se puede y no se puede afirmar a partir de los juegos mismos · Pg Dapithapon",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

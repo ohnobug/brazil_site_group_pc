@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 66,
+    "domain": "reelbokul.com",
+    "previous_group": "regional140",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Reel Bokul · ¿Qué versión de Big Bass es?",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/la-ruta-mas-barata-a-f6-pasa-por-b5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con ancla y llave — ¿dónde se corta la línea? · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-a1-y-d5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo cereza de 3c? · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-8-de-las-25-casillas-empieza-en-b1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 34 créditos en la línea de trébol · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-34-puntos-de-b1-a-b5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 2b a 2c con el símbolo diamante · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-5-o-mas-compara-a3-con-d4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 3 de la tragamonedas — ¿qué cambia en 3b? · caso de limón · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-c-caen-al-quitar-c3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas de 243 formas — cómo contar las series de diamante en 5 rodillos · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-20-puntos-en-l-con-fila-1-y-columna-a-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 11 a 13 con tres Scatter · concha en 1c · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-3-3-hasta-d4-puedes-superar-51",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild y Scatter en la tragamonedas — la línea de sol y la casilla 3b · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-limite-146dee83f8d2b41f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar límite de presupuesto paso a paso · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-limite-d5e940b7a09df9f2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar límite de presupuesto antes de elegir un juego · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-frecuencia-de-pagos-en-la-computadora-bb4e71c622433907",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer frecuencia de pagos en la computadora · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-limite-de-tiempo-de-juego-sin-5040954b5ba14cb8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante límite de tiempo de juego sin perseguir pérdidas · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-configuracion-de-limites-paso-a-paso-3e6506249bfb8bde",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar configuración de límites paso a paso · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-eleccion-de-juegos-paso-a-paso-1b919f23a640108a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante elección de juegos paso a paso · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-nivel-be1d34572b784ce5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar nivel de riesgo sin perseguir pérdidas · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-maquina-60227056286c0784",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar máquina tragamonedas clásica sin perseguir pérdidas · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-simbolos-de-bono-con-un-ejemplo-469890ac3b910060",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir símbolos de bono con un ejemplo sencillo · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-tragamonedas-de-video-de-forma-responsable-94c8e4b37d24c7e7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar tragamonedas de video de forma responsable · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-rtp-del-0cbd9210a186469b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar RTP del juego antes de elegir un juego · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-tragamonedas-de-video-paso-a-paso-eb488b4c3f098ae5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante tragamonedas de video paso a paso · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-volatilidad-en-el-8cef94553e6080cb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar volatilidad en el celular · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-nivel-de-riesgo-en-la-computadora-eed77aad6659fb15",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre nivel de riesgo en la computadora · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-funcion-de-bono-que-conviene-entender-sin-perseguir-perdidas-2026-43328b7e5873f0b2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar función de bono qué conviene entender sin perseguir pérdidas 2026 · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-funcion-de-bono-que-conviene-entender-y-como-entender-sus-reglas-2026-8a664b516a52fcb7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar función de bono qué conviene entender y cómo entender sus reglas 2026 · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-funcion-de-bono-que-debe-conocer-el-jugador-e60937c845751596",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar función de bono que debe conocer el jugador · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-funcion-de-bono-sin-perseguir-perdidas-5e244082851e034e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar función de bono sin perseguir pérdidas · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-funcion-de-bono-y-como-entender-sus-reglas-24635700aa07b7ec",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar función de bono y cómo entender sus reglas · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-antes-de-elegir-un-juego-00579e6febc988e8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis antes de elegir un juego · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-como-funciona-con-juego-responsable-2026-6fdfbda17cd02947",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis cómo funciona con juego responsable 2026 · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-como-funciona-con-limite-de-presupuesto-2026-854cab668d8f542b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis cómo funciona con límite de presupuesto 2026 · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-como-funciona-para-principiantes-2026-638c09c2150d3dd4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis cómo funciona para principiantes 2026 · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-como-funciona-sin-perseguir-perdidas-2026-cf81a5666b050f1e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis cómo funciona sin perseguir pérdidas 2026 · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-como-funciona-y-como-entender-sus-reglas-2026-11c5b9c6b50bfdde",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis cómo funciona y cómo entender sus reglas 2026 · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-como-leer-las-reglas-con-juego-responsable-2026-d03e6e801bf177cb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis cómo leer las reglas con juego responsable 2026 · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-como-leer-las-reglas-con-limite-de-presupuesto-2026-700592a07992c14f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis cómo leer las reglas con límite de presupuesto 2026 · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-como-leer-las-reglas-para-principiantes-2026-9ed1584a95d49ab4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis cómo leer las reglas para principiantes 2026 · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-como-leer-las-reglas-sin-perseguir-perdidas-2026-1d7bd39fa962f2ac",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis cómo leer las reglas sin perseguir pérdidas 2026 · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-con-juego-responsable-2b91a3282afc0e7e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis con juego responsable · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-con-limite-de-presupuesto-cf5e40e328deea12",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis con límite de presupuesto · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-con-un-ejemplo-sencillo-14b5c63e019efdac",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis con un ejemplo sencillo · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-cuando-detenerse-con-juego-responsable-2026-b38b0f54282a99c8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis cuándo detenerse con juego responsable 2026 · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-cuando-detenerse-con-limite-de-presupuesto-2026-a476770abf27dd11",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis cuándo detenerse con límite de presupuesto 2026 · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-cuando-detenerse-para-principiantes-2026-64bf44a8983a0d36",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis cuándo detenerse para principiantes 2026 · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-cuando-detenerse-sin-perseguir-perdidas-2026-076316c1daad066a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis cuándo detenerse sin perseguir pérdidas 2026 · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-cuando-detenerse-y-como-entender-sus-reglas-2026-69c176f686f0d605",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis cuándo detenerse y cómo entender sus reglas 2026 · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-en-el-celular-96047e2ae4ec1123",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis en el celular · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-en-la-computadora-d13c9e1380079a9f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis en la computadora · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-para-principiantes-d19dd89ab12f1bdf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis para principiantes · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-2026-977ea4e4337d6e78",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis por qué el resultado no está garantizado con juego responsable 2026 · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-2026-87d54acb04d7e6e4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis por qué el resultado no está garantizado con límite de presupuesto 2026 · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-por-que-el-resultado-no-esta-garantizado-para-principiantes-2026-db367f37af32ae1f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis por qué el resultado no está garantizado para principiantes 2026 · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-2026-fff040e8680644ea",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis por qué el resultado no está garantizado sin perseguir pérdidas 2026 · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-que-comparar-con-juego-responsable-2026-b707b01c0b4c01ad",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis qué comparar con juego responsable 2026 · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-giros-gratis-que-comparar-con-limite-de-presupuesto-2026-8e8df8bfdcfe5cbf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar giros gratis qué comparar con límite de presupuesto 2026 · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos sitios dicen cosas distintas sobre la misma función: ¿a cuál creer y cómo elegir? · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/help",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos pantallas, dos direcciones: el hábito de verificar por tu cuenta cuál canal de soporte es correcto · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Tabla de pagos o página de reglas: cuál leer antes de evaluar un juego? · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Volatilidad alta o baja?: qué mide realmente esa palabra · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/0d531093d94bb297",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza con una red débil: ¿app o navegador, qué afirma cada uno? · Reel Bokul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

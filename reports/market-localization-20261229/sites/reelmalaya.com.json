@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 75,
+    "domain": "reelmalaya.com",
+    "previous_group": "regional140",
+    "previous_language": "fil-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Reel Malaya · Leer sin sonido",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-9-entre-a1-y-f6-revisa-b6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 21 créditos en la línea de sol · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-b-caen-al-quitar-b6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "6 combinaciones de sol en una tragamonedas de 243 formas · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-6-puntos-en-l-con-fila-5-y-columna-b-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 14 a 21 con tres Scatter · diamante en 1c · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-f6-con-27-puntos-de-energia-por-donde-seguir-desde-b4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo moneda en 3c? · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-43-puntos-de-f1-a-f6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 4b a 4c con el símbolo rosa · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-5-o-mas-compara-f2-con-d6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 1 de la tragamonedas — ¿qué cambia en 1b? · caso de diamante · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-d3-y-a4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo diamante de 4d? · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-c2-a-d3-para-superar-la-suma-de-21",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 4a — ¿sustituye a sol o a Scatter? · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-verificacion-del-rng-con-un-presupuesto-0e404a768521ffff",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar verificación del RNG con un presupuesto fijo · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-compra-de-funciones-antes-de-21df7e4145bf8b72",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir compra de funciones antes de elegir un juego · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-maquina-tragamonedas-clasica-para-ce16ff8e3bd305a1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante máquina tragamonedas clásica para principiantes · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-licencia-del-proveedor-sin-c85699b004c34071",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre licencia del proveedor sin perseguir pérdidas · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-scatter-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-explicacao-completa-30e293bed1df36ac",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo scatter por qué el resultado no está garantizado sin perseguir pérdidas explicação completa · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-scatter-que-comparar-con-juego-responsable-explicacao-completa-55698a8f9bbe4231",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo scatter qué comparar con juego responsable explicação completa · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-scatter-que-comparar-con-limite-de-presupuesto-explicacao-completa-23179aec097e8387",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo scatter qué comparar con límite de presupuesto explicação completa · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-scatter-que-comparar-para-principiantes-explicacao-completa-c974fe2913beb64a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo scatter qué comparar para principiantes explicação completa · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-scatter-que-comparar-sin-perseguir-perdidas-explicacao-completa-d4e7661f8e780f3d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo scatter qué comparar sin perseguir pérdidas explicação completa · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-scatter-que-conviene-entender-con-juego-responsable-explicacao-completa-b18a532ff60d51f9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo scatter qué conviene entender con juego responsable explicação completa · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-scatter-que-conviene-entender-con-limite-de-presupuesto-explicacao-completa-7dec5a97215d3cc2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo scatter qué conviene entender con límite de presupuesto explicação completa · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-scatter-que-conviene-entender-para-principiantes-explicacao-completa-2f13dd05b8ce6091",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo scatter qué conviene entender para principiantes explicação completa · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-scatter-que-conviene-entender-sin-perseguir-perdidas-explicacao-completa-c0faf70cb3aa1fea",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo scatter qué conviene entender sin perseguir pérdidas explicação completa · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-scatter-que-conviene-entender-y-como-entender-sus-reglas-explicacao-completa-eb41396376f30bae",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo scatter qué conviene entender y cómo entender sus reglas explicação completa · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-scatter-que-debe-conocer-el-jugador-c454e948a73ed048",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo scatter que debe conocer el jugador · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-scatter-sin-perseguir-perdidas-1c89506a50b7b42d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo scatter sin perseguir pérdidas · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-scatter-y-como-entender-sus-reglas-ea0b2d2c026bc7ba",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo scatter y cómo entender sus reglas · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-antes-de-elegir-un-juego-6f2f36d519a0cd53",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild antes de elegir un juego · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-como-funciona-con-juego-responsable-antes-de-definir-o-orcamento-84db4b2a5d31ddcc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild cómo funciona con juego responsable antes de definir o orçamento · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-como-funciona-con-limite-de-presupuesto-antes-de-definir-o-orcamento-5358972f7bb58639",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild cómo funciona con límite de presupuesto antes de definir o orçamento · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-como-funciona-para-principiantes-antes-de-definir-o-orcamento-bc4d61d6cf6166fe",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild cómo funciona para principiantes antes de definir o orçamento · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-como-funciona-sin-perseguir-perdidas-antes-de-definir-o-orcamento-f07d8f81ab9ab4d9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild cómo funciona sin perseguir pérdidas antes de definir o orçamento · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-como-funciona-y-como-entender-sus-reglas-antes-de-definir-o-orcamento-9569b9f66d681fc6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild cómo funciona y cómo entender sus reglas antes de definir o orçamento · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-como-leer-las-reglas-con-juego-responsable-antes-de-definir-o-orcamento-bfc4f90d813e3dde",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild cómo leer las reglas con juego responsable antes de definir o orçamento · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-como-leer-las-reglas-con-limite-de-presupuesto-antes-de-definir-o-orcamento-87e668c4e24989e2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild cómo leer las reglas con límite de presupuesto antes de definir o orçamento · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-como-leer-las-reglas-para-principiantes-antes-de-definir-o-orcamento-058fceeb9c92d0de",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild cómo leer las reglas para principiantes antes de definir o orçamento · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-como-leer-las-reglas-sin-perseguir-perdidas-antes-de-definir-o-orcamento-7d9e57f4e50768c9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild cómo leer las reglas sin perseguir pérdidas antes de definir o orçamento · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-con-juego-responsable-084084db5e500853",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild con juego responsable · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-con-limite-de-presupuesto-530f68abfd46a525",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild con límite de presupuesto · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-con-un-ejemplo-sencillo-e081c7332fb1cbbe",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild con un ejemplo sencillo · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-cuando-detenerse-con-juego-responsable-antes-de-definir-o-orcamento-4c40304896b67775",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild cuándo detenerse con juego responsable antes de definir o orçamento · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-cuando-detenerse-con-limite-de-presupuesto-antes-de-definir-o-orcamento-0e7b685ce7d3fc74",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild cuándo detenerse con límite de presupuesto antes de definir o orçamento · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-cuando-detenerse-para-principiantes-antes-de-definir-o-orcamento-fc1eab66bd01cfba",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild cuándo detenerse para principiantes antes de definir o orçamento · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-cuando-detenerse-sin-perseguir-perdidas-antes-de-definir-o-orcamento-c5c96da678bd6a94",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild cuándo detenerse sin perseguir pérdidas antes de definir o orçamento · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-cuando-detenerse-y-como-entender-sus-reglas-antes-de-definir-o-orcamento-cc0ecbacca0f19ec",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild cuándo detenerse y cómo entender sus reglas antes de definir o orçamento · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-simbolo-wild-en-el-celular-b019bf628c958c02",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar símbolo wild en el celular · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/compare",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "El ranking no siempre acierta: cómo comparar juegos de verdad y con criterio · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos sitios dicen cosas distintas sobre la misma función: ¿a quién creer? · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Paytable o pantalla de reglas: qué lees primero antes de juzgar un juego? · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Volatilidad alta o baja? Qué mide realmente ese término · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/e8fe3f01fc5f59b3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué el siguiente giro de Fortune Rabbit no se puede predecir: chequeos para quien vuelve · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/c3963d3ee2a5e207",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cuando la traducción falla: cómo evaluar las especificaciones reales de Fortune Rabbit y Super Ace · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/aa27c56071c4c77d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Aunque juegues esta noche, no hay &quot;horario&quot; en Fortune Rabbit · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/a9be9565ad5c76f7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cuánto duran realmente 100 giros en Fortune Rabbit · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/88828c0db3f51337",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer con criterio la información de Fortune Rabbit y Money Coming · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/6f1274df0fa0c563",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo identificar las guías falsas en Fortune Rabbit · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/6c3b78efc7c2607e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Rabbit: cuándo la &amp;quot;suerte&amp;quot; es solo un padrino y no un sistema real · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/5ce24276f8885a0f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Rabbit en silencio: cómo leer la pantalla sin sonido · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/5aae36e6cf014a32",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lectura de práctica: ¿cuál de las afirmaciones sobre Fortune Rabbit tiene evidencia? · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/44b1fb575224af03",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer la pantalla de Fortune Rabbit sin dejarte atraer de inmediato por el botón de &quot;jugar ya&quot; · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/352736dece280c68",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Descargaste un APK falso de Fortune Rabbit: cómo ocurre esto · Reel Malaya",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

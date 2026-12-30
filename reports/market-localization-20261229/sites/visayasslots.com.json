@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 120,
+    "domain": "visayasslots.com",
+    "previous_group": "lt50-ph",
+    "previous_language": "en-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-5-o-mas-compara-a1-con-d6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 4 de la tragamonedas — ¿qué… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-e3-y-d1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-d3-a-f5-para-superar-la-suma-de-50",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 4a — ¿sustituye a estrella o… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-a-caen-al-quitar-a6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "18 combinaciones de uva en una tragamonedas de 243… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-6-de-las-36-casillas-empieza-en-b2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 25 créditos en… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-7-puntos-en-l-con-fila-2-y-columna-a-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 11 a 12 con tres… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-d4-con-30-puntos-de-energia-por-donde-seguir-desde-b2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con cereza y sol — ¿dónde se corta la… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-46-puntos-de-a1-a-f6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 4 símbolos de… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-limite-de-f74345049fee7bd6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar límite de… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-frecuencia-de-83c3897d7c99a1ba",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar frecuencia… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-porcentaje-de-retorno-rtp-sin-1593751df0ba5e22",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar porcentaje de retorno RTP… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-registro-del-64c82913c138f1b6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar registro… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-porcentaje-de-retorno-rtp-en-la-d9fe6d047ee2b2ac",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir porcentaje de retorno RTP en la… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-lectura-de-paytable-en-la-computadora-29cebb86961f61f1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante lectura de paytable en la… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-metodos-de-pago-sin-perseguir-6332bd5e0383beb3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender métodos de pago sin perseguir… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-limite-de-tiempo-de-6bc93b73cbf62620",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar límite de tiempo… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-condiciones-del-2e59b53a503660b9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar condiciones… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-simbolos-de-bono-en-la-computadora-a9094ceb1fb8fe55",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar símbolos de bono en la computadora · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-simbolos-de-bono-con-un-0fa61ab244dbb1dc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre símbolos de bono con… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-tragamonedas-de-video-7d532b4ccee2d878",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar tragamonedas de… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-seguridad-de-la-cuenta-en-el-d4cabeae9886ae31",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre seguridad de la cuenta en… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-tragamonedas-en-linea-paso-a-paso-554540f302c50977",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar tragamonedas en línea paso… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-maquina-tragamonedas-clasica-con-un-e268199f3f252b6f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante máquina tragamonedas clásica… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-configuracion-de-limites-con-un-limite-72f1852fec64672f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar configuración de límites con un… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-simbolo-wild-en-la-computadora-d51eb2b2567f8c05",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar símbolo wild en la… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-limite-de-presupuesto-paso-a-paso-d8d3530de3488bfe",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir límite de presupuesto paso a paso · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-premio-progresivo-en-el-celular-d1e2ccec064c2a02",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar premio progresivo en el celular · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-soporte-al-e227b59fb3f20bfe",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar soporte al… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-c023a873c56f1374",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-tragamonedas-de-video-con-un-limite-de-b5cfa91c5dd8561f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir tragamonedas de video con un… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-juego-de-74d46df1b0e787f9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar juego de… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-cluster-pays-sin-perseguir-f809c06ab27320ac",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar cluster pays sin perseguir… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-condiciones-del-bono-con-un-33e0b81ad2058d1a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre condiciones del bono con… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-registro-del-presupuesto-antes-de-83946e94d66ed660",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir registro del presupuesto… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-af4c5f3a02957dff",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-rtp-del-juego-paso-a-paso-a341bd8f43a77382",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir RTP del juego paso a paso · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-proteccion-de-datos-04354f2a79135978",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar protección de… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-tragamonedas-en-linea-en-el-8716f10c279ff398",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre tragamonedas en línea en… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-compra-de-funciones-de-forma-9fbabf082e3a2e0d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir compra de funciones de… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mahjong-ways-2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mahjong Ways 2: preguntas que un lector cuidadoso… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fruity-candy",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fruity Candy de PG Soft: cifras publicadas, mecánicas… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Visayas Slots · Guías de juegos para México — Cómo… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/the-great-icescape",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "The Great Icescape de PG Soft: interfaz, números y… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/checking-mobile-download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo verificar la seguridad de una descarga móvil:… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-registration-checklist",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lista de verificación para el registro de una cuenta… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-terms-and-personal-limits",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales: una guía… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preparing-useful-feedback",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo preparar comentarios útiles · Visayas Slots · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-and-visit-statistics",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidad y estadísticas de visitas · Visayas Slots · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/safer-play-and-informed-reading",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juego más seguro y lectura informada · Visayas Slots · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/understanding-offer-conditions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo entender las condiciones de las ofertas de bono · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/payment-checks-and-transaction-records",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificaciones de pago y registros de transacciones:… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/contact-and-help-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de contacto y ayuda de Visayas Slots · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access-and-security",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso a la cuenta y seguridad: lo que cubre la… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/finding-provider-support",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo encontrar el soporte del proveedor: cómo… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/questions-and-answers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas y respuestas · Visayas Slots · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/about-this-information-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Visayas Slots · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/using-this-information-website",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar Visayas Slots: la lista de comprobación del… · Visayas Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

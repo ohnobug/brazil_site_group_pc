@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 60,
+    "domain": "pgshiuli.com",
+    "previous_group": "regional140",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pg Shiuli · ¿Dónde termina un giro?",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-7-o-mas-compara-d3-con-e1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 3 de la tragamonedas — ¿qué cambia en 3a? · caso de rubí · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-a2-y-d3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo ancla de 2b? · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-c-caen-al-quitar-c4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas de 243 formas — cómo contar las series de estrella en 3 rodillos · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-6-de-las-36-casillas-empieza-en-e2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 4 créditos en la línea de trébol · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-7-puntos-en-l-con-fila-1-y-columna-a-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 10 a 14 con tres Scatter · luna en 2a · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-d4-con-31-puntos-de-energia-por-donde-seguir-desde-a1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo limón en 5a? · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-37-puntos-de-a1-a-a5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 5b a 5c con el símbolo rosa · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-3-3-hasta-e5-puedes-superar-43",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild y Scatter en la tragamonedas — la línea de uva y la casilla 2a · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-tragamonedas-en-linea-con-un-cd53dd2b72c80992",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar tragamonedas en línea con un límite de tiempo · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-juego-de-demostracion-en-la-80b51dc846812641",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar juego de demostración en la computadora · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-tabla-de-pagos-con-un-presupuesto-fijo-26b89f153a2e73b9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar tabla de pagos con un presupuesto fijo · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-simbolo-wild-en-el-celular-662de10e46c7248d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar símbolo wild en el celular · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-jackpot-progresivo-con-31c13e9ee791c677",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar jackpot progresivo con un límite de tiempo · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-limite-de-presupuesto-con-un-limite-de-tiempo-63ac9f12b07d9640",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar límite de presupuesto con un límite de tiempo · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-lectura-2fe6cc3aa052abc7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar lectura de paytable con un límite de tiempo · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-cluster-pays-con-un-limite-de-b5500ce691b0c0f0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar cluster pays con un límite de tiempo · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-volatilidad-en-el-celular-6e6c1c080aa8a42c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir volatilidad en el celular · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-limite-de-tiempo-de-juego-con-un-f5893287bc39f00a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir límite de tiempo de juego con un presupuesto fijo · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-tragamonedas-de-video-para-ba46e6f3945ed262",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar tragamonedas de video para principiantes · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-simbolo-wild-con-un-limite-de-tiempo-0ddf9937656b436e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar símbolo wild con un límite de tiempo · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-historial-de-la-sesion-para-principiantes-350986a54741e2b4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar historial de la sesión para principiantes · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-como-leer-las-reglas-con-juego-responsable-explicacao-completa-38545a2f6020f205",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays cómo leer las reglas con juego responsable explicação completa · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-como-leer-las-reglas-con-limite-de-presupuesto-explicacao-completa-f8f5f9acd28e038b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays cómo leer las reglas con límite de presupuesto explicação completa · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-como-leer-las-reglas-para-principiantes-explicacao-completa-c203215aa4c6fd79",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays cómo leer las reglas para principiantes explicação completa · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-como-leer-las-reglas-sin-perseguir-perdidas-explicacao-completa-cbf043dcd839c763",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays cómo leer las reglas sin perseguir pérdidas explicação completa · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-con-juego-responsable-38ff1c741877fad5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays con juego responsable · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-con-limite-de-presupuesto-3f578674d942dcfd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays con límite de presupuesto · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-con-un-ejemplo-sencillo-29fb155b2ea9c78e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays con un ejemplo sencillo · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-cuando-detenerse-con-juego-responsable-explicacao-completa-463757cb4858a59e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays cuándo detenerse con juego responsable explicação completa · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-cuando-detenerse-con-limite-de-presupuesto-explicacao-completa-080b38e7d56e1759",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays cuándo detenerse con límite de presupuesto explicação completa · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-cuando-detenerse-para-principiantes-explicacao-completa-3f609de779e6a8bd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays cuándo detenerse para principiantes explicação completa · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-cuando-detenerse-sin-perseguir-perdidas-explicacao-completa-7d290214de93fb8a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays cuándo detenerse sin perseguir pérdidas explicação completa · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-cuando-detenerse-y-como-entender-sus-reglas-explicacao-completa-4965e68991d81d92",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays cuándo detenerse y cómo entender sus reglas explicação completa · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-en-el-celular-a2ea0fdd1776b0a0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays en el celular · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-en-la-computadora-1a408eabac88ed8b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays en la computadora · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-para-principiantes-87a5944e367efd33",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays para principiantes · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-explicacao-completa-96a50c1951bfb237",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays por qué el resultado no está garantizado con juego responsable explicação completa · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-explicacao-completa-50cc31e88918f050",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays por qué el resultado no está garantizado con límite de presupuesto explicação completa · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-por-que-el-resultado-no-esta-garantizado-para-principiantes-explicacao-completa-6cdd2f823182710a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays por qué el resultado no está garantizado para principiantes explicação completa · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-explicacao-completa-0bab70b338d87244",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays por qué el resultado no está garantizado sin perseguir pérdidas explicação completa · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-que-comparar-con-juego-responsable-explicacao-completa-45976bb4689bb677",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays qué comparar con juego responsable explicação completa · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-que-comparar-con-limite-de-presupuesto-explicacao-completa-42c0f925e469720f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays qué comparar con límite de presupuesto explicação completa · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-que-comparar-para-principiantes-explicacao-completa-2fbc5b2c1cca3953",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays qué comparar para principiantes explicação completa · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-que-comparar-sin-perseguir-perdidas-explicacao-completa-2ce47604ba569675",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays qué comparar sin perseguir pérdidas explicação completa · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-que-conviene-entender-con-juego-responsable-explicacao-completa-f7ff0c827f2e474d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays qué conviene entender con juego responsable explicação completa · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-que-conviene-entender-con-limite-de-presupuesto-explicacao-completa-f1f5d435c726f8cd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays qué conviene entender con límite de presupuesto explicação completa · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-que-conviene-entender-para-principiantes-explicacao-completa-84d2a1010f4de40d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays qué conviene entender para principiantes explicação completa · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-que-conviene-entender-sin-perseguir-perdidas-explicacao-completa-89f692263fb0defa",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays qué conviene entender sin perseguir pérdidas explicação completa · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-que-conviene-entender-y-como-entender-sus-reglas-explicacao-completa-848f5574fec93de2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays qué conviene entender y cómo entender sus reglas explicação completa · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-que-debe-conocer-el-jugador-c7a91ed8deb93b04",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays que debe conocer el jugador · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-sin-perseguir-perdidas-187aa1ed0b0d4122",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays sin perseguir pérdidas · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-y-como-entender-sus-reglas-a5be4452ac2f9e21",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays y cómo entender sus reglas · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-antes-de-elegir-un-juego-3337228bd3cb6a28",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función antes de elegir un juego · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Una reseña no basta: una regla sencilla para contrastar la misma afirmación en dos fuentes · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por dónde empezar a leer una paytable: ¿símbolos, líneas o valores? · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Por qué es necesario conocer la volatilidad antes de entender el ritmo de un juego? · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/c3963d3ee2a5e207",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Rabbit frente a Super Ace: cómo verificar por ti mismo los datos que van más allá de las cifras · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/6c3b78efc7c2607e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "La función de Fortune Rabbit frente a los giros normales: ¿cuánto control tiene cada uno? · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/5ce24276f8885a0f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué se puede y qué no se puede saber sobre Fortune Rabbit a partir de un solo giro · Pg Shiuli",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

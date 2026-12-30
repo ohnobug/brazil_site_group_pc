@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 90,
+    "domain": "shiulibet.com",
+    "previous_group": "lt50-bd",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Shiuli Bet · Infórmate más allá del titular.",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Todas las lecturas · Shiuli Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juegos · Shiuli Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías · Shiuli Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/accounts",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Seguridad de la cuenta · Shiuli Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/mobile",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías móviles · Shiuli Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/offers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ofertas · Shiuli Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/payments",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de pagos · Shiuli Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/policies",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos y juego responsable · Shiuli Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-5-entre-a1-y-f6-revisa-f6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 35 créditos en la línea de…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-5-o-mas-compara-e3-con-c5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 3 de la tragamonedas — ¿qué cambia en……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/la-ruta-mas-barata-a-f6-pasa-por-c2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con limón y estrella — ¿dónde se corta la línea? ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-c4-y-a3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo concha…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-d1-a-f3-para-superar-la-suma-de-58",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 3c — ¿sustituye a concha o a Scatter? ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-c-caen-al-quitar-c2-c3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "24 combinaciones de ancla en una tragamonedas de 1024 formas · S…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-10-puntos-en-l-con-fila-1-y-columna-a-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 9 a 13 con tres Scatter · t…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-32-puntos-de-a6-a-f6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 2a a 2b con el símbolo limón · S…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-proteccion-de-datos-en-la-computadora-0dcdc12a3b4adac8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar protección de datos en la computadora · Shiul…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-metodos-18a4337aa46be508",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar métodos de p…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-presupuesto-con-un-ejemplo-sencillo-d5d5254b77b0c2d4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer límite de presupuesto con un ejemplo sencillo · Shiuli…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-tamano-de-la-apuesta-antes-de-elegir-un-juego-e326628cf8a817cc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar tamaño de la apuesta antes de elegir un juego · Sh…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-activacion-de-giros-gratis-en-el-6ce6faccb0c2c240",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender activación de giros gratis en el celular…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-simbolo-scatter-paso-a-d05a2173591ecac5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar símbolo scatter paso a paso…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-limite-de-presupuesto-de-forma-217d3aba80a2e4ad",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar límite de presupuesto de forma responsable ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-giros-gratis-con-un-ejemplo-sencillo-1d7be440f66613bc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir giros gratis con un ejemplo sencillo · Shiu…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-volatilidad-para-principiantes-38aa2124f7b36c06",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre volatilidad para principiantes · Shiu…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-seguridad-de-la-c414ef7ffb037af2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar seguridad de la cuenta…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-configuracion-de-limites-en-el-f1872006a588ffcf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre configuración de límites en el celula…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-premio-progresivo-en-la-0b7a75afbf9ad537",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir premio progresivo en la computadora ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-8099bc0db8de",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Una guía de registro archivada promete el servicio actual? — co…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-fd92292dd835",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Arte y mecánicas en la descripción de los juegos de slots: qué c…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/mobile/download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificación de la seguridad en descargas móviles · Shiuli Bet ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/fruit-party",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fruit Party: información verificada sobre la tragamonedas de vid…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/journey-to-the-wealth",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Journey To The Wealth: características e información del video s…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/anubis-wrath",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Anubis Wrath: lista de verificación de reglas y funciones de la……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/frequently-asked-questions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes · Shiuli Bet · Shiuli Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/about-the-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de la guía informativa de Shiuli Bet · Shiuli Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/reader-feedback-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo escribir una opinión eficaz · Shiuli Bet · Shiuli Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/support-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Buscar la asistencia del proveedor · Shiuli Bet · Shiuli Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/betting-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Condiciones de apuestas y límites personales · Shiuli Bet · Shiu…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Shiuli Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Shiuli Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificación de la seguridad en descargas móviles · Shiuli Bet ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fruit-party",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fruit Party: información verificada sobre la tragamonedas de vid…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/offer-terms",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía para entender los términos de las ofertas · Shiuli Bet · Sh…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/payment-methods",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificación de pagos y registro de transacciones · Shiuli Bet ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Shiuli Bet · Guías de juegos para lectores en México · Shiuli Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/journey-to-the-wealth",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Journey To The Wealth: características e información del video s…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/anubis-wrath",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Anubis Wrath: lista de verificación de reglas y funciones de la……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/frequently-asked-questions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes · Shiuli Bet · Shiuli Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/about-the-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de la guía informativa de Shiuli Bet · Shiuli Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reader-feedback-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo escribir una opinión eficaz · Shiuli Bet · Shiuli Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidad y estadísticas de visitas · Shiuli Bet · Shiuli Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/safer-play",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juego responsable y lectura informada · Shiuli Bet · Shiuli Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/contact-and-help",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de contacto y ayuda · Shiuli Bet · Shiuli Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso a la cuenta y seguridad · Shiuli Bet · Shiuli Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/support-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Buscar la asistencia del proveedor · Shiuli Bet · Shiuli Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/terms-of-use",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "El uso de este sitio informativo · Shiuli Bet · Shiuli Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-registration-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lista de verificación para el registro de cuenta · Shiuli Bet ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Condiciones de apuestas y límites personales · Shiuli Bet · Shiu…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

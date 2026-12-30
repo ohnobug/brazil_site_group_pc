@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 47,
+    "domain": "pggunita.com",
+    "previous_group": "regional140",
+    "previous_language": "fil-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pg Gunita · ¿Conejo o tigre en la serie Fortune?",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-a-adonde-llega-el-3-de-a1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas de 243 formas — cómo contar las series de concha en 4 rodillos · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-1-entre-a1-y-d4-revisa-d4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 23 créditos en la línea de campana · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-6-o-mas-compara-b3-con-e6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 3 de la tragamonedas — ¿qué cambia en 3c? · caso de moneda · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/la-ruta-mas-barata-a-d4-pasa-por-c1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo llave en 4c? · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-d2-y-c4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo rosa de 2b? · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-b2-a-d4-para-superar-la-suma-de-46",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 2b — ¿sustituye a luna o a Scatter? · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-12-puntos-en-l-con-fila-6-y-columna-e-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 9 a 14 con tres Scatter · trébol en 2a · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-32-puntos-de-a1-a-e1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 1a a 1b con el símbolo corona · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-juego-de-6eba474369ed502b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar juego de demostración paso a paso · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-maquina-tragamonedas-clasica-a1f7341ac3f85750",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar máquina tragamonedas clásica con un presupuesto fijo · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-lectura-de-paytable-con-un-ejemplo-sencillo-da6c02d36b998e6f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer lectura de paytable con un ejemplo sencillo · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-tamano-de-la-apuesta-antes-de-5af0951ed8ab2b48",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir tamaño de la apuesta antes de elegir un juego · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-volatilidad-sin-perseguir-perdidas-5d4a30c5cf21de72",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar volatilidad sin perseguir pérdidas · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-metodos-de-pago-de-forma-responsable-de4d90ca0111e177",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar métodos de pago de forma responsable · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-volatilidad-para-1b2c518f1ea0b058",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar volatilidad para principiantes · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-84c9ff3060dc76f7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar activación de giros gratis de forma responsable · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-licencia-del-proveedor-de-forma-5b1a659ccb720c40",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender licencia del proveedor de forma responsable · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-que-conviene-entender-con-juego-responsable-antes-de-definir-o-orcamento-a761de6df27fb68a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono qué conviene entender con juego responsable antes de definir o orçamento · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-que-conviene-entender-con-limite-de-presupuesto-antes-de-definir-o-orcamento-99a496476cb0bf15",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono qué conviene entender con límite de presupuesto antes de definir o orçamento · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-que-conviene-entender-para-principiantes-antes-de-definir-o-orcamento-0e6d969166fdaf0d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono qué conviene entender para principiantes antes de definir o orçamento · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-que-conviene-entender-sin-perseguir-perdidas-antes-de-definir-o-orcamento-2778cd047395451c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono qué conviene entender sin perseguir pérdidas antes de definir o orçamento · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-que-conviene-entender-y-como-entender-sus-reglas-antes-de-definir-o-orcamento-1fdb3897869b75c7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono qué conviene entender y cómo entender sus reglas antes de definir o orçamento · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-que-debe-conocer-el-jugador-0097c0996c1f2733",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono que debe conocer el jugador · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-sin-perseguir-perdidas-aedc56a1674495f2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono sin perseguir pérdidas · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-funcion-de-bono-y-como-entender-sus-reglas-755524fb2d24c554",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir función de bono y cómo entender sus reglas · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-antes-de-elegir-un-juego-9fa63f5283b6cdee",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis antes de elegir un juego · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-como-funciona-con-juego-responsable-antes-de-definir-o-orcamento-c33e9c4c418a17c9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis cómo funciona con juego responsable antes de definir o orçamento · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-como-funciona-con-limite-de-presupuesto-antes-de-definir-o-orcamento-7a935ad0e2c9abef",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis cómo funciona con límite de presupuesto antes de definir o orçamento · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-como-funciona-para-principiantes-antes-de-definir-o-orcamento-df8cd19176b115bc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis cómo funciona para principiantes antes de definir o orçamento · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-como-funciona-sin-perseguir-perdidas-antes-de-definir-o-orcamento-2afd1a878bdeea80",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis cómo funciona sin perseguir pérdidas antes de definir o orçamento · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-como-funciona-y-como-entender-sus-reglas-antes-de-definir-o-orcamento-8e01c2caf487b00a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis cómo funciona y cómo entender sus reglas antes de definir o orçamento · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-como-leer-las-reglas-con-juego-responsable-antes-de-definir-o-orcamento-c421249df8612e57",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis cómo leer las reglas con juego responsable antes de definir o orçamento · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-como-leer-las-reglas-con-limite-de-presupuesto-antes-de-definir-o-orcamento-e9782b477ea73ae3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis cómo leer las reglas con límite de presupuesto antes de definir o orçamento · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-como-leer-las-reglas-para-principiantes-antes-de-definir-o-orcamento-28c81ba39b4a1d25",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis cómo leer las reglas para principiantes antes de definir o orçamento · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-como-leer-las-reglas-sin-perseguir-perdidas-antes-de-definir-o-orcamento-b0bc05711e08bbae",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis cómo leer las reglas sin perseguir pérdidas antes de definir o orçamento · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-con-juego-responsable-c144f8f3dc049b53",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis con juego responsable · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-con-limite-de-presupuesto-9c56bad9e7ebd4e2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis con límite de presupuesto · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-con-un-ejemplo-sencillo-a3f0674cdd91a4b9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis con un ejemplo sencillo · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-cuando-detenerse-con-juego-responsable-antes-de-definir-o-orcamento-cf27091c0538291c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis cuándo detenerse con juego responsable antes de definir o orçamento · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-cuando-detenerse-con-limite-de-presupuesto-antes-de-definir-o-orcamento-41b388926f34f901",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis cuándo detenerse con límite de presupuesto antes de definir o orçamento · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-cuando-detenerse-para-principiantes-antes-de-definir-o-orcamento-1700fbc39957e89c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis cuándo detenerse para principiantes antes de definir o orçamento · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-cuando-detenerse-sin-perseguir-perdidas-antes-de-definir-o-orcamento-c742e7b80ff45923",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis cuándo detenerse sin perseguir pérdidas antes de definir o orçamento · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-cuando-detenerse-y-como-entender-sus-reglas-antes-de-definir-o-orcamento-f884a0136c0e189b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis cuándo detenerse y cómo entender sus reglas antes de definir o orçamento · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-en-el-celular-253ae6a751379c58",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis en el celular · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-en-la-computadora-55cd9a6eb9d76033",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis en la computadora · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-para-principiantes-b96886800eb46f8b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis para principiantes · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-antes-de-definir-o-orcamento-4595a8c532285879",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis por qué el resultado no está garantizado con juego responsable antes de definir o orçamento · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-antes-de-definir-o-orcamento-55aa3547c17a46f6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis por qué el resultado no está garantizado con límite de presupuesto antes de definir o orçamento · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-por-que-el-resultado-no-esta-garantizado-para-principiantes-antes-de-definir-o-orcamento-58fdf78971b93b86",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis por qué el resultado no está garantizado para principiantes antes de definir o orçamento · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-antes-de-definir-o-orcamento-2b5b00cbe8ef8ff0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis por qué el resultado no está garantizado sin perseguir pérdidas antes de definir o orçamento · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-que-comparar-con-juego-responsable-antes-de-definir-o-orcamento-02cb87544eb39419",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis qué comparar con juego responsable antes de definir o orçamento · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-que-comparar-con-limite-de-presupuesto-antes-de-definir-o-orcamento-7c6abcfb4dc58eb8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis qué comparar con límite de presupuesto antes de definir o orçamento · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-que-comparar-para-principiantes-antes-de-definir-o-orcamento-b5edfbedb0e34635",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis qué comparar para principiantes antes de definir o orçamento · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/09b1695bcb09f595",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer la tabla de símbolos de Fortune desde el celular con la pantalla en horizontal · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/ad55dffed13ea094",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer las FAQ y preguntar: ¿el símbolo especial de los juegos Fortune es igual? · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué una sola reseña no basta: cómo contrastar la afirmación con dos fuentes · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer la paytable sin adivinar: símbolo, líneas y valor en una sola pantalla · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Por qué importa la volatilidad antes de juzgar la velocidad de juego? · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/60ce423647b3b0b3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Tiger: qué puedes saber realmente a partir de una demo · Pg Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 104,
+    "domain": "spinkashful.com",
+    "previous_group": "regional140",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Spin Kashful · Cómo leer el total final",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-e6-y-b4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo luna de 1a? · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-c-caen-al-quitar-c4-c6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "144 combinaciones de llave en una tragamonedas de 1024 formas · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-4-o-mas-compara-a1-con-b6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 5 de la tragamonedas — ¿qué cambia en 5b? · caso de llave · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-5-de-las-25-casillas-empieza-en-e1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 24 créditos en la línea de cereza · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-16-puntos-en-l-con-fila-2-y-columna-b-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 13 a 14 con tres Scatter · estrella en 2a · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-e5-con-36-puntos-de-energia-por-donde-seguir-desde-b3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con llave y ancla — ¿dónde se corta la línea? · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-19-puntos-de-a3-a-d3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 3 símbolos de llave y limón cae en 3b · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-3-3-hasta-e5-puedes-superar-50",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild y Scatter en la tragamonedas — la línea de moneda y la casilla 2c · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-simbolo-wild-con-un-4bed51d72b2c8e48",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar símbolo wild con un presupuesto fijo · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-activacion-de-d7e36093f8eb23e7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar activación de giros gratis paso a paso · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-metodos-de-pago-con-un-c9569cb3089f01a0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre métodos de pago con un ejemplo sencillo · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-metodos-de-pago-para-68e6d01a56ef4ff5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre métodos de pago para principiantes · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-proteccion-de-datos-antes-de-78c72e021b095200",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar protección de datos antes de elegir un juego · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-pausa-durante-el-juego-con-un-4f39d3278bc6d877",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender pausa durante el juego con un ejemplo sencillo · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-tragamonedas-de-video-con-un-1758a1993ba9917d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar tragamonedas de video con un presupuesto fijo · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-seguridad-de-la-cuenta-con-17ddc612b6613051",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre seguridad de la cuenta con un ejemplo sencillo · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-rtp-del-juego-4f6d85dcd0006477",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar RTP del juego paso a paso · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-historial-de-la-sesion-con-un-limite-c1dfb9a415d353aa",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender historial de la sesión con un límite de tiempo · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-limite-dfffa05d84402dd8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar límite de tiempo de juego en la computadora · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-scatter-cuando-detenerse-con-juego-responsable-lista-de-verificacao-140ef8e47499e1a6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo scatter cuándo detenerse con juego responsable lista de verificação · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-scatter-cuando-detenerse-con-limite-de-presupuesto-lista-de-verificacao-2264a6f3cbb5a090",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo scatter cuándo detenerse con límite de presupuesto lista de verificação · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-scatter-cuando-detenerse-para-principiantes-lista-de-verificacao-a03019c1d44507f6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo scatter cuándo detenerse para principiantes lista de verificação · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-scatter-cuando-detenerse-sin-perseguir-perdidas-lista-de-verificacao-fa58dc74b845652f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo scatter cuándo detenerse sin perseguir pérdidas lista de verificação · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-scatter-cuando-detenerse-y-como-entender-sus-reglas-lista-de-verificacao-2cd74028c0f9d226",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo scatter cuándo detenerse y cómo entender sus reglas lista de verificação · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-scatter-en-el-celular-4f093b75fb7ab4b0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo scatter en el celular · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-scatter-en-la-computadora-88f986c0b1e3cc8e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo scatter en la computadora · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-scatter-para-principiantes-8d22bc64f6162474",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo scatter para principiantes · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-scatter-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-lista-de-verificacao-f04fb62a30d1f4fc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo scatter por qué el resultado no está garantizado con juego responsable lista de verificação · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-scatter-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-lista-de-verificacao-c92643ee4f5a9ed5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo scatter por qué el resultado no está garantizado con límite de presupuesto lista de verificação · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-scatter-por-que-el-resultado-no-esta-garantizado-para-principiantes-lista-de-verificacao-75138cd9d704ac7f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo scatter por qué el resultado no está garantizado para principiantes lista de verificação · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-scatter-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-lista-de-verificacao-084f24d6a8c077dc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo scatter por qué el resultado no está garantizado sin perseguir pérdidas lista de verificação · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-scatter-que-comparar-con-juego-responsable-lista-de-verificacao-d6cea92984a79e7e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo scatter qué comparar con juego responsable lista de verificação · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-scatter-que-comparar-con-limite-de-presupuesto-lista-de-verificacao-d2f5720a293eb1b8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo scatter qué comparar con límite de presupuesto lista de verificação · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-scatter-que-comparar-para-principiantes-lista-de-verificacao-2e5aee6af66a9bc3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo scatter qué comparar para principiantes lista de verificação · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-scatter-que-comparar-sin-perseguir-perdidas-lista-de-verificacao-a1d50717636f8dce",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo scatter qué comparar sin perseguir pérdidas lista de verificação · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-scatter-que-conviene-entender-con-juego-responsable-lista-de-verificacao-9cbda138fce146e9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo scatter qué conviene entender con juego responsable lista de verificação · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-scatter-que-conviene-entender-con-limite-de-presupuesto-lista-de-verificacao-05d9e72b5b12b93f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo scatter qué conviene entender con límite de presupuesto lista de verificação · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-scatter-que-conviene-entender-para-principiantes-lista-de-verificacao-bdeab8caa5989933",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo scatter qué conviene entender para principiantes lista de verificação · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-scatter-que-conviene-entender-sin-perseguir-perdidas-lista-de-verificacao-e6aeee2bf525a9b5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo scatter qué conviene entender sin perseguir pérdidas lista de verificação · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-scatter-que-conviene-entender-y-como-entender-sus-reglas-lista-de-verificacao-df0b1af2de696289",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo scatter qué conviene entender y cómo entender sus reglas lista de verificação · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-scatter-que-debe-conocer-el-jugador-ee72c6b85f335197",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo scatter que debe conocer el jugador · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-scatter-sin-perseguir-perdidas-6e03c6dd7900f7e1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo scatter sin perseguir pérdidas · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-scatter-y-como-entender-sus-reglas-d320305f7b94b789",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo scatter y cómo entender sus reglas · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-antes-de-elegir-un-juego-8dfeccfde66d9998",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild antes de elegir un juego · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-como-funciona-con-juego-responsable-em-linguagem-simples-217645cdd1f5ad0c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild cómo funciona con juego responsable em linguagem simples · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-como-funciona-con-limite-de-presupuesto-em-linguagem-simples-e14a528199c21caa",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild cómo funciona con límite de presupuesto em linguagem simples · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-como-funciona-para-principiantes-em-linguagem-simples-49d14f451f313d5b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild cómo funciona para principiantes em linguagem simples · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-como-funciona-sin-perseguir-perdidas-em-linguagem-simples-01ddbdcf58b1f88d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild cómo funciona sin perseguir pérdidas em linguagem simples · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-como-funciona-y-como-entender-sus-reglas-em-linguagem-simples-c58f1b65134c3d8e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild cómo funciona y cómo entender sus reglas em linguagem simples · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-como-leer-las-reglas-con-juego-responsable-em-linguagem-simples-e772ebcad7dc6621",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild cómo leer las reglas con juego responsable em linguagem simples · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-wild-como-leer-las-reglas-con-limite-de-presupuesto-em-linguagem-simples-80e3ebfc65912e2d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer símbolo wild cómo leer las reglas con límite de presupuesto em linguagem simples · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Una reseña no basta: la regla sencilla de contrastar la misma afirmación en dos fuentes · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Por dónde empezar a leer una paytable: símbolos, líneas o pagos? · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Por qué conviene conocer la volatilidad antes de entender el ritmo de un juego? · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/f03ab0a7f73b43e9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer la pantalla de Double Fortune: verifica tú mismo los vacíos de información · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/e66b84f3ec5406f2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo contar el símbolo doble de Double Fortune: corrección de un mito · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/a16009a3b26ae8e4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo se cuenta el símbolo doble en Double Fortune: así crece una línea · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/8f09ae9fcbc674f5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Double Fortune comparado con la lista: ¿una gran promesa es realmente una ventaja? · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/722963c57983ff0a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer por separado la pantalla intermedia y el pago final de Double Fortune · Spin Kashful",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

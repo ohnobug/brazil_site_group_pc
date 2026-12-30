@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 97,
+    "domain": "sobujslots.com",
+    "previous_group": "lt50-bd",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobuj Slots · Lee los datos junto con su contexto.",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Todas las lecturas · Sobuj Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juegos · Sobuj Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías · Sobuj Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/accounts",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Seguridad de la cuenta · Sobuj Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/mobile",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías móviles · Sobuj Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/offers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ofertas · Sobuj Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/payments",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de pagos · Sobuj Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/policies",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos y juego responsable · Sobuj Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-a1-a-c3-para-superar-la-suma-de-52",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 2a — ¿sustituye a rosa o a Scatter? · S…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-b-caen-al-quitar-b4-b6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "96 combinaciones de campana en una tragamonedas de 1024 formas ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-4-o-mas-compara-a5-con-f6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 3 de la tragamonedas — ¿qué cambia en……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-a1-y-e5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo luna d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-8-de-las-36-casillas-empieza-en-d2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 6 créditos en la línea de……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-17-puntos-en-l-con-fila-1-y-columna-b-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 13 a 17 con tres Scatter ·……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-d4-con-32-puntos-de-energia-por-donde-seguir-desde-b1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo ancla e…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-25-puntos-de-a3-a-e3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 5 símbolos de rosa y trébol c…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-registro-del-presupuesto-con-un-deba7833fe8ca9c0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir registro del presupuesto con un ejempl…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-funcion-de-bono-sin-perseguir-44a6e3cfe548af86",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar función de bono sin perseguir pérdid…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-simbolos-de-bono-con-un-presupuesto-fijo-17c29c88513d2a5a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar símbolos de bono con un presupuesto fijo · So…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-ad2be6cc5176162e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar elección de……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-pausa-durante-el-juego-en-el-celular-927a094bc9aecb46",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar pausa durante el juego en el celular · Sobuj Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-tragamonedas-en-linea-antes-de-elegir-d212b0c0bb306094",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante tragamonedas en línea antes de elegir un j…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-activacion-de-giros-gratis-en-el-celular-e46a7407ddac4b29",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar activación de giros gratis en el celular · Sobuj Sl…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-tragamonedas-en-linea-con-un-ejemplo-de0c1b0bcd74f58f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar tragamonedas en línea con un ejemplo sencillo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-juego-de-demostracion-de-forma-0bb27b71370de8b9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir juego de demostración de forma respons…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-tamano-de-la-apuesta-sin-perseguir-54e6373b72f7cae5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante tamaño de la apuesta sin perseguir pérdida…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-tabla-de-pagos-con-un-limite-de-6125b06944569378",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar tabla de pagos con un límite de tiempo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-registro-del-presupuesto-con-un-8354d89b400be338",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar registro del presupuesto con un ejem…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-d73f0a6c6ca4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de bonos de casino en línea y estadísticas de slots: ej…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-2307e3f157cb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Registro y acceso en una plataforma de casino en línea: qué veri…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/dragon-tiger-luck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dragon Tiger Luck: lista de verificación para comprobar las regl…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/grimms-bounty-hansel-gretel",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Grimms&#x27; Bounty: Hansel &amp; Gretel — símbolos comunes y símbolos de…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/mobile/download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificación de la seguridad de la descarga móvil · Sobuj Slots…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/legend-of-perseus",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Legend of Perseus: orden de evaluación de resultados e informaci…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/betting-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cálculo de pagos y cuotas en la ruleta · Sobuj Slots · Sobuj Slo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/about-the-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Sobuj Slots · Sobuj Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/support-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Canal de soporte para juegos de mesa: análisis de la página de s…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/frequently-asked-questions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes · Sobuj Slots · Sobuj Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/reader-feedback-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo escribir una opinión efectiva · Sobuj Slots · Sobuj Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Sobuj Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Sobuj Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobuj Slots · Guía de juegos para lectores en México… · Sobuj Sl…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/dragon-tiger-luck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dragon Tiger Luck: lista de verificación para comprobar las regl…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/grimms-bounty-hansel-gretel",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Grimms&#x27; Bounty: Hansel &amp; Gretel — símbolos comunes y símbolos de…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso a la cuenta y seguridad · Sobuj Slots · Sobuj Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificación de la seguridad de la descarga móvil · Sobuj Slots…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/legend-of-perseus",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Legend of Perseus: orden de evaluación de resultados e informaci…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cálculo de pagos y cuotas en la ruleta · Sobuj Slots · Sobuj Slo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/about-the-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Sobuj Slots · Sobuj Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidad y estadísticas de visitas · Sobuj Slots · Sobuj Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/offer-terms",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía para entender los términos de las ofertas · Sobuj Slots · S…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/payment-methods",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificación de pagos y registro de transacciones · Sobuj Slots…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/contact-and-help",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de contacto y ayuda · Sobuj Slots · Sobuj Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-registration-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lista de verificación para el registro de cuenta · Sobuj Slots ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/support-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Canal de soporte para juegos de mesa: análisis de la página de s…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/terms-of-use",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "El uso de este sitio informativo · Sobuj Slots · Sobuj Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/frequently-asked-questions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes · Sobuj Slots · Sobuj Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reader-feedback-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo escribir una opinión efectiva · Sobuj Slots · Sobuj Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/safer-play",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juego consciente y lectura informada · Sobuj Slots · Sobuj Slots",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 108,
+    "domain": "spinmaningning.com",
+    "previous_group": "regional140",
+    "previous_language": "fil-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Spin Maningning · Los números debajo del Plinko",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-a-adonde-llega-el-1-de-a2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "27 combinaciones de estrella en una tragamonedas de 243 formas · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-3-entre-a1-y-f6-revisa-f6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 24 créditos en la línea de diamante · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-6-o-mas-compara-a1-con-c5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 5 de la tragamonedas — ¿qué cambia en 5b? · caso de rubí · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-f3-y-c6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo concha de 3b? · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-b2-a-d4-para-superar-la-suma-de-45",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 4a — ¿sustituye a cereza o a Scatter? · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-19-puntos-en-l-con-fila-5-y-columna-e-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 8 a 12 con tres Scatter · moneda en 2b · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-e5-con-31-puntos-de-energia-por-donde-seguir-desde-a2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo corona en 3a? · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-44-puntos-de-f1-a-a6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 4 símbolos de llave y cereza cae en 4b · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-soporte-al-cliente-en-la-e26fd6fed0f689c5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar soporte al cliente en la computadora · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-saldo-de-juego-en-la-50f3a2e88e29b846",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre saldo de juego en la computadora · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-licencia-del-proveedor-de-forma-010f2de9d951784a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre licencia del proveedor de forma responsable · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-tamano-de-la-apuesta-sin-4eb8cab3b101381d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir tamaño de la apuesta sin perseguir pérdidas · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-premio-progresivo-en-el-celular-43feab39605caa28",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar premio progresivo en el celular · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-que-conviene-entender-con-limite-de-presupuesto-passo-a-passo-97713ab869e15468",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea qué conviene entender con límite de presupuesto passo a passo · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-que-conviene-entender-para-principiantes-passo-a-passo-b61f5a18a671191f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea qué conviene entender para principiantes passo a passo · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-que-conviene-entender-sin-perseguir-perdidas-passo-a-passo-d71c490bc5bb6238",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea qué conviene entender sin perseguir pérdidas passo a passo · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-que-conviene-entender-y-como-entender-sus-reglas-passo-a-passo-7fd731b008939aa4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea qué conviene entender y cómo entender sus reglas passo a passo · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-que-debe-conocer-el-jugador-eb0d4dca7d6dfeb1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea que debe conocer el jugador · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-sin-perseguir-perdidas-ac3e934ff96e3aaf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea sin perseguir pérdidas · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-y-como-entender-sus-reglas-b279d9b7c6de5b0f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer tragamonedas en línea y cómo entender sus reglas · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-antes-de-elegir-un-juego-98f649b5610c16c7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego antes de elegir un juego · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-como-funciona-con-juego-responsable-em-linguagem-simples-3242d0241a401aef",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego cómo funciona con juego responsable em linguagem simples · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-como-funciona-con-limite-de-presupuesto-em-linguagem-simples-f82d0c6adc692a56",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego cómo funciona con límite de presupuesto em linguagem simples · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-como-funciona-para-principiantes-em-linguagem-simples-76518350bfb4a20b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego cómo funciona para principiantes em linguagem simples · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-como-funciona-sin-perseguir-perdidas-em-linguagem-simples-7155bb96d64dc843",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego cómo funciona sin perseguir pérdidas em linguagem simples · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-como-funciona-y-como-entender-sus-reglas-em-linguagem-simples-d7e36555276f4a1c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego cómo funciona y cómo entender sus reglas em linguagem simples · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-como-leer-las-reglas-con-juego-responsable-em-linguagem-simples-5e2fa27202ecad6f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego cómo leer las reglas con juego responsable em linguagem simples · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-como-leer-las-reglas-con-limite-de-presupuesto-em-linguagem-simples-05f9369a66c4a742",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego cómo leer las reglas con límite de presupuesto em linguagem simples · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-como-leer-las-reglas-para-principiantes-em-linguagem-simples-9d832b0afb72a172",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego cómo leer las reglas para principiantes em linguagem simples · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-como-leer-las-reglas-sin-perseguir-perdidas-em-linguagem-simples-5566c879c8077b74",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego cómo leer las reglas sin perseguir pérdidas em linguagem simples · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-con-juego-responsable-22385416087a9f93",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego con juego responsable · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-con-limite-de-presupuesto-84d0d7c6502fd56d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego con límite de presupuesto · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-con-un-ejemplo-sencillo-d5fc143171077424",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego con un ejemplo sencillo · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-cuando-detenerse-con-juego-responsable-em-linguagem-simples-9ee472c0a4b8a58e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego cuándo detenerse con juego responsable em linguagem simples · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-cuando-detenerse-con-limite-de-presupuesto-em-linguagem-simples-dfec59e624029399",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego cuándo detenerse con límite de presupuesto em linguagem simples · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-cuando-detenerse-para-principiantes-em-linguagem-simples-3e863881937c5bd9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego cuándo detenerse para principiantes em linguagem simples · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-cuando-detenerse-sin-perseguir-perdidas-em-linguagem-simples-4fb64f524c50fc09",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego cuándo detenerse sin perseguir pérdidas em linguagem simples · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-cuando-detenerse-y-como-entender-sus-reglas-em-linguagem-simples-4c1fcfeb11a7529e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego cuándo detenerse y cómo entender sus reglas em linguagem simples · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-en-el-celular-88e9308c166e3d5a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego en el celular · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-en-la-computadora-702fa55b8e70570e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego en la computadora · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-para-principiantes-79bb4eb6026d85bd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego para principiantes · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-em-linguagem-simples-4eec2d5c72351cd6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego por qué el resultado no está garantizado con juego responsable em linguagem simples · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-em-linguagem-simples-45a62906c202cf55",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego por qué el resultado no está garantizado con límite de presupuesto em linguagem simples · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-por-que-el-resultado-no-esta-garantizado-para-principiantes-em-linguagem-simples-40bf68d413e0bd11",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego por qué el resultado no está garantizado para principiantes em linguagem simples · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-del-juego-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-em-linguagem-simples-05a2023d2d887df7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo leer volatilidad del juego por qué el resultado no está garantizado sin perseguir pérdidas em linguagem simples · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué una sola reseña no basta: cómo contrastar la afirmación en dos fuentes · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer la paytable sin adivinar: símbolos, líneas y valores en una sola pantalla · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Por qué importa la volatilidad antes de juzgar la velocidad del juego? · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/fdad611a6aba4eaa",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer los multiplicadores debajo del tablero de Plinko · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/d9a1843fe67af4d8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mines vs. Plinko: lo que realmente ves en la demo · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/d670b7a8fbe850e1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer los números que aparecen debajo del tablero de Plinko · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/a78d943be6b5c086",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Plinky: cómo leer los valores bajo el tablero y dónde encontrar el juego en el celular · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/895d44c03254db86",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "El 555x y el RTP: qué dicen realmente los números de Plinko · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/8905070d21a521bd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer los números en la parte inferior del tablero de Plinko · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/7f781315cb302e91",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Qué puedes decir a partir de una sola nota de resultados de Plinko? · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/67de0aabeb6f3274",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer los números bajo la pirámide de Plinko · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/4b9c950308b5ba9b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lee los multiplicadores bajo el Plinko antes de creer en los números grandes · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/3036ed7ce0ac4388",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer los números debajo de Plinko: multiplicador, no probabilidad · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/0be4087c17bf0b35",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué se puede y qué no se puede concluir de una muestra de Plinko en el teléfono · Spin Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

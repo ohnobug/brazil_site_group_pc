@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 48,
+    "domain": "pgjhinuk.com",
+    "previous_group": "regional140",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pg Jhinuk · La diferencia entre el pez y el pescador",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-4-o-mas-compara-f3-con-b6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 4 de la tragamonedas — ¿qué cambia en 4a? · caso de concha · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/la-ruta-mas-barata-a-f6-pasa-por-e1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con luna y trébol — ¿dónde se corta la línea? · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-c2-a-e4-para-superar-la-suma-de-59",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 4a — ¿sustituye a concha o a Scatter? · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-5-de-las-25-casillas-empieza-en-b2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 20 créditos en la línea de concha · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-e-adonde-llega-el-6-de-e1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "18 combinaciones de corona en una tragamonedas de 243 formas · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-a6-y-f3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo trébol de 5e? · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-24-puntos-en-l-con-fila-1-y-columna-a-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 5 a 10 con tres Scatter · trébol en 2c · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-26-puntos-de-c1-a-c4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 4 símbolos de limón y luna cae en 4b · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-giros-gratis-antes-de-elegir-un-juego-cf300b7e8c2897dd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante giros gratis antes de elegir un juego · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-lineas-de-pago-con-un-ejemplo-46e9e004b2968c71",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender líneas de pago con un ejemplo sencillo · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-funcion-de-bono-en-la-computadora-bdd466c9b1eaefc5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir función de bono en la computadora · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-reglas-de-las-tragamonedas-sin-perseguir-fc3172d7d22dd200",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar reglas de las tragamonedas sin perseguir pérdidas · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-registro-del-presupuesto-para-aec66af0f596bd31",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar registro del presupuesto para principiantes · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-registro-del-presupuesto-con-un-08f63e7e77d6b66a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre registro del presupuesto con un límite de tiempo · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-activacion-de-giros-gratis-en-el-b34bc345b515cb57",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir activación de giros gratis en el celular · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-simbolo-wild-para-principiantes-89c78f65b27b909e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar símbolo wild para principiantes · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-simbolos-de-bono-paso-a-paso-71e967a4a0694214",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante símbolos de bono paso a paso · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-frecuencia-de-pagos-en-la-00944c9ec5ace40b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre frecuencia de pagos en la computadora · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-frecuencia-de-4b3b6137b5ac7918",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar frecuencia de pagos para principiantes · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-juego-de-demostracion-para-1584d8413d1250a1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender juego de demostración para principiantes · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-registro-del-presupuesto-con-un-2adc982fc21e910c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir registro del presupuesto con un presupuesto fijo · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-que-comparar-sin-perseguir-perdidas-antes-de-definir-o-orcamento-75beac940c086b3f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis qué comparar sin perseguir pérdidas antes de definir o orçamento · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-que-conviene-entender-con-juego-responsable-antes-de-definir-o-orcamento-cefb91d3655ec681",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis qué conviene entender con juego responsable antes de definir o orçamento · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-que-conviene-entender-con-limite-de-presupuesto-antes-de-definir-o-orcamento-7e90f05de0c4b277",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis qué conviene entender con límite de presupuesto antes de definir o orçamento · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-que-conviene-entender-para-principiantes-antes-de-definir-o-orcamento-c546c5e93b1cd9b4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis qué conviene entender para principiantes antes de definir o orçamento · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-que-conviene-entender-sin-perseguir-perdidas-antes-de-definir-o-orcamento-ac985dd8bef76b95",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis qué conviene entender sin perseguir pérdidas antes de definir o orçamento · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-que-conviene-entender-y-como-entender-sus-reglas-antes-de-definir-o-orcamento-ee672fb9891c2361",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis qué conviene entender y cómo entender sus reglas antes de definir o orçamento · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-que-debe-conocer-el-jugador-4778add62d71e44f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis que debe conocer el jugador · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-sin-perseguir-perdidas-045fca9531daaf17",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis sin perseguir pérdidas · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-giros-gratis-y-como-entender-sus-reglas-0d1510dfa26d49c6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir giros gratis y cómo entender sus reglas · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-antes-de-elegir-un-juego-5b158ff101d5e2c9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo antes de elegir un juego · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-como-funciona-con-juego-responsable-antes-de-definir-o-orcamento-341c382bd8c2f197",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo cómo funciona con juego responsable antes de definir o orçamento · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-como-funciona-con-limite-de-presupuesto-antes-de-definir-o-orcamento-0b174b3c8ff32669",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo cómo funciona con límite de presupuesto antes de definir o orçamento · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-como-funciona-para-principiantes-antes-de-definir-o-orcamento-3917f8ece67303f5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo cómo funciona para principiantes antes de definir o orçamento · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-como-funciona-sin-perseguir-perdidas-antes-de-definir-o-orcamento-102a37d027eb0bf1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo cómo funciona sin perseguir pérdidas antes de definir o orçamento · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-como-funciona-y-como-entender-sus-reglas-antes-de-definir-o-orcamento-4886746575b87b48",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo cómo funciona y cómo entender sus reglas antes de definir o orçamento · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-como-leer-las-reglas-con-juego-responsable-antes-de-definir-o-orcamento-eda9758645c0ef81",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo cómo leer las reglas con juego responsable antes de definir o orçamento · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-como-leer-las-reglas-con-limite-de-presupuesto-antes-de-definir-o-orcamento-c54301895dd7f76f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo cómo leer las reglas con límite de presupuesto antes de definir o orçamento · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-como-leer-las-reglas-para-principiantes-antes-de-definir-o-orcamento-826e9cb6f3169197",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo cómo leer las reglas para principiantes antes de definir o orçamento · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-como-leer-las-reglas-sin-perseguir-perdidas-antes-de-definir-o-orcamento-755d0e0a3f68ba7b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo cómo leer las reglas sin perseguir pérdidas antes de definir o orçamento · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-con-juego-responsable-bed95b59f41d29c2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo con juego responsable · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-con-limite-de-presupuesto-0be8771cb156689e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo con límite de presupuesto · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-con-un-ejemplo-sencillo-a488b5a7caedc43e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo con un ejemplo sencillo · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-cuando-detenerse-con-juego-responsable-antes-de-definir-o-orcamento-791556e4c150c26d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo cuándo detenerse con juego responsable antes de definir o orçamento · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-cuando-detenerse-con-limite-de-presupuesto-antes-de-definir-o-orcamento-29754085f564b635",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo cuándo detenerse con límite de presupuesto antes de definir o orçamento · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-cuando-detenerse-para-principiantes-antes-de-definir-o-orcamento-83312aedab134300",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo cuándo detenerse para principiantes antes de definir o orçamento · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-cuando-detenerse-sin-perseguir-perdidas-antes-de-definir-o-orcamento-00231fe51d6c3007",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo cuándo detenerse sin perseguir pérdidas antes de definir o orçamento · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-cuando-detenerse-y-como-entender-sus-reglas-antes-de-definir-o-orcamento-546ec13ed6ec0db8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo cuándo detenerse y cómo entender sus reglas antes de definir o orçamento · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-en-el-celular-8b5de3ab01852fbe",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo en el celular · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-en-la-computadora-65670869103607ec",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo en la computadora · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-para-principiantes-b12ad74ca4d0ba7b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo para principiantes · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-antes-de-definir-o-orcamento-1187becd4ddeb34a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo por qué el resultado no está garantizado con juego responsable antes de definir o orçamento · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-jackpot-progresivo-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-antes-de-definir-o-orcamento-772a46bf262dedc0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir jackpot progresivo por qué el resultado no está garantizado con límite de presupuesto antes de definir o orçamento · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Una reseña no basta: la regla sencilla para contrastar la misma afirmación en dos fuentes · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Por dónde empezar a leer una paytable: símbolos, líneas o pagos? · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Por qué conviene entender la volatilidad antes de comprender el ritmo de un juego? · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/f047da2203db43dd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo verificar por ti mismo la relación entre el número del pez y el bono en Big Bass Bonanza · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/1944acf5d9c59024",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificación de la oferta promocional de Big Bass Bonanza: de la primera pantalla al último paso · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/09609acc8882786f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Qué tan reales son los anuncios de «ganancias garantizadas» de Big Bass Bonanza? · Pg Jhinuk",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

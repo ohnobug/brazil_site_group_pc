@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 54,
+    "domain": "pgmarilag.com",
+    "previous_group": "regional140",
+    "previous_language": "fil-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pg Marilag · El pez y el pescador",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-6-o-mas-compara-d2-con-b5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 1 de la tragamonedas — ¿qué cambia en 1a? · caso de diamante · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-c1-y-a6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo trébol de 2a? · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-e1-a-f2-para-superar-la-suma-de-26",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild y Scatter en la tragamonedas — la línea de campana y la casilla 2b · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-d-caen-al-quitar-d3-d4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "12 combinaciones de rubí en una tragamonedas de 1024 formas · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-5-de-las-16-casillas-empieza-en-c2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 11 créditos en la línea de cereza · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-9-puntos-en-l-con-fila-4-y-columna-d-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 14 a 15 con tres Scatter · limón en 2a · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-f6-con-52-puntos-de-energia-por-donde-seguir-desde-b3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo rubí en 4b? · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-24-puntos-de-d1-a-a4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 1b a 1c con el símbolo estrella · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-volatilidad-paso-a-paso-43db3907de4c2174",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar volatilidad paso a paso · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-cluster-pays-con-un-ejemplo-sencillo-d932132f75904767",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender cluster pays con un ejemplo sencillo · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-jackpot-progresivo-en-el-celular-cd1b633da21e9e0f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar jackpot progresivo en el celular · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-limite-de-tiempo-de-juego-en-el-celular-50c55d660d844057",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer límite de tiempo de juego en el celular · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-activacion-de-f8b86c58d9d980ce",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar activación de giros gratis de forma responsable · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-compra-de-ffb7c5a8d02cffa7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar compra de funciones sin perseguir pérdidas · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-porcentaje-de-retorno-rtp-con-un-9cbac4126b2b19c6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender porcentaje de retorno RTP con un ejemplo sencillo · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-nivel-de-riesgo-antes-de-elegir-un-d50849ad490f6957",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante nivel de riesgo antes de elegir un juego · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-soporte-al-cliente-de-forma-07f93ded4c78917d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir soporte al cliente de forma responsable · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-simbolo-wild-sin-perseguir-perdidas-976094b7cbeed742",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender símbolo wild sin perseguir pérdidas · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-premio-progresivo-sin-perseguir-perdidas-e7ebeb9ffd7d2044",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer premio progresivo sin perseguir pérdidas · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-lineas-de-pago-con-un-limite-de-tiempo-a308f7bd3848f84c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer líneas de pago con un límite de tiempo · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-simbolo-wild-antes-de-elegir-un-f9968409d7489bf7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre símbolo wild antes de elegir un juego · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-para-principiantes-1769959e27a5f54d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego para principiantes · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-explicacao-completa-06f9d543d6685b74",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego por qué el resultado no está garantizado con juego responsable explicação completa · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-explicacao-completa-86c8e75979c81fb5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego por qué el resultado no está garantizado con límite de presupuesto explicação completa · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-por-que-el-resultado-no-esta-garantizado-para-principiantes-explicacao-completa-95b6a5358d89b83e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego por qué el resultado no está garantizado para principiantes explicação completa · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-explicacao-completa-7feb7fd765f39093",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego por qué el resultado no está garantizado sin perseguir pérdidas explicação completa · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-que-comparar-con-juego-responsable-explicacao-completa-30597c753034da04",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego qué comparar con juego responsable explicação completa · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-que-comparar-con-limite-de-presupuesto-explicacao-completa-22f012c2468b9c53",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego qué comparar con límite de presupuesto explicação completa · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-que-comparar-para-principiantes-explicacao-completa-91db69b008a8d9db",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego qué comparar para principiantes explicação completa · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-que-comparar-sin-perseguir-perdidas-explicacao-completa-67eb285938a4dde3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego qué comparar sin perseguir pérdidas explicação completa · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-que-conviene-entender-con-juego-responsable-explicacao-completa-f7cb1ea7a74b7624",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego qué conviene entender con juego responsable explicação completa · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-que-conviene-entender-con-limite-de-presupuesto-explicacao-completa-db6103388d1c714c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego qué conviene entender con límite de presupuesto explicação completa · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-que-conviene-entender-para-principiantes-explicacao-completa-64d4162fdf4f44cd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego qué conviene entender para principiantes explicação completa · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-que-conviene-entender-sin-perseguir-perdidas-explicacao-completa-3538082db57248c4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego qué conviene entender sin perseguir pérdidas explicação completa · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-que-conviene-entender-y-como-entender-sus-reglas-explicacao-completa-a66b0e675edf842f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego qué conviene entender y cómo entender sus reglas explicação completa · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-que-debe-conocer-el-jugador-119cfaa8fcc76a01",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego que debe conocer el jugador · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-sin-perseguir-perdidas-4821ca3bdf195e82",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego sin perseguir pérdidas · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-y-como-entender-sus-reglas-4a57249634efb427",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego y cómo entender sus reglas · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-simbolo-scatter-antes-de-elegir-un-juego-fd1c65d161d86eca",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir símbolo scatter antes de elegir un juego · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-simbolo-scatter-como-funciona-con-juego-responsable-2026-69b9174110230780",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir símbolo scatter cómo funciona con juego responsable 2026 · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-simbolo-scatter-como-funciona-con-limite-de-presupuesto-2026-46a2a0eb7660cc6e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir símbolo scatter cómo funciona con límite de presupuesto 2026 · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-simbolo-scatter-como-funciona-para-principiantes-2026-06146340381bee7f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir símbolo scatter cómo funciona para principiantes 2026 · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-simbolo-scatter-como-funciona-sin-perseguir-perdidas-2026-e8fea266670f4bb6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir símbolo scatter cómo funciona sin perseguir pérdidas 2026 · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-simbolo-scatter-como-funciona-y-como-entender-sus-reglas-2026-30cae4e95ea70ac5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir símbolo scatter cómo funciona y cómo entender sus reglas 2026 · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-simbolo-scatter-como-leer-las-reglas-con-juego-responsable-2026-0ad79a7cb865d533",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir símbolo scatter cómo leer las reglas con juego responsable 2026 · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-simbolo-scatter-como-leer-las-reglas-con-limite-de-presupuesto-2026-9ba27dc97c2c3a42",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir símbolo scatter cómo leer las reglas con límite de presupuesto 2026 · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-simbolo-scatter-como-leer-las-reglas-para-principiantes-2026-ddc28dd1811ef343",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir símbolo scatter cómo leer las reglas para principiantes 2026 · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-simbolo-scatter-como-leer-las-reglas-sin-perseguir-perdidas-2026-c70ce123cbb92189",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir símbolo scatter cómo leer las reglas sin perseguir pérdidas 2026 · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-simbolo-scatter-con-juego-responsable-e237109307018449",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir símbolo scatter con juego responsable · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-simbolo-scatter-con-limite-de-presupuesto-539109a515f7c800",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir símbolo scatter con límite de presupuesto · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-simbolo-scatter-con-un-ejemplo-sencillo-9c4be38db36e1501",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir símbolo scatter con un ejemplo sencillo · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-simbolo-scatter-cuando-detenerse-con-juego-responsable-2026-516854389883ec94",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir símbolo scatter cuándo detenerse con juego responsable 2026 · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-simbolo-scatter-cuando-detenerse-con-limite-de-presupuesto-2026-72d32e8cd8f2e583",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir símbolo scatter cuándo detenerse con límite de presupuesto 2026 · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos sitios dicen cosas distintas sobre la misma función: ¿a quién creer? · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/mobile",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar la página móvil de un proveedor antes de confiar en él · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Paytable o rules screen: ¿qué lees primero antes de juzgar un juego? · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Volatilidad alta o baja: ¿qué mide realmente ese término? · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/5fd648b6373ee6d5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo funciona la lista de &amp;quot;si te gustó esto, prueba aquello&amp;quot; · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/0d531093d94bb297",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos preguntas antes de abrir Big Bass Bonanza en el celular · Pg Marilag",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

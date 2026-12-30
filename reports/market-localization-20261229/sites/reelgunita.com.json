@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 70,
+    "domain": "reelgunita.com",
+    "previous_group": "regional140",
+    "previous_language": "fil-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Reel Gunita · Caminos distintos, un mismo final",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-d1-y-a2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo diamante de 1c? · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-b-caen-al-quitar-b2-b3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas de 1024 formas — cómo contar las series de corona en 4 rodillos · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-18-puntos-en-l-con-fila-1-y-columna-d-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 3 a 8 con tres Scatter · llave en 2c · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-4-o-mas-compara-d1-con-f6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 4 de la tragamonedas — ¿qué cambia en 4a? · caso de moneda · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/la-ruta-mas-barata-a-e5-pasa-por-e2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo luna en 3c? · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-6-de-las-36-casillas-empieza-en-c2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 9 créditos en la línea de llave · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-26-puntos-de-a1-a-a4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 4a a 4b con el símbolo uva · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-3-3-hasta-e5-puedes-superar-61",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 3b — ¿sustituye a campana o a Scatter? · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-reglas-de-las-tragamonedas-sin-326e555cc7572c85",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir reglas de las tragamonedas sin perseguir pérdidas · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-giros-gratis-con-un-ejemplo-sencillo-772ba5e794e474c4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante giros gratis con un ejemplo sencillo · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-registro-del-presupuesto-de-forma-ac15c8ffbdafeb27",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender registro del presupuesto de forma responsable · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-eleccion-de-juegos-antes-de-b017b2379c111c62",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir elección de juegos antes de elegir un juego · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-registro-del-presupuesto-en-767f049770069423",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre registro del presupuesto en la computadora · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-con-un-ejemplo-sencillo-fd316f787585c28c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago con un ejemplo sencillo · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-cuando-detenerse-con-juego-responsable-antes-de-definir-o-orcamento-2a8a73927f427600",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago cuándo detenerse con juego responsable antes de definir o orçamento · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-cuando-detenerse-con-limite-de-presupuesto-antes-de-definir-o-orcamento-acf996ecfab7c1c0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago cuándo detenerse con límite de presupuesto antes de definir o orçamento · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-cuando-detenerse-para-principiantes-antes-de-definir-o-orcamento-a95649cc5ee8d8af",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago cuándo detenerse para principiantes antes de definir o orçamento · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-cuando-detenerse-sin-perseguir-perdidas-antes-de-definir-o-orcamento-b281d0fe9766f198",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago cuándo detenerse sin perseguir pérdidas antes de definir o orçamento · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-cuando-detenerse-y-como-entender-sus-reglas-antes-de-definir-o-orcamento-1acefa323202c9be",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago cuándo detenerse y cómo entender sus reglas antes de definir o orçamento · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-en-el-celular-9c114fa6a7deece3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago en el celular · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-en-la-computadora-4c8965cb5f1e0151",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago en la computadora · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-para-principiantes-4600676b2903a734",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago para principiantes · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-antes-de-definir-o-orcamento-b12c4dbb9c82f1cf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago por qué el resultado no está garantizado con juego responsable antes de definir o orçamento · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-antes-de-definir-o-orcamento-6eb83fdd6077792d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago por qué el resultado no está garantizado con límite de presupuesto antes de definir o orçamento · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-por-que-el-resultado-no-esta-garantizado-para-principiantes-antes-de-definir-o-orcamento-abb049e3c01a4d40",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago por qué el resultado no está garantizado para principiantes antes de definir o orçamento · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-antes-de-definir-o-orcamento-dc188356fee44721",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago por qué el resultado no está garantizado sin perseguir pérdidas antes de definir o orçamento · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-que-comparar-con-juego-responsable-antes-de-definir-o-orcamento-9a31f99d1312f983",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago qué comparar con juego responsable antes de definir o orçamento · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-que-comparar-con-limite-de-presupuesto-antes-de-definir-o-orcamento-4eecba7225efe4c9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago qué comparar con límite de presupuesto antes de definir o orçamento · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-que-comparar-para-principiantes-antes-de-definir-o-orcamento-5322f2a63b6c331b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago qué comparar para principiantes antes de definir o orçamento · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-que-comparar-sin-perseguir-perdidas-antes-de-definir-o-orcamento-78643610b40d9f3c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago qué comparar sin perseguir pérdidas antes de definir o orçamento · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-que-conviene-entender-con-juego-responsable-antes-de-definir-o-orcamento-76d4e75f6531abc6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago qué conviene entender con juego responsable antes de definir o orçamento · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-que-conviene-entender-con-limite-de-presupuesto-antes-de-definir-o-orcamento-d3c0baff65a4bd26",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago qué conviene entender con límite de presupuesto antes de definir o orçamento · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-que-conviene-entender-para-principiantes-antes-de-definir-o-orcamento-bbf1184a93598119",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago qué conviene entender para principiantes antes de definir o orçamento · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-que-conviene-entender-sin-perseguir-perdidas-antes-de-definir-o-orcamento-0f72e94738e3b58a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago qué conviene entender sin perseguir pérdidas antes de definir o orçamento · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-que-conviene-entender-y-como-entender-sus-reglas-antes-de-definir-o-orcamento-af578819d84c6e6c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago qué conviene entender y cómo entender sus reglas antes de definir o orçamento · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-que-debe-conocer-el-jugador-799ce9e28051b7ea",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago que debe conocer el jugador · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-sin-perseguir-perdidas-c024cef6a5112014",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago sin perseguir pérdidas · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-lineas-de-pago-y-como-entender-sus-reglas-7154bf26285af75b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar líneas de pago y cómo entender sus reglas · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-maquina-tragamonedas-antes-de-elegir-un-juego-e33a9b37559abcd1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar máquina tragamonedas antes de elegir un juego · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-maquina-tragamonedas-como-funciona-con-juego-responsable-antes-de-definir-o-orcamento-6aeac55f9cc1b47c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar máquina tragamonedas cómo funciona con juego responsable antes de definir o orçamento · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-maquina-tragamonedas-como-funciona-con-limite-de-presupuesto-antes-de-definir-o-orcamento-6b3a37bf34b6d7e7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar máquina tragamonedas cómo funciona con límite de presupuesto antes de definir o orçamento · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-maquina-tragamonedas-como-funciona-para-principiantes-antes-de-definir-o-orcamento-3da5537de0379687",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar máquina tragamonedas cómo funciona para principiantes antes de definir o orçamento · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-maquina-tragamonedas-como-funciona-sin-perseguir-perdidas-antes-de-definir-o-orcamento-98a4d745d823ae56",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar máquina tragamonedas cómo funciona sin perseguir pérdidas antes de definir o orçamento · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-maquina-tragamonedas-como-funciona-y-como-entender-sus-reglas-antes-de-definir-o-orcamento-0c6ebcaa3c4490aa",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar máquina tragamonedas cómo funciona y cómo entender sus reglas antes de definir o orçamento · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-maquina-tragamonedas-como-leer-las-reglas-con-juego-responsable-antes-de-definir-o-orcamento-0cc1efa18907c84b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar máquina tragamonedas cómo leer las reglas con juego responsable antes de definir o orçamento · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos sitios dicen cosas distintas sobre la misma función: ¿a quién creerle? · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Paytable o rules screen: qué leer primero antes de juzgar un juego? · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Volatilidad alta o baja? Qué mide realmente ese término · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/fdad611a6aba4eaa",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué las sugerencias de &amp;#x27;apuestas exactas&amp;#x27; en Plinko no son creíbles · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/d9a1843fe67af4d8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mines o Plinko: sigue una ronda de cada juego antes de decidir · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/d670b7a8fbe850e1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mines, Wild Bandito, Cash Mania: ¿en qué se parecen realmente a Plinko? · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/a78d943be6b5c086",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos rutas hacia Plinko en vcjogo: ¿pantalla de inicio o búsqueda? · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/895d44c03254db86",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Una bola, muchos caminos: cómo leer el Plinko de Spribe con detenimiento · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/8905070d21a521bd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cash Mania vs Plinko: ¿cuál aguanta mejor una conexión débil? · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/7f781315cb302e91",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo probar Plinko sin cuenta: verifica el RTP y la volatilidad en la demo · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/67de0aabeb6f3274",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué no basta con mirar el max win al comparar Fruit Party y Plinko · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/4b9c950308b5ba9b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Una bola, muchos caminos: qué es lo que realmente ocurre dentro de una ronda de Plinko · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/3036ed7ce0ac4388",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Bola, trayectorias y señal: por qué no puedes controlar Plinko aunque la apuesta sea pequeña · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/0be4087c17bf0b35",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo saber si el Plinko en tu celular es demo o real · Reel Gunita",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

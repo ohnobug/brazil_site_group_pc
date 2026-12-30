@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 61,
+    "domain": "pgsilayan.com",
+    "previous_group": "regional140",
+    "previous_language": "fil-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pg Silayan · ¿Qué Big Bass está viendo?",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-4-o-mas-compara-a1-con-b5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 3 de la tragamonedas — ¿qué cambia en 3b? · caso de cereza · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-6-de-las-25-casillas-empieza-en-d1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 17 créditos en la línea de trébol · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-11-puntos-en-l-con-fila-5-y-columna-b-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 5 a 6 con tres Scatter · moneda en 2b · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-e5-con-39-puntos-de-energia-por-donde-seguir-desde-a3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo trébol en 5a? · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-19-puntos-de-d1-a-d4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 5 símbolos de concha y diamante cae en 4c · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-b-adonde-llega-el-8-de-b1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "9 combinaciones de ancla en una tragamonedas de 243 formas · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-f3-y-b1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo sol de 4b? · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-d1-a-e2-para-superar-la-suma-de-32",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild y Scatter en la tragamonedas — la línea de limón y la casilla 4b · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-volatilidad-para-principiantes-0a7fb8bd995e4dfe",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir volatilidad para principiantes · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-historial-de-la-sesion-con-un-7d7e37d20ef3e229",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre historial de la sesión con un ejemplo sencillo · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-volatilidad-en-la-computadora-b1091a4565c5e8f1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar volatilidad en la computadora · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-condiciones-del-bono-en-80b69762a2dfc743",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar condiciones del bono en la computadora · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-lectura-de-paytable-con-un-limite-de-003b6bf2bf8de624",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir lectura de paytable con un límite de tiempo · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-como-funciona-con-juego-responsable-2026-082c272bdbc81ce6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función cómo funciona con juego responsable 2026 · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-como-funciona-con-limite-de-presupuesto-2026-d05a69e9f15b1717",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función cómo funciona con límite de presupuesto 2026 · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-como-funciona-para-principiantes-2026-111bfbf64ed04b5e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función cómo funciona para principiantes 2026 · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-como-funciona-sin-perseguir-perdidas-2026-7ec8b5e10be5addb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función cómo funciona sin perseguir pérdidas 2026 · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-como-funciona-y-como-entender-sus-reglas-2026-c54d7388009db06f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función cómo funciona y cómo entender sus reglas 2026 · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-como-leer-las-reglas-con-juego-responsable-2026-d18fcf6c77dcb33c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función cómo leer las reglas con juego responsable 2026 · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-como-leer-las-reglas-con-limite-de-presupuesto-2026-6cd889ab95c67c54",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función cómo leer las reglas con límite de presupuesto 2026 · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-como-leer-las-reglas-para-principiantes-2026-404997259ce33bc7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función cómo leer las reglas para principiantes 2026 · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-como-leer-las-reglas-sin-perseguir-perdidas-2026-9e92a663f13ea8d6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función cómo leer las reglas sin perseguir pérdidas 2026 · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-con-juego-responsable-497d5155c5855a38",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función con juego responsable · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-con-limite-de-presupuesto-4bdbfa325b393fec",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función con límite de presupuesto · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-con-un-ejemplo-sencillo-e936b4595dd2f531",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función con un ejemplo sencillo · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-cuando-detenerse-con-juego-responsable-2026-63bdacb3a387300a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función cuándo detenerse con juego responsable 2026 · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-cuando-detenerse-con-limite-de-presupuesto-2026-39252823466a49d0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función cuándo detenerse con límite de presupuesto 2026 · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-cuando-detenerse-para-principiantes-2026-78f6f78bcd56c675",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función cuándo detenerse para principiantes 2026 · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-cuando-detenerse-sin-perseguir-perdidas-2026-51c161c3242e8558",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función cuándo detenerse sin perseguir pérdidas 2026 · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-cuando-detenerse-y-como-entender-sus-reglas-2026-a66deb207e4d931d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función cuándo detenerse y cómo entender sus reglas 2026 · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-en-el-celular-41bc0e506d785382",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función en el celular · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-en-la-computadora-b68aa1df248a2a55",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función en la computadora · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-para-principiantes-c58f4ec23bae2329",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función para principiantes · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-2026-abc54b3bc1f7f5af",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función por qué el resultado no está garantizado con juego responsable 2026 · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-2026-4dac3f78ed5157be",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función por qué el resultado no está garantizado con límite de presupuesto 2026 · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-por-que-el-resultado-no-esta-garantizado-para-principiantes-2026-c19ac565d92c08f4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función por qué el resultado no está garantizado para principiantes 2026 · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-2026-e21deece87ddffec",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función por qué el resultado no está garantizado sin perseguir pérdidas 2026 · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-que-comparar-con-juego-responsable-2026-5c4edb42d0611b0f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función qué comparar con juego responsable 2026 · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-que-comparar-con-limite-de-presupuesto-2026-ddc755c4c352e40c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función qué comparar con límite de presupuesto 2026 · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-que-comparar-para-principiantes-2026-8f2e1e7d55aec3ce",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función qué comparar para principiantes 2026 · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-que-comparar-sin-perseguir-perdidas-2026-c176d86053a6e758",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función qué comparar sin perseguir pérdidas 2026 · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-que-conviene-entender-con-juego-responsable-2026-ff0c863ac917f446",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función qué conviene entender con juego responsable 2026 · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-que-conviene-entender-con-limite-de-presupuesto-2026-7106b12adfd701e3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función qué conviene entender con límite de presupuesto 2026 · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-que-conviene-entender-para-principiantes-2026-43dd892cb3e1f972",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función qué conviene entender para principiantes 2026 · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-compra-de-funcion-que-conviene-entender-sin-perseguir-perdidas-2026-3b53e17cd17593d6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar compra de función qué conviene entender sin perseguir pérdidas 2026 · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué una sola reseña no basta: cómo contrastar una afirmación en dos fuentes · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer la paytable sin adivinar: símbolo, líneas y valor en una sola pantalla · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Por qué importa la volatilidad antes de juzgar la velocidad del juego? · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/f047da2203db43dd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo aprender a identificar tu Big Bass Bonanza correcto: un ejercicio · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/bbf8767bab136bca",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Qué tan confiable es la lista de juegos «similares a Big Bass Bonanza»? · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/a8c717f716508bc2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Antes de abrir Big Bass Bonanza: revisa primero el nombre completo del juego · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/8ebc2398f18758c8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué son engañosas las listas de &quot;4 juegos similares a Fortune Gems&quot; · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/886a3fc21ccd7b82",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza vs Starlight Princess: ¿cuál encaja en tu lista? · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/5fd648b6373ee6d5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Te gustó un solo juego: ¿qué tan confiable es como base? · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/31b3a85228b2432a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza: un giro desde la primera pantalla hasta la pantalla de resultado, explicado · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/1944acf5d9c59024",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Solo ves una promo: qué se puede afirmar realmente sobre las ofertas de Big Bass Bonanza · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/0d531093d94bb297",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Antes de seguir la guía de Big Bass Bonanza en el celular, revisa primero qué versión se indica · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/09609acc8882786f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Big Bass Bonanza: ¿cuál es el error más importante que debes evitar en el celular? · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/0103290b653ccd74",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Las dos caras del &quot;Big Bass&quot; en la captura: ¿versión de Pragmatic o promo lo que ves? · Pg Silayan",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

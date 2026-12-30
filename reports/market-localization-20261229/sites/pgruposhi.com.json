@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 57,
+    "domain": "pgruposhi.com",
+    "previous_group": "regional140",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pg Ruposhi · ¿Se distinguen los símbolos sin el color?",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-f-caen-al-quitar-f2-f5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "576 combinaciones de corona en una tragamonedas de 1024 formas · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-4-o-mas-compara-d1-con-a5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 5 de la tragamonedas — ¿qué cambia en 5a? · caso de concha · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/la-ruta-mas-barata-a-e5-pasa-por-e4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo luna en 3b? · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-c5-y-b4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo uva de 4b? · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-8-de-las-25-casillas-empieza-en-c1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 31 créditos en la línea de trébol · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-15-puntos-en-l-con-fila-2-y-columna-e-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 14 a 21 con tres Scatter · corona en 1a · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-26-puntos-de-a1-a-d1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 5b a 5c con el símbolo estrella · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-3-3-hasta-d4-puedes-superar-50",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 4c — ¿sustituye a campana o a Scatter? · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-condiciones-del-bono-paso-a-paso-b58d85c67ac27339",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar condiciones del bono paso a paso · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-pausa-durante-el-juego-b267549d10e6ef14",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar pausa durante el juego con un ejemplo sencillo · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-volatilidad-de-la-tragamonedas-8f2128d96f11f7b2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir volatilidad de la tragamonedas para principiantes · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-volatilidad-de-la-491295d7a08fb489",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar volatilidad de la tragamonedas en la computadora · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-registro-del-presupuesto-antes-0c614fa78224b58c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar registro del presupuesto antes de elegir un juego · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-frecuencia-de-pagos-con-un-80b603ae256a0f02",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar frecuencia de pagos con un presupuesto fijo · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-limite-de-presupuesto-con-un-limite-de-70124f9fb06840b5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar límite de presupuesto con un límite de tiempo · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-simbolos-de-bono-con-un-ejemplo-006d3055a391c710",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender símbolos de bono con un ejemplo sencillo · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-demo-cuando-detenerse-con-juego-responsable-2026-0cb9272dc13d2319",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas demo cuándo detenerse con juego responsable 2026 · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-demo-cuando-detenerse-con-limite-de-presupuesto-2026-ae9c60c2fa1a03d3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas demo cuándo detenerse con límite de presupuesto 2026 · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-demo-cuando-detenerse-para-principiantes-2026-fca8035d6f3a64ab",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas demo cuándo detenerse para principiantes 2026 · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-demo-cuando-detenerse-sin-perseguir-perdidas-2026-3cdf1b301c9cf45a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas demo cuándo detenerse sin perseguir pérdidas 2026 · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-demo-cuando-detenerse-y-como-entender-sus-reglas-2026-4b2b77225be2e627",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas demo cuándo detenerse y cómo entender sus reglas 2026 · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-demo-en-el-celular-5c2b219aeb191cd0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas demo en el celular · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-demo-en-la-computadora-674c7ae79230156d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas demo en la computadora · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-demo-para-principiantes-746bf2ec49ffd888",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas demo para principiantes · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-demo-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-2026-0fbca6461b508e1e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas demo por qué el resultado no está garantizado con juego responsable 2026 · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-demo-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-2026-9ee61755b11d0cc6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas demo por qué el resultado no está garantizado con límite de presupuesto 2026 · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-demo-por-que-el-resultado-no-esta-garantizado-para-principiantes-2026-48bddfde651cd748",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas demo por qué el resultado no está garantizado para principiantes 2026 · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-demo-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-2026-d02ae6ee867b02b9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas demo por qué el resultado no está garantizado sin perseguir pérdidas 2026 · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-demo-que-comparar-con-juego-responsable-2026-ca3d97116a91cc43",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas demo qué comparar con juego responsable 2026 · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-demo-que-comparar-con-limite-de-presupuesto-2026-f6c69b8dbf932317",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas demo qué comparar con límite de presupuesto 2026 · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-demo-que-comparar-para-principiantes-2026-618f98bdba019445",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas demo qué comparar para principiantes 2026 · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-demo-que-comparar-sin-perseguir-perdidas-2026-59790a06fcdaffd0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas demo qué comparar sin perseguir pérdidas 2026 · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-demo-que-conviene-entender-con-juego-responsable-2026-e76c7ed3b513e8ca",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas demo qué conviene entender con juego responsable 2026 · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-demo-que-conviene-entender-con-limite-de-presupuesto-2026-840816c3d8590023",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas demo qué conviene entender con límite de presupuesto 2026 · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-demo-que-conviene-entender-para-principiantes-2026-c27cf4e5bb8c582e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas demo qué conviene entender para principiantes 2026 · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-demo-que-conviene-entender-sin-perseguir-perdidas-2026-2b03a5a55f6a6aba",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas demo qué conviene entender sin perseguir pérdidas 2026 · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-demo-que-conviene-entender-y-como-entender-sus-reglas-2026-7c18bcac538fe43a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas demo qué conviene entender y cómo entender sus reglas 2026 · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-demo-que-debe-conocer-el-jugador-7976abf2de4def0f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas demo que debe conocer el jugador · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-demo-sin-perseguir-perdidas-370b5c77be083906",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas demo sin perseguir pérdidas · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-demo-y-como-entender-sus-reglas-48857aa6646ea886",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas demo y cómo entender sus reglas · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-antes-de-elegir-un-juego-f83574c86f414a26",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea antes de elegir un juego · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-como-funciona-con-juego-responsable-antes-de-definir-o-orcamento-6db35ced5d9b43c9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea cómo funciona con juego responsable antes de definir o orçamento · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-como-funciona-con-limite-de-presupuesto-antes-de-definir-o-orcamento-9962a3d2e4eb0127",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea cómo funciona con límite de presupuesto antes de definir o orçamento · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-como-funciona-para-principiantes-antes-de-definir-o-orcamento-a14fd7a721359966",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea cómo funciona para principiantes antes de definir o orçamento · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-como-funciona-sin-perseguir-perdidas-antes-de-definir-o-orcamento-3f0f0ecde7906afb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea cómo funciona sin perseguir pérdidas antes de definir o orçamento · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-como-funciona-y-como-entender-sus-reglas-antes-de-definir-o-orcamento-e021c16f6281f2bd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea cómo funciona y cómo entender sus reglas antes de definir o orçamento · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-como-leer-las-reglas-con-juego-responsable-antes-de-definir-o-orcamento-9dbf882a86e3bf7f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea cómo leer las reglas con juego responsable antes de definir o orçamento · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-como-leer-las-reglas-con-limite-de-presupuesto-antes-de-definir-o-orcamento-af9bb3f00be16705",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea cómo leer las reglas con límite de presupuesto antes de definir o orçamento · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-como-leer-las-reglas-para-principiantes-antes-de-definir-o-orcamento-e120159c0d7a6f3a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea cómo leer las reglas para principiantes antes de definir o orçamento · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-como-leer-las-reglas-sin-perseguir-perdidas-antes-de-definir-o-orcamento-8c817df47dbc9976",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea cómo leer las reglas sin perseguir pérdidas antes de definir o orçamento · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-con-juego-responsable-155f2e7ff6274a4a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea con juego responsable · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-con-limite-de-presupuesto-f25734c03e3190e2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea con límite de presupuesto · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/09b1695bcb09f595",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué se puede y qué no se puede concluir de una sola referencia · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/f1d00eed70316816",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué información conviene mantener privada en un informe comunitario en línea · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Una reseña no basta: la regla sencilla de contrastar la misma afirmación en dos fuentes · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por dónde empezar a leer la tabla de pagos: ¿símbolos, líneas o valores? · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Por qué conviene conocer la volatilidad antes de entender el ritmo de un juego? · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/ed158243566e07bd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "El RTP y el 5000x de Fortune Rabbit: la diferencia entre la descripción publicitaria y la prueba · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/d2954984933e21b9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo ocurren las funciones de Fortune Dragon, en qué orden, y dónde está la confusión · Pg Ruposhi",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

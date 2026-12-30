@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 110,
+    "domain": "spinpagasa.com",
+    "previous_group": "regional140",
+    "previous_language": "fil-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Spin Pagasa · Cuando se mueven muchas bolas",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-e3-y-b5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo moneda de 3c? · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-b2-a-d4-para-superar-la-suma-de-53",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 4a — ¿sustituye a trébol o a Scatter? · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-b-caen-al-quitar-b2-b5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "24 combinaciones de trébol en una tragamonedas de 1024 formas · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-5-de-las-25-casillas-empieza-en-e2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 19 créditos en la línea de ancla · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-24-puntos-en-l-con-fila-2-y-columna-b-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 11 a 16 con tres Scatter · rosa en 1b · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-6-o-mas-compara-a1-con-d5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 3 de la tragamonedas — ¿qué cambia en 3c? · caso de diamante · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-e5-con-27-puntos-de-energia-por-donde-seguir-desde-a1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con llave y limón — ¿dónde se corta la línea? · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-24-puntos-de-d1-a-d4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 3 símbolos de limón y moneda cae en 1c · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-proteccion-de-027333dae9d7782b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar protección de datos con un presupuesto fijo · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-lectura-de-paytable-de-forma-responsable-30fc876266604dd9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar lectura de paytable de forma responsable · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-simbolos-de-bono-con-un-ejemplo-016b59c1125936a6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir símbolos de bono con un ejemplo sencillo · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-verificacion-del-rng-en-el-14e396b74ccd5e1b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre verificación del RNG en el celular · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-de-la-tragamonedas-para-principiantes-29282adad4a3b8a8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer volatilidad de la tragamonedas para principiantes · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-volatilidad-en-el-celular-4ada8ff8485d7e22",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar volatilidad en el celular · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-licencia-del-proveedor-con-un-ejemplo-11d3d658f7a7ce33",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar licencia del proveedor con un ejemplo sencillo · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-tabla-de-pagos-para-88fe2765c7093779",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar tabla de pagos para principiantes · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-verificacion-del-rng-antes-de-elegir-un-juego-b7d8ef3c1c0eafb5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar verificación del RNG antes de elegir un juego · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-soporte-al-cliente-con-un-limite-de-tiempo-86ff41f110c0b430",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer soporte al cliente con un límite de tiempo · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-proteccion-de-datos-sin-fa69f1d147e14eee",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre protección de datos sin perseguir pérdidas · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-lineas-de-pago-7a416aa7a631733a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar líneas de pago con un límite de tiempo · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-giros-gratis-en-el-celular-46718e183ad78071",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre giros gratis en el celular · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-premio-progresivo-paso-a-paso-2753112d87600916",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante premio progresivo paso a paso · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-seguridad-de-la-cuenta-de-babb550e7c294e1d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre seguridad de la cuenta de forma responsable · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-que-comparar-con-juego-responsable-be11ddef09eebb17",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: qué comparar con juego responsable · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-que-comparar-con-limite-de-presupuesto-f0505630dd9413f8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: qué comparar con límite de presupuesto · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-que-comparar-para-principiantes-5ef96b7e0dab07e7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: qué comparar para principiantes · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-que-comparar-sin-perseguir-perdidas-835c2da79ac34126",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: qué comparar sin perseguir pérdidas · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-que-comparar-y-como-entender-sus-reglas-6ba29a1fd8bb8c86",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: qué comparar y cómo entender sus reglas · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-que-conviene-entender-con-juego-responsable-d8bdff83d27936c5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: qué conviene entender con juego responsable · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-que-conviene-entender-con-limite-de-presupuesto-5d5bb799a4ecf956",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: qué conviene entender con límite de presupuesto · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-que-conviene-entender-para-principiantes-c3becb5eb1046b7b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: qué conviene entender para principiantes · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-que-conviene-entender-sin-perseguir-perdidas-53d71707dcd1c811",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: qué conviene entender sin perseguir pérdidas · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/compra-de-funcion-que-conviene-entender-y-como-entender-sus-reglas-3dde32a91c3c7f1c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "compra de función: qué conviene entender y cómo entender sus reglas · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-antes-de-elegir-un-juego-8f2cb0b2ab97d99b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays antes de elegir un juego · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-como-funciona-con-juego-responsable-lista-de-verificacao-c64bc3c6ef815c9f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays cómo funciona con juego responsable lista de verificação · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-como-funciona-con-limite-de-presupuesto-lista-de-verificacao-bc027d246e939113",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays cómo funciona con límite de presupuesto lista de verificação · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-como-funciona-para-principiantes-lista-de-verificacao-80cd4450e29f16c3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays cómo funciona para principiantes lista de verificação · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-como-funciona-sin-perseguir-perdidas-lista-de-verificacao-c2240e880881935d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays cómo funciona sin perseguir pérdidas lista de verificação · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-como-funciona-y-como-entender-sus-reglas-lista-de-verificacao-ac5b850451404dd0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays cómo funciona y cómo entender sus reglas lista de verificação · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-como-leer-las-reglas-con-juego-responsable-lista-de-verificacao-7a73cb44a963f5a6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays cómo leer las reglas con juego responsable lista de verificação · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-como-leer-las-reglas-con-limite-de-presupuesto-lista-de-verificacao-087c016da9e18186",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays cómo leer las reglas con límite de presupuesto lista de verificação · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-como-leer-las-reglas-para-principiantes-lista-de-verificacao-d7d293569e8da003",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays cómo leer las reglas para principiantes lista de verificação · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-como-leer-las-reglas-sin-perseguir-perdidas-lista-de-verificacao-fb200f0bab318114",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays cómo leer las reglas sin perseguir pérdidas lista de verificação · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-con-juego-responsable-338857571d92945d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays con juego responsable · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-con-limite-de-presupuesto-1784c000321a3eb0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays con límite de presupuesto · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-con-un-ejemplo-sencillo-3618bbf8de971a3d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays con un ejemplo sencillo · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-cuando-detenerse-con-juego-responsable-lista-de-verificacao-edeb3ed89ffa8139",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays cuándo detenerse con juego responsable lista de verificação · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-cuando-detenerse-con-limite-de-presupuesto-lista-de-verificacao-751b4ed27534cff0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays cuándo detenerse con límite de presupuesto lista de verificação · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-cuando-detenerse-para-principiantes-lista-de-verificacao-41fc4a2b9505a026",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays cuándo detenerse para principiantes lista de verificação · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-cuando-detenerse-sin-perseguir-perdidas-lista-de-verificacao-77770aa212427620",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays cuándo detenerse sin perseguir pérdidas lista de verificação · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-cuando-detenerse-y-como-entender-sus-reglas-lista-de-verificacao-128c6c54d41faa22",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays cuándo detenerse y cómo entender sus reglas lista de verificação · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-en-el-celular-7807253672f1a401",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays en el celular · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-en-la-computadora-3eb585859729e4f0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays en la computadora · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-para-principiantes-9f1f6001854ddb56",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays para principiantes · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-jugar-cluster-pays-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-lista-de-verificacao-fa3ef2e3eeacb58e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "consejos para jugar cluster pays por qué el resultado no está garantizado con juego responsable lista de verificação · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos sitios dicen cosas distintas sobre la misma función: ¿a quién creer? · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Paytable o pantalla de reglas: qué lees primero antes de juzgar un juego? · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Volatilidad alta o baja? Qué mide realmente ese término · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/8905070d21a521bd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "RTP, V y MX: ¿qué significan realmente las letras que se mencionan en &amp;quot;Cash Mania o Plinko&amp;quot;? · Spin Pagasa",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 31,
+    "domain": "liwaywaybet.com",
+    "previous_group": "lt50-ph",
+    "previous_language": "en-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-e-adonde-llega-el-8-de-e1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas de 1024 formas — cómo contar las series… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-6-o-mas-compara-a4-con-d3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 5 de la tragamonedas — ¿qué… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/la-ruta-mas-barata-a-d4-pasa-por-d1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con rosa y ancla — ¿dónde se corta la… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-a2-y-b1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-5-de-las-16-casillas-empieza-en-b1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 13 créditos en… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-13-puntos-en-l-con-fila-4-y-columna-c-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 13 a 18 con tres… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-31-puntos-de-a1-a-e5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 2b a 2c con el… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-3-3-hasta-f6-puedes-superar-61",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 3a — ¿sustituye a corona o a… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-544f8261eeb2ed90",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-rtp-del-juego-antes-de-elegir-c574311db46ce6aa",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar RTP del juego antes de… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-seguridad-de-la-cuenta-con-un-limite-de-tiempo-8f1d654adde159fa",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer seguridad de la cuenta con un límite de… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-configuracion-de-limites-con-un-limite-de-0e14cbca006dbd9a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar configuración de límites con un límite… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-activacion-de-giros-gratis-de-d760d09749988b09",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre activación de giros gratis… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tragamonedas-en-linea-sin-perseguir-perdidas-4ca6061d138190d4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer tragamonedas en línea sin perseguir pérdidas · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-jackpot-progresivo-en-el-celular-bf84718e3f19fccc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir jackpot progresivo en el… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-nivel-de-riesgo-con-un-ejemplo-0b2be781b8cba094",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante nivel de riesgo con un ejemplo… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-rtp-del-juego-sin-perseguir-perdidas-8b61f6e63a0d005a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir RTP del juego sin perseguir… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-maquina-tragamonedas-clasica-84e10208490e29a6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre máquina tragamonedas… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-licencia-del-proveedor-de-forma-responsable-f3cc4023570dbf09",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar licencia del proveedor de forma… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-metodos-de-pago-antes-f4a1f504a87ca8fa",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar métodos de pago… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-limite-de-presupuesto-paso-a-paso-8bb18d17d7420959",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir límite de presupuesto paso… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-soporte-al-cliente-en-la-computadora-1ce9a27affa4f674",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir soporte al cliente en la… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-tamano-828dbe150e64a5db",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-volatilidad-de-la-tragamonedas-antes-de-57b28d5799baab7c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar volatilidad de la tragamonedas… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-juego-de-demostracion-para-9b740ace460aa2f4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar juego de demostración para… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-limite-de-presupuesto-de-forma-e905963ce98ea004",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender límite de presupuesto de forma… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-funcion-de-bono-sin-perseguir-perdidas-3a27e8aaa5625ebc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir función de bono sin perseguir… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-condiciones-del-bono-con-un-presupuesto-50a7e6d6a1d2a1d6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar condiciones del bono con un… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-compra-de-funciones-de-forma-8a70c890605b87a8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar compra de funciones de… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-volatilidad-con-b957af23c6646c89",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar volatilidad… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-reglas-de-las-tragamonedas-con-un-5dab7d2b24f7da22",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante reglas de las tragamonedas con… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-proteccion-de-2d55488d3baed010",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar protección… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-nivel-de-riesgo-en-la-computadora-1c30f6891499062d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar nivel de riesgo en la… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-pausa-durante-el-juego-para-bbc91ac0d35ba20b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir pausa durante el juego para… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-rtp-del-juego-para-principiantes-25dcbd0f5097803c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar RTP del juego para principiantes · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-funcion-de-bono-sin-perseguir-perdidas-7d74dd19ef158798",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar función de bono sin perseguir… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-simbolo-scatter-para-principiantes-7011a8732a5734ea",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante símbolo scatter para… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-nivel-de-riesgo-b21c89577e518285",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar nivel de… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-verificacion-del-rng-para-principiantes-39cb1e6ad184e750",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar verificación del RNG para… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/tree-of-fortune",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tree of Fortune de PG Soft: lo que te dicen los datos… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-horse",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Horse de PG Soft: especificaciones, mecánicas… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Liwayway Bet · Guías de juegos para México — Resumen… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fortune-gods",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fortune Gods de PG Soft: datos del juego, funciones y… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-terms-and-personal-limits",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mercados de 444tiger: R$10 a 2.50, boletas combinadas… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-registration-checklist",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Registro en 444tiger: CPF, códigos de confirmación y… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/checking-mobile-download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificación de la seguridad de descargas móviles… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/questions-and-answers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas y respuestas del FAQ archivado de 444Tiger · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/about-this-information-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Liwayway Bet · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-and-visit-statistics",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidad y estadísticas de visitas · Liwayway Bet · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/understanding-offer-conditions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo entender las condiciones de oferta archivadas de… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/finding-provider-support",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo encontrar el soporte del proveedor: canales,… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/contact-and-help-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de contacto y ayuda para Liwayway Bet · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preparing-useful-feedback",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo preparar comentarios útiles para Liwayway Bet · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/safer-play-and-informed-reading",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juego más seguro y lectura informada · Liwayway Bet · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access-and-security",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía de acceso a la cuenta y seguridad para usuarios… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/using-this-information-website",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer Liwayway Bet: contexto de la fuente,… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/payment-checks-and-transaction-records",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificaciones de pago y registros de transacciones:… · Liwayway Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

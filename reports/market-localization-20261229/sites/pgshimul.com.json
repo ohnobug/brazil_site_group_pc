@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 59,
+    "domain": "pgshimul.com",
+    "previous_group": "regional140",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pg Shimul · ¿Cuándo conviene hacer una pausa?",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-8-entre-a1-y-d4-revisa-d3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 16 créditos en la línea de uva · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-b1-y-f5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo limón de 5a? · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-d-caen-al-quitar-d1-d3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas de 1024 formas — cómo contar las series de limón en 4 rodillos · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-10-puntos-en-l-con-fila-6-y-columna-c-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 4 a 9 con tres Scatter · limón en 3b · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-e5-con-29-puntos-de-energia-por-donde-seguir-desde-d1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo rubí en 5b? · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-34-puntos-de-a5-a-f5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 1b a 1c con el símbolo trébol · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-3-3-hasta-e5-puedes-superar-46",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 4c — ¿sustituye a corona o a Scatter? · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-4-o-mas-compara-f1-con-a6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 4 de la tragamonedas — ¿qué cambia en 4a? · caso de limón · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-activacion-de-giros-gratis-para-f3f9d4a466fd9be9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre activación de giros gratis para principiantes · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-pausa-durante-el-juego-para-885c7c4e50fee030",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar pausa durante el juego para principiantes · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-activacion-de-giros-14b854c40213a08b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar activación de giros gratis con un presupuesto fijo · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-seguridad-de-la-cuenta-con-un-ejemplo-47fd2804066d7428",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar seguridad de la cuenta con un ejemplo sencillo · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-limite-de-presupuesto-paso-a-paso-dfefa77d6c72e1de",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar límite de presupuesto paso a paso · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-historial-de-la-sesion-en-el-54859814195f4c7c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar historial de la sesión en el celular · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-saldo-de-juego-con-un-ejemplo-sencillo-5eb36f0d2ebae6ba",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar saldo de juego con un ejemplo sencillo · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-maquina-19d1a10b41ae9b30",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar máquina tragamonedas clásica en la computadora · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-licencia-del-49834ca94c3d5777",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar licencia del proveedor en el celular · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-volatilidad-de-la-tragamonedas-con-un-9a4a4830c0f08ca2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante volatilidad de la tragamonedas con un presupuesto fijo · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-nivel-de-riesgo-con-un-a747ff5ccb913c16",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar nivel de riesgo con un presupuesto fijo · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-tamano-de-la-apuesta-con-un-485c6d17b26c688f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre tamaño de la apuesta con un presupuesto fijo · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-como-leer-las-reglas-sin-perseguir-perdidas-explicacao-completa-c74caa05c253e95c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego cómo leer las reglas sin perseguir pérdidas explicação completa · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-con-juego-responsable-4c35650e86e23073",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego con juego responsable · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-con-limite-de-presupuesto-71dc23010c2c552d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego con límite de presupuesto · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-con-un-ejemplo-sencillo-043664e4d8c507cd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego con un ejemplo sencillo · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-cuando-detenerse-con-juego-responsable-explicacao-completa-dd06d974074cc178",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego cuándo detenerse con juego responsable explicação completa · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-cuando-detenerse-con-limite-de-presupuesto-explicacao-completa-56f8f7642809f55b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego cuándo detenerse con límite de presupuesto explicação completa · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-cuando-detenerse-para-principiantes-explicacao-completa-b7552c337bdb5692",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego cuándo detenerse para principiantes explicação completa · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-cuando-detenerse-sin-perseguir-perdidas-explicacao-completa-1d4f10f05ca2dc88",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego cuándo detenerse sin perseguir pérdidas explicação completa · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-cuando-detenerse-y-como-entender-sus-reglas-explicacao-completa-f48e4c8ea6b72a51",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego cuándo detenerse y cómo entender sus reglas explicação completa · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-en-el-celular-df6da5924fd92dac",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego en el celular · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-en-la-computadora-1b62cf02fe1f3ac1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego en la computadora · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-para-principiantes-f1765cacd8fce5f8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego para principiantes · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-explicacao-completa-d87d9f7c09f8d501",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego por qué el resultado no está garantizado con juego responsable explicação completa · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-explicacao-completa-6c0d50760c4dc040",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego por qué el resultado no está garantizado con límite de presupuesto explicação completa · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-por-que-el-resultado-no-esta-garantizado-para-principiantes-explicacao-completa-c13d6988edf23eff",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego por qué el resultado no está garantizado para principiantes explicação completa · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-explicacao-completa-258e6b95b047d12a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego por qué el resultado no está garantizado sin perseguir pérdidas explicação completa · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-que-comparar-con-juego-responsable-explicacao-completa-bc94feb509dac5fa",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego qué comparar con juego responsable explicação completa · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-que-comparar-con-limite-de-presupuesto-explicacao-completa-bc5b5a1c9a0b81b4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego qué comparar con límite de presupuesto explicação completa · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-que-comparar-para-principiantes-explicacao-completa-d679f375ddc535df",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego qué comparar para principiantes explicação completa · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-que-comparar-sin-perseguir-perdidas-explicacao-completa-4a76f295d0109ca8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego qué comparar sin perseguir pérdidas explicação completa · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-que-conviene-entender-con-juego-responsable-explicacao-completa-2b64b027594a7e50",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego qué conviene entender con juego responsable explicação completa · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-que-conviene-entender-con-limite-de-presupuesto-explicacao-completa-06891aea0dedd65b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego qué conviene entender con límite de presupuesto explicação completa · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-que-conviene-entender-para-principiantes-explicacao-completa-d722655ea977514e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego qué conviene entender para principiantes explicação completa · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-que-conviene-entender-sin-perseguir-perdidas-explicacao-completa-ae61470f59cc799f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego qué conviene entender sin perseguir pérdidas explicação completa · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-que-conviene-entender-y-como-entender-sus-reglas-explicacao-completa-c8f5cccb9e88bdf9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego qué conviene entender y cómo entender sus reglas explicação completa · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-que-debe-conocer-el-jugador-ca6eaf08df06b028",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego que debe conocer el jugador · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-sin-perseguir-perdidas-5539816d42faf755",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego sin perseguir pérdidas · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-y-como-entender-sus-reglas-9526e8495e1eda5d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego y cómo entender sus reglas · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-antes-de-elegir-un-juego-7d3e35f564ab84b5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays antes de elegir un juego · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-como-funciona-con-juego-responsable-explicacao-completa-ab38f0aab3c03a81",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays cómo funciona con juego responsable explicação completa · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-como-funciona-con-limite-de-presupuesto-explicacao-completa-dc6dd31d8278521b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays cómo funciona con límite de presupuesto explicação completa · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-como-funciona-para-principiantes-explicacao-completa-8c0ee2578bfcd3da",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays cómo funciona para principiantes explicação completa · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-como-funciona-sin-perseguir-perdidas-explicacao-completa-2ed3c86d491ac88c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays cómo funciona sin perseguir pérdidas explicação completa · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-cluster-pays-como-funciona-y-como-entender-sus-reglas-explicacao-completa-3f7416d90aa8c2b9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar cluster pays cómo funciona y cómo entender sus reglas explicação completa · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos sitios dicen cosas distintas sobre la misma función: ¿a cuál creer y cómo elegir? · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/mobile",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo identificar fácilmente las apps falsas al leer en el celular · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Tabla de pagos o página de reglas: cuál leer antes de evaluar un juego? · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/versions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Un ejemplo práctico para reconocer las versiones distintas de un juego con el mismo nombre · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Volatilidad alta o baja: qué mide realmente esa palabra? · Pg Shimul",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

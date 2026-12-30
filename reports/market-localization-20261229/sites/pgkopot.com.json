@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 50,
+    "domain": "pgkopot.com",
+    "previous_group": "regional140",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pg Kopot · Símbolos del conejo y del dragón",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-b3-y-c5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo estrella de 2c? · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-11-puntos-en-l-con-fila-5-y-columna-e-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 13 a 20 con tres Scatter · sol en 2a · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-23-puntos-de-c1-a-c4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 4a a 4b con el símbolo campana · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-d-adonde-llega-el-5-de-d3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas de 1024 formas — cómo contar las series de limón en 3 rodillos · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-7-entre-a1-y-f6-revisa-e6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 24 créditos en la línea de ancla · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-4-o-mas-compara-b1-con-b6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 1 de la tragamonedas — ¿qué cambia en 1c? · caso de concha · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-a1-a-c3-para-superar-la-suma-de-60",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild y Scatter en la tragamonedas — la línea de rubí y la casilla 4c · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-e5-con-35-puntos-de-energia-por-donde-seguir-desde-a2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con uva y estrella — ¿dónde se corta la línea? · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-verificacion-del-rng-antes-de-elegir-un-juego-1f2428a4567e8fe2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer verificación del RNG antes de elegir un juego · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-volatilidad-de-la-tragamonedas-con-un-f315f5bfc3c2df4c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante volatilidad de la tragamonedas con un ejemplo sencillo · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-simbolos-de-bono-para-b63a2a0fa06b38bf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar símbolos de bono para principiantes · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-historial-de-la-sesion-sin-perseguir-perdidas-8ed705f0d6086d8b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar historial de la sesión sin perseguir pérdidas · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-registro-del-presupuesto-con-un-limite-8d5a53f7c1676c82",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir registro del presupuesto con un límite de tiempo · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-nivel-de-riesgo-paso-a-paso-adfff5a8ef14a9c6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender nivel de riesgo paso a paso · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-activacion-de-giros-gratis-antes-dc9f7144fd10bbe1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar activación de giros gratis antes de elegir un juego · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-eleccion-de-juegos-en-el-celular-e0045767fb15f577",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir elección de juegos en el celular · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-funcion-de-bono-de-forma-88bdbdfd217e79b6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar función de bono de forma responsable · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-2026-d0df82542838c751",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto por qué el resultado no está garantizado sin perseguir pérdidas 2026 · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-que-comparar-con-juego-responsable-2026-388a788df3242315",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto qué comparar con juego responsable 2026 · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-que-comparar-con-limite-de-presupuesto-2026-298828e134f8d710",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto qué comparar con límite de presupuesto 2026 · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-que-comparar-para-principiantes-2026-14a31146c51d0e74",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto qué comparar para principiantes 2026 · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-que-comparar-sin-perseguir-perdidas-2026-c01ebaf3289f1a91",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto qué comparar sin perseguir pérdidas 2026 · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-que-conviene-entender-con-juego-responsable-2026-84557c1bd062036b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto qué conviene entender con juego responsable 2026 · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-que-conviene-entender-con-limite-de-presupuesto-2026-7ec8fd3959ee898e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto qué conviene entender con límite de presupuesto 2026 · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-que-conviene-entender-para-principiantes-2026-841ae536757ccdd9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto qué conviene entender para principiantes 2026 · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-que-conviene-entender-sin-perseguir-perdidas-2026-6042b4894a7ba851",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto qué conviene entender sin perseguir pérdidas 2026 · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-que-conviene-entender-y-como-entender-sus-reglas-2026-71700e81d55d5266",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto qué conviene entender y cómo entender sus reglas 2026 · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-que-debe-conocer-el-jugador-3ba9bb944401708e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto que debe conocer el jugador · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-sin-perseguir-perdidas-91aee5a039eed085",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto sin perseguir pérdidas · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-limite-de-presupuesto-y-como-entender-sus-reglas-ef64584c3b09bd39",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir límite de presupuesto y cómo entender sus reglas · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-lineas-de-pago-antes-de-elegir-un-juego-d4864bebd7935385",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir líneas de pago antes de elegir un juego · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-lineas-de-pago-como-funciona-con-juego-responsable-explicacao-completa-b6bcfb5ad6585e7b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir líneas de pago cómo funciona con juego responsable explicação completa · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-lineas-de-pago-como-funciona-con-limite-de-presupuesto-explicacao-completa-7a2274b93129593b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir líneas de pago cómo funciona con límite de presupuesto explicação completa · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-lineas-de-pago-como-funciona-para-principiantes-explicacao-completa-d4a76a83383aa38f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir líneas de pago cómo funciona para principiantes explicação completa · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-lineas-de-pago-como-funciona-sin-perseguir-perdidas-explicacao-completa-95fd5ad89e7ee726",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir líneas de pago cómo funciona sin perseguir pérdidas explicação completa · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-lineas-de-pago-como-funciona-y-como-entender-sus-reglas-explicacao-completa-7e963fdf7ff16381",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir líneas de pago cómo funciona y cómo entender sus reglas explicação completa · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-lineas-de-pago-como-leer-las-reglas-con-juego-responsable-explicacao-completa-96df361a5a440e23",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir líneas de pago cómo leer las reglas con juego responsable explicação completa · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-lineas-de-pago-como-leer-las-reglas-con-limite-de-presupuesto-explicacao-completa-f3ded345d0d26d02",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir líneas de pago cómo leer las reglas con límite de presupuesto explicação completa · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-lineas-de-pago-como-leer-las-reglas-para-principiantes-explicacao-completa-938c8827133876d3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir líneas de pago cómo leer las reglas para principiantes explicação completa · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-lineas-de-pago-como-leer-las-reglas-sin-perseguir-perdidas-explicacao-completa-df80dc0a7ac5f9b4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir líneas de pago cómo leer las reglas sin perseguir pérdidas explicação completa · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-lineas-de-pago-con-juego-responsable-f28a391eb60ede6f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir líneas de pago con juego responsable · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-lineas-de-pago-con-limite-de-presupuesto-abee3ebdb4232d1a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir líneas de pago con límite de presupuesto · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-lineas-de-pago-con-un-ejemplo-sencillo-c4980df292d3f03c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir líneas de pago con un ejemplo sencillo · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-lineas-de-pago-cuando-detenerse-con-juego-responsable-explicacao-completa-9a83d2b704774273",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir líneas de pago cuándo detenerse con juego responsable explicação completa · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-lineas-de-pago-cuando-detenerse-con-limite-de-presupuesto-explicacao-completa-1588d04808f626f8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir líneas de pago cuándo detenerse con límite de presupuesto explicação completa · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-lineas-de-pago-cuando-detenerse-para-principiantes-explicacao-completa-e8f4b403cc3dfdfa",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir líneas de pago cuándo detenerse para principiantes explicação completa · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-lineas-de-pago-cuando-detenerse-sin-perseguir-perdidas-explicacao-completa-0f5ce5079fda0913",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir líneas de pago cuándo detenerse sin perseguir pérdidas explicação completa · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-lineas-de-pago-cuando-detenerse-y-como-entender-sus-reglas-explicacao-completa-f96e2aeff95016ec",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir líneas de pago cuándo detenerse y cómo entender sus reglas explicação completa · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-lineas-de-pago-en-el-celular-21188827070ce60d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir líneas de pago en el celular · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-lineas-de-pago-en-la-computadora-40146a210bf557df",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir líneas de pago en la computadora · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-lineas-de-pago-para-principiantes-b0501d2fd20d619f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir líneas de pago para principiantes · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-lineas-de-pago-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-explicacao-completa-68159859747636a2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir líneas de pago por qué el resultado no está garantizado con juego responsable explicação completa · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-lineas-de-pago-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-explicacao-completa-db0109894c5dd30d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir líneas de pago por qué el resultado no está garantizado con límite de presupuesto explicação completa · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/ad55dffed13ea094",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Síntomas de fatiga frente a problemas técnicos: un ejercicio para leer por separado dos tipos de mensajes en pantalla · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/f1d00eed70316816",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué verificar antes de dejarte seducir por un “92% de NPS” · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos sitios dicen cosas distintas sobre la misma función: ¿a cuál creer y cómo elegir? · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Tabla de pagos o página de reglas: cuál leer antes de evaluar un juego? · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Volatilidad alta o baja: qué mide realmente esa palabra? · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/60ce423647b3b0b3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué se puede y qué no se puede saber al jugar horas a la demo de Fortune Tiger · Pg Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

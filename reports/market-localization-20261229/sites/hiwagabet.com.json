@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 21,
+    "domain": "hiwagabet.com",
+    "previous_group": "lt50-ph",
+    "previous_language": "en-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-d-adonde-llega-el-6-de-d1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas de 1024 formas — cómo contar las series… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-6-o-mas-compara-e3-con-a4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 1 de la tragamonedas — ¿qué… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-d5-y-b1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-b2-a-d4-para-superar-la-suma-de-43",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild y Scatter en la tragamonedas — la línea de… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-5-de-las-16-casillas-empieza-en-b3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 18 créditos en… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-17-puntos-en-l-con-fila-2-y-columna-b-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 11 a 15 con tres… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-f6-con-41-puntos-de-energia-por-donde-seguir-desde-e5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-27-puntos-de-b1-a-b5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 1a a 1b con el… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-condiciones-del-bono-antes-de-elegir-un-juego-a5cd8049ac5e56c0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar condiciones del bono antes de elegir un… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-funcion-de-bono-paso-a-paso-41719ffe1c14474f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender función de bono paso a paso · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-tragamonedas-de-video-en-el-1e8d9b18024b5127",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre tragamonedas de video en… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-eleccion-de-a170ca455e187f0e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar elección de… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-configuracion-de-limites-sin-fe5cccb981243401",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar configuración de límites… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-rtp-del-juego-con-un-e9ac0714fb6b0e6f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre RTP del juego con un… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-tabla-de-pagos-paso-a-paso-355a563d45eecad9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre tabla de pagos paso a… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-cluster-pays-con-un-ejemplo-d954bb5861fec9cb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre cluster pays con un… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-lectura-de-paytable-en-la-ccb90b00b0352f7d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre lectura de paytable en la… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-premio-3f12a13a6c3a3d2d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-volatilidad-en-el-celular-2ab1a45ee0617166",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre volatilidad en el… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-verificacion-del-rng-sin-dc6b40b9f17f9615",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar verificación del RNG sin… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-pausa-durante-el-juego-con-un-ejemplo-sencillo-c73c199da8ae75f7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer pausa durante el juego con un ejemplo… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-tamano-de-la-apuesta-paso-a-paso-bf353a50f81fe4f2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar tamaño de la apuesta paso a paso · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-historial-de-la-sesion-en-la-computadora-2f0af50587bf3731",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar historial de la sesión en la computadora · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-simbolos-de-bono-sin-perseguir-81f1e0b1c559b4f6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir símbolos de bono sin… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-compra-de-funciones-con-un-limite-d12890576b140dd6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar compra de funciones con un… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-lineas-de-pago-paso-a-79c2a885b35c97ac",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar líneas de pago… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-compra-de-funciones-con-un-ejemplo-sencillo-2dfbba735e1b30f4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar compra de funciones con un ejemplo… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-saldo-de-juego-sin-perseguir-perdidas-d6d315d975107d4c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer saldo de juego sin perseguir pérdidas · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-simbolo-wild-sin-perseguir-perdidas-6ddadcbabc4ea7d6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar símbolo wild sin perseguir pérdidas · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-juego-de-demostracion-sin-perseguir-perdidas-e694b8d6268e4418",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar juego de demostración sin perseguir… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-volatilidad-para-principiantes-4b5287eea1e271ec",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer volatilidad para principiantes · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-activacion-de-giros-gratis-en-la-4013991282159bb6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir activación de giros gratis… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-volatilidad-con-un-presupuesto-fijo-61bdf478fd769905",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender volatilidad con un presupuesto… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-premio-progresivo-con-un-limite-de-8c377e34579d1c84",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender premio progresivo con un… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-configuracion-de-limites-en-la-32f98bdacd290d57",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre configuración de límites… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-registro-del-presupuesto-de-fda5891aacab3f6e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre registro del presupuesto… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-volatilidad-de-forma-responsable-b5ec6ecd5fa7bd78",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar volatilidad de forma… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-nivel-de-riesgo-para-principiantes-ecb02aee3ee35345",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir nivel de riesgo para… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-limite-de-presupuesto-con-un-ee70f940d906fe8f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir límite de presupuesto con un… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/fruit-party-2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Fruit Party 2: antes de jugar — números y checklist… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Hiwaga Bet · Guías de juegos para México · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/tree-of-fortune",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tree of Fortune: símbolos ordinarios, símbolos de… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/sugar-rush-1000",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sugar Rush 1000: lo que cubre la página fuente… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/payment-checks-and-transaction-records",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "PIX de amourpg: un depósito de monto pequeño, clave… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-terms-and-personal-limits",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "La nota de sesión de amourpg: R$50, tamaño de apuesta… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/finding-provider-support",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo encontrar el soporte del proveedor: lo que cubre… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/safer-play-and-informed-reading",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juego más seguro y lectura informada · Hiwaga Bet · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/checking-mobile-download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso desde el navegador móvil y verificaciones de… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/questions-and-answers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas y respuestas sobre las FAQ del operador… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preparing-useful-feedback",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo preparar comentarios útiles · Hiwaga Bet · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-and-visit-statistics",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidad y estadísticas de visitas · Hiwaga Bet · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access-and-security",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso y seguridad de la cuenta: lo que muestra la… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/about-this-information-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Hiwaga Bet · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/contact-and-help-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de contacto y ayuda para Hiwaga Bet · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-registration-checklist",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lista de verificación para el registro de cuenta ·… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/understanding-offer-conditions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo entender las condiciones de las ofertas: lo que… · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/using-this-information-website",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar este sitio de información · Hiwaga Bet · Hiwaga Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

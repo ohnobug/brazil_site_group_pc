@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 53,
+    "domain": "pgmaningning.com",
+    "previous_group": "regional140",
+    "previous_language": "fil-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pg Maningning · Aclarar las palabras pequeñas",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-7-entre-a1-y-f6-revisa-c5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 9 créditos en la línea de cereza · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-5-o-mas-compara-d1-con-d4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 4 de la tragamonedas — ¿qué cambia en 4c? · caso de luna · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-c6-y-a1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo sol de 3b? · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-f6-con-38-puntos-de-energia-por-donde-seguir-desde-a2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con rubí y cereza — ¿dónde se corta la línea? · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-33-puntos-de-f1-a-f6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — salen 4 símbolos de estrella y moneda cae en 1c · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-e-caen-al-quitar-e3-e5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "27 combinaciones de limón en una tragamonedas de 1024 formas · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-15-puntos-en-l-con-fila-2-y-columna-d-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 14 a 20 con tres Scatter · limón en 4c · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-3-3-hasta-e5-puedes-superar-57",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild y Scatter en la tragamonedas — la línea de limón y la casilla 3a · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-metodos-de-pago-para-9587575b0f7beeef",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar métodos de pago para principiantes · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-eleccion-de-juegos-de-forma-responsable-ce693288c78c9bb1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir elección de juegos de forma responsable · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-seguridad-de-la-cuenta-con-un-ejemplo-sencillo-a832f40900f309ed",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer seguridad de la cuenta con un ejemplo sencillo · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-simbolo-scatter-sin-a543ce9e70ccb5d4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar símbolo scatter sin perseguir pérdidas · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-maquina-tragamonedas-clasica-en-la-computadora-84caa9eda3eddda1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar máquina tragamonedas clásica en la computadora · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-simbolo-wild-antes-de-elegir-un-juego-6ba33d712c896956",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar símbolo wild antes de elegir un juego · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-volatilidad-de-la-tragamonedas-74d30e022206a548",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar volatilidad de la tragamonedas con un presupuesto fijo · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-licencia-del-proveedor-sin-perseguir-perdidas-4dc3a57c62d1b1c3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer licencia del proveedor sin perseguir pérdidas · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-simbolos-de-bono-c142543730e12393",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar símbolos de bono en el celular · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-eleccion-de-juegos-con-un-a064ee2cd193258d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar elección de juegos con un límite de tiempo · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-registro-del-presupuesto-con-un-presupuesto-75e82fe5e19ba9eb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar registro del presupuesto con un presupuesto fijo · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-porcentaje-de-retorno-rtp-antes-de-12f185ba06b2d7e3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar porcentaje de retorno RTP antes de elegir un juego · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-por-que-el-resultado-no-esta-garantizado-para-principiantes-2026-187b4bf752f9990c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego por qué el resultado no está garantizado para principiantes 2026 · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-2026-cd6ce86fb8abab47",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego por qué el resultado no está garantizado sin perseguir pérdidas 2026 · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-que-comparar-con-juego-responsable-2026-4419d901b4089e2b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego qué comparar con juego responsable 2026 · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-que-comparar-con-limite-de-presupuesto-2026-210d2a8b3dd4a3ae",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego qué comparar con límite de presupuesto 2026 · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-que-comparar-para-principiantes-2026-e18556e3a20f6bad",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego qué comparar para principiantes 2026 · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-que-comparar-sin-perseguir-perdidas-2026-8751eaa6e79ccd94",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego qué comparar sin perseguir pérdidas 2026 · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-que-conviene-entender-con-juego-responsable-2026-e9c94155324fbc84",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego qué conviene entender con juego responsable 2026 · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-que-conviene-entender-con-limite-de-presupuesto-2026-47d48458314dc47c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego qué conviene entender con límite de presupuesto 2026 · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-que-conviene-entender-para-principiantes-2026-1cce714c2393b58a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego qué conviene entender para principiantes 2026 · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-que-conviene-entender-sin-perseguir-perdidas-2026-3a4870f04c1667f5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego qué conviene entender sin perseguir pérdidas 2026 · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-que-conviene-entender-y-como-entender-sus-reglas-2026-a68634da304068e5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego qué conviene entender y cómo entender sus reglas 2026 · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-que-debe-conocer-el-jugador-65511c83e1540e1e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego que debe conocer el jugador · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-sin-perseguir-perdidas-ed174e43ec0bdac6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego sin perseguir pérdidas · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-rtp-del-juego-y-como-entender-sus-reglas-365f243478375d89",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir RTP del juego y cómo entender sus reglas · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-antes-de-elegir-un-juego-79b8359ce2c2939f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego antes de elegir un juego · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-como-funciona-con-juego-responsable-explicacao-completa-bd9f6942ac4f2082",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego cómo funciona con juego responsable explicação completa · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-como-funciona-con-limite-de-presupuesto-explicacao-completa-a82e7ca78b458e1b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego cómo funciona con límite de presupuesto explicação completa · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-como-funciona-para-principiantes-explicacao-completa-876eb3d83a0f4c4e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego cómo funciona para principiantes explicação completa · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-como-funciona-sin-perseguir-perdidas-explicacao-completa-178355b3c7620627",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego cómo funciona sin perseguir pérdidas explicação completa · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-como-funciona-y-como-entender-sus-reglas-explicacao-completa-3c814f507c0edae2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego cómo funciona y cómo entender sus reglas explicação completa · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-como-leer-las-reglas-con-juego-responsable-explicacao-completa-4779e940f3bb0401",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego cómo leer las reglas con juego responsable explicação completa · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-como-leer-las-reglas-con-limite-de-presupuesto-explicacao-completa-0e8a6b199e0aff47",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego cómo leer las reglas con límite de presupuesto explicação completa · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-como-leer-las-reglas-para-principiantes-explicacao-completa-043592e48398760e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego cómo leer las reglas para principiantes explicação completa · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-como-leer-las-reglas-sin-perseguir-perdidas-explicacao-completa-26c5534f56a6a481",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego cómo leer las reglas sin perseguir pérdidas explicação completa · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-con-juego-responsable-c6e050fa5590a4c9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego con juego responsable · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-con-limite-de-presupuesto-c76be9cf0f14af18",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego con límite de presupuesto · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-con-un-ejemplo-sencillo-249338e1f46dc66d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego con un ejemplo sencillo · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-cuando-detenerse-con-juego-responsable-explicacao-completa-68cf311b0210e7b1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego cuándo detenerse con juego responsable explicação completa · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-cuando-detenerse-con-limite-de-presupuesto-explicacao-completa-4ff2cd1ecf79a036",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego cuándo detenerse con límite de presupuesto explicação completa · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-cuando-detenerse-para-principiantes-explicacao-completa-b2ab51a0d05958b1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego cuándo detenerse para principiantes explicação completa · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-cuando-detenerse-sin-perseguir-perdidas-explicacao-completa-8d1e8ef3d5644671",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego cuándo detenerse sin perseguir pérdidas explicação completa · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-cuando-detenerse-y-como-entender-sus-reglas-explicacao-completa-f51d02783567b976",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego cuándo detenerse y cómo entender sus reglas explicação completa · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-en-el-celular-84dd73c966b72a56",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego en el celular · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-saldo-de-juego-en-la-computadora-b3a9e2fa8e4f90ac",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir saldo de juego en la computadora · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué una sola reseña no basta: cómo contrastar una afirmación en dos fuentes · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/downloads",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Antes de pulsar la descarga: revisa el orden de tus pasos · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer la paytable sin adivinar: símbolo, líneas y valor en una sola pantalla · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/sessions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Señales que puedes aprender a ver en tu propia pantalla antes de exceder el tiempo y el presupuesto · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Por qué importa la volatilidad antes de juzgar la velocidad de juego? · Pg Maningning",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

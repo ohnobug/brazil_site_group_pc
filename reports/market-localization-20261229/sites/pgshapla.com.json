@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 58,
+    "domain": "pgshapla.com",
+    "previous_group": "regional140",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pg Shapla · Empiece por una sola palabra",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-b-adonde-llega-el-6-de-b2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "96 combinaciones de rosa en una tragamonedas de 1024 formas · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-9-entre-a1-y-f6-revisa-c6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 34 créditos en la línea de llave · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-7-o-mas-compara-a1-con-a4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 4 de la tragamonedas — ¿qué cambia en 4a? · caso de sol · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/la-ruta-mas-barata-a-e5-pasa-por-c3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo uva en 4a? · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-c1-y-a3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo estrella de 5c? · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-c3-a-e5-para-superar-la-suma-de-45",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 2b — ¿sustituye a rosa o a Scatter? · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-13-puntos-en-l-con-fila-2-y-columna-c-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 3 a 9 con tres Scatter · campana en 2a · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-35-puntos-de-f1-a-f6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 3b a 3c con el símbolo limón · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-licencia-del-proveedor-con-un-presupuesto-fijo-28300056872076dd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar licencia del proveedor con un presupuesto fijo · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-lectura-de-paytable-sin-perseguir-perdidas-892be9db4d31f9c9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer lectura de paytable sin perseguir pérdidas · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-a54605b1145046a2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar activación de giros gratis sin perseguir pérdidas · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-premio-progresivo-con-un-presupuesto-1be52e8d1d820e9a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante premio progresivo con un presupuesto fijo · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-tabla-de-pagos-antes-de-elegir-un-6c4668554d41d4ea",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar tabla de pagos antes de elegir un juego · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-volatilidad-en-el-celular-dc56e5e769b12810",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir volatilidad en el celular · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-compra-de-funciones-en-7c414873fde162bc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar compra de funciones en la computadora · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-tamano-de-la-apuesta-con-un-ejemplo-aac4a1b0e12c051a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante tamaño de la apuesta con un ejemplo sencillo · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-pausa-durante-el-juego-de-forma-b524028961d24b05",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir pausa durante el juego de forma responsable · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-reglas-de-las-tragamonedas-en-el-ab5fd329c1c3d968",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir reglas de las tragamonedas en el celular · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-d197f85281ee109c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar protección de datos con un ejemplo sencillo · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-jackpot-progresivo-para-principiantes-8966f594d3390118",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar jackpot progresivo para principiantes · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-con-un-ejemplo-sencillo-7bd84618739351fe",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea con un ejemplo sencillo · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-cuando-detenerse-con-juego-responsable-antes-de-definir-o-orcamento-31df4f5f11641cad",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea cuándo detenerse con juego responsable antes de definir o orçamento · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-cuando-detenerse-con-limite-de-presupuesto-antes-de-definir-o-orcamento-83eb5e26cba54c9b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea cuándo detenerse con límite de presupuesto antes de definir o orçamento · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-cuando-detenerse-para-principiantes-antes-de-definir-o-orcamento-30b6b4a474d52210",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea cuándo detenerse para principiantes antes de definir o orçamento · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-cuando-detenerse-sin-perseguir-perdidas-antes-de-definir-o-orcamento-7b2f8e29ab590f40",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea cuándo detenerse sin perseguir pérdidas antes de definir o orçamento · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-cuando-detenerse-y-como-entender-sus-reglas-antes-de-definir-o-orcamento-9bb423b41f44f1f6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea cuándo detenerse y cómo entender sus reglas antes de definir o orçamento · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-en-el-celular-17dbe9e74f23f9df",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea en el celular · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-en-la-computadora-637a1ebe0f702735",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea en la computadora · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-para-principiantes-e8ffee81e67dde0d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea para principiantes · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-antes-de-definir-o-orcamento-70f7cddff8cf6d21",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea por qué el resultado no está garantizado con juego responsable antes de definir o orçamento · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-antes-de-definir-o-orcamento-20e073f9fad7158f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea por qué el resultado no está garantizado con límite de presupuesto antes de definir o orçamento · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-por-que-el-resultado-no-esta-garantizado-para-principiantes-antes-de-definir-o-orcamento-b3fc5232d8a2f1ae",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea por qué el resultado no está garantizado para principiantes antes de definir o orçamento · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-antes-de-definir-o-orcamento-715332a4b9e115fd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea por qué el resultado no está garantizado sin perseguir pérdidas antes de definir o orçamento · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-que-comparar-con-juego-responsable-antes-de-definir-o-orcamento-5beaaf4b602b26e8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea qué comparar con juego responsable antes de definir o orçamento · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-que-comparar-con-limite-de-presupuesto-antes-de-definir-o-orcamento-264ad7c91cb5397e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea qué comparar con límite de presupuesto antes de definir o orçamento · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-que-comparar-para-principiantes-antes-de-definir-o-orcamento-81519b935c8f10ca",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea qué comparar para principiantes antes de definir o orçamento · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-que-comparar-sin-perseguir-perdidas-antes-de-definir-o-orcamento-10658e4353151341",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea qué comparar sin perseguir pérdidas antes de definir o orçamento · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-que-conviene-entender-con-juego-responsable-antes-de-definir-o-orcamento-3b8f0fd45a0306cf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea qué conviene entender con juego responsable antes de definir o orçamento · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-que-conviene-entender-con-limite-de-presupuesto-antes-de-definir-o-orcamento-cc9510a15545a426",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea qué conviene entender con límite de presupuesto antes de definir o orçamento · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-que-conviene-entender-para-principiantes-antes-de-definir-o-orcamento-4dda87111bed2a66",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea qué conviene entender para principiantes antes de definir o orçamento · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-que-conviene-entender-sin-perseguir-perdidas-antes-de-definir-o-orcamento-ca3bbe27d22557eb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea qué conviene entender sin perseguir pérdidas antes de definir o orçamento · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-que-conviene-entender-y-como-entender-sus-reglas-antes-de-definir-o-orcamento-7c4f2b2362d2fedb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea qué conviene entender y cómo entender sus reglas antes de definir o orçamento · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-que-debe-conocer-el-jugador-ff07e07358ef3ed1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea que debe conocer el jugador · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-sin-perseguir-perdidas-a6fd340dd3522b55",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea sin perseguir pérdidas · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-tragamonedas-en-linea-y-como-entender-sus-reglas-363ce172d49bb34f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir tragamonedas en línea y cómo entender sus reglas · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-antes-de-elegir-un-juego-2f4d56c236a00cac",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego antes de elegir un juego · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-como-funciona-con-juego-responsable-explicacao-completa-136da932be711a8a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego cómo funciona con juego responsable explicação completa · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-como-funciona-con-limite-de-presupuesto-explicacao-completa-a9c02159f3506893",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego cómo funciona con límite de presupuesto explicação completa · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-como-funciona-para-principiantes-explicacao-completa-4756936d9a25ef68",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego cómo funciona para principiantes explicação completa · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-como-funciona-sin-perseguir-perdidas-explicacao-completa-3ed079584d53e2fe",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego cómo funciona sin perseguir pérdidas explicação completa · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-como-funciona-y-como-entender-sus-reglas-explicacao-completa-69701b0e11a42059",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego cómo funciona y cómo entender sus reglas explicação completa · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-como-leer-las-reglas-con-juego-responsable-explicacao-completa-41e7008654d53df7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego cómo leer las reglas con juego responsable explicação completa · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-como-leer-las-reglas-con-limite-de-presupuesto-explicacao-completa-be1515eddc124656",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego cómo leer las reglas con límite de presupuesto explicação completa · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-elegir-volatilidad-del-juego-como-leer-las-reglas-para-principiantes-explicacao-completa-1132e28d722bee2d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo elegir volatilidad del juego cómo leer las reglas para principiantes explicação completa · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Una reseña no basta: una regla sencilla para contrastar la misma afirmación en dos fuentes · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/downloads",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Antes de confiar en un enlace de descarga: una lista de verificación que sí funciona · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por dónde empezar a leer una paytable: ¿símbolos, líneas o valores? · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/sessions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Del temporizador puesto hasta detenerse: cuándo un límite realmente funciona · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Por qué conviene conocer la volatilidad antes de entender el ritmo de un juego? · Pg Shapla",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

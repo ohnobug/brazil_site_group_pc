@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 10,
+    "domain": "dalisaybet.com",
+    "previous_group": "lt50-ph",
+    "previous_language": "en-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-b-adonde-llega-el-2-de-b1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas de 243 formas — cómo contar las series… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-4-o-mas-compara-a1-con-e5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 4 de la tragamonedas — ¿qué… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-b3-a-c4-para-superar-la-suma-de-27",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 4b — ¿sustituye a sol o a… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-7-de-las-36-casillas-empieza-en-a3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 6 créditos en… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-e5-con-40-puntos-de-energia-por-donde-seguir-desde-a2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-d1-y-c4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-15-puntos-en-l-con-fila-3-y-columna-d-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 6 a 8 con tres… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-38-puntos-de-a1-a-a6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 3a a 3b con el… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-proteccion-de-datos-en-la-716aa2248e4af8f0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar protección de datos en la… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-metodos-ff535eba4e13c7f1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-jackpot-progresivo-con-un-f5f43733a7fb7f05",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre jackpot progresivo con… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-rtp-del-juego-de-forma-responsable-ddab5a41917a8d9f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender RTP del juego de forma… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-lectura-de-169709cafcdc6ef5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar lectura de… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-porcentaje-de-retorno-rtp-antes-de-aa916bc237b1034a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender porcentaje de retorno RTP… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-funcion-de-bono-paso-a-3eceb841df6417e1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar función de bono… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-verificacion-del-rng-sin-6acfd3a51f9c5c57",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre verificación del RNG sin… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-jackpot-progresivo-con-un-presupuesto-ee66de7399826dd7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar jackpot progresivo con un… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-condiciones-del-bono-sin-73fd9818230e5b74",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir condiciones del bono sin… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-porcentaje-de-retorno-rtp-e19212558125add8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre porcentaje de retorno… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-rtp-del-juego-con-un-ejemplo-b0d48c737fba29e6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar RTP del juego con un… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-juego-de-demostracion-en-el-celular-4036a21b6700ffcc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar juego de demostración en el celular · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-activacion-de-giros-gratis-con-9c91ad5053263f24",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre activación de giros gratis… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-configuracion-de-limites-sin-b2b70b16d117b48d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre configuración de… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-volatilidad-en-el-celular-ee3fd22d7522f3bb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender volatilidad en el celular · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-configuracion-de-limites-con-un-limite-de-tiempo-1a2209efdaa32270",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer configuración de límites con un límite de… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-reglas-de-las-tragamonedas-con-un-75b0e8ae3fd46f15",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender reglas de las tragamonedas con… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-tragamonedas-en-linea-con-un-0baf380c6e1f246b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir tragamonedas en línea con… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-frecuencia-de-pagos-paso-a-paso-628db64086602d15",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar frecuencia de pagos paso a paso · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-cluster-pays-antes-de-elegir-fd57719d9cbf4c63",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre cluster pays antes de… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-saldo-de-juego-en-el-celular-f59749e45276c862",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender saldo de juego en el celular · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-verificacion-del-rng-en-el-celular-3713c58a788cfe96",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar verificación del RNG en el celular · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-lineas-de-pago-antes-de-elegir-un-juego-59ebbda2b194534a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar líneas de pago antes de elegir un juego · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-simbolo-scatter-en-la-computadora-3711c76a95af9c1d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer símbolo scatter en la computadora · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-19ae87c0e955d0bf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-historial-de-la-sesion-paso-c7d9fab2e4e07dac",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre historial de la sesión… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-funcion-de-bono-con-un-0b0d69dc2c39bee5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre función de bono con un… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-tamano-a35b990696aa0b6c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-configuracion-de-limites-en-bf4681abb34f3e0d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre configuración de… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-lineas-de-pago-en-el-celular-9a04691604a78870",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar líneas de pago en el celular · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/starlight-princess-1000",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Starlight Princess 1000: separando los hechos… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía de juegos de 516bet para México: lo que todo… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/raider-jane-s-crypt-of-fortune",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Raider Jane&#39;s Crypt of Fortune: identificar la… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-terms-and-personal-limits",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales: entender… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/questions-and-answers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas y respuestas · Dalisay Bet · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preparing-useful-feedback",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preparar comentarios útiles para la línea de tiempo… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/safer-play-and-informed-reading",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juego más seguro y lectura informada · Dalisay Bet · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-and-visit-statistics",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidad y estadísticas de visitas · Dalisay Bet · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/payment-checks-and-transaction-records",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificaciones de pago y registros de transacciones:… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access-and-security",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lectura de un recorrido archivado de inicio de… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/understanding-offer-conditions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Condiciones de las ofertas: activación, juego… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/about-this-information-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Dalisay Bet · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/contact-and-help-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de contacto y ayuda para Dalisay Bet · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-registration-checklist",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lista de verificación del registro de cuenta ·… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/checking-mobile-download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso desde el navegador móvil y entradas en la… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/finding-provider-support",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Encontrar el soporte del proveedor: una guía para… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/piggy-gold",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Piggy Gold: la fila única y el Wild multiplicador… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/using-this-information-website",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Uso de este sitio web informativo: términos clave y… · Dalisay Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

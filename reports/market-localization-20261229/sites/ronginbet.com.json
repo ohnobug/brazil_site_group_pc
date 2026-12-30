@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 86,
+    "domain": "ronginbet.com",
+    "previous_group": "lt50-bd",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-2-entre-a1-y-e5-revisa-b5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 11 créditos en… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-5-o-mas-compara-f4-con-c6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 3 de la tragamonedas — ¿qué… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-e3-y-b2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-a2-a-c4-para-superar-la-suma-de-50",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 2c — ¿sustituye a diamante o… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-b-caen-al-quitar-b2-b4-b6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "48 combinaciones de ancla en una tragamonedas de 1024… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-8-puntos-en-l-con-fila-3-y-columna-d-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 10 a 17 con tres… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-d4-con-26-puntos-de-energia-por-donde-seguir-desde-a1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con rubí y concha — ¿dónde se corta la… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-35-puntos-de-a3-a-f3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 4a a 4b con el… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-volatilidad-sin-perseguir-perdidas-2b062e3cde7cb50c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante volatilidad sin perseguir… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-simbolo-wild-con-un-ejemplo-sencillo-3b4dddd69b188008",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender símbolo wild con un ejemplo… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-volatilidad-de-la-0518331fc430b966",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre volatilidad de la… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-tamano-de-la-apuesta-con-un-limite-de-tiempo-02cf59f40f5e2626",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar tamaño de la apuesta con un límite de… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-metodos-de-pago-con-un-ejemplo-sencillo-f4346207d526e733",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar métodos de pago con un ejemplo sencillo · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-tamano-de-la-apuesta-con-un-presupuesto-fijo-53059e44af0dfe95",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer tamaño de la apuesta con un presupuesto fijo · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-funcion-de-bono-con-un-462b7a63b71343eb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar función de bono con un… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-giros-gratis-de-forma-responsable-4d90035152a66bbd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender giros gratis de forma… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-cluster-pays-en-el-celular-f564e2582b28ba4e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar cluster pays en el celular · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-lectura-de-paytable-antes-de-elegir-un-143451af72507c69",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir lectura de paytable antes de… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-maquina-tragamonedas-clasica-en-el-1b99739f8ed3804f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar máquina tragamonedas clásica en el… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-proteccion-de-datos-con-un-ejemplo-sencillo-efaadf6abc8bff89",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar protección de datos con un ejemplo… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-activacion-de-giros-gratis-en-9dc00f5f5f64250e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar activación de giros… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-saldo-47d54d26594adc14",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-verificacion-del-rng-antes-de-d17c4f033eef9f9a",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar verificación del RNG antes… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-juego-de-demostracion-con-un-ejemplo-sencillo-645f2431723666ab",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar juego de demostración con un ejemplo… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-maquina-tragamonedas-clasica-en-la-3987667b76980c91",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender máquina tragamonedas clásica… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-juego-de-343069aaaba36bdf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar juego de… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-licencia-del-proveedor-sin-3c37d4131095b1ea",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre licencia del proveedor sin… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-tragamonedas-de-video-98500cf31e903f5c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar tragamonedas de… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-historial-de-la-sesion-con-un-cb93015f70e374e6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante historial de la sesión con un… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-volatilidad-de-la-79b9d11d1f382859",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar volatilidad… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-configuracion-de-limites-con-un-7464fd5665b770d4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar configuración de límites… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-historial-de-la-cdf1316cb7b4e9c6",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar historial… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-simbolo-wild-en-la-computadora-a153e20b1b13ddc8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante símbolo wild en la computadora · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-tragamonedas-de-video-para-e88c9fee2c02d20f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir tragamonedas de video para… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-reglas-de-las-tragamonedas-para-ed268163f0a0b030",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar reglas de las tragamonedas para… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-premio-progresivo-con-un-ejemplo-744d4c068c174892",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante premio progresivo con un… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-giros-gratis-para-principiantes-e5453a7615a45053",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar giros gratis para… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-simbolo-scatter-de-forma-responsable-89d69229cbbe0a12",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar símbolo scatter de forma responsable · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-lectura-de-paytable-en-la-computadora-a4c6995518086156",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar lectura de paytable en la computadora · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Condiciones de apuestas y límites personales · Rongin… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/payment-methods",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificación de pagos y registro de transacciones ·… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/the-dog-house",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "The Dog House — la slot de Pragmatic Play:… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-registration-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lista de verificación para registrar tu cuenta ·… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Rongin Bet · plataforma de juegos 43r: guía… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/dragon-hatch-2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dragon Hatch 2: funciones y datos técnicos de la slot… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/queen-of-bounty",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Queen of Bounty: las reglas correctas para entender… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/frequently-asked-questions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes · Rongin Bet · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/about-the-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Rongin Bet · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reader-feedback-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía para enviar comentarios y sugerencias de los… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidad y estadísticas de visitas · Rongin Bet · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/safer-play",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juego consciente y lectura informada · Rongin Bet · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/contact-and-help",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de contacto y ayuda · Rongin Bet · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso y seguridad de la cuenta · Rongin Bet · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/terms-of-use",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Uso de este sitio web informativo · Rongin Bet · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/offer-terms",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía para entender los términos de las ofertas ·… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificación de la seguridad de las descargas móviles… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/support-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información para buscar la asistencia del operador en… · Rongin Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 19,
+    "domain": "hirangbet.com",
+    "previous_group": "lt50-ph",
+    "previous_language": "en-PH",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Hirang Bet · Empieza por los detalles que importan.",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Todas las lecturas · Hirang Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/games",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juegos · Hirang Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/collections",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Colecciones · Hirang Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/guides",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías · Hirang Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/accounts",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Seguridad de la cuenta · Hirang Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/mobile",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guías móviles · Hirang Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/offers",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Ofertas · Hirang Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/category/policies",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos y juego responsable · Hirang Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-a-adonde-llega-el-8-de-a1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "27 combinaciones de luna en una tragamonedas de 1024 formas · Hi…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-4-o-mas-compara-c5-con-e1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 3 de la tragamonedas — ¿qué cambia en……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-a2-y-d1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo rosa d…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-f6-con-41-puntos-de-energia-por-donde-seguir-desde-a3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con moneda y ancla — ¿dónde se corta la línea? · Hi…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-36-puntos-de-a5-a-f5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 2a a 2b con el símbolo corona ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-3-3-hasta-e5-puedes-superar-47",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 3a — ¿sustituye a ancla o a Scatter? ·…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-8-entre-a1-y-e5-revisa-c5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 11 créditos en la línea de…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-8-puntos-en-l-con-fila-2-y-columna-e-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 7 a 14 con tres Scatter · r…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-1146e2900db6087e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar historial de…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-condiciones-del-bono-con-un-presupuesto-fijo-92dd765072e58b6e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar condiciones del bono con un presupuesto fijo · Hir…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-verificacion-del-rng-con-un-ejemplo-2ad24afae8dc34cf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar verificación del RNG con un ejemplo sencillo…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-porcentaje-de-retorno-rtp-con-un-4cd8e47aa499a083",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre porcentaje de retorno RTP con un ejem…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-frecuencia-de-pagos-para-f29d42c5b88cc631",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir frecuencia de pagos para principiantes…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-simbolos-de-bono-en-el-celular-40dc7c88c350b97f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre símbolos de bono en el celular · Hira…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-metodos-de-pago-en-la-computadora-3feda66f1ad13f1d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer métodos de pago en la computadora · Hirang Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-condiciones-del-bono-072da838b6e6511f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar condiciones del bono con un……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-64e59203926d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lo que las páginas archivadas de 7cattle dicen sobre iniciar ses…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/editorial-452a2acf4c3e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Especificaciones de slots de PG Soft: qué te dicen realmente las…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/collections/slot-game-library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Biblioteca de slots en Hirang Bet: títulos destacados, proveedor…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/jewels-of-prosperity",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Jewels of Prosperity de PG Soft: funciones, RTP y qué significan…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/captain-s-bounty",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Captain&#x27;s Bounty de PG Soft: entender la mecánica de multiplicad…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/betting-terms-and-personal-limits",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales · Hirang Bet · Hirang…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/starlight-princess-1000",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Starlight Princess 1000: guía de información del juego · Hirang…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/lucky-piggy",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lucky Piggy de PG Soft: datos del juego verificados, funciones y…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/game-library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Visión general de la biblioteca de juegos: slots destacados y tí…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/mobile/mobile-access-and-device-settings",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso móvil y ajustes del dispositivo para Hirang Bet · Hirang…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/chicky-run",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Chicky Run de PG Soft: referencia del juego y guía móvil · Hiran…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/aviator",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Aviator de Spribe: mecánica de rondas, límites y juego en móvil……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/guides/about-this-information-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Hirang Bet · Hirang Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/games/prosperity-lion",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Prosperity Lion de PG Soft: guía de información del juego · Hira…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Hirang Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Hirang Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/slot-game-library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Biblioteca de slots en Hirang Bet: títulos destacados, proveedor…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "7cattle: guía de casino móvil para México · Hirang Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/jewels-of-prosperity",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Jewels of Prosperity de PG Soft: funciones, RTP y qué significan…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/captain-s-bounty",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Captain&#x27;s Bounty de PG Soft: entender la mecánica de multiplicad…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-terms-and-personal-limits",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales · Hirang Bet · Hirang…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/starlight-princess-1000",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Starlight Princess 1000: guía de información del juego · Hirang…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/understanding-offer-conditions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo entender las condiciones de las ofertas del operador refere…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/lucky-piggy",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lucky Piggy de PG Soft: datos del juego verificados, funciones y…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access-and-security",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso y seguridad de la cuenta en la plataforma 7cattle · Hiran…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/game-library",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Visión general de la biblioteca de juegos: slots destacados y tí…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mobile-access-and-device-settings",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso móvil y ajustes del dispositivo para Hirang Bet · Hirang…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/chicky-run",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Chicky Run de PG Soft: referencia del juego y guía móvil · Hiran…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/aviator",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Aviator de Spribe: mecánica de rondas, límites y juego en móvil……",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/about-this-information-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acerca de esta guía informativa · Hirang Bet · Hirang Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/safer-play-and-informed-reading",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juego más seguro y lectura informada · Hirang Bet · Hirang Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-and-visit-statistics",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidad y estadísticas de visitas · Hirang Bet · Hirang Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/contact-and-help-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Contacto e información de ayuda de la página de soporte de 7catt…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/using-this-information-website",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar este sitio de información · Hirang Bet · Hirang Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/prosperity-lion",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Prosperity Lion de PG Soft: guía de información del juego · Hira…",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

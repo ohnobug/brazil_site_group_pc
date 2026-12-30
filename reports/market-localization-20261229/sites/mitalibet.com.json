@@ -1,0 +1,597 @@
+{
+  "item": {
+    "seq": 37,
+    "domain": "mitalibet.com",
+    "previous_group": "lt50-bd",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 63 URLs 全部 200，lang=es-MX 63/63，canonical 63/63，墨西哥信号 63/63，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 63,
+    "pages_200": 63,
+    "lang_es_mx": 63,
+    "canonical": 63,
+    "mx_signal": 63,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/sobre",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/privacidade",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidade · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-interpretar-simbolos-especiales-y-funciones-de-una-tragamonedas",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo interpretar símbolos especiales y funciones de… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-volatilidad-y-varianza-en-tragamonedas",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer RTP, volatilidad y varianza en una… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/lista-verificacion-antes-de-jugar-una-tragamonedas",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lista de verificación antes de jugar una tragamonedas · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/cuantas-veces-aparece-el-7-entre-a1-y-f6-revisa-f3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 14 créditos en… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-b1-y-a2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/caida-en-la-columna-d-adonde-llega-el-9-de-d1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas de 1024 formas — cómo contar las series… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-6-o-mas-compara-b4-con-c2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 1 de la tragamonedas — ¿qué… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-11-puntos-en-l-con-fila-3-y-columna-a-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 10 a 13 con tres… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ruta-de-a1-a-d4-con-22-puntos-de-energia-por-donde-seguir-desde-a1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con luna y diamante — ¿dónde se corta la… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-38-puntos-de-a4-a-f4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 3a a 3b con el… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/ventana-de-2-2-hasta-d4-puedes-superar-25",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Wild y Scatter en la tragamonedas — la línea de… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-tragamonedas-en-linea-en-la-c98fbbf4d1c1389d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar tragamonedas en línea en… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-revisar-antes-de-usar-nivel-de-riesgo-con-un-limite-de-d37ed49cd8416823",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Qué revisar antes de usar nivel de riesgo con un… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-cluster-pays-para-principiantes-e20b4aee05725577",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar cluster pays para… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-tabla-de-pagos-paso-a-paso-0e713cbe6194b9cd",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir tabla de pagos paso a paso · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-configuracion-de-4c79debf7a365643",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar configuración de… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-tabla-de-pagos-en-la-e08c0e010fb8fac4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre tabla de pagos en la… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-pausa-durante-el-juego-ee4eb2a86c1b1893",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar pausa durante el… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-lineas-de-pago-sin-perseguir-perdidas-cd3214922615c5df",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar líneas de pago sin perseguir pérdidas · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-reglas-de-las-tragamonedas-cf3a18eb85f0ecaf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre reglas de las… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-frecuencia-de-pagos-de-forma-responsable-1bbd63af43c8e801",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar frecuencia de pagos de forma responsable · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-simbolo-wild-con-un-limite-de-b421bdd689683751",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar símbolo wild con un… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-volatilidad-con-un-ejemplo-sencillo-41e1a5e837476acf",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante volatilidad con un ejemplo… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-lectura-de-paytable-con-un-cfbfb61389fb934e",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre lectura de paytable… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-maquina-tragamonedas-clasica-sin-48af241f11279ce3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender máquina tragamonedas clásica… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/por-que-es-importante-tabla-de-pagos-en-la-computadora-091c2802abe86908",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Por qué es importante tabla de pagos en la computadora · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-funcion-de-bono-antes-de-elegir-un-9b568b30b478db00",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender función de bono antes de… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-configuracion-de-limites-sin-d1a4e39f35932fc7",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre configuración de límites… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-mejorar-las-probabilidades-al-evaluar-pausa-51900fe926f0c2f4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para mejorar las probabilidades al evaluar… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-cluster-pays-con-un-ejemplo-sencillo-808fd1070d8ece48",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar cluster pays con un ejemplo sencillo · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-tamano-de-la-apuesta-en-el-celular-2c838b46e96f487f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar tamaño de la apuesta en el celular · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-tamano-de-la-apuesta-para-46e2691322040d40",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir tamaño de la apuesta para… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-frecuencia-de-3984b39c15b6b443",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar frecuencia… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-condiciones-del-bono-paso-a-paso-d8a49764b7024603",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender condiciones del bono paso a paso · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-tragamonedas-en-linea-con-un-22eba57dca145681",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar tragamonedas en línea con… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-giros-gratis-con-un-limite-de-tiempo-f9f22b5633e87c1d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender giros gratis con un límite de… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-juego-de-demostracion-con-un-ejemplo-sencillo-84e3d45af1989fc0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar juego de demostración con un ejemplo… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-usar-la-informacion-sobre-tragamonedas-en-linea-con-un-2c062323533cc242",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo usar la información sobre tragamonedas en línea… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-revisar-pausa-durante-el-juego-sin-perseguir-perdidas-3ae371f524799201",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo revisar pausa durante el juego sin perseguir… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-rtp-del-juego-de-forma-responsable-9e6001fa63172472",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer RTP del juego de forma responsable · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/secretos-para-entender-metodos-de-pago-en-la-computadora-d805af10b3eb12d8",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Secretos para entender métodos de pago en la… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/jungle-delight",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Jungle Delight: checklist para verificar las reglas y… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/battleground-royale",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Battleground Royale: la tragamonedas de video de PG… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/home",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Mitali Bet · Guía de juegos para lectores en México · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/offer-terms",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Guía para entender las condiciones de las ofertas ·… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-access",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Acceso a la cuenta y seguridad · Mitali Bet · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/payment-methods",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificación de pagos y registro de transacciones ·… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/account-registration-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lista de verificación del registro de cuenta · Mitali… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/lucky-piggy",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lucky Piggy: características y funcionamiento del… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/gates-of-olympus",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Gates of Olympus: características e información de la… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/betting-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de apuestas y límites personales · Mitali Bet · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/frequently-asked-questions",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes · Mitali Bet · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/about-the-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Sobre esta guía informativa · Mitali Bet · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reader-feedback-guide",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo generar comentarios efectivos en Mitali Bet:… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/privacy-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Privacidad y estadísticas de visitas · Mitali Bet · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/safer-play",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Juego consciente e información clara · Mitali Bet · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/contact-and-help",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Información de contacto y ayuda · Mitali Bet · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/download-safety",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Verificación de la seguridad de la descarga en el… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/support-information",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo buscar la ayuda del proveedor · Mitali Bet · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/terms-of-use",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Términos de uso y directrices de este sitio web… · Mitali Bet",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}

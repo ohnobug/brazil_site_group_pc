@@ -1,0 +1,570 @@
+{
+  "item": {
+    "seq": 73,
+    "domain": "reelkopot.com",
+    "previous_group": "regional140",
+    "previous_language": "bn-BD",
+    "market": "墨西哥",
+    "language": "es-MX",
+    "status": "已完成",
+    "steps": {
+      "检查": "完成",
+      "修改": "无需修改",
+      "发布": "无需发布",
+      "复检": "完成",
+      "记录": "完成"
+    },
+    "notes": "sitemap 60 URLs 全部 200，lang=es-MX 60/60，canonical 60/60，墨西哥信号 60/60，旧菲律宾/孟加拉残留 0。"
+  },
+  "summary": {
+    "sitemap_status": 200,
+    "sitemap_urls": 60,
+    "pages_200": 60,
+    "lang_es_mx": 60,
+    "canonical": 60,
+    "mx_signal": 60,
+    "old_residual": 0
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Reel Kopot · El centro del tablero y sus dos extremos",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/islas-de-6-o-mas-compara-e4-con-c4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Dos Scatter en el rodillo 4 de la tragamonedas — ¿qué cambia en 4b? · caso de estrella · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-fichas-de-la-columna-c-caen-al-quitar-c1-c4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas de 1024 formas — cómo contar las series de estrella en 4 rodillos · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/que-simbolo-ocupa-7-de-las-36-casillas-empieza-en-f2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Multiplicador ×2 de la tragamonedas — 6 créditos en la línea de llave · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/suma-en-linea-recta-que-linea-supera-los-36-puntos-de-a1-a-a5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cascada en la tragamonedas — de 2a a 2b con el símbolo moneda · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/la-ruta-mas-barata-a-e5-pasa-por-c5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas en zigzag — ¿por qué queda fuera el símbolo llave en 5c? · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/marcador-incompleto-que-falta-en-d4-y-b2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas por grupos — ¿por qué queda fuera el símbolo uva de 5a? · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/mueve-el-cuadro-de-a2-a-b3-para-superar-la-suma-de-21",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Tragamonedas con Wild en 4a — ¿sustituye a moneda o a Scatter? · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/reto-de-5-puntos-en-l-con-fila-1-y-columna-d-bloqueadas-al-inicio",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Giros gratis en la tragamonedas — de 11 a 12 con tres Scatter · concha en 1c · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/pasos-para-evaluar-compra-de-funciones-antes-de-elegir-un-4072b74c8358a9a0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Pasos para evaluar compra de funciones antes de elegir un juego · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-saldo-de-juego-para-d3475144bddb6d9b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar saldo de juego para principiantes · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-estudiar-lineas-de-pago-con-un-bb7c47c708e17b41",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al estudiar líneas de pago con un presupuesto fijo · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/preguntas-frecuentes-sobre-cluster-pays-paso-a-paso-2dda7e330023aeb2",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Preguntas frecuentes sobre cluster pays paso a paso · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-leer-premio-progresivo-con-un-ejemplo-sencillo-d4694a5a60a750b3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo leer premio progresivo con un ejemplo sencillo · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/errores-comunes-al-elegir-limite-de-presupuesto-con-un-5c5c20a7404db6cb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Errores comunes al elegir límite de presupuesto con un presupuesto fijo · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/estrategias-que-parecen-buenas-al-evaluar-premio-progresivo-b954c645383440eb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Estrategias que parecen buenas al evaluar premio progresivo antes de elegir un juego · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/consejos-para-elegir-porcentaje-de-retorno-rtp-con-un-e473eb28297e2a54",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Consejos para elegir porcentaje de retorno RTP con un límite de tiempo · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-establecer-limites-al-estudiar-soporte-al-cliente-paso-d2dfca69db191df9",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo establecer límites al estudiar soporte al cliente paso a paso · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-comparar-cluster-pays-paso-a-paso-b54fd930e0695e2f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Cómo comparar cluster pays paso a paso · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-rtp-del-juego-que-debe-conocer-el-jugador-e468c38f8f6aea7c",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar RTP del juego que debe conocer el jugador · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-rtp-del-juego-sin-perseguir-perdidas-a07d527e9b893025",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar RTP del juego sin perseguir pérdidas · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-rtp-del-juego-y-como-entender-sus-reglas-3a61cf66152d2d90",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar RTP del juego y cómo entender sus reglas · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-antes-de-elegir-un-juego-7ff7ceb8e6f8ed45",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego antes de elegir un juego · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-como-funciona-con-juego-responsable-antes-de-definir-o-orcamento-ad6fb791f23232ba",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego cómo funciona con juego responsable antes de definir o orçamento · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-como-funciona-con-limite-de-presupuesto-antes-de-definir-o-orcamento-fda736e93fd108e3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego cómo funciona con límite de presupuesto antes de definir o orçamento · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-como-funciona-para-principiantes-antes-de-definir-o-orcamento-5e9a925ed68d703d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego cómo funciona para principiantes antes de definir o orçamento · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-como-funciona-sin-perseguir-perdidas-antes-de-definir-o-orcamento-d8e5f828416fcf13",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego cómo funciona sin perseguir pérdidas antes de definir o orçamento · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-como-funciona-y-como-entender-sus-reglas-antes-de-definir-o-orcamento-493648b82b504b4b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego cómo funciona y cómo entender sus reglas antes de definir o orçamento · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-como-leer-las-reglas-con-juego-responsable-antes-de-definir-o-orcamento-5395d6f910d8dd7d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego cómo leer las reglas con juego responsable antes de definir o orçamento · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-como-leer-las-reglas-con-limite-de-presupuesto-antes-de-definir-o-orcamento-904b0607f729c0bb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego cómo leer las reglas con límite de presupuesto antes de definir o orçamento · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-como-leer-las-reglas-para-principiantes-antes-de-definir-o-orcamento-da7fee8546dedb02",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego cómo leer las reglas para principiantes antes de definir o orçamento · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-como-leer-las-reglas-sin-perseguir-perdidas-antes-de-definir-o-orcamento-e6ce7d1755f090d5",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego cómo leer las reglas sin perseguir pérdidas antes de definir o orçamento · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-con-juego-responsable-ef792432fae6dcd3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego con juego responsable · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-con-limite-de-presupuesto-7d86025a726ab0e0",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego con límite de presupuesto · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-con-un-ejemplo-sencillo-6864f9c936fb88cb",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego con un ejemplo sencillo · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-cuando-detenerse-con-juego-responsable-antes-de-definir-o-orcamento-4d80bffeb98815e3",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego cuándo detenerse con juego responsable antes de definir o orçamento · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-cuando-detenerse-con-limite-de-presupuesto-antes-de-definir-o-orcamento-ff69a4594820c429",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego cuándo detenerse con límite de presupuesto antes de definir o orçamento · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-cuando-detenerse-para-principiantes-antes-de-definir-o-orcamento-a006c1d904f34745",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego cuándo detenerse para principiantes antes de definir o orçamento · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-cuando-detenerse-sin-perseguir-perdidas-antes-de-definir-o-orcamento-528c4198ae2d3087",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego cuándo detenerse sin perseguir pérdidas antes de definir o orçamento · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-cuando-detenerse-y-como-entender-sus-reglas-antes-de-definir-o-orcamento-617a3f62fa1d7565",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego cuándo detenerse y cómo entender sus reglas antes de definir o orçamento · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-en-el-celular-025100650f89b0a4",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego en el celular · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-en-la-computadora-227fc6c59a327356",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego en la computadora · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-para-principiantes-9cf2e44baa80a83d",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego para principiantes · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-por-que-el-resultado-no-esta-garantizado-con-juego-responsable-antes-de-definir-o-orcamento-e34cd18c7a9ff43f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego por qué el resultado no está garantizado con juego responsable antes de definir o orçamento · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-por-que-el-resultado-no-esta-garantizado-con-limite-de-presupuesto-antes-de-definir-o-orcamento-dc53c87d1022ba6f",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego por qué el resultado no está garantizado con límite de presupuesto antes de definir o orçamento · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-por-que-el-resultado-no-esta-garantizado-para-principiantes-antes-de-definir-o-orcamento-32da8e729ad36403",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego por qué el resultado no está garantizado para principiantes antes de definir o orçamento · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-por-que-el-resultado-no-esta-garantizado-sin-perseguir-perdidas-antes-de-definir-o-orcamento-9249183cb9f1f239",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego por qué el resultado no está garantizado sin perseguir pérdidas antes de definir o orçamento · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-que-comparar-con-juego-responsable-antes-de-definir-o-orcamento-47c7a8af3f5383ff",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego qué comparar con juego responsable antes de definir o orçamento · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-que-comparar-con-limite-de-presupuesto-antes-de-definir-o-orcamento-794b45dfec0932bc",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego qué comparar con límite de presupuesto antes de definir o orçamento · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-que-comparar-para-principiantes-antes-de-definir-o-orcamento-07694679ecd9e886",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego qué comparar para principiantes antes de definir o orçamento · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/como-jugar-saldo-de-juego-que-comparar-sin-perseguir-perdidas-antes-de-definir-o-orcamento-1709cb596d9b4e62",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "cómo jugar saldo de juego qué comparar sin perseguir pérdidas antes de definir o orçamento · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-crosscheck",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Una reseña no basta: la regla sencilla de contrastar la misma afirmación en dos fuentes · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-paytable",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Por dónde empezar a leer la tabla de pagos: símbolos, líneas o valores? · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/articles/guide-volatility",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Por qué conviene entender la volatilidad antes de leer el ritmo de un juego? · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/d670b7a8fbe850e1",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Lo que se dice que es alternativa de Plinko: ¿en qué se parecen realmente? · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/895d44c03254db86",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿El RTP del 97% de Plinko es realmente una victoria para el jugador? Comprobado contando casillas · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/67de0aabeb6f3274",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Las casillas de igual ancho de Plinko prometen igual probabilidad? El cálculo de un mito · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/4b9c950308b5ba9b",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "El centro y los extremos del tablero de Plinko: casillas iguales, probabilidades distintas · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/3036ed7ce0ac4388",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "¿Es realmente &#x27;segura&#x27; la casilla central en Plinko? Compruébalo contando los caminos · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    },
+    {
+      "path": "/read/0be4087c17bf0b35",
+      "status": 200,
+      "lang": "es-MX",
+      "title": "Casilla central vs. casilla del borde en el tablero de Plinko: ¿misma anchura significa la misma probabilidad? · Reel Kopot",
+      "canonical": true,
+      "mx": true,
+      "old": false
+    }
+  ]
+}
