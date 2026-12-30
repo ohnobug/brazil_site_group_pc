@@ -66,9 +66,6 @@ async function writeResponse(siteDir: string, route: string, body: Buffer): Prom
   await fs.writeFile(target, body);
 }
 
-async function linkAssets(siteDir: string, assetDir: string): Promise<void> {
-  await fs.cp(assetDir, siteDir, { recursive: true, force: true });
-}
 
 async function renderDomain(serverPort: number, out: string, domain: string): Promise<RenderResult> {
   const siteDir = join(out, domain);
@@ -93,7 +90,6 @@ async function renderDomain(serverPort: number, out: string, domain: string): Pr
       pageCount++;
     } catch (error) { errors.push(`${route}:${error instanceof Error ? error.message : String(error)}`); }
   }
-  if (!errors.length) await linkAssets(siteDir, join(out, '_assets'));
   return { domain, pages: pageCount, bytes, skippedQueryPages, errors };
 }
 
