@@ -6,4 +6,4 @@ Requires=docker.service
 [Service]
 Type=oneshot
 TimeoutStartSec=2h
-ExecStart=/usr/bin/docker run --rm --network br-id100 --mount type=bind,src=/opt/slots-news-20-screenshots,dst=/out slots-news-20-cover-capture:20261231
+ExecStart=/usr/bin/docker run --rm --network br-id100 --mount type=bind,src=/opt/slots-news-20-screenshots,dst=/out slots-news-20-cover-capture:20261231-1920
