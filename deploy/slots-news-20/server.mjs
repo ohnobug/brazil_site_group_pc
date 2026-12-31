@@ -15,6 +15,8 @@ const profileCache = new Map();
 const htmlCache = new Map();
 const htmlCacheRoot = join(root, 'cache');
 const pageSize = 12;
+const remoteLiveCoversBase = (process.env.LIVE_COVER_BASE_URL || '').replace(/\/+$/, '');
+const remoteLiveCoverCache = new Map();
 const esc = (value) => String(value).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[char]));
 const slug = (value) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const text = (value) => value.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
@@ -126,7 +128,7 @@ function render(p, path, query) {
     const lead = articles[0];
     const liveCover = s.cover?.startsWith('/live-covers/') ? s.cover.slice('/live-covers/'.length) : '';
     const captureMode = query.get('capture') === '1';
-    const heroCover = !captureMode && liveCover && existsSync(join(liveCoversRoot, liveCover)) ? s.cover : lead.cover;
+    const heroCover = !captureMode && liveCover && (remoteLiveCoversBase || existsSync(join(liveCoversRoot, liveCover))) ? s.cover : lead.cover;
     const body = `<section class="hero"><div class="hero-copy"><span class="eyebrow">${esc(p.theme.section)}</span><h1>Slots explicados com contexto e clareza</h1><p>${esc(s.description)}</p><a class="site-label" href="/artigo/${esc(lead.slug)}">Ler a análise em destaque →</a></div><img class="hero-art" src="${heroCover}" alt="${esc(lead.title)}" width="960" height="600"></section><div class="notice"><strong>Nota editorial</strong><br>Este portal é independente. As páginas descrevem mecânicas e termos de jogos para fins informativos. Não oferecemos apostas, depósitos ou saques.</div><div class="section-head"><h2>Leituras recentes</h2><a href="/noticias">Ver todas →</a></div><section class="grid">${articles.slice(0, 6).map(articleCard).join('')}</section><div class="section-head"><h2>Comece por um tema</h2><a href="/guias">Explorar guias →</a></div><section class="topic-row">${['Mecânicas e símbolos','Conhecimento','Responsabilidade'].map((name, i) => `<a class="topic" href="/guias?tema=${encodeURIComponent(name)}"><span class="eyebrow">0${i + 1}</span><h3>${name}</h3><p>Termos e perguntas para uma leitura mais cuidadosa.</p></a>`).join('')}</section>`;
     return { body: layout(p, `${s.name} · Slots, guias e avaliações`, s.description, body, canonical, 'WebSite') };
   }
@@ -215,9 +217,20 @@ const server = createServer(async (request, response) => {
     const url = new URL(request.url || '/', `http://${request.headers.host || p.site.domain}`);
     const path = normalize(url.pathname);
     if (path.startsWith('/live-covers/')) {
-      const file = normalize(join(liveCoversRoot, path.slice('/live-covers/'.length)));
-      if (!file.startsWith(liveCoversRoot) || relative(liveCoversRoot, file).startsWith('..')) throw new Error('bad live cover path');
-      const body = await readFile(file);
+      const name = path.slice('/live-covers/'.length);
+      if (!name || name.includes('..') || name.includes('/')) throw new Error('bad live cover path');
+      let body = remoteLiveCoverCache.get(name)?.expiresAt > Date.now() ? remoteLiveCoverCache.get(name).body : null;
+      if (!body && remoteLiveCoversBase) {
+        const upstream = await fetch(`${remoteLiveCoversBase}/${encodeURIComponent(name)}`, { cache: 'no-store' });
+        if (!upstream.ok) throw new Error('live cover unavailable');
+        body = Buffer.from(await upstream.arrayBuffer());
+        remoteLiveCoverCache.set(name, { body, expiresAt: Date.now() + 300000 });
+      }
+      if (!body) {
+        const file = normalize(join(liveCoversRoot, name));
+        if (!file.startsWith(liveCoversRoot) || relative(liveCoversRoot, file).startsWith('..')) throw new Error('bad live cover path');
+        body = await readFile(file);
+      }
       response.writeHead(200, { 'Content-Type': 'image/png', 'Cache-Control': 'public, max-age=300', 'X-Content-Type-Options': 'nosniff' });
       return response.end(body);
     }
