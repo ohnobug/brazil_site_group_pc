@@ -156,6 +156,325 @@ const lenses = [
   'O melhor registro é aquele que outra pessoa consegue conferir na mesma tela.',
 ];
 
+// The network now has separate subject matter for every domain. Each blueprint
+// contains five original editorial subjects, expanded into ten useful formats.
+// This keeps the article count stable without reusing one shared article corpus.
+const articleViews = [
+  { prefix: 'Guia de base', opening: 'Começamos pela definição que o leitor precisa ter em mãos.', method: 'A explicação segue uma ordem simples para que a consulta possa ser repetida.', check: 'Anotar o termo principal antes de comparar páginas.' },
+  { prefix: 'Checklist de consulta', opening: 'A página funciona como uma lista curta de pontos verificáveis.', method: 'Cada item responde uma pergunta objetiva e deixa claro onde procurar a resposta.', check: 'Marcar apenas o que está confirmado na ficha consultada.' },
+  { prefix: 'Comparação editorial', opening: 'A leitura coloca duas situações lado a lado sem misturar dados de versões diferentes.', method: 'O critério permanece igual nos dois lados para que a conclusão seja justa.', check: 'Usar a mesma versão e a mesma data nas duas referências.' },
+  { prefix: 'Exemplo de leitura', opening: 'Um exemplo de navegação mostra como o termo aparece em uma situação concreta.', method: 'O exemplo explica a interface e não transforma um resultado isolado em evidência.', check: 'Separar o exemplo didático do resultado de qualquer rodada.' },
+  { prefix: 'Notas técnicas', opening: 'As notas registram detalhes que costumam ficar escondidos em menus ou rodapés.', method: 'A redação liga cada detalhe ao campo onde ele pode ser conferido.', check: 'Guardar a versão da tela junto com a observação.' },
+  { prefix: 'Perguntas frequentes', opening: 'Reunimos as dúvidas que aparecem quando o leitor encontra esse assunto pela primeira vez.', method: 'Cada resposta distingue fato publicado, contexto e ponto que ainda precisa de confirmação.', check: 'Não preencher uma lacuna com uma suposição.' },
+  { prefix: 'Glossário aplicado', opening: 'O vocabulário é apresentado dentro de uma frase de uso, em vez de ficar isolado.', method: 'A definição vem acompanhada de um limite para evitar interpretações exageradas.', check: 'Conferir se o mesmo termo mantém o mesmo sentido na versão consultada.' },
+  { prefix: 'Como revisar', opening: 'A revisão procura inconsistências entre título, ficha, menu e texto de ajuda.', method: 'O percurso de checagem torna a correção visível para quem quiser repetir o processo.', check: 'Registrar a fonte da correção e a data em que ela foi feita.' },
+  { prefix: 'Erros de interpretação', opening: 'Esta leitura começa pelos atalhos que mais confundem quem está conhecendo o tema.', method: 'Cada atalho é substituído por uma observação que pode ser conferida na tela.', check: 'Desconfiar de frases absolutas e procurar a regra correspondente.' },
+  { prefix: 'Resumo para consulta', opening: 'O resumo reúne as informações essenciais para uma leitura rápida e responsável.', method: 'O texto final mantém a distinção entre apresentação, funcionamento e contexto.', check: 'Voltar à ficha quando uma atualização alterar o recurso descrito.' },
+];
+
+const siteBlueprints = [
+  {
+    label: 'mecânicas e símbolos',
+    intro: 'Giro dos Slots mantém um dicionário prático de grades, símbolos e recursos de caça-níqueis.',
+    method: 'A redação descreve a regra publicada antes de comentar a aparência da tela.',
+    evidence: 'A fonte principal é a ficha técnica ou a ajuda exibida pelo próprio título.',
+    rule: 'Uma característica visual não serve como garantia de resultado.',
+    headings: ['Mapa da mecânica', 'Onde a regra aparece', 'Limites da leitura'],
+    seeds: [
+      { category: 'Mecânicas', title: 'Linhas fixas e formas de pagamento', fact: 'Linhas fixas ocupam posições definidas, enquanto formas de pagamento podem contar combinações por agrupamento ou direção.', example: 'A comparação deve começar pelo diagrama que a ficha mostra ao lado da grade.', check: 'identificar a estrutura de pagamento antes de contar símbolos' },
+      { category: 'Mecânicas', title: 'Wild como substituto de símbolo', fact: 'O termo Wild pode indicar substituição, mas a ficha também pode impor exceções para Scatter, bônus ou símbolos especiais.', example: 'Uma tabela de pagamentos ajuda a separar a função do Wild do valor dos símbolos que ele substitui.', check: 'procurar as exceções descritas para o Wild' },
+      { category: 'Mecânicas', title: 'Scatter e entrada de bônus', fact: 'Scatter costuma ser explicado junto da condição que abre uma rodada especial, e essa condição varia entre títulos.', example: 'O leitor deve conferir quantidade, posição e mensagem da tela em vez de deduzir a regra pela animação.', check: 'registrar a condição de ativação exatamente como publicada' },
+      { category: 'Mecânicas', title: 'Multiplicadores dentro da ficha', fact: 'Um multiplicador só pode ser explicado com segurança quando a ficha informa em que etapa ele atua e quais combinações alcança.', example: 'A redação separa o número exibido do contexto em que ele é aplicado.', check: 'ligar o multiplicador à etapa da rodada que o apresenta' },
+      { category: 'Mecânicas', title: 'Expansão de grade durante um recurso', fact: 'Alguns recursos alteram linhas, colunas ou posições por um período indicado nas regras.', example: 'O antes e o depois da grade são descritos para que a mudança fique verificável.', check: 'anotar qual parte da grade muda e por quanto tempo' },
+    ],
+  },
+  {
+    label: 'português brasileiro',
+    intro: 'Slot Brasil acompanha como jogos de slot são explicados e localizados para quem lê em português do Brasil.',
+    method: 'O foco está na clareza das palavras, dos formatos numéricos e dos avisos que acompanham a interface.',
+    evidence: 'A revisão compara o texto original da tela com a versão apresentada ao leitor brasileiro.',
+    rule: 'Localização boa facilita o entendimento sem alterar a regra do jogo.',
+    headings: ['Ler em português', 'Detalhes de localização', 'O que precisa de fonte'],
+    seeds: [
+      { category: 'Redação', title: 'Termos de slot que pedem tradução cuidadosa', fact: 'Palavras como Wild, Scatter e Free Spins aparecem em muitas interfaces, mas sua função precisa ser explicada em português simples.', example: 'Um glossário pode manter o termo original entre parênteses e descrever a ação correspondente.', check: 'preservar o termo técnico sem deixar a definição implícita' },
+      { category: 'Redação', title: 'Formato brasileiro de datas e números', fact: 'Datas, separadores decimais e valores monetários podem mudar de leitura quando a interface troca de idioma.', example: 'Uma revisão confere a ordem da data e a pontuação usada em cada número.', check: 'conferir data, separador decimal e símbolo monetário' },
+      { category: 'Redação', title: 'Avisos de idade em português claro', fact: 'Um aviso de idade precisa ser visível e compreensível para cumprir sua função informativa.', example: 'A redação observa posição, contraste e vocabulário do aviso, sem usar o alerta como decoração.', check: 'verificar se o aviso aparece antes da navegação principal' },
+      { category: 'Conhecimento', title: 'Diferença entre tradução e adaptação', fact: 'Traduzir uma palavra não é o mesmo que adaptar uma instrução para o contexto de quem vai lê-la.', example: 'A análise aponta quando uma frase ficou literal demais para explicar a ação do controle.', check: 'comparar o sentido da instrução, não apenas as palavras' },
+      { category: 'Redação', title: 'Consistência de nomes entre menus', fact: 'Um mesmo recurso precisa manter o nome ou explicar a mudança para não criar duas funções aparentes.', example: 'A revisão percorre botão, ajuda e tabela de pagamentos em uma única sessão.', check: 'usar uma lista de termos aprovados para toda a interface' },
+    ],
+  },
+  {
+    label: 'fluxo de rodadas',
+    intro: 'Rodadas Brasil descreve o caminho que uma pessoa percorre na interface, do preparo da tela ao resumo da rodada.',
+    method: 'Cada artigo registra uma sequência observável e separa ação, mensagem e interpretação.',
+    evidence: 'Os exemplos vêm de menus, botões, telas de ajuda e resumos que podem ser conferidos no momento da consulta.',
+    rule: 'Uma sequência de interface não muda a independência entre rodadas.',
+    headings: ['A sequência da tela', 'O que aparece em cada etapa', 'Onde termina a observação'],
+    seeds: [
+      { category: 'Guias', title: 'Conferência antes de iniciar uma rodada', fact: 'A tela inicial pode apresentar saldo, configuração, tabela e avisos antes de qualquer comando.', example: 'O roteiro começa pelo que está visível antes do botão principal ser acionado.', check: 'ler os avisos antes de seguir para a próxima tela' },
+      { category: 'Guias', title: 'Linha do tempo de um giro', fact: 'Uma animação pode ter começo, transição e resultado, cada qual com uma mensagem diferente.', example: 'A descrição acompanha a ordem visual sem transformar o ritmo da animação em uma métrica.', check: 'separar transição gráfica do resultado exibido' },
+      { category: 'Guias', title: 'Como ler a tela de resultado', fact: 'O resumo de uma rodada pode reunir símbolos, recurso acionado, valor apresentado e botão de continuidade.', example: 'A análise lista os campos na ordem em que aparecem para reduzir confusão.', check: 'registrar todos os campos antes de fechar a tela' },
+      { category: 'Guias', title: 'Entrada e saída de uma tela de bônus', fact: 'Uma tela especial costuma ter mensagem de entrada, instrução própria e condição de encerramento.', example: 'O leitor acompanha as três mensagens em vez de olhar somente para a animação central.', check: 'anotar como o recurso começa e como a tela informa seu fim' },
+      { category: 'Redação', title: 'Diário de uma consulta reproduzível', fact: 'Uma boa anotação registra versão, dispositivo, caminho de menus e data da leitura.', example: 'O diário permite que outra pessoa repita o percurso sem depender de memória.', check: 'guardar o percurso e a data junto com a observação' },
+    ],
+  },
+  {
+    label: 'primeiros passos e acessibilidade',
+    intro: 'Jogatina Brasil prepara guias para quem está conhecendo slots e precisa de uma interface compreensível.',
+    method: 'Os textos priorizam vocabulário, controles, contraste e diferenças entre demonstração e uso com dinheiro.',
+    evidence: 'A redação observa o percurso de uma pessoa iniciante e aponta onde uma instrução pode falhar.',
+    rule: 'Facilidade de uso não é promessa de resultado.',
+    headings: ['Começar sem atalhos', 'Conferir a acessibilidade', 'Escolher informação confiável'],
+    seeds: [
+      { category: 'Guias', title: 'Glossário para a primeira visita', fact: 'Uma primeira visita costuma reunir termos de grade, símbolo, bônus, aposta e tabela.', example: 'O glossário apresenta cada palavra junto de uma pergunta que o leitor pode responder na tela.', check: 'definir o termo antes de comparar dois jogos' },
+      { category: 'Guias', title: 'Controles que precisam de espaço', fact: 'Botões pequenos ou muito próximos podem dificultar a leitura e a navegação em celular.', example: 'A avaliação observa tamanho, distância e retorno visual depois do toque.', check: 'testar o controle com zoom e em tela estreita' },
+      { category: 'Avaliações', title: 'Áudio, animação e redução de movimento', fact: 'Preferências de som e movimento mudam a experiência sem alterar as regras descritas.', example: 'O texto registra se a interface oferece controles claros para essas preferências.', check: 'procurar configurações de som, animação e contraste' },
+      { category: 'Conhecimento', title: 'Demonstração e ambiente com dinheiro', fact: 'Uma demonstração pode simular telas e recursos, enquanto condições financeiras pertencem a outro contexto.', example: 'A comparação lista o que é igual na interface e o que precisa ser conferido separadamente.', check: 'não tratar a demonstração como prova de resultado' },
+      { category: 'Responsabilidade', title: 'Pausas para uma rotina de entretenimento', fact: 'Pausas e limites pessoais ajudam a manter a atividade dentro do propósito de lazer.', example: 'O guia sugere sinais práticos para interromper a consulta e buscar apoio quando necessário.', check: 'definir limite de tempo antes de começar' },
+    ],
+  },
+  {
+    label: 'tabelas e recompensas',
+    intro: 'Prêmios em Jogo ensina a ler tabelas, símbolos e mensagens de recompensa sem confundir valor mostrado com promessa.',
+    method: 'A redação parte do quadro de pagamentos e segue até as condições que ativam cada recurso.',
+    evidence: 'As explicações usam a ordem, os rótulos e as notas disponíveis na ficha consultada.',
+    rule: 'Um valor na tabela descreve uma regra e não garante que ela aconteça em uma rodada.',
+    headings: ['Ler a tabela', 'Entender a condição', 'Separar valor e expectativa'],
+    seeds: [
+      { category: 'Conhecimento', title: 'Ordem de leitura de uma tabela de pagamentos', fact: 'A tabela costuma agrupar símbolos, combinações e valores em uma sequência própria.', example: 'A análise começa pelo cabeçalho e depois confere cada nota associada ao quadro.', check: 'ler cabeçalho, símbolo, combinação e observação' },
+      { category: 'Mecânicas', title: 'Símbolos premium e símbolos básicos', fact: 'A classificação de símbolos faz sentido apenas dentro da tabela e das regras daquele título.', example: 'O texto compara duas linhas da tabela sem importar valores de outro jogo.', check: 'não transportar a hierarquia de um título para outro' },
+      { category: 'Mecânicas', title: 'Recompensa de um recurso especial', fact: 'Um recurso pode ter sua própria tabela, contador ou condição de encerramento.', example: 'O leitor registra a mensagem que explica a recompensa antes de interpretar a animação.', check: 'localizar a regra específica do recurso especial' },
+      { category: 'Mecânicas', title: 'Rótulos usados para giros grátis', fact: 'Expressões parecidas podem indicar condições diferentes, como entrada, quantidade ou repetição de uma rodada especial.', example: 'A redação compara o rótulo com o texto de ajuda ao lado.', check: 'conferir o que o rótulo inclui e o que deixa de fora' },
+      { category: 'Responsabilidade', title: 'Como ler limites e valores máximos', fact: 'Um limite apresentado na ficha precisa ser lido com sua unidade, condição e período de referência.', example: 'O texto evita resumir um limite em uma frase que esconda a condição.', check: 'registrar unidade, período e condição do limite' },
+    ],
+  },
+  {
+    label: 'contexto de cassinos brasileiros',
+    intro: 'Cassino BR em Foco verifica quais informações pertencem ao jogo e quais dependem do serviço que o apresenta.',
+    method: 'Os artigos distinguem ficha do título, termos do serviço, suporte e avisos de responsabilidade.',
+    evidence: 'A redação procura a fonte de cada afirmação em páginas institucionais, menus e documentos públicos.',
+    rule: 'Um texto informativo não substitui as regras locais nem o atendimento do serviço responsável.',
+    headings: ['Separar as camadas', 'Encontrar a fonte', 'Saber o que falta'],
+    seeds: [
+      { category: 'Conhecimento', title: 'Informação do jogo e informação do serviço', fact: 'Nome do fornecedor, regra do título e condição do serviço podem aparecer em lugares diferentes.', example: 'A análise cria duas colunas para evitar que uma política seja atribuída ao jogo.', check: 'identificar de quem é cada informação' },
+      { category: 'Responsabilidade', title: 'Onde localizar termos de uso', fact: 'Termos de uso explicam acesso, idade, suporte e limites que não cabem na tabela de pagamentos.', example: 'O roteiro aponta o link institucional e registra a data da consulta.', check: 'abrir os termos antes de concluir sobre uma condição' },
+      { category: 'Responsabilidade', title: 'Avisos de idade e acesso', fact: 'Avisos de idade precisam estar visíveis e não devem ser substituídos por uma frase promocional.', example: 'A redação verifica posição, contraste e relação entre aviso e navegação.', check: 'confirmar que o aviso aparece no contexto correto' },
+      { category: 'Responsabilidade', title: 'Canais de suporte e ajuda', fact: 'Um canal de suporte deve informar como pedir ajuda, acompanhar uma solicitação e consultar limites.', example: 'A comparação olha para o caminho até o suporte, não para a promessa de resposta.', check: 'anotar o canal, o horário e o tipo de atendimento indicado' },
+      { category: 'Redação', title: 'Como citar uma fonte institucional', fact: 'Uma citação útil inclui nome da página, data e trecho que sustenta a afirmação editorial.', example: 'O artigo deixa separado o que veio da fonte e o que foi observação da redação.', check: 'guardar página e data junto com a citação' },
+    ],
+  },
+  {
+    label: 'matemática de slots',
+    intro: 'Jackpot BR Editorial transforma RTP, volatilidade e aleatoriedade em conceitos que podem ser consultados sem promessa.',
+    method: 'Cada métrica vem com definição, escala de leitura e um limite explícito.',
+    evidence: 'Os exemplos usam fichas técnicas e explicações estatísticas gerais, nunca uma sequência de resultados individuais.',
+    rule: 'Estatística de longo prazo não prevê a próxima rodada.',
+    headings: ['Definir a métrica', 'Ler com escala', 'Evitar a previsão'],
+    seeds: [
+      { category: 'Conhecimento', title: 'RTP como informação de longo prazo', fact: 'RTP é uma medida estatística descrita para um conjunto muito grande de rodadas, não para uma sessão isolada.', example: 'A redação coloca o número ao lado do horizonte estatístico e do fornecedor da informação.', check: 'não traduzir RTP em garantia individual' },
+      { category: 'Conhecimento', title: 'Volatilidade em linguagem simples', fact: 'Volatilidade ajuda a descrever como resultados podem se distribuir, mas não informa quando um evento vai acontecer.', example: 'O texto combina a definição com o aviso de que a métrica não é um relógio.', check: 'separar descrição de frequência e previsão' },
+      { category: 'Conhecimento', title: 'Frequência de acerto e tamanho da amostra', fact: 'Uma frequência observada depende do número de casos e do período em que os dados foram coletados.', example: 'A comparação mostra por que duas amostras pequenas podem parecer diferentes.', check: 'informar tamanho e período da amostra' },
+      { category: 'Conhecimento', title: 'Independência entre rodadas', fact: 'Em um gerador aleatório, uma rodada anterior não cria uma dívida nem uma vantagem para a seguinte.', example: 'A explicação usa uma sequência fictícia apenas para mostrar o erro de leitura.', check: 'não usar sequência passada como previsão' },
+      { category: 'Redação', title: 'Como citar números com responsabilidade', fact: 'Um número técnico precisa de unidade, fonte, versão e contexto para ser interpretado.', example: 'A redação reescreve frases absolutas como descrições limitadas ao dado disponível.', check: 'acompanhar o número com fonte e contexto' },
+    ],
+  },
+  {
+    label: 'arquitetura de máquinas',
+    intro: 'Máquinas em Foco explica a estrutura de grades, rolos, versões e geradores usada nas fichas de jogos.',
+    method: 'O conteúdo desmonta a interface em componentes técnicos e reconstrói a relação entre eles.',
+    evidence: 'A redação usa diagramas, nomes de versão e campos de ajuda que o fornecedor publica.',
+    rule: 'Arquitetura da interface não permite controlar o resultado.',
+    headings: ['As peças da máquina', 'Como os componentes conversam', 'O que a arquitetura não diz'],
+    seeds: [
+      { category: 'Mecânicas', title: 'Rolos, colunas e grade visível', fact: 'Rolos e colunas descrevem partes da apresentação, enquanto a grade pode ter regras próprias de preenchimento.', example: 'O artigo desenha a relação entre essas peças sem presumir que toda grade funciona igual.', check: 'distinguir rolo, coluna, linha e posição' },
+      { category: 'Mecânicas', title: 'Maneiras de formar combinações', fact: 'Uma máquina pode contar linhas fixas ou maneiras de acordo com regras específicas do título.', example: 'A análise começa pela fórmula publicada e depois observa como ela é mostrada na tela.', check: 'usar a fórmula do título consultado' },
+      { category: 'Mecânicas', title: 'Cascatas e reposição de símbolos', fact: 'Cascatas descrevem uma sequência visual em que símbolos saem e outros ocupam suas posições.', example: 'O texto separa o movimento de reposição da condição que cria uma combinação.', check: 'descrever saída, reposição e condição em ordem' },
+      { category: 'Conhecimento', title: 'Gerador aleatório e interface', fact: 'O gerador produz o resultado conforme a implementação do jogo, enquanto a interface apresenta esse resultado.', example: 'A redação mostra por que animação e aleatoriedade são camadas diferentes.', check: 'não confundir animação com origem do resultado' },
+      { category: 'Redação', title: 'Fornecedor e número da versão', fact: 'Fornecedor e versão ajudam a identificar qual ficha e quais regras foram consultadas.', example: 'O registro coloca esses campos no topo da nota técnica.', check: 'guardar fornecedor e versão antes de comparar' },
+    ],
+  },
+  {
+    label: 'experiência móvel',
+    intro: 'Giro Rápido Slots cobre desempenho, navegação e legibilidade para quem lê fichas em celular.',
+    method: 'A avaliação observa o tempo de carregamento, os controles de toque e o acesso às regras.',
+    evidence: 'As notas registram tamanho de tela, orientação, conexão e caminho de navegação.',
+    rule: 'Uma experiência mais rápida não muda a probabilidade do jogo.',
+    headings: ['O que cabe na tela', 'Testar o caminho curto', 'Desempenho com contexto'],
+    seeds: [
+      { category: 'Avaliações', title: 'Grade responsiva em tela estreita', fact: 'Uma grade precisa manter símbolos, rótulos e controles legíveis quando a largura diminui.', example: 'O teste compara a mesma tela em orientação vertical e horizontal.', check: 'verificar símbolos, rótulos e controles nas duas orientações' },
+      { category: 'Avaliações', title: 'Tamanho dos alvos de toque', fact: 'Alvos pequenos ou próximos aumentam a chance de erro durante a navegação.', example: 'A redação mede o caminho entre botão principal, ajuda e configurações.', check: 'testar o toque sem depender de precisão excessiva' },
+      { category: 'Avaliações', title: 'Carregamento de imagens e fichas', fact: 'Imagens pesadas podem atrasar a primeira leitura, mesmo quando o texto já está disponível.', example: 'O artigo distingue tempo até o texto e tempo até a imagem completa.', check: 'separar carregamento de conteúdo e carregamento visual' },
+      { category: 'Guias', title: 'Ajuda fixa sem bloquear o conteúdo', fact: 'Um botão de ajuda precisa ser fácil de encontrar e fácil de fechar em uma tela pequena.', example: 'O roteiro confere se a camada cobre a tabela ou devolve o leitor ao ponto anterior.', check: 'abrir e fechar a ajuda sem perder o contexto' },
+      { category: 'Avaliações', title: 'Desempenho em condições diferentes', fact: 'Uma impressão de velocidade depende de dispositivo, navegador, conexão e cache.', example: 'A análise registra essas condições antes de comparar duas páginas.', check: 'informar dispositivo e conexão no resultado do teste' },
+    ],
+  },
+  {
+    label: 'método de avaliação',
+    intro: 'Jogo Mestre publica um método de avaliação que torna as análises comparáveis e fáceis de revisar.',
+    method: 'Cada conclusão vem acompanhada de observação, evidência e data de consulta.',
+    evidence: 'O portal separa o que foi visto na interface, o que veio da ficha e o que é comentário editorial.',
+    rule: 'Uma nota editorial mede clareza e experiência de leitura, não resultado financeiro.',
+    headings: ['O método', 'A evidência', 'A revisão da conclusão'],
+    seeds: [
+      { category: 'Avaliações', title: 'Rubrica de clareza de regras', fact: 'Clareza depende de encontrar a regra, entender os termos e relacionar a explicação à tela correta.', example: 'A rubrica transforma essas três etapas em perguntas que podem ser respondidas.', check: 'avaliar localização, definição e relação com a tela' },
+      { category: 'Avaliações', title: 'Reprodutibilidade de uma análise', fact: 'Uma análise reproduzível informa caminho, versão, dispositivo e data.', example: 'O leitor consegue repetir o percurso sem depender da memória do autor.', check: 'registrar condições antes de publicar a conclusão' },
+      { category: 'Avaliações', title: 'Comparar versões do mesmo título', fact: 'Versões com o mesmo nome podem alterar arte, textos, controles e regras apresentadas.', example: 'O artigo cria uma ficha por versão antes de apontar a diferença.', check: 'não misturar a observação de uma versão com outra' },
+      { category: 'Redação', title: 'Caderno de evidências', fact: 'Uma evidência útil guarda a frase, o menu ou a imagem que sustenta a observação.', example: 'A nota editorial liga cada comentário a um registro verificável.', check: 'arquivar o trecho que sustenta a frase' },
+      { category: 'Redação', title: 'Atualizar uma avaliação sem apagar o histórico', fact: 'Uma correção pode mudar a conclusão e ainda precisa preservar o motivo da alteração.', example: 'A redação diferencia atualização factual de mudança de opinião.', check: 'descrever o que mudou e por quê' },
+    ],
+  },
+  {
+    label: 'arte e apresentação',
+    intro: 'Slotmania Brasil lê temas, símbolos, animações e som como camadas de apresentação de um jogo.',
+    method: 'A análise descreve a linguagem visual sem atribuir à estética uma função que a regra não informa.',
+    evidence: 'Os exemplos observam hierarquia, contraste e relação entre imagem, texto e controle.',
+    rule: 'Uma apresentação envolvente não é evidência de funcionamento ou resultado.',
+    headings: ['Como a arte orienta', 'O que o visual comunica', 'Onde o visual termina'],
+    seeds: [
+      { category: 'Avaliações', title: 'Tema visual e leitura da grade', fact: 'Cores, molduras e personagens podem destacar a grade, mas também podem competir com os símbolos.', example: 'A avaliação observa o que o olho encontra primeiro e se isso ajuda a entender a mecânica.', check: 'separar destaque visual de função do símbolo' },
+      { category: 'Avaliações', title: 'Hierarquia entre símbolos', fact: 'Tamanho, brilho e posição criam uma hierarquia percebida que nem sempre coincide com a tabela de pagamentos.', example: 'A redação compara a aparência com a informação publicada.', check: 'conferir aparência e valor em campos diferentes' },
+      { category: 'Avaliações', title: 'Animação como feedback', fact: 'Animações podem confirmar um toque ou sinalizar uma mudança de estado na tela.', example: 'O texto registra o feedback sem interpretar a duração como probabilidade.', check: 'descrever o que a animação confirma na interface' },
+      { category: 'Avaliações', title: 'Som, silêncio e acessibilidade', fact: 'Sons podem reforçar uma ação, mas não devem ser o único aviso de uma mudança importante.', example: 'A análise verifica se há texto, contraste ou outro retorno equivalente.', check: 'procurar um aviso visual além do som' },
+      { category: 'Redação', title: 'Paleta e contraste de informação', fact: 'Contraste insuficiente pode esconder rótulos, avisos e valores em uma tela cheia de efeitos.', example: 'O teste compara o elemento com o fundo e observa a legibilidade em celular.', check: 'avaliar contraste de texto, aviso e controle' },
+    ],
+  },
+  {
+    label: 'probabilidade e dados',
+    intro: 'Sorte Brasil apresenta conceitos de probabilidade e dados para desmontar leituras apressadas de sequências.',
+    method: 'Os artigos usam exemplos didáticos e deixam explícito o tamanho e o limite de cada amostra.',
+    evidence: 'A redação distingue modelo, observação e interpretação para não misturar três tipos de informação.',
+    rule: 'Uma sequência curta não altera a probabilidade descrita para a próxima rodada.',
+    headings: ['O modelo', 'A amostra', 'A interpretação correta'],
+    seeds: [
+      { category: 'Conhecimento', title: 'Valor esperado sem promessa', fact: 'Valor esperado resume uma relação matemática em muitas repetições e não descreve o resultado de uma pessoa.', example: 'O texto apresenta a fórmula como ferramenta de comparação, não como previsão.', check: 'explicar o horizonte da medida antes de citar o valor' },
+      { category: 'Conhecimento', title: 'Distribuição de resultados', fact: 'Uma distribuição mostra como resultados podem se espalhar, mas não determina a posição de um caso individual.', example: 'A análise usa um desenho simples para separar faixa, frequência e evento.', check: 'não trocar distribuição por certeza' },
+      { category: 'Conhecimento', title: 'Aleatoriedade em linguagem cotidiana', fact: 'Aleatoriedade significa que o próximo resultado não é deduzido apenas pela sequência que já apareceu.', example: 'O exemplo contrasta uma história intuitiva com a definição estatística.', check: 'evitar a ideia de que a sequência está “devendo” algo' },
+      { category: 'Conhecimento', title: 'Amostra grande e amostra pequena', fact: 'Amostras pequenas oscilam mais e podem criar uma impressão enganosa de padrão.', example: 'A comparação mostra por que o número de observações acompanha qualquer conclusão.', check: 'informar quantidade de observações junto com a conclusão' },
+      { category: 'Redação', title: 'Gráficos que não exageram o dado', fact: 'Escala, intervalo e legenda mudam a leitura de qualquer gráfico estatístico.', example: 'A redação revisa o eixo e o rótulo antes de comentar a tendência.', check: 'conferir eixo, período, unidade e legenda' },
+    ],
+  },
+  {
+    label: 'entretenimento responsável',
+    intro: 'Jogo Feliz fala de slots como entretenimento e coloca limites, pausas e bem-estar no centro da leitura.',
+    method: 'A linguagem evita urgência e oferece sinais concretos para interromper uma rotina que deixou de ser confortável.',
+    evidence: 'Os artigos usam avisos, ferramentas de limite e orientações de apoio como parte da informação do produto.',
+    rule: 'Nenhuma técnica editorial controla o acaso nem transforma jogo em renda.',
+    headings: ['O lugar do entretenimento', 'Sinais para pausar', 'Quando procurar apoio'],
+    seeds: [
+      { category: 'Responsabilidade', title: 'Entretenimento sem promessa de retorno', fact: 'Uma publicação responsável descreve tema e mecânica sem apresentar o jogo como forma de renda.', example: 'O artigo reescreve frases de urgência em linguagem informativa.', check: 'remover verbos que prometem retorno ou controle' },
+      { category: 'Responsabilidade', title: 'Limite de tempo e lembrete de pausa', fact: 'Limites prévios e pausas regulares ajudam a manter a atividade dentro de um período escolhido.', example: 'A redação oferece um roteiro de pausa antes de qualquer rotina.', check: 'definir o limite antes de abrir a sessão' },
+      { category: 'Responsabilidade', title: 'Sinais de que o lazer ficou desconfortável', fact: 'Perder sono, esconder a atividade ou insistir para recuperar uma perda são sinais que merecem atenção.', example: 'O texto aponta o momento de parar e conversar com alguém de confiança.', check: 'interromper e buscar apoio diante de sinais persistentes' },
+      { category: 'Responsabilidade', title: 'Ferramentas de limite e autoexclusão', fact: 'Ferramentas de limite podem existir em serviços específicos e precisam ser explicadas por suas próprias condições.', example: 'A comparação procura o caminho até a ferramenta e o texto que confirma sua aplicação.', check: 'ler condição, duração e confirmação da ferramenta' },
+      { category: 'Responsabilidade', title: 'Como escrever um aviso que ajuda', fact: 'Um aviso útil informa risco, ação possível e caminho de apoio sem humilhar o leitor.', example: 'A redação compara uma frase genérica com uma instrução acionável.', check: 'incluir risco, ação e fonte de ajuda' },
+    ],
+  },
+  {
+    label: 'notícias e atualizações',
+    intro: 'Giro Premiado acompanha novidades de catálogo, interface e documentação sem transformar rumor em notícia.',
+    method: 'Cada atualização recebe data, fonte, versão e uma distinção entre anúncio e disponibilidade.',
+    evidence: 'A redação mantém uma trilha de links, notas de versão e correções para que a notícia seja auditável.',
+    rule: 'Uma novidade só é tratada como fato depois de uma fonte pública correspondente.',
+    headings: ['O que mudou', 'De onde veio a informação', 'Como acompanhar depois'],
+    seeds: [
+      { category: 'Notícias', title: 'Anúncio, lançamento e disponibilidade', fact: 'Um anúncio pode anteceder o lançamento e o lançamento pode ainda depender de região ou versão.', example: 'A notícia separa as três datas em campos diferentes.', check: 'não usar anúncio como prova de disponibilidade' },
+      { category: 'Notícias', title: 'Como ler uma nota de versão', fact: 'Notas de versão informam correções, recursos, mudanças de texto e compatibilidade em graus diferentes de detalhe.', example: 'O artigo cria uma tabela com campo alterado e impacto observável.', check: 'registrar versão, data e campo alterado' },
+      { category: 'Notícias', title: 'Rastrear a fonte de uma novidade', fact: 'Uma fonte rastreável permite conferir se a informação foi atualizada ou corrigida depois.', example: 'A redação mantém o endereço da página e o momento da consulta.', check: 'guardar a página original junto com a notícia' },
+      { category: 'Notícias', title: 'Data de atualização de uma ficha', fact: 'A data ajuda a saber se uma descrição corresponde à versão que o leitor está vendo.', example: 'O texto coloca data, versão e tipo de mudança no mesmo bloco.', check: 'comparar data da ficha com data da interface' },
+      { category: 'Redação', title: 'Corrigir uma notícia sem esconder o histórico', fact: 'Uma correção transparente explica o erro, o ajuste e o momento em que a página foi revisada.', example: 'A nota mantém a versão anterior no registro editorial, sem duplicar a informação atual.', check: 'descrever erro, correção e horário da mudança' },
+    ],
+  },
+  {
+    label: 'comparações de produtos',
+    intro: 'Arena dos Slots organiza comparações para que dois títulos sejam avaliados com o mesmo conjunto de perguntas.',
+    method: 'A redação separa tema, grade, recursos, controles e documentação antes de chegar a qualquer comentário.',
+    evidence: 'As tabelas usam campos equivalentes e deixam claro quando uma informação não está publicada.',
+    rule: 'Comparar produtos não significa indicar uma aposta ou prometer um resultado.',
+    headings: ['Escolher o critério', 'Colocar lado a lado', 'Escrever uma conclusão justa'],
+    seeds: [
+      { category: 'Avaliações', title: 'Comparar dois jogos com o mesmo tema', fact: 'Tema parecido não garante mecânica parecida, por isso a comparação começa pela grade e pelos recursos.', example: 'A tabela mantém tema em uma coluna e funcionamento em outra.', check: 'não misturar estética e regra no mesmo campo' },
+      { category: 'Avaliações', title: 'Controles e caminho de ajuda', fact: 'Dois títulos podem oferecer os mesmos recursos com menus e textos de ajuda diferentes.', example: 'A redação repete o mesmo percurso em cada produto.', check: 'usar o mesmo caminho de consulta nos dois títulos' },
+      { category: 'Avaliações', title: 'Nomes diferentes para o mesmo recurso', fact: 'Fornecedores usam nomes variados para ideias próximas, mas a condição pode mudar.', example: 'O artigo compara nome, definição e ativação em linhas separadas.', check: 'comparar a condição, não apenas o nome' },
+      { category: 'Avaliações', title: 'Tabela de comparação editorial', fact: 'Uma tabela útil mostra campos preenchidos, campos ausentes e fonte de cada linha.', example: 'O leitor consegue distinguir dado disponível de comentário da redação.', check: 'marcar campo ausente em vez de completar por inferência' },
+      { category: 'Redação', title: 'Como evitar um veredito exagerado', fact: 'Uma conclusão editorial deve voltar aos critérios que foram observados e reconhecer limites.', example: 'A redação troca superlativos por uma síntese ligada às evidências.', check: 'conectar conclusão a critérios observáveis' },
+    ],
+  },
+  {
+    label: 'dados de placar',
+    intro: 'Placar dos Jogos apresenta relatórios de dados, históricos e indicadores com método visível.',
+    method: 'Cada número vem acompanhado de período, unidade, fonte e uma nota sobre o que não mede.',
+    evidence: 'Os painéis são tratados como registros editoriais, não como sinais para prever rodadas.',
+    rule: 'Um placar descreve dados disponíveis e não cria vantagem sobre o acaso.',
+    headings: ['O número no contexto', 'Como montar o painel', 'O que o painel não prova'],
+    seeds: [
+      { category: 'Conhecimento', title: 'Cartões de métrica que explicam o dado', fact: 'Um cartão precisa de nome, valor, unidade e período para ser lido sem contexto escondido.', example: 'A análise reorganiza um cartão que mostrava apenas um número grande.', check: 'incluir nome, unidade e período no mesmo cartão' },
+      { category: 'Conhecimento', title: 'Histórico e fotografia do momento', fact: 'Um histórico mostra mudança ao longo do tempo, enquanto uma fotografia registra apenas um instante.', example: 'A redação mantém os dois formatos separados na mesma página.', check: 'rotular histórico e momento de forma diferente' },
+      { category: 'Conhecimento', title: 'Atualização e frescor dos dados', fact: 'Um painel precisa informar quando foi atualizado e de qual fonte recebeu o dado.', example: 'O artigo coloca horário e fonte perto do valor, não em uma nota escondida.', check: 'mostrar horário e fonte junto do indicador' },
+      { category: 'Redação', title: 'Metodologia de um relatório', fact: 'Metodologia explica seleção, exclusões, período e tratamento de dados ausentes.', example: 'A redação transforma uma frase vaga em quatro campos de método.', check: 'documentar seleção, período e lacunas' },
+      { category: 'Redação', title: 'Como corrigir uma série histórica', fact: 'Uma correção de dado precisa indicar quais pontos mudaram e por qual fonte.', example: 'O registro mantém o motivo da revisão para não criar uma série misteriosa.', check: 'identificar pontos corrigidos e a fonte nova' },
+    ],
+  },
+  {
+    label: 'roleta e vocabulário de mesa',
+    intro: 'Roleta BR em Pauta usa a linguagem de mesas e roletas para explicar layout, termos e limites de leitura.',
+    method: 'O conteúdo trata a interface e a história dos termos sem oferecer instruções de aposta ou promessa.',
+    evidence: 'As referências vêm de tabelas, menus, glossários e descrições públicas de jogos de mesa.',
+    rule: 'Conhecer a nomenclatura não muda a aleatoriedade nem garante resultado.',
+    headings: ['Ler a mesa', 'Definir o termo', 'Manter o limite'],
+    seeds: [
+      { category: 'Conhecimento', title: 'Layout de uma mesa de roleta', fact: 'O layout agrupa números, cores e áreas de informação que precisam ser nomeadas com precisão.', example: 'A explicação começa pela posição visual de cada grupo, sem sugerir uma escolha.', check: 'identificar cada área antes de descrever a função' },
+      { category: 'Conhecimento', title: 'Vocabulário de números e cores', fact: 'Termos de mesa podem variar entre uma interface e outra, mesmo quando a aparência é parecida.', example: 'O glossário registra o termo usado na tela junto de sua definição.', check: 'usar a definição da interface consultada' },
+      { category: 'Conhecimento', title: 'Probabilidade apresentada na ajuda', fact: 'Uma ajuda pode explicar probabilidades gerais, mas não prevê o resultado da próxima rodada.', example: 'A redação diferencia cálculo, histórico e palpite.', check: 'não transformar probabilidade em recomendação' },
+      { category: 'Avaliações', title: 'Design da mesa e legibilidade', fact: 'Contraste, separação de áreas e retorno visual determinam se a mesa pode ser lida com facilidade.', example: 'O teste observa rótulos e limites em tela pequena.', check: 'avaliar áreas e rótulos antes dos efeitos visuais' },
+      { category: 'Responsabilidade', title: 'Avisos e limites em jogos de mesa', fact: 'Avisos de idade, tempo e apoio precisam permanecer visíveis junto da navegação.', example: 'A análise verifica se o aviso não desaparece atrás de um menu.', check: 'localizar aviso, limite e canal de apoio' },
+    ],
+  },
+  {
+    label: 'vocabulário internacional',
+    intro: 'Mundo Slot acompanha os termos que atravessam idiomas, fornecedores e versões regionais.',
+    method: 'A redação compara palavra, definição, contexto e variação de tradução antes de aproximar conceitos.',
+    evidence: 'As notas preservam o termo original quando ele ajuda a localizar a regra na ficha.',
+    rule: 'Uma tradução parecida não prova que duas regras sejam iguais.',
+    headings: ['A palavra em circulação', 'A regra por trás do nome', 'A tradução que falta'],
+    seeds: [
+      { category: 'Redação', title: 'Wild, Scatter e bônus em vários idiomas', fact: 'Os termos aparecem em muitos mercados, mas a condição que acompanha cada um pode variar.', example: 'O artigo alinha nome original, tradução e função publicada.', check: 'conferir função antes de aproximar traduções' },
+      { category: 'Redação', title: 'Fornecedor e nome regional', fact: 'O mesmo título pode usar subtítulo, arte ou nome diferente conforme o mercado.', example: 'A redação registra identificador, região e versão antes de comparar.', check: 'guardar nome regional e identificador técnico' },
+      { category: 'Notícias', title: 'Notas de lançamento internacionais', fact: 'Uma atualização pode chegar em datas diferentes por idioma ou território.', example: 'A notícia separa anúncio global, publicação regional e disponibilidade observada.', check: 'registrar idioma, território e data da observação' },
+      { category: 'Redação', title: 'Consistência entre tradução e glossário', fact: 'Um glossário consistente evita que o mesmo recurso ganhe nomes diferentes na mesma publicação.', example: 'A revisão cruza título, resumo, botão e texto de ajuda.', check: 'usar um termo estável em todos os pontos da página' },
+      { category: 'Conhecimento', title: 'Quando uma palavra não tem equivalente direto', fact: 'Alguns conceitos precisam de explicação em vez de uma tradução de uma única palavra.', example: 'O texto mantém o original e acrescenta uma descrição de ação.', check: 'explicar a ação quando não houver equivalente preciso' },
+    ],
+  },
+  {
+    label: 'localização editorial',
+    intro: 'Jogo BR documenta como uma publicação brasileira adapta linguagem, formato e acessibilidade para seu público.',
+    method: 'Os artigos transformam decisões de localização em critérios que podem ser revisados por outra pessoa.',
+    evidence: 'A redação mantém exemplos de texto, formato e navegação junto da decisão tomada.',
+    rule: 'Localizar o conteúdo não significa inventar regra ou condição de serviço.',
+    headings: ['Decidir a forma brasileira', 'Registrar a escolha', 'Revisar sem perder o sentido'],
+    seeds: [
+      { category: 'Redação', title: 'Escolher palavras de português do Brasil', fact: 'Termos próximos podem ter frequência e clareza diferentes para leitores brasileiros.', example: 'O artigo compara opções e registra por que uma foi escolhida.', check: 'documentar a escolha do termo e seu contexto' },
+      { category: 'Redação', title: 'Números, datas e horários locais', fact: 'Formato brasileiro de data e decimal reduz erros na leitura de uma ficha.', example: 'A revisão testa os mesmos dados em título, tabela e texto corrido.', check: 'usar o formato local de maneira consistente' },
+      { category: 'Avaliações', title: 'Acessibilidade na redação em português', fact: 'Frases curtas, subtítulos e rótulos claros ajudam leitores que usam zoom ou tecnologias assistivas.', example: 'O teste lê a página pela hierarquia de títulos e links.', check: 'verificar título, subtítulo, rótulo e link' },
+      { category: 'Redação', title: 'Glossário que não muda no meio da página', fact: 'Um glossário útil define o termo uma vez e mantém a mesma escolha nas páginas relacionadas.', example: 'A auditoria cruza busca, artigo e ficha técnica.', check: 'pesquisar o termo em todas as páginas relacionadas' },
+      { category: 'Redação', title: 'Correção de texto localizado', fact: 'Uma correção precisa indicar se alterou tradução, sentido, formato ou informação factual.', example: 'O histórico editorial registra a categoria da mudança.', check: 'identificar o tipo de correção antes de publicar' },
+    ],
+  },
+  {
+    label: 'boas práticas editoriais',
+    intro: 'Prêmio Alto reconhece boas práticas de clareza, acessibilidade, transparência e manutenção em publicações de jogos.',
+    method: 'Os artigos funcionam como critérios de avaliação que qualquer redação pode auditar.',
+    evidence: 'Cada critério vem com uma evidência observável e uma forma de registrar a revisão.',
+    rule: 'Um reconhecimento editorial não é recomendação de aposta nem promessa de desempenho.',
+    headings: ['O critério', 'A evidência observável', 'Como manter a qualidade'],
+    seeds: [
+      { category: 'Avaliações', title: 'Prêmio de clareza de informação', fact: 'Clareza aparece quando um leitor encontra definição, regra e limite sem depender de adivinhação.', example: 'O critério transforma essa experiência em perguntas de auditoria.', check: 'verificar definição, regra e limite no mesmo percurso' },
+      { category: 'Avaliações', title: 'Acessibilidade como requisito de qualidade', fact: 'Contraste, foco, tamanho de controle e texto alternativo fazem parte da qualidade da publicação.', example: 'A avaliação registra cada item em um checklist reproduzível.', check: 'testar conteúdo e navegação, não apenas aparência' },
+      { category: 'Redação', title: 'Transparência sobre fontes', fact: 'Uma fonte transparente deixa claro de onde veio a informação e quando foi consultada.', example: 'O artigo mostra como uma nota editorial pode guardar essa trilha.', check: 'linkar a fonte e registrar a data' },
+      { category: 'Redação', title: 'Manutenção depois da publicação', fact: 'Páginas de qualidade precisam de revisão quando versão, interface ou fonte mudam.', example: 'A redação cria um calendário de checagem ligado aos campos críticos.', check: 'agendar revisão para dados que podem envelhecer' },
+      { category: 'Responsabilidade', title: 'Linguagem que não cria urgência', fact: 'Uma publicação responsável informa sem pressionar e sem apresentar o jogo como solução financeira.', example: 'A revisão troca superlativos por descrição verificável.', check: 'remover urgência, garantia e linguagem absoluta' },
+    ],
+  },
+];
+
 const slugify = (value) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const esc = (value) => value.replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[char]));
 const score = (value) => [...value].reduce((total, char) => ((total * 31) + char.charCodeAt(0)) >>> 0, 7);
@@ -171,21 +490,22 @@ for (let index = 0; index < sites.length; index += 1) {
   const [domain, name, section, siteIndex] = sites[index];
   const [dark, light, accent, ink, font] = themes[index];
   const key = domain.replace('.com.br', '').replace(/[^a-z0-9]+/g, '-');
-  const voice = voices[siteIndex];
-  const orderedTopics = topics
-    .map((topic, topicIndex) => ({ topic, topicIndex }))
+  const blueprint = siteBlueprints[siteIndex];
+  if (!blueprint) throw new Error(`missing content blueprint for ${domain}`);
+  const rawTopics = blueprint.seeds.flatMap((seed, seedIndex) => articleViews.map((view, viewIndex) => ({ seed, view, topicIndex: seedIndex * articleViews.length + viewIndex })));
+  const orderedTopics = rawTopics
+    .map((topic) => topic)
     .sort((left, right) => score(`${domain}:${left.topicIndex}`) - score(`${domain}:${right.topicIndex}`));
-  const articles = orderedTopics.map(({ topic, topicIndex }, articleIndex) => {
-    const [category, baseTitle, categoryLabel, focus] = topic;
-    const title = `${baseTitle} · ${name}`;
+  const articles = orderedTopics.map(({ seed, view, topicIndex }, articleIndex) => {
+    const title = `${view.prefix}: ${seed.title} · ${name}`;
     const slug = slugify(title);
     const coverName = `${key}-${articleIndex}.svg`;
     const lens = lenses[(topicIndex + siteIndex * 3) % lenses.length];
-    const body = `<h2>${voice.label}</h2><p>${voice.opening} Nesta página de ${name}, o tema é ${baseTitle.toLowerCase()} e o foco é ${focus}. ${voice.method}</p><p>${voice.example} Para uma leitura completa, vale conferir a grade, a forma de ativação, os símbolos especiais e a clareza das informações disponíveis. Cada rodada é independente, e o texto descreve funcionamento sem tentar prever resultados.</p><h2>Como interpretar esta ficha</h2><p>${lens} ${voice.closing} O contexto também importa, porque a mesma palavra pode aparecer em versões, dispositivos ou fornecedores diferentes.</p><p>A redação de ${name} trabalha com o princípio de “${voice.signal}”. O portal é uma publicação independente para adultos. Não opera apostas, não recebe depósitos e não promete ganhos.</p><h2>Resumo da leitura</h2><ul><li>Localizar a definição de ${categoryLabel.toLowerCase()} na ficha.</li><li>Separar tema, símbolos, controles e condições do recurso.</li><li>Registrar a versão e a data da consulta.</li><li>Consultar avisos de idade, limites e regras locais.</li></ul>`;
-    return { id: `${key}-article-${articleIndex + 1}`, slug, title, category, categoryLabel, summary: `${baseTitle}. Leitura da ${voice.label} com foco em ${focus}.`, body, publishedAt: '2026-12-30T09:00:00Z', cover: `/media/${coverName}` };
+    const body = `<h2>${blueprint.headings[0]}</h2><p>${blueprint.intro} ${view.opening} O assunto desta página é ${seed.title.toLowerCase()}. ${blueprint.method}</p><p>${seed.fact} ${view.method} ${seed.example}</p><h2>${blueprint.headings[1]}</h2><p>${blueprint.evidence} ${lens} ${blueprint.rule}</p><h2>${blueprint.headings[2]}</h2><p>${view.prefix} registra uma conclusão limitada ao que foi publicado. O portal é uma publicação independente para adultos. Não opera apostas, não recebe depósitos e não promete ganhos.</p><ul><li>${view.check}</li><li>${seed.check}</li><li>Guardar a versão e a data da consulta.</li><li>Consultar avisos de idade, limites e regras locais.</li></ul>`;
+    return { id: `${key}-article-${articleIndex + 1}`, slug, title, category: seed.category, categoryLabel: blueprint.label, summary: `${view.prefix} sobre ${seed.title.toLowerCase()}, com foco em ${blueprint.label}.`, body, publishedAt: '2026-12-30T09:00:00Z', cover: `/media/${coverName}` };
   });
   const profile = {
-    site: { id: `slotsnews20_${key}`, name, domain, language: 'pt-BR', description: `${intros[siteIndex % intros.length]} ${section}. A linha editorial deste portal prioriza ${voice.label} e ${voice.signal}.` },
+    site: { id: `slotsnews20_${key}`, name, domain, language: 'pt-BR', description: `${blueprint.intro} ${blueprint.method} ${section}.` },
     theme: { dark, light, accent, ink, font, layout: siteIndex % 5, section },
     logo: { variant: logoVariants[siteIndex], short: name.split(/\s+/).map((word) => word[0]).join('').slice(0, 2).toUpperCase() },
     articles,
@@ -195,4 +515,4 @@ for (let index = 0; index < sites.length; index += 1) {
 }
 
 await writeFile(join(root, 'domains.txt'), sites.map(([domain]) => domain).join('\n') + '\n', 'utf8');
-console.log(`generated ${sites.length} profiles and ${sites.length * topics.length} articles`);
+console.log(`generated ${sites.length} profiles and ${sites.length * siteBlueprints[0].seeds.length * articleViews.length} articles`);
