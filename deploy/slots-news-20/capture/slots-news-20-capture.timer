@@ -1,5 +1,5 @@
 [Unit]
-Description=Run Slots News 20 cover screenshots every six hours
+Description=Run full 615-site cover screenshots every six hours
 
 [Timer]
 OnBootSec=10min

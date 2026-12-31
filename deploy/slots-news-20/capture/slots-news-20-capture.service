@@ -1,9 +1,9 @@
 [Unit]
-Description=Sequential homepage cover screenshots for Slots News 20
+Description=Sequential homepage cover screenshots for all 615 sites
 After=docker.service network-online.target
 Requires=docker.service
 
 [Service]
 Type=oneshot
 TimeoutStartSec=2h
-ExecStart=/usr/bin/docker run --rm --network host --mount type=bind,src=/opt/slots-news-20-screenshots,dst=/out slots-news-20-cover-capture:20261231-admin
+ExecStart=/usr/bin/docker run --rm --network host --mount type=bind,src=/opt/slots-news-20-screenshots,dst=/out --mount type=bind,src=/opt/brazil-site-group/full615-domains.txt,dst=/etc/slots-news-20-capture/full615-domains.txt,readonly --env DOMAINS_FILE=/etc/slots-news-20-capture/full615-domains.txt slots-news-20-cover-capture:full615-admin

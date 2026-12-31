@@ -1,13 +1,18 @@
-import { mkdir, rename, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { chromium } from 'playwright';
 
-const domains = [
+const defaultDomains = [
   'girodoslots777.com.br', 'slotbrasil777.com.br', 'rodadas777.com.br', 'jogatina777.com.br', 'premios777.com.br',
   'cassinobr777.com.br', 'jackpotbr777.com.br', 'maquinas777.com.br', 'girorapido777.com.br', 'jogomestre777.com.br',
   'slotmania777.com.br', 'sortebrasil777.com.br', 'jogofeliz777.com.br', 'giropremiado777.com.br', 'arena777.com.br',
   'placar777.com.br', 'roletabr777.com.br', 'mundoslot777.com.br', 'jogobr777.com.br', 'premioalto777.com.br',
 ];
+
+const domainsFile = process.env.DOMAINS_FILE || '';
+const domains = domainsFile
+  ? (await readFile(domainsFile, 'utf8')).split(/\r?\n/).map((domain) => domain.trim()).filter(Boolean)
+  : defaultDomains;
 
 const output = process.env.OUTPUT_DIR || '/out';
 const viewport = { width: 1920, height: 1080 };
