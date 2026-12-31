@@ -1,0 +1,11 @@
+[Unit]
+Description=Run Slots News 20 cover screenshots every six hours
+
+[Timer]
+OnBootSec=10min
+OnUnitInactiveSec=6h
+Persistent=true
+Unit=slots-news-20-capture.service
+
+[Install]
+WantedBy=timers.target

@@ -505,7 +505,7 @@ for (let index = 0; index < sites.length; index += 1) {
     return { id: `${key}-article-${articleIndex + 1}`, slug, title, category: seed.category, categoryLabel: blueprint.label, summary: `${view.prefix} sobre ${seed.title.toLowerCase()}, com foco em ${blueprint.label}.`, body, publishedAt: '2026-12-30T09:00:00Z', cover: `/media/${coverName}` };
   });
   const profile = {
-    site: { id: `slotsnews20_${key}`, name, domain, language: 'pt-BR', description: `${blueprint.intro} ${blueprint.method} ${section}.` },
+    site: { id: `slotsnews20_${key}`, name, domain, language: 'pt-BR', description: `${blueprint.intro} ${blueprint.method} ${section}.`, cover: `/live-covers/${key}.png` },
     theme: { dark, light, accent, ink, font, layout: siteIndex % 5, section },
     logo: { variant: logoVariants[siteIndex], short: name.split(/\s+/).map((word) => word[0]).join('').slice(0, 2).toUpperCase() },
     articles,

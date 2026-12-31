@@ -1,0 +1,9 @@
+[Unit]
+Description=Sequential homepage cover screenshots for Slots News 20
+After=docker.service network-online.target
+Requires=docker.service
+
+[Service]
+Type=oneshot
+TimeoutStartSec=2h
+ExecStart=/usr/bin/docker run --rm --network br-id100 --mount type=bind,src=/opt/slots-news-20-screenshots,dst=/out slots-news-20-cover-capture:20261231
