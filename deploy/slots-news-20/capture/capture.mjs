@@ -10,7 +10,7 @@ const domains = [
 ];
 
 const output = process.env.OUTPUT_DIR || '/out';
-const viewport = { width: 1440, height: 1000 };
+const viewport = { width: 1920, height: 1080 };
 const waitAfterLoadMs = 700;
 const keyFor = (domain) => domain.replace(/\.com\.br$/, '').replace(/[^a-z0-9]+/g, '-');
 
